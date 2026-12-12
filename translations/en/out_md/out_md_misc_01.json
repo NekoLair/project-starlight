@@ -1,0 +1,2032 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_01",
+  "description": "Out_MD.locres [misc] part 1/10 (253 entries, 184 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_001",
+      "source": "新しい季節",
+      "target": "A New Season",
+      "status": "translated",
+      "source_hash": 3719202885
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_002",
+      "source": "春のうららの始まりの",
+      "target": "Spring's Bright Beginning",
+      "status": "translated",
+      "source_hash": 3474663339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_003",
+      "source": "ごーいんぐまいうぇー",
+      "target": "Goin' My Way",
+      "status": "translated",
+      "source_hash": 2007449806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_004",
+      "source": "激闘、超密着生取材！",
+      "target": "Fierce Battle - Up-Close Live Coverage!",
+      "status": "translated",
+      "source_hash": 3933239415
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_005",
+      "source": "絡まる想い",
+      "target": "Tangled Feelings",
+      "status": "translated",
+      "source_hash": 1389109010
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_006",
+      "source": "真夏の翳",
+      "target": "Midsummer Shade",
+      "status": "translated",
+      "source_hash": 1081716988
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_007",
+      "source": "みんなといっしょにみる夢は",
+      "target": "Dreams We Dream Together",
+      "status": "translated",
+      "source_hash": 4173715353
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_008",
+      "source": "白と黒の譚詩曲",
+      "target": "Ballade of White and Black",
+      "status": "translated",
+      "source_hash": 2695284687
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_009",
+      "source": "最終選考会",
+      "target": "Final Selection",
+      "status": "translated",
+      "source_hash": 404398250
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_010",
+      "source": "輝跡",
+      "target": "Radiant Traces",
+      "status": "translated",
+      "source_hash": 2847469502
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ALBUM_MAIN_TITLE_011",
+      "source": "エピローグ",
+      "target": "Epilogue",
+      "status": "translated",
+      "source_hash": 285509851
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_001",
+      "source": "CATALOG Vol.01配信開始！\r\nLUMINOUS SHOPで、魅力的なセットやアイテムを多数配信！！\r\n※体験版では、カタログ内の一部商品は購入できません",
+      "target": "CATALOG Vol.01 now available!\r\nLots of exciting sets and items at the LUMINOUS SHOP!!\r\n*Some catalog items aren't available in the demo version.",
+      "status": "translated",
+      "source_hash": 3517639695
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_002",
+      "source": "CATALOG Vol.02配信開始！\r\nLUMINOUS SHOPで、魅力的なセットやアイテムを多数配信！！\r\n※体験版では、カタログ内の一部商品は購入できません",
+      "target": "CATALOG Vol.02 now available!\r\nLots of exciting sets and items at the LUMINOUS SHOP!!\r\n*Some catalog items aren't available in the demo version.",
+      "status": "translated",
+      "source_hash": 3273606113
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_003",
+      "source": "CATALOG Vol.03配信開始！\r\nLUMINOUS SHOPで、魅力的なセットやアイテムを多数配信！！\r\n※体験版では、カタログ内の一部商品は購入できません",
+      "target": "CATALOG Vol.03 now available!\r\nLots of exciting sets and items at the LUMINOUS SHOP!!\r\n*Some catalog items aren't available in the demo version.",
+      "status": "translated",
+      "source_hash": 2074289284
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_004",
+      "source": "CATALOG Vol.04配信開始！\r\nLUMINOUS SHOPで、魅力的なセットやアイテムを多数配信！！\r\n※体験版では、カタログ内の一部商品は購入できません",
+      "target": "CATALOG Vol.04 now available!\r\nLots of exciting sets and items at the LUMINOUS SHOP!!\r\n*Some catalog items aren't available in the demo version.",
+      "status": "translated",
+      "source_hash": 3866369085
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_005",
+      "source": "CATALOG Vol.05配信開始！\r\nLUMINOUS SHOPで、魅力的なセットやアイテムを多数配信！！\r\n※体験版では、カタログ内の一部商品は購入できません",
+      "target": "CATALOG Vol.05 now available!\r\nLots of exciting sets and items at the LUMINOUS SHOP!!\r\n*Some catalog items aren't available in the demo version.",
+      "status": "translated",
+      "source_hash": 1590197080
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_006",
+      "source": "CATALOG Vol.06配信開始！\r\nLUMINOUS SHOPで、魅力的なセットやアイテムを多数配信！！\r\n※体験版では、カタログ内の一部商品は購入できません",
+      "target": "CATALOG Vol.06 now available!\r\nLots of exciting sets and items at the LUMINOUS SHOP!!\r\n*Some catalog items aren't available in the demo version.",
+      "status": "translated",
+      "source_hash": 1283314870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_031",
+      "source": "無料DLC『るみなすじゃぱん47　北東エリア編』配信開始！\r\n本編メインメニューに『JAPAN47』が追加され、プレイできます！！\r\n※『るみなすじゃぱん47』は、ゲームをクリアするとプレイ可能です",
+      "target": "Free DLC \"LUMINOUS Japan 47: Northeast Area\" is here!\r\nPlay \"JAPAN47\" from the main menu now!!\r\n*\"LUMINOUS Japan 47\" unlocks after you clear the game.",
+      "status": "translated",
+      "source_hash": 1596320748
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_032",
+      "source": "無料DLC『るみなすじゃぱん47　南エリア編』配信開始！\r\n本編メインメニューに『JAPAN47』が追加され、プレイできます！！\r\n※『るみなすじゃぱん47』は、ゲームをクリアするとプレイ可能です",
+      "target": "Free DLC \"LUMINOUS Japan 47: South Area\" is here!\r\nPlay \"JAPAN47\" from the main menu now!!\r\n*\"LUMINOUS Japan 47\" unlocks after you clear the game.",
+      "status": "translated",
+      "source_hash": 1301300226
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_033",
+      "source": "無料DLC『るみなすじゃぱん47　上方エリア編』配信開始！\r\n本編メインメニューに『JAPAN47』が追加され、プレイできます！！\r\n※『るみなすじゃぱん47』は、ゲームをクリアするとプレイ可能です",
+      "target": "Free DLC \"LUMINOUS Japan 47: Kamigata Area\" is here!\r\nPlay \"JAPAN47\" from the main menu now!!\r\n*\"LUMINOUS Japan 47\" unlocks after you clear the game.",
+      "status": "translated",
+      "source_hash": 4113310567
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_034",
+      "source": "無料DLC『るみなすじゃぱん47　西エリア編』配信開始！\r\n本編メインメニューに『JAPAN47』が追加され、プレイできます！！\r\n※『るみなすじゃぱん47』は、ゲームをクリアするとプレイ可能です",
+      "target": "Free DLC \"LUMINOUS Japan 47: West Area\" is here!\r\nPlay \"JAPAN47\" from the main menu now!!\r\n*\"LUMINOUS Japan 47\" unlocks after you clear the game.",
+      "status": "translated",
+      "source_hash": 1761287134
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_035",
+      "source": "無料DLC『るみなすじゃぱん47　中央エリア編』配信開始！\r\n本編メインメニューに『JAPAN47』が追加され、プレイできます！！\r\n※『るみなすじゃぱん47』は、ゲームをクリアするとプレイ可能です",
+      "target": "Free DLC \"LUMINOUS Japan 47: Central Area\" is here!\r\nPlay \"JAPAN47\" from the main menu now!!\r\n*\"LUMINOUS Japan 47\" unlocks after you clear the game.",
+      "status": "translated",
+      "source_hash": 3494345915
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_036",
+      "source": "無料DLC『るみなすじゃぱん47　首都エリア編』配信開始！\r\n本編メインメニューに『JAPAN47』が追加され、プレイできます！！\r\n※『るみなすじゃぱん47』は、ゲームをクリアするとプレイ可能です",
+      "target": "Free DLC \"LUMINOUS Japan 47: Capital Area\" is here!\r\nPlay \"JAPAN47\" from the main menu now!!\r\n*\"LUMINOUS Japan 47\" unlocks after you clear the game.",
+      "status": "translated",
+      "source_hash": 3270693717
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_101",
+      "source": "※※このテキストは多分、使用しないが、念のため用意しておく",
+      "target": "**This text is probably unused, but kept just in case.",
+      "status": "translated",
+      "source_hash": 1242538080
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_102",
+      "source": "・「春香」の絆9と10がアルバムに登録されない場合がある不具合を修正（例文です）\r\n・一部楽曲において、スコアが適切ではない大きな値となる不具合を修正（例文です）\r\n※詳細は、ホームページをご覧ください",
+      "target": "- Fixed bug: Haruka's Kizuna 9/10 not saved (sample)\r\n- Fixed bug: some songs gave huge scores (sample)\r\n*See the official website for details.",
+      "status": "translated",
+      "source_hash": 1488588686
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_103",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 3758516459
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_104",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 2110869586
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_105",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 3312269111
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_106",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 3621296345
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_107",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 1868890044
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_001",
+      "source": "ストアで、新しいDLCを配信開始！\r\nアイドルからメールを受信できるメールアドレスや\r\nSTAGE FOR YOU!（S4U!）で使用できる舞台演出やフォトフレームなど、\r\n魅力的なセットやアイテムを多数配信！！　",
+      "target": "New DLC now available in the store!\r\nEmail addresses to receive messages from idols,\r\nSTAGE FOR YOU! (S4U!) effects, photo frames, and more—\r\nPlenty of exciting sets and items available!!",
+      "status": "translated",
+      "source_hash": 2213975071
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_002",
+      "source": "ストアで、新しいDLCを配信開始！\r\nDLCストーリー『スマイルフェスタ編』、新楽曲『なんどでも笑おう』、\r\n新衣装など、魅力的なセットやアイテムを多数配信！！",
+      "target": "New DLC now available in the store!\r\nDLC \"Smile Festa\" + new song 'Let's Laugh Again and Again',\r\nNew costumes and lots of exciting items!!",
+      "status": "translated",
+      "source_hash": 2437102577
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_003",
+      "source": "ストアで、新しいDLCを配信開始！\r\nDLCストーリー『ルミナス・アズール編』、新楽曲『ダンス・ダンス・ダンス』、\r\n新衣装など、魅力的なセットやアイテムを多数配信！！",
+      "target": "New DLC now available in the store!\r\nDLC \"LUMINOUS Azure\" + new song \"Dance Dance Dance\",\r\nNew costumes and lots of exciting items!!",
+      "status": "translated",
+      "source_hash": 704601236
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_004",
+      "source": "ストアで、新しいDLCを配信開始！\r\nDLCストーリー『ルミナス・ルーフス編』、新楽曲『KAWAII ウォーズ』、\r\n新衣装など、魅力的なセットやアイテムを多数配信！！",
+      "target": "New DLC now available in the store!\r\nDLC \"LUMINOUS Rufus\" + new song \"KAWAII Wars\",\r\nNew costumes and lots of exciting items!!",
+      "status": "translated",
+      "source_hash": 3022545965
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_005",
+      "source": "ストアで、新しいDLCを配信開始！\r\nDLCストーリー『ルミナス・ジャッロ編』、新楽曲『全力★ドリーミングガールズ』、\r\n新衣装など、魅力的なセットやアイテムを多数配信！！",
+      "target": "New DLC now available in the store!\r\nDLC \"LUMINOUS Giallo\" + song \"All-Out★Dreaming Girls\",\r\nNew costumes and lots of exciting items!!",
+      "status": "translated",
+      "source_hash": 211026760
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_006",
+      "source": "ストアで、新しいDLCを配信開始！\r\nDLCストーリー『スターリットレインボー編』、新楽曲『IDOL☆HEART』、\r\n新衣装など、魅力的なセットやアイテムを多数配信！！",
+      "target": "New DLC now available in the store!\r\nDLC \"Starlit Rainbow\" + new song \"IDOL☆HEART\",\r\nNew costumes and lots of exciting items!!",
+      "status": "translated",
+      "source_hash": 505523366
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_101",
+      "source": "※※このテキストは多分、使用しないが、念のため用意しておく",
+      "target": "**This text is probably unused, but kept just in case.",
+      "status": "translated",
+      "source_hash": 408148080
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_102",
+      "source": "・「千早」の絆9と10がアルバムに登録されない場合がある不具合を修正（例文です）\r\n・一部楽曲において、スコアが適切ではない大きな値となる不具合を修正（例文です）\r\n※詳細は、ホームページをご覧ください",
+      "target": "- Fixed bug: Chihaya's Kizuna 9/10 not saved (sample)\r\n- Fixed bug: some songs gave huge scores (sample)\r\n*See the official website for details.",
+      "status": "translated",
+      "source_hash": 182876062
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_103",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 2992247035
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_104",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 797780034
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_105",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 2536591143
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_106",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 2240078025
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_DETAIL_STEAM_107",
+      "source": "その都度、記述する",
+      "target": "Fill in as appropriate for each instance.",
+      "status": "translated",
+      "source_hash": 1027114924
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_TITLE_001",
+      "source": "NEW DLC",
+      "target": "NEW DLC",
+      "status": "translated",
+      "source_hash": 1419847900
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_TITLE_031",
+      "source": "日本全国凱旋ステージ『るみなすじゃぱん47』",
+      "target": "Nationwide Victory Stage \"LUMINOUS Japan 47\"",
+      "status": "translated",
+      "source_hash": 3660459839
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_TITLE_101",
+      "source": "不具合の修正について",
+      "target": "About Bug Fixes",
+      "status": "translated",
+      "source_hash": 3473171635
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_VER_001",
+      "source": "アップデートデータVer1.03配信のお知らせ",
+      "target": "Update Data Ver1.03 Now Available!",
+      "status": "translated",
+      "source_hash": 1726277123
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_VER_002",
+      "source": "アップデートデータVer1.10配信のお知らせ",
+      "target": "Update Data Ver1.10 Now Available!",
+      "status": "translated",
+      "source_hash": 1951484397
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_VER_003",
+      "source": "アップデートデータVer1.21配信のお知らせ",
+      "target": "Update Data Ver1.21 Now Available!",
+      "status": "translated",
+      "source_hash": 3438096008
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_VER_004",
+      "source": "アップデートデータVer1.30配信のお知らせ",
+      "target": "Update Data Ver1.30 Now Available!",
+      "status": "translated",
+      "source_hash": 1362761265
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_VER_005",
+      "source": "アップデートデータVer1.40配信のお知らせ",
+      "target": "Update Data Ver1.40 Now Available!",
+      "status": "translated",
+      "source_hash": 3917902164
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_VER_006",
+      "source": "アップデートデータVer1.50配信のお知らせ",
+      "target": "Update Data Ver1.50 Now Available!",
+      "status": "translated",
+      "source_hash": 4214480570
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ANNOUNCE_VER_007",
+      "source": "アップデートデータVer1.60配信のお知らせ",
+      "target": "Update Data Ver1.60 Now Available!",
+      "status": "translated",
+      "source_hash": 1133492703
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_01",
+      "source": "15歳",
+      "target": "15",
+      "status": "translated",
+      "source_hash": 181754473
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_02",
+      "source": "18歳",
+      "target": "18",
+      "status": "translated",
+      "source_hash": 409007495
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_03",
+      "source": "16歳",
+      "target": "16",
+      "status": "translated",
+      "source_hash": 2698810082
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_04",
+      "source": "14歳",
+      "target": "14",
+      "status": "translated",
+      "source_hash": 1024174683
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_05",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 2243415358
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_06",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 2533515984
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_07",
+      "source": "14歳",
+      "target": "14",
+      "status": "translated",
+      "source_hash": 800982453
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_08",
+      "source": "14歳",
+      "target": "14",
+      "status": "translated",
+      "source_hash": 2010977763
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_09",
+      "source": "14歳",
+      "target": "14",
+      "status": "translated",
+      "source_hash": 3479270022
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_10",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 2126724498
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_11",
+      "source": "18歳",
+      "target": "18",
+      "status": "translated",
+      "source_hash": 3330235127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_12",
+      "source": "12歳",
+      "target": "12",
+      "status": "translated",
+      "source_hash": 3570070809
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_13",
+      "source": "15歳",
+      "target": "15",
+      "status": "translated",
+      "source_hash": 1819710076
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_14",
+      "source": "15歳",
+      "target": "15",
+      "status": "translated",
+      "source_hash": 4053904069
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 1226689952
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_16",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 1537761870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_17",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 3809740075
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_18",
+      "source": "16歳",
+      "target": "16",
+      "status": "translated",
+      "source_hash": 3145143677
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_19",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 63664664
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_20",
+      "source": "14歳",
+      "target": "14",
+      "status": "translated",
+      "source_hash": 4031527537
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_21",
+      "source": "19歳",
+      "target": "19",
+      "status": "translated",
+      "source_hash": 1223712020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_22",
+      "source": "21歳",
+      "target": "21",
+      "status": "translated",
+      "source_hash": 1514533626
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_23",
+      "source": "15歳",
+      "target": "15",
+      "status": "translated",
+      "source_hash": 3808007583
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_24",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 2133765414
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_25",
+      "source": "13歳",
+      "target": "13",
+      "status": "translated",
+      "source_hash": 3348286019
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_26",
+      "source": "13歳",
+      "target": "13",
+      "status": "translated",
+      "source_hash": 3576128941
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_27",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 1838875336
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_28",
+      "source": "永遠の17歳",
+      "target": "Forever 17",
+      "status": "translated",
+      "source_hash": 905450142
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_29",
+      "source": "25歳",
+      "target": "25",
+      "status": "translated",
+      "source_hash": 2370074107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_30",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 1021721327
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_31",
+      "source": "23歳",
+      "target": "23",
+      "status": "translated",
+      "source_hash": 2220514698
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_32",
+      "source": "18歳",
+      "target": "18",
+      "status": "translated",
+      "source_hash": 2532307556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_33",
+      "source": "17歳",
+      "target": "17",
+      "status": "translated",
+      "source_hash": 777229569
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_34",
+      "source": "16歳",
+      "target": "16",
+      "status": "translated",
+      "source_hash": 3011816888
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Age_35",
+      "source": "18歳",
+      "target": "18",
+      "status": "translated",
+      "source_hash": 188271325
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_01",
+      "source": "86/55/83",
+      "target": "86/55/83",
+      "status": "translated",
+      "source_hash": 1912743189
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_02",
+      "source": "90/62/92",
+      "target": "90/62/92",
+      "status": "translated",
+      "source_hash": 1622641403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_03",
+      "source": "83/56/80",
+      "target": "83/56/80",
+      "status": "translated",
+      "source_hash": 3624660382
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_04",
+      "source": "81/57/80",
+      "target": "81/57/80",
+      "status": "translated",
+      "source_hash": 1172100391
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_05",
+      "source": "?/?/?",
+      "target": "?/?/?",
+      "status": "translated",
+      "source_hash": 4250972738
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_06",
+      "source": "80/56/82",
+      "target": "80/56/82",
+      "status": "translated",
+      "source_hash": 4023721388
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_07",
+      "source": "78/54/77",
+      "target": "78/54/77",
+      "status": "translated",
+      "source_hash": 1466530505
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_08",
+      "source": "76/53/77",
+      "target": "76/53/77",
+      "status": "translated",
+      "source_hash": 252340895
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_09",
+      "source": "85/52/82",
+      "target": "85/52/82",
+      "status": "translated",
+      "source_hash": 3082161658
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_10",
+      "source": "81/58/83",
+      "target": "81/58/83",
+      "status": "translated",
+      "source_hash": 101991150
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_11",
+      "source": "91/58/87",
+      "target": "91/58/87",
+      "status": "translated",
+      "source_hash": 3198690699
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_12",
+      "source": "80/57/83",
+      "target": "80/57/83",
+      "status": "translated",
+      "source_hash": 2887617125
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_13",
+      "source": "88/56/82",
+      "target": "88/56/82",
+      "status": "translated",
+      "source_hash": 346156288
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_14",
+      "source": "74/53/78",
+      "target": "74/53/78",
+      "status": "translated",
+      "source_hash": 2306266553
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 835367644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_16",
+      "source": "82/53/80",
+      "target": "82/53/80",
+      "status": "translated",
+      "source_hash": 595533106
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_17",
+      "source": "83/56/82",
+      "target": "83/56/82",
+      "status": "translated",
+      "source_hash": 2613279319
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_18",
+      "source": "72/55/78",
+      "target": "72/55/78",
+      "status": "translated",
+      "source_hash": 3282070017
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_19",
+      "source": "81/56/81",
+      "target": "81/56/81",
+      "status": "translated",
+      "source_hash": 2065436004
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_20",
+      "source": "74/54/78",
+      "target": "74/54/78",
+      "status": "translated",
+      "source_hash": 2291877133
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_21",
+      "source": "85/57/85",
+      "target": "85/57/85",
+      "status": "translated",
+      "source_hash": 807871080
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_22",
+      "source": "91/59/86",
+      "target": "91/59/86",
+      "status": "translated",
+      "source_hash": 580029830
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_23",
+      "source": "77/54/79",
+      "target": "77/54/79",
+      "status": "translated",
+      "source_hash": 2586766051
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_24",
+      "source": "75/57/78",
+      "target": "75/57/78",
+      "status": "translated",
+      "source_hash": 133812826
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_25",
+      "source": "78/55/77",
+      "target": "78/55/77",
+      "status": "translated",
+      "source_hash": 3209016639
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_26",
+      "source": "78/55/77",
+      "target": "78/55/77",
+      "status": "translated",
+      "source_hash": 2918193873
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_27",
+      "source": "92/65/87",
+      "target": "92/65/87",
+      "status": "translated",
+      "source_hash": 357334452
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_28",
+      "source": "84/57/84",
+      "target": "84/57/84",
+      "status": "translated",
+      "source_hash": 1294953954
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_29",
+      "source": "81/57/83",
+      "target": "81/57/83",
+      "status": "translated",
+      "source_hash": 4120054407
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_30",
+      "source": "82/56/83",
+      "target": "82/56/83",
+      "status": "translated",
+      "source_hash": 1144079763
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_31",
+      "source": "88/58/85",
+      "target": "88/58/85",
+      "status": "translated",
+      "source_hash": 4237107958
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_32",
+      "source": "79/55/78",
+      "target": "79/55/78",
+      "status": "translated",
+      "source_hash": 3996683544
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_33",
+      "source": "80/56/80",
+      "target": "80/56/80",
+      "status": "translated",
+      "source_hash": 1451551357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_34",
+      "source": "70/54/78",
+      "target": "70/54/78",
+      "status": "translated",
+      "source_hash": 3411268292
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "B-W-H_35",
+      "source": "81/56/83",
+      "target": "81/56/83",
+      "status": "translated",
+      "source_hash": 1945089441
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_01",
+      "source": "神奈川",
+      "target": "Kanagawa",
+      "status": "translated",
+      "source_hash": 2991581705
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_02",
+      "source": "京都？",
+      "target": "Kyoto?",
+      "status": "translated",
+      "source_hash": 2700756455
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_03",
+      "source": "沖縄",
+      "target": "Okinawa",
+      "status": "translated",
+      "source_hash": 407249538
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_04",
+      "source": "熊本",
+      "target": "Kumamoto",
+      "status": "translated",
+      "source_hash": 2240879163
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_05",
+      "source": "北海道",
+      "target": "Hokkaido",
+      "status": "translated",
+      "source_hash": 1026391390
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_06",
+      "source": "埼玉",
+      "target": "Saitama",
+      "status": "translated",
+      "source_hash": 798544560
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_07",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 2535765461
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_08",
+      "source": "埼玉",
+      "target": "Saitama",
+      "status": "translated",
+      "source_hash": 3477579139
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_09",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 2012988134
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_10",
+      "source": "富山",
+      "target": "Toyama",
+      "status": "translated",
+      "source_hash": 3327757810
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_11",
+      "source": "高知",
+      "target": "Kochi",
+      "status": "translated",
+      "source_hash": 2128997015
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_12",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 1817199993
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_13",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 3572245020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_14",
+      "source": "神奈川",
+      "target": "Kanagawa",
+      "status": "translated",
+      "source_hash": 1228610213
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 4052188608
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_16",
+      "source": "オーストリア",
+      "target": "Austria",
+      "status": "translated",
+      "source_hash": 3811758638
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_17",
+      "source": "神奈川",
+      "target": "Kanagawa",
+      "status": "translated",
+      "source_hash": 1536079179
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_18",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 65905949
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_19",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 3142697592
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_20",
+      "source": "埼玉",
+      "target": "Saitama",
+      "status": "translated",
+      "source_hash": 1222019601
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_21",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 4033539444
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_22",
+      "source": "千葉",
+      "target": "Chiba",
+      "status": "translated",
+      "source_hash": 3806282394
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_23",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 1516447231
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_24",
+      "source": "静岡",
+      "target": "Shizuoka",
+      "status": "translated",
+      "source_hash": 3350469958
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_25",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 2131261987
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_26",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 1841157581
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_27",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 3573658280
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_28",
+      "source": "ウサミン星",
+      "target": "Usamin Star",
+      "status": "translated",
+      "source_hash": 2372051710
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_29",
+      "source": "和歌山",
+      "target": "Wakayama",
+      "status": "translated",
+      "source_hash": 903792027
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_30",
+      "source": "石川",
+      "target": "Ishikawa",
+      "status": "translated",
+      "source_hash": 2222754447
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_31",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 1019276778
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_32",
+      "source": "東京",
+      "target": "Tokyo",
+      "status": "translated",
+      "source_hash": 779436548
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_33",
+      "source": "富山",
+      "target": "Toyama",
+      "status": "translated",
+      "source_hash": 2529764705
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_34",
+      "source": "鳥取",
+      "target": "Tottori",
+      "status": "translated",
+      "source_hash": 186523096
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BirthPlACe_35",
+      "source": "神奈川",
+      "target": "Kanagawa",
+      "status": "translated",
+      "source_hash": 3013769917
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_01",
+      "source": "11/23",
+      "target": "11/23",
+      "status": "translated",
+      "source_hash": 904007321
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_02",
+      "source": "1/21",
+      "target": "1/21",
+      "status": "translated",
+      "source_hash": 660054391
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_03",
+      "source": "10/10",
+      "target": "10/10",
+      "status": "translated",
+      "source_hash": 2683029010
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_04",
+      "source": "4/8",
+      "target": "4/8",
+      "status": "translated",
+      "source_hash": 37551787
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_05",
+      "source": "9/2",
+      "target": "9/2",
+      "status": "translated",
+      "source_hash": 3128990158
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_06",
+      "source": "11/12",
+      "target": "11/12",
+      "status": "translated",
+      "source_hash": 2822059552
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_07",
+      "source": "6/28",
+      "target": "6/28",
+      "status": "translated",
+      "source_hash": 277434693
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_08",
+      "source": "9/14",
+      "target": "9/14",
+      "status": "translated",
+      "source_hash": 1223311635
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_09",
+      "source": "7/30",
+      "target": "7/30",
+      "status": "translated",
+      "source_hash": 4032177782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_10",
+      "source": "12/25",
+      "target": "12/25",
+      "status": "translated",
+      "source_hash": 1106536802
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_11",
+      "source": "6/27",
+      "target": "6/27",
+      "status": "translated",
+      "source_hash": 4182248967
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_12",
+      "source": "7/29",
+      "target": "7/29",
+      "status": "translated",
+      "source_hash": 3959267817
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_13",
+      "source": "7/26",
+      "target": "7/26",
+      "status": "translated",
+      "source_hash": 1396819596
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_14",
+      "source": "9/6",
+      "target": "9/6",
+      "status": "translated",
+      "source_hash": 3466001973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 1982503248
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_16",
+      "source": "9/16",
+      "target": "9/16",
+      "status": "translated",
+      "source_hash": 1688155838
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_17",
+      "source": "4/3",
+      "target": "4/3",
+      "status": "translated",
+      "source_hash": 3693302235
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_18",
+      "source": "2/25",
+      "target": "2/25",
+      "status": "translated",
+      "source_hash": 2218803597
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_19",
+      "source": "12/24",
+      "target": "12/24",
+      "status": "translated",
+      "source_hash": 1023157992
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_20",
+      "source": "3/25",
+      "target": "3/25",
+      "status": "translated",
+      "source_hash": 3480972929
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_21",
+      "source": "6/23",
+      "target": "6/23",
+      "status": "translated",
+      "source_hash": 2009532900
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_22",
+      "source": "7/19",
+      "target": "7/19",
+      "status": "translated",
+      "source_hash": 1702012426
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_23",
+      "source": "5/5",
+      "target": "5/5",
+      "status": "translated",
+      "source_hash": 3721314671
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_24",
+      "source": "8/29",
+      "target": "8/29",
+      "status": "translated",
+      "source_hash": 1075444182
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_25",
+      "source": "5/22",
+      "target": "5/22",
+      "status": "translated",
+      "source_hash": 4171603635
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_26",
+      "source": "5/22",
+      "target": "5/22",
+      "status": "translated",
+      "source_hash": 3926929757
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_27",
+      "source": "9/1",
+      "target": "9/1",
+      "status": "translated",
+      "source_hash": 1387025976
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_28",
+      "source": "5/15",
+      "target": "5/15",
+      "status": "translated",
+      "source_hash": 181356142
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_29",
+      "source": "6/14",
+      "target": "6/14",
+      "status": "translated",
+      "source_hash": 2993889547
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_30",
+      "source": "5/29",
+      "target": "5/29",
+      "status": "translated",
+      "source_hash": 64056863
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_31",
+      "source": "3/27",
+      "target": "3/27",
+      "status": "translated",
+      "source_hash": 3144485242
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_32",
+      "source": "10/5",
+      "target": "10/5",
+      "status": "translated",
+      "source_hash": 2849547924
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_33",
+      "source": "12/25",
+      "target": "12/25",
+      "status": "translated",
+      "source_hash": 291815921
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_34",
+      "source": "10/19",
+      "target": "10/19",
+      "status": "translated",
+      "source_hash": 2360605000
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Birth_35",
+      "source": "5/24",
+      "target": "5/24",
+      "status": "translated",
+      "source_hash": 873438765
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_01",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 3866751727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_02",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 4107033857
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_03",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 1282423396
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_04",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 3517383389
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_05",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 1763403192
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_06",
+      "source": "AB型",
+      "target": "Type AB",
+      "status": "translated",
+      "source_hash": 2075052630
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_07",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 3272781107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_08",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 2607922533
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_09",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 600693248
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_10",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 2456786196
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_11",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 718533233
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_12",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 946232735
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_13",
+      "source": "AB型",
+      "target": "Type AB",
+      "status": "translated",
+      "source_hash": 2161785594
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_14",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 487391811
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 2779866406
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_16",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 3070544584
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_17",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 263761325
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_18",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 1474018811
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_19",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 4016560798
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_20",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 484479735
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_21",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 2757555602
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_22",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 3068746364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_23",
+      "source": "AB型",
+      "target": "Type AB",
+      "status": "translated",
+      "source_hash": 240467225
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_24",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 2474771872
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_25",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 725508805
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_26",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 965463339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_27",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 2167908942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_28",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 3646208536
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_29",
+      "source": "AB型",
+      "target": "Type AB",
+      "status": "translated",
+      "source_hash": 1642651005
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_30",
+      "source": "AB型",
+      "target": "Type AB",
+      "status": "translated",
+      "source_hash": 3494548073
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_31",
+      "source": "O型",
+      "target": "Type O",
+      "status": "translated",
+      "source_hash": 1761015052
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_32",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 2051234530
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_33",
+      "source": "A型",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 3271507335
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_34",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 1596458302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "BlOOd_35",
+      "source": "B型",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 3885261403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_DETAIL_000",
+      "source": "カタログ創刊号の配信開始です！\r\nアイドルからメールを受信できるメールアドレスや\r\nSTAGE FOR YOU!（S4U!）で使用できる舞台演出やフォトフレームなど\r\n盛りだくさんの内容でお届けします！",
+      "target": "CATALOG Premiere Issue now available!\r\nEmail addresses to receive messages from idols,\r\nSTAGE FOR YOU! (S4U!) effects, photo frames, and more—\r\nPacked with goodies for you to enjoy!",
+      "status": "translated",
+      "source_hash": 31306868
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_DETAIL_001",
+      "source": "カタログ２号の配信開始です！\r\nDLCストーリー『スマイルフェスタ編』、\r\n新楽曲『なんどでも笑おう』、新衣装など、盛りだくさんの内容でお届けします！",
+      "target": "CATALOG Issue 2 is here!\r\nDLC story \"Smile Festa\",\r\nNew song 'Let's Laugh Again and Again', new costumes, and much more!",
+      "status": "translated",
+      "source_hash": 3110195985
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_DETAIL_002",
+      "source": "カタログ３号の配信開始です！\r\nDLCストーリー『ルミナス・アズール編』、\r\n新楽曲『ダンス・ダンス・ダンス』、新衣装など、盛りだくさんの内容でお届けします！",
+      "target": "CATALOG Issue 3 is here!\r\nDLC story \"LUMINOUS Azure\",\r\nNew song \"Dance Dance Dance\", new costumes, and much more!",
+      "status": "translated",
+      "source_hash": 2882829567
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_DETAIL_003",
+      "source": "カタログ４号の配信開始です！\r\nDLCストーリー『ルミナス・ルーフス編』、\r\n新楽曲『KAWAII ウォーズ』、新衣装など、盛りだくさんの内容でお届けします！",
+      "target": "CATALOG Issue 4 is here!\r\nDLC story \"LUMINOUS Rufus\",\r\nNew song \"KAWAII Wars\", new costumes, and much more!",
+      "status": "translated",
+      "source_hash": 325589914
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_DETAIL_004",
+      "source": "カタログ５号の配信開始です！\r\nDLCストーリー『ルミナス・ジャッロ編』、\r\n新楽曲『全力★ドリーミングガールズ』、新衣装など、\r\n盛りだくさんの内容でお届けします！",
+      "target": "CATALOG Issue 5 is here!\r\nDLC story \"LUMINOUS Giallo\",\r\nNew song \"All-Out★Dreaming Girls\", new costumes, and more—\r\npacked with goodies for you!",
+      "status": "translated",
+      "source_hash": 2394891043
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_DETAIL_005",
+      "source": "カタログ６号の配信開始です！\r\nDLCストーリー『スターリットレインボー編』、\r\n新楽曲『IDOL☆HEART』、新衣装など、盛りだくさんの内容でお届けします！",
+      "target": "CATALOG Issue 6 is here!\r\nDLC story \"Starlit Rainbow\",\r\nNew song \"IDOL☆HEART\", new costumes, and much more!",
+      "status": "translated",
+      "source_hash": 906183750
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_000",
+      "source": "カタログＭＡＩＬ特集号",
+      "target": "CATALOG MAIL Special Issue",
+      "status": "translated",
+      "source_hash": 726940130
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_001",
+      "source": "カタログ創刊号",
+      "target": "CATALOG Premiere Issue",
+      "status": "translated",
+      "source_hash": 2481479303
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_002",
+      "source": "カタログ２号",
+      "target": "CATALOG Issue 2",
+      "status": "translated",
+      "source_hash": 2170417513
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_003",
+      "source": "カタログ３号",
+      "target": "CATALOG Issue 3",
+      "status": "translated",
+      "source_hash": 971085324
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_004",
+      "source": "カタログ４号",
+      "target": "CATALOG Issue 4",
+      "status": "translated",
+      "source_hash": 2755047093
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_005",
+      "source": "カタログ５号",
+      "target": "CATALOG Issue 5",
+      "status": "translated",
+      "source_hash": 478857680
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_006",
+      "source": "カタログ６号",
+      "target": "CATALOG Issue 6",
+      "status": "translated",
+      "source_hash": 239035966
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_007",
+      "source": "カタログ７号",
+      "target": "CATALOG Issue 7",
+      "status": "translated",
+      "source_hash": 3062038875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_008",
+      "source": "カタログ８号",
+      "target": "CATALOG Issue 8",
+      "status": "translated",
+      "source_hash": 4007661837
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_009",
+      "source": "カタログ９号",
+      "target": "CATALOG Issue 9",
+      "status": "translated",
+      "source_hash": 1448900200
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_010",
+      "source": "カタログ１０号",
+      "target": "CATALOG Issue 10",
+      "status": "translated",
+      "source_hash": 3892197756
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CATALOG_TITLE_011",
+      "source": "カタログ１１号",
+      "target": "CATALOG Issue 11",
+      "status": "translated",
+      "source_hash": 1598184985
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1208_001",
+      "source": "噂聞いてるよ～",
+      "target": "I've heard the rumors～",
+      "status": "translated",
+      "source_hash": 3211746866
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1208_002",
+      "source": "いい子、いるじゃん！",
+      "target": "You've got some great girls!",
+      "status": "translated",
+      "source_hash": 2916807132
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1208_003",
+      "source": "よくなってきたんじゃない？",
+      "target": "Things are getting better, aren't they?",
+      "status": "translated",
+      "source_hash": 359044793
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1208_004",
+      "source": "Ｐちゃん、ちょっと～",
+      "target": "P-chan, hold on～",
+      "status": "translated",
+      "source_hash": 2293345792
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1208_005",
+      "source": "ルミナスで、行けそうだ",
+      "target": "We can make it with LUMINOUS.",
+      "status": "translated",
+      "source_hash": 806209893
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1209_001",
+      "source": "少しは知名度、上げたんでしょうね",
+      "target": "You've raised your profile a bit, haven't you?",
+      "status": "translated",
+      "source_hash": 3657983348
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1209_002",
+      "source": "ルミナス、どうなの？",
+      "target": "So how's LUMINOUS doing?",
+      "status": "translated",
+      "source_hash": 3367881370
+    }
+  ]
+}

@@ -1,0 +1,1544 @@
+{
+  "schema_version": 1,
+  "category": "in_md_06",
+  "description": "In_MD.locres part 6/8 (TEXT_01_FR_NAME_0507 .. TEXT_01_UAP_DETAIL_0810, 172 JP).",
+  "locres_target": "In_MD",
+  "entries": [
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0507",
+      "source": "魔王エンジェル",
+      "target": "Demon Lord Angel",
+      "status": "translated",
+      "source_hash": 4260752503
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0509_1",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 3756800629
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0509_2",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 3445200283
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0509_3",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 1978004222
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0512_1",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 1445866
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0512_2",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 312713220
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0512_3",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 2854209377
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0601",
+      "source": "佐野 美心",
+      "target": "Miko Sano",
+      "status": "translated",
+      "source_hash": 2936037723
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0609",
+      "source": "雪月花",
+      "target": "Setsugekka",
+      "status": "translated",
+      "source_hash": 1790200244
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0616",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 4269627772
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0628",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 2418878892
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0702",
+      "source": "日高 愛 ",
+      "target": "Ai Hidaka",
+      "status": "translated",
+      "source_hash": 638616282
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0704",
+      "source": "水谷 絵理",
+      "target": "Eri Mizutani",
+      "status": "translated",
+      "source_hash": 58449158
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0706",
+      "source": "秋月 涼 ",
+      "target": "Ryo Akizuki",
+      "status": "translated",
+      "source_hash": 2842826125
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0708",
+      "source": "天ヶ瀬 冬馬",
+      "target": "Toma Amagase",
+      "status": "translated",
+      "source_hash": 1236099774
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0710",
+      "source": "伊集院 北斗",
+      "target": "Hokuto Ijuin",
+      "status": "translated",
+      "source_hash": 1085491919
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0712",
+      "source": "御手洗 翔太",
+      "target": "Shota Mitarai",
+      "status": "translated",
+      "source_hash": 3938091588
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0801",
+      "source": "DRAMATIC STARS",
+      "target": "DRAMATIC STARS",
+      "status": "translated",
+      "source_hash": 1177662021
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0802",
+      "source": "DRAMATIC STARS",
+      "target": "DRAMATIC STARS",
+      "status": "translated",
+      "source_hash": 1417944491
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0803",
+      "source": "DRAMATIC STARS",
+      "target": "DRAMATIC STARS",
+      "status": "translated",
+      "source_hash": 3963124430
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0805",
+      "source": "Jupiter",
+      "target": "Jupiter",
+      "status": "translated",
+      "source_hash": 3377669394
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0806",
+      "source": "Jupiter",
+      "target": "Jupiter",
+      "status": "translated",
+      "source_hash": 3689319164
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0807",
+      "source": "Jupiter",
+      "target": "Jupiter",
+      "status": "translated",
+      "source_hash": 1666903449
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0809",
+      "source": "ディアリースターズ",
+      "target": "Dearly Stars",
+      "status": "translated",
+      "source_hash": 2206571178
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0810",
+      "source": "ディアリースターズ",
+      "target": "Dearly Stars",
+      "status": "translated",
+      "source_hash": 841471422
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0811",
+      "source": "ディアリースターズ",
+      "target": "Dearly Stars",
+      "status": "translated",
+      "source_hash": 2325459675
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0815",
+      "source": "サイネリア",
+      "target": "Cineraria",
+      "status": "translated",
+      "source_hash": 100214156
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0818_1",
+      "source": "桜井 夢子",
+      "target": "Yumeko Sakurai",
+      "status": "translated",
+      "source_hash": 1550901542
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0818_2",
+      "source": "桜井 夢子",
+      "target": "Yumeko Sakurai",
+      "status": "translated",
+      "source_hash": 1321553608
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0818_3",
+      "source": "桜井 夢子",
+      "target": "Yumeko Sakurai",
+      "status": "translated",
+      "source_hash": 4135135661
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0904",
+      "source": "亜夜",
+      "target": "Aya",
+      "status": "translated",
+      "source_hash": 3930721816
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_AF01",
+      "source": "リリックモンキーズ",
+      "target": "Lyric Monkeys",
+      "status": "translated",
+      "source_hash": 4198810151
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_AF02",
+      "source": "戒律少女Σ",
+      "target": "Discipline Girls Σ",
+      "status": "translated",
+      "source_hash": 3908136393
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CF01",
+      "source": "群青同好会",
+      "target": "Ultramarine Club",
+      "status": "translated",
+      "source_hash": 2112153412
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CF02",
+      "source": "５ＯＴＨＩＣ／ＰＡＲＴＹ",
+      "target": "５ＯＴＨＩＣ／ＰＡＲＴＹ",
+      "status": "translated",
+      "source_hash": 1867597994
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CMF21_1",
+      "source": "魔王エンジェル",
+      "target": "Demon Lord Angel",
+      "status": "translated",
+      "source_hash": 3665597953
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CMF21_2",
+      "source": "魔王エンジェル",
+      "target": "Demon Lord Angel",
+      "status": "translated",
+      "source_hash": 3368630767
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CMF21_3",
+      "source": "魔王エンジェル",
+      "target": "Demon Lord Angel",
+      "status": "translated",
+      "source_hash": 1886740106
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CSF11",
+      "source": "三平方の定理",
+      "target": "Pythagorean Theorem",
+      "status": "translated",
+      "source_hash": 2460464482
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CSF12",
+      "source": "シュガーファントム",
+      "target": "Sugar Phantom",
+      "status": "translated",
+      "source_hash": 2148670092
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_CSF21",
+      "source": "三ツ星アイフレーム",
+      "target": "Three-Star Eye Frame",
+      "status": "translated",
+      "source_hash": 472429185
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_DF01",
+      "source": "ＴＨＥバックシャン",
+      "target": "THE Back Beauty",
+      "status": "translated",
+      "source_hash": 2149392177
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_DF02",
+      "source": "天然少女",
+      "target": "Natural Girl",
+      "status": "translated",
+      "source_hash": 2460528863
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_DF03",
+      "source": "シュガーファントム",
+      "target": "Sugar Phantom",
+      "status": "translated",
+      "source_hash": 706009018
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_DF04",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 3083071235
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_DF05",
+      "source": "群青同好会",
+      "target": "Ultramarine Club",
+      "status": "translated",
+      "source_hash": 260016230
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_DF06",
+      "source": "アイドル勇士ゴー３",
+      "target": "Idol Warriors Go 3",
+      "status": "translated",
+      "source_hash": 499787656
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_KSF11",
+      "source": "ハローハロー",
+      "target": "Hello Hello",
+      "status": "translated",
+      "source_hash": 259810256
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_KSF21",
+      "source": "ナナイロ",
+      "target": "Nanairo",
+      "status": "translated",
+      "source_hash": 2180211763
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_KSF22",
+      "source": "スーパーG",
+      "target": "Super G",
+      "status": "translated",
+      "source_hash": 2470890461
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_LF01",
+      "source": "ＧｒａｕｅＷｅｌｔ",
+      "target": "ＧｒａｕｅＷｅｌｔ",
+      "status": "translated",
+      "source_hash": 4077813886
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_LF02",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 3787141008
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF01_1",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 616883789
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF01_2",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 913394083
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF01_3",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 2395811526
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF02_1",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 1398420669
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF02_2",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 1106221907
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF02_3",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 4183030838
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF03_1",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 3372185810
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF03_2",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 3662337852
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF03_3",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 1660334169
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF04_1",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 3160904029
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF04_2",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 2933014195
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF04_3",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 376330710
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF05_1",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 667082034
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF05_2",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 897020636
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF05_3",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 2378896825
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF06_1",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 1348210626
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF06_2",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 1122607148
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MF06_3",
+      "source": "ミス・アンゴルモア",
+      "target": "Miss Angolmois",
+      "status": "translated",
+      "source_hash": 4199925577
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MSF11",
+      "source": "プラネット・キス",
+      "target": "Planet Kiss",
+      "status": "translated",
+      "source_hash": 2338323973
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MSF12",
+      "source": "ＧｒａｕｅＷｅｌｔ",
+      "target": "ＧｒａｕｅＷｅｌｔ",
+      "status": "translated",
+      "source_hash": 2582270443
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MSF21",
+      "source": "モンスターステップ",
+      "target": "Monster Step",
+      "status": "translated",
+      "source_hash": 97581542
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_MSF22",
+      "source": "ガールズ・トリロジー",
+      "target": "Girls Trilogy",
+      "status": "translated",
+      "source_hash": 392517128
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_NSF11",
+      "source": "キューティーQ",
+      "target": "Cutie Q",
+      "status": "translated",
+      "source_hash": 620147663
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_NSF21",
+      "source": "電脳小娘",
+      "target": "Cyber Girl",
+      "status": "translated",
+      "source_hash": 2860102700
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_QSF01",
+      "source": "ＧｒａｕｅＷｅｌｔ",
+      "target": "ＧｒａｕｅＷｅｌｔ",
+      "status": "translated",
+      "source_hash": 1946511445
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_QSF02",
+      "source": "シュガーファントム",
+      "target": "Sugar Phantom",
+      "status": "translated",
+      "source_hash": 1722861499
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_QSF03",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 3725369566
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF11",
+      "source": "気持ちＳＴＡＴＩＯＮ",
+      "target": "Kimochi STATION",
+      "status": "translated",
+      "source_hash": 1466554692
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF12",
+      "source": "HEAtWAvE",
+      "target": "HEAtWAvE",
+      "status": "translated",
+      "source_hash": 1172076202
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF13",
+      "source": "浜風クインテット",
+      "target": "Hamakaze Quintet",
+      "status": "translated",
+      "source_hash": 4250931663
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF14",
+      "source": "祇園精舎",
+      "target": "Gion Shosha",
+      "status": "translated",
+      "source_hash": 1622616438
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF15",
+      "source": "ドリーミーガール",
+      "target": "Dreamy Girl",
+      "status": "translated",
+      "source_hash": 3624619539
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF16",
+      "source": "テルミドール",
+      "target": "Thermidor",
+      "status": "translated",
+      "source_hash": 3401507325
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF17",
+      "source": "さくらんぼ三銃士",
+      "target": "Cherry Musketeers",
+      "status": "translated",
+      "source_hash": 1912768152
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF18",
+      "source": "riola",
+      "target": "riola",
+      "status": "translated",
+      "source_hash": 711038670
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF19",
+      "source": "戒律少女Σ",
+      "target": "Discipline Girls Σ",
+      "status": "translated",
+      "source_hash": 2464018859
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF20",
+      "source": "モンスターステップ",
+      "target": "Monster Step",
+      "status": "translated",
+      "source_hash": 1633335746
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF21",
+      "source": "カタマリヒメ",
+      "target": "Katamari Hime",
+      "status": "translated",
+      "source_hash": 3655786151
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF22",
+      "source": "スーパーG",
+      "target": "Super G",
+      "status": "translated",
+      "source_hash": 3411243337
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF23",
+      "source": "三ツ星アイフレーム",
+      "target": "Three-Star Eye Frame",
+      "status": "translated",
+      "source_hash": 1945048620
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF24",
+      "source": "また日曜日",
+      "target": "Sunday Again",
+      "status": "translated",
+      "source_hash": 3996659349
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF25",
+      "source": "プラネット・キス",
+      "target": "Planet Kiss",
+      "status": "translated",
+      "source_hash": 1451510256
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF26",
+      "source": "キューティーQ",
+      "target": "Cutie Q",
+      "status": "translated",
+      "source_hash": 1144120862
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF27",
+      "source": "恋してコニーリョ",
+      "target": "Koishite Conillo",
+      "status": "translated",
+      "source_hash": 4237132155
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF28",
+      "source": "ハローハロー",
+      "target": "Hello Hello",
+      "status": "translated",
+      "source_hash": 2767098157
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF29",
+      "source": "LovEME",
+      "target": "LovEME",
+      "status": "translated",
+      "source_hash": 475199048
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF30",
+      "source": "ナナイロ",
+      "target": "Nanairo",
+      "status": "translated",
+      "source_hash": 2918234460
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF31",
+      "source": "タイコスキー",
+      "target": "Taiko-sky",
+      "status": "translated",
+      "source_hash": 357359161
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF32",
+      "source": "三平方の定理",
+      "target": "Pythagorean Theorem",
+      "status": "translated",
+      "source_hash": 133788119
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF33",
+      "source": "ＧｒａｕｅＷｅｌｔ",
+      "target": "ＧｒａｕｅＷｅｌｔ",
+      "status": "translated",
+      "source_hash": 3208976050
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF34",
+      "source": "嘘と銃弾",
+      "target": "Lies and Bullets",
+      "status": "translated",
+      "source_hash": 580005387
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF35",
+      "source": "シュガーファントム",
+      "target": "Sugar Phantom",
+      "status": "translated",
+      "source_hash": 2586724718
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF36",
+      "source": "電脳小娘",
+      "target": "Cyber Girl",
+      "status": "translated",
+      "source_hash": 2291918464
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF37",
+      "source": "ガールズ・トリロジー",
+      "target": "Girls Trilogy",
+      "status": "translated",
+      "source_hash": 807895525
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF38",
+      "source": "月光連盟",
+      "target": "Moonlight League",
+      "status": "translated",
+      "source_hash": 1749324211
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF39",
+      "source": "天然少女",
+      "target": "Natural Girl",
+      "status": "translated",
+      "source_hash": 3505977046
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF40",
+      "source": "アイドルEGG",
+      "target": "Idol EGG",
+      "status": "translated",
+      "source_hash": 2805313605
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF41",
+      "source": "３年Ｉ組生徒会",
+      "target": "Class 3-I Student Council",
+      "status": "translated",
+      "source_hash": 529127200
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF42",
+      "source": "PIC-PAC",
+      "target": "PIC-PAC",
+      "status": "translated",
+      "source_hash": 222066894
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF43",
+      "source": "さくらんぼ三銃士",
+      "target": "Cherry Musketeers",
+      "status": "translated",
+      "source_hash": 3045072811
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF44",
+      "source": "リリックモンキーズ",
+      "target": "Lyric Monkeys",
+      "status": "translated",
+      "source_hash": 676800274
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF45",
+      "source": "戒律少女Σ",
+      "target": "Discipline Girls Σ",
+      "status": "translated",
+      "source_hash": 2431336567
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF46",
+      "source": "甘い息",
+      "target": "Sweet Breath",
+      "status": "translated",
+      "source_hash": 2187259801
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF47",
+      "source": "シュガーファントム",
+      "target": "Sugar Phantom",
+      "status": "translated",
+      "source_hash": 987924732
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF48",
+      "source": "ハッピーコメット",
+      "target": "Happy Comet",
+      "status": "translated",
+      "source_hash": 1652660394
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF49",
+      "source": "虹色カラーパレッツ",
+      "target": "Rainbow Color Palettes",
+      "status": "translated",
+      "source_hash": 3661496271
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF50",
+      "source": "群青同好会",
+      "target": "Ultramarine Club",
+      "status": "translated",
+      "source_hash": 1805627611
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF51",
+      "source": "３年Ｉ組生徒会",
+      "target": "Class 3-I Student Council",
+      "status": "translated",
+      "source_hash": 3542341566
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF52",
+      "source": "モノローグ",
+      "target": "Monologue",
+      "status": "translated",
+      "source_hash": 3247863888
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF53",
+      "source": "ＧｒａｕｅＷｅｌｔ",
+      "target": "ＧｒａｕｅＷｅｌｔ",
+      "status": "translated",
+      "source_hash": 2032803637
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF54",
+      "source": "モンスターステップ",
+      "target": "Monster Step",
+      "status": "translated",
+      "source_hash": 3841795980
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF55",
+      "source": "ガールズ・トリロジー",
+      "target": "Girls Trilogy",
+      "status": "translated",
+      "source_hash": 1547780329
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF56",
+      "source": "リリックモンキーズ",
+      "target": "Lyric Monkeys",
+      "status": "translated",
+      "source_hash": 1324674823
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF57",
+      "source": "ＴＨＥバックシャン",
+      "target": "THE Back Beauty",
+      "status": "translated",
+      "source_hash": 4131948642
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF58",
+      "source": "月光連盟",
+      "target": "Moonlight League",
+      "status": "translated",
+      "source_hash": 2922092596
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF59",
+      "source": "５ＯＴＨＩＣ／ＰＡＲＴＹ",
+      "target": "５ＯＴＨＩＣ／ＰＡＲＴＹ",
+      "status": "translated",
+      "source_hash": 379060049
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SF60",
+      "source": "エレクトロ出張所",
+      "target": "Electro Branch Office",
+      "status": "translated",
+      "source_hash": 3843077944
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SMF11_1",
+      "source": "戒律少女Σ",
+      "target": "Discipline Girls Σ",
+      "status": "translated",
+      "source_hash": 3907777315
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SMF11_2",
+      "source": "戒律少女Σ",
+      "target": "Discipline Girls Σ",
+      "status": "translated",
+      "source_hash": 4200488141
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SMF11_3",
+      "source": "戒律少女Σ",
+      "target": "Discipline Girls Σ",
+      "status": "translated",
+      "source_hash": 1122122664
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_SSF21",
+      "source": "恋してコニーリョ",
+      "target": "Koishite Conillo",
+      "status": "translated",
+      "source_hash": 4243462564
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_WSF11",
+      "source": "さくらんぼ三銃士",
+      "target": "Cherry Musketeers",
+      "status": "translated",
+      "source_hash": 1015870750
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_WSF12",
+      "source": "また日曜日",
+      "target": "Sunday Again",
+      "status": "translated",
+      "source_hash": 775510768
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_WSF21",
+      "source": "LovEME",
+      "target": "LovEME",
+      "status": "translated",
+      "source_hash": 2986603261
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6601",
+      "source": "北東エリアの輝き",
+      "target": "Northeast Area Radiance",
+      "status": "translated",
+      "source_hash": 2565419822
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6602",
+      "source": "南エリアの輝き",
+      "target": "South Area Radiance",
+      "status": "translated",
+      "source_hash": 2321325248
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6603",
+      "source": "上方エリアの輝き",
+      "target": "Kamigata Area Radiance",
+      "status": "translated",
+      "source_hash": 853605285
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6604",
+      "source": "西エリアの輝き",
+      "target": "West Area Radiance",
+      "status": "translated",
+      "source_hash": 2939667228
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6605",
+      "source": "中央エリアの輝き",
+      "target": "Central Area Radiance",
+      "status": "translated",
+      "source_hash": 395027577
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6606",
+      "source": "首都エリアの輝き",
+      "target": "Capital Area Radiance",
+      "status": "translated",
+      "source_hash": 87952279
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6701",
+      "source": "テンションスペシャル",
+      "target": "Tension Special",
+      "status": "translated",
+      "source_hash": 55344961
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6702",
+      "source": "ボーカルスペシャル",
+      "target": "Vocal Special",
+      "status": "translated",
+      "source_hash": 301584559
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6703",
+      "source": "ダンススペシャル",
+      "target": "Dance Special",
+      "status": "translated",
+      "source_hash": 2839918538
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6704",
+      "source": "ビジュアルスペシャル",
+      "target": "Visual Special",
+      "status": "translated",
+      "source_hash": 882020211
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6705",
+      "source": "メモリースペシャル",
+      "target": "Memory Special",
+      "status": "translated",
+      "source_hash": 2351884310
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_NAME_6706",
+      "source": "シンセシススペシャル",
+      "target": "Synthesis Special",
+      "status": "translated",
+      "source_hash": 2660976632
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0094",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2652261836
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0334",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2018018292
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0335",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3237274769
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0336",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3527494527
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0353",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 602976970
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0355",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 110882070
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0357",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>相手のアピールスコアを{0}に固定する</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Sets Rival Appeal Score to {0}</>",
+      "status": "translated",
+      "source_hash": 2895259037
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0360",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3217693383
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0373_1",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3916221727
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0373_2",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 4225327857
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0373_3",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1130694036
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0374_1",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2650023056
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0374_2",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2403437438
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0374_3",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 939387931
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0377_1",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3932878432
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0377_2",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 4175387022
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0377_3",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1080245995
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0394",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3918044988
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0504",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 435823095
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0507",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 189763097
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0509_1",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2055291102
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0509_2",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1748299568
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0509_3",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3498608725
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0512_1",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 2776331585
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0512_2",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 3083786927
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0512_3",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 259177930
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0601",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 1505362741
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0609",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2618174426
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0616",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 147274514
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0628",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1721191362
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0702",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3500859572
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0704",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 4123115368
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0706",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1606973411
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0708",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3205955792
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0710",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3054053537
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0712",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 469819434
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0801",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2961952811
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0802",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2722004933
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0803",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 444733600
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0805",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1072252796
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0806",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 761063570
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0807",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2514522103
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0809",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1967126724
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0810",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3298670544
+    }
+  ]
+}

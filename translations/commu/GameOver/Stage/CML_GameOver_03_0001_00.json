@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "category": "commu_gameover_stage_cml_gameover_03_0001_00",
+  "description": "Extracted from UE4 Commu DataTable CML_GameOver_03_0001_00 (3 rows).",
+  "entries": [
+    {
+      "namespace": "CML_GameOver_03_0001_00",
+      "key": "CM_GameOver_03_0000_01_001",
+      "source": "『クリスタルウィンター』、あともう少しだったね。\n最優秀ユニットに選ばれなかったが、頑張ったと思う",
+      "target": "Crystal Winter was so close. You weren't named\nTop Unit, yet you all gave it everything.",
+      "status": "translated",
+      "source_hash": 2039811236,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_03_0001_00",
+      "key": "CM_GameOver_03_0000_01_002",
+      "source": "『スターリットシーズン』は今日で終了だ\n……本日をもって、ルミナスは解散としよう",
+      "target": "Starlit Season ends today.\n…Effective today, LUMINOUS will be disbanded.",
+      "status": "translated",
+      "source_hash": 408689284,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_03_0001_00",
+      "key": "CM_GameOver_03_0000_01_003",
+      "source": "みんなにとっても、いい経験となったと思う。\n君は少し、休みたまえ",
+      "target": "I think it was a valuable experience for\neveryone. You should get some rest now.",
+      "status": "translated",
+      "source_hash": 2654337668,
+      "speaker": "高木"
+    }
+  ]
+}

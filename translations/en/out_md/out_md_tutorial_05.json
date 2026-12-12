@@ -1,0 +1,1360 @@
+{
+  "schema_version": 1,
+  "category": "out_md_tutorial_05",
+  "description": "Out_MD.locres [tutorial] part 5/5 (169 entries, 167 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_10_02",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 2823720633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_10_03",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 284355036
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_10_04",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 2368065893
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_00",
+      "source": "ステージ活動における参加人数",
+      "target": "Stage Unit Size",
+      "status": "translated",
+      "source_hash": 2918059000
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_01",
+      "source": "ステージ活動における参加人数",
+      "target": "Stage Unit Size",
+      "status": "translated",
+      "source_hash": 357723293
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_02",
+      "source": "ステージ活動における参加人数",
+      "target": "Stage Unit Size",
+      "status": "translated",
+      "source_hash": 132629363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_03",
+      "source": "少ない人数での注意ポイント",
+      "target": "Tips for Smaller Units",
+      "status": "translated",
+      "source_hash": 3210454038
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_04",
+      "source": "少ない人数での注意ポイント",
+      "target": "Tips for Smaller Units",
+      "status": "translated",
+      "source_hash": 579640495
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_05",
+      "source": "少ない人数での注意ポイント",
+      "target": "Tips for Smaller Units",
+      "status": "translated",
+      "source_hash": 2586901450
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_06",
+      "source": "少ない人数での注意ポイント",
+      "target": "Tips for Smaller Units",
+      "status": "translated",
+      "source_hash": 2290439204
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_07",
+      "source": "少ない人数での注意ポイント",
+      "target": "Tips for Smaller Units",
+      "status": "translated",
+      "source_hash": 809055041
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_08",
+      "source": "少ない人数での注意ポイント",
+      "target": "Tips for Smaller Units",
+      "status": "translated",
+      "source_hash": 1750737687
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_060_20_09",
+      "source": "少ない人数での注意ポイント",
+      "target": "Tips for Smaller Units",
+      "status": "translated",
+      "source_hash": 3504751730
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_061_00_00",
+      "source": "施設：ユニゾンアカデミー",
+      "target": "Facility: Unison Academy",
+      "status": "translated",
+      "source_hash": 1721073769
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_061_00_01",
+      "source": "施設：ユニゾンアカデミー",
+      "target": "Facility: Unison Academy",
+      "status": "translated",
+      "source_hash": 3727288076
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_061_00_02",
+      "source": "施設：ユニゾンアカデミー",
+      "target": "Facility: Unison Academy",
+      "status": "translated",
+      "source_hash": 3432794338
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_061_00_03",
+      "source": "ユニゾンアピールの選択",
+      "target": "Selecting a Unison Appeal",
+      "status": "translated",
+      "source_hash": 1948266375
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_061_00_04",
+      "source": "ユニゾンアピールの選択",
+      "target": "Selecting a Unison Appeal",
+      "status": "translated",
+      "source_hash": 3925284670
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_062_00_00",
+      "source": "レッスン難易度：EXPERT",
+      "target": "Lesson Difficulty: EXPERT",
+      "status": "translated",
+      "source_hash": 1682671438
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_062_00_01",
+      "source": "レッスン難易度：EXPERT",
+      "target": "Lesson Difficulty: EXPERT",
+      "status": "translated",
+      "source_hash": 3707232299
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_062_00_02",
+      "source": "レッスン難易度：EXPERT",
+      "target": "Lesson Difficulty: EXPERT",
+      "status": "translated",
+      "source_hash": 3460452293
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_063_00_00",
+      "source": "Vo.レッスン：EXPERT",
+      "target": "Vocal Lesson: EXPERT",
+      "status": "translated",
+      "source_hash": 1711176275
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_063_00_01",
+      "source": "Vo.レッスン：EXPERT",
+      "target": "Vocal Lesson: EXPERT",
+      "status": "translated",
+      "source_hash": 3712097590
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_064_00_00",
+      "source": "Da.レッスン：EXPERT",
+      "target": "Dance Lesson: EXPERT",
+      "status": "translated",
+      "source_hash": 1643612416
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_00_00",
+      "source": "Vi.レッスン：EXPERT",
+      "target": "Visual Lesson: EXPERT",
+      "status": "translated",
+      "source_hash": 1614967837
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_00_01",
+      "source": "Vi.レッスン：EXPERT",
+      "target": "Visual Lesson: EXPERT",
+      "status": "translated",
+      "source_hash": 3640529784
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_10_00",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 86331227
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_10_01",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 3180931134
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_10_02",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 2938931152
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_10_03",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 395370677
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_10_04",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 2319964172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_065_10_05",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 855359337
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_066_00_00",
+      "source": "アイドルの個別エンデイング",
+      "target": "Individual Idol Endings",
+      "status": "translated",
+      "source_hash": 1654420282
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_066_00_01",
+      "source": "アイドルの個別エンデイング",
+      "target": "Individual Idol Endings",
+      "status": "translated",
+      "source_hash": 3659535455
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_067_00_00",
+      "source": "クリアデータの引き継ぎ",
+      "target": "Clear Data Carryover",
+      "status": "translated",
+      "source_hash": 1663667751
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_067_00_01",
+      "source": "クリアデータの引き継ぎ",
+      "target": "Clear Data Carryover",
+      "status": "translated",
+      "source_hash": 3684034882
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_067_00_02",
+      "source": "クリアデータの引き継ぎ",
+      "target": "Clear Data Carryover",
+      "status": "translated",
+      "source_hash": 3374335660
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_067_00_03",
+      "source": "クリアデータの引き継ぎ",
+      "target": "Clear Data Carryover",
+      "status": "translated",
+      "source_hash": 1906057673
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_067_00_04",
+      "source": "クリアデータの引き継ぎ",
+      "target": "Clear Data Carryover",
+      "status": "translated",
+      "source_hash": 3964344688
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_067_00_05",
+      "source": "クリアデータの引き継ぎ",
+      "target": "Clear Data Carryover",
+      "status": "translated",
+      "source_hash": 1425505813
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_068_00_00",
+      "source": "プロデューサースキル",
+      "target": "Producer Skills",
+      "status": "translated",
+      "source_hash": 1787794844
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_068_00_01",
+      "source": "プロデューサースキル",
+      "target": "Producer Skills",
+      "status": "translated",
+      "source_hash": 3526619897
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_069_00_00",
+      "source": "絆ミッション",
+      "target": "Kizuna Mission",
+      "status": "translated",
+      "source_hash": 1798989953
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_069_00_01",
+      "source": "絆ミッション",
+      "target": "Kizuna Mission",
+      "status": "translated",
+      "source_hash": 3548778468
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_069_00_02",
+      "source": "絆ミッション",
+      "target": "Kizuna Mission",
+      "status": "translated",
+      "source_hash": 3241385994
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_070_00_00",
+      "source": "絆ステージ",
+      "target": "Kizuna Stage",
+      "status": "translated",
+      "source_hash": 2532997342
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_070_00_01",
+      "source": "絆ステージ",
+      "target": "Kizuna Stage",
+      "status": "translated",
+      "source_hash": 776347579
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_070_00_02",
+      "source": "絆ステージ",
+      "target": "Kizuna Stage",
+      "status": "translated",
+      "source_hash": 1022603349
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_071_00_00",
+      "source": "絆営業",
+      "target": "Kizuna Work",
+      "status": "translated",
+      "source_hash": 2538571203
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_071_00_01",
+      "source": "絆営業",
+      "target": "Kizuna Work",
+      "status": "translated",
+      "source_hash": 804512422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_072_00_00",
+      "source": "関係者からの信頼報酬",
+      "target": "Associate Trust Rewards",
+      "status": "translated",
+      "source_hash": 2509341412
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_072_00_01",
+      "source": "関係者からの信頼報酬",
+      "target": "Associate Trust Rewards",
+      "status": "translated",
+      "source_hash": 757982593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_073_00_00",
+      "source": "CUSTOM",
+      "target": "CUSTOM",
+      "status": "translated",
+      "source_hash": 2485420025
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_074_00_00",
+      "source": "Ｐ称号",
+      "target": "P Titles",
+      "status": "translated",
+      "source_hash": 2418904234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_075_00_00",
+      "source": "施設：UP & DOWNのテンション",
+      "target": "Facility: UP & DOWN's Mood",
+      "status": "translated",
+      "source_hash": 2442686903
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_075_00_01",
+      "source": "施設：UP & DOWNのテンション",
+      "target": "Facility: UP & DOWN's Mood",
+      "status": "translated",
+      "source_hash": 690230994
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_00_00",
+      "source": "パラメータの成長上限",
+      "target": "Stat Growth Cap",
+      "status": "translated",
+      "source_hash": 2470868624
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_00_01",
+      "source": "パラメータの成長上限",
+      "target": "Stat Growth Cap",
+      "status": "translated",
+      "source_hash": 737808885
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_00_02",
+      "source": "スキル：リミットアップ",
+      "target": "Skill: Limit Up",
+      "status": "translated",
+      "source_hash": 961527323
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_00_03",
+      "source": "スキル：リミットアップ",
+      "target": "Skill: Limit Up",
+      "status": "translated",
+      "source_hash": 2180241790
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_00_04",
+      "source": "成長上限アイコン",
+      "target": "Growth Cap Icon",
+      "status": "translated",
+      "source_hash": 472179143
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_00_05",
+      "source": "STATUS LIST",
+      "target": "STATUS LIST",
+      "status": "translated",
+      "source_hash": 2761459362
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_10_00",
+      "source": "思い出ドライブDUO",
+      "target": "Memory Drive DUO",
+      "status": "translated",
+      "source_hash": 4129377750
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_10_01",
+      "source": "思い出ドライブDUO",
+      "target": "Memory Drive DUO",
+      "status": "translated",
+      "source_hash": 1318922931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_10_02",
+      "source": "思い出ドライブDUO",
+      "target": "Memory Drive DUO",
+      "status": "translated",
+      "source_hash": 1546159453
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_20_00",
+      "source": "思い出ドライブTRIO",
+      "target": "Memory Drive TRIO",
+      "status": "translated",
+      "source_hash": 1502085148
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_20_01",
+      "source": "思い出ドライブTRIO",
+      "target": "Memory Drive TRIO",
+      "status": "translated",
+      "source_hash": 3778307961
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_20_02",
+      "source": "思い出ドライブTRIO",
+      "target": "Memory Drive TRIO",
+      "status": "translated",
+      "source_hash": 4085368983
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_30_00",
+      "source": "思い出ドライブQUARTET",
+      "target": "Memory Drive QUARTET",
+      "status": "translated",
+      "source_hash": 1022311258
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_30_01",
+      "source": "思い出ドライブQUARTET",
+      "target": "Memory Drive QUARTET",
+      "status": "translated",
+      "source_hash": 2220055615
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_30_02",
+      "source": "思い出ドライブQUARTET",
+      "target": "Memory Drive QUARTET",
+      "status": "translated",
+      "source_hash": 2531718097
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_30_03",
+      "source": "思い出ドライブQUARTET",
+      "target": "Memory Drive QUARTET",
+      "status": "translated",
+      "source_hash": 777688244
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_40_00",
+      "source": "思い出ドライブQUINTET",
+      "target": "Memory Drive QUINTET",
+      "status": "translated",
+      "source_hash": 3719011785
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_40_01",
+      "source": "思い出ドライブQUINTET",
+      "target": "Memory Drive QUINTET",
+      "status": "translated",
+      "source_hash": 1696070316
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_40_02",
+      "source": "思い出ドライブQUINTET",
+      "target": "Memory Drive QUINTET",
+      "status": "translated",
+      "source_hash": 2007127362
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_40_03",
+      "source": "思い出ドライブQUINTET",
+      "target": "Memory Drive QUINTET",
+      "status": "translated",
+      "source_hash": 3474862631
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_00",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 3100419727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_01",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 7389674
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_02",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 314928644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_03",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 2860058977
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_04",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 934162904
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_05",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 2400343741
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_06",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 2645031251
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_07",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 622566966
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_08",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 2105052768
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_09",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 3318016261
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_50_10",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 1952884241
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_60_00",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 392555333
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_60_01",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 2950269984
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_60_02",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 3177980878
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_60_03",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 97535147
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_60_04",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 2550627346
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_70_00",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 1912786947
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_70_01",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 3401496422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_70_02",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 3624605832
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_70_03",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 1622638573
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_70_04",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 4250945364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_70_05",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 1172054065
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_80_00",
+      "source": "各アイドル専用のユニゾンアピール",
+      "target": "Unique Unison Appeals",
+      "status": "translated",
+      "source_hash": 245211170
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_80_01",
+      "source": "ユニゾンアピールの選択",
+      "target": "Selecting a Unison Appeal",
+      "status": "translated",
+      "source_hash": 3055667015
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_076_80_02",
+      "source": "ユニゾンアピールの選択",
+      "target": "Selecting a Unison Appeal",
+      "status": "translated",
+      "source_hash": 2761189545
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_077_00_00",
+      "source": "レッスン難易度：MASTER",
+      "target": "Lesson Difficulty: MASTER",
+      "status": "translated",
+      "source_hash": 2465434509
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_077_00_01",
+      "source": "レッスン難易度：MASTER",
+      "target": "Lesson Difficulty: MASTER",
+      "status": "translated",
+      "source_hash": 709881064
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_077_00_02",
+      "source": "レッスン難易度：MASTER",
+      "target": "Lesson Difficulty: MASTER",
+      "status": "translated",
+      "source_hash": 955925254
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_078_00_00",
+      "source": "Vo.レッスン：MASTER",
+      "target": "Vocal Lesson: MASTER",
+      "status": "translated",
+      "source_hash": 2606075958
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_078_00_01",
+      "source": "Vo.レッスン：MASTER",
+      "target": "Vocal Lesson: MASTER",
+      "status": "translated",
+      "source_hash": 602535763
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_079_00_00",
+      "source": "Da.レッスン：MASTER",
+      "target": "Dance Lesson: MASTER",
+      "status": "translated",
+      "source_hash": 2598399275
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_080_00_00",
+      "source": "Vi.レッスン：MASTER",
+      "target": "Visual Lesson: MASTER",
+      "status": "translated",
+      "source_hash": 3447414303
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_081_00_00",
+      "source": "タッチイベント",
+      "target": "Touch Event",
+      "status": "translated",
+      "source_hash": 3436094210
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_081_00_01",
+      "source": "タッチイベント",
+      "target": "Touch Event",
+      "status": "translated",
+      "source_hash": 1953678439
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_081_00_02",
+      "source": "ルール",
+      "target": "Rules",
+      "status": "translated",
+      "source_hash": 1724345225
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_00",
+      "source": "玲音・詩花・亜夜の活動",
+      "target": "Leon/Shika/Aya Activities",
+      "status": "translated",
+      "source_hash": 3457197093
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_01",
+      "source": "玲音・詩花・亜夜の活動",
+      "target": "Leon/Shika/Aya Activities",
+      "status": "translated",
+      "source_hash": 1991033664
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_02",
+      "source": "玲音・詩花・亜夜の活動",
+      "target": "Leon/Shika/Aya Activities",
+      "status": "translated",
+      "source_hash": 1679387822
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_03",
+      "source": "玲音・詩花・亜夜の成長",
+      "target": "Leon/Shika/Aya Growth",
+      "status": "translated",
+      "source_hash": 3701803979
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_04",
+      "source": "玲音・詩花・亜夜の成長",
+      "target": "Leon/Shika/Aya Growth",
+      "status": "translated",
+      "source_hash": 1098003314
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_05",
+      "source": "玲音・詩花・亜夜の成長",
+      "target": "Leon/Shika/Aya Growth",
+      "status": "translated",
+      "source_hash": 4191048727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_07",
+      "source": "シードアイテム",
+      "target": "Seed Items",
+      "status": "translated",
+      "source_hash": 1405590684
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_08",
+      "source": "シードアイテム",
+      "target": "Seed Items",
+      "status": "translated",
+      "source_hash": 195333322
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_10",
+      "source": "玲音・詩花・亜夜のプロデュース",
+      "target": "Produce: Leon/Shika/Aya",
+      "status": "translated",
+      "source_hash": 45786299
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_11",
+      "source": "玲音・詩花・亜夜のプロデュース",
+      "target": "Produce: Leon/Shika/Aya",
+      "status": "translated",
+      "source_hash": 3121005534
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_12",
+      "source": "クライマックスアピール",
+      "target": "Climax Appeal",
+      "status": "translated",
+      "source_hash": 2830330928
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_082_00_13",
+      "source": "クライマックスアピール",
+      "target": "Climax Appeal",
+      "status": "translated",
+      "source_hash": 269421397
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_083_00_00",
+      "source": "玲音・詩花・亜夜の施設利用",
+      "target": "Leon/Shika/Aya Facilities",
+      "status": "translated",
+      "source_hash": 3483719992
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_084_00_00",
+      "source": "施設：ディアマントチャレンジ",
+      "target": "Facility: Diamant Challenge",
+      "status": "translated",
+      "source_hash": 3417090667
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_084_00_01",
+      "source": "施設：ディアマントチャレンジ",
+      "target": "Facility: Diamant Challenge",
+      "status": "translated",
+      "source_hash": 1930480910
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_085_00_00",
+      "source": "玲音・詩花・亜夜とトライアルゲート",
+      "target": "Leon/Shika/Aya & Trial Gate",
+      "status": "translated",
+      "source_hash": 3390658422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_085_00_01",
+      "source": "玲音・詩花・亜夜とトライアルゲート",
+      "target": "Leon/Shika/Aya & Trial Gate",
+      "status": "translated",
+      "source_hash": 1923428371
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_085_00_02",
+      "source": "玲音・詩花・亜夜とトライアルゲート",
+      "target": "Leon/Shika/Aya & Trial Gate",
+      "status": "translated",
+      "source_hash": 1611702269
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_085_00_03",
+      "source": "玲音・詩花・亜夜とトライアルゲート",
+      "target": "Leon/Shika/Aya & Trial Gate",
+      "status": "translated",
+      "source_hash": 3635214488
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_085_00_04",
+      "source": "玲音・詩花・亜夜のユニット編成",
+      "target": "Leon/Shika/Aya Unit Setup",
+      "status": "translated",
+      "source_hash": 1165738017
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_085_00_05",
+      "source": "玲音・詩花・亜夜のユニット編成",
+      "target": "Leon/Shika/Aya Unit Setup",
+      "status": "translated",
+      "source_hash": 4257720132
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_085_00_06",
+      "source": "玲音・詩花・亜夜のユニット編成",
+      "target": "Leon/Shika/Aya Unit Setup",
+      "status": "translated",
+      "source_hash": 4017227946
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_00_00",
+      "source": "スマイルフェスタ編",
+      "target": "Smile Festa Chapter",
+      "status": "translated",
+      "source_hash": 1597703037
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_00_01",
+      "source": "スマイルフェスタ編",
+      "target": "Smile Festa Chapter",
+      "status": "translated",
+      "source_hash": 3884409880
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_00_02",
+      "source": "スマイルフェスタ編",
+      "target": "Smile Festa Chapter",
+      "status": "translated",
+      "source_hash": 4113746934
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_01_00",
+      "source": "ルミナス・アズール編",
+      "target": "LUMINOUS Azure Chapter",
+      "status": "translated",
+      "source_hash": 4048786156
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_01_01",
+      "source": "ルミナス・アズール編",
+      "target": "LUMINOUS Azure Chapter",
+      "status": "translated",
+      "source_hash": 1240462729
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_01_02",
+      "source": "高垣 楓の成長",
+      "target": "Kaede Takagaki's Growth",
+      "status": "translated",
+      "source_hash": 1532648039
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_01_03",
+      "source": "高垣 楓の成長",
+      "target": "Kaede Takagaki's Growth",
+      "status": "translated",
+      "source_hash": 3823516930
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_01_04",
+      "source": "高垣 楓の成長",
+      "target": "Kaede Takagaki's Growth",
+      "status": "translated",
+      "source_hash": 2117141947
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_01_05",
+      "source": "玲音の成長",
+      "target": "Leon's Growth",
+      "status": "translated",
+      "source_hash": 3331154654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_02_00",
+      "source": "ルミナス・ルーフス編",
+      "target": "LUMINOUS Rufus Chapter",
+      "status": "translated",
+      "source_hash": 3634046494
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_02_01",
+      "source": "ルミナス・ルーフス編",
+      "target": "LUMINOUS Rufus Chapter",
+      "status": "translated",
+      "source_hash": 1613185403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_02_02",
+      "source": "田中 琴葉の成長",
+      "target": "Kotoha Tanaka's Growth",
+      "status": "translated",
+      "source_hash": 1922231957
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_02_03",
+      "source": "田中 琴葉の成長",
+      "target": "Kotoha Tanaka's Growth",
+      "status": "translated",
+      "source_hash": 3392047600
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_02_04",
+      "source": "田中 琴葉の成長",
+      "target": "Kotoha Tanaka's Growth",
+      "status": "translated",
+      "source_hash": 1475981641
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_02_05",
+      "source": "詩花の成長",
+      "target": "Shika's Growth",
+      "status": "translated",
+      "source_hash": 4014331436
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_03_00",
+      "source": "ルミナス・ジャッロ編",
+      "target": "LUMINOUS Giallo Chapter",
+      "status": "translated",
+      "source_hash": 1995683727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_03_01",
+      "source": "ルミナス・ジャッロ編",
+      "target": "LUMINOUS Giallo Chapter",
+      "status": "translated",
+      "source_hash": 3461337322
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_03_02",
+      "source": "田中 摩美々の成長",
+      "target": "Mamimi Tanaka's Growth",
+      "status": "translated",
+      "source_hash": 3707404036
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_03_03",
+      "source": "田中 摩美々の成長",
+      "target": "Mamimi Tanaka's Growth",
+      "status": "translated",
+      "source_hash": 1682315361
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_03_04",
+      "source": "田中 摩美々の成長",
+      "target": "Mamimi Tanaka's Growth",
+      "status": "translated",
+      "source_hash": 4187037912
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_DLC_03_05",
+      "source": "亜夜の成長",
+      "target": "Aya's Growth",
+      "status": "translated",
+      "source_hash": 1093486525
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_00_00",
+      "source": "るみなすじゃぱん47",
+      "target": "LUMINOUS Japan 47",
+      "status": "translated",
+      "source_hash": 2511647853
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_00_01",
+      "source": "るみなすじゃぱん47",
+      "target": "LUMINOUS Japan 47",
+      "status": "translated",
+      "source_hash": 755553032
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_00_02",
+      "source": "るみなすじゃぱん47",
+      "target": "LUMINOUS Japan 47",
+      "status": "translated",
+      "source_hash": 1069382886
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_00_03",
+      "source": "るみなすじゃぱん47",
+      "target": "LUMINOUS Japan 47",
+      "status": "translated",
+      "source_hash": 2264996739
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_00_04",
+      "source": "るみなすじゃぱん47",
+      "target": "LUMINOUS Japan 47",
+      "status": "translated",
+      "source_hash": 450241338
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_01_00",
+      "source": "ブロックと都道府県",
+      "target": "Blocks and Prefectures",
+      "status": "translated",
+      "source_hash": 1004283388
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_01_01",
+      "source": "エリアのクリア",
+      "target": "Clearing Areas",
+      "status": "translated",
+      "source_hash": 2204123801
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_01_02",
+      "source": "アイドル大使",
+      "target": "Idol Ambassador",
+      "status": "translated",
+      "source_hash": 2446716279
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_01_03",
+      "source": "アイドル大使",
+      "target": "Idol Ambassador",
+      "status": "translated",
+      "source_hash": 694782482
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_01_04",
+      "source": "アイドル大使",
+      "target": "Idol Ambassador",
+      "status": "translated",
+      "source_hash": 3032396459
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_01_07",
+      "source": "アイテム",
+      "target": "Items",
+      "status": "translated",
+      "source_hash": 2785746245
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_01_08",
+      "source": "楽曲のトレンド",
+      "target": "Song Trends",
+      "status": "translated",
+      "source_hash": 4268231955
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_02_00",
+      "source": "ユニゾンアピールブースト",
+      "target": "Unison Appeal Boost",
+      "status": "translated",
+      "source_hash": 303337742
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_02_01",
+      "source": "ユニゾンアピールブースト",
+      "target": "Unison Appeal Boost",
+      "status": "translated",
+      "source_hash": 2863199851
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_TOUR_02_02",
+      "source": "ユニゾンアピールブースト",
+      "target": "Unison Appeal Boost",
+      "status": "translated",
+      "source_hash": 3088931205
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "category": "commu_tutorial_freetime_cml_tutorial_02_0008_00",
+  "description": "Extracted from UE4 Commu DataTable CML_Tutorial_02_0008_00 (5 rows).",
+  "entries": [
+    {
+      "namespace": "CML_Tutorial_02_0008_00",
+      "key": "CM_Tutorial_02_0008_00_0000",
+      "source": "プルルルル……プルルルル……プルルルル……ピ",
+      "target": "*Ring… ring… ring…* *Beep*",
+      "status": "translated",
+      "source_hash": 3478621927,
+      "speaker": "B"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0008_00",
+      "key": "CM_Tutorial_02_0008_00_0001",
+      "source": "もしもし、七草さん。どうかしましたか？",
+      "target": "Hello, Nanakusa-san. Is something the matter?",
+      "status": "translated",
+      "source_hash": 4126974132,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0008_00",
+      "key": "CM_Tutorial_02_0008_00_0002",
+      "source": "プロデューサーさん、近くのダンス教室に\nすごい講師さんがいるという噂を聞きました～",
+      "target": "Producer-san, I heard a rumor about an amazing\ninstructor at a Dance studio nearby～",
+      "status": "translated",
+      "source_hash": 3418807912,
+      "speaker": "はづき"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0008_00",
+      "key": "CM_Tutorial_02_0008_00_0003",
+      "source": "様々なジャンルのダンスに精通していて、いろいろな\nパフォーマンスが習得できるみたいですよ～",
+      "target": "They're skilled in all kinds of Dance styles,\nso you can learn lots of new moves there～",
+      "status": "translated",
+      "source_hash": 2263387008,
+      "speaker": "はづき"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0008_00",
+      "key": "CM_Tutorial_02_0008_00_0004",
+      "source": "それはすごいですね。\n分かりました、今から行ってみます！",
+      "target": "That sounds incredible.\nGot it, I'll head over right now!",
+      "status": "translated",
+      "source_hash": 2859176292,
+      "speaker": "P"
+    }
+  ]
+}

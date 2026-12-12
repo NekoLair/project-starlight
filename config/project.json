@@ -1,0 +1,61 @@
+{
+  "project_name": "Project STARLIGHT — THE iDOLM@STER: STARLIT SEASON English Patch",
+  "patch_version": "1.0.0-beta",
+  "game": {
+    "title": "THE iDOLM@STER: STARLIT SEASON",
+    "engine": "Unreal Engine 4.24",
+    "content_root": "StarlitSeason/Content",
+    "source_culture": "ja",
+    "target_culture": "ja",
+    "locres_relative_path": "StarlitSeason/Content/Localization/Game/ja/Game.locres",
+    "locres_targets": {
+      "In_UI": {
+        "relative_path": "StarlitSeason/Content/Localization/In_UI/ja/In_UI.locres",
+        "namespaces": ["ST_In_UI"]
+      },
+      "Out_UI": {
+        "relative_path": "StarlitSeason/Content/Localization/Out_UI/ja/Out_UI.locres",
+        "namespaces": ["ST_Out_UI"]
+      },
+      "In_MD": {
+        "relative_path": "StarlitSeason/Content/Localization/In_MD/ja/In_MD.locres",
+        "namespaces": ["ST_In_MD"]
+      },
+      "Commu_MD": {
+        "relative_path": "StarlitSeason/Content/Localization/Commu_MD/ja/Commu_MD.locres",
+        "namespaces": ["ST_Commu_MD"]
+      },
+      "Out_MD": {
+        "relative_path": "StarlitSeason/Content/Localization/Out_MD/ja/Out_MD.locres",
+        "namespaces": ["ST_Out_MD"]
+      }
+    },
+    "pak_filename": "pakchunk99-WindowsNoEditor_ProjectSTARLIGHT_P.pak",
+    "mods_install_path": "StarlitSeason/StarlitSeason/Content/Paks/~mods"
+  },
+  "paths": {
+    "translations_dir": "translations/en",
+    "commu_translations_dir": "translations/commu",
+    "sns_translations_dir": "translations/sns",
+    "lyrics_translations_dir": "translations/lyrics",
+    "misc_md_translations_dir": "translations/misc_md",
+    "glossary_file": "translations/glossary.json",
+    "characters_file": "translations/characters.json",
+    "build_dir": "build",
+    "staging_dir": "build/staging"
+  },
+  "locres": {
+    "format_version": 2
+  },
+  "validation": {
+    "default_max_line_length": 0,
+    "default_max_lines": 0,
+    "allow_untranslated_in_build": true
+  },
+  "packer": {
+    "tool": null,
+    "executable": null,
+    "sig_source": null,
+    "extra_args": ["--mount-point", "../../../", "--version", "V8B", "--compression", "Zlib"]
+  }
+}

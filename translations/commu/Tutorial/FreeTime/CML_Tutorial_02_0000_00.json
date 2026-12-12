@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "category": "commu_tutorial_freetime_cml_tutorial_02_0000_00",
+  "description": "Extracted from UE4 Commu DataTable CML_Tutorial_02_0000_00 (9 rows).",
+  "entries": [
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0001",
+      "source": "プルルルル……プルルルル……プルルルル……ピ",
+      "target": "*Ring… ring… ring…* *Beep*",
+      "status": "translated",
+      "source_hash": 3478621927,
+      "speaker": "B"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0002",
+      "source": "もしもし、プロデューサーさん。\n今どこにいますか？",
+      "target": "Hello, Producer-san.\nWhere are you right now?",
+      "status": "translated",
+      "source_hash": 141395287,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0003",
+      "source": "ちょうど休憩していたところです。\n何かありましたか？",
+      "target": "I was just taking a break.\nDid something come up?",
+      "status": "translated",
+      "source_hash": 1782180130,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0004",
+      "source": "トレーナーの『北江輝也』さんという方から\n連絡があって、今から会えないか、とのことです",
+      "target": "A trainer named Teruya Kitae reached out,\nasking if you could meet with him right now.",
+      "status": "translated",
+      "source_hash": 4162680526,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0005",
+      "source": "北江輝也さん、ですね？",
+      "target": "Teruya Kitae, right?",
+      "status": "translated",
+      "source_hash": 2289191673,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0006",
+      "source": "はい。私も詳しい事は知らないのですが、効率よく\nアイドルのレッスンをすることで有名だったとか",
+      "target": "Yes. I don't know all the details, but he's\nfamous for super-efficient idol lessons.",
+      "status": "translated",
+      "source_hash": 3449918515,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0007",
+      "source": "なんでも、『伝説のレッスンメニュー』というのが\nあるって話も……",
+      "target": "Rumor has it he even has something called\na \"Legendary Lesson Menu\"…",
+      "status": "translated",
+      "source_hash": 1763586750,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0008",
+      "source": "わかりました。今から向かいますので、\nどこに行けばいいか、教えてくれますか？",
+      "target": "Got it. I'll head over right away.\nCould you tell me where to go?",
+      "status": "translated",
+      "source_hash": 920718987,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0000_00",
+      "key": "CM_Tutorial_02_0000_00_0009",
+      "source": "（音無さんから詳しい場所を聞いた。早速向かおう）",
+      "target": "(Got the exact address from Otonashi-san.\nBetter head straight over.)",
+      "status": "translated",
+      "source_hash": 2473514824,
+      "speaker": "P"
+    }
+  ]
+}

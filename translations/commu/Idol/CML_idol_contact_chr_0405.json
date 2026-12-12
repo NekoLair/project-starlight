@@ -1,0 +1,2455 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0405",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0405 (272 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_001",
+      "source": "（気分転換に屋上にやって来た……）",
+      "target": "(I came up to the roof for a change of pace…)",
+      "status": "translated",
+      "source_hash": 1544808434,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_002",
+      "source": "プロデューサーさま……\nお疲れ様で……ございます……",
+      "target": "Producer-sama…\nThank you for your hard work… today…",
+      "status": "translated",
+      "source_hash": 3652541216,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_003",
+      "source": "お疲れ様、凛世。\n……そうだ。凛世に聞いてみたいことがあったんだ",
+      "target": "Good work today, Rinze. …Oh, right.\nThere's something I wanted to ask you.",
+      "status": "translated",
+      "source_hash": 2132984105,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_004",
+      "source": "どうして、俺のことを『さま』ってつけるんだ？\nそんなにかしこまらなくてもいいんだぞ",
+      "target": "Why do you call me \"Producer-sama\"?\nYou don't need to be quite so formal with me.",
+      "status": "translated",
+      "source_hash": 2521961307,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_005",
+      "source": "……\nそれでは……どのように……",
+      "target": "…\nThen… how should I address you…?",
+      "status": "translated",
+      "source_hash": 2331527749,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_006",
+      "source": "そうだな、例えば……",
+      "target": "Let's see… For example…",
+      "status": "translated",
+      "source_hash": 393311987,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_007",
+      "source": "プロデューサーさん",
+      "target": "Producer-san",
+      "status": "translated",
+      "source_hash": 1574435143,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_008",
+      "source": "プロデューサー殿",
+      "target": "Sir Producer",
+      "status": "translated",
+      "source_hash": 2376731224,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_009",
+      "source": "プロデューサー",
+      "target": "Just \"Producer\"",
+      "status": "translated",
+      "source_hash": 2293896054,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_010",
+      "source": "もっと気軽に、プロデューサーさんなんてどうだ？",
+      "target": "How about something a little more casual,\nlike \"Producer-san\"?",
+      "status": "translated",
+      "source_hash": 2866852451,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_011",
+      "source": "お心遣い……\nありがとうございます……",
+      "target": "Thank you for your…\nkind consideration…",
+      "status": "translated",
+      "source_hash": 3353922925,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_012",
+      "source": "プロデューサー殿、なんてどうだ？",
+      "target": "How about \"Sir Producer\"?",
+      "status": "translated",
+      "source_hash": 1445033922,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_013",
+      "source": "殿……\nでしょうか……",
+      "target": "\"Sir Producer\"…\nperhaps…?",
+      "status": "translated",
+      "source_hash": 636556941,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_014",
+      "source": "いっそプロデューサーって、\nなにも付けずに呼び捨てなんてどうだ？",
+      "target": "Or why not drop the honorifics altogether\nand just call me \"Producer\"?",
+      "status": "translated",
+      "source_hash": 3575517688,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_015",
+      "source": "そのような呼び方は……",
+      "target": "Addressing you like that…",
+      "status": "translated",
+      "source_hash": 291418088,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_016",
+      "source": "申し訳ございません……\n凛世は……",
+      "target": "I beg your pardon…\nRinze simply cannot…",
+      "status": "translated",
+      "source_hash": 702449954,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_017",
+      "source": "そうか。変なこと言ってごめんな。\nそれじゃ凛世の好きなように呼んでくれ",
+      "target": "Sorry for bringing up something weird. Just\ncall me whatever feels comfortable, Rinze.",
+      "status": "translated",
+      "source_hash": 3248113595,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_01_018",
+      "source": "はい……\nそのように……",
+      "target": "Yes…\nI shall do so…",
+      "status": "translated",
+      "source_hash": 1525820189,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_001",
+      "source": "（仕事の帰り道、本屋に立ち寄った……）",
+      "target": "(On the way home from work,\nwe stopped by a bookstore…)",
+      "status": "translated",
+      "source_hash": 137692274,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_002",
+      "source": "凛世、なにか買いたい本でもあるのか？",
+      "target": "Rinze, is there a book you're looking to buy?",
+      "status": "translated",
+      "source_hash": 1182233709,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_003",
+      "source": "はい……\n漫画の……単行本を……",
+      "target": "Yes…\nA collected… manga volume…",
+      "status": "translated",
+      "source_hash": 1095214669,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_004",
+      "source": "そういえば、凛世が漫画を読んでいる姿を\n何度か見かけたな。確か読んでいたのは……",
+      "target": "Come to think of it, I've seen you reading\nmanga before. If I remember right, it was…",
+      "status": "translated",
+      "source_hash": 3757348683,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_005",
+      "source": "恋愛もの",
+      "target": "Romance",
+      "status": "translated",
+      "source_hash": 1881117102,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_006",
+      "source": "熱血もの",
+      "target": "Hot-blooded action",
+      "status": "translated",
+      "source_hash": 3946795752,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_007",
+      "source": "ミステリーもの",
+      "target": "Mystery",
+      "status": "translated",
+      "source_hash": 3328757630,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_008",
+      "source": "恋愛ものとか？",
+      "target": "Romance manga, maybe?",
+      "status": "translated",
+      "source_hash": 3100626794,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_009",
+      "source": "はい……\n特に少女漫画を……",
+      "target": "Yes…\nShoujo manga in particular…",
+      "status": "translated",
+      "source_hash": 255855604,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_010",
+      "source": "熱血ものとか？",
+      "target": "Hot-blooded action manga, maybe?",
+      "status": "translated",
+      "source_hash": 1481066552,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_011",
+      "source": "いえ……\n凛世は……少女漫画を……",
+      "target": "No…\nRinze prefers… shoujo manga…",
+      "status": "translated",
+      "source_hash": 4152744919,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_012",
+      "source": "ミステリーものとか？",
+      "target": "Mystery manga, maybe?",
+      "status": "translated",
+      "source_hash": 3780127570,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_013",
+      "source": "どちらかと申しますと……\n少女漫画を……",
+      "target": "If I were to choose…\nI prefer shoujo manga…",
+      "status": "translated",
+      "source_hash": 3323017131,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_014",
+      "source": "そうだったのか。少女漫画が好きな子なら、\nルミナスにも何人か思い浮かぶな……",
+      "target": "Is that right? When it comes to girls who love\nshoujo manga, a few in LUMINOUS come to mind…",
+      "status": "translated",
+      "source_hash": 2069922674,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_015",
+      "source": "漫画の貸し借りとか、やってみたらどうだ？\n他にもおススメの漫画を教え合ったりさ",
+      "target": "Why not try lending manga to each other?\nYou could swap recommendations, too.",
+      "status": "translated",
+      "source_hash": 2721476871,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_016",
+      "source": "ふふ……\nそれは楽しそうです……",
+      "target": "Hehe…\nThat sounds quite delightful…",
+      "status": "translated",
+      "source_hash": 2520073002,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_017",
+      "source": "あっ、でも……\n漫画もいいけど、レッスンを忘れずにな！",
+      "target": "Oh, but… Manga is great and all,\njust don't skip your lessons!",
+      "status": "translated",
+      "source_hash": 2159554017,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_02_018",
+      "source": "はい……\n承知しています……",
+      "target": "Yes…\nI understand completely…",
+      "status": "translated",
+      "source_hash": 4068551712,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_001",
+      "source": "（凛世が休憩中のようだ。\nちょっと声をかけてみるか……）",
+      "target": "(Looks like Rinze is on a break.\nMaybe I'll go say hello…)",
+      "status": "translated",
+      "source_hash": 3768105809,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_002",
+      "source": "凛世、ルミナスとして活動を始めてどうだ？\nみんなとは仲良くやれてるか？",
+      "target": "Rinze, how are you finding life in LUMINOUS\nso far? Are you getting along with everyone?",
+      "status": "translated",
+      "source_hash": 473669234,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_003",
+      "source": "はい……未来さんや……\nやよいさんと……折り紙を……",
+      "target": "Yes… With Mirai-san…\nand Yayoi-san… we were folding origami…",
+      "status": "translated",
+      "source_hash": 958738751,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_004",
+      "source": "へぇ、ふたりに折り紙を教えているのか",
+      "target": "Oh, you've been teaching those two origami?",
+      "status": "translated",
+      "source_hash": 4019581507,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_005",
+      "source": "はい……\n次は……なにを折ろうかと……",
+      "target": "Yes…\nI was wondering… what to fold next…",
+      "status": "translated",
+      "source_hash": 4177052920,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_006",
+      "source": "ふたりになにを教えるのか悩んでいるのか？\nそれだったら、難しく考えずに……",
+      "target": "Trying to decide what to teach them next?\nIn that case, don't overthink it—how about…",
+      "status": "translated",
+      "source_hash": 2207081816,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_007",
+      "source": "星",
+      "target": "A star",
+      "status": "translated",
+      "source_hash": 1701064519,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_008",
+      "source": "鶴",
+      "target": "A crane",
+      "status": "translated",
+      "source_hash": 1184836978,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_009",
+      "source": "かぶと",
+      "target": "A samurai helmet",
+      "status": "translated",
+      "source_hash": 183212468,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_010",
+      "source": "星なんてどうだ？\nやよいも未来も、喜ぶんじゃないかな",
+      "target": "How about a star?\nI bet Yayoi and Mirai would both love that.",
+      "status": "translated",
+      "source_hash": 4287381914,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_011",
+      "source": "星ですか……\n素敵です……",
+      "target": "A star…?\nHow lovely…",
+      "status": "translated",
+      "source_hash": 2604698484,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_012",
+      "source": "鶴はどうだ？",
+      "target": "How about a crane?",
+      "status": "translated",
+      "source_hash": 3761069172,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_013",
+      "source": "鶴を折るのは……\n容易ですから……",
+      "target": "Folding a crane is…\nsimple enough, after all…",
+      "status": "translated",
+      "source_hash": 3855958815,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_014",
+      "source": "かぶとなんてどうだ？",
+      "target": "How about a samurai helmet?",
+      "status": "translated",
+      "source_hash": 1322036314,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_015",
+      "source": "はい……\n提案してみましょう……",
+      "target": "Yes…\nI shall suggest it to them…",
+      "status": "translated",
+      "source_hash": 1462259303,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_016",
+      "source": "そうだ。今度のライブで、\n折り紙をモチーフにした演出を提案してみようか",
+      "target": "Oh, I know. Maybe I'll propose an origami-themed\nstage concept for an upcoming live show.",
+      "status": "translated",
+      "source_hash": 3444672347,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_03_017",
+      "source": "ふふ……\n名案でございます……",
+      "target": "Hehe…\nWhat a splendid idea…",
+      "status": "translated",
+      "source_hash": 3922634473,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_001",
+      "source": "（仕事の帰り道のついでに、\n買い物をしていくことにした……）",
+      "target": "(On the way home from work,\nwe decided to do a little shopping…)",
+      "status": "translated",
+      "source_hash": 4291085905,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_002",
+      "source": "…………",
+      "target": "…",
+      "status": "translated",
+      "source_hash": 485520082,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_003",
+      "source": "どうしたんだ、凛世……。\nん？　和服のフェアをやっているみたいだな",
+      "target": "What's wrong, Rinze…?\nHm? Looks like they're holding a kimono fair.",
+      "status": "translated",
+      "source_hash": 3242028822,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_004",
+      "source": "（そういえば凛世の実家は呉服屋だったな。\n和服を見て、故郷を思い出したのか……）",
+      "target": "(Right, Rinze's family runs a kimono shop.\nSeeing these must have reminded her of home…)",
+      "status": "translated",
+      "source_hash": 3088663459,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_005",
+      "source": "和服っていいな。あんまり詳しくないけど、\n見ているだけで伝わってくるものがあるよ",
+      "target": "Traditional wear is great. I don't know much,\nbut just looking, you feel the craftsmanship.",
+      "status": "translated",
+      "source_hash": 324671551,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_006",
+      "source": "プロデューサーさま……はい……\n凛世も……そのように……",
+      "target": "Producer-sama… Yes…\nRinze feels… the very same…",
+      "status": "translated",
+      "source_hash": 632635832,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_007",
+      "source": "なあ、凛世。\nもしかして、和服を眺めていたのは……",
+      "target": "Hey, Rinze.\nWere you gazing at those kimonos because…",
+      "status": "translated",
+      "source_hash": 1764887654,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_008",
+      "source": "懐かしく\nなったのか？",
+      "target": "You felt nostalgic?",
+      "status": "translated",
+      "source_hash": 2668159649,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_009",
+      "source": "帰りたいのか？",
+      "target": "You want to go home?",
+      "status": "translated",
+      "source_hash": 1131729148,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_010",
+      "source": "ボーっと\nしてたのか？",
+      "target": "You spaced out?",
+      "status": "translated",
+      "source_hash": 2971795109,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_011",
+      "source": "故郷を思い出して、懐かしくなったのか？",
+      "target": "Seeing them reminded you of your hometown?",
+      "status": "translated",
+      "source_hash": 2687328386,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_012",
+      "source": "はい……\n少々……懐かしく……",
+      "target": "Yes…\nJust a little… nostalgic…",
+      "status": "translated",
+      "source_hash": 3482930385,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_013",
+      "source": "もしかして、故郷に帰りたいとか？",
+      "target": "Could it be that you're missing\nhome and want to go back?",
+      "status": "translated",
+      "source_hash": 2778200600,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_014",
+      "source": "いえ……\nそのようなことは……",
+      "target": "No…\nNothing of the sort…",
+      "status": "translated",
+      "source_hash": 1948265699,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_015",
+      "source": "ボーっとしていたとか？",
+      "target": "Were you just spacing out?",
+      "status": "translated",
+      "source_hash": 281416524,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_016",
+      "source": "いえ……\n想いが……浮かんできて……",
+      "target": "No…\nThoughts simply… drifted to mind…",
+      "status": "translated",
+      "source_hash": 2365683170,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_017",
+      "source": "家のことが……\n思い出されるのです……",
+      "target": "Memories of my home…\ncame back to me…",
+      "status": "translated",
+      "source_hash": 23353284,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_018",
+      "source": "そうか。家族に良い知らせが出来るように、\nこれからも一緒に頑張っていこうな！",
+      "target": "I see. Let's keep giving it our all together\nso we can bring good news back to your family!",
+      "status": "translated",
+      "source_hash": 854125422,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_04_019",
+      "source": "はい……\nよろしく……お願いいたします……",
+      "target": "Yes…\nI look forward… to working with you…",
+      "status": "translated",
+      "source_hash": 3951012768,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_001",
+      "source": "（今日は仕事で、凛世と横浜に立ち寄った）",
+      "target": "(Today, work brought Rinze and me to Yokohama.)",
+      "status": "translated",
+      "source_hash": 3789758339,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_002",
+      "source": "そういえば凛世、この間は紬と一緒に\nデパートまで出かけたそうじゃないか",
+      "target": "By the way, Rinze, I heard you went out\nto the department store with Tsumugi recently.",
+      "status": "translated",
+      "source_hash": 2577465298,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_003",
+      "source": "はい……\n一緒に着物を……",
+      "target": "Yes…\nWe went to look at kimonos together…",
+      "status": "translated",
+      "source_hash": 4194505183,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_004",
+      "source": "そうか。紬も同じ呉服屋の生まれだし、\n話が合いそうだな",
+      "target": "I see. Tsumugi grew up in a kimono shop too,\nso I bet you two had plenty to talk about.",
+      "status": "translated",
+      "source_hash": 1193910448,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_005",
+      "source": "先日も……\n紬さんと……お茶を……",
+      "target": "Just the other day…\nTsumugi-san and I… had tea together…",
+      "status": "translated",
+      "source_hash": 1265466872,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_006",
+      "source": "紬とふたりで喫茶店にでも行ったのか。\nふたりの話題っていったら……",
+      "target": "You two went to a cafe together?\nLet me guess—when you talk, it's about…",
+      "status": "translated",
+      "source_hash": 2566356083,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_007",
+      "source": "髪飾り",
+      "target": "Hair ornaments",
+      "status": "translated",
+      "source_hash": 1921386970,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_008",
+      "source": "アイドル",
+      "target": "Being idols",
+      "status": "translated",
+      "source_hash": 1467697138,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_009",
+      "source": "方言",
+      "target": "Regional dialects",
+      "status": "translated",
+      "source_hash": 2578968561,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_010",
+      "source": "髪飾りのこととかか？",
+      "target": "Hair ornaments, maybe?",
+      "status": "translated",
+      "source_hash": 2440863754,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_011",
+      "source": "はい……\n着物に合う……髪飾りなど……",
+      "target": "Yes… Ornaments that pair well\nwith kimonos, and the like…",
+      "status": "translated",
+      "source_hash": 2571960927,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_012",
+      "source": "アイドルのこととかか？",
+      "target": "Idol work, maybe?",
+      "status": "translated",
+      "source_hash": 3006531115,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_013",
+      "source": "アイドルのことも……\nたくさん……",
+      "target": "We spoke a great deal…\nabout being idols as well…",
+      "status": "translated",
+      "source_hash": 3715724553,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_014",
+      "source": "方言のこととかか？",
+      "target": "Regional dialects, maybe?",
+      "status": "translated",
+      "source_hash": 3921842266,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_015",
+      "source": "いえ……\nそのような話題は……",
+      "target": "No…\nThat topic did not come up…",
+      "status": "translated",
+      "source_hash": 3155538182,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_016",
+      "source": "そうだったのか。\n仲が良さそうでなによりだ",
+      "target": "Is that so?\nI'm glad to see you two getting along so well.",
+      "status": "translated",
+      "source_hash": 3706604377,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_017",
+      "source": "はい……\n次は甘味処へと……",
+      "target": "Yes…\nNext time, we plan to visit a sweets shop…",
+      "status": "translated",
+      "source_hash": 135598009,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_018",
+      "source": "もしよろしければ……\nプロデューサーさまも……",
+      "target": "If you would like…\nProducer-sama is welcome too…",
+      "status": "translated",
+      "source_hash": 1912218226,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_019",
+      "source": "俺も？\n嬉しいけど、紬がいいっていうかな？",
+      "target": "Me too? I'd love to, though\nwould Tsumugi be okay with that?",
+      "status": "translated",
+      "source_hash": 3795271492,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_05_020",
+      "source": "ふふ……\n心配ございません……",
+      "target": "Hehe…\nYou need not worry…",
+      "status": "translated",
+      "source_hash": 473955994,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_001",
+      "source": "（仕事の休憩時間、凛世と一緒に昼食をとりに\nファミレスにやって来た）",
+      "target": "(During our work break, I brought Rinze along\nto a family restaurant for lunch.)",
+      "status": "translated",
+      "source_hash": 2855035695,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_002",
+      "source": "ん？　凛世、メニューは見なくていいのか？",
+      "target": "Hm? Rinze, aren't you going to look at the menu?",
+      "status": "translated",
+      "source_hash": 2192504089,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_003",
+      "source": "よろしければ……\nプロデューサーさまから……",
+      "target": "If it pleases you…\nProducer-sama may choose first…",
+      "status": "translated",
+      "source_hash": 1635486122,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_004",
+      "source": "（凛世はこういうところは、\n慣れてないのかもしれないな。それなら……）",
+      "target": "(Maybe Rinze isn't used to places like this.\nIn that case…)",
+      "status": "translated",
+      "source_hash": 1170852910,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_005",
+      "source": "和食御膳",
+      "target": "Japanese set meal",
+      "status": "translated",
+      "source_hash": 37199931,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_006",
+      "source": "パスタ",
+      "target": "Pasta",
+      "status": "translated",
+      "source_hash": 2483431282,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_007",
+      "source": "ビッグステーキ",
+      "target": "Big Steak",
+      "status": "translated",
+      "source_hash": 3893100277,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_008",
+      "source": "和食御膳なんてどうだ。\nいろんな小鉢がついてて、美味しそうだぞ",
+      "target": "How about the Japanese set meal?\nIt comes with lots of little side dishes.",
+      "status": "translated",
+      "source_hash": 1843869379,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_009",
+      "source": "とても……美味しそうです……",
+      "target": "It looks…\nmost delicious…",
+      "status": "translated",
+      "source_hash": 2754425188,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_010",
+      "source": "（よし、凛世もすごく嬉しそうだ！）",
+      "target": "(Nice, Rinze looks really happy!)",
+      "status": "translated",
+      "source_hash": 419120299,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_011",
+      "source": "パスタなんてどうだ？　種類もいっぱいあるし",
+      "target": "How about pasta? They have tons of varieties.",
+      "status": "translated",
+      "source_hash": 2144301487,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_012",
+      "source": "はい……\nでは、カルボナーラを……",
+      "target": "Yes…\nThen I shall have the carbonara…",
+      "status": "translated",
+      "source_hash": 1303441583,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_013",
+      "source": "（まぁまぁ喜んでもらえたな）",
+      "target": "(Well, she seemed pretty pleased with that.)",
+      "status": "translated",
+      "source_hash": 3290938731,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_014",
+      "source": "力をつけるために、\nアメリカンステーキなんてどうだ？",
+      "target": "How about an American Steak\nto help keep your strength up?",
+      "status": "translated",
+      "source_hash": 1396721442,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_015",
+      "source": "凛世には……",
+      "target": "For Rinze, that might be…",
+      "status": "translated",
+      "source_hash": 2410073459,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_06_016",
+      "source": "（あんまり喜んでもらえなかったみたいだ……）",
+      "target": "(Guess she wasn't too\nthrilled about that one…)",
+      "status": "translated",
+      "source_hash": 3682401981,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_001",
+      "source": "（そういえば、最近ルミナスの中で、\nクイズが流行っていると聞いたな……）",
+      "target": "(Come to think of it, I heard trivia quizzes\nhave been trending among LUMINOUS lately…)",
+      "status": "translated",
+      "source_hash": 2315170862,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_002",
+      "source": "なあ、凛世。今クイズが流行っているんだろ？\nなにか面白い問題を、ひとつ頼むよ",
+      "target": "Hey, Rinze. Quizzes are all the rage right\nnow, huh? Hit me with a good question!",
+      "status": "translated",
+      "source_hash": 1818060807,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_003",
+      "source": "では……『金平ゴボウ』『けんちん汁』『餅』……\n人の名前が由来となっているものは……？",
+      "target": "Then… \"Kinpira gobo,\" \"kenchin-jiru,\" or\n\"mochi\"… Which one is named after a person…?",
+      "status": "translated",
+      "source_hash": 1824216258,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_004",
+      "source": "なるほど、人の名前が由来の食べ物か……。\nそれだったら……！",
+      "target": "Aha, a dish named after a person…\nThen the answer must be…!",
+      "status": "translated",
+      "source_hash": 1266257573,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_005",
+      "source": "金平ゴボウ",
+      "target": "Kinpira gobo",
+      "status": "translated",
+      "source_hash": 4121968565,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_006",
+      "source": "けんちん汁",
+      "target": "Kenchin-jiru",
+      "status": "translated",
+      "source_hash": 627789960,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_007",
+      "source": "餅",
+      "target": "Mochi",
+      "status": "translated",
+      "source_hash": 3831016529,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_008",
+      "source": "金平ゴボウじゃなかったか？",
+      "target": "Wasn't it kinpira gobo?",
+      "status": "translated",
+      "source_hash": 3614969892,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_009",
+      "source": "はい……\nご名答です……",
+      "target": "Yes…\nA splendid answer…",
+      "status": "translated",
+      "source_hash": 449602739,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_010",
+      "source": "（よし、すごく嬉しそうだ！）",
+      "target": "(Awesome, she looks thrilled!)",
+      "status": "translated",
+      "source_hash": 3474584951,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_011",
+      "source": "けんちん汁か？",
+      "target": "Is it kenchin-jiru?",
+      "status": "translated",
+      "source_hash": 3343777681,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_012",
+      "source": "残念ですが……",
+      "target": "I am afraid not…",
+      "status": "translated",
+      "source_hash": 944769181,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_013",
+      "source": "（自信はあったんだが……間違えてしまった）",
+      "target": "(I was so sure about that…\nGuess I got it wrong.)",
+      "status": "translated",
+      "source_hash": 3584515793,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_014",
+      "source": "これは餅じゃないか",
+      "target": "It has to be mochi, right?",
+      "status": "translated",
+      "source_hash": 400112329,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_015",
+      "source": "残念ながら……",
+      "target": "Regrettably, no…",
+      "status": "translated",
+      "source_hash": 3665314488,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_07_016",
+      "source": "（うーん。違うのか……）",
+      "target": "(Hmm. Not that one either, huh…)",
+      "status": "translated",
+      "source_hash": 866314230,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_001",
+      "source": "（レッスン場から事務所へ帰る途中、\n凛世と少し寄り道をすることになった）",
+      "target": "(On the way back to the office from the lesson\nstudio, Rinze and I made a quick detour.)",
+      "status": "translated",
+      "source_hash": 1122120266,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_002",
+      "source": "本日のレッスンも……\n勉強になりました……",
+      "target": "Today's lesson…\nwas very enlightening…",
+      "status": "translated",
+      "source_hash": 1132671646,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_003",
+      "source": "ちょっと、練習を頑張りすぎたみたいだな。\n飲み物を買ってくるから、待っていてくれ",
+      "target": "Looks like we practiced a little too hard.\nWait here, I'll grab us something to drink.",
+      "status": "translated",
+      "source_hash": 1555780942,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_004",
+      "source": "（ええと、何にしようかな……）",
+      "target": "(Let's see, what should I get…)",
+      "status": "translated",
+      "source_hash": 1192462204,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_005",
+      "source": "お茶",
+      "target": "Tea",
+      "status": "translated",
+      "source_hash": 1127196346,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_006",
+      "source": "お汁粉",
+      "target": "Oshiruko",
+      "status": "translated",
+      "source_hash": 3983564421,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_007",
+      "source": "牛乳",
+      "target": "Milk",
+      "status": "translated",
+      "source_hash": 353852995,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_008",
+      "source": "凛世、飲み物を買ってきたぞ",
+      "target": "Rinze, I brought us some drinks.",
+      "status": "translated",
+      "source_hash": 1317417363,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_009",
+      "source": "ありがとうございます……\nお気遣い……感謝いたします……",
+      "target": "Thank you very much…\nI am grateful… for your thoughtfulness…",
+      "status": "translated",
+      "source_hash": 1898624634,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_010",
+      "source": "（よし、凛世もすごく嬉しそうだ！）",
+      "target": "(Nice, Rinze looks really happy!)",
+      "status": "translated",
+      "source_hash": 419120299,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_011",
+      "source": "凛世、飲み物を買ってきたぞ",
+      "target": "Rinze, I brought us some drinks.",
+      "status": "translated",
+      "source_hash": 1317417363,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_012",
+      "source": "お汁粉……このようなものが……\nありがとうございます……",
+      "target": "Oshiruko… To find sweet red bean soup here…\nThank you very much…",
+      "status": "translated",
+      "source_hash": 3355729311,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_013",
+      "source": "（ふう、どうやら喜んでくれたみたいだ）",
+      "target": "(Phew, looks like she liked it.)",
+      "status": "translated",
+      "source_hash": 3649559163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_014",
+      "source": "凛世、飲み物を買ってきたぞ",
+      "target": "Rinze, I brought us some drinks.",
+      "status": "translated",
+      "source_hash": 1317417363,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_015",
+      "source": "ありがとう……ございます……",
+      "target": "Thank… you very much…",
+      "status": "translated",
+      "source_hash": 2599919538,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_B_20_08_016",
+      "source": "（うーん、あまり喜んでくれなかったみたいだ……）",
+      "target": "(Hmm, doesn't seem like she liked it much…)",
+      "status": "translated",
+      "source_hash": 1346126490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_C_30_01_001",
+      "source": "（凛世の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Rinze finished work, we decided to\nhead out for a little change of pace…)",
+      "status": "translated",
+      "source_hash": 250677403,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_C_30_01_002",
+      "source": "（もうこんな時間か……。\n凛世も楽しんでくれたようだな）",
+      "target": "(Look at the time already…\nLooks like Rinze enjoyed herself, too.)",
+      "status": "translated",
+      "source_hash": 1830934977,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_C_30_01_003",
+      "source": "本日は……\nありがとうございました……",
+      "target": "Thank you very much…\nfor today…",
+      "status": "translated",
+      "source_hash": 1961186867,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "Idolchr_0405_C_30_01_004",
+      "source": "充実した時を……\n過ごせました……",
+      "target": "I spent…\na most fulfilling time…",
+      "status": "translated",
+      "source_hash": 1814024092,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_A_01_00_001",
+      "source": "お？　あそこにいるのは凛世だな。\nおーい、凛世",
+      "target": "Oh? That's Rinze over there.\nHey, Rinze!",
+      "status": "translated",
+      "source_hash": 3356824965,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_A_01_00_002",
+      "source": "プロデューサーさま……\nおはようございます……",
+      "target": "Producer-sama…\nGood morning…",
+      "status": "translated",
+      "source_hash": 1418359408,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_A_01_00_003",
+      "source": "おはよう。\nルミナスの活動には慣れたか？",
+      "target": "Morning.\nHave you gotten used to LUMINOUS activities yet?",
+      "status": "translated",
+      "source_hash": 2048838798,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_A_01_00_004",
+      "source": "はい……\nみなさま……お優しく……",
+      "target": "Yes…\nEveryone has been… so very kind…",
+      "status": "translated",
+      "source_hash": 2439090384,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_A_01_00_005",
+      "source": "そうか。みんなでいいライブができるように、\n今日もレッスン頑張ろうな",
+      "target": "Glad to hear it. Let's work hard in today's\nlesson so we can put on a great live show.",
+      "status": "translated",
+      "source_hash": 2834594625,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_A_01_00_006",
+      "source": "はい……ご期待に沿えるよう……\n精進いたします……",
+      "target": "Yes… I shall devote myself…\nto living up to your expectations…",
+      "status": "translated",
+      "source_hash": 2072023722,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_A_01_00_007",
+      "source": "それじゃあ、事務所に行こうか",
+      "target": "All right then, let's head to the office.",
+      "status": "translated",
+      "source_hash": 889249758,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_B_02_00_001",
+      "source": "プロデューサーさま……",
+      "target": "Producer-sama…",
+      "status": "translated",
+      "source_hash": 3819874867,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_B_02_00_002",
+      "source": "凛世か。おはよう、今日もいい天気だな。\nなんだかいい１日になりそうだ",
+      "target": "Oh, Rinze. Morning—great weather today, isn't\nit? Feels like it's going to be a good day.",
+      "status": "translated",
+      "source_hash": 232491845,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_B_02_00_003",
+      "source": "はい……\n行く雲も……背をあたためる……",
+      "target": "Yes…\nEven the drifting clouds… warm our backs…",
+      "status": "translated",
+      "source_hash": 2156561697,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_B_02_00_004",
+      "source": "暖かな日に……なりましょう……",
+      "target": "It shall surely be… a gentle, warm day…",
+      "status": "translated",
+      "source_hash": 4135240340,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_B_02_00_005",
+      "source": "（凛世、なんだか機嫌がよさそうだな）",
+      "target": "(Rinze seems to be in a great mood.)",
+      "status": "translated",
+      "source_hash": 67340863,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_B_02_00_006",
+      "source": "（凛世の調子を活かせるように、\n今日も１日頑張ろう！）",
+      "target": "(Let's make the most of her good spirits\nand give today our all!)",
+      "status": "translated",
+      "source_hash": 486405279,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_C_03_00_001",
+      "source": "あの……\nプロデューサーさま……",
+      "target": "Excuse me…\nProducer-sama…",
+      "status": "translated",
+      "source_hash": 2577657545,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_C_03_00_002",
+      "source": "ん？　どうした、凛世",
+      "target": "Hm? What is it, Rinze?",
+      "status": "translated",
+      "source_hash": 2870853807,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_C_03_00_003",
+      "source": "いつも……\nお導きに……感謝しております……",
+      "target": "As always…\nI am deeply grateful… for your guidance…",
+      "status": "translated",
+      "source_hash": 2846874681,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_C_03_00_004",
+      "source": "お、おお……ありがとう。\nでも急にどうしたんだ？",
+      "target": "O-Oh, thank you…\nWait, what brought this on all of a sudden?",
+      "status": "translated",
+      "source_hash": 955958177,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_C_03_00_005",
+      "source": "いえ……\n日頃の気持ちを……",
+      "target": "Nothing in particular…\nSimply what I feel each day…",
+      "status": "translated",
+      "source_hash": 2968485730,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_C_03_00_006",
+      "source": "これからも凛世を……\nよろしくお願いいたします……",
+      "target": "Please continue…\nto look after Rinze…",
+      "status": "translated",
+      "source_hash": 2691907154,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_C_03_00_007",
+      "source": "そうだったのか……。\nこちらこそ、これからもよろしくな",
+      "target": "I see…\nSame here—let's keep doing our best together.",
+      "status": "translated",
+      "source_hash": 2373678834,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_D_01_00_001",
+      "source": "おはようございます……",
+      "target": "Good morning…",
+      "status": "translated",
+      "source_hash": 2730246623,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_D_01_01_001",
+      "source": "おはようございます……\n共に、事務所にまいりましょう……",
+      "target": "Good morning…\nShall we walk to the office together…?",
+      "status": "translated",
+      "source_hash": 629530677,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_E_02_00_001",
+      "source": "本日は……お疲れ様でした……",
+      "target": "Thank you…\nfor your hard work today…",
+      "status": "translated",
+      "source_hash": 4253441101,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "runintochr_0405_E_02_01_001",
+      "source": "お先に……失礼いたします……",
+      "target": "Excuse me…\nI shall take my leave first…",
+      "status": "translated",
+      "source_hash": 3204201613,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_001",
+      "source": "（凛世が新しい少女コミック『月刊こいまじ』の\nＰＲアイドルに選ばれた）",
+      "target": "(Rinze was chosen as the PR idol for a brand-new\nshoujo comic magazine, Monthly Koimaji.)",
+      "status": "translated",
+      "source_hash": 1272325439,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_002",
+      "source": "よしっ、凛世の好きな少女漫画のＰＲだ。\n気合入れて頑張っていこうな！",
+      "target": "All right, PR for your favorite shoujo manga!\nLet's get fired up and give it our best!",
+      "status": "translated",
+      "source_hash": 1310261209,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_003",
+      "source": "はい……\nよろしくお願い致します……",
+      "target": "Yes…\nI am in your care…",
+      "status": "translated",
+      "source_hash": 1164204626,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_004",
+      "source": "そういえば、トークショーの中で、どの少女漫画が\nオススメかって、質問があるみたいだけど……",
+      "target": "By the way, during the talk show, they're going\nto ask which shoujo manga you'd recommend…",
+      "status": "translated",
+      "source_hash": 3402137326,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_005",
+      "source": "はい……\nそのように……",
+      "target": "Yes…\nSo I heard…",
+      "status": "translated",
+      "source_hash": 1525820189,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_006",
+      "source": "凛世の答えは決まっているのか？",
+      "target": "Have you decided on your answer yet?",
+      "status": "translated",
+      "source_hash": 2019010929,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_007",
+      "source": "それを……\n考えていたのですが……",
+      "target": "I have been…\npondering that very question…",
+      "status": "translated",
+      "source_hash": 4257894611,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_008",
+      "source": "なるほど。まだ考えがまとまっていない感じか……",
+      "target": "I see. Still trying to\nnarrow down your thoughts…",
+      "status": "translated",
+      "source_hash": 3941731059,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_009",
+      "source": "コミック誌とは……",
+      "target": "A comic magazine is…",
+      "status": "translated",
+      "source_hash": 2477020103,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_010",
+      "source": "様々な……物語が……\n繚乱と咲き誇る場所……",
+      "target": "a garden where all manner of tales…\nbloom in dazzling profusion…",
+      "status": "translated",
+      "source_hash": 536491002,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_011",
+      "source": "確かに難しいかもしれないな。\nそれじゃ、ここは……",
+      "target": "Yeah, that does make it tough to pick.\nAll right, in that case…",
+      "status": "translated",
+      "source_hash": 256948528,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_012",
+      "source": "熱血もの",
+      "target": "Hot-blooded",
+      "status": "translated",
+      "source_hash": 3946795752,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_013",
+      "source": "王道もの",
+      "target": "Classic romance",
+      "status": "translated",
+      "source_hash": 698418740,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_014",
+      "source": "ミステリーもの",
+      "target": "Mystery",
+      "status": "translated",
+      "source_hash": 3328757630,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_015",
+      "source": "コメディもの",
+      "target": "Comedy",
+      "status": "translated",
+      "source_hash": 36206227,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_016",
+      "source": "熱血恋愛ものなんてどうだ？\nなかなか無いジャンルだし、斬新かもしれない",
+      "target": "How about a hot-blooded romance? You don't see\nthat blend often—it might feel fresh.",
+      "status": "translated",
+      "source_hash": 784123878,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_017",
+      "source": "少女漫画に……\nそのような様式を……",
+      "target": "Introducing such a style…\ninto shoujo manga…",
+      "status": "translated",
+      "source_hash": 3725737221,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_018",
+      "source": "貴重なご意見……\nありがとうございます……",
+      "target": "Thank you…\nfor your valuable insight…",
+      "status": "translated",
+      "source_hash": 3721326892,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_019",
+      "source": "心が熱くなるような……\n熱血恋愛ものも……",
+      "target": "A fiery romance…\nthat sets the heart ablaze…",
+      "status": "translated",
+      "source_hash": 2294537545,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_020",
+      "source": "（凛世の言葉に、ファンたちは少女漫画の魅力に\n引き込まれていったようだ！）",
+      "target": "(Drawn in by Rinze's words, the fans became\ncompletely captivated by shoujo manga's charm!)",
+      "status": "translated",
+      "source_hash": 1180926301,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_021",
+      "source": "（店頭の『月刊こいまじ』は即完売となり、\n凛世のＰＲは大成功となった！）",
+      "target": "(Copies of Monthly Koimaji sold out in stores,\nmaking Rinze's PR campaign a massive success!)",
+      "status": "translated",
+      "source_hash": 3400819653,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_022",
+      "source": "やっぱりここは王道の恋愛ものがいいんじゃないか？",
+      "target": "Still, wouldn't a classic romance\nbe the best fit here?",
+      "status": "translated",
+      "source_hash": 3413326742,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_023",
+      "source": "はい……\nではそのように……",
+      "target": "Yes…\nI shall speak of that, then…",
+      "status": "translated",
+      "source_hash": 2971003091,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_024",
+      "source": "お互いを恋慕うふたりが……\n想いを通じ合わせる……",
+      "target": "Two souls who yearn for one another…\nfinally sharing their feelings…",
+      "status": "translated",
+      "source_hash": 1250976613,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_025",
+      "source": "（王道の少女漫画について淡々と語る凛世……。\nファンたちは凛世の言葉に、真剣に耳を傾けている）",
+      "target": "(Rinze spoke calmly about classic shoujo\nmanga… Fans listened intently to every word.)",
+      "status": "translated",
+      "source_hash": 2846295436,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_026",
+      "source": "（凛世のファンたちの間で『月刊こいまじ』は、\nブームとなり、雑誌の売れ行きは好調のようだ！）",
+      "target": "(Monthly Koimaji became a hit among Rinze's\nfans, and magazine sales are doing great!)",
+      "status": "translated",
+      "source_hash": 3779741151,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_027",
+      "source": "ミステリー恋愛ものはどうだ？　謎解きと恋……。\n二重の意味でドキドキハラハラを狙えると思うぞ",
+      "target": "How about mystery romance? Suspense and\nlove… It'd keep hearts racing twice over!",
+      "status": "translated",
+      "source_hash": 4234069762,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_028",
+      "source": "はい……\nそのように……申し上げます……",
+      "target": "Yes…\nI shall present it… just so…",
+      "status": "translated",
+      "source_hash": 3484495280,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_029",
+      "source": "（ミステリー恋愛について語る凛世……）",
+      "target": "(Rinze spoke about mystery romance…)",
+      "status": "translated",
+      "source_hash": 956416562,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_030",
+      "source": "（しかし、トリックの内容を明かせない為、\nファンの反応はイマイチだった……）",
+      "target": "(However, since she couldn't spoil any tricks,\nthe fans' reaction was lukewarm…)",
+      "status": "translated",
+      "source_hash": 2400349646,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_031",
+      "source": "コメディ恋愛ものはどうだ？\nキュンとするやり取りの中にも、ひと笑いある感じだ",
+      "target": "How about a romantic comedy?\nSweet moments mixed with a good laugh.",
+      "status": "translated",
+      "source_hash": 2378762311,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_032",
+      "source": "ひと笑い……\nはい……わかりました……",
+      "target": "A good laugh…\nYes… I understand…",
+      "status": "translated",
+      "source_hash": 1027029643,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_033",
+      "source": "（コメディ恋愛について、\nややぎこちなく語る凛世……）",
+      "target": "(Rinze spoke rather stiffly\nabout romantic comedy…)",
+      "status": "translated",
+      "source_hash": 3826577490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_034",
+      "source": "（凛世はコメディをうまく表現することができず、\n来てくれた人にトークの内容が伝わらなかった……）",
+      "target": "(Unable to convey the comedic timing well,\nher talk failed to connect with the audience…)",
+      "status": "translated",
+      "source_hash": 1909942447,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_035",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_A_01_00_036",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. We'll nail it next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_001",
+      "source": "（今日は凛世が『アイドル一芸の道』という番組に、\nゲスト出演することになった）",
+      "target": "(Today, Rinze is guesting on a show called\n\"An Idol's One-Talent Path.\")",
+      "status": "translated",
+      "source_hash": 761951850,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_002",
+      "source": "凛世、番組で披露する『道』をなににするか、\nもう決まったか？",
+      "target": "Rinze, have you picked which traditional \"Path\"\nyou'll demonstrate on the show?",
+      "status": "translated",
+      "source_hash": 1655390410,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_003",
+      "source": "いえ……\n考えあぐねて……いるところです……",
+      "target": "No…\nI am still… struggling to decide…",
+      "status": "translated",
+      "source_hash": 753935984,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_004",
+      "source": "そうか。それじゃ今のうちに決めないとな。\nちなみに凛世はなにができるんだったか？",
+      "target": "Gotcha. Better decide soon, then.\nRemind me what all you've trained in?",
+      "status": "translated",
+      "source_hash": 951834453,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_005",
+      "source": "華道に茶道……\n香道に書道……",
+      "target": "Flower arranging, tea ceremony…\nIncense appreciation, and calligraphy…",
+      "status": "translated",
+      "source_hash": 662470939,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_006",
+      "source": "稽古を……\n受けておりました……",
+      "target": "I have taken…\nlessons in each of them…",
+      "status": "translated",
+      "source_hash": 3780864655,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_007",
+      "source": "なるほど。\nそれじゃあ、その中だったら……",
+      "target": "I see.\nOut of those, then…",
+      "status": "translated",
+      "source_hash": 3035916063,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_008",
+      "source": "華道",
+      "target": "Flower arranging",
+      "status": "translated",
+      "source_hash": 2726756471,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_009",
+      "source": "香道",
+      "target": "Incense appreciation",
+      "status": "translated",
+      "source_hash": 186014688,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_010",
+      "source": "茶道",
+      "target": "Tea ceremony",
+      "status": "translated",
+      "source_hash": 3151326528,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_011",
+      "source": "書道",
+      "target": "Calligraphy",
+      "status": "translated",
+      "source_hash": 2237772277,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_012",
+      "source": "華道なら、華やかでテレビ向きなんじゃないか？\n俺も凛世の生けた花を見てみたいな",
+      "target": "Flower arranging looks vibrant and great on TV.\nI'd love to see an arrangement by you, too.",
+      "status": "translated",
+      "source_hash": 2179919947,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_013",
+      "source": "はい……\n鮮やかな生け花を……",
+      "target": "Yes…\nA vivid arrangement of flowers…",
+      "status": "translated",
+      "source_hash": 295163535,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_014",
+      "source": "この作品は……\nプロジェクトルミナスをモチーフに……",
+      "target": "This piece…\ntakes Project LUMINOUS as its motif…",
+      "status": "translated",
+      "source_hash": 2473889150,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_015",
+      "source": "（凛世はルミナスをイメージした、\n色鮮やかな生け花の作品を作ってみせた）",
+      "target": "(Rinze created a colorful flower arrangement\ninspired by LUMINOUS.)",
+      "status": "translated",
+      "source_hash": 1309474134,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_016",
+      "source": "（その美しさからスタジオから感嘆が聞こえ、\n番組は大いに盛り上がった！）",
+      "target": "(Gasps of awe echoed through the studio at its\nbeauty, making the broadcast a huge hit!)",
+      "status": "translated",
+      "source_hash": 2058902005,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_017",
+      "source": "香道はどうだ？\nめずらしいし、印象にも残りそうだから",
+      "target": "How about incense appreciation? It's rare,\nso it'll definitely leave an impression.",
+      "status": "translated",
+      "source_hash": 2268743859,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_018",
+      "source": "はい……\nそれでは香道を……",
+      "target": "Yes…\nThen incense appreciation it shall be…",
+      "status": "translated",
+      "source_hash": 1660555493,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_019",
+      "source": "香道では……\n香りを『聞く』と表現します……",
+      "target": "In incense appreciation…\nwe speak of \"listening\" to a fragrance…",
+      "status": "translated",
+      "source_hash": 1826453079,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_020",
+      "source": "（香道の奥深さとめずらしさから、\n凛世の言葉をみんなが聞き入っていた……）",
+      "target": "(Drawn in by its depth and rarity, everyone\nlistened intently to Rinze's explanation…)",
+      "status": "translated",
+      "source_hash": 2379077497,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_021",
+      "source": "（それに、お香の癒される香りがスタジオに漂い、\nリラックスムードで撮影ができた！）",
+      "target": "(The soothing scent filled the studio,\ncreating a wonderfully relaxed shoot!)",
+      "status": "translated",
+      "source_hash": 3333400145,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_022",
+      "source": "その中なら、茶道が視聴者にも\nとっつきやすいんじゃないか？",
+      "target": "Out of those, wouldn't tea ceremony\nbe the easiest for viewers to relate to?",
+      "status": "translated",
+      "source_hash": 1333348770,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_023",
+      "source": "ではみなさまに……\nお茶を……",
+      "target": "Allow me to serve…\ntea to everyone…",
+      "status": "translated",
+      "source_hash": 1660018260,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_024",
+      "source": "どうぞ……",
+      "target": "Please, go ahead…",
+      "status": "translated",
+      "source_hash": 3967013876,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_025",
+      "source": "（凛世の所作は美しかったが、他の出演者の足を\n正座でしびれさせてしまった……）",
+      "target": "(Rinze's etiquette was lovely, but sitting\nseiza made the other guests' legs go numb…)",
+      "status": "translated",
+      "source_hash": 2484488943,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_026",
+      "source": "（収録は一時中断となり、撮影が遅れてしまった。\n俺のアドバイスが良くなかったな……）",
+      "target": "(Filming had to pause, delaying the shoot.\nThat wasn't the best advice on my part…)",
+      "status": "translated",
+      "source_hash": 540956130,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_027",
+      "source": "書道はどうだ？　撮影のことを考えると、\n比較的、楽なパフォーマンスになりそうだしな",
+      "target": "How about calligraphy? For filming, it seems\nlike a fairly easy performance to pull off.",
+      "status": "translated",
+      "source_hash": 2473428567,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_028",
+      "source": "はい……\n普段通りに……",
+      "target": "Yes…\nJust as I always practice…",
+      "status": "translated",
+      "source_hash": 4051106009,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_029",
+      "source": "…………",
+      "target": "…",
+      "status": "translated",
+      "source_hash": 485520082,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_030",
+      "source": "（凛世の書は素晴らしいのだが……\n集中しているのか、凛世の動きが見られない）",
+      "target": "(Her brushwork is amazing, but she's so focused\nthat she's barely moving at all on camera.)",
+      "status": "translated",
+      "source_hash": 3552873544,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_031",
+      "source": "（黙々と書と向き合う姿は様にはなるが、\n番組としては不向きだと、お蔵入りになった……）",
+      "target": "(She looked poised writing silently, yet the\nsegment was deemed unfit for TV and shelved.)",
+      "status": "translated",
+      "source_hash": 3728373797,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_032",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_B_01_00_033",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. We'll nail it next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_001",
+      "source": "（今日はアイドル情報発信番組に、\n凛世が出演することになった）",
+      "target": "(Today, Rinze is appearing on an idol\nnews and spotlight program.)",
+      "status": "translated",
+      "source_hash": 3723358069,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_002",
+      "source": "えっと、番組内で旬の自分を\nアピールしてほしいって、台本には書いてあるな",
+      "target": "Let's see… The script says they want you\nto showcase who you are right now.",
+      "status": "translated",
+      "source_hash": 3586589884,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_003",
+      "source": "はい……",
+      "target": "Yes…",
+      "status": "translated",
+      "source_hash": 3238536165,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_004",
+      "source": "どんな風にアピールするか、もう決まったか？",
+      "target": "Have you decided how you\nwant to present yourself?",
+      "status": "translated",
+      "source_hash": 1904134853,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_005",
+      "source": "はい……\nいくつか考えが……",
+      "target": "Yes…\nI have a few ideas…",
+      "status": "translated",
+      "source_hash": 2076468295,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_006",
+      "source": "おっ、そうだったのか。\nなにについて話すか、ぜひ聞かせてくれないか",
+      "target": "Oh, really? Let's hear what you're planning\nto talk about.",
+      "status": "translated",
+      "source_hash": 3929557120,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_007",
+      "source": "凛世の……\n宝物について……",
+      "target": "About…\nRinze's greatest treasures…",
+      "status": "translated",
+      "source_hash": 4138885969,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_008",
+      "source": "宝物？",
+      "target": "Treasures?",
+      "status": "translated",
+      "source_hash": 3498776139,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_009",
+      "source": "凛世の傍にいてくれる人……\n支えてくれる人……",
+      "target": "Those who stay by Rinze's side…\nThose who support me…",
+      "status": "translated",
+      "source_hash": 1531083280,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_010",
+      "source": "なるほど。それは大切な宝物だな。\n凛世にとっての宝物といえば……",
+      "target": "I see. Those really are precious treasures.\nWhen it comes to yours, you mean…",
+      "status": "translated",
+      "source_hash": 322538211,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_011",
+      "source": "ルミナスのこと",
+      "target": "LUMINOUS",
+      "status": "translated",
+      "source_hash": 3640093509,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_012",
+      "source": "２８３プロのこと",
+      "target": "283Pro",
+      "status": "translated",
+      "source_hash": 2515635485,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_013",
+      "source": "家族のこと",
+      "target": "Your family",
+      "status": "translated",
+      "source_hash": 594209033,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_014",
+      "source": "俺のこと",
+      "target": "Me",
+      "status": "translated",
+      "source_hash": 1171949685,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_015",
+      "source": "ルミナスのことを話してくれるのか？　新しい仲間に\n出会って、凛世にも変化があっただろうし",
+      "target": "Talking about LUMINOUS? Meeting new comrades\nmust have brought new growth for you, too.",
+      "status": "translated",
+      "source_hash": 3404836195,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_016",
+      "source": "新しい仲間……\n良き話題かと……",
+      "target": "New comrades…\nA fitting topic indeed…",
+      "status": "translated",
+      "source_hash": 4247841988,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_017",
+      "source": "素晴らしい仲間との出会いは……\n凛世も活動の励みに……",
+      "target": "Meeting such wonderful companions…\nhas been an inspiration to Rinze…",
+      "status": "translated",
+      "source_hash": 767900103,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_018",
+      "source": "（凛世はゆっくりだが、\n頼もしい口調で、ルミナスの想いを語った）",
+      "target": "(Slowly yet firmly, Rinze spoke of her\ndeep feelings for LUMINOUS.)",
+      "status": "translated",
+      "source_hash": 1643420561,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_019",
+      "source": "（凛世の強い想いを知ったことで、\nルミナスへの愛が深まったファンが続出した！）",
+      "target": "(Touched by her earnest devotion, many fans\nfell even deeper in love with LUMINOUS!)",
+      "status": "translated",
+      "source_hash": 1483018056,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_020",
+      "source": "２８３プロのことを話してくれるのか？",
+      "target": "Are you going to talk about 283Pro?",
+      "status": "translated",
+      "source_hash": 4145555201,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_021",
+      "source": "はい……\nそれでしたら……",
+      "target": "Yes…\nIn that case…",
+      "status": "translated",
+      "source_hash": 1474324507,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_022",
+      "source": "今の凛世は……\n２８３プロでの……経験があってこそ……",
+      "target": "The Rinze standing here today…\nexists thanks to my time at 283Pro…",
+      "status": "translated",
+      "source_hash": 3655700253,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_023",
+      "source": "（凛世はなにかを思い出すように、\n２８３プロの想いを語った……）",
+      "target": "(As if recalling fond memories, Rinze spoke\nabout what 283Pro means to her…)",
+      "status": "translated",
+      "source_hash": 197581685,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_024",
+      "source": "（凛世の率直な思いに、\nファンも心を打たれたに違いない！）",
+      "target": "(Her heartfelt honesty couldn't help\nbut move the fans watching!)",
+      "status": "translated",
+      "source_hash": 3439742351,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_025",
+      "source": "家族のことを話してくれるのか？",
+      "target": "Are you going to talk about your family?",
+      "status": "translated",
+      "source_hash": 3437321967,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_026",
+      "source": "それが旬の凛世でしたら……\nはい、お話を……",
+      "target": "If that reflects Rinze as she is now…\nYes, I shall speak of them…",
+      "status": "translated",
+      "source_hash": 13598375,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_027",
+      "source": "呉服屋を営んでおり……\n代々継いできた家業……",
+      "target": "We run a kimono shop…\na family trade passed down for generations…",
+      "status": "translated",
+      "source_hash": 990714925,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_028",
+      "source": "（凛世のことではなく、\n凛世の家庭についての話になってしまった……）",
+      "target": "(Instead of focusing on Rinze herself,\nit turned into a segment about her household…)",
+      "status": "translated",
+      "source_hash": 2465061393,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_029",
+      "source": "（番組のコンセプトと異なると、\n別のモチーフで撮り直しとなった……）",
+      "target": "(Deemed off-concept for the show,\nwe had to reshoot with a different angle…)",
+      "status": "translated",
+      "source_hash": 2625403699,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_030",
+      "source": "俺のことはどうだ？",
+      "target": "What about talking about me?",
+      "status": "translated",
+      "source_hash": 2392560410,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_031",
+      "source": "プロデューサーさまが……\n仰るなら……",
+      "target": "If that is what…\nProducer-sama desires…",
+      "status": "translated",
+      "source_hash": 459961926,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_032",
+      "source": "（凛世は俺のことを話してくれたが、\nスタジオからのリアクションは冷たかった……）",
+      "target": "(Rinze spoke about me, just as asked,\nbut the studio gave it a chilly reception…)",
+      "status": "translated",
+      "source_hash": 2394267309,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_033",
+      "source": "（当然だが、俺のことでなく凛世の話をしようと、\n番組の構成から、やり直すことになった……）",
+      "target": "(Naturally, they wanted a segment on Rinze,\nnot me, so we had to redo the whole setup…)",
+      "status": "translated",
+      "source_hash": 219570240,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_034",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0405",
+      "key": "workchr_0405_C_01_00_035",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. We'll nail it next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    }
+  ]
+}

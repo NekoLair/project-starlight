@@ -1,0 +1,4939 @@
+{
+  "schema_version": 1,
+  "category": "sns_idol_contact_chr_0401",
+  "description": "Extracted from UE4 SNS DataTable idol_contact_chr_0401 (548 rows).",
+  "entries": [
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_001",
+      "source": "よろしくお願いします",
+      "target": "Nice to meet you",
+      "status": "translated",
+      "source_hash": 3946481101,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_001_0001",
+      "source": "大崎甜花です\nはじめてメッセージを送ります",
+      "target": "This is Tenka Osaki.\nIt's my first time sending a message.",
+      "status": "translated",
+      "source_hash": 2983875432,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_001_0002",
+      "source": "甜花のこと、ルミナスに選んでくれて\nありがとうございました",
+      "target": "Thank you so much for choosing Tenka\nfor LUMINOUS.",
+      "status": "translated",
+      "source_hash": 906926493,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_001_0003",
+      "source": "でも\n今日のレッスン、みんなすごくて",
+      "target": "Um…\nEveryone was so amazing in today's lesson.",
+      "status": "translated",
+      "source_hash": 756476163,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_001_0004",
+      "source": "甜花、みんなみたいにうまくできないから\nちょっと不安です",
+      "target": "Tenka can't do things as well as\neveryone else, so I'm a little worried.",
+      "status": "translated",
+      "source_hash": 2036368626,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_001_0005",
+      "source": "だけど、なーちゃんもいるし\n頑張ってみようと思います",
+      "target": "Still, Naa-chan is here too,\nso I'll try my best.",
+      "status": "translated",
+      "source_hash": 689674164,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_001_0006",
+      "source": "プロデューサーさん",
+      "target": "Producer-san,",
+      "status": "translated",
+      "source_hash": 1574435143,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_001_0007",
+      "source": "これからよろしくお願いします",
+      "target": "I'll be counting on you from now on.",
+      "status": "translated",
+      "source_hash": 758575169,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_002",
+      "source": "ゲーム友達",
+      "target": "Gaming friends",
+      "status": "translated",
+      "source_hash": 1702557523,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_002_0001",
+      "source": "プロデューサーさんは\nお花見、どうでしたか",
+      "target": "Producer-san,\nhow was the cherry blossom viewing?",
+      "status": "translated",
+      "source_hash": 860297861,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_002_0002",
+      "source": "甜花は、みんなと遊べて楽しかったです",
+      "target": "Tenka had lots of fun\nplaying with everyone.",
+      "status": "translated",
+      "source_hash": 3510513069,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_002_0003",
+      "source": "お菓子とか美味しいものがいっぱいで\n嬉しかったです",
+      "target": "There were so many snacks and yummy foods,\nso I was really happy.",
+      "status": "translated",
+      "source_hash": 2984736218,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_002_0004",
+      "source": "それに、ゲームが好きな人が\nたくさんいました",
+      "target": "And there were lots of people\nwho like video games too.",
+      "status": "translated",
+      "source_hash": 4177105772,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_002_0005",
+      "source": "甜花がやってるゲーム、みんなもやってて\nゲーム友達、いっぱい増えました",
+      "target": "Everyone plays the same games Tenka plays,\nso I made lots of gaming friends.",
+      "status": "translated",
+      "source_hash": 2617212646,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_002_0006",
+      "source": "これからは、亜美ちゃん、真美ちゃんは\n名前呼び…！",
+      "target": "From now on, I get to call Ami-chan\nand Mami-chan by their first names…!",
+      "status": "translated",
+      "source_hash": 2997860705,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_002_0007",
+      "source": "他の人とも、仲良くなれるように\n頑張ろうって思います",
+      "target": "I'll do my best to get along\nwith everyone else too.",
+      "status": "translated",
+      "source_hash": 471478412,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_003",
+      "source": "ライブ",
+      "target": "Live show",
+      "status": "translated",
+      "source_hash": 666106875,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_003_0001",
+      "source": "みんなとのデビューライブ\nすごく緊張しました",
+      "target": "I was super nervous for\nour debut live show with everyone.",
+      "status": "translated",
+      "source_hash": 560925647,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_003_0002",
+      "source": "甜花、\nみんなに迷惑かけないか不安だったけど",
+      "target": "Tenka was worried I'd cause trouble\nfor everyone, but…",
+      "status": "translated",
+      "source_hash": 1931932829,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_003_0003",
+      "source": "みんなやプロデューサーさんが\nいっぱい励ましてくれたから、頑張れました",
+      "target": "Everyone and you cheered me on so much,\nProducer-san, so I gave it my all.",
+      "status": "translated",
+      "source_hash": 920321058,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_003_0004",
+      "source": "ライブが始まったら、緊張もなくなってて",
+      "target": "Once the live show started,\nmy nerves went away too.",
+      "status": "translated",
+      "source_hash": 793765226,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_003_0005",
+      "source": "すごく楽しかったです",
+      "target": "It was super fun.",
+      "status": "translated",
+      "source_hash": 4288525652,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_003_0006",
+      "source": "あと、もうひとつ。。。",
+      "target": "Oh, and one more thing…",
+      "status": "translated",
+      "source_hash": 2387474596,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_003_0007",
+      "source": "終わったあと\nたくさん褒めてもらえて、嬉しかったです",
+      "target": "Getting praised so much afterward\nmade me really happy.",
+      "status": "translated",
+      "source_hash": 2833495170,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_004",
+      "source": "服",
+      "target": "Clothes",
+      "status": "translated",
+      "source_hash": 2662783588,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_004_0001",
+      "source": "今日のお仕事",
+      "target": "At today's job…",
+      "status": "translated",
+      "source_hash": 748503894,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_004_0002",
+      "source": "服を選ぶのが大変だった。。。",
+      "target": "Picking out clothes was so hard…",
+      "status": "translated",
+      "source_hash": 3237795993,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_004_0003",
+      "source": "今日もなーちゃんは大活躍でした",
+      "target": "Naa-chan was amazing again today.",
+      "status": "translated",
+      "source_hash": 1191289800,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_004_0004",
+      "source": "それに、城ヶ崎さんも…！",
+      "target": "And Jougasaki-san too…!",
+      "status": "translated",
+      "source_hash": 149627324,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_004_0005",
+      "source": "２人もだけど、ルミナスのみんなも\nおしゃれですごいです",
+      "target": "Not just those two—everyone in LUMINOUS\nis so stylish and amazing.",
+      "status": "translated",
+      "source_hash": 3239509229,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_004_0006",
+      "source": "今度、アドバイスもらおうかな…",
+      "target": "Maybe I'll ask for advice next time…",
+      "status": "translated",
+      "source_hash": 3880300033,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_005",
+      "source": "レポーター、できた",
+      "target": "I did the reporting",
+      "status": "translated",
+      "source_hash": 293761325,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_005_0001",
+      "source": "レポーターの大崎甜花です…！",
+      "target": "This is reporter Tenka Osaki…!",
+      "status": "translated",
+      "source_hash": 77360469,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_005_0002",
+      "source": "今日からみんなの取材が始まりました",
+      "target": "We started interviewing everyone today.",
+      "status": "translated",
+      "source_hash": 3161777074,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_005_0003",
+      "source": "緊張した…",
+      "target": "I was so nervous…",
+      "status": "translated",
+      "source_hash": 3783548799,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_005_0004",
+      "source": "でも、なーちゃんも励ましてくれたし\n四条さんたちも優しくしてくれて",
+      "target": "But Naa-chan cheered me on, and\nShijou-san and the others were so kind.",
+      "status": "translated",
+      "source_hash": 4268257321,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_005_0005",
+      "source": "お話もいっぱいできたし\nちゃんとレポーターできてたと思います",
+      "target": "We talked a lot, so I think\nI did a proper job as a reporter.",
+      "status": "translated",
+      "source_hash": 4090776262,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_005_0006",
+      "source": "カメラ役とか、他の役も大変そうだけど\n甜花、頑張ります！！！！",
+      "target": "Camera duty and the other roles look\ntough, but Tenka will do her best!!!!",
+      "status": "translated",
+      "source_hash": 4012219132,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_006",
+      "source": "甜花たちも",
+      "target": "Us too",
+      "status": "translated",
+      "source_hash": 779176277,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_006_0001",
+      "source": "ディアマントのこと",
+      "target": "About Diamant…",
+      "status": "translated",
+      "source_hash": 2314993487,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_006_0002",
+      "source": "急に出てきて、話題、\n持っていかれちゃった。。。。。",
+      "target": "They showed up all of a sudden\nand stole all the attention…",
+      "status": "translated",
+      "source_hash": 3086013917,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_006_0003",
+      "source": "でも、甜花たちだって…\nルミナスだって、盛り上がった",
+      "target": "But Tenka and the others…\nLUMINOUS got everyone excited too.",
+      "status": "translated",
+      "source_hash": 3684285463,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_006_0004",
+      "source": "たくさんレッスンしたし、オーディションも\nいつもより緊張しなかった",
+      "target": "We did lots of lessons, so I wasn't\nas nervous at the Audition as usual.",
+      "status": "translated",
+      "source_hash": 2433669752,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_006_0005",
+      "source": "みんなと頑張ってる成果、\nちゃんと出てる、はず",
+      "target": "All our hard work together\nmust be paying off… I think.",
+      "status": "translated",
+      "source_hash": 2510211806,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_006_0006",
+      "source": "プロデューサーさんから見て\nどうでしたか",
+      "target": "How did we look\nto you, Producer-san?",
+      "status": "translated",
+      "source_hash": 4006223100,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_006_0007",
+      "source": "ちゃんと上手くなってるなら、嬉しいです",
+      "target": "If I've really improved, I'm happy.",
+      "status": "translated",
+      "source_hash": 4112705092,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_007",
+      "source": "休憩中",
+      "target": "Taking a break",
+      "status": "translated",
+      "source_hash": 424142346,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0001",
+      "source": "お祭り、楽しかった…！",
+      "target": "The festival was so fun…!",
+      "status": "translated",
+      "source_hash": 2919946053,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0002",
+      "source": "あんなに大勢で行ったの、はじめて",
+      "target": "It's my first time going\nwith so many people.",
+      "status": "translated",
+      "source_hash": 3730756580,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0003",
+      "source": "でも、ちょっとはしゃぎすぎたかも",
+      "target": "Though maybe I got a bit too excited.",
+      "status": "translated",
+      "source_hash": 1716964255,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0004",
+      "source": "唐揚げ、ベビーカステラ、わたあめ、\n焼きラーメン",
+      "target": "Fried chicken, baby castella,\ncotton candy, yakiramen…",
+      "status": "translated",
+      "source_hash": 2458287040,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0005",
+      "source": "みんながたくさん食べさせてくれて、\n全部美味しかったです",
+      "target": "Everyone shared so much with me,\nand it was all delicious.",
+      "status": "translated",
+      "source_hash": 2504111054,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0006",
+      "source": "でも食べすぎて、お腹苦しい。。。。。",
+      "target": "But I ate too much and my tummy hurts…",
+      "status": "translated",
+      "source_hash": 3309129780,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0007",
+      "source": "なので、寝る前に\nなーちゃんと一緒に、柔軟体操中",
+      "target": "So before bed, I'm doing\nsome stretching with Naa-chan.",
+      "status": "translated",
+      "source_hash": 2895410859,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_007_0008",
+      "source": "なーちゃんも楽しかったって言ってます！",
+      "target": "Naa-chan said she had fun too!",
+      "status": "translated",
+      "source_hash": 830659311,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_008",
+      "source": "教えて欲しいです",
+      "target": "Please tell me",
+      "status": "translated",
+      "source_hash": 1146954653,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0001",
+      "source": "プロデューサーさん\n奥空さん、ルミナスやめちゃうの？",
+      "target": "Producer-san,\nis Okuzora-san really leaving LUMINOUS?",
+      "status": "translated",
+      "source_hash": 634987150,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0002",
+      "source": "奥空さんは、ルミナスの仲間で\n甜花の友達…",
+      "target": "Okuzora-san is a LUMINOUS teammate\nand Tenka's friend…",
+      "status": "translated",
+      "source_hash": 1671592907,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0003",
+      "source": "せっかく仲良くなって、\nレッスンも一緒に頑張ってきた",
+      "target": "We finally got close and worked so hard\nin lessons together.",
+      "status": "translated",
+      "source_hash": 974773517,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0004",
+      "source": "だから、急にお別れ、やだ。。。。",
+      "target": "So saying goodbye all of a sudden… no…",
+      "status": "translated",
+      "source_hash": 1844456610,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0005",
+      "source": "ゲームだって、途中でメンバー抜けたら\nなんか違う。。。。。。",
+      "target": "Even in a game, if a party member leaves\nmidway, it just feels wrong…",
+      "status": "translated",
+      "source_hash": 525295743,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0006",
+      "source": "プロデューサーさん\n甜花に何かできることありませんか",
+      "target": "Producer-san,\nis there anything Tenka can do?",
+      "status": "translated",
+      "source_hash": 2012905050,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0007",
+      "source": "甜花、いっぱい考えます",
+      "target": "Tenka will think really hard.",
+      "status": "translated",
+      "source_hash": 4100889071,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0008",
+      "source": "だから、プロデューサーさんも、\n一緒に考えてください",
+      "target": "So Producer-san,\nplease think with me too.",
+      "status": "translated",
+      "source_hash": 2561906156,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_008_0009",
+      "source": "お願いします",
+      "target": "Please.",
+      "status": "translated",
+      "source_hash": 2417822165,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_009",
+      "source": "次はもっと",
+      "target": "Better next time",
+      "status": "translated",
+      "source_hash": 1112619177,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0001",
+      "source": "サイン会\nファンのみんながあんなに近くて",
+      "target": "At the autograph session,\nthe fans were so close…",
+      "status": "translated",
+      "source_hash": 858374778,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0002",
+      "source": "ライブとか、オーディションより\nいっぱい緊張した。。。。",
+      "target": "I was even more nervous than\nat a live show or an Audition…",
+      "status": "translated",
+      "source_hash": 4285747123,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0003",
+      "source": "だから、少し失敗しちゃった…\nごめんなさい",
+      "target": "So I messed up a little…\nI'm sorry.",
+      "status": "translated",
+      "source_hash": 1771935895,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0004",
+      "source": "天海さんたちはすごかったです\n甜花も見習わないと…",
+      "target": "Amami-san and the others were amazing.\nTenka needs to learn from them…",
+      "status": "translated",
+      "source_hash": 3641240934,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0005",
+      "source": "でも、甜花たちに会いに来てくれる人が\nあんなにたくさんいて、ビックリしました",
+      "target": "Still, I was surprised so many people\ncame just to see us.",
+      "status": "translated",
+      "source_hash": 1891856648,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0006",
+      "source": "みんな嬉しそうに笑ってて、\n甜花も嬉しくて、笑いました",
+      "target": "Everyone was smiling so happily,\nso Tenka felt happy and smiled too.",
+      "status": "translated",
+      "source_hash": 4280319429,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0007",
+      "source": "甜花、今度は失敗しない！！！",
+      "target": "Tenka won't mess up next time!!!",
+      "status": "translated",
+      "source_hash": 3212127967,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_009_0008",
+      "source": "甜花の嬉しいって気持ちが\nみんなに伝わるように、頑張ります",
+      "target": "I'll do my best so everyone can feel\nhow happy Tenka is.",
+      "status": "translated",
+      "source_hash": 4279488328,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_010",
+      "source": "成長中",
+      "target": "Growing up",
+      "status": "translated",
+      "source_hash": 1280053841,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0001",
+      "source": "甜花、今日はうまく喋れました",
+      "target": "Tenka talked really well today.",
+      "status": "translated",
+      "source_hash": 2551468105,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0002",
+      "source": "あ、ハロウィンイベントのことです",
+      "target": "Oh, I mean at the Halloween event.",
+      "status": "translated",
+      "source_hash": 208055159,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0003",
+      "source": "サイン会の時は緊張して、\nちゃんとできなかったから",
+      "target": "I was so nervous at the autograph session\nand couldn't do it right, so…",
+      "status": "translated",
+      "source_hash": 2394172548,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0004",
+      "source": "なーちゃんとルミナスのみんなと\nトークの練習をいっぱいしました",
+      "target": "I practiced talking a whole lot\nwith Naa-chan and everyone in LUMINOUS.",
+      "status": "translated",
+      "source_hash": 627410147,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0005",
+      "source": "だから\n今日はあんまり緊張しなかった、です",
+      "target": "So today…\nI wasn't very nervous at all.",
+      "status": "translated",
+      "source_hash": 558104738,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0006",
+      "source": "安部さんが、ファンのみんなから\nいっぱい元気をもらえましたって",
+      "target": "Abe-san said she got lots of energy\nfrom all the fans.",
+      "status": "translated",
+      "source_hash": 383521372,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0007",
+      "source": "甜花も同じ気持ちです！！",
+      "target": "Tenka feels the exact same way!!",
+      "status": "translated",
+      "source_hash": 4181468627,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_010_0008",
+      "source": "ファンのみんなとの交流\nこれからもたくさんやりたいです",
+      "target": "I want to spend lots more time\nconnecting with the fans.",
+      "status": "translated",
+      "source_hash": 3695024830,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_011",
+      "source": "楽しいライブ",
+      "target": "A fun live show",
+      "status": "translated",
+      "source_hash": 3378056392,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_011_0001",
+      "source": "最終選考会お疲れさまでした",
+      "target": "Great work at the final selection.",
+      "status": "translated",
+      "source_hash": 635332117,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_011_0002",
+      "source": "ルミナスのみんなとのライブ、\n数えてみたらもう何回もしてて",
+      "target": "When I counted, we've already done\nso many live shows with LUMINOUS.",
+      "status": "translated",
+      "source_hash": 3143612681,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_011_0003",
+      "source": "でもみんな、今日のライブが今までで\n一番楽しそうでした",
+      "target": "Even so, everyone looked like they had\nthe most fun ever at today's live show.",
+      "status": "translated",
+      "source_hash": 1458842735,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_011_0004",
+      "source": "みんなが楽しそうだと、\n甜花ももっと楽しくなる",
+      "target": "When everyone is having fun,\nTenka has even more fun too.",
+      "status": "translated",
+      "source_hash": 2521675270,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_011_0005",
+      "source": "甜花、みんなのことも、\nみんなとのライブも、大好き",
+      "target": "Tenka loves everyone,\nand loves doing live shows with everyone.",
+      "status": "translated",
+      "source_hash": 3647322407,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_011_0006",
+      "source": "ルミナスなら、最後のステージも\nもっと良くなると思います",
+      "target": "With LUMINOUS, I think our final stage\nwill be even better.",
+      "status": "translated",
+      "source_hash": 230830419,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_011_0007",
+      "source": "緊張は、やっぱりするけど\nでも、それ以上に楽しみです…！",
+      "target": "I'll still be nervous, of course,\nbut I'm even more excited…!",
+      "status": "translated",
+      "source_hash": 1140412065,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_012",
+      "source": "クリスマス！！",
+      "target": "Christmas!!",
+      "status": "translated",
+      "source_hash": 2814209792,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_012_0001",
+      "source": "今日のパーティー、\nとっても楽しかった",
+      "target": "Today's party\nwas so much fun.",
+      "status": "translated",
+      "source_hash": 997664292,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_012_0002",
+      "source": "美味しいケーキも、たくさん",
+      "target": "There was lots of delicious cake too.",
+      "status": "translated",
+      "source_hash": 2452564156,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_012_0003",
+      "source": "他にも色々",
+      "target": "And lots of other things.",
+      "status": "translated",
+      "source_hash": 95318757,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_012_0004",
+      "source": "準備してくれて、ありがとうございました",
+      "target": "Thank you for preparing everything.",
+      "status": "translated",
+      "source_hash": 2338554103,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_012_0005",
+      "source": "スターリットドームに向けて\nパワーチャージできました！",
+      "target": "I'm all powered up\nfor the Starlit Dome!",
+      "status": "translated",
+      "source_hash": 2624675358,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_012_0007",
+      "source": "甜花の眠っている力が覚醒するくらい",
+      "target": "Enough to awaken Tenka's dormant power.",
+      "status": "translated",
+      "source_hash": 3800290942,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_012_0008",
+      "source": "本番も、ルミナスのみんなと一緒に\n楽しんできます！！！！！！",
+      "target": "I'll have a blast at the big show\nwith everyone in LUMINOUS!!!!!!",
+      "status": "translated",
+      "source_hash": 2067037633,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_013",
+      "source": "これからも",
+      "target": "From now on too",
+      "status": "translated",
+      "source_hash": 2571892710,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0001",
+      "source": "プロデューサーさん\nルミナス、解散しちゃう…",
+      "target": "Producer-san,\nLUMINOUS is disbanding…",
+      "status": "translated",
+      "source_hash": 2544150453,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0002",
+      "source": "ルミナスに入るのが決まった時は、\n不安だったけど",
+      "target": "When it was decided I'd join LUMINOUS,\nI was worried, but…",
+      "status": "translated",
+      "source_hash": 929869395,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0003",
+      "source": "プロデューサーさんが選んでくれたおかげで\nみんなと友達になれました",
+      "target": "Thanks to Producer-san choosing me,\nI became friends with everyone.",
+      "status": "translated",
+      "source_hash": 4126119470,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0004",
+      "source": "アイドルとしても、成長できた…\nと、思う",
+      "target": "I grew as an idol too…\nI think.",
+      "status": "translated",
+      "source_hash": 1592272492,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0005",
+      "source": "だから、お別れするの本当は寂しい。。。。",
+      "target": "So saying goodbye makes me really sad…",
+      "status": "translated",
+      "source_hash": 2321842929,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0006",
+      "source": "でも、全部終わりじゃないです",
+      "target": "Still, it's not the end of everything.",
+      "status": "translated",
+      "source_hash": 194248223,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0007",
+      "source": "今度、亜美ちゃんたちと遊ぶ約束を\nしました。オンラインゲームも一緒にやる！",
+      "target": "I made plans to hang out with Ami-chan and\nthe others. We'll play online games too!",
+      "status": "translated",
+      "source_hash": 2710140085,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0008",
+      "source": "他のみんなとも、いっぱい約束した",
+      "target": "I made lots of plans\nwith everyone else too.",
+      "status": "translated",
+      "source_hash": 815747286,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_013_0009",
+      "source": "楽しみです",
+      "target": "I'm looking forward to it.",
+      "status": "translated",
+      "source_hash": 2753146088,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_014",
+      "source": "超えられる",
+      "target": "We can surpass it",
+      "status": "translated",
+      "source_hash": 345928885,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0001",
+      "source": "最後のステージ",
+      "target": "The final stage…",
+      "status": "translated",
+      "source_hash": 471809933,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0002",
+      "source": "今まで見たことないくらい、\nすごいステージだった…！",
+      "target": "It was an amazing stage\nlike nothing I've ever seen before…!",
+      "status": "translated",
+      "source_hash": 3906754156,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0003",
+      "source": "歌もダンスも、ディアマントとのステージも\nファンの人たちの応援も、全部",
+      "target": "The singing, dance, performing with\nDiamant, the fans' cheers—everything.",
+      "status": "translated",
+      "source_hash": 370173257,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0004",
+      "source": "今でも、ドキドキしてる",
+      "target": "My heart is still pounding.",
+      "status": "translated",
+      "source_hash": 1773762016,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0005",
+      "source": "あんなにすごいステージ、知っちゃったから\nこの先、超えられるかちょっと心配。。。",
+      "target": "Now that I know a stage that amazing,\nI'm a bit worried if I can ever top it…",
+      "status": "translated",
+      "source_hash": 363377900,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0006",
+      "source": "でも、甜花はプロデューサーさんと\nルミナスのみんなのおかげで成長できました",
+      "target": "But Tenka was able to grow thanks to\nProducer-san and everyone in LUMINOUS.",
+      "status": "translated",
+      "source_hash": 266604359,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0007",
+      "source": "ありがとうございます！！！！",
+      "target": "Thank you so much!!!!",
+      "status": "translated",
+      "source_hash": 2927492995,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0008",
+      "source": "これからも頑張って、いっぱいレッスンして",
+      "target": "I'll keep working hard\nand take lots of lessons,",
+      "status": "translated",
+      "source_hash": 70546464,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_014_0009",
+      "source": "またいつか、ルミナスのみんなと\n今日以上のライブをしたいです！！",
+      "target": "so someday I can do an even better\nlive show with LUMINOUS!!",
+      "status": "translated",
+      "source_hash": 35352289,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_015",
+      "source": "見つけられるかな",
+      "target": "Can I find it?",
+      "status": "translated",
+      "source_hash": 3724881924,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0001",
+      "source": "プロデューサーさん、お疲れさまです",
+      "target": "Producer-san, great work today.",
+      "status": "translated",
+      "source_hash": 879730789,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0002",
+      "source": "今日は急に変な質問しちゃって、\nごめんなさい",
+      "target": "I'm sorry for asking such a weird\nquestion out of nowhere today.",
+      "status": "translated",
+      "source_hash": 3399113306,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0003",
+      "source": "甜花、なんにもできないのは本当だし\n選んでもらったのが、不思議だったから",
+      "target": "It's true Tenka can't do anything,\nso I wondered why you chose me.",
+      "status": "translated",
+      "source_hash": 1086471634,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0004",
+      "source": "でも、ちゃんと答えてくれて\nありがとうございました",
+      "target": "Still, thank you for\nanswering me properly.",
+      "status": "translated",
+      "source_hash": 2205254058,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0005",
+      "source": "今でも自信はないけど\nプロデューサーさんが言ってたこと…",
+      "target": "I still don't have confidence, but\nwhat Producer-san said…",
+      "status": "translated",
+      "source_hash": 1314171304,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0006",
+      "source": "新しい何か、見つけられたらって\n甜花も、そう思いました",
+      "target": "Tenka hopes I can find\nsomething new too.",
+      "status": "translated",
+      "source_hash": 3709037532,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0007",
+      "source": "これから頑張ります",
+      "target": "I'll do my best from now on.",
+      "status": "translated",
+      "source_hash": 1971505019,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_015_0008",
+      "source": "よろしくお願いします",
+      "target": "I'm counting on you.",
+      "status": "translated",
+      "source_hash": 3946481101,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_016",
+      "source": "今度",
+      "target": "Next time",
+      "status": "translated",
+      "source_hash": 2488455121,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_016_0001",
+      "source": "プロデューサーさんがゲームに興味あるって\n分かって、嬉しかったです",
+      "target": "I was really happy to hear\nProducer-san is interested in games.",
+      "status": "translated",
+      "source_hash": 4286946357,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_016_0002",
+      "source": "おすすめのゲーム\n今日話したもの以外にもいっぱいあります",
+      "target": "I have lots more game recommendations\nbesides the ones we talked about today.",
+      "status": "translated",
+      "source_hash": 2785147459,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_016_0003",
+      "source": "パズルゲーム、パーティーゲーム、\nシミュレーションゲーム",
+      "target": "Puzzle games, party games,\nsimulation games…",
+      "status": "translated",
+      "source_hash": 3804552797,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_016_0004",
+      "source": "プロデューサーさんと一緒にできそうなの、\n今度事務所に持っていきます",
+      "target": "I'll bring some we can play together\nto the office next time, Producer-san.",
+      "status": "translated",
+      "source_hash": 2805774097,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_016_0005",
+      "source": "甜花、\nゲームのことならたくさん話せる",
+      "target": "Tenka can talk a whole lot\nwhen it comes to games.",
+      "status": "translated",
+      "source_hash": 1616964731,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_016_0006",
+      "source": "だから、プロデューサーさんだけじゃなくて\nルミナスのみんなとも",
+      "target": "So not just with Producer-san,\nbut with everyone in LUMINOUS too…",
+      "status": "translated",
+      "source_hash": 1301469310,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_016_0007",
+      "source": "ゲームの話をしたら、\nもっと仲良くなれますか？",
+      "target": "If I talk about games,\ncan we become even closer?",
+      "status": "translated",
+      "source_hash": 1995349785,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_017",
+      "source": "もっと頑張る！！",
+      "target": "I'll try harder!!",
+      "status": "translated",
+      "source_hash": 2774620718,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0001",
+      "source": "プロデューサーさん\n今日は、励ましてくれてありがとう",
+      "target": "Producer-san,\nthank you for cheering me on today.",
+      "status": "translated",
+      "source_hash": 4277380785,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0002",
+      "source": "甜花、もうちょっと頑張ってみる",
+      "target": "Tenka will try a little harder.",
+      "status": "translated",
+      "source_hash": 1167719464,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0003",
+      "source": "だから今日、さっそく残って\n自主レッスンをしました",
+      "target": "So today, I stayed behind right away\nto do a solo lesson.",
+      "status": "translated",
+      "source_hash": 23787628,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0004",
+      "source": "なーちゃんも２人で特訓しようって\n一緒に残ってくれた",
+      "target": "Naa-chan stayed behind with me too, saying\nwe should do special training together.",
+      "status": "translated",
+      "source_hash": 540554061,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0005",
+      "source": "なーちゃん、やっぱり優しい。。",
+      "target": "Naa-chan really is so kind…",
+      "status": "translated",
+      "source_hash": 1994143899,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0006",
+      "source": "終わったあと\n寄り道して、ご褒美を買いました",
+      "target": "Afterward, we made a detour\nand bought ourselves a reward.",
+      "status": "translated",
+      "source_hash": 1659919853,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0007",
+      "source": "いちご大福…！！",
+      "target": "Strawberry daifuku…!!",
+      "status": "translated",
+      "source_hash": 2407072720,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_017_0008",
+      "source": "なーちゃんと一緒に食べてます",
+      "target": "I'm eating it with Naa-chan right now.",
+      "status": "translated",
+      "source_hash": 1089256326,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_018",
+      "source": "みんなとゲーム",
+      "target": "Games with everyone",
+      "status": "translated",
+      "source_hash": 3416338314,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_018_0001",
+      "source": "今日は、春日さんと伊吹さんと一緒に\nたくさん遊びました",
+      "target": "Today I played a whole lot\nwith Kasuga-san and Ibuki-san.",
+      "status": "translated",
+      "source_hash": 936850034,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_018_0002",
+      "source": "春日さんが撮ってくれた写真\nプロデューサーさんにも送ります",
+      "target": "I'll send Producer-san the photo\nKasuga-san took too.",
+      "status": "translated",
+      "source_hash": 1897290402,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_018_0003",
+      "source": "あのゲーム、すごく盛り上がったから\n今度は他のみんなともやりたいです",
+      "target": "That game was so exciting, I want to\nplay it with everyone else next time.",
+      "status": "translated",
+      "source_hash": 1088267931,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_018_0004",
+      "source": "それまでに、\n甜花ももっと練習しないと！",
+      "target": "Tenka needs to practice more\nbefore then!",
+      "status": "translated",
+      "source_hash": 1430707154,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_018_0005",
+      "source": "でも、今日はちょっと無理",
+      "target": "Not today, though…",
+      "status": "translated",
+      "source_hash": 2078555196,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_018_0006",
+      "source": "たくさん走ったから、スタミナ不足",
+      "target": "I ran so much, I'm out of stamina.",
+      "status": "translated",
+      "source_hash": 1719669586,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_018_0007",
+      "source": "今日は早く寝て、明日から頑張ります",
+      "target": "I'll sleep early today\nand try hard tomorrow.",
+      "status": "translated",
+      "source_hash": 4289195013,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_019",
+      "source": "ありがとうございました",
+      "target": "Thank you very much",
+      "status": "translated",
+      "source_hash": 3117797199,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_019_0001",
+      "source": "甜花、今日も落ち込んじゃって\nごめんなさい",
+      "target": "Sorry Tenka got down on herself\nagain today.",
+      "status": "translated",
+      "source_hash": 654295505,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_019_0002",
+      "source": "でも、お話聞いてもらえて嬉しかったです",
+      "target": "Still, I was happy you listened to me.",
+      "status": "translated",
+      "source_hash": 4002962448,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_019_0003",
+      "source": "アイドル頑張ります",
+      "target": "I'll do my best as an idol.",
+      "status": "translated",
+      "source_hash": 1298819233,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_019_0004",
+      "source": "甜花らしいアイドルは、\nまだわからないけど",
+      "target": "I still don't know what kind of idol\nfits Tenka, though…",
+      "status": "translated",
+      "source_hash": 3474792281,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_019_0005",
+      "source": "甜花も、みんなみたいな\nキラキラしたアイドルになりたいから",
+      "target": "Tenka wants to become a sparkling idol\nlike everyone else too.",
+      "status": "translated",
+      "source_hash": 119238551,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_019_0006",
+      "source": "プロデューサーさん\n明日からも、よろしくお願いします",
+      "target": "Producer-san, I'll be counting on\nyou tomorrow too.",
+      "status": "translated",
+      "source_hash": 3295769890,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_020",
+      "source": "考え中。。",
+      "target": "Thinking…",
+      "status": "translated",
+      "source_hash": 3441664440,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0001",
+      "source": "プロデューサーさん\n甜花、やっぱりダメだった…",
+      "target": "Producer-san,\nTenka couldn't do it after all…",
+      "status": "translated",
+      "source_hash": 3704970505,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0002",
+      "source": "なーちゃんに頼らないで、\nひとりで頑張ろうって思ったのに",
+      "target": "I wanted to try hard on my own\nwithout relying on Naa-chan, but…",
+      "status": "translated",
+      "source_hash": 3911136303,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0003",
+      "source": "宿題、どうしても終わらなくて\nなーちゃん、いっぱい手伝ってくれた",
+      "target": "I just couldn't finish my homework,\nso Naa-chan helped me a whole lot.",
+      "status": "translated",
+      "source_hash": 2359573054,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0004",
+      "source": "甜花、やっぱりなんもできない…",
+      "target": "Tenka really can't do anything…",
+      "status": "translated",
+      "source_hash": 3163343334,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0005",
+      "source": "だから、頑張らないと",
+      "target": "So I have to try harder.",
+      "status": "translated",
+      "source_hash": 2945958892,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0006",
+      "source": "少しずつ、ひとりでできるように",
+      "target": "Little by little, so I\ncan do things alone.",
+      "status": "translated",
+      "source_hash": 18336665,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0007",
+      "source": "それに、プロデューサーさんが言ってた\n安心できる場所、作らないと",
+      "target": "And I need to make that safe space\nProducer-san talked about.",
+      "status": "translated",
+      "source_hash": 3619548877,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_020_0008",
+      "source": "考えてることあるから\nまとまったら教えます",
+      "target": "I have an idea, so I'll tell you\nonce I sort it out.",
+      "status": "translated",
+      "source_hash": 3627665145,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_021",
+      "source": "これで安心",
+      "target": "Now I feel safe",
+      "status": "translated",
+      "source_hash": 1843579589,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_021_0001",
+      "source": "事務所にデビ太郎がいるの\nすごく安心する",
+      "target": "Having Debitaro at the office\nmakes me feel so safe.",
+      "status": "translated",
+      "source_hash": 2736871153,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_021_0002",
+      "source": "許可してくれて、ありがとう",
+      "target": "Thank you for allowing it.",
+      "status": "translated",
+      "source_hash": 672482321,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_021_0003",
+      "source": "甜花の落ち着く場所、増えたから\nできることも増やしていきます",
+      "target": "Now that Tenka has another cozy spot,\nI'll work on doing more things too.",
+      "status": "translated",
+      "source_hash": 2727635401,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_021_0004",
+      "source": "最初は、どうしよう…",
+      "target": "What should I do first…",
+      "status": "translated",
+      "source_hash": 4269581279,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_021_0005",
+      "source": "プロデューサーさん、\n何から始めたらいいか聞いてもいい？",
+      "target": "Producer-san,\ncan I ask where I should start?",
+      "status": "translated",
+      "source_hash": 438725793,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_021_0007",
+      "source": "千里の道も一歩から",
+      "target": "A journey of a thousand miles\nbegins with a single step.",
+      "status": "translated",
+      "source_hash": 1229555871,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_021_0008",
+      "source": "甜花も、１歩ずつ！！",
+      "target": "Tenka will take it one step at a time!!",
+      "status": "translated",
+      "source_hash": 1048489258,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_022",
+      "source": "更新！！",
+      "target": "New record!!",
+      "status": "translated",
+      "source_hash": 3590369942,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0001",
+      "source": "ハイスコア、更新！！！！",
+      "target": "New high score!!!!",
+      "status": "translated",
+      "source_hash": 642124975,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0002",
+      "source": "今日プロデューサーさんがやってくれた\nゲームの話",
+      "target": "About the game Producer-san\nplayed with me today.",
+      "status": "translated",
+      "source_hash": 39109382,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0003",
+      "source": "家に帰ってからも、今までずっとやってて\nやっと更新できた…！",
+      "target": "I kept playing after I got home,\nand I finally beat it…!",
+      "status": "translated",
+      "source_hash": 2829539721,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0004",
+      "source": "時間、すごくかかった",
+      "target": "It took so long.",
+      "status": "translated",
+      "source_hash": 2077802826,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0005",
+      "source": "プロデューサーさん、やっぱりゲーム上手？",
+      "target": "Producer-san, are you\nactually good at games?",
+      "status": "translated",
+      "source_hash": 3181125968,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0006",
+      "source": "甜花も負けません！！",
+      "target": "Tenka won't lose either!!",
+      "status": "translated",
+      "source_hash": 958574739,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0007",
+      "source": "でも",
+      "target": "Though…",
+      "status": "translated",
+      "source_hash": 1951680697,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0008",
+      "source": "今度は協力するゲームがやりたいです",
+      "target": "Next time I want to play a co-op game.",
+      "status": "translated",
+      "source_hash": 3057600658,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_022_0009",
+      "source": "時間がある時でいいので、\n一緒にやってください",
+      "target": "Whenever you have time,\nplease play with me.",
+      "status": "translated",
+      "source_hash": 2414482116,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_023",
+      "source": "復習大事",
+      "target": "Reviewing is key",
+      "status": "translated",
+      "source_hash": 2028777264,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_023_0001",
+      "source": "ゲームのお仕事の話、\nありがとうございます",
+      "target": "Thank you for telling me\nabout the game job.",
+      "status": "translated",
+      "source_hash": 3861209418,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_023_0002",
+      "source": "お仕事で好きなこと、\nやってみたいです",
+      "target": "I want to try doing something\nI love for work.",
+      "status": "translated",
+      "source_hash": 4176474941,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_023_0003",
+      "source": "甜花で大丈夫かなって、不安もあるけど",
+      "target": "I'm a little worried if\nTenka can do it, but…",
+      "status": "translated",
+      "source_hash": 1741062167,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_023_0004",
+      "source": "あのゲーム好きだし\nプロデューサーさんも一緒だから",
+      "target": "I love that game,\nand Producer-san will be with me too.",
+      "status": "translated",
+      "source_hash": 2720906709,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_023_0005",
+      "source": "甜花、頑張る…！",
+      "target": "Tenka will do her best…!",
+      "status": "translated",
+      "source_hash": 3922997050,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_023_0006",
+      "source": "まずは、オーディションの日まで\nしっかり復習",
+      "target": "First, I'll review thoroughly\nuntil the day of the Audition.",
+      "status": "translated",
+      "source_hash": 1192943735,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_023_0007",
+      "source": "ゲーム、毎日たくさん\nやっておきます！！",
+      "target": "I'll play the game a whole lot\nevery single day!!",
+      "status": "translated",
+      "source_hash": 1940579899,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_024",
+      "source": "相談",
+      "target": "Advice",
+      "status": "translated",
+      "source_hash": 3240918382,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_024_0001",
+      "source": "甜花のこと励ましてくれて、\nありがとう",
+      "target": "Thank you for cheering\nTenka up.",
+      "status": "translated",
+      "source_hash": 3915983881,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_024_0002",
+      "source": "プロデューサーさんとなーちゃん、\n甜花のこといっぱい支えてくれる",
+      "target": "Producer-san and Naa-chan\nsupport Tenka so much.",
+      "status": "translated",
+      "source_hash": 331427765,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_024_0003",
+      "source": "だから、甜花も何かできることないか\n考えてみました",
+      "target": "So I thought about whether there's\nanything Tenka can do too.",
+      "status": "translated",
+      "source_hash": 1389270823,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_024_0004",
+      "source": "それで、相談があって",
+      "target": "And I wanted to ask for advice…",
+      "status": "translated",
+      "source_hash": 3713149048,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_024_0005",
+      "source": "他のゲームの宣伝に\nどんな子が選ばれてるのか、知りたいです",
+      "target": "I want to know what kind of girls get\npicked to promote other games.",
+      "status": "translated",
+      "source_hash": 2473263524,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_024_0006",
+      "source": "プロデューサーさんは、失敗してもいいって\n言ってくれたけど",
+      "target": "Producer-san said it's okay\neven if I fail, but…",
+      "status": "translated",
+      "source_hash": 3714281875,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_024_0007",
+      "source": "やっぱり成功させたいから、\nできるだけのことはやっておきたいです",
+      "target": "I still want to succeed, so I want\nto do everything I possibly can.",
+      "status": "translated",
+      "source_hash": 412670432,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_025",
+      "source": "ありがとうございました",
+      "target": "Thank you very much",
+      "status": "translated",
+      "source_hash": 3117797199,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_025_0001",
+      "source": "オーディション合格したの、\nなんだか、不思議な気分。。",
+      "target": "Passing the Audition…\nIt feels kind of surreal…",
+      "status": "translated",
+      "source_hash": 4136364816,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_025_0002",
+      "source": "でも、いっぱいお祝いしてもらえて\n嬉しいです",
+      "target": "Still, I'm so happy everyone\ncelebrated with me.",
+      "status": "translated",
+      "source_hash": 3836961972,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_025_0003",
+      "source": "今日も、好きなものばっかり\n天国！！",
+      "target": "Today was full of my favorite things.\nHeaven!!",
+      "status": "translated",
+      "source_hash": 2043155458,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_025_0004",
+      "source": "最近嬉しいことがずっと続いてて、幸せ",
+      "target": "So many happy things lately. I'm so glad.",
+      "status": "translated",
+      "source_hash": 2901014678,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_025_0005",
+      "source": "この幸せは、\nプロデューサーさんのおかげです",
+      "target": "All this happiness is\nthanks to Producer-san.",
+      "status": "translated",
+      "source_hash": 3771988359,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_025_0006",
+      "source": "励ましてくれて、お仕事見つけてくれて\n当日もいっぱいフォローしてくれて",
+      "target": "Cheering me on, finding the job,\nand backing me up all day…",
+      "status": "translated",
+      "source_hash": 583583468,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_025_0007",
+      "source": "本当にありがとうございます",
+      "target": "Thank you so, so much.",
+      "status": "translated",
+      "source_hash": 1933637598,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_026",
+      "source": "楽しい",
+      "target": "So fun",
+      "status": "translated",
+      "source_hash": 758422463,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0001",
+      "source": "今日、ありがとうございました",
+      "target": "Thank you for today.",
+      "status": "translated",
+      "source_hash": 3682160359,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0002",
+      "source": "プロデューサーさん、\nやっぱりゲーム上手",
+      "target": "Producer-san,\nyou really are good at games.",
+      "status": "translated",
+      "source_hash": 3248186651,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0003",
+      "source": "だから、対戦でも協力でも\nもっと楽しめそう",
+      "target": "So whether it's versus or co-op,\nwe'll have even more fun.",
+      "status": "translated",
+      "source_hash": 1771101760,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0004",
+      "source": "おすすめのゲーム、他にもあるから",
+      "target": "I have other games to recommend too,",
+      "status": "translated",
+      "source_hash": 519272549,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0005",
+      "source": "また今度、一緒に行きたいです！",
+      "target": "so I want to go together again next time!",
+      "status": "translated",
+      "source_hash": 2864560833,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0006",
+      "source": "ゲームもルミナスの活動も、\nどんどん楽しくなる",
+      "target": "Both games and LUMINOUS activities\nare getting more and more fun.",
+      "status": "translated",
+      "source_hash": 2140070517,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0007",
+      "source": "プロデューサーさん",
+      "target": "Producer-san,",
+      "status": "translated",
+      "source_hash": 1574435143,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_026_0008",
+      "source": "これからもよろしくお願いします…！",
+      "target": "I'll keep counting on you…!",
+      "status": "translated",
+      "source_hash": 840065373,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_027",
+      "source": "ひとりずつ！",
+      "target": "One by one!",
+      "status": "translated",
+      "source_hash": 960285531,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_027_0001",
+      "source": "今日は、なーちゃんと別々のお仕事…\nだから、帰るのも別々でした",
+      "target": "Today Naa-chan and I had separate jobs…\nSo we went home separately too.",
+      "status": "translated",
+      "source_hash": 3971246909,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_027_0002",
+      "source": "ひとりで帰るつもりだったんだけど\n四条さんに会って、駅まで一緒に帰りました",
+      "target": "I was going to walk home alone,\nbut I ran into Shijou-san and\nwe walked to the station.",
+      "status": "translated",
+      "source_hash": 1461962698,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_027_0003",
+      "source": "四条さん、不思議な人。。。",
+      "target": "Shijou-san is a mysterious person…",
+      "status": "translated",
+      "source_hash": 61564292,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_027_0004",
+      "source": "話し方も、雰囲気も\n落ち着いてて、すごいです",
+      "target": "The way she talks and her whole aura\nare so calm and amazing.",
+      "status": "translated",
+      "source_hash": 1884420860,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_027_0005",
+      "source": "だから甜花も\nゆっくりとお話ができました",
+      "target": "So Tenka was able to talk\nwith her at a nice, relaxed pace.",
+      "status": "translated",
+      "source_hash": 926653323,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_027_0006",
+      "source": "こうやって\n少しずつ、みんなと仲良くしていきたいな",
+      "target": "I want to get closer to everyone\nlittle by little like this.",
+      "status": "translated",
+      "source_hash": 118243431,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_028",
+      "source": "なーちゃんと",
+      "target": "With Naa-chan",
+      "status": "translated",
+      "source_hash": 2256648348,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_028_0001",
+      "source": "今日のお昼、亜美ちゃんと真美ちゃんが\nお互いに入れ替わるイタズラをしてて",
+      "target": "At lunch today, Ami-chan and Mami-chan\nplayed a prank by swapping places,",
+      "status": "translated",
+      "source_hash": 3656788522,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_028_0002",
+      "source": "甜花たちも入れ替わったらどうかって、\n誘われました",
+      "target": "and they invited Tenka and Naa-chan\nto try swapping places too.",
+      "status": "translated",
+      "source_hash": 1942766641,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_028_0003",
+      "source": "でも甜花、\nなーちゃんになりきれるかな…",
+      "target": "Still, I wonder if Tenka\ncan really act like Naa-chan…",
+      "status": "translated",
+      "source_hash": 1377156852,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_028_0004",
+      "source": "なーちゃんは\n甜花よりしっかりしてるし、優しい",
+      "target": "Naa-chan is so much more reliable\nand kinder than Tenka.",
+      "status": "translated",
+      "source_hash": 216428287,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_028_0005",
+      "source": "なーちゃんはすごいです",
+      "target": "Naa-chan is amazing.",
+      "status": "translated",
+      "source_hash": 2946252387,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_029",
+      "source": "色々考えます",
+      "target": "Thinking it over",
+      "status": "translated",
+      "source_hash": 3746057286,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_029_0001",
+      "source": "みんなとお出かけ\nどこに行ったらいいか考え中。。",
+      "target": "Thinking about where we should go\nfor our outing with everyone…",
+      "status": "translated",
+      "source_hash": 2448249335,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_029_0002",
+      "source": "服とか、アクセサリーとか買いに行く？",
+      "target": "Shopping for clothes or accessories?",
+      "status": "translated",
+      "source_hash": 697700052,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_029_0003",
+      "source": "あと、ゲーム！",
+      "target": "And games!",
+      "status": "translated",
+      "source_hash": 4149273606,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_029_0004",
+      "source": "他にも、色々あるけど",
+      "target": "There are lots of other\nideas too, though…",
+      "status": "translated",
+      "source_hash": 4089452193,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_029_0005",
+      "source": "ルミナスのみんなとなら、\nどこに行っても楽しいはず！！",
+      "target": "With everyone in LUMINOUS,\nanywhere we go is sure to be fun!!",
+      "status": "translated",
+      "source_hash": 2508897675,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_030",
+      "source": "和菓子おいしかったです",
+      "target": "The wagashi was yummy",
+      "status": "translated",
+      "source_hash": 3591318775,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_030_0001",
+      "source": "プロデューサーさんと一緒に選んだお土産、\nみんな喜んでくれた！",
+      "target": "Everyone loved the souvenirs\nI picked out with Producer-san!",
+      "status": "translated",
+      "source_hash": 4079069921,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_030_0002",
+      "source": "特に、白石さんと杜野さん\nそれに荻原さんが興味津々",
+      "target": "Shiraishi-san, Morino-san,\nand Hagiwara-san were super curious.",
+      "status": "translated",
+      "source_hash": 3007020626,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_030_0003",
+      "source": "だから、三人に\nお店の場所を教えてあげました",
+      "target": "So I told all three of them\nwhere the shop is.",
+      "status": "translated",
+      "source_hash": 3063118881,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_030_0005",
+      "source": "食べながら、好きな和菓子のこととか\nたくさんお話ししました！",
+      "target": "While we ate, we talked a whole lot\nabout our favorite wagashi!",
+      "status": "translated",
+      "source_hash": 183981463,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_031",
+      "source": "帰りは一緒",
+      "target": "Going home together",
+      "status": "translated",
+      "source_hash": 3990711118,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_031_0001",
+      "source": "プロデューサーさん、\n見に来てくれてありがとう",
+      "target": "Producer-san,\nthank you for coming to watch.",
+      "status": "translated",
+      "source_hash": 2189053017,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_031_0002",
+      "source": "自主レッスンが終わったあとは、\nなーちゃんと一緒に帰りました",
+      "target": "After our solo lesson ended,\nI went home together with Naa-chan.",
+      "status": "translated",
+      "source_hash": 2132360304,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_031_0003",
+      "source": "やっぱり、なーちゃんと一緒が\n一番落ち着くし、好き",
+      "target": "Being with Naa-chan really is\nthe most calming, and I love it.",
+      "status": "translated",
+      "source_hash": 138424526,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_031_0004",
+      "source": "それに、元気も湧いてきます",
+      "target": "Plus, it gives me lots of energy.",
+      "status": "translated",
+      "source_hash": 68388571,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_031_0005",
+      "source": "こういう時間、もっと増やしたいから",
+      "target": "I want to have more times like that, so…",
+      "status": "translated",
+      "source_hash": 3666546038,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_031_0006",
+      "source": "甜花、もっと練習頑張ります！",
+      "target": "Tenka will practice even harder!",
+      "status": "translated",
+      "source_hash": 681336918,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_032",
+      "source": "上手になります",
+      "target": "I'll get better",
+      "status": "translated",
+      "source_hash": 470946773,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_032_0001",
+      "source": "ゲームのお仕事、楽しかったです",
+      "target": "The game job was really fun.",
+      "status": "translated",
+      "source_hash": 588612201,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_032_0002",
+      "source": "でも、すごく緊張して、\nゲームの魅力を全部伝えられませんでした",
+      "target": "But I got super nervous and couldn't\nshare all the game's great points.",
+      "status": "translated",
+      "source_hash": 223024521,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_032_0003",
+      "source": "あのゲームの面白いところ、\nまだまだいっぱいあるのに…",
+      "target": "Even though there are still so many\nfun things about that game…",
+      "status": "translated",
+      "source_hash": 419490408,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_032_0004",
+      "source": "甜花は宣伝部長だから、\nもっと上手に宣伝しないと",
+      "target": "Tenka is the PR chief, so I have to\npromote it much better.",
+      "status": "translated",
+      "source_hash": 1688388847,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_032_0005",
+      "source": "今度はうまくできるように、\n人前で話す練習、頑張ります",
+      "target": "I'll practice speaking in public\nso I can do well next time.",
+      "status": "translated",
+      "source_hash": 2164486370,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_033",
+      "source": "ご褒美",
+      "target": "A reward",
+      "status": "translated",
+      "source_hash": 502897426,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_033_0001",
+      "source": "ラジオのお仕事、大変だったけど\n少しだけ喋れるようになりました",
+      "target": "The radio job was tough, but\nI'm starting to talk a little better.",
+      "status": "translated",
+      "source_hash": 4120502812,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_033_0002",
+      "source": "お仕事が終わったら\n一気にお腹が空いてきて",
+      "target": "Once work ended,\nI suddenly got super hungry,",
+      "status": "translated",
+      "source_hash": 2585263500,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_033_0003",
+      "source": "帰りに和菓子屋さんに寄り道！",
+      "target": "so I stopped by a wagashi\nshop on the way home!",
+      "status": "translated",
+      "source_hash": 2500991418,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_033_0004",
+      "source": "すごく、美味しかった…！",
+      "target": "It was so delicious…!",
+      "status": "translated",
+      "source_hash": 2490525028,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_033_0005",
+      "source": "でも、他のも気になる。。。",
+      "target": "Now I'm curious about the others too…",
+      "status": "translated",
+      "source_hash": 250308237,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_033_0006",
+      "source": "プロデューサーさんも、おすすめのお菓子が\nあったら教えてください",
+      "target": "Producer-san, if you have any favorite\nsweets, please tell me too.",
+      "status": "translated",
+      "source_hash": 2883380587,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_034",
+      "source": "トークイベント",
+      "target": "Talk event",
+      "status": "translated",
+      "source_hash": 1189972663,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_034_0001",
+      "source": "トークイベント、どんなこと話すか\n決めてたから、あんまり緊張しなかった…！",
+      "target": "Since I planned what to say for the\ntalk event, I wasn't very nervous…!",
+      "status": "translated",
+      "source_hash": 862916604,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_034_0002",
+      "source": "でも、人がたくさんで\nびっくりしました",
+      "target": "Still, I was surprised by\nhow many people came.",
+      "status": "translated",
+      "source_hash": 1513771168,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_034_0003",
+      "source": "みんな、甜花の話を聞きたくて\n来てくれたのかな",
+      "target": "Did everyone really come because\nthey wanted to hear Tenka talk?",
+      "status": "translated",
+      "source_hash": 3494663242,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_034_0004",
+      "source": "だったら、嬉しいな。。",
+      "target": "If so, that makes me happy…",
+      "status": "translated",
+      "source_hash": 83682375,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_034_0005",
+      "source": "甜花、もっと\nファンの人たちに喜んで欲しいから",
+      "target": "Tenka wants to make the fans\neven happier, so…",
+      "status": "translated",
+      "source_hash": 3909056172,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_034_0006",
+      "source": "話す練習も、他のことも\nたくさん頑張ろうって思います！！",
+      "target": "I'll work hard on speaking practice\nand everything else too!!",
+      "status": "translated",
+      "source_hash": 668852164,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_035",
+      "source": "珍しいこと",
+      "target": "Something rare",
+      "status": "translated",
+      "source_hash": 1999529949,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_035_0001",
+      "source": "今日、歌のレッスンで",
+      "target": "Today, during our vocal lesson…",
+      "status": "translated",
+      "source_hash": 3375826754,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_035_0002",
+      "source": "トレーナーさんから\nたくさん褒められました！！",
+      "target": "The trainer praised me\na whole lot!!",
+      "status": "translated",
+      "source_hash": 3817144820,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_035_0003",
+      "source": "お手本で、みんなの前でも歌いました\nすごく嬉しかったです",
+      "target": "I even sang in front of everyone\nas an example. I was super happy.",
+      "status": "translated",
+      "source_hash": 3464156906,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_036",
+      "source": "やっとできた！",
+      "target": "I finally did it!",
+      "status": "translated",
+      "source_hash": 380011249,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_036_0001",
+      "source": "今日は、みんなとダンスレッスンでした",
+      "target": "Today we had a Dance lesson with everyone.",
+      "status": "translated",
+      "source_hash": 2421436508,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_036_0002",
+      "source": "甜花、みんなの動きに\nちゃんとついていけるようになりました",
+      "target": "Tenka was finally able to keep up\nwith everyone's moves properly.",
+      "status": "translated",
+      "source_hash": 110252545,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_036_0003",
+      "source": "これで、胸を張って\n一緒の舞台に立てます…！",
+      "target": "Now I can stand on stage with them\nwith my head held high…!",
+      "status": "translated",
+      "source_hash": 2852179735,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_037",
+      "source": "どうですか？",
+      "target": "What do you think?",
+      "status": "translated",
+      "source_hash": 1152948752,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_037_0001",
+      "source": "仕事で撮った写真を見てたら",
+      "target": "While looking at the photos from work,",
+      "status": "translated",
+      "source_hash": 2923945825,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_037_0002",
+      "source": "なーちゃんやみんなが、\nかわいいって褒めてくれました",
+      "target": "Naa-chan and everyone praised me\nand said I looked cute.",
+      "status": "translated",
+      "source_hash": 282625389,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_037_0003",
+      "source": "甜花、アイドルとして変われてるのかな…",
+      "target": "I wonder if Tenka is\nchanging as an idol…",
+      "status": "translated",
+      "source_hash": 66194644,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_038",
+      "source": "緊張の連続！",
+      "target": "Nonstop nerves!",
+      "status": "translated",
+      "source_hash": 3292245229,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_038_0001",
+      "source": "ルミナスのレッスン、大変…\nけど、もっと大変なことがあって",
+      "target": "LUMINOUS lessons are tough…\nbut there's something even tougher.",
+      "status": "translated",
+      "source_hash": 2444787245,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_038_0002",
+      "source": "まだ、あんまり喋ったことない人と\n一緒だと緊張します",
+      "target": "I get nervous when I'm paired with\nsomeone I haven't talked to much yet.",
+      "status": "translated",
+      "source_hash": 2730220744,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_038_0003",
+      "source": "でも甜花、置いていかれるのは嫌だから\n緊張しても、頑張ります",
+      "target": "Still, Tenka doesn't want to\nbe left behind, so I'll do\nmy best even if I'm nervous.",
+      "status": "translated",
+      "source_hash": 3372922660,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_039",
+      "source": "この調子でやる！",
+      "target": "Keep this up!",
+      "status": "translated",
+      "source_hash": 3944667159,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_039_0001",
+      "source": "みんなでお仕事するの、\nまだちょっと苦手。。",
+      "target": "I'm still not very good at\ndoing jobs with everyone…",
+      "status": "translated",
+      "source_hash": 1649987187,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_039_0002",
+      "source": "一人じゃないから安心するけど、\n迷惑かけちゃわないかって心配…",
+      "target": "It's reassuring not being alone, but\nI worry I'll cause trouble for them…",
+      "status": "translated",
+      "source_hash": 3021931164,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_039_0003",
+      "source": "今日は失敗しないでできたから\n次も頑張ります！！",
+      "target": "I didn't mess up today, so\nI'll do my best next time too!!",
+      "status": "translated",
+      "source_hash": 3413397828,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_040",
+      "source": "かわいい服とか",
+      "target": "Cute outfits and more",
+      "status": "translated",
+      "source_hash": 4054904246,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_040_0001",
+      "source": "ライブは、ファンのみんなの応援とか\n会場の雰囲気が好きです",
+      "target": "At live shows, I love the fans' cheers\nand the venue's atmosphere.",
+      "status": "translated",
+      "source_hash": 3748077987,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_040_0002",
+      "source": "きらきらの衣装もたくさん着れる…！",
+      "target": "And I get to wear lots\nof sparkly outfits…!",
+      "status": "translated",
+      "source_hash": 2077532481,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_040_0003",
+      "source": "これからも、\n色んなライブをやりたいです",
+      "target": "I want to do all kinds of\nlive shows from now on.",
+      "status": "translated",
+      "source_hash": 3601704611,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_041",
+      "source": "ドキドキした",
+      "target": "My heart was pounding",
+      "status": "translated",
+      "source_hash": 2271781412,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_041_0001",
+      "source": "甜花、お仕事の中だとオーディションが\n一番緊張するかもしれない",
+      "target": "Out of all our jobs, Auditions might\nmake Tenka the most nervous.",
+      "status": "translated",
+      "source_hash": 4065236352,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_041_0002",
+      "source": "審査員の人、ちょっと怖くて\n見られると緊張する…",
+      "target": "The judges are a little scary,\nand being watched makes me nervous…",
+      "status": "translated",
+      "source_hash": 25743626,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_041_0003",
+      "source": "でも、今日はしっかりできました\nレッスンの成果、ちゃんと出てた！！",
+      "target": "Still, I did well today.\nMy lessons really paid off!!",
+      "status": "translated",
+      "source_hash": 1655534336,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_042",
+      "source": "次も、その次も",
+      "target": "Next time, and the next",
+      "status": "translated",
+      "source_hash": 611963994,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_042_0001",
+      "source": "フェスは、勝ち負けがはっきり",
+      "target": "In a Fes, winning and\nlosing are clear-cut.",
+      "status": "translated",
+      "source_hash": 2729101273,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_042_0002",
+      "source": "だから今日は甜花、\nいつもより気合いが入ってました",
+      "target": "So today, Tenka was more\nfired up than usual.",
+      "status": "translated",
+      "source_hash": 1021822566,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_042_0003",
+      "source": "今日は勝てたけど、\n次もその次も勝てるように頑張ります！！",
+      "target": "We won today, and I'll do my best\nto win next time and the time after too!!",
+      "status": "translated",
+      "source_hash": 1556118506,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_043",
+      "source": "みんなでお出かけ！！",
+      "target": "Outing with everyone!!",
+      "status": "translated",
+      "source_hash": 1466044868,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_043_0001",
+      "source": "今日は、ルミナスのみんなと\nアニメショップにお出かけしました！！",
+      "target": "Today I went out to an anime shop\nwith everyone in LUMINOUS!!",
+      "status": "translated",
+      "source_hash": 3189278692,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_043_0002",
+      "source": "みんなも、楽しんでくれました",
+      "target": "Everyone else had fun too.",
+      "status": "translated",
+      "source_hash": 943221679,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_043_0003",
+      "source": "またみんなでお出かけしたいです",
+      "target": "I want to go out with everyone again.",
+      "status": "translated",
+      "source_hash": 1051960561,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_044",
+      "source": "変われてる？",
+      "target": "Have I changed?",
+      "status": "translated",
+      "source_hash": 2241759943,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_044_0001",
+      "source": "甜花、ルミナスで活動するようになって\nできることが増えました",
+      "target": "Since starting activities with LUMINOUS,\nTenka can do more things now.",
+      "status": "translated",
+      "source_hash": 2314853833,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_044_0002",
+      "source": "あと、自分からやってみようって\n思うようにもなりました",
+      "target": "And I've started wanting to try\nthings on my own too.",
+      "status": "translated",
+      "source_hash": 1754744527,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_044_0003",
+      "source": "これもプロデューサーさんのおかげ…！\nありがとうございます",
+      "target": "That's thanks to Producer-san too…!\nThank you very much.",
+      "status": "translated",
+      "source_hash": 3709693166,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_045",
+      "source": "発見！",
+      "target": "Discovery!",
+      "status": "translated",
+      "source_hash": 3066319471,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_045_0001",
+      "source": "新しい発見をしました\n萩原さんとの共通点！！",
+      "target": "I made a new discovery. Something I\nhave in common with Hagiwara-san!!",
+      "status": "translated",
+      "source_hash": 3443993857,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_045_0002",
+      "source": "萩原さんと甜花たち、\n誕生日が１日違い！！！！",
+      "target": "Hagiwara-san's birthday is just\none day apart from ours!!!!",
+      "status": "translated",
+      "source_hash": 2631100862,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_045_0003",
+      "source": "なーちゃんにも教えたら\nすごいねって、びっくりしてた…！",
+      "target": "When I told Naa-chan, she was\nsurprised and said how amazing it is…!",
+      "status": "translated",
+      "source_hash": 1411427801,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_046",
+      "source": "捜索隊！！",
+      "target": "Search party!!",
+      "status": "translated",
+      "source_hash": 1210114766,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_046_0001",
+      "source": "レッスンに双葉さんが来なくて、\n諸星さんと一緒に捜索隊を結成しました",
+      "target": "Futaba-san didn't come to the lesson, so\nMoroboshi-san and I formed a search party.",
+      "status": "translated",
+      "source_hash": 2562145248,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_046_0002",
+      "source": "捜索の末、事務所で無事双葉さんを発見",
+      "target": "After searching, we safely found\nFutaba-san at the office.",
+      "status": "translated",
+      "source_hash": 3958389429,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_046_0003",
+      "source": "お昼寝中だった双葉さんを起こしたら、\n寝過ごしたー！って驚いてました",
+      "target": "When we woke Futaba-san from her nap,\nshe gasped and said she overslept!",
+      "status": "translated",
+      "source_hash": 1813120434,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_047",
+      "source": "大変なことがありました",
+      "target": "Something huge happened",
+      "status": "translated",
+      "source_hash": 9532505,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_047_0001",
+      "source": "今日はちょっとだけ風邪気味なので、\n早く寝ます",
+      "target": "I feel a tiny bit like I'm catching\na cold today, so I'm sleeping early.",
+      "status": "translated",
+      "source_hash": 3347805162,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_047_0002",
+      "source": "風邪薬、\n苦くて飲むのが大変でした。。。",
+      "target": "The cold medicine was so bitter,\nit was really hard to swallow…",
+      "status": "translated",
+      "source_hash": 3799115667,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_047_0003",
+      "source": "でも早く治したいから\n我慢して飲んだ！！",
+      "target": "Still, I want to get better fast,\nso I toughed it out and took it!!",
+      "status": "translated",
+      "source_hash": 1866764624,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_048",
+      "source": "うどんの世界",
+      "target": "The world of udon",
+      "status": "translated",
+      "source_hash": 1332605203,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_048_0001",
+      "source": "今日は如月さんと最上さんとレッスン\n二人とも歌がすごく上手",
+      "target": "Lesson with Kisaragi-san and Mogami-san\ntoday. They're both so good at singing.",
+      "status": "translated",
+      "source_hash": 3030469975,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_048_0002",
+      "source": "レッスンのあと、最上さんの希望で\n３人でうどん屋さんに行きました",
+      "target": "After the lesson, at Mogami-san's request,\nthe three of us went to an udon shop.",
+      "status": "translated",
+      "source_hash": 4154869283,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_048_0003",
+      "source": "最上さん、うどんのことすごく詳しい…！\n甜花にとってのゲームと同じなのかも",
+      "target": "Mogami-san knows so much about udon…!\nMaybe it's like games for Tenka.",
+      "status": "translated",
+      "source_hash": 1222830439,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_049",
+      "source": "お仕事、大事",
+      "target": "Work is important",
+      "status": "translated",
+      "source_hash": 1448075175,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_049_0001",
+      "source": "最近、お仕事も増えて嬉しいです",
+      "target": "I'm happy we've been\ngetting more work lately.",
+      "status": "translated",
+      "source_hash": 2748201192,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_049_0002",
+      "source": "これも、プロデューサーさんのおかげ…！",
+      "target": "That's thanks to Producer-san too…!",
+      "status": "translated",
+      "source_hash": 2480976979,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_049_0003",
+      "source": "いつも、ありがとうございます",
+      "target": "Thank you as always.",
+      "status": "translated",
+      "source_hash": 3327974558,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_050",
+      "source": "挑戦、失敗",
+      "target": "Challenge failed",
+      "status": "translated",
+      "source_hash": 3097180084,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_050_0001",
+      "source": "この前コンビニに寄ったら、\n季節限定の味のスナックを見つけました",
+      "target": "When I stopped by the convenience store,\nI found a seasonal-flavor snack.",
+      "status": "translated",
+      "source_hash": 2332907930,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_050_0002",
+      "source": "でも、あんまり美味しくなかった。。。",
+      "target": "It wasn't very tasty, though…",
+      "status": "translated",
+      "source_hash": 1050994652,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_050_0003",
+      "source": "プロデューサーさんは\nどんなお菓子が好きですか",
+      "target": "Producer-san,\nwhat kind of snacks do you like?",
+      "status": "translated",
+      "source_hash": 2539487520,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_051",
+      "source": "どんどん増やしたい",
+      "target": "Want even more",
+      "status": "translated",
+      "source_hash": 1931307092,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_051_0001",
+      "source": "事務所にある衣装の数、\n前よりたくさんになった…！",
+      "target": "There are so many more outfits\nat the office than before…!",
+      "status": "translated",
+      "source_hash": 3204921284,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_051_0002",
+      "source": "どの衣装にも思い出があって、\n見てるだけでも楽しいです",
+      "target": "Every outfit has memories tied to it,\nso even just looking at them is fun.",
+      "status": "translated",
+      "source_hash": 1258840788,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_051_0003",
+      "source": "これからも、\n衣装も思い出も増やしていきたいです",
+      "target": "I want to keep adding more outfits\nand memories from now on.",
+      "status": "translated",
+      "source_hash": 107064048,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_052",
+      "source": "お仕事も大事だけど",
+      "target": "Work matters, but…",
+      "status": "translated",
+      "source_hash": 3285226257,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_052_0001",
+      "source": "もうすぐ、なーちゃんと甜花の誕生日！",
+      "target": "Naa-chan's and Tenka's\nbirthday is coming up!",
+      "status": "translated",
+      "source_hash": 189410902,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_052_0002",
+      "source": "今年はなーちゃんにお菓子を\n作ってあげたくて、天海さんに教わってます",
+      "target": "I want to make sweets for Naa-chan this\nyear, so Amami-san is teaching me how.",
+      "status": "translated",
+      "source_hash": 1145758602,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_052_0003",
+      "source": "最後のライブに向けてレッスンも忙しいけど\nお菓子作りも、頑張ります",
+      "target": "Lessons for the final live show are busy,\nbut I'll work hard on baking too.",
+      "status": "translated",
+      "source_hash": 887249759,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_053",
+      "source": "大成功！！",
+      "target": "Huge success!!",
+      "status": "translated",
+      "source_hash": 517639592,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_053_0001",
+      "source": "この前話したお菓子、\nなーちゃんにあげました",
+      "target": "I gave Naa-chan the sweets\nI talked about before.",
+      "status": "translated",
+      "source_hash": 3594313247,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_053_0002",
+      "source": "なーちゃん、すごく喜んでくれて\n甜花も嬉しかった…！",
+      "target": "Naa-chan was super happy,\nso Tenka was really happy too…!",
+      "status": "translated",
+      "source_hash": 1672862312,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_053_0003",
+      "source": "今度は、なーちゃんと２人でお菓子を\n作ります！今から楽しみ！！",
+      "target": "Next time, Naa-chan and I will bake\ntogether! I'm already excited!!",
+      "status": "translated",
+      "source_hash": 2659357207,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_054",
+      "source": "難しい。。。",
+      "target": "So hard…",
+      "status": "translated",
+      "source_hash": 509736286,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_054_0001",
+      "source": "甜花は今、ゲームプレイのコラムを書く\nお仕事を頑張ってます！！",
+      "target": "Tenka is working hard on a job\nwriting a gaming column right now!!",
+      "status": "translated",
+      "source_hash": 992922301,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_054_0002",
+      "source": "今回はＲＰＧです",
+      "target": "This time it's an RPG.",
+      "status": "translated",
+      "source_hash": 898059449,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_054_0003",
+      "source": "前作がすごく面白くて、\n楽しみにしてた新作…！",
+      "target": "The last one was super fun, so\nI was really excited for this new one…!",
+      "status": "translated",
+      "source_hash": 2624677156,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_054_0004",
+      "source": "最初はゲームをしながら\nコラム用にメモしてたのに",
+      "target": "At first I was taking notes for\nthe column while playing, but…",
+      "status": "translated",
+      "source_hash": 3428822849,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_054_0005",
+      "source": "ゲームに夢中で\nメモするの忘れちゃった。。。。",
+      "target": "I got so into the game that\nI forgot to take notes…",
+      "status": "translated",
+      "source_hash": 258648841,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_054_0006",
+      "source": "でも、ちゃんとした記事にしないと、\n魅力が伝えられない",
+      "target": "Still, if I don't write a proper article,\nI can't convey how great it is.",
+      "status": "translated",
+      "source_hash": 164184308,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_054_0007",
+      "source": "だから、初見は普通にクリアして、\nメモしながらもう１回遊ぶ予定です！！",
+      "target": "So I'll beat it normally first,\nthen play it again while taking notes!!",
+      "status": "translated",
+      "source_hash": 3243680871,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_055",
+      "source": "プロデューサーさんもやってみて",
+      "target": "Try it too, Producer-san",
+      "status": "translated",
+      "source_hash": 797895800,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_055_0001",
+      "source": "コラム用に、新しいゲームをはじめました",
+      "target": "I started a new game for my column.",
+      "status": "translated",
+      "source_hash": 3821657474,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_055_0002",
+      "source": "今回は落ち物パズルゲームです",
+      "target": "This time it's a\nfalling-block puzzle game.",
+      "status": "translated",
+      "source_hash": 4151137273,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_055_0003",
+      "source": "このゲームはスマホ専用\n１回のプレイも短いから空き時間に最適",
+      "target": "It's smartphone-only, and each match is\nshort, so it's perfect for spare moments.",
+      "status": "translated",
+      "source_hash": 2492534913,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_055_0004",
+      "source": "甜花も、お仕事の休憩中とか、\n電車の中とかで進めてます",
+      "target": "Tenka plays it during work breaks\nand on the train too.",
+      "status": "translated",
+      "source_hash": 4238160899,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_055_0005",
+      "source": "でも最近、対戦プレイのランクが上がって\n強い人に当たること、増えてきた。。。",
+      "target": "Lately my versus rank went up, so\nI'm matching with strong players more…",
+      "status": "translated",
+      "source_hash": 997806076,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_055_0006",
+      "source": "昨日も、もうちょっとで勝てそうだったのに\n負けた…",
+      "target": "Yesterday I almost won,\nbut I lost…",
+      "status": "translated",
+      "source_hash": 3290284501,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_055_0007",
+      "source": "次の対戦は負けない！！",
+      "target": "I won't lose the next match!!",
+      "status": "translated",
+      "source_hash": 1089573817,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_056",
+      "source": "ｚｚｚ",
+      "target": "zzz",
+      "status": "translated",
+      "source_hash": 4217018813,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_056_0001",
+      "source": "（^－ω－^）ｚｚｚ",
+      "target": "(^ -ω- ^) zzz",
+      "status": "translated",
+      "source_hash": 253154950,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_056_0002",
+      "source": "猫です",
+      "target": "It's a cat.",
+      "status": "translated",
+      "source_hash": 2509579299,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_056_0003",
+      "source": "スマホで猫が眠ってるだけの動画を\n見つけて、ずっと見てた。。。",
+      "target": "I found a phone video of a cat just\nsleeping, and I watched it forever…",
+      "status": "translated",
+      "source_hash": 2287287832,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_056_0004",
+      "source": "ただ寝てるだけなのに、\n幸せな気持ちになってくる…",
+      "target": "It's only sleeping, yet\nit makes me feel so happy…",
+      "status": "translated",
+      "source_hash": 1307240024,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_056_0005",
+      "source": "せっかくなので、共有",
+      "target": "Figured I'd share it.",
+      "status": "translated",
+      "source_hash": 1875509462,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_056_0006",
+      "source": "プロデューサーさんも、癒やされてください",
+      "target": "Hope it helps you relax too,\nProducer-san.",
+      "status": "translated",
+      "source_hash": 2940114685,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_057",
+      "source": "ここにも成果、出てるかも",
+      "target": "Paying off here too?",
+      "status": "translated",
+      "source_hash": 197337978,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_057_0001",
+      "source": "コラム用に、また新しいゲームを始めました",
+      "target": "I started another new game for my column.",
+      "status": "translated",
+      "source_hash": 1992810489,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_057_0002",
+      "source": "今回はリズムゲーム！",
+      "target": "This time it's a rhythm game!",
+      "status": "translated",
+      "source_hash": 4275207389,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_057_0003",
+      "source": "甜花、リズムゲームは\nいくつかやったことあったけど",
+      "target": "Tenka has played a few\nrhythm games before, but…",
+      "status": "translated",
+      "source_hash": 2421457976,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_057_0004",
+      "source": "トップレベルになれるほど\nスコアが伸びなくて。。。",
+      "target": "My scores never climbed high enough\nto reach the top level…",
+      "status": "translated",
+      "source_hash": 3564284035,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_057_0005",
+      "source": "なのに、新しく始めたゲームは\nスコアが伸びてる",
+      "target": "Yet in this new game,\nmy scores keep going up.",
+      "status": "translated",
+      "source_hash": 2574168970,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_057_0006",
+      "source": "もしかして、歌やダンスのレッスンの成果が\nゲームに出てるのかも…",
+      "target": "Maybe my singing and Dance lessons\nare paying off in games too…",
+      "status": "translated",
+      "source_hash": 57295218,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_057_0007",
+      "source": "なんか、嬉しいです",
+      "target": "That makes me kind of happy.",
+      "status": "translated",
+      "source_hash": 3404219211,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_058",
+      "source": "うーん",
+      "target": "Hmm…",
+      "status": "translated",
+      "source_hash": 131633390,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_058_0001",
+      "source": "プロデューサーさんは、漫画とかゲームの\nネタバレって気になりますか？",
+      "target": "Producer-san, do spoilers for manga\nor games bother you?",
+      "status": "translated",
+      "source_hash": 3567197097,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_058_0002",
+      "source": "甜花、この前プレイしたゲームの\nレビューを、ネットで見てたら",
+      "target": "Tenka was reading online reviews of\na game I played recently, and…",
+      "status": "translated",
+      "source_hash": 1198176440,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_058_0003",
+      "source": "ネタバレなしって書いてあったのに\nネタバレ踏んじゃった…",
+      "target": "Even though it said spoiler-free,\nI ran right into a spoiler…",
+      "status": "translated",
+      "source_hash": 1878472318,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_058_0005",
+      "source": "甜花は、\n自分でプレイした感動を大事にしたい…！",
+      "target": "Tenka wants to experience the thrill\nof playing it myself…!",
+      "status": "translated",
+      "source_hash": 3685827416,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_058_0006",
+      "source": "だから",
+      "target": "So…",
+      "status": "translated",
+      "source_hash": 323192499,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_058_0007",
+      "source": "あのレビュー、できれば未プレイの人が\n見ないといいなって思いました",
+      "target": "I hope people who haven't played it yet\ndon't end up seeing that review.",
+      "status": "translated",
+      "source_hash": 2066239941,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_059",
+      "source": "家で贅沢！",
+      "target": "Luxury at home!",
+      "status": "translated",
+      "source_hash": 1611906839,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0001",
+      "source": "最近暑い日ばっかり。。。\n甜花、外に出たくない",
+      "target": "Every day has been so hot lately…\nTenka doesn't want to go outside.",
+      "status": "translated",
+      "source_hash": 2686022356,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0002",
+      "source": "だから、家の中では涼しい贅沢を\nすることにしました！！",
+      "target": "So I decided to enjoy a cool luxury\nright at home!!",
+      "status": "translated",
+      "source_hash": 1381340798,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0003",
+      "source": "かき氷機！！買った！！！！！！",
+      "target": "I bought a shaved ice maker!!!!!!",
+      "status": "translated",
+      "source_hash": 1299861658,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0004",
+      "source": "お店で売ってるみたいに\nふわふわのができました！",
+      "target": "It came out super fluffy,\njust like the ones at shops!",
+      "status": "translated",
+      "source_hash": 1754269079,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0005",
+      "source": "なーちゃんも喜んでくれたから\n買ってよかったです",
+      "target": "Naa-chan was happy too,\nso I'm glad I bought it.",
+      "status": "translated",
+      "source_hash": 840406399,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0006",
+      "source": "シロップもたくさんあるから、\n今度事務所にも持っていきます",
+      "target": "I have lots of syrups too,\nso I'll bring it to the office next time.",
+      "status": "translated",
+      "source_hash": 120066960,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0007",
+      "source": "あ、でも…",
+      "target": "Oh, wait…",
+      "status": "translated",
+      "source_hash": 3609423653,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_059_0008",
+      "source": "持ってくの重いかな",
+      "target": "Maybe it's too heavy to carry?",
+      "status": "translated",
+      "source_hash": 1719271745,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_060",
+      "source": "追い抜くまでやめない",
+      "target": "Won't stop till I pass 'em",
+      "status": "translated",
+      "source_hash": 3062749871,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_060_0001",
+      "source": "コラムのために\n新しいジャンルに挑戦することにしました",
+      "target": "I decided to try a new genre\nfor my column.",
+      "status": "translated",
+      "source_hash": 420058991,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_060_0002",
+      "source": "今までやってなかったレースゲーム…！",
+      "target": "A racing game I've never played before…!",
+      "status": "translated",
+      "source_hash": 2264550995,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_060_0003",
+      "source": "でも、慣れてなくて\n全然勝てない…",
+      "target": "I'm not used to it yet, so\nI can't win at all…",
+      "status": "translated",
+      "source_hash": 1215226875,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_060_0004",
+      "source": "でも、このまま諦めたくない",
+      "target": "Still, I don't want to give up like this.",
+      "status": "translated",
+      "source_hash": 3511606260,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_060_0005",
+      "source": "慣れるまで頑張ります！！",
+      "target": "I'll keep trying until I get used to it!!",
+      "status": "translated",
+      "source_hash": 4285589169,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_060_0006",
+      "source": "プロデューサーさんは、\n得意なゲームのジャンルとかありますか？",
+      "target": "Producer-san, do you have a game genre\nyou're good at?",
+      "status": "translated",
+      "source_hash": 3610671350,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_061",
+      "source": "ちょっと相談",
+      "target": "Quick question",
+      "status": "translated",
+      "source_hash": 941548020,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_061_0001",
+      "source": "プロデューサーさん\nこの前話したレースゲーム、慣れてきた…！",
+      "target": "Producer-san, I'm getting used to\nthat racing game I mentioned before…!",
+      "status": "translated",
+      "source_hash": 1059421814,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_061_0002",
+      "source": "スコアもどんどん伸びてて\nこのままならランキングに入れそう",
+      "target": "My score keeps climbing,\nso I might make the rankings at this rate.",
+      "status": "translated",
+      "source_hash": 3502359238,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_061_0003",
+      "source": "でも、時間が足りない…\nずっと夜遅くまでやってて",
+      "target": "Still, I don't have enough time…\nI've been playing late into the night,",
+      "status": "translated",
+      "source_hash": 1424993329,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_061_0004",
+      "source": "昼間に眠くなっちゃうので、\nお昼寝が多くなります",
+      "target": "so I get sleepy during the day\nand end up taking more naps.",
+      "status": "translated",
+      "source_hash": 3177696967,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_061_0005",
+      "source": "それで、\n甜花、コラムのためにもっとやりたくて",
+      "target": "So, Tenka wants to play more\nfor the column…",
+      "status": "translated",
+      "source_hash": 3888059230,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_061_0006",
+      "source": "だから、明日は１日\n家にいちゃだめ…？",
+      "target": "Could I stay home\nall day tomorrow…?",
+      "status": "translated",
+      "source_hash": 2978222236,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_062",
+      "source": "スペックが追いついてきた",
+      "target": "Specs caught up",
+      "status": "translated",
+      "source_hash": 2858521549,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_062_0001",
+      "source": "お仕事が終わって家に帰ったら、\n通販で頼んでたものが届いてました",
+      "target": "When I got home after work,\nmy online order had arrived.",
+      "status": "translated",
+      "source_hash": 222398776,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_062_0002",
+      "source": "ゲーム用のモニター！！",
+      "target": "A gaming monitor!!",
+      "status": "translated",
+      "source_hash": 3478924151,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_062_0003",
+      "source": "最近、ゲームの処理にモニターが\n追いつかないことがあって",
+      "target": "Lately my old monitor couldn't keep up\nwith the game's frame rate.",
+      "status": "translated",
+      "source_hash": 908472001,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_062_0004",
+      "source": "ちょっと高かったけど、買っちゃった",
+      "target": "It was a bit pricey, but I bought it.",
+      "status": "translated",
+      "source_hash": 507754032,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_062_0005",
+      "source": "これでもっと快適！！",
+      "target": "Now it's even smoother!!",
+      "status": "translated",
+      "source_hash": 153329880,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_062_0006",
+      "source": "コラムも書きやすくなりました",
+      "target": "It's easier to write my column too.",
+      "status": "translated",
+      "source_hash": 83369417,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_063",
+      "source": "新型を活かします",
+      "target": "Using the new model",
+      "status": "translated",
+      "source_hash": 898005241,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_063_0001",
+      "source": "この前モニターを買ったから",
+      "target": "Since I bought that monitor recently,",
+      "status": "translated",
+      "source_hash": 670011508,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_063_0002",
+      "source": "次のコラムは格闘ゲームに\n挑戦します！！",
+      "target": "I'm taking on a fighting game\nfor my next column!!",
+      "status": "translated",
+      "source_hash": 3301970220,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_063_0003",
+      "source": "デビ太郎に似たキャラがいて\n気に入ってます",
+      "target": "There's a character who looks like\nDebitaro, and I really like them.",
+      "status": "translated",
+      "source_hash": 3017454027,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_063_0004",
+      "source": "そのキャラばっか使ってるから、もう\nどのキャラが相手でも負けません！！",
+      "target": "I only use that character, so now\nI won't lose to any opponent!!",
+      "status": "translated",
+      "source_hash": 764693705,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_063_0005",
+      "source": "弱攻撃はちょっと当てにくいけど、\n必殺技が格好いい！！",
+      "target": "Their light attack is a bit hard to land,\nbut their special move is super cool!!",
+      "status": "translated",
+      "source_hash": 1530703029,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_063_0006",
+      "source": "プロデューサーさんにも見てほしいな…！",
+      "target": "I want Producer-san to see it too…!",
+      "status": "translated",
+      "source_hash": 1082154887,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_064",
+      "source": "アナログもいい",
+      "target": "Analog is nice too",
+      "status": "translated",
+      "source_hash": 3642499886,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_064_0001",
+      "source": "ゲームコラム、\n雰囲気を変えようと思います",
+      "target": "I'm thinking of changing up the vibe\nfor my game column.",
+      "status": "translated",
+      "source_hash": 905630361,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_064_0002",
+      "source": "今まではデジタルのゲームばっかりだから、\n今回はボードゲームにします",
+      "target": "It's all been digital games so far,\nso this time I'm doing a board game.",
+      "status": "translated",
+      "source_hash": 2589045156,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_064_0003",
+      "source": "それで、１人じゃできないから、\nみんなにも協力してもらいました",
+      "target": "Since you can't play alone,\nI asked everyone to help out too.",
+      "status": "translated",
+      "source_hash": 1404468861,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_064_0004",
+      "source": "それぞれの役になりきるゲームで、\n王子様とお姫様と兵士と平民が必要",
+      "target": "It's a roleplay game that needs a prince,\na princess, a soldier, and a commoner.",
+      "status": "translated",
+      "source_hash": 2296689092,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_064_0005",
+      "source": "白瀬さんは王子様役をやってくれました",
+      "target": "Shirase-san played the prince role.",
+      "status": "translated",
+      "source_hash": 4240732521,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_064_0006",
+      "source": "白瀬さんのおかげで\nゲームはすごく盛り上がりました",
+      "target": "Thanks to Shirase-san,\nthe game got super exciting.",
+      "status": "translated",
+      "source_hash": 1125414455,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_064_0007",
+      "source": "プロデューサーさんも、\n今度一緒にやりませんか？",
+      "target": "Producer-san, would you like to\nplay with us next time?",
+      "status": "translated",
+      "source_hash": 2651838658,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_065",
+      "source": "ミリタリー",
+      "target": "Military",
+      "status": "translated",
+      "source_hash": 3646147550,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_065_0001",
+      "source": "プロデューサーさんは、\n対戦ゲームって得意？",
+      "target": "Producer-san, are you good at\ncompetitive games?",
+      "status": "translated",
+      "source_hash": 265285428,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_065_0002",
+      "source": "甜花、コラム用に\n新しくＦＰＳを始めました",
+      "target": "Tenka started a new FPS\nfor my column.",
+      "status": "translated",
+      "source_hash": 3398752636,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_065_0003",
+      "source": "近未来の世界を舞台にした、\n対戦型のゲームです",
+      "target": "It's a competitive game set\nin a near-future world.",
+      "status": "translated",
+      "source_hash": 4174727419,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_065_0004",
+      "source": "自分が原因で負けるのはやだから、\nやり込んでスキルを磨いてます",
+      "target": "I hate being the reason we lose,\nso I'm grinding to sharpen my skills.",
+      "status": "translated",
+      "source_hash": 1120240509,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_065_0006",
+      "source": "銃はテンションが上がります",
+      "target": "Guns really get me pumped up.",
+      "status": "translated",
+      "source_hash": 989154887,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_065_0007",
+      "source": "お仕事でも、モデルガンとか\n使う撮影、やってみたいです",
+      "target": "I'd love to try a photoshoot with\nprop guns for work someday too.",
+      "status": "translated",
+      "source_hash": 1434525019,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_066",
+      "source": "コラムの危機！！",
+      "target": "Column crisis!!",
+      "status": "translated",
+      "source_hash": 1151777099,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_066_0001",
+      "source": "プロデューサーさん",
+      "target": "Producer-san,",
+      "status": "translated",
+      "source_hash": 1574435143,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_066_0002",
+      "source": "コラム、続けられないかも。。。",
+      "target": "I might not be able to\nkeep doing the column…",
+      "status": "translated",
+      "source_hash": 15177191,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_066_0003",
+      "source": "新しいジャンルにしようと思って、\nホラーゲーム、やってみた",
+      "target": "I wanted to try a new genre,\nso I tried a horror game.",
+      "status": "translated",
+      "source_hash": 2058826998,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_066_0004",
+      "source": "でも、ひとりでやったら\nすごい怖いやつだった！！",
+      "target": "But playing it alone,\nit turned out to be super scary!!",
+      "status": "translated",
+      "source_hash": 430019420,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_066_0005",
+      "source": "でも、コラムのために\n頑張らなきゃ…",
+      "target": "Still, I have to push through\nfor the column…",
+      "status": "translated",
+      "source_hash": 2193335675,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_066_0006",
+      "source": "だから、プロデューサーさん",
+      "target": "So, Producer-san…",
+      "status": "translated",
+      "source_hash": 4150543594,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_066_0007",
+      "source": "一緒にやってください！！！！",
+      "target": "Please play it with me!!!!",
+      "status": "translated",
+      "source_hash": 796013782,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_067",
+      "source": "ニャー",
+      "target": "Meow",
+      "status": "translated",
+      "source_hash": 1064188466,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0001",
+      "source": "(^・ω・^)　ニャー",
+      "target": "(^·ω·^) Meow",
+      "status": "translated",
+      "source_hash": 572330731,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0002",
+      "source": "猫です",
+      "target": "It's a cat.",
+      "status": "translated",
+      "source_hash": 2509579299,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0003",
+      "source": "プロデューサーさん、知ってる？",
+      "target": "Producer-san, did you know?",
+      "status": "translated",
+      "source_hash": 2157525209,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0004",
+      "source": "猫ばっかの島があるらしい",
+      "target": "Apparently there are islands full of cats.",
+      "status": "translated",
+      "source_hash": 3196345200,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0005",
+      "source": "全国色んなところにあるって、\nネットで見た！",
+      "target": "I saw online that there are lots\nof them all over the country!",
+      "status": "translated",
+      "source_hash": 376570666,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0006",
+      "source": "天国みたいな場所。。。。",
+      "target": "Sounds like heaven…",
+      "status": "translated",
+      "source_hash": 3720785193,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0007",
+      "source": "お仕事でもいいから、行ってみたい。。。。",
+      "target": "Even if it's for work, I want to go…",
+      "status": "translated",
+      "source_hash": 29531918,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_067_0008",
+      "source": "プロデューサーさんも、行きたい？",
+      "target": "Do you want to go too, Producer-san?",
+      "status": "translated",
+      "source_hash": 470666739,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_068",
+      "source": "コラムもおしまい",
+      "target": "End of the column",
+      "status": "translated",
+      "source_hash": 3471086375,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_068_0001",
+      "source": "今日、ゲームのコラムの\n最終回を書きました",
+      "target": "Today I wrote the final installment\nof my game column.",
+      "status": "translated",
+      "source_hash": 1767153541,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_068_0002",
+      "source": "色んなゲームをやれて楽しかったこと",
+      "target": "How fun it was playing so many games,",
+      "status": "translated",
+      "source_hash": 4160905364,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_068_0003",
+      "source": "ゲームに負けてくやしかったり、\n勝って楽しかったり",
+      "target": "feeling frustrated when I lost,\nand happy when I won,",
+      "status": "translated",
+      "source_hash": 2442069204,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_068_0004",
+      "source": "夜更かしをしちゃったり、\nいろんな思い出があります",
+      "target": "staying up way too late…\nI have so many memories.",
+      "status": "translated",
+      "source_hash": 968980505,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_068_0005",
+      "source": "コラムを書いて分かったのは、甜花は\nやっぱりゲームが大好きだってこと",
+      "target": "Writing the column showed me that\nTenka really does love games.",
+      "status": "translated",
+      "source_hash": 2051826509,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_068_0006",
+      "source": "その気持ちを最終回に書きました",
+      "target": "I put those feelings into the final entry.",
+      "status": "translated",
+      "source_hash": 4203785854,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_068_0007",
+      "source": "コラム、書き終わったので、\n今からゲームをします！！",
+      "target": "Now that I'm done writing the column,\nI'm going to play games right now!!",
+      "status": "translated",
+      "source_hash": 2448762679,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_069",
+      "source": "喜んでもらえるといいな",
+      "target": "Hope she likes it",
+      "status": "translated",
+      "source_hash": 3585691916,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_069_0001",
+      "source": "もうすぐ母の日だから、なーちゃんと\nプレゼントを選びに行きました",
+      "target": "Mother's Day is soon, so I went\npresent shopping with Naa-chan.",
+      "status": "translated",
+      "source_hash": 1113085724,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_069_0002",
+      "source": "でも、何を渡せばいいのか迷っちゃって",
+      "target": "But I got totally stuck on what to get",
+      "status": "translated",
+      "source_hash": 2064192296,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_069_0003",
+      "source": "選べなかった…",
+      "target": "and couldn't decide…",
+      "status": "translated",
+      "source_hash": 3789463493,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_069_0004",
+      "source": "そしたら、なーちゃんが候補を選んでくれて\n最後は２人で一緒に決めました",
+      "target": "Then Naa-chan narrowed down some picks,\nand we decided together in the end.",
+      "status": "translated",
+      "source_hash": 1376313208,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_069_0005",
+      "source": "おかげで、いいプレゼントを選べました！",
+      "target": "Thanks to her, we picked a great present!",
+      "status": "translated",
+      "source_hash": 3966152199,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_069_0006",
+      "source": "ママに渡すの、楽しみです",
+      "target": "I'm excited to give it to Mom.",
+      "status": "translated",
+      "source_hash": 2202358634,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_070",
+      "source": "経験談が聞きたいです",
+      "target": "Want to hear your tips",
+      "status": "translated",
+      "source_hash": 2085745899,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_070_0001",
+      "source": "甜花たちの学校、そろそろ定期試験。。。",
+      "target": "Midterms are coming up soon at school…",
+      "status": "translated",
+      "source_hash": 1370778122,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_070_0002",
+      "source": "勉強、大変です…",
+      "target": "Studying is so hard…",
+      "status": "translated",
+      "source_hash": 1518814865,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_070_0003",
+      "source": "なーちゃんに心配かけたくないから、\nいい成績取りたいけど",
+      "target": "I don't want to worry Naa-chan,\nso I want good grades, but…",
+      "status": "translated",
+      "source_hash": 771418146,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_070_0004",
+      "source": "勉強してるといつの間にか\nネットの海をサーフィンしてる",
+      "target": "Whenever I study, before I know it,\nI'm surfing the web instead.",
+      "status": "translated",
+      "source_hash": 2292483439,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_070_0005",
+      "source": "プロデューサーさんは\nどうやって勉強してた？",
+      "target": "Producer-san,\nhow did you used to study?",
+      "status": "translated",
+      "source_hash": 650375954,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_070_0006",
+      "source": "集中力を上げる方法とか\n余計なものを見ない方法とか",
+      "target": "Ways to boost concentration, or\nhow to avoid getting distracted…",
+      "status": "translated",
+      "source_hash": 1523954569,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_070_0007",
+      "source": "教えてください…！",
+      "target": "Please tell me…!",
+      "status": "translated",
+      "source_hash": 3984479967,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_071",
+      "source": "やるなら甜花が優勝する…！！",
+      "target": "Tenka will win it…!!",
+      "status": "translated",
+      "source_hash": 3958768112,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_071_0001",
+      "source": "秋って、読書の秋とか、\n食欲の秋とか、色んなのがある",
+      "target": "People call autumn the season\nof reading or the season of\nappetite, and all sorts of things.",
+      "status": "translated",
+      "source_hash": 2491388459,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_071_0002",
+      "source": "甜花にとっては、ゲームの秋…！！！",
+      "target": "For Tenka, it's the season of gaming…!!!",
+      "status": "translated",
+      "source_hash": 914662017,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_071_0003",
+      "source": "今年は、ルミナスに入って\nゲーム友達が増えた！",
+      "target": "This year, joining LUMINOUS gave me\nso many more gaming friends!",
+      "status": "translated",
+      "source_hash": 4212541086,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_071_0004",
+      "source": "みんな、いいライバルです",
+      "target": "Everyone is a great rival.",
+      "status": "translated",
+      "source_hash": 740931929,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_071_0005",
+      "source": "いつか事務所で\n秋のゲーム大会、開いてもいいかも…！",
+      "target": "Maybe we should hold an autumn gaming\ntournament at the office someday…!",
+      "status": "translated",
+      "source_hash": 572823874,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_071_0006",
+      "source": "プロデューサーさんもよかったら\n参加してください",
+      "target": "Producer-san, please join in too\nif you'd like.",
+      "status": "translated",
+      "source_hash": 216609483,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_072",
+      "source": "お鍋",
+      "target": "Hot pot",
+      "status": "translated",
+      "source_hash": 3327950219,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_072_0001",
+      "source": "プロデューサーさんは、\n冬のご飯といえば何ですか？",
+      "target": "Producer-san, what comes to mind\nfor winter meals?",
+      "status": "translated",
+      "source_hash": 2443508869,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_072_0002",
+      "source": "甜花は、こたつでお鍋が好き",
+      "target": "Tenka loves hot pot under the kotatsu.",
+      "status": "translated",
+      "source_hash": 1085187982,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_072_0003",
+      "source": "今日の夜ごはんもお鍋でした",
+      "target": "We had hot pot for dinner tonight too.",
+      "status": "translated",
+      "source_hash": 3323793136,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_072_0004",
+      "source": "なーちゃんと一緒にスーパーに寄って、\n好きな具材をたくさん買って",
+      "target": "I stopped by the supermarket\nwith Naa-chan and bought lots\nof our favorite ingredients.",
+      "status": "translated",
+      "source_hash": 670093820,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_072_0005",
+      "source": "甜花となーちゃんの好きなものしか\n入ってない、幸せなお鍋…！",
+      "target": "A blissful hot pot filled only with\nTenka's and Naa-chan's favorites…!",
+      "status": "translated",
+      "source_hash": 1417050609,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_072_0006",
+      "source": "すごく美味しかったです",
+      "target": "It was super delicious.",
+      "status": "translated",
+      "source_hash": 3157606459,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_072_0007",
+      "source": "プロデューサーさんは、\nお鍋の具材は、何が好きですか",
+      "target": "Producer-san, what are your favorite\nhot pot ingredients?",
+      "status": "translated",
+      "source_hash": 225253099,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_073",
+      "source": "次はどこがいいかな",
+      "target": "Where to next?",
+      "status": "translated",
+      "source_hash": 3298384580,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_073_0001",
+      "source": "今日は、なーちゃんとママと、\n３人でお出かけ！",
+      "target": "Today I went out with Naa-chan\nand Mom—the three of us!",
+      "status": "translated",
+      "source_hash": 1909472243,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_073_0002",
+      "source": "パパも行くはずだったんだけど、\nお仕事が忙しいって…",
+      "target": "Dad was supposed to come too,\nbut he was busy with work…",
+      "status": "translated",
+      "source_hash": 1538538014,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_073_0003",
+      "source": "３人になっちゃったから、\n買い物とお茶をして帰ってきました",
+      "target": "Since it was just the three of us,\nwe went shopping and had tea.",
+      "status": "translated",
+      "source_hash": 2259531834,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_073_0004",
+      "source": "楽しかったけど、やっぱり\n４人揃ってる方がもっと楽しい",
+      "target": "It was fun, though it's definitely\neven more fun with all four of us.",
+      "status": "translated",
+      "source_hash": 416910783,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_073_0005",
+      "source": "今度のお休みの日は、\nパパも一緒だといいな。。",
+      "target": "I hope Dad can come too\non our next day off…",
+      "status": "translated",
+      "source_hash": 3350932357,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_074",
+      "source": "新しい１歩",
+      "target": "A new step",
+      "status": "translated",
+      "source_hash": 161187479,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_074_0001",
+      "source": "甜花、最近は１人で色んなことを\nしようって思ってて",
+      "target": "Lately Tenka has been trying to do\nmore things by myself.",
+      "status": "translated",
+      "source_hash": 2923568197,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_074_0002",
+      "source": "今日は前から気になってたカフェ",
+      "target": "Today, that cafe I've\nbeen curious about…",
+      "status": "translated",
+      "source_hash": 2093186519,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_074_0003",
+      "source": "１人で行った！！",
+      "target": "I went by myself!!",
+      "status": "translated",
+      "source_hash": 177281723,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_074_0004",
+      "source": "すごく緊張したけど\nお客さん少なくて、安心",
+      "target": "I was super nervous, but there weren't\nmany customers, so I felt relieved.",
+      "status": "translated",
+      "source_hash": 1417473615,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_074_0005",
+      "source": "紅茶もケーキも美味しくて\n甜花大満足…！",
+      "target": "The tea and cake were both yummy,\nso Tenka is super satisfied…!",
+      "status": "translated",
+      "source_hash": 36641382,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_074_0006",
+      "source": "甜花、他のおひとりさまも\nやってみようかな…！",
+      "target": "Maybe Tenka will try other\nsolo outings too…!",
+      "status": "translated",
+      "source_hash": 1430959529,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_074_0007",
+      "source": "プロデューサーさんは\nどんなの、やったことある？",
+      "target": "Producer-san, what kinds of things\nhave you done solo?",
+      "status": "translated",
+      "source_hash": 844222637,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_075",
+      "source": "きた！！！",
+      "target": "They came home!!!",
+      "status": "translated",
+      "source_hash": 3934828612,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_075_0001",
+      "source": "プロデューサーさん、きたよ！",
+      "target": "Producer-san, they came home!",
+      "status": "translated",
+      "source_hash": 2535023435,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_075_0002",
+      "source": "アプリで\n欲しかったキャラがきてくれた！",
+      "target": "The character I wanted in my app\nfinally showed up!",
+      "status": "translated",
+      "source_hash": 3084159269,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_075_0003",
+      "source": "うれしい！！！！！！！！！！",
+      "target": "I'm so happy!!!!!!!!!!",
+      "status": "translated",
+      "source_hash": 1231441970,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_075_0004",
+      "source": "１００連までって決めてて",
+      "target": "I decided to stop at 100 pulls,",
+      "status": "translated",
+      "source_hash": 1646963957,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_075_0005",
+      "source": "９０連めできました！！",
+      "target": "and they came home on pull 90!!",
+      "status": "translated",
+      "source_hash": 1351722897,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_075_0006",
+      "source": "諦めなくてよかった！！！！！！！",
+      "target": "I'm so glad I didn't give up!!!!!!!",
+      "status": "translated",
+      "source_hash": 2129515045,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_076",
+      "source": "メイク",
+      "target": "Makeup",
+      "status": "translated",
+      "source_hash": 931684883,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_076_0001",
+      "source": "今日、事務所でメイクの話をしました",
+      "target": "We talked about makeup\nat the office today.",
+      "status": "translated",
+      "source_hash": 4082218850,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_076_0002",
+      "source": "城ヶ崎さんが、甜花は大人っぽいメイクが\n似合うかもって…！",
+      "target": "Jougasaki-san said mature makeup\nmight look good on Tenka…!",
+      "status": "translated",
+      "source_hash": 3476816270,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_076_0003",
+      "source": "今度、教えてくれるって言ってくれました！",
+      "target": "She said she'll teach me next time!",
+      "status": "translated",
+      "source_hash": 546683190,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_076_0004",
+      "source": "甜花、頑張ってみようかな",
+      "target": "Maybe Tenka will give it a try.",
+      "status": "translated",
+      "source_hash": 4028586172,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_076_0005",
+      "source": "メイク、教えてもらったら",
+      "target": "Once she teaches me how to do makeup,",
+      "status": "translated",
+      "source_hash": 1036591314,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_076_0006",
+      "source": "プロデューサーさんにも見せてあげるね",
+      "target": "I'll show you too, Producer-san.",
+      "status": "translated",
+      "source_hash": 3213944524,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_077",
+      "source": "みんなと仲良く",
+      "target": "Getting close to everyone",
+      "status": "translated",
+      "source_hash": 1417348423,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_077_0001",
+      "source": "プロデューサーさん、海外から\n戻ってきたばっかりって聞きました",
+      "target": "I heard Producer-san just got back\nfrom overseas.",
+      "status": "translated",
+      "source_hash": 722781318,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_077_0002",
+      "source": "それなのに、ルミナスみたいな\n大勢のグループを任されてて",
+      "target": "Even so, you were put in charge of\na huge group like LUMINOUS,",
+      "status": "translated",
+      "source_hash": 101835392,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_077_0003",
+      "source": "しっかりまとめてくれてるの、\nすごいと思います",
+      "target": "and you bring everyone together so well.\nI think that's amazing.",
+      "status": "translated",
+      "source_hash": 2857750227,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_077_0004",
+      "source": "色んな人ともたくさん話してて",
+      "target": "You talk so much with\nall kinds of people too.",
+      "status": "translated",
+      "source_hash": 580882490,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_077_0005",
+      "source": "どうしたら、プロデューサーさんみたいに\n仲良くなれますか？",
+      "target": "How can I get along with everyone\nlike Producer-san does?",
+      "status": "translated",
+      "source_hash": 3519166725,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_077_0006",
+      "source": "今度、コツを教えてください",
+      "target": "Please tell me your secret next time.",
+      "status": "translated",
+      "source_hash": 3499154546,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_078",
+      "source": "ちょっと、憧れ",
+      "target": "I kind of admire that",
+      "status": "translated",
+      "source_hash": 3377650262,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_078_0001",
+      "source": "プロデューサーさんは、海外研修の時\nどんな場所に行ったの？",
+      "target": "Producer-san, what kinds of places did you\nvisit during your overseas training?",
+      "status": "translated",
+      "source_hash": 3905285661,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_078_0002",
+      "source": "甜花はおうちが好きだけど",
+      "target": "Tenka loves staying home, but",
+      "status": "translated",
+      "source_hash": 1289605455,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_078_0003",
+      "source": "綺麗な景色も好き。",
+      "target": "I love pretty scenery too.",
+      "status": "translated",
+      "source_hash": 2494906180,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_078_0004",
+      "source": "だから、プロデューサーさんが\n海外で撮った写真とかあったら",
+      "target": "So if you have any photos you took\noverseas, Producer-san…",
+      "status": "translated",
+      "source_hash": 3086940388,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_078_0005",
+      "source": "見せてほしいです",
+      "target": "I'd love to see them.",
+      "status": "translated",
+      "source_hash": 2215897981,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_078_0006",
+      "source": "感想とかも聞きたいです",
+      "target": "I want to hear your stories too.",
+      "status": "translated",
+      "source_hash": 130138632,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_079",
+      "source": "仕事以外のこと",
+      "target": "Outside of work",
+      "status": "translated",
+      "source_hash": 1674227694,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_079_0001",
+      "source": "プロデューサーさんは、\nお休みの日どんなことしてる？",
+      "target": "Producer-san, what do you do\non your days off?",
+      "status": "translated",
+      "source_hash": 1853826950,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_079_0002",
+      "source": "急にごめんなさい",
+      "target": "Sorry for asking out of nowhere.",
+      "status": "translated",
+      "source_hash": 623155661,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_079_0003",
+      "source": "プロデューサーさんと話すの\nいつもお仕事のことだから",
+      "target": "We always only talk about work,\nProducer-san, so…",
+      "status": "translated",
+      "source_hash": 4229833908,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_079_0004",
+      "source": "ちょっと、気になって",
+      "target": "I got a little curious.",
+      "status": "translated",
+      "source_hash": 4100807121,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_079_0005",
+      "source": "他にも、色々お話したいです",
+      "target": "I want to talk about all\nsorts of other things.",
+      "status": "translated",
+      "source_hash": 3723141341,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_079_0006",
+      "source": "嫌じゃなかったら、教えてください",
+      "target": "If you don't mind, please tell me.",
+      "status": "translated",
+      "source_hash": 578139364,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_TITLE_0401_080",
+      "source": "とっておきの穴場",
+      "target": "Secret hideout",
+      "status": "translated",
+      "source_hash": 2756573234,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_080_0001",
+      "source": "プロデューサーさんにだけ\n秘密、教えてあげる",
+      "target": "I'll let you in on a secret,\nProducer-san.",
+      "status": "translated",
+      "source_hash": 3950628851,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_080_0002",
+      "source": "屋上に、とっておきの\nお昼寝場所があるんだ",
+      "target": "There's a special napping spot\nup on the rooftop.",
+      "status": "translated",
+      "source_hash": 139082685,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_080_0003",
+      "source": "疲れたときに、おすすめ…！",
+      "target": "I recommend it when you're tired…!",
+      "status": "translated",
+      "source_hash": 1880279182,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_080_0004",
+      "source": "あ、もし。。",
+      "target": "Oh, um…",
+      "status": "translated",
+      "source_hash": 474423035,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_080_0005",
+      "source": "甜花がお昼寝してるときに、\nプロデューサーさんが来たら",
+      "target": "If Producer-san happens to come by\nwhile Tenka is taking a nap…",
+      "status": "translated",
+      "source_hash": 3433727997,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "idol_contact_chr_0401",
+      "key": "SNS_0401_080_0006",
+      "source": "その時は、一緒にお昼寝しよ…！",
+      "target": "Let's take a nap together then…!",
+      "status": "translated",
+      "source_hash": 1702685330,
+      "speaker": "甜花"
+    }
+  ]
+}

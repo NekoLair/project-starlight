@@ -1,0 +1,5326 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idolchr_0301_a",
+  "description": "Extracted from UE4 Commu DataTable CML_idolchr_0301_A (591 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_001",
+      "source": "（仕事終わり、未来にルミナスについて\n聞いてみることにした……）",
+      "target": "(After work wrapped up, I decided to ask Mirai\nhow things are going with LUMINOUS…)",
+      "status": "translated",
+      "source_hash": 1186412576,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_002",
+      "source": "未来、お疲れ様。\n調子はどうだ？",
+      "target": "Good work today, Mirai.\nHow have you been feeling?",
+      "status": "translated",
+      "source_hash": 4293422493,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_003",
+      "source": "あ、プロデューサーさん！\nもちろん、絶好調です！",
+      "target": "Oh, Producer!\nI'm in tip-top shape, of course!",
+      "status": "translated",
+      "source_hash": 2246425257,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_004",
+      "source": "そうか、それはよかった。\nうまくルミナスにも馴染めているようで安心したよ",
+      "target": "Good, I'm glad to hear that.\nLooks like you're settling into LUMINOUS nicely.",
+      "status": "translated",
+      "source_hash": 2647653667,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_005",
+      "source": "はい！　すっごく楽しいです♪　それに、歌と\nダンスも、ちょっとだけうまくなった気がします！",
+      "target": "Yes! It's so much fun♪ Plus, I feel like my\nsinging and dancing got a little better too!",
+      "status": "translated",
+      "source_hash": 2228915878,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_006",
+      "source": "それは頼もしいな！\nよし、引き続き頑張っていこう",
+      "target": "Now that's encouraging to hear!\nAlright, let's keep giving it our all.",
+      "status": "translated",
+      "source_hash": 1822914624,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_007",
+      "source": "はい！　……って、あの、勢いで返事しちゃいました\nけど、なにを頑張るんでしたっけ？",
+      "target": "Yes! …Wait, um, I answered on impulse just\nnow, but what are we giving our all to again?",
+      "status": "translated",
+      "source_hash": 633099990,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_008",
+      "source": "おいおい。\n未来に頑張って欲しいのは……",
+      "target": "Come on, now.\nWhat I want you to give your all to is…",
+      "status": "translated",
+      "source_hash": 4006057754,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_009",
+      "source": "ルミナスの活動",
+      "target": "LUMINOUS activities",
+      "status": "translated",
+      "source_hash": 1034998069,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_010",
+      "source": "歌とダンス",
+      "target": "Singing and dancing",
+      "status": "translated",
+      "source_hash": 1271756046,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_011",
+      "source": "うっかりをなくす",
+      "target": "Being less forgetful",
+      "status": "translated",
+      "source_hash": 4814466,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_012",
+      "source": "ルミナスの活動のことだよ",
+      "target": "LUMINOUS activities, of course.",
+      "status": "translated",
+      "source_hash": 1730687438,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_013",
+      "source": "ルミナスのことなら、頑張りますっ！　よかった～♪\n勉強とかだったらどうしようかと思いました～",
+      "target": "If it's for LUMINOUS, I'll give it my all!\nWhew～♪ Thought you might say studying～",
+      "status": "translated",
+      "source_hash": 3128466969,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_014",
+      "source": "すごいアイドルのみんなに囲まれて、\n毎日刺激的で、ルミナスって本当に楽しいです♪",
+      "target": "Being surrounded by so many amazing idols is\nexciting every day. LUMINOUS is really fun♪",
+      "status": "translated",
+      "source_hash": 1919949492,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_015",
+      "source": "そうだな、俺もそう思うよ",
+      "target": "Yeah, I feel the same way.",
+      "status": "translated",
+      "source_hash": 2178109843,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_016",
+      "source": "歌とダンスのことだよ",
+      "target": "Your singing and dancing, of course.",
+      "status": "translated",
+      "source_hash": 64934118,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_017",
+      "source": "はい！　私、歌もダンスももっとレッスンします！\n見ていてくださいね、プロデューサーさん",
+      "target": "Yes! I'll take even more singing and dance\nlessons! Keep watching me, Producer!",
+      "status": "translated",
+      "source_hash": 2945796354,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_018",
+      "source": "ああ、よろしく頼むよ",
+      "target": "Yeah, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 4270480569,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_019",
+      "source": "よーし、頑張るぞー！",
+      "target": "All right, let's do this!",
+      "status": "translated",
+      "source_hash": 3942237080,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_020",
+      "source": "うっかりをなくすことだ",
+      "target": "Cutting down on those careless slip-ups.",
+      "status": "translated",
+      "source_hash": 1421757669,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_021",
+      "source": "う、うっかりをですかぁ？　うーん……あっ！　\n大事なことは、手に書いておくのはどうですか！？",
+      "target": "M-My careless slip-ups?! Hmm… Oh! What if\nI write important stuff right on my hand?!",
+      "status": "translated",
+      "source_hash": 3143805756,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_022",
+      "source": "そ、それは、確かに……うっかり忘れることは\n減りそうだが……手が文字だらけにならないか？",
+      "target": "W-Well, that would help you not forget…\nbut wouldn't your hands get covered in writing?",
+      "status": "translated",
+      "source_hash": 1661524845,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_023",
+      "source": "なっちゃいますね！　あ、アイドルの手が文字だらけ\nなのは、ダメですか？　なら、他の方法も考えます！",
+      "target": "They totally would! Wait, is ink on an\nidol's hands bad? I'll think of another way!",
+      "status": "translated",
+      "source_hash": 996804738,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_024",
+      "source": "未来が頑張れば、ルミナスのみんなも\nいい影響を受ける",
+      "target": "When you work hard, it rubs off on everyone else\nin LUMINOUS in a great way.",
+      "status": "translated",
+      "source_hash": 3268563145,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_025",
+      "source": "アイドルみんなが輝けば、\nルミナスはさらに光り輝くからな",
+      "target": "Because when every idol shines,\nLUMINOUS shines all the brighter.",
+      "status": "translated",
+      "source_hash": 172493784,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_026",
+      "source": "私が輝けば、ルミナスがもっと輝く……。\nすごーい！　素敵ですね、プロデューサーさん♪",
+      "target": "If I shine, LUMINOUS shines even brighter…\nWhoa! That's so cool, Producer♪",
+      "status": "translated",
+      "source_hash": 1128752224,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_027",
+      "source": "分かりました！　私、もっとアイドルの活動を\n頑張って、ルミナスを成功させてみせますね！",
+      "target": "Got it! I'll work even harder at being an idol\nand help make LUMINOUS a huge success!",
+      "status": "translated",
+      "source_hash": 2016025502,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_028",
+      "source": "そうそう、その心意気だ！\n未来ならできるぞ！",
+      "target": "Yeah, that's the spirit!\nIf anyone can do it, Mirai, it's you!",
+      "status": "translated",
+      "source_hash": 4049643845,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_029",
+      "source": "はい！　アイドル活動、色々頑張って……\nえっと、なんだかすごいアイドルになります！",
+      "target": "Yes! I'll try my best at all idol work…\nand become, um, some kind of amazing idol!",
+      "status": "translated",
+      "source_hash": 3237669504,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_030",
+      "source": "よーし、やるぞー！　えいえいおー！",
+      "target": "All right, here goes! Let's go, go, go!",
+      "status": "translated",
+      "source_hash": 852215879,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_01_00_031",
+      "source": "（元気があっていいが……。\n少し様子を見つつ未来と接していこう）",
+      "target": "(Great that she's so energetic, though…\nI'd better keep an eye on her as we work.)",
+      "status": "translated",
+      "source_hash": 569072848,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_001",
+      "source": "（今日は未来の仕事がふたつ。ひとつは終わったが、\n少し長めの待ち時間が……）",
+      "target": "(Mirai has two jobs today. One's done, but\nwe have a long wait before the next one…)",
+      "status": "translated",
+      "source_hash": 3697373131,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_002",
+      "source": "未来、元々連絡してたとはいえ、次の仕事が\n始まるまで、だいぶ時間がかかるけど大丈夫か？",
+      "target": "I know I gave you a heads-up, Mirai, but it's\na long wait till the next job. Holding up okay?",
+      "status": "translated",
+      "source_hash": 707433146,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_003",
+      "source": "はい、大丈夫です、プロデューサーさん。\n私、ちゃんと考えてきました！",
+      "target": "Yes, I'm totally fine, Producer.\nI actually planned ahead for this!",
+      "status": "translated",
+      "source_hash": 3192275206,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_004",
+      "source": "空いている時間で、\n学校の宿題をしようと思います！",
+      "target": "I'm going to use the free time\nto work on my school homework!",
+      "status": "translated",
+      "source_hash": 3872338196,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_005",
+      "source": "（仕事前の、未来のコンディションのことを\n尋ねたんだが……まあ、いいか）",
+      "target": "(I was asking about her condition before the\nnext job, actually… Oh well, that's fine.)",
+      "status": "translated",
+      "source_hash": 2891121269,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_006",
+      "source": "それはいい考えだと思うぞ。\nけど、急にどうしたんだ？",
+      "target": "That sounds like a great idea.\nWhat brought this on all of a sudden, though?",
+      "status": "translated",
+      "source_hash": 2465192683,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_007",
+      "source": "えへへ♪　私、この前、\nルミナスを頑張るって決めたじゃないですか？",
+      "target": "Hehe♪ Remember how the other day, I decided I\nwas going to give LUMINOUS everything I've got?",
+      "status": "translated",
+      "source_hash": 2532176599,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_008",
+      "source": "それでせっかくなら、今できることを全部\n頑張ろうって思ったんです",
+      "target": "Well, I figured I might as well give my all to\neverything I can do right now!",
+      "status": "translated",
+      "source_hash": 1956311381,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_009",
+      "source": "だから、アイドルの活動だけじゃなくて、\n学校のこともちゃんとやろうと思って",
+      "target": "So I want to stay on top of my schoolwork too,\nnot just my idol activities!",
+      "status": "translated",
+      "source_hash": 574351740,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_010",
+      "source": "なるほど……。\n未来、偉いぞ。その調子でよろしく頼むな",
+      "target": "I see… Good on you, Mirai.\nKeep up that attitude!",
+      "status": "translated",
+      "source_hash": 2256833207,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_011",
+      "source": "でへへ～♪\nプロデューサーさんにほめられちゃいました♪",
+      "target": "Hehehe～♪\nProducer just praised me～♪",
+      "status": "translated",
+      "source_hash": 3936424615,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_012",
+      "source": "じゃあ、早速宿題を始めちゃいますね。\nちゃんと教科書を持ってきて……あれ？",
+      "target": "Okay, time to get right to my homework!\nI made sure to pack my textbook… Huh?",
+      "status": "translated",
+      "source_hash": 702500552,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_013",
+      "source": "これ、違う教科書……ま、間違えちゃった！？",
+      "target": "Wait, this is the wrong textbook…\nD-Did I grab the wrong one?!",
+      "status": "translated",
+      "source_hash": 1899436379,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_014",
+      "source": "あれ？　ちゃんとバッグに入れたはずなのに……。\n……やっぱり、入ってないよ～！",
+      "target": "Huh? I was sure I put it in my bag…\n…No, it's really not in here～!",
+      "status": "translated",
+      "source_hash": 3537202088,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_015",
+      "source": "ぷ、プロデューサーさん、どうしましょう～！？\n私、持ってくる教科書、間違えちゃいました！",
+      "target": "P-Producer, what do I do～?!\nI brought the wrong textbook by mistake!",
+      "status": "translated",
+      "source_hash": 3897631587,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_016",
+      "source": "間違えて宿題とは違う教科のものを持ってきたのか。\nそれなら……",
+      "target": "So you accidentally packed a textbook for a\ndifferent subject than your homework? Then…",
+      "status": "translated",
+      "source_hash": 2065551600,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_017",
+      "source": "別の勉強をしよう",
+      "target": "Study something else",
+      "status": "translated",
+      "source_hash": 440040639,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_018",
+      "source": "違うことをしよう",
+      "target": "Do something different",
+      "status": "translated",
+      "source_hash": 766274763,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_019",
+      "source": "今から取りに戻ろう",
+      "target": "Go back and grab it",
+      "status": "translated",
+      "source_hash": 947575526,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_020",
+      "source": "せっかくだから、その教科書を使って\n予習をしたらどうだ？",
+      "target": "Since you've got that textbook anyway, why not\nuse it to read ahead for your next class?",
+      "status": "translated",
+      "source_hash": 250276127,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_021",
+      "source": "なるほど！　さすがプロデューサーさんですね！\nこっちの教科書なら予習ができちゃいます！",
+      "target": "Oh! Leave it to you, Producer!\nWith this textbook, I can study ahead instead!",
+      "status": "translated",
+      "source_hash": 2473699939,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_022",
+      "source": "分からないところがあれば、俺が分かる範囲で\n教えるから、頑張ろう",
+      "target": "If there's anything you don't get, I'll teach\nyou whatever I remember. Let's do our best.",
+      "status": "translated",
+      "source_hash": 3940553381,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_023",
+      "source": "プロデューサーさんが教えてくれるんですか？\nやったー！　特別授業ですね♪",
+      "target": "You're going to tutor me, Producer?!\nYay! It's like a special private class♪",
+      "status": "translated",
+      "source_hash": 1145433905,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_024",
+      "source": "先生、今日はよろしくお願いしまーす！\nなんちゃって、でへへ♪",
+      "target": "Looking forward to today's lesson, Teach!\nJust kidding, hehe♪",
+      "status": "translated",
+      "source_hash": 921209175,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_025",
+      "source": "じゃあ、俺と一緒に違うことをしようか",
+      "target": "Then let's do something\ndifferent together instead.",
+      "status": "translated",
+      "source_hash": 1803136367,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_026",
+      "source": "違うことって……何ですか？",
+      "target": "Something different… like what?",
+      "status": "translated",
+      "source_hash": 2891261061,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_027",
+      "source": "そうだな、歌とかダンスとか\nアイドル的なことなんかどうだ？",
+      "target": "Let's see… How about something idol-related,\nlike singing or dance practice?",
+      "status": "translated",
+      "source_hash": 492962218,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_028",
+      "source": "楽しそうですね！　それならこの前、振り入れした\nばっかりのダンスを練習します！　たしか～……",
+      "target": "Ooh, that sounds fun! Then I'll practice that\nnew dance routine we just learned! Let's see～…",
+      "status": "translated",
+      "source_hash": 3785667335,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_029",
+      "source": "今から取りに戻ってみればいいんじゃないか？",
+      "target": "Why don't you run back and grab it right now?",
+      "status": "translated",
+      "source_hash": 531087019,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_030",
+      "source": "ええ！？　今からですか？　行って戻って……？\n走ればギリギリ……行けるかも！？",
+      "target": "Huh?! Right now?! Go there and back…?\nIf I sprint, I might just… barely make it?!",
+      "status": "translated",
+      "source_hash": 1387403352,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_031",
+      "source": "え、いやいや、冗談だよ！　次の仕事に\n間に合わなくなるから、別のことをしようか",
+      "target": "W-Whoa, wait, I was kidding! You'd be late\nfor the next job—let's do something else.",
+      "status": "translated",
+      "source_hash": 402722242,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_032",
+      "source": "はい……。急にいつもと違うことをしようとしても、\nなかなかうまくいかないですね～",
+      "target": "Yeah… Guess trying to suddenly act out of\ncharacter never works out so smoothly, huh～",
+      "status": "translated",
+      "source_hash": 2915006702,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_033",
+      "source": "あの、プロデューサーさん、もし良かったら、\n次のお仕事まで、一緒にお喋りしませんか？",
+      "target": "Um, Producer, if you don't mind, could we just\nchat together until my next job starts?",
+      "status": "translated",
+      "source_hash": 2014756808,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_034",
+      "source": "うん、今日はここまで、よく頑張ったな。うっかりも\nしてしまったけど、次は気をつければいいよ",
+      "target": "Sure, you've worked hard so far today. You\nslipped up a bit, just be careful next time.",
+      "status": "translated",
+      "source_hash": 3659939311,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_035",
+      "source": "はい！　あの、プロデューサーさん、お仕事までまだ\n時間がありますし、すこしお喋りしませんか？",
+      "target": "Okay! Um, Producer, since we still have\ntime before work, would you chat with me?",
+      "status": "translated",
+      "source_hash": 516841427,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_036",
+      "source": "ああ、かまわないぞ",
+      "target": "Yeah, I don't mind at all.",
+      "status": "translated",
+      "source_hash": 2376325931,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_037",
+      "source": "やったー！　プロデューサーさんとお話しするの、\n楽しいから好きなんですよ～♪",
+      "target": "Yay! I love talking with you, Producer—\nit's always so much fun～♪",
+      "status": "translated",
+      "source_hash": 108656159,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_038",
+      "source": "次のお仕事の話とか、メンバーのみんなのこととか、\nいっぱい聞かせてください！",
+      "target": "Tell me all about my next job, and how everyone\nelse in the group is doing too!",
+      "status": "translated",
+      "source_hash": 1474396330,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_02_00_039",
+      "source": "（頑張りがちょっと空回りしてしまったけど、\nすぐに元気を取り戻したな……よかった）",
+      "target": "(Her enthusiasm spun its wheels a bit, but\nshe bounced right back… Thank goodness.)",
+      "status": "translated",
+      "source_hash": 3182615895,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_001",
+      "source": "（未来と一緒に、事務所の備品買い出しを終えた\n帰り道……）",
+      "target": "(On the way back after finishing up shopping for\noffice supplies with Mirai…)",
+      "status": "translated",
+      "source_hash": 1318207409,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_002",
+      "source": "プロデューサーさん、見てください！　あのお店、\nかわいい小物がたくさん並んでますよっ！",
+      "target": "Look, Producer! That store has tons of super\ncute little accessories lined up in the window!",
+      "status": "translated",
+      "source_hash": 3926775847,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_003",
+      "source": "わぁ～、かわいいポーチ！　あ、ペンケースもある！\n学校のペンケース、新しくしたいな～",
+      "target": "Whoa～, look at that cute pouch! Oh, and pencil\ncases! I want a new pencil case for school～",
+      "status": "translated",
+      "source_hash": 4146465599,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_004",
+      "source": "……って、色々あるから、つい寄り道を\nしちゃいそうになりますね。楽しいです！",
+      "target": "…Oops, with so much cute stuff, I'm tempted\nto make a detour! This is so much fun!",
+      "status": "translated",
+      "source_hash": 1321044378,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_005",
+      "source": "そうだな。音無さんに頼まれてた買い物は\n終わったし、少しくらいなら大丈夫だぞ",
+      "target": "Yeah. We finished all the shopping Otonashi-san\nasked us for, so a quick stop won't hurt.",
+      "status": "translated",
+      "source_hash": 2275592065,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_006",
+      "source": "ホントですか？　やったー！\n私、あっちのお店も気になってたんですよ～",
+      "target": "Really?! Yay!\nI've actually been curious about that shop too～",
+      "status": "translated",
+      "source_hash": 1809875674,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_007",
+      "source": "かわいいアクセサリーがたくさん並んでて、\n髪留めをちょっと見てみたいなーって♪",
+      "target": "They have so many cute accessories out—I kind of\nwanted to check out their hair clips♪",
+      "status": "translated",
+      "source_hash": 662492870,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_008",
+      "source": "よし、せっかくだから見ていこう",
+      "target": "Alright, since we're here, let's take a look.",
+      "status": "translated",
+      "source_hash": 3663921843,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_009",
+      "source": "はい！　わぁ、かわいい髪留めがたくさん……！\nピンクの水玉だ。あ、黄色いシュシュもある",
+      "target": "Okay! Whoa, so many cute hair clips…!\nPink polka dots! Oh, and a yellow scrunchie too!",
+      "status": "translated",
+      "source_hash": 769750029,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_010",
+      "source": "赤いリボンの髪留めも……ううーん、全部かわいくて\n選びきれないよ～……。あ、そうだ！",
+      "target": "Even a red ribbon clip… Mmm, they're all so\ncute I can't possibly choose～! …Oh, I know!",
+      "status": "translated",
+      "source_hash": 3874925038,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_011",
+      "source": "私に似合うのってどれだと思いますか？\nプロデューサーさんの意見がほしいです！",
+      "target": "Which one do you think looks best on me?\nI'd really love to hear your opinion, Producer!",
+      "status": "translated",
+      "source_hash": 2282790533,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_012",
+      "source": "未来に似合いそうな髪留めか……\nそうだな……",
+      "target": "A hair clip that would suit Mirai, huh…\nLet's see…",
+      "status": "translated",
+      "source_hash": 764708514,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_013",
+      "source": "ピンクの髪留め",
+      "target": "The pink hair clip",
+      "status": "translated",
+      "source_hash": 2284346629,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_014",
+      "source": "黄色のシュシュ",
+      "target": "The yellow scrunchie",
+      "status": "translated",
+      "source_hash": 3248519711,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_015",
+      "source": "どれも似合う",
+      "target": "They'd all suit you",
+      "status": "translated",
+      "source_hash": 2071455473,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_016",
+      "source": "俺には難しい",
+      "target": "Hard for me to say",
+      "status": "translated",
+      "source_hash": 2876081374,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_017",
+      "source": "未来にはピンクの髪留めが似合いそうだな",
+      "target": "I think the pink hair clip\nwould look great on you.",
+      "status": "translated",
+      "source_hash": 3407401782,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_018",
+      "source": "わあ、私もこれが一番かわいいって思ってたんです！\nでも似てるの持ってるかもって悩んでて……",
+      "target": "Whoa, I thought that was cutest too! I was\njust worried I might own a similar one…",
+      "status": "translated",
+      "source_hash": 3343442731,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_019",
+      "source": "だから、プロデューサーさんがこれを選んでくれて\n嬉しいです！　特別な髪留めになります",
+      "target": "So I'm super happy you picked it for me,\nProducer! Now it'll be a special hair clip!",
+      "status": "translated",
+      "source_hash": 281594252,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_020",
+      "source": "……どうですか、これ！　似合いますか？\nでへへ♪　買っちゃおうかな～",
+      "target": "…How does it look? Does it suit me?\nHehe♪ Maybe I should just buy it～",
+      "status": "translated",
+      "source_hash": 3669860920,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_021",
+      "source": "そうだなあ、この黄色のシュシュとかどうだ？",
+      "target": "Let's see… How about this yellow scrunchie?",
+      "status": "translated",
+      "source_hash": 707977181,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_022",
+      "source": "このシュシュ、かわいいですよね！\n選んでくれて、ありがとうございます！",
+      "target": "This scrunchie is super cute, isn't it!\nThank you so much for picking it out!",
+      "status": "translated",
+      "source_hash": 3955874664,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_023",
+      "source": "あ、でもやっぱり、こっちのピンクの髪留めも\n気になるな～……。どうしよう～",
+      "target": "Oh, but now that pink hair clip over there is\ncatching my eye again～… What should I do～?",
+      "status": "translated",
+      "source_hash": 1894213275,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_024",
+      "source": "どれも似合うと思うぞ",
+      "target": "I think any of them would look great on you.",
+      "status": "translated",
+      "source_hash": 824837419,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_025",
+      "source": "ええ、それだとよけい、迷っちゃいますよ～。\nこっちのピンクのもいいし、黄色のも……！",
+      "target": "Aw, if you say that, it's harder to choose!\nThe pink one's nice, and the yellow too…!",
+      "status": "translated",
+      "source_hash": 410558045,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_026",
+      "source": "どっちにしようかな～、う～ん……！",
+      "target": "Which one should I pick～? Hmm～…!",
+      "status": "translated",
+      "source_hash": 2460049656,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_027",
+      "source": "すまん。俺には分からないから、\n自分で選んでくれ",
+      "target": "Sorry, I'm no expert on this stuff.\nYou're better off picking one yourself.",
+      "status": "translated",
+      "source_hash": 67266098,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_028",
+      "source": "あう……そうですか。\nプロデューサーさんに選んでもらいたかったな～",
+      "target": "Aww… Okay then. I really wanted\nyou to pick one for me, Producer～",
+      "status": "translated",
+      "source_hash": 1349444007,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_029",
+      "source": "でも、自分で使う物ですもんね。\n分かりました、自分で選びます！",
+      "target": "Still, I'm the one who's gonna wear it, right?\nGot it, I'll choose one myself!",
+      "status": "translated",
+      "source_hash": 667670567,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_030",
+      "source": "……決めました！\nこれにします、絶対かわいいです！",
+      "target": "…Okay, I've decided!\nI'm getting this one—it's definitely adorable!",
+      "status": "translated",
+      "source_hash": 3605083741,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_031",
+      "source": "プロデューサーさん、選ぶのに付き合ってくれて\nありがとうございます！",
+      "target": "Thank you for helping me pick one out, Producer!",
+      "status": "translated",
+      "source_hash": 410503269,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_032",
+      "source": "ああ、役に立てたのなら良かったよ。\nレジに行くなら、ここで待ってて大丈夫か？",
+      "target": "Sure, glad I could help. Mind if I wait here\nwhile you head over to the register?",
+      "status": "translated",
+      "source_hash": 1580171947,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_033",
+      "source": "はい！　えーっと……お財布はっと……。\nん、あれ……？　お金が足りない……",
+      "target": "Okay! Let's see… Where's my wallet…?\nHm? Wait…? I don't have enough money…",
+      "status": "translated",
+      "source_hash": 812106970,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_034",
+      "source": "そうだ……！　今月のお小遣い、\nピンチだったんだ……！",
+      "target": "Oh, right…! My allowance for this month\nwas already running super low…!",
+      "status": "translated",
+      "source_hash": 1488767933,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_035",
+      "source": "うぅ……我慢しなくちゃ……。\nせっかくかわいいの、見つけたけど……うぅ",
+      "target": "Ugh… I have to hold back… Even though\nI finally found such a cute one… ugh.",
+      "status": "translated",
+      "source_hash": 176483739,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_036",
+      "source": "（未来が選んだアクセサリー……\n値段的にはそこまで高くないな……よし）",
+      "target": "(The accessory Mirai picked out…\nIt isn't all that pricey, actually… Alright.)",
+      "status": "translated",
+      "source_hash": 2467034558,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_037",
+      "source": "未来、俺が買ってプレゼントするよ。\n買い物の手伝いのお礼と思ってくれ",
+      "target": "Mirai, let me buy it for you as a gift.\nConsider it a thank-you for helping me shop.",
+      "status": "translated",
+      "source_hash": 2110022361,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_038",
+      "source": "え！？　い、いいんですか！？",
+      "target": "Huh?! A-Are you sure?!",
+      "status": "translated",
+      "source_hash": 2076410566,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_039",
+      "source": "お、３つでセット価格になってるな。\nじゃあさっき悩んでたのも、一緒に買おうか",
+      "target": "Oh, there's a bundle deal for three.\nWant me to grab the others you were eyeing too?",
+      "status": "translated",
+      "source_hash": 462574206,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_040",
+      "source": "えっ！？　そ、そんなにいいんですか！？\nわぁっ……嬉しいです～！",
+      "target": "Huh?! Y-You'd really get all that for me?!\nWhoa… I'm so happy～!",
+      "status": "translated",
+      "source_hash": 447825447,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_041",
+      "source": "プロデューサーさん、ありがとうございました！\nあの、この髪留め……事務所に置いてもいいですか？",
+      "target": "Thank you so much, Producer! Um, could\nI leave these hair clips at the office?",
+      "status": "translated",
+      "source_hash": 580874637,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_042",
+      "source": "かわいいから、お仕事の前に眺めたりして、\nパワーをもらいたいんです！",
+      "target": "They're so cute, I wanna look at them before\nwork to get an extra boost of energy!",
+      "status": "translated",
+      "source_hash": 632302475,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_043",
+      "source": "ああ、構わないぞ",
+      "target": "Yeah, I don't mind at all.",
+      "status": "translated",
+      "source_hash": 2489692566,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_03_00_044",
+      "source": "やったー！\nえへへ……プロデューサーさん、大切にしますね♪",
+      "target": "Yay!\nHehe… I'll treasure them forever, Producer♪",
+      "status": "translated",
+      "source_hash": 1908600316,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_001",
+      "source": "（あそこにいるのは……未来だな。今はレッスンの\n時間のはずだけど、休憩中なのかな？）",
+      "target": "(Isn't that Mirai over there? She should be in\na lesson right now—maybe she's on break?)",
+      "status": "translated",
+      "source_hash": 1818020398,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_002",
+      "source": "未来、お疲れ様",
+      "target": "Good work today, Mirai.",
+      "status": "translated",
+      "source_hash": 1817311640,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_003",
+      "source": "あ、プロデューサーさん、お疲れさまです！\nちょうど良かった！　お話したいことがあるんです！",
+      "target": "Oh, Producer, good work today! Good timing!\nThere's something I wanted to tell you!",
+      "status": "translated",
+      "source_hash": 2214682776,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_004",
+      "source": "ん？　どうしたんだ？",
+      "target": "Hm? What's up?",
+      "status": "translated",
+      "source_hash": 875596321,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_005",
+      "source": "あのですね、ルミナスがすっごーーく楽しいんです！\nみんなキラキラしてて、個性的で！",
+      "target": "Well, LUMINOUS is just sooooo much fun! Everyone\nshines so bright and has so much personality!",
+      "status": "translated",
+      "source_hash": 3985894621,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_006",
+      "source": "そんなみんなの歌やダンスを近くで見られて、\nサイコーに幸せです！　今、一番幸せかも？",
+      "target": "Seeing everyone sing and dance up close makes me\nthe happiest! Maybe the happiest I've ever been!",
+      "status": "translated",
+      "source_hash": 102244974,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_007",
+      "source": "今が一番……？",
+      "target": "The happiest you've ever been…?",
+      "status": "translated",
+      "source_hash": 1837574071,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_008",
+      "source": "（もしかして、現状で満足してしまっているのか？\nそれが、未来の成長を邪魔しているんじゃ……）",
+      "target": "(Wait—is she satisfied with where she is\nnow? Could that be holding back her growth?)",
+      "status": "translated",
+      "source_hash": 1564786819,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_009",
+      "source": "はい！　だから、ルミナスに誘ってもらえたこと、\nありがとうございますって、言いたくて……",
+      "target": "Yes! So I wanted to say thank you\nfor inviting me to join LUMINOUS…",
+      "status": "translated",
+      "source_hash": 1056498792,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_010",
+      "source": "ああ……。俺の方こそ、頑張ってくれている未来に\nお礼を言いたいな。ありがとう、未来",
+      "target": "Yeah… Honestly, I'm the one who should thank\nyou for working so hard. Thank you, Mirai.",
+      "status": "translated",
+      "source_hash": 1148991798,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_011",
+      "source": "でへへ～♪　改まってお礼を言われるのって、\nなんだか照れちゃいますね",
+      "target": "Hehehe～♪ Hearing you thank me so seriously\nkind of makes me blush!",
+      "status": "translated",
+      "source_hash": 3595980694,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_012",
+      "source": "そうだな、俺も嬉しいけど……少し、照れるよ。\nところで未来、レッスンの休憩中か？",
+      "target": "Yeah, I'm happy too, though it is embarrassing.\nBy the way, Mirai, are you on a lesson break?",
+      "status": "translated",
+      "source_hash": 1777182478,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_013",
+      "source": "レッスンの途中なんですけど、忘れ物を取りに来て\n……あ！　あの、もうひとついいですか？",
+      "target": "In the middle of a lesson, actually—I ran\nback for something… Oh! One more thing!",
+      "status": "translated",
+      "source_hash": 959247918,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_014",
+      "source": "かまわないよ",
+      "target": "Sure, go ahead.",
+      "status": "translated",
+      "source_hash": 317228285,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_015",
+      "source": "さっき静香ちゃんと翼と３人で、\nダンスのレッスンをしてたんですけど……",
+      "target": "Just now, I was in a dance lesson with\nShizuka-chan and Tsubasa, the three of us…",
+      "status": "translated",
+      "source_hash": 45767671,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_016",
+      "source": "ちょっと合ってない気がして。でも誰もミス\nしてないし、なんでだろうって話してたら……",
+      "target": "Something felt a little off. Nobody made any\nmistakes, though, so we talked about why, and…",
+      "status": "translated",
+      "source_hash": 1721576193,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_017",
+      "source": "ふたりから、私がどこかちょっと違う気がするって、\n言われたんです",
+      "target": "They both told me they felt like something about\nme was just a little different from usual.",
+      "status": "translated",
+      "source_hash": 3689451331,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_018",
+      "source": "でも、それがなにか分からなくて……。\nプロデューサーさん、どう思いますか？",
+      "target": "Only I can't figure out what it could be…\nWhat do you think, Producer?",
+      "status": "translated",
+      "source_hash": 819551792,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_019",
+      "source": "ううーん、それだけだとなんとも言えないな。\n翼や静香は、他になにか言ってなかったか？",
+      "target": "Hmm, hard to say just from that.\nDid Tsubasa or Shizuka say anything else?",
+      "status": "translated",
+      "source_hash": 2242288402,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_020",
+      "source": "えーと、確か……ダンスは正しいけど、なにかが\n足りない気がするって。もっとできるはずだって",
+      "target": "Um, let's see… They said my dance steps were\nright, but felt lacking. That I could do more.",
+      "status": "translated",
+      "source_hash": 3087435433,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_021",
+      "source": "私、いつも通り、一生懸命やってたつもりなんです。\nだからよく分からなくなっちゃって……",
+      "target": "I thought I was giving it my all just like\nalways, so now I'm totally confused…",
+      "status": "translated",
+      "source_hash": 3455216339,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_022",
+      "source": "正しいけど、足りない……もっとできるはず、か。\n必要なのはもしかすると……",
+      "target": "\"Right, but lacking… capable of more,\" huh.\nWhat you might need right now is…",
+      "status": "translated",
+      "source_hash": 1389038731,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_023",
+      "source": "輝き",
+      "target": "Sparkle",
+      "status": "translated",
+      "source_hash": 2983658744,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_024",
+      "source": "気持ち",
+      "target": "Heart",
+      "status": "translated",
+      "source_hash": 2292114931,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_025",
+      "source": "レッスン",
+      "target": "More lessons",
+      "status": "translated",
+      "source_hash": 1018178756,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_026",
+      "source": "輝き、かな。\nあ、未来が輝いてないって話じゃないぞ？",
+      "target": "Sparkle, maybe.\nOh, I don't mean you don't shine right now!",
+      "status": "translated",
+      "source_hash": 222024768,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_027",
+      "source": "ただ、期待があるんだと思う。\n未来はもっと輝けるはずだっていう……",
+      "target": "I think it's because they expect a lot from you.\nThey know you can shine even brighter.",
+      "status": "translated",
+      "source_hash": 3149432622,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_028",
+      "source": "輝き、ですか？　うーん、輝き……。あっ！\nもしかしてそれって、前に話してくれたあれですか？",
+      "target": "Sparkle, huh? Hmm, sparkle… Oh!\nDo you mean what you told me about before?",
+      "status": "translated",
+      "source_hash": 1885576806,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_029",
+      "source": "ひとりひとりがもっと輝けば、\nルミナスはもっともっと光り輝くっていうお話です",
+      "target": "When you said that if each of us shines\nbrighter, LUMINOUS will shine even brighter too!",
+      "status": "translated",
+      "source_hash": 1309509387,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_030",
+      "source": "そうだ、よく覚えていたな！",
+      "target": "Yeah, you remembered!",
+      "status": "translated",
+      "source_hash": 610011891,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_031",
+      "source": "でへへ～♪　もちろん、覚えてますよー！",
+      "target": "Hehehe～♪ Of course I remember!",
+      "status": "translated",
+      "source_hash": 2744736914,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_032",
+      "source": "えっと、つまり……ふたりが想像しているよりも、\n私が輝いてないってこと……ですか？",
+      "target": "So, wait… does that mean I'm not shining as\nbright as the two of them expected me to…?",
+      "status": "translated",
+      "source_hash": 3069093964,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_033",
+      "source": "気持ちだ！\n未来の気持ちの話をしているんだと思う",
+      "target": "Your heart!\nI think they're talking about your mindset.",
+      "status": "translated",
+      "source_hash": 4017499588,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_034",
+      "source": "気持ち？　ハート、心……？\n心がこもってないぞー！　ってことですか？",
+      "target": "My heart? Like my feelings, my soul…?\nAre they saying my heart's not in it?!",
+      "status": "translated",
+      "source_hash": 366837261,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_035",
+      "source": "そうだな……前へ進み、もっと輝くためには、\n未来の気持ちがもう少し必要なんだと思う",
+      "target": "Well… to move forward and shine even brighter,\nI think you need a bit more drive in your heart.",
+      "status": "translated",
+      "source_hash": 1761127517,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_036",
+      "source": "輝くため、ですか……？",
+      "target": "Drive to shine brighter…?",
+      "status": "translated",
+      "source_hash": 3164285856,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_037",
+      "source": "レッスンかもな。\n倍に増やして、どんどんレッスンするぞ！",
+      "target": "Maybe more lessons.\nLet's double them and get straight to training!",
+      "status": "translated",
+      "source_hash": 2788202154,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_038",
+      "source": "はい、頑張ります！　私、必要なら、\nずーっと踊り続けてみせます！",
+      "target": "Yes, I'll do my best! If that's what it takes,\nI'll keep dancing forever and ever!",
+      "status": "translated",
+      "source_hash": 3739320676,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_039",
+      "source": "ほ、本当にやりそうだな。まあ倍は冗談だとして、\nレッスンに対する心構えなんじゃないか？",
+      "target": "Whoa, you'd really do it. Kidding about doubling\nthem—I mean your attitude toward your lessons.",
+      "status": "translated",
+      "source_hash": 2350218963,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_040",
+      "source": "ひいてはアイドルに対する心構え……。\n最終的には未来の輝きの話になってくる気がするんだ",
+      "target": "And beyond that, your attitude as an idol.\nIn the end, it comes back to how you shine.",
+      "status": "translated",
+      "source_hash": 2811957049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_041",
+      "source": "輝きの話、ですか……？",
+      "target": "How I shine…?",
+      "status": "translated",
+      "source_hash": 1909880151,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_042",
+      "source": "そうだな……アイドルが輝く理由はそれぞれだけど、\nたとえばその理由のひとつに、『夢』がある",
+      "target": "Right… Every idol has their own reason to\nshine, and one big reason is having a \"dream.\"",
+      "status": "translated",
+      "source_hash": 4040587160,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_043",
+      "source": "夢……",
+      "target": "A dream…",
+      "status": "translated",
+      "source_hash": 3248260326,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_044",
+      "source": "夢に向かって、努力して進んでいくアイドルの姿は、\n本当にキラキラと輝いている",
+      "target": "When an idol works hard and pushes toward their\ndream, they truly sparkle on stage.",
+      "status": "translated",
+      "source_hash": 1038817920,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_045",
+      "source": "その輝いている姿を、ファンは応援したくなる。\nあくまでたとえ話だけど、ここまではわかるか？",
+      "target": "And that sparkle makes fans want to cheer them\non. Just an example, but does that make sense?",
+      "status": "translated",
+      "source_hash": 4249053057,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_046",
+      "source": "えーっと、アイドルには、ファンが応援したくなる\nような、輝きが必要だってことですよね",
+      "target": "Um… so an idol needs the kind of sparkle that\nmakes fans want to cheer for them, right?",
+      "status": "translated",
+      "source_hash": 200352167,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_047",
+      "source": "でも……輝くには輝くなりの、理由がある……って\nことですか？",
+      "target": "And… to shine like that, you need a reason\nof your own… Is that what you mean?",
+      "status": "translated",
+      "source_hash": 478253682,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_048",
+      "source": "ああ、そうだ。ここからが一番大切な話だ。\n未来は、もっと輝きたいだろ？",
+      "target": "Yeah, exactly. Here's the key part: you\nwant to shine even brighter, right, Mirai?",
+      "status": "translated",
+      "source_hash": 3531698112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_049",
+      "source": "はいっ！　もっと輝いて、静香ちゃんと翼の\n期待にも、もっと応え……って、ああーーっ！！　",
+      "target": "Yes! I want to shine brighter and live up to\nShizuka-chan and Tsubasa's— Wait, AAHHH!!",
+      "status": "translated",
+      "source_hash": 492716942,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_050",
+      "source": "私、レッスン、抜けてきてたんでしたーっ！\n忘れ物に気付いて、事務所に取りに来たんですー！",
+      "target": "I left right in the middle of my lesson!\nI came to grab what I forgot at the office—!",
+      "status": "translated",
+      "source_hash": 614084288,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_051",
+      "source": "静香ちゃんと翼を待たせてるのに……！",
+      "target": "And Shizuka-chan and Tsubasa\nare waiting for me…!",
+      "status": "translated",
+      "source_hash": 766509073,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_052",
+      "source": "あ！　そういえばそうだったよな。\nすまん、話しすぎた！",
+      "target": "Oh! Right, you did say that!\nSorry, I kept you talking too long!",
+      "status": "translated",
+      "source_hash": 3213664269,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_053",
+      "source": "プロデューサーさんは悪くないです！\n私が話したいって、言ったんですから！",
+      "target": "It's not your fault, Producer!\nI'm the one who asked to talk!",
+      "status": "translated",
+      "source_hash": 1035944207,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_054",
+      "source": "えっと、歌詞のメモは……どこだっけ。\n……あ、あったあったー！　よかった～♪",
+      "target": "Um, where did I put my lyric notes…?\n…Oh, here they are! Phew～♪",
+      "status": "translated",
+      "source_hash": 2698846809,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_055",
+      "source": "それじゃ、私、レッスンに戻ります！\nうわ～ん、ふたりに怒られちゃうよ～！",
+      "target": "Okay, I'm heading back to my lesson!\nWaaah, they're gonna be so mad at me～!",
+      "status": "translated",
+      "source_hash": 777717571,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_056",
+      "source": "ああ。気をつけて、戻るんだぞ！",
+      "target": "Yeah. Be careful heading back!",
+      "status": "translated",
+      "source_hash": 3566646269,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_057",
+      "source": "はーい！　気をつけまーす！\n急がないと―！",
+      "target": "Okay! I will!\nGotta hurry—!",
+      "status": "translated",
+      "source_hash": 431133222,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_058",
+      "source": "（うーん、話が中途半端になってしまったな……）",
+      "target": "(Hmm, we ended up cutting that\nconversation short right in the middle…)",
+      "status": "translated",
+      "source_hash": 4119723940,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_04_00_059",
+      "source": "（未来から、現状で満足しているような言葉が出て\nいたし……一度ちゃんと話したほうが良さそうだ）",
+      "target": "(Mirai sounded pretty content with how things\nare… I should sit down and talk with her.)",
+      "status": "translated",
+      "source_hash": 1942718360,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_001",
+      "source": "ん？　なんだろ～、あれ……\n何のスイッチかなー？",
+      "target": "Hm? What's that over there～?\nWonder what this switch does～?",
+      "status": "translated",
+      "source_hash": 1554670010,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_002",
+      "source": "うーん……気になる。すっごく気になる……。\n押したらどうなるんだろ……？",
+      "target": "Hmm… I'm curious. I'm super curious…\nWhat happens if I flip it…?",
+      "status": "translated",
+      "source_hash": 3337456247,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_003",
+      "source": "……気になるから、押してみよう！\nえいっ！",
+      "target": "…I just have to know! I'm flipping it!\nHere goes!",
+      "status": "translated",
+      "source_hash": 3010629425,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_004",
+      "source": "わ！　電気が消えちゃった！？\nなんでなんでー！？",
+      "target": "Whoa! All the lights went out?!\nWhy, why, why～?!",
+      "status": "translated",
+      "source_hash": 2587429428,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_005",
+      "source": "何だ？　急に電気が消えたぞ……停電か？",
+      "target": "What the? The lights suddenly went out…\nIs it a blackout?",
+      "status": "translated",
+      "source_hash": 1177154025,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_006",
+      "source": "いや……周りのビルは電気がついているから\nブレーカーが落ちたのか",
+      "target": "No… the buildings nearby still have lights on,\nso the circuit breaker must've tripped.",
+      "status": "translated",
+      "source_hash": 2930027600,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_007",
+      "source": "ブレーカーはどこだったかな……？\nあ、あれだ。よいしょっと",
+      "target": "Where was the breaker box again…?\nOh, there it is. There we go.",
+      "status": "translated",
+      "source_hash": 1892544481,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_008",
+      "source": "ふう……しかしなんでまたブレーカーが落ちたんだ？",
+      "target": "Phew… Still, what made the breaker trip?",
+      "status": "translated",
+      "source_hash": 2272933358,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_009",
+      "source": "どうしよう～どうしよう～！？",
+      "target": "What do I do～ What do I do～?!",
+      "status": "translated",
+      "source_hash": 2472052515,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_010",
+      "source": "未来？　どうしたんだ？",
+      "target": "Mirai? What's wrong?",
+      "status": "translated",
+      "source_hash": 1920396421,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_011",
+      "source": "ぷ、プロデューサーさ～ん！\n私、なにかしちゃったみたいです～！",
+      "target": "P-Producer～!\nI think I did something really bad～!",
+      "status": "translated",
+      "source_hash": 2575228969,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_012",
+      "source": "スイッチを押したら電気が消えちゃったんですよー！\nもしかして、なにか壊しちゃったんでしょうか？",
+      "target": "I flipped a switch and all the lights went out!\nD-Did I break something?!",
+      "status": "translated",
+      "source_hash": 1058741698,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_013",
+      "source": "…………ん？　スイッチを、押した？\n待て未来、何のスイッチを押したんだ？",
+      "target": "……Hm? You flipped a switch?\nWait, Mirai—which switch did you flip?",
+      "status": "translated",
+      "source_hash": 299884358,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_014",
+      "source": "ここのスイッチです……。\nうわ～ん、プロデューサーさん、どうしましょう～！",
+      "target": "The switch right here…\nWaaah, Producer, what should we do～?!",
+      "status": "translated",
+      "source_hash": 2251342170,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_015",
+      "source": "あのな、未来、それは……",
+      "target": "Listen, Mirai, that's…",
+      "status": "translated",
+      "source_hash": 780158546,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_016",
+      "source": "ブレーカー",
+      "target": "The circuit breaker",
+      "status": "translated",
+      "source_hash": 3501516989,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_017",
+      "source": "秘められた力",
+      "target": "Your hidden power",
+      "status": "translated",
+      "source_hash": 3802102235,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_018",
+      "source": "ブレーカーだ。\n未来が押したのは、ブレーカーのスイッチだよ",
+      "target": "The breaker.\nYou flipped the main circuit breaker switch.",
+      "status": "translated",
+      "source_hash": 2814579115,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_019",
+      "source": "ぶれーかーのスイッチ？\nぶれーかーって……えっと……えーっと……？",
+      "target": "The breaker switch?\nWhat's a breaker… um… uhhh…?",
+      "status": "translated",
+      "source_hash": 2003312930,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_020",
+      "source": "一定以上の電力を使ったりすると、電気回路を\n遮断する機械……で分かるか？",
+      "target": "It's a device that cuts off the electric circuit\nif too much power is used… Make sense?",
+      "status": "translated",
+      "source_hash": 1552904893,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_021",
+      "source": "分かるような～分からないような……えっと、これを\n押したら、電気が全部、消えちゃうってことですね！",
+      "target": "Kind of～ Sort of not～… Basically, if you flip\nthis, all the electricity goes out, right?!",
+      "status": "translated",
+      "source_hash": 397998421,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_022",
+      "source": "壊したんじゃなくって、良かった～♪",
+      "target": "I'm just glad I didn't break anything～♪",
+      "status": "translated",
+      "source_hash": 1728695856,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_023",
+      "source": "未来に秘められた力が、\nとうとう目覚めてしまったんだ",
+      "target": "The hidden power sleeping inside you\nhas finally awakened.",
+      "status": "translated",
+      "source_hash": 3251395853,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_024",
+      "source": "ええっ！？　わ、私に秘められた力が！？\n蘭子ちゃんに魔法を習ってたからかな……？",
+      "target": "Whaaat?! M-My hidden power?! Maybe it's\nfrom learning magic from Ranko-chan…?",
+      "status": "translated",
+      "source_hash": 845808033,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_025",
+      "source": "（習っていたのか！　いつのまに……！？）",
+      "target": "(Wait, she's been learning magic?! Since when?!)",
+      "status": "translated",
+      "source_hash": 1117847324,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_026",
+      "source": "というのは冗談で、それはブレーカーだ。\n電力回路の遮断器みたいなものかな",
+      "target": "Okay, joking aside, that's the circuit breaker.\nThink of it as a shutoff switch for the power.",
+      "status": "translated",
+      "source_hash": 650943197,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_027",
+      "source": "そもそも、なんでブレーカーのスイッチを\n触ったりしたんだ？",
+      "target": "First off, why were you messing with the\nbreaker switch in the first place?",
+      "status": "translated",
+      "source_hash": 3875673216,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_028",
+      "source": "え？　そ、それは～……こ、ここにスイッチがあって\n気になって、つい……押しちゃいました！",
+      "target": "Huh? W-Well～… There was a switch right there,\nand I got curious, so I… kind of flipped it!",
+      "status": "translated",
+      "source_hash": 4206558408,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_029",
+      "source": "まさか電気が消えるとは思わなかったんですー！\nごめんなさいー！",
+      "target": "I had no idea all the lights would go out～!\nI'm so sorry～!",
+      "status": "translated",
+      "source_hash": 1839664605,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_030",
+      "source": "（想像以上になんでもなさすぎる理由……！）",
+      "target": "(That's an even sillier reason\nthan I could've imagined…!)",
+      "status": "translated",
+      "source_hash": 2785286514,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_031",
+      "source": "あのな……なんでもスイッチを押しちゃダメだぞ。\n今回は、たまたま昼だったから良かったけど……",
+      "target": "Listen… Don't flip random switches, okay?\nWe got lucky this happened in the daytime…",
+      "status": "translated",
+      "source_hash": 3454503382,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_038",
+      "source": "はい……ごめんなさい……",
+      "target": "Yes… I'm sorry…",
+      "status": "translated",
+      "source_hash": 759564736,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_032",
+      "source": "まあ、未来にも怪我がなく無事でよかったよ",
+      "target": "Well, at least you're safe and didn't get hurt.",
+      "status": "translated",
+      "source_hash": 1319107299,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_039",
+      "source": "それに、押したくなっちゃう気持ちもわかるしな",
+      "target": "Besides, I get how tempting a switch can be.",
+      "status": "translated",
+      "source_hash": 3795190036,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_033",
+      "source": "そ、そうですよね。あの～、\nもうひとつ前から気になってたんですけど……",
+      "target": "R-Right?! Um～… Actually, there's one more\nthing I've been curious about for a while…",
+      "status": "translated",
+      "source_hash": 1085522646,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_034",
+      "source": "給湯室の水道の下に、回せそうなのが\nあるんですけど……あれ、回してもいいですか？",
+      "target": "Under the kitchenette sink, there's a knob\nthat looks like it turns… Can I try it?",
+      "status": "translated",
+      "source_hash": 877529554,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_035",
+      "source": "あれは水道の元栓！　回したらダメ！",
+      "target": "That's the main water valve! Do NOT turn that!",
+      "status": "translated",
+      "source_hash": 2776636776,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_036",
+      "source": "はいっ！　ごめんなさいっ！",
+      "target": "Yes! I'm so sorry!",
+      "status": "translated",
+      "source_hash": 2890740149,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_05_00_037",
+      "source": "（好奇心旺盛なのは未来のいいところだ。\nもっと違うことに目を向けさせてあげないとな……）",
+      "target": "(Mirai's curiosity is one of her best traits. I\njust need to point it in a better direction…)",
+      "status": "translated",
+      "source_hash": 2088856271,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_001",
+      "source": "（この前は中途半端に終わったし、未来とじっくり\n話がしたくて呼んだけど……そろそろ来る頃かな）",
+      "target": "(We got cut off last time, so I called Mirai in\nfor a proper talk… She should be here soon.)",
+      "status": "translated",
+      "source_hash": 1543049924,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_002",
+      "source": "お待たせしました、プロデューサーさん！",
+      "target": "Sorry to keep you waiting, Producer!",
+      "status": "translated",
+      "source_hash": 2487577358,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_003",
+      "source": "未来、悪いな、わざわざ来てもらって。\n話をしておきたくて",
+      "target": "Sorry to make you come all this way, Mirai.\nThere's something I wanted to talk over.",
+      "status": "translated",
+      "source_hash": 1801146732,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_004",
+      "source": "いえ！　私、プロデューサーさんとお話しするの、\n大好きなので、嬉しいです！",
+      "target": "Not at all! I love talking with you, Producer,\nso I'm happy to be here!",
+      "status": "translated",
+      "source_hash": 1990506853,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_005",
+      "source": "そうか、良かったよ。色々話したいんだが……。\nまずは次のライブについてどう思う？",
+      "target": "Glad to hear it. There's a lot to discuss, but\nfirst—how do you feel about the next live show?",
+      "status": "translated",
+      "source_hash": 252845479,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_006",
+      "source": "次のライブですか？\nとってもとーっても楽しみです！",
+      "target": "The next live show?!\nI'm super, duper excited for it!",
+      "status": "translated",
+      "source_hash": 730465345,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_007",
+      "source": "ルミナスのみんなと一緒にステージに立つのって、\nすっごくわくわくします！",
+      "target": "Standing on stage with everyone in LUMINOUS\ngets my heart pounding with excitement!",
+      "status": "translated",
+      "source_hash": 1626453563,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_008",
+      "source": "そうか……。あのな、未来。最近の未来は、\n現状で満足してしまっているような気がするんだ",
+      "target": "I see… Listen, Mirai. Lately, I feel like\nyou're satisfied with how things are now.",
+      "status": "translated",
+      "source_hash": 1238296638,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_009",
+      "source": "確かに、今、すっごく楽しいです。\nあの、それっていけないことなんでしょうか？",
+      "target": "Well, yeah—things are super fun right now!\nUm, is it bad to feel that way?",
+      "status": "translated",
+      "source_hash": 959285082,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_010",
+      "source": "いけないことじゃないよ。でも俺は、\n未来はもっと輝けるはずだって思ってるんだ",
+      "target": "No, it's not bad. It's just that I believe\nyou're capable of shining even brighter.",
+      "status": "translated",
+      "source_hash": 990219868,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_011",
+      "source": "あ、この前そんな話をしましたよね。\n今日はその続きってことですね！",
+      "target": "Oh, we talked about that the other day, right?\nSo today's the rest of that conversation!",
+      "status": "translated",
+      "source_hash": 1454944954,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_012",
+      "source": "確か前は……輝くのには、理由があるとか、もっと\n輝きたいかとか、そんな話で終わったような……",
+      "target": "Let's see… Last time we stopped at having\na reason to shine, and shining brighter…",
+      "status": "translated",
+      "source_hash": 785889023,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_013",
+      "source": "ああ、そうだ。でもどうすれば輝くのか\n話せていなかっただろう？",
+      "target": "Yeah, that's right. We didn't get to talk about\nhow you can shine even brighter yet, did we?",
+      "status": "translated",
+      "source_hash": 2597903892,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_014",
+      "source": "はい！　なので、私、とりあえずレッスンとか、\nお仕事とか、全部頑張ってみました！",
+      "target": "Right! So for starters, I tried giving my all to\nmy lessons and my jobs and everything!",
+      "status": "translated",
+      "source_hash": 1832808422,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_015",
+      "source": "すぐ行動できるのは未来のいいところだ。でも漠然と\n努力するより、目標があったほうが良くないか？",
+      "target": "Your ability to jump right into action is great.\nStill, wouldn't a clear goal help more?",
+      "status": "translated",
+      "source_hash": 1223725918,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_016",
+      "source": "目標、ですか？",
+      "target": "A goal?",
+      "status": "translated",
+      "source_hash": 2282345206,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_017",
+      "source": "ああ、未来なりの目標を持ったほうがいいと思う。\n少し考えてみてもらえないか？",
+      "target": "Yeah. I think it'd help to have a goal of your\nown. Could you take a moment to think about one?",
+      "status": "translated",
+      "source_hash": 878080404,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_018",
+      "source": "私なりの目標……。\n分かりました！　考えてみます！",
+      "target": "A goal of my own…\nGot it! I'll think hard about it!",
+      "status": "translated",
+      "source_hash": 1341539558,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_019",
+      "source": "プロデューサーさん、目標、考えてみました！\n聞いてもらえませんか？",
+      "target": "Producer, I thought of a goal!\nCan I tell you what I came up with?",
+      "status": "translated",
+      "source_hash": 4118591281,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_020",
+      "source": "おお、どんな目標だ？",
+      "target": "Oh, let's hear it. What's your goal?",
+      "status": "translated",
+      "source_hash": 1086382230,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_021",
+      "source": "まず、日本一のトップアイドルになります！",
+      "target": "First, I'll become the #1 top idol in Japan!",
+      "status": "translated",
+      "source_hash": 1443214122,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_022",
+      "source": "お……おお？",
+      "target": "O… Oh?",
+      "status": "translated",
+      "source_hash": 2909716963,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_023",
+      "source": "それから、世界一のトップアイドルになるんです！\nその後は宇宙一のトップアイドルになって～",
+      "target": "Then I'll be the #1 top idol in the world!\nAnd after that, #1 top idol in the universe～!",
+      "status": "translated",
+      "source_hash": 2505212372,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_024",
+      "source": "ま、待て待て、未来！\nもしかしてそれが目標か？",
+      "target": "H-Hold on a second, Mirai!\nIs that really your goal?",
+      "status": "translated",
+      "source_hash": 2165300606,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_025",
+      "source": "はい！　プロデューサーさんのアドバイス通り、\n私らしい目標を考えてみました！",
+      "target": "Yes! Just like you suggested, Producer,\nI thought of a goal that feels totally like me!",
+      "status": "translated",
+      "source_hash": 4026798865,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_026",
+      "source": "そ、そうだな……。でも未来、どうして日本一の\nトップアイドルになりたいんだ？",
+      "target": "I-I see… Okay, Mirai, why do you want\nto become the #1 top idol in Japan?",
+      "status": "translated",
+      "source_hash": 4175619501,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_027",
+      "source": "え、どうしてって……。\n……あれ？　どうしてだろ？",
+      "target": "Huh? Why…?\n…Wait. Why do I?",
+      "status": "translated",
+      "source_hash": 3713440182,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_028",
+      "source": "あと、日本一のトップアイドルになって、\nどうしたいんだ？",
+      "target": "And once you become the #1 top idol in Japan,\nwhat do you want to do?",
+      "status": "translated",
+      "source_hash": 3398753524,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_029",
+      "source": "歌います！\nあれ？　でもそれじゃ今と変わらないですね……？",
+      "target": "Sing! Wait… how is that any\ndifferent from right now?",
+      "status": "translated",
+      "source_hash": 2820469593,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_030",
+      "source": "（良かった、疑問を持ってくれたぞ。\nもう一押し、どんなアドバイスをするべきか……）",
+      "target": "(Good, she's starting to question it herself.\nWhat advice should I give to nudge her further?)",
+      "status": "translated",
+      "source_hash": 2010121256,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_031",
+      "source": "なにをしたいのか\n考えよう",
+      "target": "What do you want to do?",
+      "status": "translated",
+      "source_hash": 2384321824,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_032",
+      "source": "日本一ってなんだ？",
+      "target": "What is \"#1 in Japan\"?",
+      "status": "translated",
+      "source_hash": 52705387,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_033",
+      "source": "全国ツアーをしよう",
+      "target": "Go on a national tour",
+      "status": "translated",
+      "source_hash": 335479619,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_034",
+      "source": "宇宙一を目指そう",
+      "target": "Aim for #1 in the universe",
+      "status": "translated",
+      "source_hash": 851153670,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_035",
+      "source": "なにをしたいのか、まずは考えてみるのはどうだ？",
+      "target": "Why not start by thinking about what you want?",
+      "status": "translated",
+      "source_hash": 2882819330,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_036",
+      "source": "たとえばだけど、未来は日本一のトップアイドルに\nなったら、なにをしたいか考えてみないか？",
+      "target": "For instance, once you're the #1 top idol in\nJapan, what do you think you'd want to do?",
+      "status": "translated",
+      "source_hash": 2722518310,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_037",
+      "source": "えーっと……歌うのは今と変わらないから……。\nあ！　広いステージで歌ったりしたいです！",
+      "target": "Umm… Well, singing's the same as now, so…\nOh! I wanna sing on a huge stage!",
+      "status": "translated",
+      "source_hash": 977581383,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_038",
+      "source": "そうだな、でも今でも広いステージで歌うことも\nあるだろ？　今とどう違うんだ？",
+      "target": "True, though you already sing on big stages\nsometimes, right? How would that be different?",
+      "status": "translated",
+      "source_hash": 3657854778,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_039",
+      "source": "確かに……。……えっと、今とはまた少し違う気が\nするんですけど……うまく……説明できないです……",
+      "target": "Good point… It feels like it'd be a bit\ndifferent from now, though I can't explain…",
+      "status": "translated",
+      "source_hash": 2564005776,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_040",
+      "source": "今はまだそれでいいよ。でもその調子で、トップ\nアイドルになった時になにをしたいのか考えていこう",
+      "target": "That's fine for now. Keep thinking about what\nyou want to do once you become a top idol.",
+      "status": "translated",
+      "source_hash": 170830741,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_041",
+      "source": "トップアイドルになった時になにをしたいのか……。\nそれを考えたら、目標が分かるんですか？",
+      "target": "What I want to do when I'm a top idol…\nIf I figure that out, will I find my goal?",
+      "status": "translated",
+      "source_hash": 1331625399,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_042",
+      "source": "ああ。なにをしたいのか考えてみよう。\n未来にとって、トップアイドルがなんなのか……",
+      "target": "Yeah. Think about what you want to do,\nand what being a top idol means to you.",
+      "status": "translated",
+      "source_hash": 1198952519,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_043",
+      "source": "『その先』を具体的に考えることで、\n未来の目標が見えてくると思うんだ",
+      "target": "By picturing \"what comes next\" in detail,\nI think your real goal will come into focus.",
+      "status": "translated",
+      "source_hash": 1491803962,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_044",
+      "source": "その先を具体的に考えたら、目標が……？",
+      "target": "If I picture what comes\nnext, I'll find my goal…?",
+      "status": "translated",
+      "source_hash": 1612080722,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_045",
+      "source": "未来、日本一のアイドルって、なんだ？",
+      "target": "Mirai, what does being \"#1\nin Japan\" mean to you?",
+      "status": "translated",
+      "source_hash": 104499263,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_046",
+      "source": "日本で一番のトップアイドルです！\n……あれ？　これって答えになってますか？",
+      "target": "Being the very best top idol in all of Japan!\n…Wait, does that even count as an answer?",
+      "status": "translated",
+      "source_hash": 3295998087,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_047",
+      "source": "ああ、少し分かりにくいよな。たとえば……\nどういうことをしたら、トップアイドルだと思う？",
+      "target": "Yeah, that's a bit vague. For example… what\nwould you have to do to feel like a top idol?",
+      "status": "translated",
+      "source_hash": 4174192017,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_048",
+      "source": "えーっと……すっごく広いステージで\n歌ったりしたら、日本一って気がするかも？",
+      "target": "Umm… If I sang on a suuuper huge stage,\nmaybe I'd feel like I'm #1 in Japan?",
+      "status": "translated",
+      "source_hash": 67760747,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_049",
+      "source": "ああ、じゃあ広いステージで歌うことが、\n未来にとっての目標になるのか？",
+      "target": "Ah, so singing on a huge stage would be\nyour goal, then?",
+      "status": "translated",
+      "source_hash": 1077851375,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_050",
+      "source": "そうですけど……それだけじゃないような……？\n……トップアイドルになったら……",
+      "target": "Well, yes, but it feels like there's more to it?\n…If I became a top idol…",
+      "status": "translated",
+      "source_hash": 1103646685,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_051",
+      "source": "未来、もう少し考えてみないか？\nトップアイドルになったら、なにがしたいのか",
+      "target": "Want to think on it a little more, Mirai? About\nwhat you'd want to do once you're a top idol.",
+      "status": "translated",
+      "source_hash": 1996926934,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_052",
+      "source": "『その先』を考えると、\n目標が見えてくると思うんだ",
+      "target": "I think picturing \"what comes next\"\nwill help bring your goal into focus.",
+      "status": "translated",
+      "source_hash": 1418411694,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_053",
+      "source": "その先……ですか？",
+      "target": "\"What comes next\"…?",
+      "status": "translated",
+      "source_hash": 1424959576,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_054",
+      "source": "全国ツアーをしてみるか？　なんてな",
+      "target": "How about going on a national tour?\nJust kidding.",
+      "status": "translated",
+      "source_hash": 2287357661,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_055",
+      "source": "全国ツアー！　いいですね！　わくわくします！\nそれなら世界一は世界ツアーですね！",
+      "target": "A national tour! That sounds awesome! Exciting!\nThen #1 in the world would be a world tour!",
+      "status": "translated",
+      "source_hash": 307504246,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_056",
+      "source": "宇宙は宇宙ツアーで……。ん？　宇宙ツアーって、\nどうすればいいんですか？　あれ？　あれれ？",
+      "target": "And the universe would be a space tour… Huh?\nHow do you even do a space tour? Wait… huh?!",
+      "status": "translated",
+      "source_hash": 2604231411,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_057",
+      "source": "すまん、悪ふざけをしたら、混乱させてしまったな。\n未来、落ち着こうか",
+      "target": "Sorry, I joked around and confused you.\nCalm down a second, Mirai.",
+      "status": "translated",
+      "source_hash": 974788487,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_058",
+      "source": "今のは冗談だけどな、なにをすれば未来は、\n日本一で世界一で宇宙一のアイドルになるのか……",
+      "target": "Kidding aside, what would make you the #1 idol\nin Japan, the world, and the universe…?",
+      "status": "translated",
+      "source_hash": 3216943049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_059",
+      "source": "もっと言えば、トップアイドルになったら、\nなにがしたいのかを、まずは考えてみないか？",
+      "target": "More importantly, why not think about what you\nwant to do once you actually become a top idol?",
+      "status": "translated",
+      "source_hash": 3975191785,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_060",
+      "source": "なにがしたいのか、ですか……？",
+      "target": "What I want to do…?",
+      "status": "translated",
+      "source_hash": 4049469312,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_061",
+      "source": "ああ、そうだな。目標をたてるためには『その先』を\nまず思い描くことが大事なんだ",
+      "target": "Yeah, exactly. To set a real goal, it helps to\npicture \"what comes next\" first.",
+      "status": "translated",
+      "source_hash": 787889701,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_062",
+      "source": "宇宙一を目指そうか！\nとなると……そもそも宇宙一って何なんだ？",
+      "target": "Let's aim for #1 in the universe!\n…Wait, what even is \"#1 in the universe\"?",
+      "status": "translated",
+      "source_hash": 1796595592,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_063",
+      "source": "ええ！？　よく分からないですか？　宇宙って\n一番広いから、いいかなって思ったんですけど……",
+      "target": "Huh?! You don't know? I just picked space\nbecause it's the biggest place there is…",
+      "status": "translated",
+      "source_hash": 323731268,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_064",
+      "source": "うーん……？　宇宙一になるってことは、あ！\nもしかして、私、宇宙人になるってことですか！？",
+      "target": "Hmm…? Wait—if I become #1 in the universe,\ndoes that mean I have to turn into an alien?!",
+      "status": "translated",
+      "source_hash": 1908434817,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_065",
+      "source": "待て待て、どうしてそうなるんだ！？\nでも着眼点は悪くないと思うぞ！",
+      "target": "Whoa, hold on—how did you get there?!\nStill, I like the way you're thinking!",
+      "status": "translated",
+      "source_hash": 3105697010,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_066",
+      "source": "あのな未来。宇宙人になるのが目的じゃないだろ？　\n大切なのは宇宙一になって何がしたいかじゃないか？",
+      "target": "Look, Mirai. Being an alien isn't the point.\nWhat matters is what you'll do as #1, right?",
+      "status": "translated",
+      "source_hash": 2976383935,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_067",
+      "source": "宇宙一になったら、なにがしたいか……？",
+      "target": "What I'd want to do once\nI'm #1 in the universe…?",
+      "status": "translated",
+      "source_hash": 2616894337,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_068",
+      "source": "ああ。未来がトップアイドルになった『その先』で\nやりたいことが、目標なんじゃないか？",
+      "target": "Right. Whatever you want to do \"beyond\" becoming\na top idol—isn't that your real goal?",
+      "status": "translated",
+      "source_hash": 3603020426,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_069",
+      "source": "だからその先について、考えてみよう",
+      "target": "So let's think about what comes next.",
+      "status": "translated",
+      "source_hash": 2704486868,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_070",
+      "source": "うう……ううーん、ちょっとぐるぐるしてきました！",
+      "target": "Uhh… Mmm, my head is starting to spin!",
+      "status": "translated",
+      "source_hash": 2129571389,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_071",
+      "source": "プロデューサーさん、私、まだその先が\nうまく考えられそうにないですー！",
+      "target": "Producer, I don't think I can quite picture\nwhat comes next just yet～!",
+      "status": "translated",
+      "source_hash": 2383096866,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_072",
+      "source": "そうだな……。\n未来なりに一生懸命考えているのは分かるから……",
+      "target": "Fair enough… I can tell you're really\ngiving it some serious thought, though, so…",
+      "status": "translated",
+      "source_hash": 3034865071,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_073",
+      "source": "まずはいろんな仕事にチャレンジしよう。\nその中で、考えてみようか",
+      "target": "First, let's take on all kinds of different\njobs. You can think it over as we go.",
+      "status": "translated",
+      "source_hash": 2196907112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_074",
+      "source": "はい！　私、たくさんチャレンジします！",
+      "target": "Okay! I'll take on tons of new challenges!",
+      "status": "translated",
+      "source_hash": 1276959538,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_06_00_075",
+      "source": "それで、その先が見つかるように、頑張ります！",
+      "target": "And I'll work hard until I find what comes next!",
+      "status": "translated",
+      "source_hash": 3454763366,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_001",
+      "source": "（未来たちが事務所で宿題をしているようだが……）",
+      "target": "(Looks like Mirai and the others are doing their\nhomework at the office, but…)",
+      "status": "translated",
+      "source_hash": 150381338,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_002",
+      "source": "…………ぐー",
+      "target": "……Zzz.",
+      "status": "translated",
+      "source_hash": 4293990027,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_003",
+      "source": "…………。\nみ、未来さーん……！",
+      "target": "………\nM-Mirai-san…!",
+      "status": "translated",
+      "source_hash": 1048276711,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_004",
+      "source": "…………。\n……未来、起きて？",
+      "target": "………\n…Mirai, wake up, okay?",
+      "status": "translated",
+      "source_hash": 4244869175,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_005",
+      "source": "…………ぐー…………ぐー。\nむにゃ……おいしい……えへへ……",
+      "target": "……Zzz……Zzz.\nMmm… so yummy… hehe…",
+      "status": "translated",
+      "source_hash": 331853402,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_006",
+      "source": "未来！　起きなさい！\n居眠りしてないで、宿題をする！",
+      "target": "Mirai! Wake up!\nStop dozing off and do your homework!",
+      "status": "translated",
+      "source_hash": 3653797552,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_007",
+      "source": "はっ！？　はい！　ごめんなさい！\n私、寝てません！　いえ、寝てました！",
+      "target": "Huh?! Yes! I'm sorry!\nI wasn't sleeping! No, wait, I was!",
+      "status": "translated",
+      "source_hash": 2967174719,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_008",
+      "source": "ん？　あれ……？　ここは、事務所……？\n私、さっきまでお菓子を食べていたような……？",
+      "target": "Hm? Huh…? Is this the office…?\nWasn't I just eating sweets a second ago…?",
+      "status": "translated",
+      "source_hash": 121366724,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_009",
+      "source": "はい！　事務所です！\n未来さん、おかしの夢を見てたんですね！",
+      "target": "Yes! You're at the office!\nYou were dreaming about sweets, Mirai-san!",
+      "status": "translated",
+      "source_hash": 996673959,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_010",
+      "source": "もう、未来ったら……。宿題を教えて欲しいって\n言い出した張本人が居眠りして、どうするの？",
+      "target": "Honestly, Mirai… You asked me to help with\nyour homework, so why are you dozing off?",
+      "status": "translated",
+      "source_hash": 3305664190,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_011",
+      "source": "うう……静香ちゃん、ごめん～！\nつい、うとうとしちゃって……",
+      "target": "Aww… Sorry, Shizuka-chan～!\nI didn't mean to, I just dozed off…",
+      "status": "translated",
+      "source_hash": 3475387352,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_012",
+      "source": "きっと、お仕事をスッゴくがんばったから\n疲れちゃったんです……っ！",
+      "target": "I bet you worked super hard on your jobs,\nand that's why you got so tired…!",
+      "status": "translated",
+      "source_hash": 206685020,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_013",
+      "source": "あの……あたし、チョコ持ってるんです！\nよかったら食べてください！",
+      "target": "Um… I brought some chocolate with me!\nPlease have some if you'd like!",
+      "status": "translated",
+      "source_hash": 2928584281,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_014",
+      "source": "ありがとう果穂ちゃん～！　優しい～。\nチョコおいひぃよ～",
+      "target": "Thank you, Kaho-chan～! You're so sweet～.\nMmm, this chocolate is so good～",
+      "status": "translated",
+      "source_hash": 514545993,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_015",
+      "source": "果穂、未来を甘やかしちゃダメよ。\n宿題、まだ全然終わってないんだから",
+      "target": "Kaho, don't go spoiling Mirai.\nShe's nowhere near done with her homework.",
+      "status": "translated",
+      "source_hash": 1346665124,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_016",
+      "source": "え？　っていうことは……\n果穂ちゃん、宿題もう終わったの！？",
+      "target": "Huh? Wait, does that mean…\nKaho-chan, you already finished your homework?!",
+      "status": "translated",
+      "source_hash": 3890670294,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_017",
+      "source": "はいっ！　静香さんが教えてくれたから、\nいつもより早く終わりましたー！",
+      "target": "Yes! Shizuka-san explained everything so\nclearly, I finished way faster than usual!",
+      "status": "translated",
+      "source_hash": 1427901800,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_018",
+      "source": "それは……果穂が素直だったからよ。\n宿題、よく頑張ったわね",
+      "target": "That's only because you listened well, Kaho.\nYou worked really hard on it.",
+      "status": "translated",
+      "source_hash": 1143700681,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_019",
+      "source": "えへへっ！　でも、やっぱり静香さんのおかげです！\nありがとうございます！",
+      "target": "Ehehe! Still, it's all thanks to\nyou, Shizuka-san! Thank you so much!",
+      "status": "translated",
+      "source_hash": 3764127943,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_020",
+      "source": "すごいね、果穂ちゃん！\n宿題、あっという間に終わらせるなんて！",
+      "target": "Whoa, that's amazing, Kaho-chan!\nI can't believe you finished it in no time!",
+      "status": "translated",
+      "source_hash": 47892208,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_021",
+      "source": "それで、あの……静香ちゃん！　私、宿題が\nまだ終わってないよ～！　教えて～！",
+      "target": "So, um… Shizuka-chan! I'm still not done\nwith my homework yet～! Help me out～!",
+      "status": "translated",
+      "source_hash": 3169836021,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_022",
+      "source": "もう、未来ったら……。\n果穂より年上なんだから、もう少ししっかりしてよ",
+      "target": "Really, Mirai… You're older than\nKaho, so pull yourself together.",
+      "status": "translated",
+      "source_hash": 1872829399,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_023",
+      "source": "プロデューサーからも、\n未来になにか言ってあげてください",
+      "target": "Producer, could you please say something to\nMirai too?",
+      "status": "translated",
+      "source_hash": 3686799701,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_024",
+      "source": "お、俺？\nそうだなぁ……",
+      "target": "M-Me?\nLet's see…",
+      "status": "translated",
+      "source_hash": 3955431446,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_025",
+      "source": "未来、お疲れ！",
+      "target": "Good work, Mirai!",
+      "status": "translated",
+      "source_hash": 3465792457,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_026",
+      "source": "静香、よろしく！",
+      "target": "Counting on you, Shizuka!",
+      "status": "translated",
+      "source_hash": 4241182694,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_027",
+      "source": "果穂、どう思う？",
+      "target": "What do you think, Kaho?",
+      "status": "translated",
+      "source_hash": 2399220099,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_028",
+      "source": "未来、お疲れ！\n仕事も宿題も頑張ってて偉いぞ！",
+      "target": "Good work today, Mirai!\nYou're doing great juggling work and homework!",
+      "status": "translated",
+      "source_hash": 4106787503,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_029",
+      "source": "プロデューサーさん……！　ありがとうございます！\nよ～し、私、頑張っちゃいます！",
+      "target": "Producer…! Thank you! All right,\nI'm gonna give it everything I've got!",
+      "status": "translated",
+      "source_hash": 4165920077,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_030",
+      "source": "その調子だ！　未来！\n俺も終わるまで見ているからな！",
+      "target": "That's the spirit, Mirai!\nI'll stick around and watch until you finish!",
+      "status": "translated",
+      "source_hash": 914436240,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_031",
+      "source": "はい！　プロデューサーさんが見ていてくれるなら、\n終わりそうな気がしてきました！",
+      "target": "Yes! If you're watching over me, Producer,\nI feel like I can actually finish this!",
+      "status": "translated",
+      "source_hash": 1344695430,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_032",
+      "source": "静香、よろしく！　未来の宿題が終わるかどうかは、\n静香の手腕にかかっているぞ！",
+      "target": "Counting on you, Shizuka! Whether Mirai\nfinishes her homework is all in your hands!",
+      "status": "translated",
+      "source_hash": 3268204902,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_033",
+      "source": "プロデューサー、なに甘い事を言っているんですか？",
+      "target": "Producer, why are you going so easy on her?",
+      "status": "translated",
+      "source_hash": 3338645875,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_034",
+      "source": "私の手腕じゃなくて、\n未来自身が一番頑張るところですよね？",
+      "target": "This isn't about my teaching skills. Mirai's\nthe one who needs to put in the effort, right?",
+      "status": "translated",
+      "source_hash": 3933830615,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_035",
+      "source": "そ、そうだよな、うん。静香の言うとおりだ！\nだから未来、宿題を早く終わらせるんだ！",
+      "target": "R-Right, yeah. Good point, Shizuka!\nCome on, Mirai, hurry up with your homework!",
+      "status": "translated",
+      "source_hash": 238223488,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_036",
+      "source": "で、ですよね～……。\nよし、私、宿題頑張って、すぐに終わらせます！",
+      "target": "Y-Yeah, I guess you're right…\nOkay, I'll work hard and knock this out fast!",
+      "status": "translated",
+      "source_hash": 3340735026,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_037",
+      "source": "果穂はどう思う？",
+      "target": "What do you think, Kaho?",
+      "status": "translated",
+      "source_hash": 893082530,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_038",
+      "source": "えっ！？　えっと、えーっと……っ！",
+      "target": "Huh?! Um, er, uh…!",
+      "status": "translated",
+      "source_hash": 2260084901,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_039",
+      "source": "宿題が早く終わったら、いっぱい遊べるので……！\nその……っ！　あたし、未来さんと遊びたいですっ！",
+      "target": "If we finish early, we'll have time to play!\nUm…! I really wanna play with you, Mirai-san!",
+      "status": "translated",
+      "source_hash": 34191738,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_040",
+      "source": "ははは、そうだな。ごめんな困らせて。\n未来、そういうわけだから、宿題を早く終わらせよう",
+      "target": "Haha, fair enough. Sorry to put you on the\nspot. Let's finish this homework fast, Mirai.",
+      "status": "translated",
+      "source_hash": 66529413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_041",
+      "source": "はい……頑張ります～。はぁ……。\n果穂ちゃんに気を使わせちゃって、情けないです……",
+      "target": "Okay… I'll try my best～. Sigh… Making\nKaho-chan worry about me is so pathetic…",
+      "status": "translated",
+      "source_hash": 4086615541,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_042",
+      "source": "それじゃあ、とりあえず残りの問題を解いて。\nあともう１教科、あるんでしょ？",
+      "target": "All right, finish the rest of these.\nYou still have one more subject, right?",
+      "status": "translated",
+      "source_hash": 3253826537,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_043",
+      "source": "うん。あ、でももう１個のほうは少しだけだから、\nコレを片付けちゃえばわりとすぐだよ！",
+      "target": "Yeah. Barely anything left in that one,\nso once I wrap this up, I'll be done quick!",
+      "status": "translated",
+      "source_hash": 3254632182,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_044",
+      "source": "……静香ちゃん、ありがとう",
+      "target": "…Thanks, Shizuka-chan.",
+      "status": "translated",
+      "source_hash": 1420785502,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_045",
+      "source": "未来が頑張っているのは、分かっているから……。\n宿題を終わらせたら、レッスンしたいんでしょ？",
+      "target": "I know how hard you've been working… You\nwant to do a lesson once this is done, right?",
+      "status": "translated",
+      "source_hash": 764229485,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_046",
+      "source": "……っ！　うん！\n静香ちゃん、静香ちゃ～ん！",
+      "target": "…! Yeah!\nShizuka-chan, Shizuka-chaaan!",
+      "status": "translated",
+      "source_hash": 2277453036,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_047",
+      "source": "ちょ、ちょっと未来、\n抱きつこうとしなくていいから！　もう……",
+      "target": "H-Hey, Mirai, you don't have to try to hug me!\nSeriously…",
+      "status": "translated",
+      "source_hash": 3089057336,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_048",
+      "source": "ほら、いいから早く終わらせるわよ。\nいい、まずこの問題はね、ここをこうして……",
+      "target": "Come on, let's get this over with. Listen,\nfor this problem, you do this here, and…",
+      "status": "translated",
+      "source_hash": 4183942330,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_049",
+      "source": "うん！　うん？　う～ん？\n……………………………………全然分からない！",
+      "target": "Uh-huh! Huh? Hmm～?\n…I don't get this at all!",
+      "status": "translated",
+      "source_hash": 2235609515,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_050",
+      "source": "もう少し頑張りなさいよ！",
+      "target": "Try a little harder, won't you?!",
+      "status": "translated",
+      "source_hash": 2396846055,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_051",
+      "source": "（静香も、未来の頑張りは認めてくれている\nみたいだな）",
+      "target": "(Looks like Shizuka recognizes how\nhard Mirai's been trying, too.)",
+      "status": "translated",
+      "source_hash": 249121750,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_07_00_052",
+      "source": "（あとは未来がなにを掴むか……だな）",
+      "target": "(Now it's just a matter of what Mirai's going to\ndiscover next.)",
+      "status": "translated",
+      "source_hash": 1652544577,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_001",
+      "source": "（仕事を頑張っているご褒美に、\n未来をカフェに連れてきたけど……）",
+      "target": "(I brought Mirai to a café as a\nreward for working so hard, but…)",
+      "status": "translated",
+      "source_hash": 3366130587,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_002",
+      "source": "うーん……",
+      "target": "Hmm…",
+      "status": "translated",
+      "source_hash": 491599899,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_003",
+      "source": "（大好きな生クリームたっぷりのケーキを前にして\nいるのに、何だか浮かない顔をしているな……）",
+      "target": "(Her favorite whipped-cream cake is right in\nfront of her, yet she looks weirdly down…)",
+      "status": "translated",
+      "source_hash": 1993242204,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_004",
+      "source": "未来、なにか……たとえば、学校の試験のことで\n悩んでいるのか？",
+      "target": "Mirai, is something bothering you…\nlike a test at school, maybe?",
+      "status": "translated",
+      "source_hash": 3129385492,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_005",
+      "source": "違いますよ～。前に、プロデューサーさんに\n言われたこと、考えてたんです",
+      "target": "No, it's not that～. I was just thinking about\nwhat you told me before, Producer.",
+      "status": "translated",
+      "source_hash": 2633961327,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_006",
+      "source": "トップアイドルになった、\nその先って何なのかな～って……",
+      "target": "About what comes next after becoming\na top idol…",
+      "status": "translated",
+      "source_hash": 4038710488,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_007",
+      "source": "プロデューサーさんが言ってくれたこと、\nなんとなくは分かるんですよ……",
+      "target": "I sort of understand what you were\ntrying to tell me, Producer…",
+      "status": "translated",
+      "source_hash": 4193491594,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_008",
+      "source": "でも……どんなに考えても、私、トップアイドルの\nその先が思い浮かばなくって……！",
+      "target": "But no matter how hard I think, I just can't\npicture what's beyond becoming a top idol…!",
+      "status": "translated",
+      "source_hash": 1138076268,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_009",
+      "source": "それで……私、ずっと考えてたら、\n最近、頭の中がずっとぐるぐるしてるんです～！",
+      "target": "And I've been thinking about it so much lately\nthat my head's been spinning in circles～!",
+      "status": "translated",
+      "source_hash": 2554689526,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_010",
+      "source": "あの、私……どうしたら、\nちゃんと目標のその先が見つかりますか？",
+      "target": "Um… how am I supposed to figure out what lies\nbeyond my goal?",
+      "status": "translated",
+      "source_hash": 901278065,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_011",
+      "source": "未来なりに真剣に考えたんだな。\nそういう時は、色々と勉強してみるといいよ",
+      "target": "I can tell you've thought hard about this.\nAt times like this, try studying new things.",
+      "status": "translated",
+      "source_hash": 964171705,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_012",
+      "source": "勉強？　うーん、勉強って、学校の勉強\nみたいに頭に詰め込む感じですか……？",
+      "target": "Study? Hmm, do you mean like cramming a bunch of\nfacts into my head for school…?",
+      "status": "translated",
+      "source_hash": 3312497769,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_013",
+      "source": "いや、この場合の勉強は、\n頭に詰め込むのとは少し違うんだ",
+      "target": "No, the kind of studying I'm talking about isn't\nabout cramming things into your head.",
+      "status": "translated",
+      "source_hash": 2695841732,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_014",
+      "source": "違う？　どんな勉強なんですか？",
+      "target": "Not cramming? Then what kind of studying is it?",
+      "status": "translated",
+      "source_hash": 4287373378,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_015",
+      "source": "そうだなぁ。\nたとえばここを使う勉強とか……",
+      "target": "Let's see… For example, studying\nby using this part right here…",
+      "status": "translated",
+      "source_hash": 2171779367,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_016",
+      "source": "腕",
+      "target": "Arm",
+      "status": "translated",
+      "source_hash": 1029722427,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_017",
+      "source": "頭",
+      "target": "Head",
+      "status": "translated",
+      "source_hash": 2149335479,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_018",
+      "source": "その他（腕・頭以外）",
+      "target": "Other (Not Arm/Head)",
+      "status": "translated",
+      "source_hash": 4273065536,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_019",
+      "source": "時間切れ",
+      "target": "Time's Up",
+      "status": "translated",
+      "source_hash": 2882214323,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_020",
+      "source": "次の勉強は腕を使うんですか！？\n何だろう……習字とか？",
+      "target": "My next kind of studying uses my arms?!\nWait, what could that be… Calligraphy?",
+      "status": "translated",
+      "source_hash": 4082624017,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_021",
+      "source": "いや、まあ習字でもいいけど、勉強にも色々あって、\n身体を使うものもあるぞ。ダンスとかな",
+      "target": "Calligraphy works too, but there are ways to\nstudy with your body—like dance, for instance.",
+      "status": "translated",
+      "source_hash": 3171990307,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_022",
+      "source": "ダンスの勉強？　レッスンのことですか？",
+      "target": "Studying dance? Do you mean a lesson?",
+      "status": "translated",
+      "source_hash": 1833463857,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_023",
+      "source": "レッスンもだけど、新しい経験や刺激があれば、\n他の答えが見えてくることがあるんだ",
+      "target": "Lessons too, sure, but new experiences and\nfresh inspiration can show you new answers.",
+      "status": "translated",
+      "source_hash": 2681323053,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_024",
+      "source": "頭？　あ、やっぱり頭を使って\n勉強するってことですか？",
+      "target": "My head? Oh, so you really do mean studying\nwith my brain after all?",
+      "status": "translated",
+      "source_hash": 3572441274,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_025",
+      "source": "頭に詰め込むような勉強じゃなく、頭の中で自由に\n想像を膨らませるような勉強もあるってことだ",
+      "target": "Not cramming facts—more like letting your\nimagination run free and daydreaming a bit.",
+      "status": "translated",
+      "source_hash": 904783436,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_026",
+      "source": "自由に想像をふくらませるような勉強……？\nそれって……ううーん、よく分かりません！",
+      "target": "Studying by letting my imagination run free…?\nThat sounds… Hmmm, I don't really get it!",
+      "status": "translated",
+      "source_hash": 3135413624,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_027",
+      "source": "たとえば、歌詞から想像して、自分なりの物語を\n考えてみたりすることかな。でもそれだけじゃない",
+      "target": "Like reading lyrics and imagining your own\nstory to go with them. Though that's not all.",
+      "status": "translated",
+      "source_hash": 3309188708,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_028",
+      "source": "ぷ、プロデューサーさん、そこがなにか、\n勉強に関係あるんですか～！？",
+      "target": "P-Producer, does touching right there actually\nhave anything to do with studying～?!",
+      "status": "translated",
+      "source_hash": 2096860138,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_029",
+      "source": "驚かせてすまん、ただ頭で考えてばっかりじゃなく\n未来の気持ちを大事にしてほしくて……",
+      "target": "Sorry for startling you. Just value your own\nfeelings instead of overthinking everything.",
+      "status": "translated",
+      "source_hash": 1639191450,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_030",
+      "source": "気持ち？　私の気持ちですか……",
+      "target": "My feelings? What I feel inside…",
+      "status": "translated",
+      "source_hash": 2995454293,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_031",
+      "source": "あの……それで、どんな勉強なんですか？\nノーヒントはちょっと難しいです……",
+      "target": "Um… so what kind of studying is it?\nIt's kinda hard to guess with zero hints…",
+      "status": "translated",
+      "source_hash": 35093322,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_032",
+      "source": "あ！　もしかして、この沈黙の理由とかを\n考えてみるような勉強ってことですか！？",
+      "target": "Oh! Wait—is this the kind of studying where\nI figure out the reason for this silence?!",
+      "status": "translated",
+      "source_hash": 3697482980,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_033",
+      "source": "え！？　いや、悪い、そうじゃなくて、\nどう伝えようかとちょっと考えてただけなんだ",
+      "target": "Huh?! No, sorry, nothing like that!\nI was just trying to think of how to explain it.",
+      "status": "translated",
+      "source_hash": 2179939034,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_034",
+      "source": "たとえば、頭じゃなくて、レッスンで体をつかって\nみるとかな。もちろん、他にも色々あるぞ",
+      "target": "Like moving your body in a lesson instead of\njust using your head. And plenty else, too.",
+      "status": "translated",
+      "source_hash": 842161765,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_035",
+      "source": "普段見ないような映画を見たり、ゲームをしたり、\nいつもと違う道を通ってみるのもいいな",
+      "target": "Watch a movie you'd normally skip, play some\ngames, or even just take a different route home.",
+      "status": "translated",
+      "source_hash": 3243707041,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_036",
+      "source": "いろんなものに触れて、引き出しを増やすんだ。\nそれが未来にとって、いい勉強になると思う",
+      "target": "Experience all kinds of things to build your\nrepertoire. That'll be great study for you.",
+      "status": "translated",
+      "source_hash": 492350026,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_037",
+      "source": "映画や、ゲーム……そういうのも、勉強で\nいいんですか？　それなら私もできそうです！",
+      "target": "Movies and games… Those count as studying too?\nThen even I can do that!",
+      "status": "translated",
+      "source_hash": 2162443012,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_038",
+      "source": "よかったー！　私、考え過ぎちゃってたのかな？\nもっといろんなものに触れて、刺激をもらいます！",
+      "target": "What a relief～! Maybe I was just overthinking?\nI'll try lots of new things and get inspired!",
+      "status": "translated",
+      "source_hash": 1538264598,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_039",
+      "source": "ドキドキしたり、わくわくしたりするものに触れて、\nそれが私の勉強になるってことですよね？",
+      "target": "So finding things that make my heart race and\nget me excited—that's how I can study, right?",
+      "status": "translated",
+      "source_hash": 317545601,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_040",
+      "source": "ああ、そうだな。今の未来はたくさん、\nいろんな経験をすることが大切だと思うぞ",
+      "target": "Yeah, exactly. Right now, the best thing is\nto get out and experience as much as you can.",
+      "status": "translated",
+      "source_hash": 3402091684,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_041",
+      "source": "はい！　勉強って、すっごく楽しそうですね！\nたくさん勉強をして、刺激をもらったら……",
+      "target": "Right! Studying like that sounds super fun!\nOnce I've soaked up tons of new inspiration…",
+      "status": "translated",
+      "source_hash": 699495773,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_042",
+      "source": "私なりにその先を考えてみます！\nプロデューサーさん、ありがとうございます！",
+      "target": "I'll figure out what comes next in my own way!\nThank you so much, Producer!",
+      "status": "translated",
+      "source_hash": 2351472345,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_043",
+      "source": "ああ、伝わったなら良かったよ",
+      "target": "Yeah, I'm glad that got through to you.",
+      "status": "translated",
+      "source_hash": 3746130676,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_044",
+      "source": "あ～、ほっとしたらお腹すいちゃった！\nでへへ、生クリームたくさんのケーキ食べるぞー！",
+      "target": "Whew, now that I feel better, I'm starving!\nHehe, time to dig into this cream cake!",
+      "status": "translated",
+      "source_hash": 562015687,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_045",
+      "source": "うん！　おいしい！　手が止まらないよ～！\nプロデューサーさん、ケーキ、おいしいです～！",
+      "target": "Mmm! It's so good! I can't stop eating～!\nProducer, this cake is amazing～!",
+      "status": "translated",
+      "source_hash": 1344344737,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_08_00_046",
+      "source": "（切り替えが早いな……でもそれが未来の良さだ。\n元気が出て未来らしさが戻って、良かった！）",
+      "target": "(She bounces back fast—that's her best trait.\nI'm glad she's back to her usual cheerful self!)",
+      "status": "translated",
+      "source_hash": 2352303271,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_001",
+      "source": "（未来との仕事帰り、繁華街を歩いている）",
+      "target": "(Walking through the shopping district\nwith Mirai on our way home from work.)",
+      "status": "translated",
+      "source_hash": 2257890794,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_002",
+      "source": "あ！　占いの人ですよ、プロデューサーさん！\nなにか占ってもらいませんか？",
+      "target": "Oh! Look, Producer, a fortune teller!\nWanna have them tell our fortunes?",
+      "status": "translated",
+      "source_hash": 1222693113,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_003",
+      "source": "ああ、易者さんだな。\n未来は、占いが好きなのか？",
+      "target": "Oh yeah, a street diviner.\nDo you like fortune-telling, Mirai?",
+      "status": "translated",
+      "source_hash": 3577542745,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_004",
+      "source": "はい、好きです！　あんまり信じてるわけじゃ\nないんですけど、面白いなって！",
+      "target": "Yeah, I love it! I don't really believe in it\nthat seriously, I just think it's super fun!",
+      "status": "translated",
+      "source_hash": 1308439984,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_005",
+      "source": "ちょっとわくわくするから聞いてみたいんですけど、\nいいですか？",
+      "target": "It gets me kinda excited to hear what\nthey'll say, so can we give it a try?",
+      "status": "translated",
+      "source_hash": 2263158149,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_006",
+      "source": "そうだな、じゃあ占ってもらってみるか。\nなにを占ってもらうんだ？",
+      "target": "Sure, why not? Let's get a reading.\nWhat do you want to ask about?",
+      "status": "translated",
+      "source_hash": 1827008319,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_007",
+      "source": "う～ん……ルミナスのこと？\nでも静香ちゃんや翼とのことも気になるし……",
+      "target": "Hmm… Maybe about LUMINOUS? Though I'm\ncurious about Shizuka-chan and Tsubasa…",
+      "status": "translated",
+      "source_hash": 2944793151,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_008",
+      "source": "あっ、それに、紬ちゃんと歌織さんのことも\n聞いてみたいです！　どうすればいいんでしょう……",
+      "target": "Oh, and I'd love to ask about Tsumugi-chan and\nKaori-san too! Ugh, what should I pick…?",
+      "status": "translated",
+      "source_hash": 225261207,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_009",
+      "source": "自分のことについて、占ってもらったらどうだ？\n悩んでいただろ？",
+      "target": "Why not ask about yourself? You've been\nmulling things over lately, haven't you?",
+      "status": "translated",
+      "source_hash": 2127791091,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_010",
+      "source": "う～ん……。私のその先は、\n自分で考えたいので、大丈夫です！",
+      "target": "Hmm… What comes next for me is something I\nwant to figure out on my own, so I'm good there!",
+      "status": "translated",
+      "source_hash": 1043183100,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_011",
+      "source": "だからどうせなら、もっと別のことを\n占ってもらおうかなって！",
+      "target": "So if I'm gonna get a reading, I might as\nwell ask about something totally different!",
+      "status": "translated",
+      "source_hash": 3083071766,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_012",
+      "source": "そうか、未来はしっかり考えているんだな",
+      "target": "I see. You've really thought\nthis through, Mirai.",
+      "status": "translated",
+      "source_hash": 3093371363,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_013",
+      "source": "でへへ♪　それじゃ、なにを占ってもらおうかな～。\n私が占ってもらうとしたら……何でしょう？",
+      "target": "Hehehe♪ So, what should I have them read～?\nIf I'm getting a fortune… what should I ask?",
+      "status": "translated",
+      "source_hash": 1125667606,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_014",
+      "source": "そうだな……アイドルの目標を自分で考えるなら、\n未来が占ってもらうのは……",
+      "target": "Hmm… If you want to figure out your own\nidol goal, maybe you should ask about…",
+      "status": "translated",
+      "source_hash": 504814861,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_015",
+      "source": "（最近未来は頑張っているし、\nここは少し気晴らしになるように……）",
+      "target": "(Mirai's been working hard lately, so maybe\nsomething fun to help her unwind…)",
+      "status": "translated",
+      "source_hash": 3179008332,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_016",
+      "source": "お金持ちになる方法",
+      "target": "How to get rich",
+      "status": "translated",
+      "source_hash": 596800986,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_017",
+      "source": "ふたりの相性",
+      "target": "How compatible we are",
+      "status": "translated",
+      "source_hash": 681001528,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_018",
+      "source": "ルミナスの今後",
+      "target": "LUMINOUS's future",
+      "status": "translated",
+      "source_hash": 1324955035,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_019",
+      "source": "もちろん、お金持ちになる方法を聞こう！\n未来やみんな、俺もお金持ちになる方法を探すんだ",
+      "target": "How to get rich, obviously! Let's find out\nhow we can all strike it rich!",
+      "status": "translated",
+      "source_hash": 1704121049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_020",
+      "source": "お金持ちになる方法！？",
+      "target": "How to get rich?!",
+      "status": "translated",
+      "source_hash": 1914605863,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_021",
+      "source": "ああ、お金持ちになったら、みんなでリゾート合宿を\nするんだ！　もちろん社長もみんな一緒だぞ！",
+      "target": "Yeah! Once we're rich, we'll hold a resort\ntraining camp! Even the President can come!",
+      "status": "translated",
+      "source_hash": 1673709274,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_022",
+      "source": "わあ、楽しそう！　イイですね♪　じゃあ……\n宝くじの当たりの番号とか、占ってもらいますか！？",
+      "target": "Whoa, that sounds awesome! I'm in♪ Then…\nShould we ask for winning lottery numbers?!",
+      "status": "translated",
+      "source_hash": 4007104939,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_023",
+      "source": "ははは、具体的な要望だな",
+      "target": "Hahaha, that's awfully specific.",
+      "status": "translated",
+      "source_hash": 1460449013,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_024",
+      "source": "はい！　プロデューサーさん、一緒に一発千金を\n当てて、みんなで楽しいリゾート合宿をしましょう！",
+      "target": "Yes! Producer, let's hit the gold pot and\ntake everyone on a fun resort training camp!",
+      "status": "translated",
+      "source_hash": 248688404,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_025",
+      "source": "それを言うなら一攫千金だな",
+      "target": "You mean \"hit the jackpot.\"",
+      "status": "translated",
+      "source_hash": 3991394327,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_026",
+      "source": "俺と未来、ふたりの相性とか、かな？",
+      "target": "How about checking how compatible the two of us\nare?",
+      "status": "translated",
+      "source_hash": 941570450,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_027",
+      "source": "え！？　わ、私との相性ですか？\nそんなの占うまでもないと思うんですけど……",
+      "target": "Huh?! O-Our compatibility?! I didn't think\nwe even needed a fortune for that…",
+      "status": "translated",
+      "source_hash": 1747528329,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_028",
+      "source": "あ！　もしかして、プロデューサーさん的には、\nそうでもないんでしょうか！？",
+      "target": "Oh! Wait—do you actually think we're NOT\ncompatible, Producer?!",
+      "status": "translated",
+      "source_hash": 1679423137,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_029",
+      "source": "い、いや、相性バッチリだ！　無敵のタッグだぞ！\nそれなら……お金持ちになる方法を聞こう！",
+      "target": "N-No, we're a perfect match! An unbeatable duo!\nThen… let's ask how to get rich instead!",
+      "status": "translated",
+      "source_hash": 2342762281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_030",
+      "source": "それです！　みんなでお金持ちになりましょう！！",
+      "target": "Yes! Let's all get super rich together!!",
+      "status": "translated",
+      "source_hash": 2428199525,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_031",
+      "source": "ルミナスの今後、とかかな？",
+      "target": "What about LUMINOUS's future, maybe?",
+      "status": "translated",
+      "source_hash": 632186698,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_032",
+      "source": "ルミナスの今後は、占いに頼るんじゃなくて、\nプロデューサーさんと、私達で考えたいです！",
+      "target": "I don't want a fortune—I want to decide\nLUMINOUS's future together with you, Producer!",
+      "status": "translated",
+      "source_hash": 1728916542,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_033",
+      "source": "その方が、絶対楽しいですよ！",
+      "target": "That'll be way more fun!",
+      "status": "translated",
+      "source_hash": 2176910627,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_034",
+      "source": "そ、そうだな、未来の言うとおりだ。\nそれなら……お金持ちになる方法とかかな……？",
+      "target": "Y-Yeah, you're totally right, Mirai. In that\ncase… how about asking how to get rich…?",
+      "status": "translated",
+      "source_hash": 1706161412,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_035",
+      "source": "そうですね、みんなでお金持ちになって、\n一緒にどこかにお出かけしたりしましょう",
+      "target": "Ooh, yeah! If we all get rich, we could go on a\nbig trip somewhere together!",
+      "status": "translated",
+      "source_hash": 1920172319,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_036",
+      "source": "それじゃあ、お金持ちになるために……\n宝くじの当たり番号を聞いてきましょう！",
+      "target": "Then to make us all rich…\nLet's go ask for the winning lottery numbers!",
+      "status": "translated",
+      "source_hash": 2623348779,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_037",
+      "source": "ま、待て待て！？\n本当にそれでいくのか！？",
+      "target": "W-Wait a second!\nWe're actually going with that?!",
+      "status": "translated",
+      "source_hash": 3240457275,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_038",
+      "source": "はいっ！　目指しましょう、アメリカンドリーム！\n私も夢を見たいです！",
+      "target": "Yep! Let's chase the American Dream!\nI want to dream big too!",
+      "status": "translated",
+      "source_hash": 1871895271,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_039",
+      "source": "アメリカンドリームじゃないだろう！？　いやしかし\n未来がそんなに言うなら……よし、占ってもらおう！",
+      "target": "That's not the American Dream! Well, if you're\nthat fired up about it… alright, let's do it!",
+      "status": "translated",
+      "source_hash": 3977659489,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_040",
+      "source": "やったー！　じゃあ行きましょう！",
+      "target": "Yay! Come on, let's go!",
+      "status": "translated",
+      "source_hash": 3019126469,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_041",
+      "source": "その先は占いに頼らず自分で見つけたいけど、\nアメリカンドリームは占いで引き当てましょう！",
+      "target": "I'll find my future on my own, no fortunes,\nbut for the American Dream, let's ask away!",
+      "status": "translated",
+      "source_hash": 1671828176,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_042",
+      "source": "しっかりしているというか、\nちゃっかりしているというか……未来は面白いな",
+      "target": "I can't tell if she's grounded or\nopportunistic… Mirai really is something else.",
+      "status": "translated",
+      "source_hash": 381543087,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_09_00_043",
+      "source": "（未来は自分自身でその先を見つけようと\nしている……俺もしっかりサポートしないと！）",
+      "target": "(Mirai's set on finding what's next on her\nown… I need to support her properly!)",
+      "status": "translated",
+      "source_hash": 2108728303,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_001",
+      "source": "（未来と次の仕事に向かっている途中だが……）",
+      "target": "(On the way to our next job with Mirai, when…)",
+      "status": "translated",
+      "source_hash": 4104020888,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_002",
+      "source": "プロデューサーさーん！　元気ですかー？\nお天気がいいですね、お散歩日和ですね！",
+      "target": "Producer～! How are you doing today?\nThe weather's so lovely—perfect for a walk!",
+      "status": "translated",
+      "source_hash": 3488115416,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_003",
+      "source": "それからそれから、えーっとえーっと……\n本日はおヒガラもよいですね？",
+      "target": "And also, uh, let's see, um…\n\"What a most auspicious day it is,\" right?",
+      "status": "translated",
+      "source_hash": 3842230153,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_004",
+      "source": "どうしたんだ未来、テンション高いな。\n次の仕事が楽しみなのか？",
+      "target": "What's gotten into you, Mirai? You're super\npeppy. Looking forward to the next job?",
+      "status": "translated",
+      "source_hash": 3323283757,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_005",
+      "source": "それもあるんですけど、今日はちょっと……\nプロデューサーさんに相談があるんです！",
+      "target": "Well, that too, but today…\nI actually have something to ask you, Producer!",
+      "status": "translated",
+      "source_hash": 2522976627,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_006",
+      "source": "相談？　どうしたんだ？",
+      "target": "Ask me something? What's up?",
+      "status": "translated",
+      "source_hash": 1684150008,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_007",
+      "source": "あの、最近その先のヒントがなくて、なにか\n違ったことがしてみたいなーって思ってるんです",
+      "target": "Lately I haven't found clues about what's\nnext, so I thought I'd try something new!",
+      "status": "translated",
+      "source_hash": 490037284,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_008",
+      "source": "それでプロデューサーさんに、いつもとちょっと違う\nお仕事とか……お願いできないかなって！",
+      "target": "So I was wondering if you could line up a job\nthat's a little out of the ordinary, Producer!",
+      "status": "translated",
+      "source_hash": 1023595885,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_009",
+      "source": "どんなお仕事がいいかって聞かれちゃうと、\n私もちょっと、思い浮かばないんですけど……",
+      "target": "If you ask me what kind of job I want, though,\nI can't really think of anything specific…",
+      "status": "translated",
+      "source_hash": 4186376096,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_010",
+      "source": "たとえば、歌とダンス以外のお仕事とか……。\nどうですか、プロデューサーさん",
+      "target": "Like a job that isn't singing or dancing…\nWhat do you think, Producer?",
+      "status": "translated",
+      "source_hash": 3270991835,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_011",
+      "source": "（いつもとちょっと違う仕事か……どうせなら未来の\n視野を広げるキッカケになるような仕事がいいな）",
+      "target": "(A job out of the ordinary… Might as well\npick one that broadens Mirai's horizons.)",
+      "status": "translated",
+      "source_hash": 1319885634,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_012",
+      "source": "それなら、こんな仕事はどうだ……？",
+      "target": "In that case, how about a job like this…?",
+      "status": "translated",
+      "source_hash": 3724793859,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_013",
+      "source": "クイズ番組",
+      "target": "A quiz show",
+      "status": "translated",
+      "source_hash": 1698840645,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_014",
+      "source": "お笑い番組",
+      "target": "A comedy show",
+      "status": "translated",
+      "source_hash": 1681044963,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_015",
+      "source": "ＴＶのクイズ番組とか挑戦してみないか？\nせっかく勉強を頑張ろうとしているんだしな！",
+      "target": "Why not try a TV quiz show?\nYou've been working hard at studying anyway!",
+      "status": "translated",
+      "source_hash": 3626907445,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_016",
+      "source": "クイズ番組！？\nわ、私、クイズに答えられる気がしませんよ～！",
+      "target": "A quiz show?! I-I don't think I\ncould answer any quiz questions～!",
+      "status": "translated",
+      "source_hash": 35435031,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_017",
+      "source": "あれって、静香ちゃんとか頭がいい人が出る\n番組じゃないですか～！？　",
+      "target": "Aren't those shows for super smart people like\nShizuka-chan～?!",
+      "status": "translated",
+      "source_hash": 1367680878,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_018",
+      "source": "だからこそ、挑戦してみよう！\nちょっとした目標がある方が、勉強も頑張れるだろ？",
+      "target": "All the more reason to try! Having a clear goal\nmakes it way easier to stay motivated, right?",
+      "status": "translated",
+      "source_hash": 3045331434,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_019",
+      "source": "それに、未来が頑張って考えて答える姿は、\nきっと見ている人を明るくさせるぞ",
+      "target": "Besides, watching you think hard and give\nyour best will brighten everyone's day.",
+      "status": "translated",
+      "source_hash": 2395176140,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_020",
+      "source": "ちょっとした目標……。\n私が考えて答える姿が……誰かを明るくさせる？",
+      "target": "A clear goal… Watching me try to\nanswer… will brighten people up?",
+      "status": "translated",
+      "source_hash": 2577175944,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_021",
+      "source": "なるほど！　私、全然思いつかなかったです！\nやっぱりプロデューサーさんはすごいなぁ",
+      "target": "Ooh! I never would've thought of that!\nYou really are amazing, Producer!",
+      "status": "translated",
+      "source_hash": 2502612934,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_022",
+      "source": "ＴＶのお笑い番組はどうだ？　未来のこれからを\n考えるのに、いい刺激になると思うぞ！",
+      "target": "How about a TV comedy show? I bet it'd be great\ninspiration for figuring out your path ahead!",
+      "status": "translated",
+      "source_hash": 3004499632,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_023",
+      "source": "お笑い番組ですか？\n確かに今までのお仕事と違いますけど……",
+      "target": "A comedy show? Well, it's definitely\ndifferent from our usual work…",
+      "status": "translated",
+      "source_hash": 824359439,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_024",
+      "source": "以前、未来に話しただろう？　いろんなものに刺激を\n受けたほうがいいって。お笑いもその1つだ！",
+      "target": "Remember what I said? Getting inspired by\nnew things is key. Comedy is one way!",
+      "status": "translated",
+      "source_hash": 1841073485,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_025",
+      "source": "なるほど！　じゃあコンビの相方を見つけないと\nですね！　誰がいいだろう……杏さんとか？",
+      "target": "Gotcha! Then I'll need a comedy partner!\nWho should I team up with… Anzu-san, maybe?",
+      "status": "translated",
+      "source_hash": 2186867987,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_026",
+      "source": "杏と！？　杏と未来のコンビか……。\nそれは、ちょっと……面白そうだな……",
+      "target": "With Anzu?! A comedy duo with Anzu and Mirai…\nWait, that actually sounds kinda hilarious…",
+      "status": "translated",
+      "source_hash": 1675280073,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_027",
+      "source": "はい！　こうなったら私、お笑い番組でコンビを\n組んで、トップ漫才師を目指します！！",
+      "target": "Yes! If I'm doing this, I'll form a duo and\naim to become the top comedy act!!",
+      "status": "translated",
+      "source_hash": 3531271824,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_028",
+      "source": "ま、待て待て、目標が変わっているぞ！　お笑いは\n一旦置いといて、それなら……クイズ番組はどうだ？",
+      "target": "W-Whoa, your goal just shifted! Let's table\ncomedy for now—how about… a quiz show instead?",
+      "status": "translated",
+      "source_hash": 106135237,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_029",
+      "source": "クイズ番組かぁ……！",
+      "target": "A quiz show, huh…!",
+      "status": "translated",
+      "source_hash": 2639324941,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_030",
+      "source": "プロデューサーさんが用意してくれるお仕事なら、\n私、チャレンジしてみようと思います！",
+      "target": "If it's a job you lined up for me, Producer,\nI want to take on the challenge!",
+      "status": "translated",
+      "source_hash": 1172656158,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_031",
+      "source": "今からクイズに向けて、もっともっと勉強します！\n目標ができると、パワーが湧いてきますね",
+      "target": "I'll start studying even harder for the quiz\nnow! Having a goal really gets me pumped up!",
+      "status": "translated",
+      "source_hash": 2657745727,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_032",
+      "source": "ありがとうございます、プロデューサーさん！\nまたちょっとその先に近づけそうな気がします！",
+      "target": "Thank you, Producer!\nI feel like I'm one step closer to what's next!",
+      "status": "translated",
+      "source_hash": 1630327965,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_00_033",
+      "source": "ああ、一緒に頑張ってその先をつかもうな",
+      "target": "Yeah, let's work together\nand find what lies ahead.",
+      "status": "translated",
+      "source_hash": 900080802,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_001",
+      "source": "アイドルクイズトーナメント！\n優勝は今回初登場の春日未来さん～！",
+      "target": "The Idol Quiz Tournament!\nAnd our winner is newcomer Mirai Kasuga～!",
+      "status": "translated",
+      "source_hash": 2770979475,
+      "speaker": "司会者"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_002",
+      "source": "やったー！　ありがとうございます！\n優勝だー！",
+      "target": "Yay! Thank you so much!\nI won first place!",
+      "status": "translated",
+      "source_hash": 3454567180,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_003",
+      "source": "（未来が優勝……！　善戦してほしいと\n思っていたけれど、まさか優勝するとは！）",
+      "target": "(Mirai actually won…?! I was just hoping she'd\nput up a good fight—never expected the trophy!)",
+      "status": "translated",
+      "source_hash": 494381677,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_004",
+      "source": "プロデューサーさん、見ました！？\n見てくれましたー！？",
+      "target": "Producer, did you see that?!\nWere you watching?!",
+      "status": "translated",
+      "source_hash": 2692979987,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_005",
+      "source": "私、なんと……優勝しちゃいましたー！\n自分でも、とってもびっくりですー！",
+      "target": "I somehow… actually won the whole thing!\nEven I'm super shocked!",
+      "status": "translated",
+      "source_hash": 439097567,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_006",
+      "source": "静香ちゃんと翼に話したら、\nすっごく喜んでくれそうですね～！！",
+      "target": "I bet Shizuka-chan and Tsubasa will be thrilled\nwhen I tell them～!!",
+      "status": "translated",
+      "source_hash": 3784225240,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_007",
+      "source": "ああ見てたよ！　おめでとう未来！\n未来が勉強を頑張った成果だな！",
+      "target": "Yeah, I saw it! Congrats, Mirai!\nAll that hard studying really paid off!",
+      "status": "translated",
+      "source_hash": 2615288907,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_008",
+      "source": "勉強……？　あの、それが～……全部フィーリングで\n答えたら……優勝しちゃいました！",
+      "target": "Studying…? Um, well～… I kinda went with\npure gut feeling on every question… and won!",
+      "status": "translated",
+      "source_hash": 3173520218,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_009",
+      "source": "え！？　全部、フィーリング！？",
+      "target": "Wait, what?! Every single one by gut feeling?!",
+      "status": "translated",
+      "source_hash": 1541751566,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_010",
+      "source": "はい！　勉強したところが全然出なかったので、\n今回はもう、フィーリングだけが頼りだったんです！",
+      "target": "Yeah! Nothing I studied actually came up,\nso gut feeling was all I had left to go on!",
+      "status": "translated",
+      "source_hash": 1366397371,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_011",
+      "source": "でもまさか、優勝できるとは思いませんでした～。\nプロデューサーさんのアドバイスのおかげです！",
+      "target": "Still, I never dreamed I'd actually win～.\nIt's all thanks to your advice, Producer!",
+      "status": "translated",
+      "source_hash": 2961371289,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_012",
+      "source": "それに、今日、なにか掴めそうな気がしました！\nあれもこれも、プロデューサーさんのおかげですね！",
+      "target": "Plus, I felt like I almost grasped something\ntoday! I owe all of it to you, Producer!",
+      "status": "translated",
+      "source_hash": 3613016117,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_013",
+      "source": "ありがとうございます、プロデューサーさん！",
+      "target": "Thank you so much, Producer!",
+      "status": "translated",
+      "source_hash": 2785340793,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_014",
+      "source": "あ、ああ、そうだな。\nアドバイスが役に立ったなら、良かったよ",
+      "target": "O-Oh, yeah, sure.\nI'm just glad my advice was helpful.",
+      "status": "translated",
+      "source_hash": 3211486808,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_10_01_015",
+      "source": "（勉強する理由にと、クイズ番組に出てもらった\nけれど……想像以上に収穫はあったみたいだ！）",
+      "target": "(I put her on the quiz show to motivate her\nstudies, and she got way more out of it!)",
+      "status": "translated",
+      "source_hash": 2404453594,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_001",
+      "source": "（未来が事務所で勉強をしているみたいだが……）",
+      "target": "(Looks like Mirai's studying\nin the office, but…)",
+      "status": "translated",
+      "source_hash": 4252142592,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_002",
+      "source": "うーん……キリがないよ～！　あれが気になると\nそれも気になってここも気になって……",
+      "target": "Hmm… No end to this～! Looking up one thing\nmakes me curious about that, and this…",
+      "status": "translated",
+      "source_hash": 3358036406,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_003",
+      "source": "分からないことだらけだよ～！\nでも前よりもちょっとだけ分かるような気がする！",
+      "target": "There's so much I still don't know～! Though\nI feel like I get it a tiny bit better now!",
+      "status": "translated",
+      "source_hash": 1422853030,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_004",
+      "source": "でも分からないことも増えてるような……？\nこれってもしかして……迷宮入りしちゃってる！？",
+      "target": "Wait, the stuff I don't know is growing too…?\nAm I… totally stuck in a maze right now?!",
+      "status": "translated",
+      "source_hash": 4169992959,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_005",
+      "source": "（悩みすぎているみたいだな……）",
+      "target": "(She seems to be overthinking things again…)",
+      "status": "translated",
+      "source_hash": 4103652651,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_006",
+      "source": "未来、宿題をやっているのか？\n分からないところがあるなら協力するが……",
+      "target": "Doing homework, Mirai? If there's\nanything you're stuck on, I can help…",
+      "status": "translated",
+      "source_hash": 2882696272,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_007",
+      "source": "あ！　プロデューサーさん！　そっか、\nプロデューサーさんに教えてもらえばいいんだ！",
+      "target": "Oh! Producer! That's right,\nI can just ask you to explain it to me!",
+      "status": "translated",
+      "source_hash": 2280444015,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_008",
+      "source": "今勉強するぞーって集中してたから、それだけに\nなっちゃって……思い浮かびませんでした！",
+      "target": "I was so laser-focused on studying just now\nthat asking for help never even crossed my mind!",
+      "status": "translated",
+      "source_hash": 2298119727,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_009",
+      "source": "随分勉強熱心だな。\n気持ちも入っているし、なにかあったのか？",
+      "target": "You're really hitting the books hard.\nAnd you seem super into it—did something happen?",
+      "status": "translated",
+      "source_hash": 1831327884,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_010",
+      "source": "それが……この間クイズ番組に出て、全部\nフィーリングで答えたって言ったじゃないですか",
+      "target": "Remember how I said I answered everything\nby gut feeling on that quiz show?",
+      "status": "translated",
+      "source_hash": 3555881859,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_011",
+      "source": "でもあれ、本当にフィーリングだったのかな？\nって気になり始めたんですよー",
+      "target": "I started wondering if it was really just gut\nfeeling after all, you know?",
+      "status": "translated",
+      "source_hash": 194960549,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_012",
+      "source": "へえ……どうして未来は、\nフィーリングじゃないかもしれないって思ったんだ？",
+      "target": "Huh… What made you think it might\nnot have been just gut feeling?",
+      "status": "translated",
+      "source_hash": 2126646117,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_013",
+      "source": "それはですね、答えは分からないけど、\nなんとなく、見たことある気がしたっていうか……",
+      "target": "Well, even when I didn't know the exact\nanswer, it felt like I'd seen it before…",
+      "status": "translated",
+      "source_hash": 4236835448,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_014",
+      "source": "似たような問題を解いた気がするな、とか、\nこの名前をどこかで見た気がするなとか……",
+      "target": "Like, \"I think I solved a problem like this,\" or\n\"I feel like I've heard this name somewhere\"…",
+      "status": "translated",
+      "source_hash": 1288719606,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_015",
+      "source": "そういう『なんとなく知ってる気がする』が\nたくさんあったんです！",
+      "target": "I kept having tons of those \"I kinda feel like\nI know this\" moments!",
+      "status": "translated",
+      "source_hash": 2306498422,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_016",
+      "source": "なるほど……！　フィーリングといっても、\nなんとなく知ってる気がした答えだったってことか",
+      "target": "I see…! Even if it felt like a hunch, your\nbrain recalled bits of what you studied.",
+      "status": "translated",
+      "source_hash": 394138455,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_017",
+      "source": "はい！　それってたくさん勉強をしたからかなって\n思ったんで、また勉強してるんですけど……",
+      "target": "Yeah! I figured it was from studying so\nmuch, so I kept studying even more, but…",
+      "status": "translated",
+      "source_hash": 1388253906,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_018",
+      "source": "やってたら、なんだか色々とキリが\nなくなってきちゃって……",
+      "target": "Once I got started, it just kept going on and on\nwith no end in sight…",
+      "status": "translated",
+      "source_hash": 1632631852,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_019",
+      "source": "キリがなくなった？\nどういうことなんだ？",
+      "target": "No end in sight?\nWhat do you mean by that?",
+      "status": "translated",
+      "source_hash": 1454282106,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_020",
+      "source": "あの、今調べものをしていたんですけど、\nすごく不思議なんです！",
+      "target": "Well, I was looking things up just now, and\nit's really weird!",
+      "status": "translated",
+      "source_hash": 201354126,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_021",
+      "source": "好きなことを調べれば調べるほど、\nどんどん知りたいことが増えていって……",
+      "target": "The more I look up things I'm interested in,\nthe more things I want to learn about…",
+      "status": "translated",
+      "source_hash": 2490098185,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_022",
+      "source": "そしたら知らないこともどんどん増えていくんです！\n知らなかったことに、気づくっていうか……",
+      "target": "Then the list of things I don't know gets\nlonger too! I notice how much I missed…",
+      "status": "translated",
+      "source_hash": 983539139,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_023",
+      "source": "みんな、こうなんでしょうか？\nそれとも私の勉強方法がおかしいんでしょうか……？",
+      "target": "Is it like this for everyone?\nOr am I just studying the wrong way…?",
+      "status": "translated",
+      "source_hash": 3557440204,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_024",
+      "source": "勉強すればするほど知らないことが増えていくか……\nそれは……",
+      "target": "The more you study, the more you don't know…\nThat's…",
+      "status": "translated",
+      "source_hash": 3162680406,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_025",
+      "source": "勉強している証拠",
+      "target": "Proof you're learning",
+      "status": "translated",
+      "source_hash": 881652731,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_026",
+      "source": "不思議な現象",
+      "target": "A strange phenomenon",
+      "status": "translated",
+      "source_hash": 3045295707,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_027",
+      "source": "静香や翼に\n聞いてみよう",
+      "target": "Ask Shizuka and Tsubasa",
+      "status": "translated",
+      "source_hash": 1181449554,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_028",
+      "source": "それは、未来が勉強している証拠なんだ。\nなにかを知れば、知らなかったなにかに気付くんだよ",
+      "target": "That's proof you're really learning, Mirai.\nThe more you learn, the more gaps you notice.",
+      "status": "translated",
+      "source_hash": 3436622533,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_029",
+      "source": "知らなかったものに気付く……？　それってつまり、\n私が勉強したから気付けたってことですか？",
+      "target": "Notice the gaps…? So I only realized what I\ndon't know because I actually learned?!",
+      "status": "translated",
+      "source_hash": 164628840,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_030",
+      "source": "ってことは、私、ちょっとは勉強が進んでるって\nことですね！？　すっごく嬉しいです～♪",
+      "target": "Which means I really am making progress with my\nstudying?! That makes me super happy～♪",
+      "status": "translated",
+      "source_hash": 3362842008,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_031",
+      "source": "不思議な現象だな……。でも悪いことじゃない。\n未来が頑張って勉強しているから……だと思うぞ",
+      "target": "Strange phenomenon… Nothing bad, though.\nIt's just because you're studying so hard.",
+      "status": "translated",
+      "source_hash": 2720346536,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_032",
+      "source": "そうなんですか？　ううーん、不思議ですね。でも、\nプロデューサーさんが言うなら、そうなのかも……？",
+      "target": "Really? Hmmm, that's so weird. Well, if\nyou say so, Producer, maybe it's true…?",
+      "status": "translated",
+      "source_hash": 1187537688,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_033",
+      "source": "じゃあ私、これからも勉強してみますね",
+      "target": "Okay, I'll keep studying hard from now on too!",
+      "status": "translated",
+      "source_hash": 3353950346,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_034",
+      "source": "静香や翼も同じかどうか、聞いてみたらどうだ",
+      "target": "Why not ask Shizuka and Tsubasa if it happens to\nthem too?",
+      "status": "translated",
+      "source_hash": 3776382695,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_035",
+      "source": "静香ちゃんと翼に？\nふたりなら、なにか分かるのかなー",
+      "target": "Ask Shizuka-chan and Tsubasa?\nI wonder if the two of them would know…",
+      "status": "translated",
+      "source_hash": 3129677059,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_036",
+      "source": "でも私だけだったら……どうしよう！？\n私の勉強方法が変なのかも！？",
+      "target": "Wait, what if it's ONLY me?! What do I do?!\nMaybe my study method really IS weird!",
+      "status": "translated",
+      "source_hash": 990414528,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_037",
+      "source": "え、いや、そんなことはないと思うぞ！？",
+      "target": "H-Hey, calm down—I really doubt that's the case!",
+      "status": "translated",
+      "source_hash": 929004778,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_038",
+      "source": "そんなに未来が熱中するなんて……\nなにについて調べてるんだ？",
+      "target": "If you're getting this absorbed in it…\nwhat are you researching anyway?",
+      "status": "translated",
+      "source_hash": 1285834744,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_039",
+      "source": "それはもちろん、アイドルです！",
+      "target": "Idols, of course!",
+      "status": "translated",
+      "source_hash": 2529461743,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_040",
+      "source": "アイドルだけじゃなくって、有名な俳優さんや\n女優さんの、代表作の映画を見たりしてるんです！",
+      "target": "Not just idols! I've been watching famous\nactors' and actresses' most famous movies!",
+      "status": "translated",
+      "source_hash": 322923167,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_041",
+      "source": "あとひとりに絞って、その人の下積み時代とか、\n主演をやるようになった後とか……",
+      "target": "Or I'll look up one person's early struggles\nand what they did after landing lead roles…",
+      "status": "translated",
+      "source_hash": 2485347219,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_042",
+      "source": "いろんなアイドルや有名な人達の生涯とかも、\n調べてみたりしてるんですよー！",
+      "target": "I've been reading up on the life stories of all\nkinds of idols and famous stars!",
+      "status": "translated",
+      "source_hash": 4125627012,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_043",
+      "source": "おもしろい勉強をしているな",
+      "target": "That's a really interesting way to study.",
+      "status": "translated",
+      "source_hash": 1896583154,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_044",
+      "source": "はい！　それで、ちょっと気付いたことが\nあるんです。聞いてくれますか？",
+      "target": "Right! And it actually got me\nrealizing something. Wanna hear?",
+      "status": "translated",
+      "source_hash": 3749404696,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_045",
+      "source": "もちろん、聞かせてくれ",
+      "target": "Of course. Let's hear it.",
+      "status": "translated",
+      "source_hash": 2786200374,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_046",
+      "source": "多分……プロデューサーさんの言うその先って、\nどんなアイドルになるのかってことなのかなって～",
+      "target": "Maybe what you meant by \"what comes next,\"\nProducer, is what kind of idol I want to become～",
+      "status": "translated",
+      "source_hash": 3544728000,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_047",
+      "source": "トップアイドルになるのが、ゴールじゃなくて、\nどんなトップアイドルになりたいのかって……",
+      "target": "Becoming a top idol isn't the finish line—\nit's about what kind of top idol I want to be…",
+      "status": "translated",
+      "source_hash": 426038956,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_048",
+      "source": "それが、トップアイドルになったその先って\nことなのかな～って、思い始めました！",
+      "target": "I started thinking maybe THAT'S what lies beyond\nbecoming a top idol!",
+      "status": "translated",
+      "source_hash": 2403024522,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_049",
+      "source": "未来……",
+      "target": "Mirai…",
+      "status": "translated",
+      "source_hash": 1386658833,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_050",
+      "source": "な、なーんて、間違ってたら恥ずかしいですね！\nでも、私が今……考えてることなんです～",
+      "target": "H-Haha, it'd be embarrassing if I'm wrong!\nThat's just what I've been thinking lately～",
+      "status": "translated",
+      "source_hash": 2636753174,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_051",
+      "source": "いや、驚いた。\n未来は本当に頑張って勉強していたんだな",
+      "target": "No, I'm amazed.\nYou really have been studying hard, Mirai.",
+      "status": "translated",
+      "source_hash": 1470747215,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_052",
+      "source": "ああ、その通りだ。\n未来……よく考えたな！",
+      "target": "Yeah, you hit the nail right on the head.\nYou really thought this through, Mirai!",
+      "status": "translated",
+      "source_hash": 1233606240,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_053",
+      "source": "でへへ♪\nプロデューサーさんにほめられちゃいました～♪",
+      "target": "Hehehe♪\nProducer just praised me～♪",
+      "status": "translated",
+      "source_hash": 3980088329,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_11_00_054",
+      "source": "私、もっともっと頑張って、その先……どんな\nトップアイドルになりたいのか、見つけますね！",
+      "target": "I'll work even harder and discover what's next—\nthe kind of top idol I want to become!",
+      "status": "translated",
+      "source_hash": 4350539,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_001",
+      "source": "ふふふ～ん♪\n今日はいいこと～たくさんあるな～♪",
+      "target": "Hmm-hmm-hmmm♪\nSo many good things～ happening today～♪",
+      "status": "translated",
+      "source_hash": 4189800164,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_002",
+      "source": "未来、ご機嫌だな。\nなにかいいことがあったのか？",
+      "target": "You're in a great mood, Mirai.\nDid something good happen?",
+      "status": "translated",
+      "source_hash": 723174250,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_003",
+      "source": "あ、プロデューサーさん。はい、ありました！\nなんと、小鳥さんからケーキを貰っちゃったんです！",
+      "target": "Oh, Producer! Yes, something did!\nBelieve it or not, Kotori-san gave me cake!",
+      "status": "translated",
+      "source_hash": 2095959879,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_004",
+      "source": "ちょっと早く事務所に来たら、\nたまたまひとつだけ、残ってたんですよ～",
+      "target": "I got to the office a little early, and there\njust happened to be one last slice left over～",
+      "status": "translated",
+      "source_hash": 3224145453,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_005",
+      "source": "そしたら小鳥さんが内緒よって言って、ケーキを\nくれ……あ、内緒って言われたのに喋っちゃった！",
+      "target": "So Kotori-san said \"Keep this a secret\" and gave\nme the cake—oh! I just blabbed the secret!",
+      "status": "translated",
+      "source_hash": 4158766783,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_006",
+      "source": "プロデューサーさん～！\nお願いです～、他の子には内緒にしててください～！",
+      "target": "Producer～!\nPlease keep it a secret from the other girls～!",
+      "status": "translated",
+      "source_hash": 773410483,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_007",
+      "source": "わかったわかった。でもそれでか。\n口の周りにクリームがついてるぞ",
+      "target": "Alright, alright, my lips are sealed. That\nexplains the whipped cream around your mouth.",
+      "status": "translated",
+      "source_hash": 1394300297,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_008",
+      "source": "え！？　は、早く言ってくださいよ～！\nあ、ケーキすっごく美味しかったですよ♪",
+      "target": "What?! Y-You should've told me sooner～!\nOh, and the cake was super delicious♪",
+      "status": "translated",
+      "source_hash": 1113955029,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_009",
+      "source": "そんなにケーキが嬉しかったのか。\n食べられて、よかったな",
+      "target": "Glad that cake made you so happy.\nGood thing you got to eat it.",
+      "status": "translated",
+      "source_hash": 3883279331,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_010",
+      "source": "はい！　でもケーキだけじゃないんです！",
+      "target": "Yeah! Though it's not just the cake!",
+      "status": "translated",
+      "source_hash": 1159072140,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_011",
+      "source": "プロデューサーさんにかわいい髪留めを\n買ってもらえたし、クイズ番組で優勝できたし……",
+      "target": "You bought me those cute hair clips, Producer,\nand I even won first place on that quiz show…",
+      "status": "translated",
+      "source_hash": 3275863246,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_012",
+      "source": "私とプロデューサーさん……こうしているのも、\nちょっと前では、想像できませんでした！",
+      "target": "Just being here with you like this, Producer…\nI never could've imagined it not long ago!",
+      "status": "translated",
+      "source_hash": 2086496311,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_013",
+      "source": "プロデューサーさんは、想像できていましたか？",
+      "target": "Could you ever have imagined it, Producer?",
+      "status": "translated",
+      "source_hash": 2206809287,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_014",
+      "source": "未来と今こうして一緒に進んでいることか……\nそうだな……",
+      "target": "Walking this road together with you right now…\nLet's see…",
+      "status": "translated",
+      "source_hash": 1199351567,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_015",
+      "source": "想像よりよかった",
+      "target": "Better than I imagined",
+      "status": "translated",
+      "source_hash": 2095401399,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_016",
+      "source": "想像していた通りだ",
+      "target": "Just as I imagined",
+      "status": "translated",
+      "source_hash": 2312614191,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_017",
+      "source": "想像もしてなかった",
+      "target": "I never imagined it",
+      "status": "translated",
+      "source_hash": 469008594,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_018",
+      "source": "想像はしていたけど、想像よりも今のほうが\nずっといいな。未来が頑張ってくれたからだな",
+      "target": "I did imagine it, yeah, but now's way better\nthan I pictured—all thanks to you, Mirai.",
+      "status": "translated",
+      "source_hash": 4191171206,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_019",
+      "source": "でへへ……。そういってくれると\nすっごく嬉しいです♪",
+      "target": "Hehehe… Hearing you say that\nmakes me so happy♪",
+      "status": "translated",
+      "source_hash": 1703877868,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_020",
+      "source": "プロデューサーさんの今のひと言だけでも、\n私、頑張った甲斐がありましたー♪",
+      "target": "Just those words from you, Producer,\nmake all my hard work totally worth it♪",
+      "status": "translated",
+      "source_hash": 44569266,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_021",
+      "source": "想像していた通りだ。\n未来と一緒だからこその、いい『未来』だな",
+      "target": "Just as I imagined. With you here,\nMirai, it truly is a bright \"future.\"",
+      "status": "translated",
+      "source_hash": 1962856935,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_022",
+      "source": "でへへ～♪　プロデューサーさんもいい未来だって\n思ってくれてるなら、私、嬉しいです！",
+      "target": "Hehehe～♪ If you think it's a good future too,\nProducer, that makes me super happy!",
+      "status": "translated",
+      "source_hash": 257758052,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_023",
+      "source": "想像もしていなかったけど、悪くないよな",
+      "target": "I never imagined it, no,\nbut it's not bad at all.",
+      "status": "translated",
+      "source_hash": 74436422,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_024",
+      "source": "ええ～、それだけなんですかっ？\n私にとっては悪くないどころか、いい未来です！",
+      "target": "Whaaat, that's all?! For me, it's way better\nthan \"not bad\"—it's an awesome future!",
+      "status": "translated",
+      "source_hash": 1319083471,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_025",
+      "source": "それでですね、私、思ったんです！\nこれから先、なにがあるか分かりませんけど……",
+      "target": "And you know, it got me thinking! I don't\nknow what's waiting down the road, but…",
+      "status": "translated",
+      "source_hash": 1691268689,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_026",
+      "source": "きっと、トップアイドルになった時も、\nその先には楽しいことが待っているんだーって！",
+      "target": "I bet even after I become a top idol, there'll\nstill be tons of fun things waiting up ahead!",
+      "status": "translated",
+      "source_hash": 2506824813,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_027",
+      "source": "だから私、チャレンジし続けたいです！\n頑張ってずっとずっと先にも、進み続けたいです！",
+      "target": "So I want to keep taking on new challenges!\nWork hard and keep moving forward forever!",
+      "status": "translated",
+      "source_hash": 2471411945,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_028",
+      "source": "きっとまた、知らないことや、分からないことが\n増えるけど……進んでるって証拠ですもんね！",
+      "target": "I'll keep finding new things I don't know,\nbut that's proof I'm moving forward, right?",
+      "status": "translated",
+      "source_hash": 3924169055,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_029",
+      "source": "分からないことだらけでも、頑張るぞー！",
+      "target": "Even when there's so much I don't know,\nI'll still give it my all!",
+      "status": "translated",
+      "source_hash": 555415448,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_030",
+      "source": "ああ、そうだな。\n未来の頑張りが実を結ぶように、俺も頑張るよ",
+      "target": "Yeah, that's right. I'll do my very best too,\nso all your hard work bears fruit.",
+      "status": "translated",
+      "source_hash": 2024553591,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_031",
+      "source": "でへへ♪\nありがとうございます、プロデューサーさん！",
+      "target": "Hehehe♪\nThank you so much, Producer!",
+      "status": "translated",
+      "source_hash": 1774978397,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_032",
+      "source": "あの、分からないことばっかりだって言ったんです\nけど、ひとつだけ分かることがあるんです！",
+      "target": "Oh, even though I said there's so much I don't\nknow, there IS one thing I know for sure!",
+      "status": "translated",
+      "source_hash": 2139210401,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_033",
+      "source": "私の未来には、いつもプロデューサーさんが\n一緒にいてくれるって……",
+      "target": "That in my future, you'll always be right there\nby my side, Producer…",
+      "status": "translated",
+      "source_hash": 632248711,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_A_12_00_034",
+      "source": "これからもよろしくお願いしますね！\nプロデューサーさん♪",
+      "target": "Let's keep giving it our all together,\nProducer♪",
+      "status": "translated",
+      "source_hash": 1255841098,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_001",
+      "source": "（俺と未来は、今も一緒に仕事を続けている）",
+      "target": "(Mirai and I are still\nworking together even now.)",
+      "status": "translated",
+      "source_hash": 933526811,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_002",
+      "source": "でへへ、嬉しいな～。プロデューサーさんが\n私のこと、まだまだ見てくれて♪",
+      "target": "Hehehe, I'm so glad you're still\nlooking after me, Producer♪",
+      "status": "translated",
+      "source_hash": 2150551358,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_003",
+      "source": "そうだな。\n俺も未来と仕事を続けられて、嬉しいよ",
+      "target": "Same here. I'm glad I get to keep\nworking with you too, Mirai.",
+      "status": "translated",
+      "source_hash": 1736282379,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_004",
+      "source": "ずっと続けてもらえるように、私、頑張りますね。\n目標に向かって、進めー！　ですから♪",
+      "target": "I'll do my best to keep this going forever!\nOnward toward my goal! Full speed ahead♪",
+      "status": "translated",
+      "source_hash": 3159056547,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_005",
+      "source": "ああ、俺も頑張るよ",
+      "target": "Yeah, I'll give it my all too.",
+      "status": "translated",
+      "source_hash": 2033424268,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_006",
+      "source": "あのですね、プロデューサーさんが\n言ってくれたこと、私なりにずっと考えてるんです",
+      "target": "You know, Producer, I'm still thinking hard\nabout that question you gave me before.",
+      "status": "translated",
+      "source_hash": 1505356258,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_007",
+      "source": "トップアイドルになったその先は\nどうしたいのか、どうなりたいのかってこと！",
+      "target": "What I want to do and who I want to become\nafter I make it as a top idol!",
+      "status": "translated",
+      "source_hash": 4061775748,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_008",
+      "source": "でもまだまだ勉強中で、決められないんです。\nだから、これからも成長しなきゃって思ってて……",
+      "target": "I'm still studying, so I haven't decided yet.\nThat's why I know I have to keep growing…",
+      "status": "translated",
+      "source_hash": 3901648885,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_009",
+      "source": "それでいいんだ。未来はこれからもたくさんのものに\n触れて、考えて、悩んで、成長していくんだと思う",
+      "target": "And that's great. You'll keep encountering new\nthings, thinking, wondering, and growing, Mirai.",
+      "status": "translated",
+      "source_hash": 1688902433,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_010",
+      "source": "はい！　……て、あれ？\n今、気付いたんですけど、もしかして……",
+      "target": "Right! …Wait, huh?\nI just realized something, and maybe…",
+      "status": "translated",
+      "source_hash": 3150631351,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_011",
+      "source": "プロジェクトルミナスを成功させた\nプロデューサーさんって……",
+      "target": "Since you made Project LUMINOUS such a huge\nsuccess, Producer, doesn't that make you…",
+      "status": "translated",
+      "source_hash": 759530840,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_012",
+      "source": "トップオブトップ！　キングでキングな\nプロデューサーさんなんじゃないですか！？",
+      "target": "The top of the top! Like, the absolute king of\nkings among Producers?!",
+      "status": "translated",
+      "source_hash": 571824548,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_013",
+      "source": "キングでキング！？　い、いや、そんなたいそうな\nものじゃないと思うんだけど……",
+      "target": "King of kings?! N-No, I don't think I'm anywhere\nnear as grand as all that…",
+      "status": "translated",
+      "source_hash": 3567313614,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_014",
+      "source": "プロデューサーさんって、最初からすごかったけど、\nもっとすごいプロデューサーさんになったんですね！",
+      "target": "You were always amazing right from the start,\nProducer, but now you're even more incredible!",
+      "status": "translated",
+      "source_hash": 788412715,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_015",
+      "source": "そんなトッププロデューサーさんなら、私の\nその先がなにか、分かっちゃうんじゃないですか？",
+      "target": "If you're a top Producer like that, don't you\nalready know what lies beyond my goal?",
+      "status": "translated",
+      "source_hash": 1360030657,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_016",
+      "source": "と、トッププロデューサーかどうかは置いといて、\n未来のこれからのことは、考えているよ",
+      "target": "W-Whether I'm a \"top Producer\" aside, I have\nbeen thinking about what comes next for you.",
+      "status": "translated",
+      "source_hash": 4271057271,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_017",
+      "source": "わあ！　どんなことですか？\n教えてください！",
+      "target": "Ooh! What kind of things?!\nTell me, tell me!",
+      "status": "translated",
+      "source_hash": 2102627654,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_018",
+      "source": "まず新しい先生の元でレッスンだ。そして次に\n仕事だな。新しいオファーがバンバン来ているぞ！",
+      "target": "First, lessons under a new teacher. Then\nwork! New offers are pouring in nonstop!",
+      "status": "translated",
+      "source_hash": 3156150369,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_019",
+      "source": "どんどんこなしていく予定だからな！\n他にも考えているから、明日から忙しくなるぞ！",
+      "target": "We'll tackle them one after another! I've\ngot more planned—tomorrow's gonna be busy!",
+      "status": "translated",
+      "source_hash": 4253100591,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_020",
+      "source": "えぇ～、明日からお仕事にレッスン……\nすっごく忙しいじゃないですかー！",
+      "target": "Whaaat, work AND lessons starting tomorrow…\nThat sounds super busy～!",
+      "status": "translated",
+      "source_hash": 3409673191,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_021",
+      "source": "でも、それが私のその先に繋がるんですよね。\n私、全力で頑張ります！",
+      "target": "Still, all of it connects to what lies ahead\nfor me. I'll give it everything I've got!",
+      "status": "translated",
+      "source_hash": 2786814218,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_022",
+      "source": "そういうことだな、今が頑張り時だぞ",
+      "target": "That's the spirit.\nNow's the time to push forward.",
+      "status": "translated",
+      "source_hash": 2370969512,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_023",
+      "source": "分かりました！　プロデューサーさん、私……\nこれからの未来に向かって、全力で頑張ります！",
+      "target": "Got it! Producer, I'm going to give it my all\nand charge straight toward my future!",
+      "status": "translated",
+      "source_hash": 793343259,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_024",
+      "source": "プロデューサーさんが一緒にいてくれるから、\nどんなことだってできる気がするんです！",
+      "target": "With you right here beside me, Producer,\nI feel like I can do anything!",
+      "status": "translated",
+      "source_hash": 3439970366,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_025",
+      "source": "私の、これからのその先に何が見えるのか……\nすっごく楽しみです！",
+      "target": "I can't wait to see what's waiting ahead for me\nin the future… I'm so excited!",
+      "status": "translated",
+      "source_hash": 3897348918,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_026",
+      "source": "（そう言って笑った未来は、ハッとするほど\n輝いてみえた）",
+      "target": "(As Mirai smiled and said that, she shone\nbrightly enough to take my breath away.)",
+      "status": "translated",
+      "source_hash": 505178077,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0301_A",
+      "key": "Idolchr_0301_Z_01_00_027",
+      "source": "（きっとこれから先に続く『未来』も、\n未来の笑顔に負けないくらい輝いているだろう）",
+      "target": "(I'm sure the \"future\" waiting up ahead will\nshine just as brightly as Mirai's smile.)",
+      "status": "translated",
+      "source_hash": 3070248182,
+      "speaker": "Ｐ"
+    }
+  ]
+}

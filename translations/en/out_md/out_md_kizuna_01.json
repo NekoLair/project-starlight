@@ -1,0 +1,1432 @@
+{
+  "schema_version": 1,
+  "category": "out_md_kizuna_01",
+  "description": "Out_MD.locres [kizuna] part 1/6 (178 entries, 178 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c101_001",
+      "source": "わあ～",
+      "target": "Wow～",
+      "status": "translated",
+      "source_hash": 846227525
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c101_002",
+      "source": "すごいです！",
+      "target": "That's amazing!",
+      "status": "translated",
+      "source_hash": 549832619
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c101_003",
+      "source": "えへへ♪",
+      "target": "Ehehe♪",
+      "status": "translated",
+      "source_hash": 2558107854
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c101_004",
+      "source": "またプロデュースしてくれて、嬉しかったです！\r\nこれからも、私をよろしくお願いします！",
+      "target": "I'm so glad you got to produce me again!\r\nPlease keep looking after me from now on, too!",
+      "status": "translated",
+      "source_hash": 95328375
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c102_001",
+      "source": "わぁ～☆",
+      "target": "Waaah☆",
+      "status": "translated",
+      "source_hash": 2648253839
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c102_002",
+      "source": "すごいの！",
+      "target": "Isn't that amazing!",
+      "status": "translated",
+      "source_hash": 2406255201
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c102_003",
+      "source": "あはっ☆",
+      "target": "Ahaha☆",
+      "status": "translated",
+      "source_hash": 936439044
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c102_004",
+      "source": "ミキ、二人一緒ならこれからも頑張れるの！\r\nだから、ミキから目を離さないでね、ハニー☆",
+      "target": "Miki can keep doing her best as long as we're together!\r\nSo don't take your eyes off Miki, okay, Honey☆",
+      "status": "translated",
+      "source_hash": 2852640189
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c103_001",
+      "source": "感心です",
+      "target": "I'm impressed.",
+      "status": "translated",
+      "source_hash": 4173209289
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c103_002",
+      "source": "凄いですね",
+      "target": "Truly amazing.",
+      "status": "translated",
+      "source_hash": 3926634791
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c103_003",
+      "source": "ふふ……",
+      "target": "Fufu…",
+      "status": "translated",
+      "source_hash": 1387779650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c103_004",
+      "source": "沢山の助言をいただき、感謝しています。\r\n今後も、どうかよろしくお願いします！",
+      "target": "Thank you for all your guidance.\r\nPlease continue to support me!",
+      "status": "translated",
+      "source_hash": 3479236347
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c104_001",
+      "source": "わぁい！",
+      "target": "Waaai!",
+      "status": "translated",
+      "source_hash": 435861594
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c104_002",
+      "source": "すごいですー！",
+      "target": "That's amaziiiing!",
+      "status": "translated",
+      "source_hash": 189732788
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c104_003",
+      "source": "うっうー！",
+      "target": "Uuuu!",
+      "status": "translated",
+      "source_hash": 3019075793
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c104_004",
+      "source": "私、プロデューサーがいたから頑張れましたっ！\r\nだから、これからもよろしくお願いしまーすっ！",
+      "target": "I could do my best because Producer was there for me!\r\nSo please keep cheering me on from now on, too!",
+      "status": "translated",
+      "source_hash": 774129768
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c105_001",
+      "source": "わぁ……♪",
+      "target": "Wow…♪",
+      "status": "translated",
+      "source_hash": 2090697500
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c105_002",
+      "source": "すごいですぅ！",
+      "target": "I-It's amazing!",
+      "status": "translated",
+      "source_hash": 1848126706
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c105_003",
+      "source": "えへへっ",
+      "target": "Ehehe.",
+      "status": "translated",
+      "source_hash": 3600042903
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c105_004",
+      "source": "ダメダメな私を見捨てないでいてくれたから……\r\nこれからは、私にもお返し、させて欲しいですぅ",
+      "target": "You never gave up on this hopeless me…\r\nNow I want to return the favor, too…",
+      "status": "translated",
+      "source_hash": 1262711598
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c106_001",
+      "source": "わぁー！",
+      "target": "Waaah!",
+      "status": "translated",
+      "source_hash": 3543453398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c106_002",
+      "source": "凄いです！",
+      "target": "That's incredible!",
+      "status": "translated",
+      "source_hash": 3246481720
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c106_003",
+      "source": "へへっ！",
+      "target": "Hehe!",
+      "status": "translated",
+      "source_hash": 2034042461
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c106_004",
+      "source": "色々ワガママに付き合ってくれて、嬉しかったです！\r\nこれからも頑張りますから、傍で見ていて下さいね！",
+      "target": "I'm glad you put up with all my selfish whims!\r\nI'll keep working hard, so stay by my side, okay!",
+      "status": "translated",
+      "source_hash": 3840556772
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c107_001",
+      "source": "わぉ！",
+      "target": "Whoa!",
+      "status": "translated",
+      "source_hash": 3058955664
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c107_002",
+      "source": "やるねー！",
+      "target": "You really did it!",
+      "status": "translated",
+      "source_hash": 2766559870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c107_003",
+      "source": "んっふっふー",
+      "target": "Mm, hehehe～",
+      "status": "translated",
+      "source_hash": 475675931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c107_004",
+      "source": "やっぱり兄ちゃんと真美は、最高の相棒ですなあ！\r\nこれからも真美と、いーっぱい遊ぼうね！",
+      "target": "You and Mami make the best team, Nii-chan!\r\nSo keep playing lots and lots with Mami, okay!",
+      "status": "translated",
+      "source_hash": 2173502882
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c108_001",
+      "source": "まあ……",
+      "target": "My, my…",
+      "status": "translated",
+      "source_hash": 3402401201
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c108_002",
+      "source": "素晴らしいですね",
+      "target": "Simply splendid.",
+      "status": "translated",
+      "source_hash": 3631819359
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c108_003",
+      "source": "ふふっ……",
+      "target": "Fufu…",
+      "status": "translated",
+      "source_hash": 1623543098
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c108_004",
+      "source": "プロデューサー、これまでの事、感謝しております\r\nこれからも、私を導いてくださいね……",
+      "target": "Producer, I am grateful for everything thus far.\r\nPlease continue to guide me from here on…",
+      "status": "translated",
+      "source_hash": 4245845379
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c109_001",
+      "source": "わぁ！",
+      "target": "Whoa!",
+      "status": "translated",
+      "source_hash": 2947268343
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c109_002",
+      "source": "凄いぞー！",
+      "target": "That's awesome!",
+      "status": "translated",
+      "source_hash": 3172864281
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c109_003",
+      "source": "あははっ！",
+      "target": "Ahaha!",
+      "status": "translated",
+      "source_hash": 94533244
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c109_004",
+      "source": "自分、もっともっと上を目指していきたいぞ！\r\nだからこれからも自分のこと、見守っててよね！",
+      "target": "I want to aim higher and higher still!\r\nSo keep watching over me from now on, too!",
+      "status": "translated",
+      "source_hash": 2557824709
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c110_001",
+      "source": "わぁ……",
+      "target": "Hmph…",
+      "status": "translated",
+      "source_hash": 3593614884
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c110_002",
+      "source": "やるじゃない！",
+      "target": "Not bad, I suppose!",
+      "status": "translated",
+      "source_hash": 3297221066
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c110_003",
+      "source": "にひひっ♪",
+      "target": "Nihihi♪",
+      "status": "translated",
+      "source_hash": 2084306607
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c110_004",
+      "source": "まぁ、そこそこ頑張ったことだし、感謝してあげる！\r\nまだまだアンタと二人で、これからも突き進むわよ！",
+      "target": "Well, you did all right, so I suppose I can thank you!\r\nYou and I are just getting started—don't fall behind!",
+      "status": "translated",
+      "source_hash": 3790390806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c111_001",
+      "source": "わぉ！",
+      "target": "Whoa!",
+      "status": "translated",
+      "source_hash": 3008695650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c111_002",
+      "source": "すごいねー！",
+      "target": "That's so cool!",
+      "status": "translated",
+      "source_hash": 2715853452
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c111_003",
+      "source": "んっふっふー",
+      "target": "Mm, hehehe～",
+      "status": "translated",
+      "source_hash": 425510377
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c111_004",
+      "source": "やっぱり兄ちゃんといると、毎日シゲキテキだね～！\r\nそんなわけでこれからもずっと、亜美と遊んでね☆",
+      "target": "Being with Nii-chan makes every day a total thrill!\r\nSo keep playing with Ami forever, okay?☆",
+      "status": "translated",
+      "source_hash": 2223766864
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c112_001",
+      "source": "まぁ～♪",
+      "target": "My♪",
+      "status": "translated",
+      "source_hash": 486293672
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c112_002",
+      "source": "凄いですね～",
+      "target": "How wonderful～",
+      "status": "translated",
+      "source_hash": 239726406
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c112_003",
+      "source": "うふふっ♪",
+      "target": "Ufufu♪",
+      "status": "translated",
+      "source_hash": 3069544483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c112_004",
+      "source": "プロデューサーさんのお陰で、とても充実しています\r\nこれからも色々な思い出、作りましょうね♪",
+      "target": "Thanks to you, Producer-san, my days are so fulfilling.\r\nLet's make lots more memories together♪",
+      "status": "translated",
+      "source_hash": 723693722
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c113_001",
+      "source": "おぉ～",
+      "target": "Ohhh～",
+      "status": "translated",
+      "source_hash": 2040232942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c113_002",
+      "source": "凄いですね",
+      "target": "Remarkable, isn't it?",
+      "status": "translated",
+      "source_hash": 1798231040
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c113_003",
+      "source": "ふふっ",
+      "target": "Fufu.",
+      "status": "translated",
+      "source_hash": 3549606757
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c113_004",
+      "source": "相変わらず、プロデュースの腕は落ちてませんね？\r\n今後も頼りにしてますからね、プロデューサー殿♪",
+      "target": "Your producing skills are as sharp as ever, huh?\r\nI'll keep counting on you, esteemed Producer♪",
+      "status": "translated",
+      "source_hash": 1313180636
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c201_001",
+      "source": "わぁ……！",
+      "target": "Oh…!",
+      "status": "translated",
+      "source_hash": 816738146
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c201_002",
+      "source": "このようなことが！",
+      "target": "That such a thing should come to pass!",
+      "status": "translated",
+      "source_hash": 572244108
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c201_003",
+      "source": "ククク……",
+      "target": "Kukuku…",
+      "status": "translated",
+      "source_hash": 2594678761
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c201_004",
+      "source": "我が歩みは、まだ始まったばかり……\r\n悠久の時を、我と共に歩もうぞ！",
+      "target": "My journey has only just begun…\r\nWalk with me through the ages eternal!",
+      "status": "translated",
+      "source_hash": 124821328
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c202_001",
+      "source": "おー",
+      "target": "Ooh.",
+      "status": "translated",
+      "source_hash": 2668044968
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c202_002",
+      "source": "やるじゃん？",
+      "target": "Not bad, eh?",
+      "status": "translated",
+      "source_hash": 2377289030
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c202_003",
+      "source": "ふっふっふ",
+      "target": "Fufufu.",
+      "status": "translated",
+      "source_hash": 890169891
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c202_004",
+      "source": "まぁ、結構いいパートナーだと思うよ、杏たち\r\nって訳でこれからも期待してるよ、プロデューサー♪",
+      "target": "Well, I'd say you and Anzu make pretty good partners.\r\nSo I'll be expecting great things from you, Producer♪",
+      "status": "translated",
+      "source_hash": 2832847514
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c203_001",
+      "source": "うん☆",
+      "target": "Mm☆",
+      "status": "translated",
+      "source_hash": 4200602094
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c203_002",
+      "source": "すごいじゃん！",
+      "target": "That was amazing!",
+      "status": "translated",
+      "source_hash": 3906319872
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c203_003",
+      "source": "あはは♪",
+      "target": "Ahaha♪",
+      "status": "translated",
+      "source_hash": 1349112165
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c203_004",
+      "source": "こんなに良くしてくれて、ありがとねっ♪\r\nこれからもアタシから、目を離しちゃダメだかんね★",
+      "target": "Thanks for being so good to me♪\r\nDon't you dare take your eyes off me from now on, got it?★",
+      "status": "translated",
+      "source_hash": 3451840988
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c204_001",
+      "source": "うっきゃー☆",
+      "target": "Kyaa～☆",
+      "status": "translated",
+      "source_hash": 455393149
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c204_002",
+      "source": "すごいすごぉーい！",
+      "target": "So-so-so amazing!",
+      "status": "translated",
+      "source_hash": 160501907
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c204_003",
+      "source": "えへへ♪",
+      "target": "Ehehe♪",
+      "status": "translated",
+      "source_hash": 2972547062
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c204_004",
+      "source": "Pちゃんといると、きらりとーってもはぴはぴ♪\r\nこの先も、Ｐちゃんとアイドルがんばるぞー☆",
+      "target": "With P-chan, Kirari's super-duper hapihapi♪\r\nI'll keep on being an idol with P-chan, too☆",
+      "status": "translated",
+      "source_hash": 754601807
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c205_001",
+      "source": "わぁー！",
+      "target": "Waaah!",
+      "status": "translated",
+      "source_hash": 2118353979
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c205_002",
+      "source": "凄いですね！",
+      "target": "How amazing!",
+      "status": "translated",
+      "source_hash": 1828072405
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c205_003",
+      "source": "えへへ",
+      "target": "Ehehe.",
+      "status": "translated",
+      "source_hash": 3561639088
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c205_004",
+      "source": "ナナをこんなにも立派にしてくれて……うぅ……！\r\nこれからもナナ、一緒に頑張りますからっ！",
+      "target": "You've made Nana into such a wonderful idol… sniff…!\r\nNana will keep doing her best with you from now on, too!",
+      "status": "translated",
+      "source_hash": 1235055625
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c206_001",
+      "source": "まぁ……",
+      "target": "My…",
+      "status": "translated",
+      "source_hash": 3521825265
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c206_002",
+      "source": "凄いですね",
+      "target": "Truly amazing.",
+      "status": "translated",
+      "source_hash": 3277809183
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c206_003",
+      "source": "ふふっ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 2078474618
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c206_004",
+      "source": "貴方となら、どこまでも飛んでいける気がするんです\r\n私をこの先へと、連れて行ってくださいね？",
+      "target": "With you, I feel I could fly anywhere at all.\r\nWon't you take me onward, to what lies ahead?",
+      "status": "translated",
+      "source_hash": 3862182339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c301_001",
+      "source": "わぁー！",
+      "target": "Waaah!",
+      "status": "translated",
+      "source_hash": 823890559
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c301_002",
+      "source": "すごいですね！",
+      "target": "That's amazing!",
+      "status": "translated",
+      "source_hash": 598621585
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c301_003",
+      "source": "でへへ～♪",
+      "target": "Teehee～♪",
+      "status": "translated",
+      "source_hash": 2601671412
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c301_004",
+      "source": "これまで支えてくれて、ありがとうございます！\r\n私の成長、これからも見ていてくださいね！",
+      "target": "Thank you for supporting me all this time!\r\nPlease keep watching me grow from now on, too!",
+      "status": "translated",
+      "source_hash": 113599053
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c302_001",
+      "source": "感心しました……",
+      "target": "I'm deeply impressed…",
+      "status": "translated",
+      "source_hash": 2662522805
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c302_002",
+      "source": "凄いですね",
+      "target": "Truly amazing.",
+      "status": "translated",
+      "source_hash": 2349297755
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c302_003",
+      "source": "ふふっ",
+      "target": "Fufu.",
+      "status": "translated",
+      "source_hash": 884676414
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c302_004",
+      "source": "私を認めてくれて、ありがとうございました。\r\n私も、その想いに応えるべく、精進します！",
+      "target": "Thank you for recognizing me.\r\nI'll strive my hardest to live up to those feelings!",
+      "status": "translated",
+      "source_hash": 2842439559
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c303_001",
+      "source": "わ～い♪",
+      "target": "Yay♪",
+      "status": "translated",
+      "source_hash": 4225098995
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c303_002",
+      "source": "すごいですねー☆",
+      "target": "That's amazing☆",
+      "status": "translated",
+      "source_hash": 3915402013
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c303_003",
+      "source": "えへへ♪",
+      "target": "Ehehe♪",
+      "status": "translated",
+      "source_hash": 1373383800
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c303_004",
+      "source": "これからもわたしと、ずっと一緒にいて下さいね♪\r\nまずは手始めにデートとか……ダメぇ？",
+      "target": "Please stay with me forever from now on, too♪\r\nTo start off, how about a date…? No good?",
+      "status": "translated",
+      "source_hash": 3423278273
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c304_001",
+      "source": "わぁ……",
+      "target": "Whoa…",
+      "status": "translated",
+      "source_hash": 445727328
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c304_002",
+      "source": "な、中々ですね",
+      "target": "Th-That's quite impressive.",
+      "status": "translated",
+      "source_hash": 136637838
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c304_003",
+      "source": "……ふふっ！",
+      "target": "…Fufu!",
+      "status": "translated",
+      "source_hash": 2962787051
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c304_004",
+      "source": "いつも、その……いや、ちゃんと言わんと……\r\nうちを見てくれて、あ、あんやとっ！",
+      "target": "You've always, um… no, I have to say it properly…\r\nFor watching over me… th-thank you so much!",
+      "status": "translated",
+      "source_hash": 760197714
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c305_001",
+      "source": "まぁ♪",
+      "target": "My♪",
+      "status": "translated",
+      "source_hash": 2146859302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c305_002",
+      "source": "すごい……！",
+      "target": "Amazing…!",
+      "status": "translated",
+      "source_hash": 1833162440
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c305_003",
+      "source": "うふふ♪",
+      "target": "Ufufu♪",
+      "status": "translated",
+      "source_hash": 3590304173
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c305_004",
+      "source": "プロデューサーさんのお陰で、ここまで来れました♪\r\nですから、この先も、見守っていてくださいね……",
+      "target": "Thanks to you, Producer-san, I've made it this far♪\r\nSo please keep watching over me from here on…",
+      "status": "translated",
+      "source_hash": 1210616084
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c306_001",
+      "source": "わぁ……！",
+      "target": "Oh…!",
+      "status": "translated",
+      "source_hash": 3495900396
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c306_002",
+      "source": "凄いです！",
+      "target": "That's incredible!",
+      "status": "translated",
+      "source_hash": 3270155010
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c306_003",
+      "source": "ふふっ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 2052521063
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c306_004",
+      "source": "私をしっかりと育ててくれて、ありがとうございます\r\nこれからも、一緒に頑張っていきましょうね",
+      "target": "Thank you for raising me so carefully.\r\nLet's keep doing our best together from now on, too.",
+      "status": "translated",
+      "source_hash": 3884041438
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c401_001",
+      "source": "わぁ……！",
+      "target": "Ah…!",
+      "status": "translated",
+      "source_hash": 890396972
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c401_002",
+      "source": "す、すごい……！",
+      "target": "A-Amazing…!",
+      "status": "translated",
+      "source_hash": 665308866
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c401_003",
+      "source": "にへへ……",
+      "target": "Nihehe…",
+      "status": "translated",
+      "source_hash": 2669390247
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c401_004",
+      "source": "甜花、今まで、いっぱい楽しかったから……\r\nこれからも、甜花と一緒に居てほしい、な……♪",
+      "target": "Tenka's had so much fun until now…\r\nI want you to stay with Tenka from now on, too…♪",
+      "status": "translated",
+      "source_hash": 46960926
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c402_001",
+      "source": "おぉ……",
+      "target": "Ooh…",
+      "status": "translated",
+      "source_hash": 2595957990
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c402_002",
+      "source": "凄いね！",
+      "target": "Splendid, isn't it!",
+      "status": "translated",
+      "source_hash": 2282652424
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c402_003",
+      "source": "フフッ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 817030253
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c402_004",
+      "source": "アナタの力で私はここまでたどり着けた気がするよ\r\nもっと高い景色も、一緒に見たいものだね",
+      "target": "It feels like your strength brought me this far.\r\nLet us see even higher places together, shall we?",
+      "status": "translated",
+      "source_hash": 2909134036
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c403_001",
+      "source": "わぁっ！",
+      "target": "Wah!",
+      "status": "translated",
+      "source_hash": 4292614048
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c403_002",
+      "source": "スゴいですっ！",
+      "target": "That's amazing!",
+      "status": "translated",
+      "source_hash": 3983128654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c403_003",
+      "source": "えへへっ",
+      "target": "Ehehe.",
+      "status": "translated",
+      "source_hash": 1440079659
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c403_004",
+      "source": "プロデューサーさん、いつもありがとうございます！\r\nこれからも一緒に戦ってください！",
+      "target": "Producer-san, thank you always!\r\nPlease keep fighting alongside me from now on, too!",
+      "status": "translated",
+      "source_hash": 3355633554
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c404_001",
+      "source": "わぁー☆",
+      "target": "Waaah☆",
+      "status": "translated",
+      "source_hash": 513323315
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c404_002",
+      "source": "すごーい！",
+      "target": "Soooo amazing!",
+      "status": "translated",
+      "source_hash": 204283613
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c404_003",
+      "source": "えへへ",
+      "target": "Ehehe.",
+      "status": "translated",
+      "source_hash": 3029432760
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c404_004",
+      "source": "甘奈のこと、大事にしてくれてありがと！\r\nこれからもずーっと、よろしくお願いします☆",
+      "target": "Thanks for cherishing Amana!\r\nPlease keep looking after me forever, okay?☆",
+      "status": "translated",
+      "source_hash": 692470017
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c405_001",
+      "source": "はい……",
+      "target": "Yes…",
+      "status": "translated",
+      "source_hash": 2080344693
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c405_002",
+      "source": "僥倖でございます……",
+      "target": "What wonderful fortune…",
+      "status": "translated",
+      "source_hash": 1766466971
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c405_003",
+      "source": "……ふふ",
+      "target": "…Fufu.",
+      "status": "translated",
+      "source_hash": 3522577150
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c405_004",
+      "source": "かけがえのない時を……\r\nプロデューサーさまと……これからも……",
+      "target": "Such precious, irreplaceable moments…\r\nWith you, Producer-sama… for all time to come…",
+      "status": "translated",
+      "source_hash": 1277262407
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c406_001",
+      "source": "……ふーん",
+      "target": "…Hmm.",
+      "status": "translated",
+      "source_hash": 3562457023
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c406_002",
+      "source": "すごいですねー",
+      "target": "How amazing～",
+      "status": "translated",
+      "source_hash": 3336792145
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c406_003",
+      "source": "ふふー",
+      "target": "Fufu～",
+      "status": "translated",
+      "source_hash": 2120159028
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c406_004",
+      "source": "まぁ、そこそこ楽しめてたみたいなのでー\r\nこれからも……まみみの面倒見て下さいねー",
+      "target": "Well, it seems you had a decent time, so—\r\nKeep taking care of Mamimi from now on, okay～?",
+      "status": "translated",
+      "source_hash": 3817355149
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c501_001",
+      "source": "おぉ！",
+      "target": "Oh!",
+      "status": "translated",
+      "source_hash": 883399729
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c501_002",
+      "source": "凄いな！",
+      "target": "Incredible, isn't it!",
+      "status": "translated",
+      "source_hash": 638727135
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c501_003",
+      "source": "フフッ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 2662225082
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c501_004",
+      "source": "こんなに充実しているのは、キミの力なんだろうね\r\nこれからもアタシとキミの物語を、続けていこう！",
+      "target": "Your strength made life this fulfilling, I bet.\r\nLet's keep writing our story together, you and me!",
+      "status": "translated",
+      "source_hash": 58289155
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c502_001",
+      "source": "わぁ！",
+      "target": "Ah!",
+      "status": "translated",
+      "source_hash": 2601439739
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c502_002",
+      "source": "凄いですね♪",
+      "target": "How amazing♪",
+      "status": "translated",
+      "source_hash": 2310766101
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c502_003",
+      "source": "ふふ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 822548848
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c502_004",
+      "source": "私、やっぱり二人でアイドルするのが楽しくて……！\r\nこれからも私を、よろしくお願いしますね♪",
+      "target": "Being an idol with just the two of us is so much fun…!\r\nPlease keep working with me from now on, too♪",
+      "status": "translated",
+      "source_hash": 2899321289
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c601_001",
+      "source": "わぁ♪",
+      "target": "Oh♪",
+      "status": "translated",
+      "source_hash": 913939222
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c601_002",
+      "source": "すごいですね！",
+      "target": "That's amazing!",
+      "status": "translated",
+      "source_hash": 617362680
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c601_003",
+      "source": "ふふっ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 2624607133
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c601_004",
+      "source": "私をアイドルにしてくれて、ありがとうございます！\r\nこの先も私のプロデュース、していただけますか？",
+      "target": "Thank you for making me into an idol!\r\nWill you continue to produce me from here on, too?",
+      "status": "translated",
+      "source_hash": 27749156
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c602_001",
+      "source": "ふ、ふーん",
+      "target": "Hm, hmm.",
+      "status": "translated",
+      "source_hash": 2580600540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c602_002",
+      "source": "そこそこやるわね！",
+      "target": "Not bad at all, I suppose!",
+      "status": "translated",
+      "source_hash": 2338683186
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c602_003",
+      "source": "……ふふっ♪",
+      "target": "…Fufu♪",
+      "status": "translated",
+      "source_hash": 869867095
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_LVUP_MESSAGE_c602_004",
+      "source": "あなたにはいろいろ手助けしてもらったし……\r\n一応、感謝してるわ。これからも……よろしくね！",
+      "target": "You've helped me out with all sorts of things…\r\nI'm grateful, I suppose. Keep it up from now on, too!",
+      "status": "translated",
+      "source_hash": 2920163054
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_001",
+      "source": "プロデューサーさんに会ったら、\r\nちゃんと挨拶しないと……！",
+      "target": "When I see Producer-san,\r\nI'll greet them properly…!",
+      "status": "translated",
+      "source_hash": 193040482
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_002",
+      "source": "今日はみんなとレッスン……\r\nうまくいくように頑張ろう！",
+      "target": "Lesson with everyone today…\r\nI'll do my best!",
+      "status": "translated",
+      "source_hash": 422854540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_003",
+      "source": "さて、と……\r\n今日は上がろうかな",
+      "target": "Well, then…\r\nTime to call it a day, maybe?",
+      "status": "translated",
+      "source_hash": 2710067433
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_004",
+      "source": "ふぅ……最近、ドジが少なく\r\nなってきたかな",
+      "target": "Phew… Fewer clumsy\r\nmistakes lately, I think.",
+      "status": "translated",
+      "source_hash": 1012883536
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_005",
+      "source": "ルミナスのみんな、すっごく\r\n個性的だなぁ……！",
+      "target": "Everyone in LUMINOUS is so\r\nincredibly unique…!",
+      "status": "translated",
+      "source_hash": 2229471029
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_006",
+      "source": "よし！美味しくできた♪\r\n早く食べてもらいたいな",
+      "target": "All right! Turned out tasty♪\r\nCan't wait to share it!",
+      "status": "translated",
+      "source_hash": 2522261723
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_007",
+      "source": "えっと……新人アイドルの\r\nライブって今日だっけ？",
+      "target": "Um… Wasn't the rookie idols'\r\nLive today?",
+      "status": "translated",
+      "source_hash": 787140542
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_008",
+      "source": "うーん、どうすればいいんだろう……\r\n相談したほうがいいかな……？",
+      "target": "Hmm, what should I do…?\r\nMaybe ask someone for advice?",
+      "status": "translated",
+      "source_hash": 1988747240
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_009",
+      "source": "ちょっと時間が空いちゃったし、\r\nどこかに寄って行こうかな？",
+      "target": "I've got some free time now,\r\nmaybe I'll stop by somewhere?",
+      "status": "translated",
+      "source_hash": 3459627149
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_010",
+      "source": "プロデューサーさん、\r\n今、呼んでも大丈夫かな……？",
+      "target": "Producer-san,\r\ncan I call you right now…?",
+      "status": "translated",
+      "source_hash": 2140665753
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_011",
+      "source": "今日は仕事が早く終わったから\r\n事務所でのんびりしようかな♪",
+      "target": "Work ended early today,\r\nso I'll relax at the office♪",
+      "status": "translated",
+      "source_hash": 3341521148
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_012",
+      "source": "ルミナスのみんな、頑張ってるな……\r\n私も頑張らないと！",
+      "target": "Everyone in LUMINOUS works\r\nso hard… I must try, too!",
+      "status": "translated",
+      "source_hash": 3583917842
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_013",
+      "source": "プロデューサーさんとのお買い物、\r\nすっごく楽しみだな♪",
+      "target": "I'm so looking forward to\r\nshopping with Producer-san♪",
+      "status": "translated",
+      "source_hash": 1830967415
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_014",
+      "source": "どんなお菓子なら、\r\nみんな喜んでくれるかな……",
+      "target": "I wonder what kind of sweets\r\nwould make everyone happy…",
+      "status": "translated",
+      "source_hash": 4042612942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_015",
+      "source": "今回のお仕事……\r\nどうしたらいいかな……？",
+      "target": "This job…\r\nI wonder what I should do…?",
+      "status": "translated",
+      "source_hash": 1212745643
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_016",
+      "source": "あっ……！\r\nこの曲……とっても素敵♪",
+      "target": "Ah…!\r\nThis song… it's so lovely♪",
+      "status": "translated",
+      "source_hash": 1526507589
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_017",
+      "source": "もうすぐのはずなんだけど……\r\nまだかな",
+      "target": "Should be here soon, though…\r\nNot quite yet, huh?",
+      "status": "translated",
+      "source_hash": 3795898144
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_018",
+      "source": "今日はコンビニで、\r\nお買い物ですね♪",
+      "target": "Today I'll do some shopping\r\nat the convenience store♪",
+      "status": "translated",
+      "source_hash": 3122913142
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_019",
+      "source": "プロデューサーさん、\r\nジャンケンしませんか？",
+      "target": "Producer-san, would you like\r\nto play rock-paper-scissors?",
+      "status": "translated",
+      "source_hash": 44021779
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_020",
+      "source": "プロデューサーさん、\r\nクイズですよ！",
+      "target": "Producer-san,\r\nit's quiz time!",
+      "status": "translated",
+      "source_hash": 4044943482
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c101_021",
+      "source": "プロデューサーさん、\r\nとっても楽しかったです♪",
+      "target": "Producer-san,\r\nI had such a wonderful time♪",
+      "status": "translated",
+      "source_hash": 1235523359
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_001",
+      "source": "ハニーが帰ってきてから、\r\nミキ、毎日が楽しいの♪",
+      "target": "Since Honey came back,\r\nevery day's been fun for Miki♪",
+      "status": "translated",
+      "source_hash": 2754141608
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_002",
+      "source": "あっ！見て見てハニー！\r\nミキ、アレが気になる！",
+      "target": "Ah! Look, look, Honey!\r\nMiki's curious about that!",
+      "status": "translated",
+      "source_hash": 3063771718
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_003",
+      "source": "ミキ、すごい発見しちゃった！\r\nハニーに伝えなきゃ！",
+      "target": "Miki found something amazing!\r\nGotta tell Honey right away!",
+      "status": "translated",
+      "source_hash": 237049123
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_004",
+      "source": "ごろごろごろ……。\r\nあはっ☆とってもかわいいの♪",
+      "target": "Purr, purr, purr…\r\nAhaha☆ It's just too cute♪",
+      "status": "translated",
+      "source_hash": 2482384282
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_005",
+      "source": "ハニーたち……なんだか、\r\nとっても難しい顔してる？",
+      "target": "Honey, why do you guys look\r\nso serious all of a sudden?",
+      "status": "translated",
+      "source_hash": 726289151
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_006",
+      "source": "ハニー、いるかな？\r\nたまには一緒に遊びにいきたいな～",
+      "target": "Is Honey around? I wanna go\r\nout and play together～",
+      "status": "translated",
+      "source_hash": 973071633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_007",
+      "source": "ハニーとゴホウビデート、\r\nとっても楽しみなの♪",
+      "target": "I'm so looking forward to\r\nmy reward date with Honey♪",
+      "status": "translated",
+      "source_hash": 2168685172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_008",
+      "source": "にゃ～、にゃにゃ～♪\r\n今日は会えるかな~？",
+      "target": "Meow～, meow-meow～♪ I wonder\r\nif I'll see you today～?",
+      "status": "translated",
+      "source_hash": 3642790434
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_009",
+      "source": "今日は誰にしようかな。\r\nうん！きらりと紬にするの♪",
+      "target": "Who to pick today? Mm!\r\nI'll go with Kirari & Tsumugi♪",
+      "status": "translated",
+      "source_hash": 1637676359
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_010",
+      "source": "みんなでレッスン、\r\nとっても楽しみなの♪",
+      "target": "A Lesson with everyone—\r\nI'm so excited♪",
+      "status": "translated",
+      "source_hash": 3493771859
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_011",
+      "source": "大事な話ってなにかな？\r\n絶対、いい話だって思うの！",
+      "target": "What's this big thing? I just\r\nknow it's something good!",
+      "status": "translated",
+      "source_hash": 1753406774
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_012",
+      "source": "おにぎりコロッケ……\r\nとっても気になるの！",
+      "target": "An onigiri croquette…\r\nMiki's so curious about it!",
+      "status": "translated",
+      "source_hash": 2050454232
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_013",
+      "source": "ん～……。\r\nやっぱり、ちょっと違うかも☆",
+      "target": "Hmm～… Maybe it's just\r\na little off, after all☆",
+      "status": "translated",
+      "source_hash": 3263894973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_014",
+      "source": "今日はお仕事頑張ったし、\r\nハニーと一緒にお話したいなっ♪",
+      "target": "I worked hard today, so now I\r\nwant to chat with Honey♪",
+      "status": "translated",
+      "source_hash": 1599876356
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_015",
+      "source": "フィットネスジムに行くの？",
+      "target": "Are you going to\r\nthe fitness gym?",
+      "status": "translated",
+      "source_hash": 3890236001
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_016",
+      "source": "あはっ☆\r\nおにぎりが、いっぱいなの♪",
+      "target": "Ahaha☆\r\nThere are so many rice balls♪",
+      "status": "translated",
+      "source_hash": 4116047247
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "KIZUNA_MAP_TEXT_c102_017",
+      "source": "むにゃ……むにゃ……",
+      "target": "Munya… munya…",
+      "status": "translated",
+      "source_hash": 1307149034
+    }
+  ]
+}

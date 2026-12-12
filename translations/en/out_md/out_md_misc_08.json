@@ -1,0 +1,1528 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_08",
+  "description": "Out_MD.locres [misc] part 8/10 (190 entries, 184 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_020",
+      "source": "MEDLEYランキング",
+      "target": "Medley Ranking",
+      "status": "translated",
+      "source_hash": 2015045435
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_021",
+      "source": "LIVE13ランキング",
+      "target": "LIVE13 Ranking",
+      "status": "translated",
+      "source_hash": 3232186462
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_022",
+      "source": "LIVE29ランキング",
+      "target": "LIVE29 Ranking",
+      "status": "translated",
+      "source_hash": 3524456368
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_023",
+      "source": "LIVE32ランキング",
+      "target": "LIVE32 Ranking",
+      "status": "translated",
+      "source_hash": 1789823189
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_024",
+      "source": "全国総合ランキング",
+      "target": "Nationwide Overall Ranking",
+      "status": "translated",
+      "source_hash": 4151947372
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_026",
+      "source": "北海道ランキング",
+      "target": "Hokkaido Ranking",
+      "status": "translated",
+      "source_hash": 1567652071
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_028",
+      "source": "青森ランキング",
+      "target": "Aomori Ranking",
+      "status": "translated",
+      "source_hash": 3182366676
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_029",
+      "source": "秋田ランキング",
+      "target": "Akita Ranking",
+      "status": "translated",
+      "source_hash": 85158065
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_030",
+      "source": "岩手ランキング",
+      "target": "Iwate Ranking",
+      "status": "translated",
+      "source_hash": 3031508901
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_031",
+      "source": "山形ランキング",
+      "target": "Yamagata Ranking",
+      "status": "translated",
+      "source_hash": 202195136
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_032",
+      "source": "宮城ランキング",
+      "target": "Miyagi Ranking",
+      "status": "translated",
+      "source_hash": 515436334
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_033",
+      "source": "福島ランキング",
+      "target": "Fukushima Ranking",
+      "status": "translated",
+      "source_hash": 2785314891
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_035",
+      "source": "岐阜ランキング",
+      "target": "Gifu Ranking",
+      "status": "translated",
+      "source_hash": 2205144983
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_036",
+      "source": "愛知ランキング",
+      "target": "Aichi Ranking",
+      "status": "translated",
+      "source_hash": 2447014009
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_037",
+      "source": "石川ランキング",
+      "target": "Ishikawa Ranking",
+      "status": "translated",
+      "source_hash": 694558492
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_038",
+      "source": "福井ランキング",
+      "target": "Fukui Ranking",
+      "status": "translated",
+      "source_hash": 1896157002
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_039",
+      "source": "新潟ランキング",
+      "target": "Niigata Ranking",
+      "status": "translated",
+      "source_hash": 3384371247
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_040",
+      "source": "長野ランキング",
+      "target": "Nagano Ranking",
+      "status": "translated",
+      "source_hash": 3195285180
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_041",
+      "source": "静岡ランキング",
+      "target": "Shizuoka Ranking",
+      "status": "translated",
+      "source_hash": 113789401
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_042",
+      "source": "富山ランキング",
+      "target": "Toyama Ranking",
+      "status": "translated",
+      "source_hash": 343795255
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_044",
+      "source": "福岡ランキング",
+      "target": "Fukuoka Ranking",
+      "status": "translated",
+      "source_hash": 823572971
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_045",
+      "source": "佐賀ランキング",
+      "target": "Saga Ranking",
+      "status": "translated",
+      "source_hash": 2309676686
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_046",
+      "source": "長崎ランキング",
+      "target": "Nagasaki Ranking",
+      "status": "translated",
+      "source_hash": 2602529120
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_047",
+      "source": "大分ランキング",
+      "target": "Oita Ranking",
+      "status": "translated",
+      "source_hash": 597890565
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_048",
+      "source": "熊本ランキング",
+      "target": "Kumamoto Ranking",
+      "status": "translated",
+      "source_hash": 2076182099
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_049",
+      "source": "宮崎ランキング",
+      "target": "Miyazaki Ranking",
+      "status": "translated",
+      "source_hash": 3279708470
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_050",
+      "source": "鹿児島ランキング",
+      "target": "Kagoshima Ranking",
+      "status": "translated",
+      "source_hash": 1927163426
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_051",
+      "source": "沖縄ランキング",
+      "target": "Okinawa Ranking",
+      "status": "translated",
+      "source_hash": 3395438919
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_053",
+      "source": "広島ランキング",
+      "target": "Hiroshima Ranking",
+      "status": "translated",
+      "source_hash": 1617658316
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_054",
+      "source": "鳥取ランキング",
+      "target": "Tottori Ranking",
+      "status": "translated",
+      "source_hash": 4257003893
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_055",
+      "source": "島根ランキング",
+      "target": "Shimane Ranking",
+      "status": "translated",
+      "source_hash": 1157684752
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_056",
+      "source": "山口ランキング",
+      "target": "Yamaguchi Ranking",
+      "status": "translated",
+      "source_hash": 1471508990
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_057",
+      "source": "愛媛ランキング",
+      "target": "Ehime Ranking",
+      "status": "translated",
+      "source_hash": 4010350235
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_058",
+      "source": "高知ランキング",
+      "target": "Kochi Ranking",
+      "status": "translated",
+      "source_hash": 3077179085
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_059",
+      "source": "徳島ランキング",
+      "target": "Tokushima Ranking",
+      "status": "translated",
+      "source_hash": 265707944
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_060",
+      "source": "香川ランキング",
+      "target": "Kagawa Ranking",
+      "status": "translated",
+      "source_hash": 4233177537
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_062",
+      "source": "大阪ランキング",
+      "target": "Osaka Ranking",
+      "status": "translated",
+      "source_hash": 1448665418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_063",
+      "source": "京都ランキング",
+      "target": "Kyoto Ranking",
+      "status": "translated",
+      "source_hash": 4007953967
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_064",
+      "source": "奈良ランキング",
+      "target": "Nara Ranking",
+      "status": "translated",
+      "source_hash": 1932770966
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_065",
+      "source": "滋賀ランキング",
+      "target": "Shiga Ranking",
+      "status": "translated",
+      "source_hash": 3415202291
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_066",
+      "source": "和歌山ランキング",
+      "target": "Wakayama Ranking",
+      "status": "translated",
+      "source_hash": 3644487197
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_067",
+      "source": "三重ランキング",
+      "target": "Mie Ranking",
+      "status": "translated",
+      "source_hash": 1636176248
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_068",
+      "source": "兵庫ランキング",
+      "target": "Hyogo Ranking",
+      "status": "translated",
+      "source_hash": 971309358
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_069",
+      "source": "岡山ランキング",
+      "target": "Okayama Ranking",
+      "status": "translated",
+      "source_hash": 2170119755
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_071",
+      "source": "東京Ａランキング",
+      "target": "Tokyo A Ranking",
+      "status": "translated",
+      "source_hash": 2286374458
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_072",
+      "source": "埼玉ランキング",
+      "target": "Saitama Ranking",
+      "status": "translated",
+      "source_hash": 2599608788
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_073",
+      "source": "千葉ランキング",
+      "target": "Chiba Ranking",
+      "status": "translated",
+      "source_hash": 575571633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_074",
+      "source": "神奈川ランキング",
+      "target": "Kanagawa Ranking",
+      "status": "translated",
+      "source_hash": 3214523912
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_075",
+      "source": "群馬ランキング",
+      "target": "Gunma Ranking",
+      "status": "translated",
+      "source_hash": 119921005
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_076",
+      "source": "栃木ランキング",
+      "target": "Tochigi Ranking",
+      "status": "translated",
+      "source_hash": 361789059
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_077",
+      "source": "茨城ランキング",
+      "target": "Ibaraki Ranking",
+      "status": "translated",
+      "source_hash": 2905346534
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_078",
+      "source": "山梨ランキング",
+      "target": "Yamanashi Ranking",
+      "status": "translated",
+      "source_hash": 4115595696
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_079",
+      "source": "東京Bランキング",
+      "target": "Tokyo B Ranking",
+      "status": "translated",
+      "source_hash": 1307797205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANK_MENU_POP_UP_001",
+      "source": "ネットワークの接続がされていません。\r\nネットワークに接続して再度お試しください",
+      "target": "You are not connected to a network.\r\nConnect to a network and try again.",
+      "status": "translated",
+      "source_hash": 3488348868
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANK_MENU_POP_UP_002",
+      "source": "このランキングには、登録したMVがありません\r\n登録していた場合はランキング外の可能性があります",
+      "target": "There are no registered MVs in this ranking.\r\nIf you registered one, it may be outside the ranking.",
+      "status": "translated",
+      "source_hash": 3713946922
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANK_MENU_POP_UP_003",
+      "source": "ランキングが更新されました",
+      "target": "The ranking has been updated.",
+      "status": "translated",
+      "source_hash": 1709322831
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANK_MENU_POP_UP_004",
+      "source": "未購入の楽曲が含まれるため\r\n３０秒以上再生することができません",
+      "target": "This includes songs you haven't purchased,\r\nso you can't play more than 30 seconds.",
+      "status": "translated",
+      "source_hash": 4164225782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANK_MENU_POP_UP_005",
+      "source": "ネットワークエラーが発生しました。\r\n時間を置いてから再度お試しください",
+      "target": "A network error occurred.\r\nWait a while and try again.",
+      "status": "translated",
+      "source_hash": 1082748307
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0201",
+      "source": "彼女は独特な世界観でファンを魅了しています。プロデューサーさんの\r\n接し方で、きっと特別な輝きをユニットに与えてくれます",
+      "target": "She captivates fans with her unique worldview. With your guidance,\r\nProducer-san, she'll bring a special sparkle to the unit.",
+      "status": "translated",
+      "source_hash": 681535952
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0202",
+      "source": "なんでも器用にこなせる子で能力については保証します。\r\nプロデューサーさん、上手くやる気を引き出してあげて下さいね",
+      "target": "She's capable of anything—I can vouch for her talent.\r\nProducer-san, do your best to spark her motivation, okay?",
+      "status": "translated",
+      "source_hash": 975881790
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0203",
+      "source": "女子高生のカリスマモデルとして活躍中です。\r\nいつも上を目指していて周りを引っ張ってくれますよ",
+      "target": "She's a charismatic model for high school girls.\r\nAlways aiming higher, she'll pull the whole team forward.",
+      "status": "translated",
+      "source_hash": 2190909787
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0204",
+      "source": "みんなの気持ちを明るくしてくれるアイドルです。\r\n彼女の明るさはメンバーを元気づけてくれると思いますよ",
+      "target": "She's an idol who brightens everyone's mood.\r\nHer cheerfulness is sure to energize all the members.",
+      "status": "translated",
+      "source_hash": 524392930
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0205",
+      "source": "ウサミン星からやってきたインパクト抜群のアイドルです。\r\n気配りも上手で、みんなとどんな困難も必ず乗り切ってくれますよ",
+      "target": "An unforgettable idol who came all the way from Usamin Star.\r\nShe's thoughtful too—she'll help everyone overcome any hurdle.",
+      "status": "translated",
+      "source_hash": 2818440839
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0301",
+      "source": "やる気パワーで前進する力が、\r\nいざという時にみんなをポジティブにしてくれるはずだよ",
+      "target": "Her boundless enthusiasm and drive\r\nwill keep everyone upbeat when it matters most.",
+      "status": "translated",
+      "source_hash": 3006932415
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0302",
+      "source": "仲間思いでストイックに頑張る子だ。\r\n新しい体験を本人の糧に繋げて欲しいと考えているよ",
+      "target": "She's dedicated, stoic, and deeply loyal to her friends.\r\nI hope these new experiences help her grow even further.",
+      "status": "translated",
+      "source_hash": 2710538833
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0303",
+      "source": "彼女はムードメーカーでね。\r\nマイペースだが、その才能をさらに開花させて欲しいと願っているよ",
+      "target": "She's a real mood-maker, you see.\r\nShe goes at her own pace, so I hope her talent blooms even further.",
+      "status": "translated",
+      "source_hash": 422833460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0304",
+      "source": "早とちりは多いが一途で努力家だ。あの姿勢は周りも刺激するだろう。\r\n新しい環境でさらに広い視野を獲得して欲しくてね",
+      "target": "She jumps to conclusions sometimes, but her drive inspires everyone.\r\nI'd love for her to broaden her horizons in a new environment.",
+      "status": "translated",
+      "source_hash": 2229589389
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0305",
+      "source": "歌が上手くて教えるのも得意だ。\r\n彼女のような大人が必要だと思わないかね",
+      "target": "She's a wonderful singer and a natural at teaching.\r\nDon't you think the unit needs a reliable grown-up like her?",
+      "status": "translated",
+      "source_hash": 1012445928
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0401",
+      "source": "甘奈の姉だ。彼女を見た目だけで判断するとは未熟だな。\r\n新たな可能性がここにある",
+      "target": "Amana's older sister. Judging her by appearances alone is naive.\r\nNew possibilities lie right here.",
+      "status": "translated",
+      "source_hash": 3349335088
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0402",
+      "source": "男性も女性も魅了する力、これがわからなくてどうする。\r\n彼女の魅力をさらに引き出して見せてみろ",
+      "target": "The power to charm men and women alike—how could you miss it?\r\nBring out even more of her allure and show the world.",
+      "status": "translated",
+      "source_hash": 3575079902
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0403",
+      "source": "年齢が近いアイドルとの交流も図れるし、好奇心旺盛で伸び盛りだ。\r\nきっとみんなの新たな可能性を引き出すだろう",
+      "target": "She'll get along with idols her age, and she's curious and growing fast.\r\nI'm sure she'll unlock new possibilities in everyone.",
+      "status": "translated",
+      "source_hash": 1839924411
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0404",
+      "source": "甜花の妹だ。誰とも自然体でコミュニケーションを取り、\r\nメンバーの結束力を高めてくれるだろう",
+      "target": "Tenka's younger sister. She communicates naturally with everyone\r\nand is sure to strengthen the unit's unity.",
+      "status": "translated",
+      "source_hash": 4034673666
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDATION_chr0405",
+      "source": "物静かな佇まいだが、ひたむきさと情熱を隠し持っている。\r\nしっかりと向き合えばきっと応えてくれることだろう",
+      "target": "Quiet and poised on the surface, yet full of earnest passion within.\r\nMeet her with sincerity, and she will surely answer in kind.",
+      "status": "translated",
+      "source_hash": 1220565863
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDER_001",
+      "source": "千川ちひろ",
+      "target": "Chihiro Senkawa",
+      "status": "translated",
+      "source_hash": 565204546
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDER_002",
+      "source": "765プロ 高木社長",
+      "target": "765Pro President Takagi",
+      "status": "translated",
+      "source_hash": 856029612
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RECOMMENDER_003",
+      "source": "283プロ　天井社長",
+      "target": "283Pro President Amai",
+      "status": "translated",
+      "source_hash": 2344197833
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_001",
+      "source": "楽曲『1st Call』を獲得",
+      "target": "Acquire the song \"1st Call\"",
+      "status": "translated",
+      "source_hash": 1813387078
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_002",
+      "source": "衣装『ダイヤモンドスパークル』を獲得",
+      "target": "Acquire the costume \"Diamond Sparkle\"",
+      "status": "translated",
+      "source_hash": 2124658856
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_003",
+      "source": "クライマックスアピール『シュバルツ・グロー』習得",
+      "target": "Learn the Climax Appeal \"Schwarz Glow\"",
+      "status": "translated",
+      "source_hash": 3323977677
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_004",
+      "source": "『全ての楽曲』使用開放",
+      "target": "Unlock use of \"All Songs\"",
+      "status": "translated",
+      "source_hash": 1539893108
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_005",
+      "source": "『全てのステージ衣装』使用開放",
+      "target": "Unlock use of \"All Stage Costumes\"",
+      "status": "translated",
+      "source_hash": 3816062993
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_006",
+      "source": "『ルミナスのクライマックスアピール』使用開放",
+      "target": "Unlock use of \"LUMINOUS Climax Appeals\"",
+      "status": "translated",
+      "source_hash": 4055969791
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_007",
+      "source": "アピール音『亜夜』獲得",
+      "target": "Acquire Appeal Voice \"Aya\"",
+      "status": "translated",
+      "source_hash": 1232947354
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_008",
+      "source": "アピール音『詩花』獲得",
+      "target": "Acquire Appeal Voice \"Shika\"",
+      "status": "translated",
+      "source_hash": 287201484
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_009",
+      "source": "アピール音『玲音』獲得",
+      "target": "Acquire Appeal Voice \"Leon\"",
+      "status": "translated",
+      "source_hash": 2845982633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_010",
+      "source": "アピール音『黒井 崇男』獲得",
+      "target": "Acquire Appeal Voice \"Takao Kuroi\"",
+      "status": "translated",
+      "source_hash": 402682045
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_011",
+      "source": "S4U!で『玲音・詩花・亜夜』開放",
+      "target": "Unlock \"Leon, Shika, Aya\" in S4U!",
+      "status": "translated",
+      "source_hash": 2696681432
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_001",
+      "source": "※ルミナスでの使用も可能になる",
+      "target": "* Also usable in LUMINOUS.",
+      "status": "translated",
+      "source_hash": 8793019
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_002",
+      "source": "※ルミナスでの使用も可能になる",
+      "target": "* Also usable in LUMINOUS.",
+      "status": "translated",
+      "source_hash": 305366101
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_003",
+      "source": "※ルミナスでの使用も可能になる",
+      "target": "* Also usable in LUMINOUS.",
+      "status": "translated",
+      "source_hash": 2861556528
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_004",
+      "source": "※ディアマントでの使用が可能になる",
+      "target": "* Now usable in Diamant.",
+      "status": "translated",
+      "source_hash": 928570249
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_005",
+      "source": "※ディアマントでの使用が可能になる",
+      "target": "* Now usable in Diamant.",
+      "status": "translated",
+      "source_hash": 2414132460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_006",
+      "source": "※ディアマントでの使用が可能になる",
+      "target": "* Now usable in Diamant.",
+      "status": "translated",
+      "source_hash": 2639336194
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_007",
+      "source": "※ステージのアピール音として、使用が可能になる",
+      "target": "* Can now be used as a stage Appeal Voice.",
+      "status": "translated",
+      "source_hash": 636318823
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_008",
+      "source": "※ステージのアピール音として、使用が可能になる",
+      "target": "* Can now be used as a stage Appeal Voice.",
+      "status": "translated",
+      "source_hash": 2106483761
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_009",
+      "source": "※ステージのアピール音として、使用が可能になる",
+      "target": "* Can now be used as a stage Appeal Voice.",
+      "status": "translated",
+      "source_hash": 3308389204
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_010",
+      "source": "※ステージのアピール音として、使用が可能になる",
+      "target": "* Can now be used as a stage Appeal Voice.",
+      "status": "translated",
+      "source_hash": 1955613760
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RIVAL_STAGE_REWARD_HELP_011",
+      "source": "※STAGE FOR YOU!での使用が可能になる",
+      "target": "* Now usable in STAGE FOR YOU!",
+      "status": "translated",
+      "source_hash": 3425446693
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ROAD_POPUP_001",
+      "source": "こちらのセーブデータでゲームを始めます。\r\nよろしいですか？",
+      "target": "Start the game with this save data.\r\nAre you sure?",
+      "status": "translated",
+      "source_hash": 1725414026
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ROAD_POPUP_002",
+      "source": "こちらのスロットにはセーブデータがありません。\r\n他のセーブデータを選択してください",
+      "target": "There's no save data in this slot.\r\nPlease select another save file.",
+      "status": "translated",
+      "source_hash": 1952585060
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ROAD_POPUP_003",
+      "source": "３月のプロローグをスキップしますか？",
+      "target": "Skip the March prologue?",
+      "status": "translated",
+      "source_hash": 3437130241
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ROAD_POPUP_004",
+      "source": "全てのデータがダウンロードし終わるまで\r\nプレイ可能範囲外のセーブデータは使用できません",
+      "target": "Save data outside the playable range cannot be used\r\nuntil all data has finished downloading.",
+      "status": "translated",
+      "source_hash": 1359563448
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ROAD_POPUP_005",
+      "source": "体験版の範囲以外のセーブデータは使用できません",
+      "target": "Save data outside the demo range cannot be used.",
+      "status": "translated",
+      "source_hash": 3920965085
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVELOAD_CHECK_001",
+      "source": "DLCアイテム\r\n『<pop_G>{0}</>』\r\nを使用しますか？",
+      "target": "Use DLC item\r\n'<pop_G>{0}</>'?",
+      "status": "translated",
+      "source_hash": 3116100194
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVELOAD_CHECK_002",
+      "source": "DLCアイテム\r\n『<pop_G>{0}</>』\r\nを獲得しました",
+      "target": "Obtained DLC item\r\n'<pop_G>{0}</>'.",
+      "status": "translated",
+      "source_hash": 2869839244
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVELOAD_CHECK_003",
+      "source": "マニーの上限を超える為\r\n『<pop_G>{0}</>』\r\nは使用できません",
+      "target": "This exceeds the Money limit,\r\nso '<pop_G>{0}</>'\r\ncannot be used.",
+      "status": "translated",
+      "source_hash": 330441449
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVELOAD_CHECK_004",
+      "source": "所持数の上限を超える為\r\n『<pop_G>{0}</>』\r\nは使用できません",
+      "target": "This exceeds the quantity limit,\r\nso '<pop_G>{0}</>'\r\ncannot be used.",
+      "status": "translated",
+      "source_hash": 2388990544
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_000",
+      "source": "セーブ",
+      "target": "Save",
+      "status": "translated",
+      "source_hash": 1667322761
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_001",
+      "source": "こちらのスロットにセーブします。\r\nよろしいですか？",
+      "target": "Save to this slot.\r\nAre you sure?",
+      "status": "translated",
+      "source_hash": 3688707308
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_002",
+      "source": "こちらのセーブデータに上書きしますが、\r\nよろしいですか？",
+      "target": "This will overwrite the save data.\r\nAre you sure?",
+      "status": "translated",
+      "source_hash": 3379075842
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_003",
+      "source": "セーブ中です。\r\n本体の電源を切らないでください",
+      "target": "Saving now.\r\nDo not turn off the console.",
+      "status": "translated",
+      "source_hash": 1909783655
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_004",
+      "source": "セーブが完了しました",
+      "target": "Save complete.",
+      "status": "translated",
+      "source_hash": 3959669982
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_005",
+      "source": "セーブデータの作成が完了しました",
+      "target": "Save data created.",
+      "status": "translated",
+      "source_hash": 1421845435
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_006",
+      "source": "セーブデータが破損しており、読み込みに失敗しました。\r\nセーブするスロットを変更してください",
+      "target": "The save data is corrupted and failed to load.\r\nPlease use a different slot to save.",
+      "status": "translated",
+      "source_hash": 1175063637
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_007",
+      "source": "空き容量が不足しているためセーブが出来ません。\r\nデータを削除するか既存のデータを選択してください",
+      "target": "Not enough free space to save.\r\nDelete data or select existing data.",
+      "status": "translated",
+      "source_hash": 4273367856
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_008",
+      "source": "システムセーブ中です。\r\n本体の電源を切らないでください",
+      "target": "System save in progress.\r\nDo not turn off the console.",
+      "status": "translated",
+      "source_hash": 2799008614
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_009",
+      "source": "システムセーブが完了しました",
+      "target": "System save complete.",
+      "status": "translated",
+      "source_hash": 510204931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_010",
+      "source": "システムセーブが失敗しました。\r\nセーブ画面に戻ります",
+      "target": "System save failed.\r\nReturning to the save screen.",
+      "status": "translated",
+      "source_hash": 2949337879
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_011",
+      "source": "これまでの記録をセーブしますか？",
+      "target": "Save your records so far?",
+      "status": "translated",
+      "source_hash": 393688178
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_012",
+      "source": "クリアデータが保存されません、よろしいですか？",
+      "target": "Clear data will not be saved. Is that okay?",
+      "status": "translated",
+      "source_hash": 96639900
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SAVE_POPUP_013",
+      "source": "これまでの状態をセーブしますか？",
+      "target": "Save your current state?",
+      "status": "translated",
+      "source_hash": 3179216121
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_000",
+      "source": "いくつ購入します？",
+      "target": "How many will you buy?",
+      "status": "translated",
+      "source_hash": 2503395418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_001",
+      "source": "これ以上、買えないようですけど……",
+      "target": "It looks like you can't buy any more…",
+      "status": "translated",
+      "source_hash": 764063551
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_002",
+      "source": "マニーが足りてないようですけど……",
+      "target": "Looks like you're short on Money…",
+      "status": "translated",
+      "source_hash": 1061093585
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_003",
+      "source": "マニーが足りてないようですけど……",
+      "target": "Looks like you're short on Money…",
+      "status": "translated",
+      "source_hash": 2273535924
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_004",
+      "source": "こちらは既にご依頼を承っております",
+      "target": "We've already taken your order for this.",
+      "status": "translated",
+      "source_hash": 441736973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_005",
+      "source": "お客様、マニーが足りないようです",
+      "target": "My apologies, you seem to be short on Money.",
+      "status": "translated",
+      "source_hash": 2733127784
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_006",
+      "source": "すまねぇ、在庫切れだぜ",
+      "target": "Sorry, we're all sold out!",
+      "status": "translated",
+      "source_hash": 2958923654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_007",
+      "source": "悪いが、在庫切れだ",
+      "target": "Sorry, but we're out of stock.",
+      "status": "translated",
+      "source_hash": 149024995
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_008",
+      "source": "在庫切れだ……",
+      "target": "Out of stock…",
+      "status": "translated",
+      "source_hash": 1350754485
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_009",
+      "source": "ブラザー、それ以上は持てねぇぜ",
+      "target": "Bro, you can't carry any more than that!",
+      "status": "translated",
+      "source_hash": 3896412112
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_010",
+      "source": "それ以上は持てないようだぜ",
+      "target": "Looks like your pockets are full, pal.",
+      "status": "translated",
+      "source_hash": 1503447236
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_011",
+      "source": "それ以上、持てない……",
+      "target": "Can't carry any more…",
+      "status": "translated",
+      "source_hash": 3777015713
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_012",
+      "source": "ブラザー！？　マニーが足りねぇぜ！",
+      "target": "Bro!? You're short on Money!",
+      "status": "translated",
+      "source_hash": 4086628431
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_013",
+      "source": "アンタ、マニーが足りないようだぜ",
+      "target": "Looks like you're short on Money, pal.",
+      "status": "translated",
+      "source_hash": 1261004586
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_014",
+      "source": "マニーが足りないようだ……",
+      "target": "Looks like you're short on Money…",
+      "status": "translated",
+      "source_hash": 3606994835
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_015",
+      "source": "ブラザー！？　マニーが足りねぇぜ！",
+      "target": "Bro!? You're short on Money!",
+      "status": "translated",
+      "source_hash": 1849833718
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_016",
+      "source": "アンタ、マニーが足りないようだぜ",
+      "target": "Looks like you're short on Money, pal.",
+      "status": "translated",
+      "source_hash": 2096600856
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_017",
+      "source": "マニーが足りないようだ……",
+      "target": "Looks like you're short on Money…",
+      "status": "translated",
+      "source_hash": 3293311101
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_018",
+      "source": "Ｏｈ Ｎｏ！\r\nチケットが足りないです！",
+      "target": "Oh No!\r\nYou don't have enough tickets!",
+      "status": "translated",
+      "source_hash": 2619924523
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_019",
+      "source": "<pop_sys>{0}</>のご依頼を承りました。\r\n完成次第、お客様のもとへお届け致します",
+      "target": "We've received your order for <pop_sys>{0}</>.\r\nWe'll deliver it as soon as it's ready.",
+      "status": "translated",
+      "source_hash": 613713742
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_020",
+      "source": "<pop_sys>{0}</>×{1}を購入しました",
+      "target": "Purchased <pop_sys>{0}</> x{1}",
+      "status": "translated",
+      "source_hash": 3608399655
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_021",
+      "source": "<pop_sys>{0}</>を覚えたいのかしらん？",
+      "target": "Care to learn <pop_sys>{0}</>?",
+      "status": "translated",
+      "source_hash": 1873782850
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_022",
+      "source": "<pop_sys>{0}</>は一旦忘れて、\r\n<pop_sys>{1}</>を覚えたいのかしらん？",
+      "target": "Forget <pop_sys>{0}</> for now\r\nand learn <pop_sys>{1}</> instead?",
+      "status": "translated",
+      "source_hash": 2098857900
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_023",
+      "source": "<pop_sys>{0}</>を制作致しますか？",
+      "target": "Shall we make <pop_sys>{0}</>?",
+      "status": "translated",
+      "source_hash": 3316015305
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_024",
+      "source": "ブラザー、いくつ欲しいんだ？",
+      "target": "Brother, how many do you want?",
+      "status": "translated",
+      "source_hash": 1483823216
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_025",
+      "source": "おう、いくつ買う？",
+      "target": "Yeah, how many are you buying?",
+      "status": "translated",
+      "source_hash": 3771547413
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SHP_MENU_POP_UP_026",
+      "source": "いくつだ……？",
+      "target": "How many…?",
+      "status": "translated",
+      "source_hash": 4067987707
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SKILL_OPEN_INFO",
+      "source": "メニュー『<pop_G>SKILL BOARD</>』が開放されました！",
+      "target": "The '<pop_G>SKILL BOARD</>' menu is now available!",
+      "status": "translated",
+      "source_hash": 4003160457
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SPECIAL_STAGE_POPUP_001",
+      "source": "絆ステージが開放されました！",
+      "target": "Kizuna Stage unlocked!",
+      "status": "translated",
+      "source_hash": 718464791
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SPECIAL_STAGE_POPUP_002",
+      "source": "絆ステージ『<pop_G>DIAMANT</>』が開放されました！",
+      "target": "Kizuna Stage '<pop_G>DIAMANT</>' unlocked!",
+      "status": "translated",
+      "source_hash": 946292985
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SPECIAL_STORY_INFO_00",
+      "source": "この『<col_sys>シークレットメッセージ編</>』は、\r\nスターリットシーズン本編終了後の後日談です。\r\n　\r\nそのため、本編をクリアした後に、\r\nこのストーリーをプレイすることを推奨します",
+      "target": "This '<col_sys>Secret Message Arc</>' is\r\na side story after the main Starlit Season story.\r\n\r\nFor that reason, we recommend playing\r\nthis story after clearing the main story.",
+      "status": "translated",
+      "source_hash": 3315193774
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STAGE_CLEAR_TEXT_CA",
+      "source": "かつ、クライマックスアピールを使用する",
+      "target": "and use a Climax Appeal",
+      "status": "translated",
+      "source_hash": 3809462739
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STAGE_MUSIC_ERROR",
+      "source": "このステージでは５人用楽曲以外は選択できません",
+      "target": "Only songs for five idols can be selected on this stage.",
+      "status": "translated",
+      "source_hash": 532078053
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STAGE_UNIT_LIMIT_POPUP",
+      "source": "{0}人が上限のステージです\r\n{1}人目以降のアイドルは参加しません",
+      "target": "This stage allows up to {0} idols.\r\nIdol #{1} and onward won't participate.",
+      "status": "translated",
+      "source_hash": 1031869798
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STEAM_SOUND_ERROR_00",
+      "source": "オーディオドライバーが無効になっているか、\r\nインストールされていないため、音声やBGMなどの\r\nサウンドを正常に再生することができません ",
+      "target": "The audio driver is disabled or\r\nnot installed, so voices, BGM, and other\r\nsounds cannot be played properly.",
+      "status": "translated",
+      "source_hash": 1437356747
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CATEGORY_001",
+      "source": "SPECIAL STORY",
+      "target": "SPECIAL STORY",
+      "status": "translated",
+      "source_hash": 1699665737
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CATEGORY_002",
+      "source": "DLC STORY1",
+      "target": "DLC STORY1",
+      "status": "translated",
+      "source_hash": 2012969127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CATEGORY_003",
+      "source": "DLC STORY2",
+      "target": "DLC STORY2",
+      "status": "translated",
+      "source_hash": 3477544898
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CATEGORY_004",
+      "source": "DLC STORY3",
+      "target": "DLC STORY3",
+      "status": "translated",
+      "source_hash": 1385179003
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CATEGORY_005",
+      "source": "DLC STORY4",
+      "target": "DLC STORY4",
+      "status": "translated",
+      "source_hash": 3928768542
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CATEGORY_006",
+      "source": "DLC STORY5",
+      "target": "DLC STORY5",
+      "status": "translated",
+      "source_hash": 4170838000
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_001",
+      "source": "第１話",
+      "target": "Episode 1",
+      "status": "translated",
+      "source_hash": 2800616753
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_002",
+      "source": "第２話",
+      "target": "Episode 2",
+      "status": "translated",
+      "source_hash": 3025906399
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_003",
+      "source": "第３話",
+      "target": "Episode 3",
+      "status": "translated",
+      "source_hash": 216518074
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_004",
+      "source": "第４話",
+      "target": "Episode 4",
+      "status": "translated",
+      "source_hash": 2435904771
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_005",
+      "source": "最終話",
+      "target": "Final Episode",
+      "status": "translated",
+      "source_hash": 697078374
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_006",
+      "source": "第１話",
+      "target": "Episode 1",
+      "status": "translated",
+      "source_hash": 993607048
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_007",
+      "source": "第２話",
+      "target": "Episode 2",
+      "status": "translated",
+      "source_hash": 2206554861
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_008",
+      "source": "第３話",
+      "target": "Episode 3",
+      "status": "translated",
+      "source_hash": 3689302715
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_009",
+      "source": "第４話",
+      "target": "Episode 4",
+      "status": "translated",
+      "source_hash": 1666854366
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_010",
+      "source": "第５話",
+      "target": "Episode 5",
+      "status": "translated",
+      "source_hash": 3539493578
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_011",
+      "source": "第６話",
+      "target": "Episode 6",
+      "status": "translated",
+      "source_hash": 1782842799
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_012",
+      "source": "第７話",
+      "target": "Episode 7",
+      "status": "translated",
+      "source_hash": 2029103681
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_013",
+      "source": "第８話",
+      "target": "Episode 8",
+      "status": "translated",
+      "source_hash": 3226324260
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_014",
+      "source": "第９話",
+      "target": "Episode 9",
+      "status": "translated",
+      "source_hash": 1570436509
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_015",
+      "source": "最終話",
+      "target": "Final Episode",
+      "status": "translated",
+      "source_hash": 3844510456
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_016",
+      "source": "第１話",
+      "target": "Episode 1",
+      "status": "translated",
+      "source_hash": 4153621782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_017",
+      "source": "第２話",
+      "target": "Episode 2",
+      "status": "translated",
+      "source_hash": 1328503411
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_018",
+      "source": "第３話",
+      "target": "Episode 3",
+      "status": "translated",
+      "source_hash": 390875685
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_019",
+      "source": "第４話",
+      "target": "Episode 4",
+      "status": "translated",
+      "source_hash": 2951753024
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_020",
+      "source": "第５話",
+      "target": "Episode 5",
+      "status": "translated",
+      "source_hash": 1551328553
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_021",
+      "source": "第６話",
+      "target": "Episode 6",
+      "status": "translated",
+      "source_hash": 3838509644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_022",
+      "source": "第７話",
+      "target": "Episode 7",
+      "status": "translated",
+      "source_hash": 4135497122
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_023",
+      "source": "第８話",
+      "target": "Episode 8",
+      "status": "translated",
+      "source_hash": 1321388743
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_024",
+      "source": "第９話",
+      "target": "Episode 9",
+      "status": "translated",
+      "source_hash": 3541430910
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_025",
+      "source": "最終話",
+      "target": "Final Episode",
+      "status": "translated",
+      "source_hash": 1806275867
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_026",
+      "source": "第１話",
+      "target": "Episode 1",
+      "status": "translated",
+      "source_hash": 2031893237
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_027",
+      "source": "第２話",
+      "target": "Episode 2",
+      "status": "translated",
+      "source_hash": 3248512400
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "STORY_CONTENT_TITLE_028",
+      "source": "第３話",
+      "target": "Episode 3",
+      "status": "translated",
+      "source_hash": 2579713478
+    }
+  ]
+}

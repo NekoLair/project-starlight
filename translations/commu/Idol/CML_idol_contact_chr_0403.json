@@ -1,0 +1,2526 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0403",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0403 (280 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_001",
+      "source": "（休憩中の果穂に声をかけてみよう……）",
+      "target": "(Kaho's taking a break. Let's go say hello…)",
+      "status": "translated",
+      "source_hash": 164025408,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_002",
+      "source": "果穂、プロジェクトルミナスはどうだ？\n仲良くなりたいメンバーとか、いたりするか？",
+      "target": "How's Project LUMINOUS treating you, Kaho?\nAnyone in particular you want to get closer to?",
+      "status": "translated",
+      "source_hash": 1118065404,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_003",
+      "source": "みなさんと仲良くなりたいです！\nでも、スッゴく仲良くなりたい人がふたりいます！",
+      "target": "I want to be friends with everyone! Still, there\nare two people I suuuper want to get close to!",
+      "status": "translated",
+      "source_hash": 2382405981,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_004",
+      "source": "お、ふたりいるのか。\n誰と誰なんだ？",
+      "target": "Oh, two people?\nWho are they?",
+      "status": "translated",
+      "source_hash": 3067522731,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_005",
+      "source": "春香さんと未来さんですっ！\nなんだか、レッドみたいだなって思って……！",
+      "target": "Haruka-san and Mirai-san!\nI feel like they're both just like Red…!",
+      "status": "translated",
+      "source_hash": 2078362985,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_006",
+      "source": "春香と未来か。\nそうだな、あのふたりの共通点は……",
+      "target": "Haruka and Mirai, huh.\nLet's see, what those two have in common is…",
+      "status": "translated",
+      "source_hash": 4154409163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_007",
+      "source": "明るくて前向き",
+      "target": "Bright and positive",
+      "status": "translated",
+      "source_hash": 2417707038,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_008",
+      "source": "髪飾り",
+      "target": "Their hair accessories",
+      "status": "translated",
+      "source_hash": 1921386970,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_009",
+      "source": "ドジなところ",
+      "target": "Their clumsy streaks",
+      "status": "translated",
+      "source_hash": 3997051789,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_010",
+      "source": "明るくて前向きで、どんな時にでも諦めない。\nそんなところが、レッドな感じだよな",
+      "target": "They're bright, positive, and never give up.\nThat definitely gives them Red energy.",
+      "status": "translated",
+      "source_hash": 3806955244,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_011",
+      "source": "はいっ！\nスッゴくカッコよくて、あこがれます！",
+      "target": "Yes!\nThey're suuuper cool—I look up to them so much!",
+      "status": "translated",
+      "source_hash": 926596760,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_012",
+      "source": "髪飾りかな……。\nふたりとも赤系の髪飾りをしているよな",
+      "target": "Their hair accessories, maybe…\nThey both wear red ribbons or clips, don't they?",
+      "status": "translated",
+      "source_hash": 2317229723,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_013",
+      "source": "……あっ！　本当ですっ！\nそれに、明るいところもレッドみたいですー！",
+      "target": "…Oh! You're right!\nAnd how bright they are feels just like Red too!",
+      "status": "translated",
+      "source_hash": 919562559,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_014",
+      "source": "ちょっと、ドジなところかな……？\n愛されるヒーローらしいっていうか",
+      "target": "Maybe their little clumsy streaks…?\nLike a lovable hero, you know?",
+      "status": "translated",
+      "source_hash": 3728790102,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_015",
+      "source": "確かに、みんなに好かれるところが似てます……！\nあたしは、明るいところがレッドだなって思います！",
+      "target": "They really are loved by everyone, like him!\nTheir brightness makes them so Red-like!",
+      "status": "translated",
+      "source_hash": 1728410528,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_016",
+      "source": "そうだな……でも一番は、\nアイドルへの情熱が強いってところかもな",
+      "target": "True… Though more than anything, maybe it's\ntheir huge passion for being idols.",
+      "status": "translated",
+      "source_hash": 1786524009,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_017",
+      "source": "情熱……！　はいっ！　春香さんも未来さんも、\nスッゴく情熱があります！　燃える赤です！",
+      "target": "Passion…! Yes! Both Haruka-san and Mirai-san\nhave so much passion! It's like a blazing red!",
+      "status": "translated",
+      "source_hash": 4058556050,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_01_018",
+      "source": "ああ、でも果穂も情熱に溢れてるし、\nルミナスのレッドになれるはずだ。頑張ろうな！",
+      "target": "Yeah, and you're full of passion too, Kaho.\nYou can be LUMINOUS's Red! Let's do our best!",
+      "status": "translated",
+      "source_hash": 994073302,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_001",
+      "source": "（事務所での仕事を終えたところ、\n果穂が駆け寄ってきた……）",
+      "target": "(Just as I finished up some office work,\nKaho came running over…)",
+      "status": "translated",
+      "source_hash": 4047077780,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_002",
+      "source": "プロデューサーさん！　聞いてくださいっ！\nこの前のジャスティスⅤがスゴかったんです！",
+      "target": "Producer-san! Listen, listen!\nThe latest episode of Justice V was awesome!",
+      "status": "translated",
+      "source_hash": 3800295856,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_003",
+      "source": "あたしの『好き』がギュッてつまってましたー！",
+      "target": "It had everything I love packed right into it!",
+      "status": "translated",
+      "source_hash": 1111822252,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_004",
+      "source": "果穂が好きなものがギュッとか……。\nもしかして活躍したのは……",
+      "target": "Everything you love packed into one episode…\nWait, did someone specific steal the spotlight?",
+      "status": "translated",
+      "source_hash": 2259729681,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_005",
+      "source": "ヒーロー",
+      "target": "The heroes",
+      "status": "translated",
+      "source_hash": 43572115,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_006",
+      "source": "怪人",
+      "target": "A monster",
+      "status": "translated",
+      "source_hash": 2397692710,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_007",
+      "source": "一般人",
+      "target": "A civilian",
+      "status": "translated",
+      "source_hash": 1181775472,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_008",
+      "source": "ヒーローか。レッドが大活躍したとか？",
+      "target": "The heroes? Did Red pull off a huge win?",
+      "status": "translated",
+      "source_hash": 3759560745,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_009",
+      "source": "そうなんです！　レッドがスッゴくカッコよくて……\n他の仲間も、みんな大活やくでした！",
+      "target": "Yes! Red was suuuper cool…\nand the rest of the team was amazing too!",
+      "status": "translated",
+      "source_hash": 192588669,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_010",
+      "source": "怪人かな……ヒーローの輝きは怪人次第だしな。\n悪そうで、実は良い怪人でもでてきたのか？",
+      "target": "A monster, maybe? Heroes shine brightest against\na great foe. A fierce monster with a heart?",
+      "status": "translated",
+      "source_hash": 1014922890,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_011",
+      "source": "プロデューサーさん、スゴいです！\nもしかして、ジャスティスⅤ見ましたか……！？",
+      "target": "Whoa, Producer-san, you're amazing!\nWait—did you watch Justice V too…?!",
+      "status": "translated",
+      "source_hash": 563333027,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_012",
+      "source": "一般人かな。事件に巻き込まれた一般人が、\nお話の鍵を握ったとか？",
+      "target": "A civilian, maybe? Someone caught in the chaos\nwho ended up holding the key to the whole story?",
+      "status": "translated",
+      "source_hash": 3569382016,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_013",
+      "source": "えへへっ、そういう回もあります！",
+      "target": "Ehehe, there are episodes like that too!",
+      "status": "translated",
+      "source_hash": 3564558507,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_014",
+      "source": "今回は、ヒーローと怪人が\n協力するお話だったんです……っ！",
+      "target": "This time, the heroes and a monster\nactually teamed up together…!",
+      "status": "translated",
+      "source_hash": 2012118978,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_015",
+      "source": "敵同士なのに助け合ってて……\nあの怪人のことを好きになりました！",
+      "target": "Even though they were enemies, they helped each\nother… I ended up really liking that monster!",
+      "status": "translated",
+      "source_hash": 2063317649,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_016",
+      "source": "それぞれが違った魅力を持っているからな。\nあ、それって、ちょっとアイドルに似ているな",
+      "target": "Because each one has their own unique charm.\nHey, that's kinda like idols, isn't it?",
+      "status": "translated",
+      "source_hash": 2619025016,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_02_017",
+      "source": "えへへっ、はい！\nみんなちがうから、いいんですっ！",
+      "target": "Ehehe, yeah!\nEveryone being different is what makes it great!",
+      "status": "translated",
+      "source_hash": 74923877,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_001",
+      "source": "（果穂と事務所の買い出しに、\n街中まで来てみたけれど……）",
+      "target": "(I brought Kaho downtown to pick up some\noffice supplies, and…)",
+      "status": "translated",
+      "source_hash": 3563511640,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_002",
+      "source": "さてと、事務用品といえば……",
+      "target": "Let's see, for office supplies…",
+      "status": "translated",
+      "source_hash": 3715961834,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_003",
+      "source": "あっ……ジャスティスⅤ……っ",
+      "target": "Oh…! Justice V…!",
+      "status": "translated",
+      "source_hash": 879295292,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_004",
+      "source": "本当だ……。\nおお、いろんなグッズがあるみたいだな",
+      "target": "Whoa, you're right…\nLook at all the different merch they have.",
+      "status": "translated",
+      "source_hash": 1257711716,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_005",
+      "source": "期間限定でお店がでてるみたいですっ！\nスッゴくワクワクします！",
+      "target": "It looks like a limited-time pop-up shop!\nI'm getting suuuper excited!",
+      "status": "translated",
+      "source_hash": 1835016337,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_006",
+      "source": "そんなにワクワクするなんて、\n果穂はグッズを……",
+      "target": "Seeing you get this excited makes me wonder…\nWhen it comes to merch, do you like…",
+      "status": "translated",
+      "source_hash": 211956273,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_007",
+      "source": "集めるのが\n好きなのか？",
+      "target": "Collecting it?",
+      "status": "translated",
+      "source_hash": 4023441447,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_008",
+      "source": "眺めることが\n好きなのか？",
+      "target": "Admiring it?",
+      "status": "translated",
+      "source_hash": 542549233,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_009",
+      "source": "作るのが\n好きなのか？",
+      "target": "Making it?",
+      "status": "translated",
+      "source_hash": 3251863278,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_010",
+      "source": "果穂は、好きな作品のグッズを集めることが\n好きなのか？",
+      "target": "Do you like collecting merch from your\nfavorite shows, Kaho?",
+      "status": "translated",
+      "source_hash": 2021772709,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_011",
+      "source": "はいっ！\nフィギュア、お家にもかざってます！",
+      "target": "Yes!\nI even have figures on display at home!",
+      "status": "translated",
+      "source_hash": 909322987,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_012",
+      "source": "グッズを眺めるのが好きなのか？\n眺めているだけで、満たしてくれるものもあるよな",
+      "target": "Do you like just looking at merch? Sometimes\njust gazing at it is enough to make your day.",
+      "status": "translated",
+      "source_hash": 2311223141,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_013",
+      "source": "えへへっ、はいっ！\n置き方にもこだわってます……！",
+      "target": "Ehehe, yes!\nI'm super picky about how I arrange it all…!",
+      "status": "translated",
+      "source_hash": 2194778802,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_014",
+      "source": "グッズを作ることに興味があるのか？\nこんなものが欲しいとか、作りたくなるとか……",
+      "target": "Are you interested in making merch?\nLike wanting something specific and crafting it?",
+      "status": "translated",
+      "source_hash": 1815541029,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_015",
+      "source": "ヒーローグッズでは思ったことないです……\nでも、ルミナスのグッズではちょうせんしたいです！",
+      "target": "I never thought of that for hero merch…\nBut I'd love to try making LUMINOUS merch!",
+      "status": "translated",
+      "source_hash": 3157501689,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_016",
+      "source": "今日は買い出しのお手伝いで来たので……\nまた今度買いにきますっ！",
+      "target": "I'm here to help with errands today, so…\nI'll come back and shop another time!",
+      "status": "translated",
+      "source_hash": 2541903201,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_017",
+      "source": "そうか。もっとアイドル活動を頑張ったら、\nきっとご褒美をもらえると思うぞ",
+      "target": "I see. If you keep working hard as an idol,\nI bet you'll earn yourself a nice reward.",
+      "status": "translated",
+      "source_hash": 1048333182,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_018",
+      "source": "そうなんですか……？\nごほうびももらえちゃうなんてスゴいですっ！",
+      "target": "Really…?!\nGetting a reward too sounds awesome!",
+      "status": "translated",
+      "source_hash": 4254409782,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_03_019",
+      "source": "（本当に大好きなんだな。手伝ってくれたお礼に、\n何か買ってあげよう……）",
+      "target": "(She really loves that show. I should buy her\nsomething as thanks for helping out…)",
+      "status": "translated",
+      "source_hash": 3407667005,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_001",
+      "source": "（果穂との仕事帰り、\n気分転換に公園に立ち寄ってみた……）",
+      "target": "(On the way back from a job with Kaho,\nwe stopped by the park for a breather…)",
+      "status": "translated",
+      "source_hash": 57555227,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_002",
+      "source": "あっ！　ワンちゃんが走ってます……！\nいいな、今度マメ丸と来たいなーっ！",
+      "target": "Look! A doggy's running over there…!\nAw, I wanna bring Mamemaru here next time!",
+      "status": "translated",
+      "source_hash": 4068337272,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_003",
+      "source": "マメ丸って、確か果穂の家で飼っている\n犬の名前だよな",
+      "target": "Mamemaru—that's the dog your family keeps\nat home, right?",
+      "status": "translated",
+      "source_hash": 316602193,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_004",
+      "source": "はい！　可愛くて、カッコよくて、頼りになる\nあたしの家族です！",
+      "target": "Yes! He's cute, cool, and super dependable—\nhe's part of my family!",
+      "status": "translated",
+      "source_hash": 3639638790,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_005",
+      "source": "はは、そうだよな。\nマメ丸は……",
+      "target": "Haha, that's right.\nMamemaru is a…",
+      "status": "translated",
+      "source_hash": 2944021065,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_006",
+      "source": "柴犬",
+      "target": "Shiba Inu",
+      "status": "translated",
+      "source_hash": 14331185,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_007",
+      "source": "秋田犬",
+      "target": "Akita",
+      "status": "translated",
+      "source_hash": 3034144885,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_008",
+      "source": "甲斐犬",
+      "target": "Kai Ken",
+      "status": "translated",
+      "source_hash": 2859752821,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_009",
+      "source": "もしかして、柴犬か？",
+      "target": "Is he a Shiba Inu, by any chance?",
+      "status": "translated",
+      "source_hash": 2387838542,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_010",
+      "source": "そうです！　柴犬ですっ！　プロデューサーさん、\nスゴイですっ！　どうして分かったんですかっ！？",
+      "target": "Yes! He's a Shiba Inu! Producer-san,\nyou're amazing! How did you know?!",
+      "status": "translated",
+      "source_hash": 1698154290,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_011",
+      "source": "かわいくてかっこいいなら、そうかなと思って。\n柴犬で合ってて良かったよ",
+      "target": "When you said \"cute and cool,\" it just fit.\nGlad I guessed right!",
+      "status": "translated",
+      "source_hash": 2762053136,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_012",
+      "source": "秋田犬とかかな？",
+      "target": "An Akita, maybe?",
+      "status": "translated",
+      "source_hash": 3138075362,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_013",
+      "source": "ちょっとちがいます……！\nマメ丸は柴犬なんですっ！",
+      "target": "Close, but not quite…!\nMamemaru is a Shiba Inu!",
+      "status": "translated",
+      "source_hash": 1876527701,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_014",
+      "source": "甲斐犬とか？\n虎毛犬とも呼ばれる強そうな犬だけど……",
+      "target": "A Kai Ken, maybe?\nThey're also called tiger dogs—tough-looking.",
+      "status": "translated",
+      "source_hash": 3935588994,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_015",
+      "source": "かいけん……って犬種はわからないです……\nマメ丸は、柴犬ですっ！",
+      "target": "I don't know what a Kai Ken is…\nMamemaru is a Shiba Inu!",
+      "status": "translated",
+      "source_hash": 4084622064,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_016",
+      "source": "あたしとマメ丸、スッゴく仲良しなんです！\n今度、事務所に連れて行ってもいいですか……？",
+      "target": "Mamemaru and I are best buddies!\nCould I bring him to the office sometime…?",
+      "status": "translated",
+      "source_hash": 3687344458,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_017",
+      "source": "響もたまに連れてくるからな、大丈夫だぞ",
+      "target": "Hibiki brings hers by sometimes, so sure,\nthat's totally fine.",
+      "status": "translated",
+      "source_hash": 11305836,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_04_018",
+      "source": "えへへっありがとうございます！　今度、プロデュー\nサーさんと、響さんと、一緒に遊びに来たいです！",
+      "target": "Ehehe, thank you! Next time, I'd love to come\nplay with you and Hibiki-san together!",
+      "status": "translated",
+      "source_hash": 3581903083,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_001",
+      "source": "（果穂が頑張っているな。\n声をかけてみようか……）",
+      "target": "(Kaho's working hard as usual.\nLet's go talk to her…)",
+      "status": "translated",
+      "source_hash": 131474891,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_002",
+      "source": "果穂、今日も気合い入ってるな。\nいい感じだぞ",
+      "target": "You're really fired up today too, Kaho.\nLooking good!",
+      "status": "translated",
+      "source_hash": 1481513710,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_003",
+      "source": "本当ですかっ！　あたし、ヒーローみたいに、みなさ\nんを笑顔にできるアイドルになりたいんです……！",
+      "target": "Really?! I want to become an idol who can\nmake everyone smile, just like a hero…!",
+      "status": "translated",
+      "source_hash": 499539771,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_004",
+      "source": "ヒーローのようなアイドルか。\n果穂ならなれそうだな",
+      "target": "An idol like a hero, huh.\nIf anyone can pull that off, it's you.",
+      "status": "translated",
+      "source_hash": 4266016815,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_005",
+      "source": "えへへ！　でも、なり方がわからなくて……\nプロデューサーさんはどうしたらいいと思いますか？",
+      "target": "Ehehe! Still, I'm not sure how to get there…\nWhat do you think I should do, Producer-san?",
+      "status": "translated",
+      "source_hash": 78535398,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_006",
+      "source": "ヒーローのようなアイドルになる方法か。\nそうだな……",
+      "target": "How to become a hero-like idol, huh.\nLet's see…",
+      "status": "translated",
+      "source_hash": 2841754386,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_007",
+      "source": "牛乳を飲む",
+      "target": "Drink milk",
+      "status": "translated",
+      "source_hash": 890300346,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_008",
+      "source": "おしゃれをする",
+      "target": "Dress up stylishly",
+      "status": "translated",
+      "source_hash": 4164941360,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_009",
+      "source": "鍛える",
+      "target": "Train your body",
+      "status": "translated",
+      "source_hash": 987826072,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_010",
+      "source": "苦手なことを克服ってことで……\n果穂なら、牛乳を飲むのはどうだ？",
+      "target": "How about overcoming a weakness…\nlike drinking milk, Kaho?",
+      "status": "translated",
+      "source_hash": 1974743951,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_011",
+      "source": "弱点のこくふく……！\n牛乳……が、がんばってみます……っ！",
+      "target": "Overcoming my weakness…!\nM-Milk… I'll do my best to try…!!",
+      "status": "translated",
+      "source_hash": 2777424234,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_012",
+      "source": "おしゃれをするのも、いいんじゃないか？\nアイドルなりの、パワーアップだ！",
+      "target": "What about dressing up stylishly?\nThink of it as an idol-style power-up!",
+      "status": "translated",
+      "source_hash": 3096675042,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_013",
+      "source": "おしゃれ……っ！\n難しそうだけど、がんばりたいです……！",
+      "target": "Fashion…! It sounds tough, but\nI'll give it my best shot…!",
+      "status": "translated",
+      "source_hash": 424822976,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_014",
+      "source": "鍛えること、かな？",
+      "target": "Working out and training, maybe?",
+      "status": "translated",
+      "source_hash": 3815800881,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_015",
+      "source": "きたえるんですか……？\nえっと、真さんに聞いてみます……！",
+      "target": "Training my body…?\nUm, I'll ask Makoto-san for tips…!",
+      "status": "translated",
+      "source_hash": 2005576564,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_016",
+      "source": "頑張るのはいいけど、無理はしないようにな。\n果穂は果穂のスピードで成長していこう",
+      "target": "Working hard is great, just don't overdo it.\nTake things at your own pace, Kaho.",
+      "status": "translated",
+      "source_hash": 2082225293,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_017",
+      "source": "自分にできることを一歩ずつやっていくことが\n大切だ。それに焦らずじっくり取り組むのも重要だぞ",
+      "target": "What matters is taking it one step at a time\nand building steadily without rushing.",
+      "status": "translated",
+      "source_hash": 3469451152,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_05_018",
+      "source": "はいっ！\nあせらず、じっくり、がんばりますっ！",
+      "target": "Yes!\nNo rushing—I'll take it steady and do my best!",
+      "status": "translated",
+      "source_hash": 3458096677,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_001",
+      "source": "（コンビニでの買い出しに、\n果穂が付き合ってくれた……）",
+      "target": "(Kaho tagged along with me on a quick run\nto the convenience store…)",
+      "status": "translated",
+      "source_hash": 830726393,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_002",
+      "source": "プロデューサーさん！\nみなさんにおみやげを買うのはどうですかっ！",
+      "target": "Producer-san!\nShould we pick up some treats for everyone?!",
+      "status": "translated",
+      "source_hash": 452749031,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_003",
+      "source": "ああ、そうだな。\n果穂も手伝ってくれて、ありがとうな",
+      "target": "Yeah, good idea.\nAnd thanks for helping me carry stuff, Kaho.",
+      "status": "translated",
+      "source_hash": 1371370561,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_004",
+      "source": "（買い出しに付き合ってくれた果穂に、\nなにか買ってあげよう……）",
+      "target": "(Since Kaho came along to help,\nI should get her a little something…)",
+      "status": "translated",
+      "source_hash": 1163408037,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_005",
+      "source": "ポテトチップス",
+      "target": "Potato chips",
+      "status": "translated",
+      "source_hash": 361990959,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_006",
+      "source": "アイス",
+      "target": "Ice cream",
+      "status": "translated",
+      "source_hash": 84348752,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_007",
+      "source": "缶コーヒー",
+      "target": "Canned coffee",
+      "status": "translated",
+      "source_hash": 1870268303,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_008",
+      "source": "果穂、買い出しに付き合ってくれたお礼だ。\n『ジャスティスⅤ』のカード付ポテトチップスだぞ",
+      "target": "Here, Kaho—for helping with the errands. Justice\nV potato chips with a bonus trading card!",
+      "status": "translated",
+      "source_hash": 2179528636,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_009",
+      "source": "いいんですか！？\nありがとうございます！　スッゴくうれしいですっ！",
+      "target": "Wait, really?!\nThank you so much! I'm suuuper happy!",
+      "status": "translated",
+      "source_hash": 1142015623,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Awesome! She looks thrilled…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_011",
+      "source": "果穂、今日買い出しに付き合ってくれたお礼だ。\nミルク味のアイスだぞ",
+      "target": "Here, Kaho—for helping with the errands today.\nHave some milk-flavored ice cream.",
+      "status": "translated",
+      "source_hash": 3526744243,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_012",
+      "source": "ありがとうございます、プロデューサーさん！\nでも、あたしミルク味は苦手なんです……",
+      "target": "Thank you, Producer-san! Um, I'm not\nreally good with milk flavor though…",
+      "status": "translated",
+      "source_hash": 760968182,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_013",
+      "source": "（しまった、果穂はミルク味が苦手だったか……）",
+      "target": "(Shoot, I forgot Kaho\ndoesn't like milk flavor…)",
+      "status": "translated",
+      "source_hash": 2608779755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_014",
+      "source": "果穂、買い出しのお礼だぞ。\n缶コーヒーは飲めるかな？",
+      "target": "Here, Kaho—thanks for the errands.\nCan you drink canned coffee?",
+      "status": "translated",
+      "source_hash": 187309300,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_015",
+      "source": "あ、ありがとうございます……！\n……す、スッゴく苦いです……",
+      "target": "Oh, th-thank you…!\n…I-It's suuuper bitter…",
+      "status": "translated",
+      "source_hash": 3868267487,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_06_016",
+      "source": "（しまった、他のものが良かったのか……）",
+      "target": "(Shoot, I should've picked something else…)",
+      "status": "translated",
+      "source_hash": 3495555477,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_001",
+      "source": "（次の仕事までに少し時間ができた。\nゲームセンターに来てみたが……）",
+      "target": "(We had some time before the next job,\nso we stopped by the arcade…)",
+      "status": "translated",
+      "source_hash": 2416040165,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_002",
+      "source": "果穂、どれかやってみたいものはあるか？",
+      "target": "See anything you want to try, Kaho?",
+      "status": "translated",
+      "source_hash": 2555565906,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_003",
+      "source": "クレーンゲームがやりたいです！\nでも、どれを取ろうか迷ってて……！",
+      "target": "I want to try a claw machine!\nI just can't decide which prize to go for…!",
+      "status": "translated",
+      "source_hash": 12465670,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_004",
+      "source": "（いくつかクレーンゲームがあるけど、\n果穂が喜びそうな景品は……）",
+      "target": "(There are a few claw machines here.\nWhich prize would Kaho like best…?)",
+      "status": "translated",
+      "source_hash": 2458001021,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_005",
+      "source": "お菓子",
+      "target": "Snacks",
+      "status": "translated",
+      "source_hash": 325295489,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_006",
+      "source": "ぬいぐるみ",
+      "target": "A plushie",
+      "status": "translated",
+      "source_hash": 1440577629,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_007",
+      "source": "カップ麺",
+      "target": "Cup noodles",
+      "status": "translated",
+      "source_hash": 531429151,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_008",
+      "source": "お菓子のやつはどうだ？\nそれならみんなで分けて食べられるだろ",
+      "target": "How about the snack machine?\nYou could share the treats with everyone.",
+      "status": "translated",
+      "source_hash": 411345096,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_009",
+      "source": "おかしっ！　みなさんと食べたら楽しそうです！\nねらってみますっ！",
+      "target": "Snacks! Sharing them with everyone sounds fun!\nI'm gonna go for it!",
+      "status": "translated",
+      "source_hash": 680941128,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Awesome! She looks thrilled…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_011",
+      "source": "あの犬のぬいぐるみ……なんかどうかな？",
+      "target": "What about… that dog plushie over there?",
+      "status": "translated",
+      "source_hash": 1156965890,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_012",
+      "source": "ワンちゃん……？　あ、あれですね！\nちょっとマメ丸に似てる気がします……！",
+      "target": "A doggy…? Oh, that one!\nIt kinda looks a little like Mamemaru…!",
+      "status": "translated",
+      "source_hash": 1242875354,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_013",
+      "source": "（ふう、少しは喜んでくれたみたいだ）",
+      "target": "(Phew, seems she liked that one all right.)",
+      "status": "translated",
+      "source_hash": 1975392592,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_014",
+      "source": "カップ麺とかどうかな？",
+      "target": "How about the cup noodles?",
+      "status": "translated",
+      "source_hash": 4162338559,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_015",
+      "source": "ラーメン……！　ちょっと取りにくそうだけど、\nちょうせんしてみますっ！",
+      "target": "Ramen…! It looks kinda tricky to grab,\nbut I'll give it a try!",
+      "status": "translated",
+      "source_hash": 4040510952,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_07_016",
+      "source": "（うーん、あまり喜んでくれなかったみたいだ……）",
+      "target": "(Hmm, she didn't seem too\nthrilled about that…)",
+      "status": "translated",
+      "source_hash": 1346126490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_001",
+      "source": "（仕事を終わらせて一息ついていたら、果穂が\n駆け寄ってきて、じゃんけんを挑んできた）",
+      "target": "(As I took a breather after work, Kaho ran up\nand challenged me to rock-paper-scissors.)",
+      "status": "translated",
+      "source_hash": 16921639,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_002",
+      "source": "どうしたんだ、果穂。\n急にじゃんけんだなんて？",
+      "target": "What's up, Kaho?\nWhy rock-paper-scissors all of a sudden?",
+      "status": "translated",
+      "source_hash": 55785110,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_003",
+      "source": "ヒーローがじゃんけんで戦ってて、カッコよくてっ！\nあたしもじゃんけんを練習したいです！",
+      "target": "The heroes fought with rock-paper-scissors\nand looked so cool! I wanna practice too!",
+      "status": "translated",
+      "source_hash": 2947854757,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_004",
+      "source": "（なるほど、ヒーローが。\nそれじゃあ、様子を見つつ……）",
+      "target": "(Aha, a hero thing. All right then,\nlet's see how this goes…)",
+      "status": "translated",
+      "source_hash": 933482260,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_005",
+      "source": "よし、それじゃあじゃんけんで戦おう。\nじゃーんけーん……",
+      "target": "Okay, let's battle it out!\nRock, paper, scissors…",
+      "status": "translated",
+      "source_hash": 2919516309,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_006",
+      "source": "勝ちを譲る",
+      "target": "Let her win",
+      "status": "translated",
+      "source_hash": 2766279163,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_007",
+      "source": "あいこにする",
+      "target": "Aim for a tie",
+      "status": "translated",
+      "source_hash": 2982655831,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_008",
+      "source": "勝ちに行く",
+      "target": "Play to win",
+      "status": "translated",
+      "source_hash": 625403901,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_009",
+      "source": "（果穂にヒーローの気分を味わってほしくて、\n勝ちを譲ったが……）",
+      "target": "(I threw the match so Kaho could feel\nlike a hero…)",
+      "status": "translated",
+      "source_hash": 2222943775,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_010",
+      "source": "やったー！\nヒーローじゃんけん、勝利ですっ！",
+      "target": "Yay! Hero rock-paper-scissors—\nvictory is mine!",
+      "status": "translated",
+      "source_hash": 188372520,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_011",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Awesome! She looks thrilled…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_012",
+      "source": "（あいこを狙ったぞ！）",
+      "target": "(I aimed for a tie!)",
+      "status": "translated",
+      "source_hash": 385794391,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_013",
+      "source": "あいこで……しょ！　あれっ、またです！\nえへへっ、楽しくなってきました……！",
+      "target": "Shoot—tie again! Whoa, another one!\nEhehe, this is getting fun…!",
+      "status": "translated",
+      "source_hash": 3997420571,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_014",
+      "source": "（ふう、どうやら喜んでくれたみたいだ）",
+      "target": "(Phew, looks like she had fun.)",
+      "status": "translated",
+      "source_hash": 3649559163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_015",
+      "source": "（勝ちに行ってしまったが……）",
+      "target": "(I went all out and beat her, and…)",
+      "status": "translated",
+      "source_hash": 2966494559,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_016",
+      "source": "あたしのヒーローパワーが\n足りなかったんですね……",
+      "target": "I guess my hero power\njust wasn't strong enough…",
+      "status": "translated",
+      "source_hash": 307191565,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_B_20_08_017",
+      "source": "（落ち込んでしまった！\n大人気なかったか、失敗したな……）",
+      "target": "(I bummed her out! That was childish of me…\nDefinitely blew it.)",
+      "status": "translated",
+      "source_hash": 2989700899,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_C_30_01_001",
+      "source": "（果穂の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Kaho finished work, we went out\nto unwind for a bit…)",
+      "status": "translated",
+      "source_hash": 1957101945,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_C_30_01_002",
+      "source": "（もうこんな時間か……。\n果穂も楽しんでくれたようだな）",
+      "target": "(Look at the time…\nSeems like Kaho had a great time, too.)",
+      "status": "translated",
+      "source_hash": 4030986359,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_C_30_01_003",
+      "source": "プロデューサーさん、今日はスッゴく\n楽しかったです！また一緒に気分転換しましょうっ！",
+      "target": "Producer-san, today was suuuper fun!\nLet's hang out again sometime!",
+      "status": "translated",
+      "source_hash": 3519635618,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "Idolchr_0403_C_30_01_004",
+      "source": "今日は最高の一日でしたっ。\n今度はみなさんと一緒にリフレッシュしましょう！",
+      "target": "Today was the best day ever!\nNext time, let's all go out and relax together!",
+      "status": "translated",
+      "source_hash": 3638287144,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_A_01_00_001",
+      "source": "あっ、プロデューサーさん！\nおはようございまーす！",
+      "target": "Oh, Producer-san!\nGood mooorning!",
+      "status": "translated",
+      "source_hash": 2498417593,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_A_01_00_002",
+      "source": "おはよう、今日も果穂は元気だな。\n最近、ルミナスの活動はどうだ？",
+      "target": "Morning! Full of energy as always, Kaho.\nHow have LUMINOUS activities been lately?",
+      "status": "translated",
+      "source_hash": 1116365366,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_A_01_00_003",
+      "source": "みなさん、本当に本当にスゴくて……\n毎日パワーを分けてもらってます……！",
+      "target": "Everyone is really, truly amazing…\nThey give me so much energy every single day!",
+      "status": "translated",
+      "source_hash": 2185583707,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_A_01_00_004",
+      "source": "おお、果穂がパワーをもらうなんて、\nそれはスッゴいな",
+      "target": "Whoa, if they're giving you energy,\nthey must be really something!",
+      "status": "translated",
+      "source_hash": 3777541105,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_A_01_00_005",
+      "source": "そうなんです！　だから、あたしもがんばります！\nそれで、みなさんとスゴいユニットを目指すんです！",
+      "target": "They are! That's why I'll give it my all too,\nso we can become an awesome unit together!",
+      "status": "translated",
+      "source_hash": 2077164839,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_A_01_00_006",
+      "source": "はは、それは楽しみだな。\nそれじゃあ、事務所に行こうか",
+      "target": "Haha, I can't wait to see it.\nShall we head to the office?",
+      "status": "translated",
+      "source_hash": 3109421672,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_A_01_00_007",
+      "source": "はいっ！　行きましょう！",
+      "target": "Yes! Let's go!",
+      "status": "translated",
+      "source_hash": 1602098835,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_001",
+      "source": "わぁ！　\nおはようございます、プロデューサーさんっ！",
+      "target": "Whoa!\nGood morning, Producer-san!",
+      "status": "translated",
+      "source_hash": 2384599729,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_002",
+      "source": "おはよう果穂。\n今日もフルパワーだな",
+      "target": "Morning, Kaho.\nAt full power again today, I see.",
+      "status": "translated",
+      "source_hash": 3632597238,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_003",
+      "source": "えへへっ！　そうだ、プロデューサーさん！\nこの前のジャスティスⅤ見ましたか？",
+      "target": "Ehehe! Oh, right—Producer-san!\nDid you see the latest Justice V?",
+      "status": "translated",
+      "source_hash": 1151609558,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_004",
+      "source": "まだ見れてないんだ、録画はしてあるんだけどな",
+      "target": "Not yet, though I've got it recorded.",
+      "status": "translated",
+      "source_hash": 1013826466,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_005",
+      "source": "そうなんですね……！　スッゴく面白かったので、\nプロデューサーさんとお話ししたいです……！",
+      "target": "Oh, gotcha…! It was suuuper good, so I really\nwanna talk about it with you, Producer-san!",
+      "status": "translated",
+      "source_hash": 2106168207,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_006",
+      "source": "ああ、わかった。\n今度話をしようか",
+      "target": "Yeah, you got it.\nLet's chat about it soon.",
+      "status": "translated",
+      "source_hash": 2215250114,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_007",
+      "source": "わーい！　じゃあ、事務所まで競走です！\nよーい、どんっ！",
+      "target": "Yay! Then it's a race to the office!\nReady, set, go!",
+      "status": "translated",
+      "source_hash": 2710028745,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_B_02_00_008",
+      "source": "（……は、走らなくてもいいと思うぞ……！）",
+      "target": "(…Y-You know we don't\nactually have to run…!)",
+      "status": "translated",
+      "source_hash": 2498493809,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_C_03_00_001",
+      "source": "プロデューサーさん、お帰りなさいっ！\nお仕事、お疲れさまですっ！",
+      "target": "Welcome back, Producer-san!\nGood work out there today!",
+      "status": "translated",
+      "source_hash": 3235168643,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_C_03_00_002",
+      "source": "あと、いつもプロデュースしてくれて、\nありがとうございます！",
+      "target": "Also, thank you so much for always being\nthere to produce me!",
+      "status": "translated",
+      "source_hash": 4088234442,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_C_03_00_003",
+      "source": "ありがとう、果穂。\nしかし……急に改まって、どうしたんだ？",
+      "target": "Thanks, Kaho.\nWait… why so formal all of a sudden?",
+      "status": "translated",
+      "source_hash": 296408986,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_C_03_00_004",
+      "source": "ジャスティスレッドが『感謝はちゃんと伝えよう！』\nって言ってたので……！　",
+      "target": "Justice Red said, \"Always make sure you\nexpress your gratitude!\" So…!",
+      "status": "translated",
+      "source_hash": 2966102389,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_C_03_00_005",
+      "source": "レッドはいいことを言うなあ……。ありがとう。\n俺は……果穂から、いつも勇気をもらってるよ",
+      "target": "Red speaks the truth… Thank you.\nTruth is, you always give me courage too, Kaho.",
+      "status": "translated",
+      "source_hash": 3078327153,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_C_03_00_006",
+      "source": "えへへっ！　もっともっと勇気をあげられるように\nがんばります！　よろしくお願いしますっ！",
+      "target": "Ehehe! I'll work hard so I can give you\neven more courage! Thank you for everything!",
+      "status": "translated",
+      "source_hash": 3244365738,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_C_03_00_007",
+      "source": "ああ、もちろんだ。\nこちらこそよろしく頼む！",
+      "target": "Of course.\nI'm counting on you too!",
+      "status": "translated",
+      "source_hash": 1064058164,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_D_01_00_001",
+      "source": "あっ、プロデューサーさんっ！\nおはようございます！",
+      "target": "Oh, Producer-san!\nGood morning!",
+      "status": "translated",
+      "source_hash": 1736853332,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_D_01_01_001",
+      "source": "おはようございますっ！　プロデューサーさんっ！\n今日も１日、がんばりましょうっ！",
+      "target": "Good morning, Producer-san!\nLet's give today everything we've got!",
+      "status": "translated",
+      "source_hash": 2651645976,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_E_02_00_001",
+      "source": "プロデューサーさん！\nお疲れさまでしたっ！",
+      "target": "Producer-san!\nGreat work today!",
+      "status": "translated",
+      "source_hash": 744161011,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "runintochr_0403_E_02_01_001",
+      "source": "プロデューサーさん！\n明日もよろしくお願いしますっ！",
+      "target": "Producer-san!\nLet's do our best again tomorrow!",
+      "status": "translated",
+      "source_hash": 2583186495,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_001",
+      "source": "（『ばはむーときっず』というＴＶ番組に、\n果穂が出演することが決まった……）",
+      "target": "(Kaho landed a spot on a TV show\ncalled \"Bahamut Kids\"…)",
+      "status": "translated",
+      "source_hash": 2219945994,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_002",
+      "source": "――リハーサル中――",
+      "target": "— During Rehearsal —",
+      "status": "translated",
+      "source_hash": 2507940969
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_003",
+      "source": "（子どもたちが、様々なチャレンジをする教育番組\nと聞いていたが……果穂の動きが固いな）",
+      "target": "(I heard it's an educational show where kids\ntake on challenges, but… Kaho looks stiff.)",
+      "status": "translated",
+      "source_hash": 2426606703,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_004",
+      "source": "プロデューサーさんっ！\nちょっと気になる事があるんです",
+      "target": "Producer-san!\nThere's something on my mind…",
+      "status": "translated",
+      "source_hash": 3319429732,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_005",
+      "source": "あたし、みなさんより背が高いから\n動きを合わせると、ひとりだけ目立っちゃって……",
+      "target": "I'm taller than all the other kids, so when I\nmove in sync with them, I stick out all alone…",
+      "status": "translated",
+      "source_hash": 2442493189,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_006",
+      "source": "そこは気にせず、\n果穂は果穂らしくすればいいと思うぞ",
+      "target": "Don't worry about that.\nJust be yourself, Kaho.",
+      "status": "translated",
+      "source_hash": 900745631,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_007",
+      "source": "あたしらしいって、どんなところですか？",
+      "target": "What does \"being myself\" mean, exactly?",
+      "status": "translated",
+      "source_hash": 2770490714,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_008",
+      "source": "果穂らしいところか。\nそうだなぁ……",
+      "target": "What makes you \"you,\" huh.\nLet's see…",
+      "status": "translated",
+      "source_hash": 2262327653,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_009",
+      "source": "レッドなところ",
+      "target": "Being like Red",
+      "status": "translated",
+      "source_hash": 80186760,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_010",
+      "source": "元気なところ",
+      "target": "Your bright energy",
+      "status": "translated",
+      "source_hash": 2281469545,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_011",
+      "source": "ワンコなところ",
+      "target": "Being like a puppy",
+      "status": "translated",
+      "source_hash": 527692014,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_012",
+      "source": "小学生なところ",
+      "target": "Being a grade-schooler",
+      "status": "translated",
+      "source_hash": 1509918780,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_013",
+      "source": "ヒーローのレッドみたいなところかな。\nみんなを引っ張って、挑戦する姿は果穂らしいよ",
+      "target": "How you're like Red, maybe. Leading the pack\nand taking on challenges—that's classic Kaho.",
+      "status": "translated",
+      "source_hash": 2132413593,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_014",
+      "source": "なるほど……リーダーですね！",
+      "target": "I get it… Like a leader!",
+      "status": "translated",
+      "source_hash": 1283871558,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_015",
+      "source": "初めましての人ばっかりだから、\nみなさん、きっと『きんちょう』してるんです！",
+      "target": "Since we're all meeting for the first time,\neveryone must be super nervous!",
+      "status": "translated",
+      "source_hash": 1848284005,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_016",
+      "source": "そんな時に、レッドみたいな人がいたら、\nきっと安心できると思います！　がんばります！",
+      "target": "Having someone like Red around would help\neveryone feel safe! I'll do my best!",
+      "status": "translated",
+      "source_hash": 4042074320,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_017",
+      "source": "（果穂のおかげで、子どもたちはみんな楽しんで\nチャレンジができた。収録は大成功！）",
+      "target": "(Thanks to Kaho, all the kids had fun with their\nchallenges. The taping was a huge success!)",
+      "status": "translated",
+      "source_hash": 2841233792,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_018",
+      "source": "（果穂は注目のキッズとして、ネットでも評判だ！\n大きく成長することができたぞ）",
+      "target": "(Kaho's getting buzz online as a standout kid!\nShe really grew from this experience.)",
+      "status": "translated",
+      "source_hash": 3431186527,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_019",
+      "source": "元気なところかな。まわりの子たちも、\n果穂の元気さがあれば、みんな元気になると思うぞ",
+      "target": "Your boundless energy. With your spirit around,\nall the other kids will perk right up too.",
+      "status": "translated",
+      "source_hash": 4125231454,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_020",
+      "source": "わかりました！\nみなさんに元気をあげられるように、がんばります！",
+      "target": "Got it! I'll do my best to\nshare my energy with everyone!",
+      "status": "translated",
+      "source_hash": 3077721735,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_021",
+      "source": "あたしの元気、プロデューサーさんにも届けるので\n見ててくださいっ！",
+      "target": "I'll send my energy to you too, Producer-san,\nso watch closely!",
+      "status": "translated",
+      "source_hash": 482083678,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_022",
+      "source": "（番組は、元気に動き回る個性豊かな子どもたちの\n挙動、ひとつひとつが話題になった……）",
+      "target": "(Every lively move from the colorful cast of\nkids became a big talking point on the show…)",
+      "status": "translated",
+      "source_hash": 359395964,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_023",
+      "source": "（子どもたちの笑顔を支えていたのは、果穂だと\n現場の人はよく理解してくれて、評判も良かった！）",
+      "target": "(The crew saw right away that Kaho was keeping\nthe kids smiling, and gave her rave reviews!)",
+      "status": "translated",
+      "source_hash": 2086584037,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_024",
+      "source": "ワンコなところがいいと思うぞ。ワンコみたいに、\nみんなについていって、信頼と愛情を示すとか",
+      "target": "How you're like a puppy. Following everyone's\nlead, showing trust and warmth—that vibe.",
+      "status": "translated",
+      "source_hash": 2796185769,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_025",
+      "source": "でも……みなさん初めましての人なので……。\n『しんらい』も『愛情』も難しいです……",
+      "target": "But… I just met everyone today… \"Trust\"\nand \"affection\" are kinda hard right off…",
+      "status": "translated",
+      "source_hash": 2028754481,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_026",
+      "source": "とにかく、みなさんについていってみます……！\nありがとうございますっ！",
+      "target": "Anyway, I'll try following everyone's lead…!\nThank you!",
+      "status": "translated",
+      "source_hash": 843571771,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_027",
+      "source": "（果穂はみんなを下支えして頑張っていたが、\n果穂の魅力は半減だった……俺のアドバイスミスだ）",
+      "target": "(Kaho tried supporting everyone from behind, but\nhid half her charm… Bad advice on my part.)",
+      "status": "translated",
+      "source_hash": 2816596250,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_028",
+      "source": "小学生なところを、そのまま表現できるのは、\n今の果穂のいいところだぞ",
+      "target": "Showing off your honest grade-schooler side\njust as you are is a big strength right now.",
+      "status": "translated",
+      "source_hash": 2929012148,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_029",
+      "source": "でも、番組に出る子はみなさん小学生です……！",
+      "target": "Wait, all the kids on the show are\nin grade school too…!",
+      "status": "translated",
+      "source_hash": 3287784262,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_030",
+      "source": "小学生なのが『あたしらしさ』だと、\n変なことになっちゃいます",
+      "target": "If being in grade school is \"my thing,\"\nwon't that be kinda weird?",
+      "status": "translated",
+      "source_hash": 1415234826,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_031",
+      "source": "それに、小学生なところって、\nどうやって見せたらいいんでしょうか……？",
+      "target": "Besides, how am I even supposed to\n\"act like a grade-schooler\"…?",
+      "status": "translated",
+      "source_hash": 781200019,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_032",
+      "source": "（果穂は遠慮してしまい、自分を出せなかった……。\n俺のアドバイスミスだ）",
+      "target": "(Kaho held back and couldn't let herself\nshine… That was bad advice on my part.)",
+      "status": "translated",
+      "source_hash": 1083881691,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_033",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_A_01_00_034",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a failure. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_001",
+      "source": "水着で写真さつえいなんて、スゴいです！",
+      "target": "Doing a swimsuit photoshoot is so cool!",
+      "status": "translated",
+      "source_hash": 1423904047,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_002",
+      "source": "グラビア撮影の依頼、そのものは嬉しいが……",
+      "target": "Getting a gravure shoot offer is flattering,\nbut…",
+      "status": "translated",
+      "source_hash": 4273211773,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_003",
+      "source": "……？\nプロデューサーさん……？",
+      "target": "…?\nProducer-san…?",
+      "status": "translated",
+      "source_hash": 212316519,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_004",
+      "source": "……編集さん、果穂はまだ小学生なんですよ",
+      "target": "…Mr. Editor, Kaho is\nstill in elementary school.",
+      "status": "translated",
+      "source_hash": 1839372059,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_005",
+      "source": "そうだったんですね、すみません……。\nすごくスタイルがいいので、お願いしたんですが……",
+      "target": "Oh, I had no idea—I'm so sorry…\nWith her great figure, I just assumed…",
+      "status": "translated",
+      "source_hash": 1890441209,
+      "speaker": "雑誌編集者"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_006",
+      "source": "あの、グラビアというより、レジャー施設の紹介風\nにするのは……いかがでしょうか？",
+      "target": "Um, instead of a gravure spread, how about\nframing it as a leisure park spotlight?",
+      "status": "translated",
+      "source_hash": 3328367229,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_007",
+      "source": "いいと思います！　果穂さんはスタイルだけでなく、\n人を惹きつける魅力がありますからね！",
+      "target": "That sounds great! Kaho-san has way more than\ngreat proportions—she's got real star power!",
+      "status": "translated",
+      "source_hash": 3016176825,
+      "speaker": "雑誌編集者"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_008",
+      "source": "はい！　その方向性でお願いします！",
+      "target": "Thank you! Let's go with that angle!",
+      "status": "translated",
+      "source_hash": 3615840099,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_009",
+      "source": "プロデューサーさん！\nあたしが着る水着も変わりますかっ？",
+      "target": "Producer-san!\nDoes that mean my swimsuit changes too?",
+      "status": "translated",
+      "source_hash": 2017486397,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_010",
+      "source": "果穂が着る水着か。\nそうだなぁ……",
+      "target": "What swimsuit you should wear, huh.\nLet's see…",
+      "status": "translated",
+      "source_hash": 2243062605,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_011",
+      "source": "水着の上に\nＴシャツを着る",
+      "target": "T-shirt over the swimsuit",
+      "status": "translated",
+      "source_hash": 1632531824,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_012",
+      "source": "ローティーン向けの\nかわいい水着",
+      "target": "Cute preteen swimsuit",
+      "status": "translated",
+      "source_hash": 1443448448,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_013",
+      "source": "ハイティーン向けの\nオシャレな水着",
+      "target": "Stylish older-teen suit",
+      "status": "translated",
+      "source_hash": 1140567591,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_014",
+      "source": "とてもセクシーな\n赤いビキニ",
+      "target": "A super-sexy red bikini",
+      "status": "translated",
+      "source_hash": 2013736539,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_015",
+      "source": "水着の上に、Ｔシャツを着るのはどうかな？\nその方が果穂のかわいさと元気さが伝わると思うんだ",
+      "target": "How about throwing a T-shirt over a swimsuit? I\nthink that'll show off your cute, lively charm.",
+      "status": "translated",
+      "source_hash": 3463856792,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_016",
+      "source": "わぁ……！\nスッゴくかわいいと思います！",
+      "target": "Whoa…!\nI think that sounds suuuper cute!",
+      "status": "translated",
+      "source_hash": 4102845585,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_017",
+      "source": "Ｔシャツ、あたしが選んでもいいですか？\nそれなら迷わないで選べますっ！",
+      "target": "Can I pick out the T-shirt myself?\nI won't even have to think twice about that!",
+      "status": "translated",
+      "source_hash": 2908516988,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_018",
+      "source": "ああ、いつも通り、自然にいられれば、\n果穂らしさが伝わって、いい仕事になると思うぞ！",
+      "target": "Sure! As long as you're comfortable and natural,\nyour charm will shine right through.",
+      "status": "translated",
+      "source_hash": 1393373917,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_019",
+      "source": "はいっ！　スッゴく楽しみです！\nさつえい、がんばりますっ！",
+      "target": "Yes! I'm suuuper excited!\nI'll give this shoot my all!",
+      "status": "translated",
+      "source_hash": 1953715995,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_020",
+      "source": "（活き活きとした表情で、自由に動く果穂の姿を\n撮影できて、雑誌編集者も大喜びだった）",
+      "target": "(Capturing Kaho moving freely with bright\nsmiles had the magazine editor thrilled.)",
+      "status": "translated",
+      "source_hash": 2848370051,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_021",
+      "source": "（果穂が紙面を飾った雑誌の売上も好調で、\nファンの間でもかわいいと好評だった！）",
+      "target": "(Sales of the issue featuring Kaho soared,\nand fans couldn't stop calling her adorable!)",
+      "status": "translated",
+      "source_hash": 171836589,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_022",
+      "source": "ローティーン向けのかわいい水着はどうかな？\n果穂と同世代の子が、お手本にできるしな",
+      "target": "How about a cute swimsuit for preteens?\nGirls your age can look up to it as style inspo.",
+      "status": "translated",
+      "source_hash": 474232693,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_023",
+      "source": "はい！　お姉さんが着るような水着は、\nあたしにはまだ着られません！",
+      "target": "Yeah! Grown-up swimsuits are still way\ntoo mature for me anyway!",
+      "status": "translated",
+      "source_hash": 625340591,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_024",
+      "source": "だから……学校のみんなと\n着れるような水着だったらうれしいですっ！",
+      "target": "So… I'd be happy in something I could wear\nwith my friends from school!",
+      "status": "translated",
+      "source_hash": 2932902850,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_025",
+      "source": "そうだな、同じ世代の憧れを集めていくのは、\nアイドルとしては王道だ！",
+      "target": "Right! Becoming someone your peers look up to\nis the classic idol path!",
+      "status": "translated",
+      "source_hash": 3100491437,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_026",
+      "source": "えへへっ。\nみんなのお手本になれるように、がんばりますっ！",
+      "target": "Ehehe.\nI'll do my best to be a great role model!",
+      "status": "translated",
+      "source_hash": 3694395486,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_027",
+      "source": "（スタイルとのギャップで、果穂らしいかわいらしさ\nとコケティッシュな魅力溢れる写真が撮れた！）",
+      "target": "(The contrast with her height gave the photos\nan irresistibly cute, playful Kaho charm!)",
+      "status": "translated",
+      "source_hash": 3974875346,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_028",
+      "source": "（果穂の健康的で元気な姿が、レジャー施設の\n魅力を伝えられただろう。いい仕事をした！）",
+      "target": "(Kaho's healthy, energetic vibe sold the leisure\npark's appeal completely. Great job!)",
+      "status": "translated",
+      "source_hash": 2475886820,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_029",
+      "source": "少し背伸びして、ハイティーン向けのオシャレな\n水着はどうかな？　果穂の新しい一面、ってことで",
+      "target": "What about stretching a bit with a stylish teen\nswimsuit? To show a fresh new side of you.",
+      "status": "translated",
+      "source_hash": 1929729909,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_030",
+      "source": "ハイティーン……って、お姉さんってことですよね？\nあたしが着たら、変じゃないですか……？",
+      "target": "Teen… like for big sisters, right?\nWouldn't it look weird on me…?",
+      "status": "translated",
+      "source_hash": 835564084,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_031",
+      "source": "こういうのは、\nルミナスのお姉さんたちに似合いそうです！",
+      "target": "Something like that would look way better\non the older girls in LUMINOUS!",
+      "status": "translated",
+      "source_hash": 2558091734,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_032",
+      "source": "そうか？\nこのぐらいなら……大丈夫な気がするけど……",
+      "target": "You think? Something like this feels like…\nit'd be fine, though…",
+      "status": "translated",
+      "source_hash": 1919708119,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_033",
+      "source": "わかりました！　プロデューサーさんが\nそう言ってくれるなら、着てみますねっ！",
+      "target": "Okay! If you say so, Producer-san,\nI'll give it a try!",
+      "status": "translated",
+      "source_hash": 1578928996,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_034",
+      "source": "（仕上がった写真は、大人っぽ過ぎてＮＧとなった。\n自分の判断が甘かった。果穂に申し訳ない……）",
+      "target": "(The final shots looked too mature and got\nvetoed. My bad call—I owe Kaho an apology…)",
+      "status": "translated",
+      "source_hash": 1289847918,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_035",
+      "source": "セクシーな赤いビキニはどうかな？\nこれだけあると悩んでしまうが……赤が好きだよな？",
+      "target": "What about a sexy red bikini? With so many\noptions it's tough, but… you like red, right?",
+      "status": "translated",
+      "source_hash": 1508927911,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_036",
+      "source": "真っ赤な水着……！\nスッゴくカッコいいですー！",
+      "target": "A bright red swimsuit…!\nIt's suuuper cool!",
+      "status": "translated",
+      "source_hash": 2961000352,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_037",
+      "source": "自分で赤とは言ってみたものの……。\nこれは……ビキニなんだよな……",
+      "target": "I may have been the one to suggest red…\nWait, this really is a bikini…",
+      "status": "translated",
+      "source_hash": 3479599682,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_038",
+      "source": "でもっ……！\n赤なので、これがいいです……！",
+      "target": "Still…!\nBecause it's red, I want this one…!",
+      "status": "translated",
+      "source_hash": 3050465166,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_039",
+      "source": "（果穂からすると、色はＯＫだったかもしれないが、\nやり過ぎでＮＧとなった。深く反省した……）",
+      "target": "(Kaho may have loved the color, but it crossed\nthe line and got vetoed. Huge regret on my end.)",
+      "status": "translated",
+      "source_hash": 2482321487,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_040",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_B_01_00_041",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a failure. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_001",
+      "source": "（今日は『ジャスティスⅤ＆ヤキニクマン』の、\nコラボヒーローショーだ）",
+      "target": "(Today's the \"Justice V & Yakiniku Man\"\ncrossover hero show.)",
+      "status": "translated",
+      "source_hash": 3305126553,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_002",
+      "source": "スゴいです！　ジャスティスレッドに\nヤキニクマンもでるんですね！",
+      "target": "Awesome! Both Justice Red and Yakiniku Man\nare going to be in this!",
+      "status": "translated",
+      "source_hash": 4126686769,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_003",
+      "source": "舞台袖にみんな集まっているからな。\nヒーローショーの監督が、もうすぐ来ると思うぞ",
+      "target": "Everyone's gathering in the wings. The hero\nshow director should be here any minute.",
+      "status": "translated",
+      "source_hash": 1513508820,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_004",
+      "source": "わぁ！　きんちょうしますっ！\nあのっ、あたしはどんな役なんですか？",
+      "target": "Whoa! I'm getting nervous!\nUm, what kind of role am I playing?",
+      "status": "translated",
+      "source_hash": 2410373107,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_005",
+      "source": "今日は特別な演出を、監督は考えているみたいだ。\n果穂と会って、演技を見てみたいと言っていたぞ",
+      "target": "Sounds like the director has a special scene\nin mind. He wants to meet you and see you act.",
+      "status": "translated",
+      "source_hash": 2961637741,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_006",
+      "source": "そうなんですね！　ちょっとドキドキします……！\nあたし、どんな演技をしたらいいと思いますか？",
+      "target": "Really?! My heart's pounding…!\nWhat kind of acting do you think I should do?",
+      "status": "translated",
+      "source_hash": 3802183126,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_007",
+      "source": "果穂がどんな演技をすればいいか、か。\nそうだな、こういう時は……",
+      "target": "What kind of role suits you, huh.\nLet's see, in a show like this…",
+      "status": "translated",
+      "source_hash": 1682832375,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_008",
+      "source": "ヒーローを\n助ける少女",
+      "target": "A girl who helps the hero",
+      "status": "translated",
+      "source_hash": 941901995,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_009",
+      "source": "ヒーローが通う\n食堂の看板娘",
+      "target": "Diner's signboard girl",
+      "status": "translated",
+      "source_hash": 1489577102,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_010",
+      "source": "ヒーローに\n助けられる少女",
+      "target": "A girl rescued by the hero",
+      "status": "translated",
+      "source_hash": 4173951766,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_011",
+      "source": "ただの通りすがりの\n少女Ａ",
+      "target": "Just a passerby, Girl A",
+      "status": "translated",
+      "source_hash": 1026729131,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_012",
+      "source": "ヒーローを助ける少女……なんてどうかな？\n果穂の良さはヒーロー側にあるからな！",
+      "target": "A girl who helps the hero—how about that?\nYour best side is pure hero spirit, after all!",
+      "status": "translated",
+      "source_hash": 874681021,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_013",
+      "source": "わぁ！　スッゴくやってみたいですっ！\n『ジャスティスⅤ』で学んだことを、やってみます！",
+      "target": "Whoa! I suuuper want to try that! I'll put\neverything I learned from Justice V to use!",
+      "status": "translated",
+      "source_hash": 167690981,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_014",
+      "source": "えへへ、ヒーローに近づけるチャンスですね！\nがんばってきますっ！",
+      "target": "Ehehe, it's my chance to stand next to a hero!\nI'll do my best!",
+      "status": "translated",
+      "source_hash": 2195686521,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_015",
+      "source": "（監督に気に入られた果穂は、急遽ヒーローの危機\nに現れる少女「果穂」として登場した）",
+      "target": "(The director loved Kaho, casting her on the\nspot as \"Kaho,\" a girl who saves the hero.)",
+      "status": "translated",
+      "source_hash": 2421607595,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_016",
+      "source": "（果穂の魅力がアピールでき、大いに盛り上がった！\nショーは大成功のうちに、幕を閉じた）",
+      "target": "(Kaho's charm stole the crowd and hyped up the\naudience! The show closed to huge applause.)",
+      "status": "translated",
+      "source_hash": 1608210153,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_017",
+      "source": "ヒーローが通う、食堂の看板娘はどうかな？\nゲストで出演しても、問題ない役がいいと思うぞ",
+      "target": "The signboard girl at the hero's favorite diner?\nA natural guest role that won't hurt the plot.",
+      "status": "translated",
+      "source_hash": 2678280146,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_018",
+      "source": "なるほど……！　ヤキニクマンも登場するので、\n食堂、スッゴくいいと思います！",
+      "target": "Ooh, I see…! Since Yakiniku Man's in it too,\na diner fits suuuper well!",
+      "status": "translated",
+      "source_hash": 431930441,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_019",
+      "source": "でも……「看板むすめ」ってなんですか？\n全身に看板がついた、ヒーローですか？",
+      "target": "Wait… what's a \"signboard girl\"?\nIs she a hero covered head-to-toe in signboards?",
+      "status": "translated",
+      "source_hash": 205304486,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_020",
+      "source": "看板娘は、お店で一番人気のある女の子のことだよ。\nまあ……ヒロインみたいなものかな？",
+      "target": "A signboard girl is the most popular girl\nworking at a shop. Kinda like… the heroine?",
+      "status": "translated",
+      "source_hash": 2592109351,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_021",
+      "source": "そ、そんな大役、あたしに出来るでしょうか……！？\nでも、せっかくなので、全力でがんばってきますっ！",
+      "target": "C-Could I really handle such a huge role…?!\nStill, I won't waste it—I'll give it my all!",
+      "status": "translated",
+      "source_hash": 2462666938,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_022",
+      "source": "（果穂の登場で、ヒーローショーは盛り上がった。\n果穂は元気すぎて、主役より目立ったものの好評だ）",
+      "target": "(Kaho's entrance fired up the crowd. She\noutshone the lead with energy—they loved it!)",
+      "status": "translated",
+      "source_hash": 2783909023,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_023",
+      "source": "（しかも監督が気に入り、看板でプロテクトされた\n『看板娘』という、サブヒーローの誕生が決定した）",
+      "target": "(The director loved it so much he spun off a\nsidekick armored in signs: \"Signboard Girl\"!)",
+      "status": "translated",
+      "source_hash": 4081985261,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_024",
+      "source": "ヒーローに助けられる少女はどうかな？\nゲストの王道のポジションだな",
+      "target": "How about a girl rescued by the hero?\nIt's the classic guest-star role.",
+      "status": "translated",
+      "source_hash": 3721514037,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_025",
+      "source": "はいっ！　その役、あたし、知ってます！\nでも……ヒーローを困らせちゃう役、ですよね……",
+      "target": "Yes! I know that kind of role! Except… isn't\nthat the part that gets the hero in trouble…?",
+      "status": "translated",
+      "source_hash": 3149993491,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_026",
+      "source": "まあ、助けられるのが、仕事みたいなものだからな。\nそういう役柄を、演じているということだ",
+      "target": "Well, getting rescued is basically the job.\nYou're just playing that part for the story.",
+      "status": "translated",
+      "source_hash": 1904406152,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_027",
+      "source": "……わかりました！\nヒーローを困らせないように、助けてもらいます！",
+      "target": "…Got it!\nI'll let him rescue me without causing trouble!",
+      "status": "translated",
+      "source_hash": 3299570432,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_028",
+      "source": "（結局、果穂はついヒーロー熱が出過ぎてしまい、\nヒーローを助けてしまった……。アドバイスミスだ）",
+      "target": "(In the end, Kaho's hero spirit took over and\nshe rescued the hero instead… Bad call by me.)",
+      "status": "translated",
+      "source_hash": 2947600184,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_029",
+      "source": "ただの通りすがりの少女Ａは、どうかな？\n当日参加でも、迷惑をかけずにすむんじゃないか",
+      "target": "How about just a random passerby, Girl A?\nLow risk for a same-day guest spot, right?",
+      "status": "translated",
+      "source_hash": 2317237205,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_030",
+      "source": "あ、あの……それって、ステージのはしから出て、\n反対側に消えていくだけ……ですよね？",
+      "target": "U-Um… isn't that where you just walk in\nfrom one side of the stage and walk right off?",
+      "status": "translated",
+      "source_hash": 1291848566,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_031",
+      "source": "それなら、あたしじゃなくても、\nだれでもできると思います……",
+      "target": "Anyone could do that…\nIt wouldn't even have to be me…",
+      "status": "translated",
+      "source_hash": 565180457,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_032",
+      "source": "誰でもできる役だから、当日抜擢でも、\n監督が安心できると思うんだ",
+      "target": "Because anyone can do it, the director won't\nhave to worry about a last-minute addition.",
+      "status": "translated",
+      "source_hash": 1154411805,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_033",
+      "source": "わかりました。プロデューサーさんが、\nそう言ってくれるなら、やってみます……！",
+      "target": "Okay… If you say so, Producer-san,\nI'll give it my best shot…!",
+      "status": "translated",
+      "source_hash": 3057739228,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_034",
+      "source": "（残念ながら、役をもらうことは出来なかった。\n監督は果穂の熱意を見たかったんだ……）",
+      "target": "(Unfortunately, she didn't get the part.\nThe director wanted to see Kaho's passion…)",
+      "status": "translated",
+      "source_hash": 489446469,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_035",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0403",
+      "key": "workchr_0403_C_01_00_036",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a failure. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    }
+  ]
+}

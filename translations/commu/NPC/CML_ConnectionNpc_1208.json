@@ -1,0 +1,1996 @@
+{
+  "schema_version": 1,
+  "category": "commu_npc_cml_connectionnpc_1208",
+  "description": "Extracted from UE4 Commu DataTable CML_ConnectionNpc_1208 (221 rows).",
+  "entries": [
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0001",
+      "source": "お～い、こっちこっち！！\nえーと……",
+      "target": "Heyyy, over here, over here!!\nUh, let's see…",
+      "status": "translated",
+      "source_hash": 86863235,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0002",
+      "source": "あ、はい！\nプロジェクトルミナスのプロデューサーです！",
+      "target": "Oh, yes!\nI'm the Producer for Project LUMINOUS!",
+      "status": "translated",
+      "source_hash": 811048404,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0003",
+      "source": "あ、そうそう。Ｐちゃんだ！",
+      "target": "Oh, right, right. P-chan!",
+      "status": "translated",
+      "source_hash": 1087818805,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0004",
+      "source": "Ｐちゃん、聞いてるよ。\nおたく、新しいユニット立ち上げたんだって？",
+      "target": "I've heard about you, P-chan.\nYou guys launched a new unit, right?",
+      "status": "translated",
+      "source_hash": 1918334199,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0005",
+      "source": "たしか、プロジェクト……\nキグナスだっけ？",
+      "target": "If I remember right, it was Project…\nCygnus, was it?",
+      "status": "translated",
+      "source_hash": 982291245,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0006",
+      "source": "あ、いえ、ルミナスですね……",
+      "target": "Ah, no, it's LUMINOUS…",
+      "status": "translated",
+      "source_hash": 3378702029,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0007",
+      "source": "あぁ、それそれ！\n複数の事務所のメンバーがいるんだって！？",
+      "target": "Ahh, that's the one!\nI hear you've got idols from multiple agencies!?",
+      "status": "translated",
+      "source_hash": 1074437627,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0008",
+      "source": "やっぱさぁ、事務所が違うと\nチームワークとかさぁ、大変だよねぇ……",
+      "target": "Man, with everyone from different agencies,\nteamwork and all that must be a real headache…",
+      "status": "translated",
+      "source_hash": 695406888,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0009",
+      "source": "でも頑張ってよ！\n期待してるからさっ！",
+      "target": "Still, give it your best!\nI'm counting on you guys!",
+      "status": "translated",
+      "source_hash": 1103000613,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0010",
+      "source": "ありがとうございます。\n期待していてください！",
+      "target": "Thank you very much.\nWe won't let you down!",
+      "status": "translated",
+      "source_hash": 1184341566,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0011",
+      "source": "プロジェクトキグナス！\nそのうち、ウチの番組にも出てよね～！",
+      "target": "Project Cygnus!\nYou gotta come on my show sometime soon～!",
+      "status": "translated",
+      "source_hash": 1359951971,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0012",
+      "source": "……は、はい。\nよろしくお願いします！",
+      "target": "…Y-Yes.\nThank you for the opportunity!",
+      "status": "translated",
+      "source_hash": 870852603,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0013",
+      "source": "でもさ、まずは実績作りが大事じゃん！？",
+      "target": "First though, building a track record\nis key, right!?",
+      "status": "translated",
+      "source_hash": 1649001428,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0014",
+      "source": "とりあえずさぁ、営業を頑張ってきてよ！\nじゃ、そんな感じでヨロシク～！",
+      "target": "For now, go hustle on some Work jobs!\nAnyway, catch ya later～!",
+      "status": "translated",
+      "source_hash": 3806751641,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0015",
+      "source": "（なんだか軽い人だったな……。\nけど、今後頼りになるかもしれない）",
+      "target": "(He seemed pretty flippant… Still, he\nmight be someone we can rely on later.)",
+      "status": "translated",
+      "source_hash": 3935247207,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0016",
+      "source": "（しかし、キグナスか……。有名にならないと、\n名前を憶えてもらえないのかもしれない）",
+      "target": "(Cygnus, though… Maybe people won't remember\nour name unless we become famous first.)",
+      "status": "translated",
+      "source_hash": 704412334,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_01_00_0017",
+      "source": "（もっと仕事で名前を売ってから会いに来よう！）",
+      "target": "(Let's make a bigger name for ourselves\nthrough work before coming back to see him!)",
+      "status": "translated",
+      "source_hash": 209615244,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0001",
+      "source": "取枡さん、おはようございます！",
+      "target": "Good morning, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 3719932383,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0002",
+      "source": "ああ、おはよう！\nえーと……",
+      "target": "Oh, morning!\nUh, let's see…",
+      "status": "translated",
+      "source_hash": 922697764,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0003",
+      "source": "プロジェクトルミナスのプロデューサーです",
+      "target": "I'm the Producer for Project LUMINOUS.",
+      "status": "translated",
+      "source_hash": 840661268,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0004",
+      "source": "そうだそうだ、Ｐちゃんだ！",
+      "target": "Right, right—P-chan!",
+      "status": "translated",
+      "source_hash": 710627429,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0005",
+      "source": "（なんか軽いデジャヴを感じるな……）",
+      "target": "(Why am I getting a slight sense of deja vu…?)",
+      "status": "translated",
+      "source_hash": 4063973962,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0006",
+      "source": "新しいユニットが頑張ってるって話、聞いたよ～。\nプロジェクト、えーと……ビーナス……？",
+      "target": "I've heard that new unit's working hard～.\nProject, uh… Venus…?",
+      "status": "translated",
+      "source_hash": 242232156,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0007",
+      "source": "……あの、『ルミナス』です",
+      "target": "…Um, it's \"LUMINOUS.\"",
+      "status": "translated",
+      "source_hash": 2079754108,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0008",
+      "source": "そうそう、それそれ！\n曲とかさぁ、キャッチーでいいカンジなんだって？",
+      "target": "Yeah, yeah, that one! I hear your songs\nare catchy and have a great vibe?",
+      "status": "translated",
+      "source_hash": 3450096232,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0009",
+      "source": "……まあ、今のうちに目をつけといて、\n将来もし売れたら、オレの先見性を……",
+      "target": "…Keep an eye on 'em now, and if they blow up,\nI'll brag about my eye for talent…",
+      "status": "translated",
+      "source_hash": 8671105,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0010",
+      "source": "え？　すみません。\nよく聞き取れなかったのですが……",
+      "target": "Huh? Excuse me.\nI couldn't quite catch that…",
+      "status": "translated",
+      "source_hash": 3635170595,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0011",
+      "source": "あっ、いや……タダの独り言だから、\n気にしない、気にしない。それより、今日は何？",
+      "target": "Oh, uh… Nothing, just talking to myself.\nDon't mind it! So, what brings you here today?",
+      "status": "translated",
+      "source_hash": 41574426,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0012",
+      "source": "はい、今日は営業活動の報告で\nこちらへ伺ったのですが……",
+      "target": "Yes, I came by today to report on\nour Work activities…",
+      "status": "translated",
+      "source_hash": 2479286165,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0013",
+      "source": "……ああ、そう言えばそんなコト言ってたっけ。\nんじゃ、コレ、報酬ってことで",
+      "target": "…Oh, right, I did mention that, didn't I?\nHere ya go—consider this your reward.",
+      "status": "translated",
+      "source_hash": 409539007,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0014",
+      "source": "とにかく頑張ってるって話は聞いてるんで！\n期待してるから、頑張ってね！　じゃっ！",
+      "target": "Anyway, I hear you're all working hard!\nI'm expecting big things, so keep at it! Later!",
+      "status": "translated",
+      "source_hash": 1335601944,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_02_00_0015",
+      "source": "（ルミナスの噂は広がってるみたいだな！\nこの調子で、もっと頑張っていこう！）",
+      "target": "(Sounds like word about LUMINOUS is\nspreading! Keep up this momentum!)",
+      "status": "translated",
+      "source_hash": 1025829132,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0001",
+      "source": "お疲れ様です、取枡さん！",
+      "target": "Good work today, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 868807806,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0002",
+      "source": "あ、えっと……",
+      "target": "Oh, um…",
+      "status": "translated",
+      "source_hash": 2214907428,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0003",
+      "source": "はい！　ルミナ……",
+      "target": "Yes! LUMINO—",
+      "status": "translated",
+      "source_hash": 3611123953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0004",
+      "source": "お！　今日は収録か何かなの？",
+      "target": "Oh! Are you here for a taping\nor something today?",
+      "status": "translated",
+      "source_hash": 3614366749,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0005",
+      "source": "あ、いえ、取枡さんに是非うちのアイドルの\nプロフィールを見ていただこうと思って……",
+      "target": "Oh, no, I was hoping you might take a look at\nour idols' profiles, Torimasu-san…",
+      "status": "translated",
+      "source_hash": 2585605077,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0006",
+      "source": "へぇ、そうなんだ。どれどれ……",
+      "target": "Huh, is that so? Let's see here…",
+      "status": "translated",
+      "source_hash": 1921130970,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0007",
+      "source": "う～ん……代わり映えしないカンジだねぇ……。\nこれじゃ数字、期待できないかなぁ～",
+      "target": "Hmm… They all feel kinda samey…\nI dunno if we can expect ratings with this～.",
+      "status": "translated",
+      "source_hash": 1531678853,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0008",
+      "source": "ぶっちゃけ、何ができる子かってのが\n知りたいんだよね～",
+      "target": "To be blunt, what I really want to know is\nwhat each girl can actually do～.",
+      "status": "translated",
+      "source_hash": 3387089243,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0009",
+      "source": "その子にしかできない事とかあったりするとさぁ、\nこっちとしても使いやすいワケよ～！",
+      "target": "If a girl has something only she can pull off,\nit makes her way easier for us to book～!",
+      "status": "translated",
+      "source_hash": 2367118062,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0010",
+      "source": "とりあえずさ、もうちょっと営業を頑張ってきてよ！",
+      "target": "For now, go hustle a bit more on Work!",
+      "status": "translated",
+      "source_hash": 840833176,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0011",
+      "source": "はい、わかりました！",
+      "target": "Yes, understood!",
+      "status": "translated",
+      "source_hash": 1327305460,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0012",
+      "source": "でもまっ、なんかあったらお願いするかもね～。\nじゃっ！",
+      "target": "Still, if anything comes up, I might call ya～.\nCatch ya later!",
+      "status": "translated",
+      "source_hash": 2202919113,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0013",
+      "source": "（その子にしかできない事か……）",
+      "target": "(Something only each girl can pull off, huh…)",
+      "status": "translated",
+      "source_hash": 3919100989,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0014",
+      "source": "（確かに、個性は重要だ）",
+      "target": "(He's right—individuality really matters.)",
+      "status": "translated",
+      "source_hash": 2824108387,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_03_00_0015",
+      "source": "（これからは、もっとみんなの個性を活かした\n仕事をしていこう！）",
+      "target": "(From now on, let's take jobs that\nlet everyone's strengths shine!)",
+      "status": "translated",
+      "source_hash": 3562916010,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0001",
+      "source": "お疲れ様です、取枡さん！",
+      "target": "Good work today, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 868807806,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0002",
+      "source": "やあ！　見たよ見たよ、ルミナスさんが出た企画！\nあんな子もいるんだね！",
+      "target": "Hey! I saw the show LUMINOUS was on!\nYou've got a girl like that, huh!",
+      "status": "translated",
+      "source_hash": 1522175108,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0003",
+      "source": "この前、オレが言ってたのはこういう事なんだよ～！\nああいう特徴のある子なら、数字が期待できるよね！",
+      "target": "That's what I meant～! Girls with a standout\nhook like that can pull in big ratings!",
+      "status": "translated",
+      "source_hash": 1991743925,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0004",
+      "source": "他が使う前にウチの番組で使いたいからさぁ～。\nそん時は、ユ・ウ・セ・ン・してよ～！",
+      "target": "I want 'em on my show first～.\nGive us p-r-i-o-r-i-t-y, okay～?",
+      "status": "translated",
+      "source_hash": 1108280898,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0005",
+      "source": "はい、わかりました！\n是非お願いします",
+      "target": "Yes, of course!\nWe would love to!",
+      "status": "translated",
+      "source_hash": 903669493,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0006",
+      "source": "それで、今日は営業活動の報告で\nこちらへ伺ったのですが……",
+      "target": "So, I actually stopped by today to report\non our Work activities…",
+      "status": "translated",
+      "source_hash": 1104723215,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0007",
+      "source": "……ああ、そう言えばそんなコト言ってたっけ。\nはいコレ、報酬ってことで",
+      "target": "…Oh, right, I did say something like that.\nHere you go—consider this your reward.",
+      "status": "translated",
+      "source_hash": 3765258482,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0008",
+      "source": "頑張ってるルミナス、期待しちゃうよ～\nまたね、ルミナスの……",
+      "target": "LUMINOUS is killing it—I've got high hopes～.\nSee ya later, LUMINOUS's…",
+      "status": "translated",
+      "source_hash": 1549903929,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0009",
+      "source": "……ルミナスのプロデューサーです",
+      "target": "…I'm the Producer for LUMINOUS.",
+      "status": "translated",
+      "source_hash": 617751691,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0010",
+      "source": "そうそう、Ｐちゃんだった！\nじゃ！",
+      "target": "Right, right, it was P-chan!\nLater!",
+      "status": "translated",
+      "source_hash": 2217730168,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_04_00_0011",
+      "source": "（ルミナスの名前、覚えてくれたみたいだ！\n頑張った甲斐があったぞ！）",
+      "target": "(Looks like he finally remembered LUMINOUS's\nname! All that hard work paid off!)",
+      "status": "translated",
+      "source_hash": 3189442629,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0001",
+      "source": "お世話になってます、取枡さん！",
+      "target": "Thank you for your continued\nsupport, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 1165211449,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0002",
+      "source": "お！　ルミナスの……え～っと……",
+      "target": "Oh! It's LUMINOUS's… uuh…",
+      "status": "translated",
+      "source_hash": 2866339499,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0003",
+      "source": "ルミナスのプロデューサーです……",
+      "target": "I'm LUMINOUS's Producer…",
+      "status": "translated",
+      "source_hash": 1051366926,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0004",
+      "source": "あ、そうそうＰちゃんだ。\nルミナスのこの前のラジオ、良かったじゃん！",
+      "target": "Ah, right, right, P-chan!\nThat radio show LUMINOUS did recently was great!",
+      "status": "translated",
+      "source_hash": 2631935875,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0005",
+      "source": "聴いてくれたんですか？\nありがとうございます！",
+      "target": "You listened to it?\nThank you so much!",
+      "status": "translated",
+      "source_hash": 3580041566,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0006",
+      "source": "ところで今度、取枡さんが特番を担当すると聞いて、\n是非うちのルミナスを、と思い伺ったのですが……",
+      "target": "I heard you're directing a special soon,\nso I came hoping you'd consider LUMINOUS…",
+      "status": "translated",
+      "source_hash": 1653357797,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0007",
+      "source": "今度の特番かぁ……。実は生放送でさ。\n編集効かないし、実力ないと厳しいんだよねぇ～",
+      "target": "That upcoming special… It's live. No editing\nto save ya, so it's tough without real chops～.",
+      "status": "translated",
+      "source_hash": 1154484944,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0008",
+      "source": "だから、今のルミナスだと数字とれないんだよねぇ。\nもうちょっと他で経験積んできてよ、トークとかさぁ",
+      "target": "Right now, LUMINOUS won't pull ratings～.\nGo build more experience first—banter and all.",
+      "status": "translated",
+      "source_hash": 3819736730,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0009",
+      "source": "もーっと営業やって、ばっちり経験積んできてよ！\nそしたら、声かけるからさっ！",
+      "target": "Do way more Work and polish your chops first!\nOnce you do, I'll give you a call!",
+      "status": "translated",
+      "source_hash": 3759543657,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0010",
+      "source": "はい、わかりました！\nしっかり経験を積んでから、またお伺いします",
+      "target": "Yes, understood!\nWe'll build up solid experience and come back.",
+      "status": "translated",
+      "source_hash": 1348715214,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0011",
+      "source": "オッケー、よろしく～。\nじゃ、次の収録があるんで！",
+      "target": "Okay, sounds good～.\nGotta run—I've got another taping!",
+      "status": "translated",
+      "source_hash": 1761363275,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0012",
+      "source": "（トークか……\n確かに、生放送では必要だよな……）",
+      "target": "(Banter skills, huh… He's right—that's\nessential for a live broadcast.)",
+      "status": "translated",
+      "source_hash": 260739235,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_05_00_0013",
+      "source": "（今後はそういう事も意識して、仕事をしていこう）",
+      "target": "(I'll keep that in mind for\nthe jobs we take from now on.)",
+      "status": "translated",
+      "source_hash": 2726881229,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0001",
+      "source": "あ、Ｐちゃん！",
+      "target": "Oh, P-chan!",
+      "status": "translated",
+      "source_hash": 3200565786,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0002",
+      "source": "取枡さん、おはようございます！",
+      "target": "Good morning, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 3719932383,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0003",
+      "source": "（やっと俺のことを覚えてもらえたみたいだ！）",
+      "target": "(Looks like he finally remembers who I am!)",
+      "status": "translated",
+      "source_hash": 403940593,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0004",
+      "source": "この前の放送見たよ～。\nみんなばっちりトークできてたじゃん！",
+      "target": "I caught your recent broadcast～.\nEvery single girl nailed the banter!",
+      "status": "translated",
+      "source_hash": 3849114866,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0005",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0006",
+      "source": "Ｐちゃん、分かってきたね！\nＴＶが求めてる事、つかんできたんじゃない？",
+      "target": "You're really getting the hang of this, P-chan!\nFiguring out what TV wants, aren't ya?",
+      "status": "translated",
+      "source_hash": 2858938123,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0007",
+      "source": "コレなら数字、期待できるかもね。\nこの敏腕プロデューサー！！",
+      "target": "With chops like that, you might actually pull\nnumbers. You hotshot Producer, you!!",
+      "status": "translated",
+      "source_hash": 574585040,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0008",
+      "source": "オレ、ちょっと応援したくなったなぁ。\nじゃ、収録あるからまた！",
+      "target": "Man, I'm starting to wanna root for you guys～.\nAnyway, I've got a taping, so catch ya later!",
+      "status": "translated",
+      "source_hash": 2854597990,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0009",
+      "source": "あっ、すみません！　今日は営業活動の報告で\nこちらへ伺ったのですが……",
+      "target": "Oh, excuse me! I actually came by today\nto report on our Work activities…",
+      "status": "translated",
+      "source_hash": 3598649725,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0010",
+      "source": "……ああ、そう言えばそんなコト言ってたっけ。\nはい、ご苦労さん！　コレ、報酬ってことで！",
+      "target": "…Oh, right, I did say that, didn't I?\nHere, good work! Consider this your reward!",
+      "status": "translated",
+      "source_hash": 1422339144,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0011",
+      "source": "んじゃ、また！",
+      "target": "Alright, see ya around!",
+      "status": "translated",
+      "source_hash": 2109644669,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_06_00_0012",
+      "source": "（みんなのやってきた事が評価されてるな。\n頑張った甲斐があったぞ！）",
+      "target": "(Everyone's hard work is getting recognized.\nAll that effort was totally worth it!)",
+      "status": "translated",
+      "source_hash": 822956134,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0001",
+      "source": "おーい、Ｐちゃん！",
+      "target": "Heyyy, P-chan!",
+      "status": "translated",
+      "source_hash": 4031684314,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0002",
+      "source": "取枡さん、おはようございます！",
+      "target": "Good morning, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 3719932383,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0003",
+      "source": "ライブの映像、見たよ！\nいいじゃん、ルミナス！",
+      "target": "I saw footage of your Live show!\nLooking good, LUMINOUS!",
+      "status": "translated",
+      "source_hash": 1891377710,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0004",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0005",
+      "source": "これは、数字、出ちゃうんじゃない？\n初の冠番組は、ウチでやらせてよ！",
+      "target": "At this rate, won't they pull huge numbers?\nLet my station do their first headline TV show!",
+      "status": "translated",
+      "source_hash": 1940214986,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0006",
+      "source": "えっ、冠番組ですか？　是非お願いします！\nそれで、さっそくお話をお聞きしたいのですが……",
+      "target": "Huh, a headline show?! We'd love to!\nSo, I'd like to hear the details right away if—",
+      "status": "translated",
+      "source_hash": 1646817695,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0007",
+      "source": "まぁまぁ、Ｐちゃん、落ち着いてよ。\nゆくゆくはって話だよ",
+      "target": "Whoa, whoa, P-chan, calm down there.\nI mean down the road, eventually.",
+      "status": "translated",
+      "source_hash": 1388677847,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0008",
+      "source": "あ、すいません……。\n嬉しくて、つい気が逸ってしまいました",
+      "target": "Ah, I'm sorry…\nI got so happy I jumped the gun a bit.",
+      "status": "translated",
+      "source_hash": 1536296356,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0009",
+      "source": "でもまっ、ルミナスがしっかり結果出していけば、\n色々な企画に名前が挙がるようになるからさ",
+      "target": "If LUMINOUS keeps getting results, their\nname'll pop up for all kinds of shows.",
+      "status": "translated",
+      "source_hash": 3306868812,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0010",
+      "source": "そのためにも、営業活動は大切だよ。\nコツコツとやっていかなきゃ！",
+      "target": "That's why Work is so important.\nYou gotta keep plugging away, step by step!",
+      "status": "translated",
+      "source_hash": 2943510988,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0011",
+      "source": "はい、わかりました！",
+      "target": "Yes, understood!",
+      "status": "translated",
+      "source_hash": 1327305460,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0012",
+      "source": "これからも気を抜かず仕事してよ～。\n俺も何かあったら声かけるからさ！　じゃっ、また",
+      "target": "Keep your focus and stay on the grind～.\nI'll reach out if anything comes up! Later!",
+      "status": "translated",
+      "source_hash": 1740122474,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0013",
+      "source": "（ちょっと、焦ってしまったな……。\nでも、ちゃんと見ててくれる人もいるんだな）",
+      "target": "(I got a little ahead of myself there… Still,\nit's reassuring to know people are watching.)",
+      "status": "translated",
+      "source_hash": 3721900012,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_07_00_0014",
+      "source": "（すぐに結果は出ないだろうけど、\n地道にしっかり仕事していこう）",
+      "target": "(Results won't come overnight, so let's keep\nputting in steady, solid work.)",
+      "status": "translated",
+      "source_hash": 460363669,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0001",
+      "source": "おーい、Ｐちゃん、こっちこっち！",
+      "target": "Heyyy, P-chan, over here!",
+      "status": "translated",
+      "source_hash": 9666325,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0002",
+      "source": "取枡さん、おはようございます！",
+      "target": "Good morning, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 3719932383,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0003",
+      "source": "プロジェクトルミナス、\nここんとこ、ずいぶん忙しそうじゃない！",
+      "target": "Project LUMINOUS has been looking\npretty busy lately, huh!",
+      "status": "translated",
+      "source_hash": 2849624104,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0004",
+      "source": "はい！　\n地道にですが、おかげさまでなんとかやってます",
+      "target": "Yes! It's been steady going, but thanks to\neveryone's support, we're managing!",
+      "status": "translated",
+      "source_hash": 1580981337,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0005",
+      "source": "千里の道も一歩からっていうじゃ～ん！　ソレ重要！",
+      "target": "A journey of a thousand miles begins with\na single step, right～? Super important!",
+      "status": "translated",
+      "source_hash": 4097180738,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0006",
+      "source": "……オレ、会社にもルミナス、プッシュしてるから",
+      "target": "…I'm pushing LUMINOUS at\nmy station too, y'know.",
+      "status": "translated",
+      "source_hash": 3651155462,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0007",
+      "source": "あの、取枡さん。今日は営業活動の報告で\nこちらへ伺ったのですが……",
+      "target": "Um, Torimasu-san. I actually came by today\nto report on our Work activities…",
+      "status": "translated",
+      "source_hash": 1441069499,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0008",
+      "source": "……ああ、そう言えばそんなコト言ってたっけ。\nいやぁ、ご苦労さん！　コレ、報酬ってことで！",
+      "target": "…Oh, right, I did say that, didn't I?\nHey, great work out there! Here's your reward!",
+      "status": "translated",
+      "source_hash": 251182378,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0009",
+      "source": "んじゃ、またね！",
+      "target": "Well then, see ya later!",
+      "status": "translated",
+      "source_hash": 2711215929,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_08_00_0010",
+      "source": "（よかった、取枡さんにも認められてきたみたいだ。\nこれからも気を引き締めて頑張っていかないとな！）",
+      "target": "(Great—Torimasu-san's starting to recognize\nus. Let's stay sharp and keep it up!)",
+      "status": "translated",
+      "source_hash": 2017834808,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0001",
+      "source": "おお、Ｐちゃん！\nちょうど連絡しようかと思ってたんだよね",
+      "target": "Oh, P-chan!\nI was actually just thinking of calling you.",
+      "status": "translated",
+      "source_hash": 3389414175,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0002",
+      "source": "おはようございます、取枡さん！\n……それで、連絡というのは？",
+      "target": "Good morning, Torimasu-san!\n…So, what did you want to talk about?",
+      "status": "translated",
+      "source_hash": 2302697611,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0003",
+      "source": "んー、実は、来年に音楽特番が組まれるんだけどさ、\n目玉にルミナスの参加メンバーを、って考えてるんだ",
+      "target": "We're planning a music special next year,\nand I'm pitching LUMINOUS as the centerpiece.",
+      "status": "translated",
+      "source_hash": 4029085628,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0004",
+      "source": "ほ、本当ですか！？\nありがとうございます！",
+      "target": "R-Really?!\nThank you so much!",
+      "status": "translated",
+      "source_hash": 3998921872,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0005",
+      "source": "でも、まだ企画段階。決まりってわけじゃないんだ。\nオレは数字取れるよってプッシュしてるんだけどね",
+      "target": "Still in planning—nothing's set in stone.\nI'm pushing you'll pull numbers, though.",
+      "status": "translated",
+      "source_hash": 3726228038,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0006",
+      "source": "他のスタッフからも声が挙がれば、\n進めやすいんだけど……",
+      "target": "If other staff start speaking up for you too,\nit'll be a lot easier to get greenlit…",
+      "status": "translated",
+      "source_hash": 3464102447,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0007",
+      "source": "わかりました、取枡さんの期待に\n応えられるように頑張ります！",
+      "target": "Understood! We'll give it our all so we can\nlive up to your expectations, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 2092486091,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0008",
+      "source": "Ｐちゃんだから教えるけどさ……。\n……あ、もっと近くに来てくんない？",
+      "target": "Since it's you, P-chan, I'll let you in on a\ntip… …Hey, lean in a little closer, wouldja?",
+      "status": "translated",
+      "source_hash": 1744897344,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0009",
+      "source": "は、はい……",
+      "target": "Y-Yes, sir…",
+      "status": "translated",
+      "source_hash": 3864744218,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0010",
+      "source": "この業界、いつどこで何が仕事に結びつくか\nわからない。日々の活動が全て仕事に繋がってるんだ",
+      "target": "You never know where a gig'll come from.\nEvery single day's activities lead to work.",
+      "status": "translated",
+      "source_hash": 2435688145,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0011",
+      "source": "アイドルとプロデューサー、お互いがそれを理解して\n意識していかないとダメだよ",
+      "target": "Both idol and Producer have to understand that\nand stay mindful of it, or it won't work.",
+      "status": "translated",
+      "source_hash": 1041617824,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0012",
+      "source": "アドバイス、ありがとうございます",
+      "target": "Thank you for the advice.",
+      "status": "translated",
+      "source_hash": 213058996,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0013",
+      "source": "とにかく、いっぱい営業やって\n日々の活動から、繋げていかなきゃね！",
+      "target": "Anyway, take on tons of Work and build those\nconnections from your daily grind!",
+      "status": "translated",
+      "source_hash": 1212729784,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0014",
+      "source": "はい、わかりました！",
+      "target": "Yes, understood!",
+      "status": "translated",
+      "source_hash": 1327305460,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0015",
+      "source": "オレ以外からも声が挙がるように、頑張って！\n期待してるから！　じゃ！",
+      "target": "Work hard so people besides me speak up for you!\nI'm counting on ya! Later!",
+      "status": "translated",
+      "source_hash": 1296729348,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0016",
+      "source": "（日々の活動が、全て仕事に繋がるか……）",
+      "target": "(Every single day's activities connect to future\njobs, huh…)",
+      "status": "translated",
+      "source_hash": 3447099213,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_09_00_0017",
+      "source": "（確かに、お互いがそれを理解して\n頑張らないとダメだな……）",
+      "target": "(He's right. Both the idols and I need to keep\nthat in mind and give it our all…)",
+      "status": "translated",
+      "source_hash": 1421046415,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0001",
+      "source": "おはようございます、取枡さん！",
+      "target": "Good morning, Torimasu-san!",
+      "status": "translated",
+      "source_hash": 4204090715,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0002",
+      "source": "お、Ｐちゃん！　おっはよ～！\n最近頑張ってるみたいじゃん",
+      "target": "Oh, P-chan! Mornin'～!\nSounds like you've been killing it lately!",
+      "status": "translated",
+      "source_hash": 3908384214,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0003",
+      "source": "ルミナスを推す声、他からも挙がってるよ！\nこのまま行けば音楽特番の目玉の話、行けそうだよ！",
+      "target": "Other folks are backing LUMINOUS too now! At\nthis rate, that music special spotlight is a go!",
+      "status": "translated",
+      "source_hash": 707199348,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0004",
+      "source": "それは良かったです！\nありがとうございます",
+      "target": "That's wonderful news!\nThank you so much!",
+      "status": "translated",
+      "source_hash": 1425634233,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0005",
+      "source": "それで取枡さん、今日は営業活動の報告で\nこちらへ伺ったのですが……",
+      "target": "So, Torimasu-san, I stopped by today to\nreport on our Work activities…",
+      "status": "translated",
+      "source_hash": 1966525218,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0006",
+      "source": "うんうん、わかってるって！　いやぁ、ご苦労さん！\nんじゃ、コレ、報酬ってことで！",
+      "target": "Yeah, yeah, I know! Man, awesome work out there!\nHere ya go—consider this your reward!",
+      "status": "translated",
+      "source_hash": 593083992,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0007",
+      "source": "あとは、『スターリットシーズン』を成功させて、\n勢いそのままに音楽特番へと雪崩れ込む！",
+      "target": "All that's left is to nail \"Starlit Season\" and\nride that momentum straight into the special!",
+      "status": "translated",
+      "source_hash": 521889448,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0008",
+      "source": "……で、『スターリットシーズン』大丈夫なワケ？\n勢いってさ、ものすご～く大事なんだよね",
+      "target": "…So, \"Starlit Season\" is gonna go fine, right?\nMomentum is suuuper important, y'know.",
+      "status": "translated",
+      "source_hash": 1790651560,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0009",
+      "source": "もちろん、必ず成功させてみせます！\n期待していてください",
+      "target": "Of course—we'll make it a success no\nmatter what! Please look forward to it.",
+      "status": "translated",
+      "source_hash": 2732166609,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0010",
+      "source": "ん～、いいねいいね！\nこれは数、取れるな！　よし！",
+      "target": "Mm～, nice, nice!\nOh yeah, this is gonna pull numbers! Awesome!",
+      "status": "translated",
+      "source_hash": 3569073051,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0011",
+      "source": "やっぱルミナスはすごいよ！\n……へへっ、オレの先見性もね……",
+      "target": "LUMINOUS really is amazing!\n…Heheh, and so was my eye for talent…",
+      "status": "translated",
+      "source_hash": 1094659628,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0012",
+      "source": "あの、ルミナスがどうかしましたか？",
+      "target": "Um, did something happen with LUMINOUS?",
+      "status": "translated",
+      "source_hash": 1633765364,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0013",
+      "source": "いやぁ～Ｐちゃん！　オレたちルミナス仲間だろ！\nこれからもよろしく頼むよ！！",
+      "target": "Aw, come on, P-chan! We're LUMINOUS buddies now!\nLooking forward to working with ya!!",
+      "status": "translated",
+      "source_hash": 1034670939,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0014",
+      "source": "はい、もちろんです！\nルミナスをよろしくお願いいたします！",
+      "target": "Yes, of course!\nPlease continue taking care of LUMINOUS!",
+      "status": "translated",
+      "source_hash": 1297746162,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_A_10_00_0015",
+      "source": "（音楽特番か、楽しみだな。でも、まずは\n『スターリットシーズン』を成功させないと！）",
+      "target": "(A music special—I can't wait! First though,\nwe have to make \"Starlit Season\" a success!)",
+      "status": "translated",
+      "source_hash": 2671536370,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0001",
+      "source": "あれ、取枡さんじゃないですか？",
+      "target": "Huh? Aren't you Torimasu-san?",
+      "status": "translated",
+      "source_hash": 1094249189,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0002",
+      "source": "あ、Ｐちゃん！",
+      "target": "Oh, P-chan!",
+      "status": "translated",
+      "source_hash": 3200565786,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0003",
+      "source": "取枡さんとＴＶ局以外で会うのはめずらしいですね。\nお仕事ですか？",
+      "target": "It's rare to run into you outside the\nTV station. Are you out on business?",
+      "status": "translated",
+      "source_hash": 1746533247,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0004",
+      "source": "そうなんだよ、ＡＤがヘマしちゃってさ、\n菓子折り持って謝りにって……",
+      "target": "Yeah, an AD messed up big time, so I'm bringing\na box of sweets to apologize…",
+      "status": "translated",
+      "source_hash": 3243281100,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0005",
+      "source": "まぁ、それもあったんだけど\nちょっと、Ｐちゃんにも用事があってさ",
+      "target": "Well, that's part of it, but I actually had\nsome business with you too, P-chan.",
+      "status": "translated",
+      "source_hash": 260936966,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0006",
+      "source": "えっと、何の用事でしょうか？",
+      "target": "Oh, um, what kind of business?",
+      "status": "translated",
+      "source_hash": 623166239,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0007",
+      "source": "前に、７６５プロさんとやった特番があって、\nその時作ったポスターがすごく好評でね～",
+      "target": "Remember that special we did with 765Pro before?\nThe poster we made for it got rave reviews～.",
+      "status": "translated",
+      "source_hash": 2678876355,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0008",
+      "source": "でも、そのポスターって超プレミアでさ\nもう全く手に入らないワケよ",
+      "target": "That poster's ultra-rare now, though—you\nbasically can't get your hands on it anywhere.",
+      "status": "translated",
+      "source_hash": 3654977324,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0009",
+      "source": "……もしかして、あのポスターですか？\n系列局でしか出回らなかったっていう……",
+      "target": "…Wait, do you mean THAT poster? The one\nonly circulated among affiliate stations…?",
+      "status": "translated",
+      "source_hash": 627916104,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0010",
+      "source": "作成した数が限られていて、関係者でも手に\n入らなかったとかで、うちにも回ってこなかったはず",
+      "target": "So few were printed that even staff couldn't\nget one—none ever made it to our office either.",
+      "status": "translated",
+      "source_hash": 1201394303,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0011",
+      "source": "しか～し！\n今、ここにそのポスターが！！",
+      "target": "Howev～er!\nThat very poster is right here, right now!!",
+      "status": "translated",
+      "source_hash": 2477449784,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0012",
+      "source": "おおっ！",
+      "target": "Whoa!!",
+      "status": "translated",
+      "source_hash": 4174177117,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0013",
+      "source": "こういう仕事してると\n手に入ったりするんだよね",
+      "target": "When you work in this industry long enough,\nyou manage to snag things like this.",
+      "status": "translated",
+      "source_hash": 320540654,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0014",
+      "source": "それでさ、Ｐちゃん頑張ってるし、\nこれをあげようかと思って",
+      "target": "So, since you've been busting your tail, P-chan,\nI figured I'd give it to you.",
+      "status": "translated",
+      "source_hash": 3144422187,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0015",
+      "source": "えっ、そんな貴重なものを\nもらっていいんですか？",
+      "target": "Wait, are you sure I can take\nsomething this precious?",
+      "status": "translated",
+      "source_hash": 429247025,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0016",
+      "source": "こういうのは、本当に必要だと思ってる人が\n持ってた方がいいと思うんだよね",
+      "target": "Stuff like this belongs with someone who\ntruly appreciates how valuable it is.",
+      "status": "translated",
+      "source_hash": 1704243324,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0017",
+      "source": "だから、Ｐちゃんが持ってた方が……\nっていうか",
+      "target": "So you're better off holding onto it…\nOr rather—",
+      "status": "translated",
+      "source_hash": 280105444,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0018",
+      "source": "これからもヨロシク！！\nって事であげちゃうワケ！",
+      "target": "Consider it a \"let's keep doing great things!!\"\npresent from me!",
+      "status": "translated",
+      "source_hash": 2388194344,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0019",
+      "source": "ありがとうございます！\n大事にします",
+      "target": "Thank you so much!\nI'll treasure it.",
+      "status": "translated",
+      "source_hash": 1383483975,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0020",
+      "source": "じゃ、そんな感じで～！",
+      "target": "Welp, catch ya around～!",
+      "status": "translated",
+      "source_hash": 2082239026,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_01_00_0021",
+      "source": "（……貴重なポスターだ。\n事務所に飾って大切にしよう！）",
+      "target": "(…What an incredible poster. I'll put it\nup in the office and take good care of it!)",
+      "status": "translated",
+      "source_hash": 50796631,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0001",
+      "source": "お～い、Ｐちゃん！",
+      "target": "Heyyy, P-chan!",
+      "status": "translated",
+      "source_hash": 1448258732,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0002",
+      "source": "あ、お疲れ様です、取枡さん。\n今日はどうされたんですか？　またお仕事ですか？",
+      "target": "Oh, good work today, Torimasu-san.\nWhat brings you out here? Another work errand?",
+      "status": "translated",
+      "source_hash": 3517782541,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0003",
+      "source": "ナレーターの子が音響とやり合っちゃってさ、\nスイーツ持ってなだめにって……ま、それはいいや",
+      "target": "A narrator clashed with sound, so I'm bringing\nsweets to smooth it over… Eh, never mind.",
+      "status": "translated",
+      "source_hash": 876523212,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0004",
+      "source": "まぁ、それもあったんだけど\nまたＰちゃんに用事があってさ",
+      "target": "Well, that's part of it, but I actually had\nsome more business with you, P-chan.",
+      "status": "translated",
+      "source_hash": 1597332225,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0005",
+      "source": "今日は、何の用事でしょうか？",
+      "target": "What kind of business is it today?",
+      "status": "translated",
+      "source_hash": 2989091144,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0006",
+      "source": "ウチの局でやってたアイドルの音楽特番があってさ。\nその時作ったポスターがすごく好評でね～",
+      "target": "My station once aired an idol music special.\nThe poster we made for it was a huge hit～.",
+      "status": "translated",
+      "source_hash": 2933673574,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0007",
+      "source": "……聞いたことあります。\n確か、超プレミアになってるって話ですよね",
+      "target": "…I've heard about that one. Isn't it\nsupposed to be an ultra-rare collector's item?",
+      "status": "translated",
+      "source_hash": 2168660209,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0008",
+      "source": "そうそうそれなんだけど……。\nなんと！　そのポスターが今、ここに！！",
+      "target": "Yep, that's the one… And believe it\nor not! That poster is right here!!",
+      "status": "translated",
+      "source_hash": 2078008203,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0009",
+      "source": "これが……",
+      "target": "So this is it…",
+      "status": "translated",
+      "source_hash": 659511973,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0010",
+      "source": "Ｐちゃん頑張ってるしさ、\nこれも、Ｐちゃんにあげようかと思って",
+      "target": "You've been working so hard, P-chan,\nI figured I'd give you this one too.",
+      "status": "translated",
+      "source_hash": 3968252256,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0011",
+      "source": "でも、そんな貴重なものを\n何度ももらうわけには……",
+      "target": "Wait, I couldn't possibly keep accepting\nsuch priceless items over and over…",
+      "status": "translated",
+      "source_hash": 2240577157,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0012",
+      "source": "Ｐちゃんが持ってた方が良いし\nこれからもヨロシクって事で！！",
+      "target": "It's better off in your hands, P-chan,\nand let's keep having a great partnership!!",
+      "status": "translated",
+      "source_hash": 1257501796,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0013",
+      "source": "……ありがとうございます！\n大切にさせてもらいますね",
+      "target": "…Thank you so much!\nI'll take great care of it.",
+      "status": "translated",
+      "source_hash": 568231112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0014",
+      "source": "じゃ、そんな感じで～！",
+      "target": "Welp, catch ya around～!",
+      "status": "translated",
+      "source_hash": 2082239026,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_02_00_0015",
+      "source": "（また貴重なポスターをもらった。\n事務所に飾って大切にしよう！）",
+      "target": "(I got another priceless poster.\nI'll display it in the office and treasure it!)",
+      "status": "translated",
+      "source_hash": 535416836,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0001",
+      "source": "あれ、取枡さんじゃないですか",
+      "target": "Huh? Isn't that Torimasu-san?",
+      "status": "translated",
+      "source_hash": 903053392,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0002",
+      "source": "ああ、Ｐちゃん！",
+      "target": "Oh, P-chan!",
+      "status": "translated",
+      "source_hash": 2213332894,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0003",
+      "source": "取枡さんがここに来るってことは……",
+      "target": "Wait, seeing you out here means…",
+      "status": "translated",
+      "source_hash": 1441810887,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0004",
+      "source": "そうなんだよ、МＣが大御所怒らせちゃってさ、\n銘酒を持って謝りにって……",
+      "target": "Yep, an MC ticked off a big-shot celebrity,\nso I'm bringing fine sake to apologize…",
+      "status": "translated",
+      "source_hash": 3253206962,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0005",
+      "source": "ＴＶの仕事も大変ですね……",
+      "target": "TV work sure is tough…",
+      "status": "translated",
+      "source_hash": 607571161,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0006",
+      "source": "まぁ、それもあったんだけど\nちょっと、Ｐちゃんにも用事があってさ",
+      "target": "Well, that's part of it, but I actually had\nsome business with you too, P-chan.",
+      "status": "translated",
+      "source_hash": 260936966,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0007",
+      "source": "昔、俺が企画したアイドルのラジオ番組があってさ。\nその時作られたポスターがすごく良かったんだよね",
+      "target": "I produced an idol radio show way back when. The\nposter they made for it turned out real nice.",
+      "status": "translated",
+      "source_hash": 272578859,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0008",
+      "source": "取枡さんのラジオ……お噂だけは聞いています。\nたしか、入手困難なポスターがあるって",
+      "target": "Your radio show… I've heard rumors about\na super hard-to-find poster from that one.",
+      "status": "translated",
+      "source_hash": 4283176307,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0009",
+      "source": "しか～し！\nそのポスターが今、ここに！！",
+      "target": "Howev～er!\nThat very poster is right here, right now!!",
+      "status": "translated",
+      "source_hash": 4051215624,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0010",
+      "source": "おお、これが……。\nそれで、もしかして……",
+      "target": "Whoa, is this…\nWait, could it be…",
+      "status": "translated",
+      "source_hash": 812303091,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0011",
+      "source": "分かってるじゃん！　Ｐちゃん頑張ってるしさ、\nこれもあげようかと思って",
+      "target": "You catch on quick! Since you're working hard,\nP-chan, I figured I'd give you this one too.",
+      "status": "translated",
+      "source_hash": 3551939219,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0012",
+      "source": "Ｐちゃんが持ってた方が良いし\nこれからもヨロシクって事で！！",
+      "target": "It's better off in your hands, P-chan,\nand let's keep having a great partnership!!",
+      "status": "translated",
+      "source_hash": 1257501796,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0013",
+      "source": "ありがとうございます！\n大切にさせてもらいます",
+      "target": "Thank you so much!\nI'll be sure to treasure it.",
+      "status": "translated",
+      "source_hash": 869100215,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0014",
+      "source": "じゃ、そんな感じで～！",
+      "target": "Welp, catch ya around～!",
+      "status": "translated",
+      "source_hash": 2082239026,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_03_00_0015",
+      "source": "（また貴重なポスターをもらった。\n事務所に飾って大切にしよう！）",
+      "target": "(I got another priceless poster.\nI'll display it in the office and treasure it!)",
+      "status": "translated",
+      "source_hash": 535416836,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0001",
+      "source": "Ｐちゃ～ん！",
+      "target": "P-chaaan～!",
+      "status": "translated",
+      "source_hash": 1606094985,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0002",
+      "source": "取枡さん、お疲れ様です！\n今日もお仕事ですか？",
+      "target": "Good work today, Torimasu-san!\nOut on another work errand?",
+      "status": "translated",
+      "source_hash": 2793794394,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0003",
+      "source": "生ＣМで商品名を間違えた女子アナがいてさ、\n菓子折り持って謝りにって……ま、それはおいといて",
+      "target": "A host botched a product name in a live ad,\nso I'm bringing sweets to apologize… Anyway.",
+      "status": "translated",
+      "source_hash": 4215165531,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0004",
+      "source": "ちょっと、Ｐちゃんにも用事があってさ",
+      "target": "I actually had some business\nwith you too, P-chan.",
+      "status": "translated",
+      "source_hash": 1352556208,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0005",
+      "source": "昔、アイドル密着番組を作った事があってさ。\nその時作ったポスターがすごく人気でね～",
+      "target": "Years back I made an idol behind-the-scenes\nshow, and its poster was super popular～.",
+      "status": "translated",
+      "source_hash": 551552661,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0006",
+      "source": "まさか……",
+      "target": "Don't tell me…",
+      "status": "translated",
+      "source_hash": 3064319682,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0007",
+      "source": "そう！\nそのポスターが今、ここに！！",
+      "target": "Yep!\nThat very poster is right here, right now!!",
+      "status": "translated",
+      "source_hash": 551043979,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0008",
+      "source": "おお！　さすが取枡さんですね",
+      "target": "Whoa! I wouldn't expect anything less from you!",
+      "status": "translated",
+      "source_hash": 1793289050,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0009",
+      "source": "Ｐちゃん頑張ってるしさ、\n今回もあげようかと思って",
+      "target": "You've been working so hard, P-chan,\nI figured I'd give you this one too.",
+      "status": "translated",
+      "source_hash": 1362523801,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0010",
+      "source": "Ｐちゃんが持ってた方が良いし\nこれからもヨロシクって事で！！",
+      "target": "It's better off in your hands, P-chan,\nand let's keep having a great partnership!!",
+      "status": "translated",
+      "source_hash": 1257501796,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0011",
+      "source": "何度もありがとうございます！\nこれも大切にさせてもらいます",
+      "target": "Thank you so much, again!\nI'll take great care of this one too.",
+      "status": "translated",
+      "source_hash": 3016476786,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0012",
+      "source": "じゃ、そんな感じで～！",
+      "target": "Welp, catch ya around～!",
+      "status": "translated",
+      "source_hash": 2082239026,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_04_00_0013",
+      "source": "（すごいな、取枡さん。今回のポスターも、\n事務所に飾って大切にしよう！）",
+      "target": "(Torimasu-san really is amazing. I'll display\nthis poster in the office and treasure it too!)",
+      "status": "translated",
+      "source_hash": 16245033,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0001",
+      "source": "あれ、取枡さんじゃないですか。\nお疲れ様です！　もしかして今日も……",
+      "target": "Oh, isn't that Torimasu-san?\nGood work today! Don't tell me you're out…",
+      "status": "translated",
+      "source_hash": 847604773,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0002",
+      "source": "超どアップで大女優の毛穴まで映しちゃった\nカメラがいてさ、好物の果物持って謝りにって……",
+      "target": "A cameraman zoomed way in on a big actress's\npores, so I'm bringing her favorite fruit…",
+      "status": "translated",
+      "source_hash": 2554773440,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0003",
+      "source": "ま、それはいいじゃん。\nちょっと、Ｐちゃんにも用事があってさ",
+      "target": "Well, never mind that. I actually had\nsome business with you too, P-chan.",
+      "status": "translated",
+      "source_hash": 2153018729,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0004",
+      "source": "他局だったけど、アイドル７２時間耐久生ライブ。\nあの時のアイドルお宝ポスターって知ってる？",
+      "target": "Different network, but know the treasure poster\nfrom the 72-Hour Live Idol Marathon?",
+      "status": "translated",
+      "source_hash": 621061245,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0005",
+      "source": "はい。確かライブの後、限定プレゼント用に作った\nポスターがあるって……",
+      "target": "Yes! I heard they made a limited-edition\ngiveaway poster right after that Live ended…",
+      "status": "translated",
+      "source_hash": 671949814,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0006",
+      "source": "分かってるね～、Ｐちゃん！\nその超プレミアポスターが今、ここに！！",
+      "target": "You know your stuff～, P-chan! That\nultra-rare poster is right here, right now!!",
+      "status": "translated",
+      "source_hash": 508541593,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0007",
+      "source": "そんなに貴重なポスターを手に入れるなんて、\n取枡さんの人脈はすごいですね",
+      "target": "Managing to track down a poster that rare…\nYour connections are incredible, Torimasu-san.",
+      "status": "translated",
+      "source_hash": 4262750135,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0008",
+      "source": "まぁこの業界、顔の広さも重要だからね！",
+      "target": "Well, knowing the right people is half the game\nin this industry!",
+      "status": "translated",
+      "source_hash": 1129796372,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0009",
+      "source": "ってわけで、今回も頑張ってるＰちゃんに！",
+      "target": "And so, this one's for hardworking P-chan too!",
+      "status": "translated",
+      "source_hash": 809125609,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0010",
+      "source": "ありがとうございます！\n大切にさせてもらいますね",
+      "target": "Thank you so much!\nI'll take great care of it.",
+      "status": "translated",
+      "source_hash": 3355633042,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0011",
+      "source": "ただ、もうこれが最後じゃないかな～。\n今回はかなり探して手に入れたものだしね",
+      "target": "Though, this'll probably be the last one～.\nI really had to hunt high and low for this one.",
+      "status": "translated",
+      "source_hash": 239087154,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0012",
+      "source": "さすがに、これ以上は\n出てこないと思うよ～",
+      "target": "Honestly, I doubt there are any more out there\nleft to turn up～.",
+      "status": "translated",
+      "source_hash": 2101398346,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0013",
+      "source": "いえ、とんでもない。\n何度も貴重なものをいただき感謝しています",
+      "target": "No, please, you've done plenty.\nI'm deeply grateful for every one.",
+      "status": "translated",
+      "source_hash": 2574397126,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0014",
+      "source": "本当に、ありがとうございました！",
+      "target": "Thank you very much for everything!",
+      "status": "translated",
+      "source_hash": 3602430062,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0015",
+      "source": "じゃ、後はルミナスが成功して\n音楽特番で、数をとらせてくれればいいからね！",
+      "target": "Now all that's left is for LUMINOUS to make it\nbig and pull huge numbers on my music special!",
+      "status": "translated",
+      "source_hash": 3200635632,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0016",
+      "source": "これからもヨロシクって事で！\nじゃ、また～",
+      "target": "Let's keep having a great partnership!\nWell then, see ya～.",
+      "status": "translated",
+      "source_hash": 1862734958,
+      "speaker": "取枡　和雄"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0017",
+      "source": "（ここまでしてもらったんだ。\n必ず『スターリットシーズン』を成功させよう！）",
+      "target": "(After everything he's done for us, we have to\nmake \"Starlit Season\" a success!)",
+      "status": "translated",
+      "source_hash": 3660061453,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1208",
+      "key": "ConnectionNpc_1208_B_05_00_0018",
+      "source": "（そして、取枡さんの\n音楽特番も成功させなきゃな！）",
+      "target": "(And we've got to make Torimasu-san's\nmusic special a huge hit too!)",
+      "status": "translated",
+      "source_hash": 3922893173,
+      "speaker": "Ｐ"
+    }
+  ]
+}

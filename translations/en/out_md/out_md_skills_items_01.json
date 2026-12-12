@@ -1,0 +1,1232 @@
+{
+  "schema_version": 1,
+  "category": "out_md_skills_items_01",
+  "description": "Out_MD.locres [skills_items] part 1/2 (153 entries, 153 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_000_00",
+      "source": "酸素チャージ ",
+      "target": "Oxygen Charge",
+      "status": "translated",
+      "source_hash": 1784058649
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_000_02",
+      "source": "酸素チャージ L",
+      "target": "Oxygen Charge L",
+      "status": "translated",
+      "source_hash": 3227474834
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_001_00",
+      "source": "リラックスアロマ ",
+      "target": "Relaxing Aroma",
+      "status": "translated",
+      "source_hash": 3292398216
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_001_02",
+      "source": "リラックスアロマ L",
+      "target": "Relaxing Aroma L",
+      "status": "translated",
+      "source_hash": 1849149955
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_100_00",
+      "source": "スマイルハニー ",
+      "target": "Smile Honey",
+      "status": "translated",
+      "source_hash": 3950245438
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_100_02",
+      "source": "スマイルハニー L",
+      "target": "Smile Honey L",
+      "status": "translated",
+      "source_hash": 1098530485
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_200_00",
+      "source": "ピーチキャンディ ",
+      "target": "Peach Candy",
+      "status": "translated",
+      "source_hash": 3010289430
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_200_02",
+      "source": "ピーチキャンディ L",
+      "target": "Peach Candy L",
+      "status": "translated",
+      "source_hash": 426022813
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_201_00",
+      "source": "ベリーキャンディ",
+      "target": "Berry Candy",
+      "status": "translated",
+      "source_hash": 486919815
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_201_02",
+      "source": "ベリーキャンディ L",
+      "target": "Berry Candy L",
+      "status": "translated",
+      "source_hash": 3071018508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_202_00",
+      "source": "レモンキャンディ ",
+      "target": "Lemon Candy",
+      "status": "translated",
+      "source_hash": 885881461
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_202_02",
+      "source": "レモンキャンディ L",
+      "target": "Lemon Candy L",
+      "status": "translated",
+      "source_hash": 2663691006
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_203_00",
+      "source": "ミックスキャンディ ",
+      "target": "Mix Candy",
+      "status": "translated",
+      "source_hash": 2594565092
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_203_02",
+      "source": "ミックスキャンディ L",
+      "target": "Mix Candy L",
+      "status": "translated",
+      "source_hash": 816587631
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_204_00",
+      "source": "チャージチョコ ",
+      "target": "Charge Choco",
+      "status": "translated",
+      "source_hash": 1734087569
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_204_02",
+      "source": "チャージチョコ L",
+      "target": "Charge Choco L",
+      "status": "translated",
+      "source_hash": 3444955930
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_205_00",
+      "source": "ファインチョコ ",
+      "target": "Fine Choco",
+      "status": "translated",
+      "source_hash": 3375661568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_205_02",
+      "source": "ファインチョコ L",
+      "target": "Fine Choco L",
+      "status": "translated",
+      "source_hash": 1664961163
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_206_00",
+      "source": "パワークッキー ",
+      "target": "Power Cookie",
+      "status": "translated",
+      "source_hash": 3774625522
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_206_02",
+      "source": "パワークッキー L",
+      "target": "Power Cookie L",
+      "status": "translated",
+      "source_hash": 1257635449
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_207_00",
+      "source": "チェインクッキー ",
+      "target": "Chain Cookie",
+      "status": "translated",
+      "source_hash": 1318365027
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_207_01",
+      "source": "チェインクッキー L",
+      "target": "Chain Cookie L",
+      "status": "translated",
+      "source_hash": 4129865734
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_208_00",
+      "source": "スターチャーム",
+      "target": "Star Charm",
+      "status": "translated",
+      "source_hash": 3229532249
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_208_02",
+      "source": "スターチャーム L",
+      "target": "Star Charm L",
+      "status": "translated",
+      "source_hash": 1786185938
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_400_00",
+      "source": "パワードリンク",
+      "target": "Power Drink",
+      "status": "translated",
+      "source_hash": 55577926
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_500_00",
+      "source": "レッドシード",
+      "target": "Red Seed",
+      "status": "translated",
+      "source_hash": 2188732513
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_500_01",
+      "source": "レッドシードR",
+      "target": "Red Seed R",
+      "status": "translated",
+      "source_hash": 986255108
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_500_02",
+      "source": "レッドシードSR",
+      "target": "Red Seed SR",
+      "status": "translated",
+      "source_hash": 679256298
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_500_03",
+      "source": "レッドシードUR",
+      "target": "Red Seed UR",
+      "status": "translated",
+      "source_hash": 2428553103
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_501_00",
+      "source": "ブルーシード",
+      "target": "Blue Seed",
+      "status": "translated",
+      "source_hash": 740162032
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_501_01",
+      "source": "ブルーシードR",
+      "target": "Blue Seed R",
+      "status": "translated",
+      "source_hash": 2493619861
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_501_02",
+      "source": "ブルーシードSR",
+      "target": "Blue Seed SR",
+      "status": "translated",
+      "source_hash": 2249470331
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_501_03",
+      "source": "ブルーシードUR",
+      "target": "Blue Seed UR",
+      "status": "translated",
+      "source_hash": 1051219486
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_502_00",
+      "source": "イエローシード",
+      "target": "Yellow Seed",
+      "status": "translated",
+      "source_hash": 97864962
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_502_01",
+      "source": "イエローシードR",
+      "target": "Yellow Seed R",
+      "status": "translated",
+      "source_hash": 3177785959
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_502_02",
+      "source": "イエローシードSR",
+      "target": "Yellow Seed SR",
+      "status": "translated",
+      "source_hash": 2950464905
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_502_03",
+      "source": "イエローシードUR",
+      "target": "Yellow Seed UR",
+      "status": "translated",
+      "source_hash": 392225516
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_503_00",
+      "source": "グリーンシード",
+      "target": "Green Seed",
+      "status": "translated",
+      "source_hash": 2881346707
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_503_01",
+      "source": "グリーンシードR",
+      "target": "Green Seed R",
+      "status": "translated",
+      "source_hash": 318880758
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_503_02",
+      "source": "グリーンシードSR",
+      "target": "Green Seed SR",
+      "status": "translated",
+      "source_hash": 28578840
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_503_03",
+      "source": "グリーンシードUR",
+      "target": "Green Seed UR",
+      "status": "translated",
+      "source_hash": 3104338813
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_504_00",
+      "source": "レインボーシード",
+      "target": "Rainbow Seed",
+      "status": "translated",
+      "source_hash": 1447306470
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_504_01",
+      "source": "レインボーシードR",
+      "target": "Rainbow Seed R",
+      "status": "translated",
+      "source_hash": 4009247619
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_504_02",
+      "source": "レインボーシードSR",
+      "target": "Rainbow Seed SR",
+      "status": "translated",
+      "source_hash": 4232965229
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_600_00",
+      "source": "シルバーチケット",
+      "target": "Silver Ticket",
+      "status": "translated",
+      "source_hash": 3664494921
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_601_00",
+      "source": "ゴールドチケット",
+      "target": "Gold Ticket",
+      "status": "translated",
+      "source_hash": 1946374360
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemName_602_00",
+      "source": "マニー",
+      "target": "Money",
+      "status": "translated",
+      "source_hash": 1573643306
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_000_00",
+      "source": "レッスンの参加メンバーのみ、成長値を10%アップ",
+      "target": "Boosts Lesson participant growth +10%",
+      "status": "translated",
+      "source_hash": 189099181
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_000_02",
+      "source": "レッスンの参加メンバーのみ、成長値を20%アップ",
+      "target": "Boosts Lesson participant growth +20%",
+      "status": "translated",
+      "source_hash": 2706154534
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_001_00",
+      "source": "オートレッスンの成功率を10%アップ",
+      "target": "Raises Auto Lesson success rate by 10%",
+      "status": "translated",
+      "source_hash": 2771254588
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_001_02",
+      "source": "オートレッスンの成功率を30%アップ",
+      "target": "Raises Auto Lesson success rate by 30%",
+      "status": "translated",
+      "source_hash": 254031287
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_100_00",
+      "source": "営業で獲得するファン人数を10%アップ",
+      "target": "Boosts Work fan gains +10%",
+      "status": "translated",
+      "source_hash": 2321549706
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_100_02",
+      "source": "営業で獲得するファン人数を20%アップ",
+      "target": "Boosts Work fan gains +20%",
+      "status": "translated",
+      "source_hash": 543801601
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_200_00",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nVo.を10%アップ",
+      "target": "On stage, boosts all participants'\r\nVo. by 10%",
+      "status": "translated",
+      "source_hash": 3531514018
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_200_02",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nVo.を20%アップ",
+      "target": "On stage, boosts all participants'\r\nVo. by 20%",
+      "status": "translated",
+      "source_hash": 2021091369
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_201_00",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nDa.を10%アップ",
+      "target": "On stage, boosts all participants'\r\nDa. by 10%",
+      "status": "translated",
+      "source_hash": 2081829171
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_201_02",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nDa.を20%アップ",
+      "target": "On stage, boosts all participants'\r\nDa. by 20%",
+      "status": "translated",
+      "source_hash": 3592419768
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_202_00",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nVi.を10%アップ",
+      "target": "On stage, boosts all participants'\r\nVi. by 10%",
+      "status": "translated",
+      "source_hash": 1440646593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_202_02",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nVi.を20%アップ",
+      "target": "On stage, boosts all participants'\r\nVi. by 20%",
+      "status": "translated",
+      "source_hash": 4292300106
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_203_00",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nVo.Da.Vi.を、それぞれ10%アップ",
+      "target": "On stage, boosts all participants'\r\nVo./Da./Vi. by 10% each",
+      "status": "translated",
+      "source_hash": 4223013968
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_203_02",
+      "source": "ステージ中のみ、参加メンバー全員の\r\nVo.Da.Vi.を、それぞれ20%アップ",
+      "target": "On stage, boosts all participants'\r\nVo./Da./Vi. by 20% each",
+      "status": "translated",
+      "source_hash": 1371528411
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_204_00",
+      "source": "ステージ中、思い出アピール使用時の\r\nシンクロゲージ上昇量を5%アップ",
+      "target": "On stage, Memory Appeal gives\r\n+5% Synchro Gauge",
+      "status": "translated",
+      "source_hash": 105901093
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_204_02",
+      "source": "ステージ中、思い出アピール使用時の\r\nシンクロゲージ上昇量を10%アップ",
+      "target": "On stage, Memory Appeal gives\r\n+10% Synchro Gauge",
+      "status": "translated",
+      "source_hash": 2890278062
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_205_00",
+      "source": "ステージ中、思い出アピール使用時の\r\nテンション上昇量を5%アップ",
+      "target": "On stage, Memory Appeal gives\r\n+5% Tension",
+      "status": "translated",
+      "source_hash": 2821160372
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_205_02",
+      "source": "ステージ中、思い出アピール使用時の\r\nテンション上昇量を15%アップ",
+      "target": "On stage, Memory Appeal gives\r\n+15% Tension",
+      "status": "translated",
+      "source_hash": 36615487
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_206_00",
+      "source": "ステージ中、参加メンバー全員の\r\nスキルブーストを4%アップ",
+      "target": "On stage, boosts all participants'\r\nSkill Boost by 4%",
+      "status": "translated",
+      "source_hash": 2179975494
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_206_02",
+      "source": "ステージ中、参加メンバー全員の\r\nスキルブーストを8%アップ",
+      "target": "On stage, boosts all participants'\r\nSkill Boost by 8%",
+      "status": "translated",
+      "source_hash": 736494029
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_207_00",
+      "source": "ステージ中、PERFECT未満の判定でも\r\n5回までチェインを継続",
+      "target": "On stage, keeps Chain up to 5 times\r\neven below PERFECT",
+      "status": "translated",
+      "source_hash": 797399255
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_207_01",
+      "source": "ステージ中、PERFECT未満の判定でも\r\n10回までチェインを継続",
+      "target": "On stage, keeps Chain up to 10 times\r\neven below PERFECT",
+      "status": "translated",
+      "source_hash": 2537242546
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_208_00",
+      "source": "ステージで獲得するユニゾン・クライマックス\r\nEXPの獲得量を、それぞれ5%アップ",
+      "target": "Boosts Unison & Climax Appeal EXP\r\ngained on stage by 5% each",
+      "status": "translated",
+      "source_hash": 2708291565
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_208_02",
+      "source": "ステージで獲得するユニゾン・クライマックス\r\nEXPの獲得量を、それぞれ10%アップ",
+      "target": "Boosts Unison & Climax Appeal EXP\r\ngained on stage by 10% each",
+      "status": "translated",
+      "source_hash": 191166310
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_400_00",
+      "source": "FREE TIMEの行動回数を１増加する\r\n※パワードリンクは１日１回のみ使用可能",
+      "target": "Adds 1 FREE TIME action\r\n* Power Drink: once per day only",
+      "status": "translated",
+      "source_hash": 1648620274
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_500_00",
+      "source": "アイドルのVo.を20アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vo. by 20\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 3815151573
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_500_01",
+      "source": "アイドルのVo.を40アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vo. by 40\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 1541075120
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_500_02",
+      "source": "アイドルのVo.を60アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vo. by 60\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 1232035678
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_500_03",
+      "source": "アイドルのVo.を100アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vo. by 100\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 4057151547
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_501_00",
+      "source": "アイドルのDa.を20アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Da. by 20\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 1292764740
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_501_01",
+      "source": "アイドルのDa.を40アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Da. by 40\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 4122108193
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_501_02",
+      "source": "アイドルのDa.を60アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Da. by 60\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 3876048591
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_501_03",
+      "source": "アイドルのDa.を100アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Da. by 100\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 1606134186
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_502_00",
+      "source": "アイドルのVi.を20アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vi. by 20\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 1690743478
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_502_01",
+      "source": "アイドルのVi.を40アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vi. by 40\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 3699037651
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_502_02",
+      "source": "アイドルのVi.を60アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vi. by 60\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 3469703741
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_502_03",
+      "source": "アイドルのVi.を100アップ\r\n※上限値以上はアップしない",
+      "target": "Raises an idol's Vi. by 100\r\n* Cannot exceed the stat cap",
+      "status": "translated",
+      "source_hash": 1987255640
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_503_00",
+      "source": "ユニゾンアピールEXPを60獲得",
+      "target": "Gain 60 Unison Appeal EXP",
+      "status": "translated",
+      "source_hash": 3400409895
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_503_01",
+      "source": "ユニゾンアピールEXPを120獲得",
+      "target": "Gain 120 Unison Appeal EXP",
+      "status": "translated",
+      "source_hash": 1913799746
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_503_02",
+      "source": "ユニゾンアピールEXPを180獲得",
+      "target": "Gain 180 Unison Appeal EXP",
+      "status": "translated",
+      "source_hash": 1621617580
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_503_03",
+      "source": "ユニゾンアピールEXPを240獲得",
+      "target": "Gain 240 Unison Appeal EXP",
+      "status": "translated",
+      "source_hash": 3625684169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_504_00",
+      "source": "クライマックスアピールEXPを400獲得",
+      "target": "Gain 400 Climax Appeal EXP",
+      "status": "translated",
+      "source_hash": 928504658
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_504_01",
+      "source": "クライマックスアピールEXPを600獲得",
+      "target": "Gain 600 Climax Appeal EXP",
+      "status": "translated",
+      "source_hash": 2414591031
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_504_02",
+      "source": "クライマックスアピールEXPを800獲得",
+      "target": "Gain 800 Climax Appeal EXP",
+      "status": "translated",
+      "source_hash": 2640188377
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_600_00",
+      "source": "トライアルゲートのステージに\r\n参加することができるチケット",
+      "target": "Ticket to enter\r\nTrial Gate stages",
+      "status": "translated",
+      "source_hash": 3145219837
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ItemText_601_00",
+      "source": "トライアルゲートの難しいステージに\r\n参加することができるチケット",
+      "target": "Ticket to enter harder\r\nTrial Gate stages",
+      "status": "translated",
+      "source_hash": 353415020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_001",
+      "source": "マニー",
+      "target": "Money",
+      "status": "translated",
+      "source_hash": 1990679581
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_002",
+      "source": "アイドルパラメータ上昇",
+      "target": "Idol Parameter Boost",
+      "status": "translated",
+      "source_hash": 1678963699
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_003",
+      "source": "クライマックスアピールEXP",
+      "target": "Climax Appeal EXP",
+      "status": "translated",
+      "source_hash": 3702428822
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_004",
+      "source": "プロデューサーEXP",
+      "target": "Producer EXP",
+      "status": "translated",
+      "source_hash": 1098492975
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_005",
+      "source": "プロデュースコスト",
+      "target": "Produce Cost",
+      "status": "translated",
+      "source_hash": 4190489418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_006",
+      "source": "レッスン成長",
+      "target": "Lesson Growth",
+      "status": "translated",
+      "source_hash": 3950011556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_007",
+      "source": "ユニゾンアピールEXP",
+      "target": "Unison Appeal EXP",
+      "status": "translated",
+      "source_hash": 1405879233
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_008",
+      "source": "ファン人数",
+      "target": "Fan Count",
+      "status": "translated",
+      "source_hash": 196023191
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_009",
+      "source": "団結ポイント",
+      "target": "Unity Points",
+      "status": "translated",
+      "source_hash": 3004396786
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_PSKILL_010",
+      "source": "フリータイムコスト",
+      "target": "Free Time Cost",
+      "status": "translated",
+      "source_hash": 45169638
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_001",
+      "source": "総プレイ時間",
+      "target": "Total Play Time",
+      "status": "translated",
+      "source_hash": 3187021321
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_002",
+      "source": "レッスン累計回数",
+      "target": "Total Lessons",
+      "status": "translated",
+      "source_hash": 2940451303
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_003",
+      "source": "Vo.レッスン回数",
+      "target": "Vo. Lessons",
+      "status": "translated",
+      "source_hash": 402644610
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_004",
+      "source": "Da.レッスン回数",
+      "target": "Da. Lessons",
+      "status": "translated",
+      "source_hash": 2317936187
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_005",
+      "source": "Vi.レッスン回数",
+      "target": "Vi. Lessons",
+      "status": "translated",
+      "source_hash": 848593246
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_006",
+      "source": "ALLレッスン回数",
+      "target": "ALL Lessons",
+      "status": "translated",
+      "source_hash": 539045552
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_007",
+      "source": "営業累計回数",
+      "target": "Total Work",
+      "status": "translated",
+      "source_hash": 2560444885
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_008",
+      "source": "ステージ累計回数",
+      "target": "Total Stages",
+      "status": "translated",
+      "source_hash": 3237894531
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_009",
+      "source": "トライアルゲート挑戦回数",
+      "target": "Trial Gate Challenges",
+      "status": "translated",
+      "source_hash": 2017607398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_010",
+      "source": "衣装所持数",
+      "target": "Costumes Owned",
+      "status": "translated",
+      "source_hash": 3386929650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_011",
+      "source": "楽曲所持数",
+      "target": "Songs Owned",
+      "status": "translated",
+      "source_hash": 1901860503
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_012",
+      "source": "総獲得マニー",
+      "target": "Total Money Earned",
+      "status": "translated",
+      "source_hash": 1676261753
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_013",
+      "source": "総獲得スタービットメダル",
+      "target": "Star Bit Medals Earned",
+      "status": "translated",
+      "source_hash": 3679837724
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_014",
+      "source": "ライブ挑戦回数",
+      "target": "Live Challenges",
+      "status": "translated",
+      "source_hash": 1182983845
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_015",
+      "source": "フェス挑戦回数",
+      "target": "Fes Challenges",
+      "status": "translated",
+      "source_hash": 4265509312
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_016",
+      "source": "オーディション挑戦回数",
+      "target": "Audition Challenges",
+      "status": "translated",
+      "source_hash": 3968544302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_017",
+      "source": "メドレーライブ挑戦回数",
+      "target": "Medley Live Challenges",
+      "status": "translated",
+      "source_hash": 1412909387
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_018",
+      "source": "メドレーフェス挑戦回数",
+      "target": "Medley Fes Challenges",
+      "status": "translated",
+      "source_hash": 206854429
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_019",
+      "source": "メドレーオーディション挑戦回数",
+      "target": "Medley Audition Tries",
+      "status": "translated",
+      "source_hash": 3035119224
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_020",
+      "source": "推しアイドル",
+      "target": "Favorite Idol",
+      "status": "translated",
+      "source_hash": 1198487057
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_021",
+      "source": "好きな曲",
+      "target": "Fav. Song",
+      "status": "translated",
+      "source_hash": 4292022644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_022",
+      "source": "好きな衣装",
+      "target": "Fav. Costume",
+      "status": "translated",
+      "source_hash": 3982933658
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_023",
+      "source": "獲得称号数",
+      "target": "Titles Earned",
+      "status": "translated",
+      "source_hash": 1440406015
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_024",
+      "source": "ライブ最高スコア",
+      "target": "Best Live Score",
+      "status": "translated",
+      "source_hash": 3356352838
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_025",
+      "source": "フェス最高スコア",
+      "target": "Best Fes Score",
+      "status": "translated",
+      "source_hash": 1890682403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_026",
+      "source": "オーディション最高スコア",
+      "target": "Best Audition Score",
+      "status": "translated",
+      "source_hash": 1644440013
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_027",
+      "source": "メドレーライブ最高スコア",
+      "target": "Best Medley Live Score",
+      "status": "translated",
+      "source_hash": 3669511848
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_028",
+      "source": "メドレーフェス最高スコア",
+      "target": "Best Medley Fes Score",
+      "status": "translated",
+      "source_hash": 2195414782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_RECORD_029",
+      "source": "メドレーオーディション最高スコア",
+      "target": "Best Medley Aud. Score",
+      "status": "translated",
+      "source_hash": 979843483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_SAMPLE_MESSAGE_001",
+      "source": "一般的な会話ウィンドウ。",
+      "target": "A standard conversation window.",
+      "status": "translated",
+      "source_hash": 2118622969
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_SAMPLE_MESSAGE_002",
+      "source": "プロジェクトルミナスを\r\nイメージした会話ウィンドウ。",
+      "target": "A conversation window inspired by\r\nProject LUMINOUS.",
+      "status": "translated",
+      "source_hash": 1827811607
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_SAMPLE_MESSAGE_003",
+      "source": "THE IDOLM@STERを\r\nイメージした会話ウィンドウ。",
+      "target": "A conversation window inspired by\r\nTHE IDOLM@STER.",
+      "status": "translated",
+      "source_hash": 3561903730
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_SAMPLE_MESSAGE_004",
+      "source": "シンデレラガールズを\r\nイメージした会話ウィンドウ。",
+      "target": "A conversation window inspired by\r\nCinderella Girls.",
+      "status": "translated",
+      "source_hash": 1234792139
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_SAMPLE_MESSAGE_005",
+      "source": "ミリオンライブ！を\r\nイメージした会話ウィンドウ。",
+      "target": "A conversation window inspired by\r\nMillion Live!",
+      "status": "translated",
+      "source_hash": 4045736366
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MYNOTE_SAMPLE_MESSAGE_006",
+      "source": "シャイニーカラーズを\r\nイメージした会話ウィンドウ。",
+      "target": "A conversation window inspired by\r\nShiny Colors.",
+      "status": "translated",
+      "source_hash": 3817907776
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0001",
+      "source": "レッスンでの獲得成長度補正 +5%",
+      "target": "Lesson Growth Gain +5%",
+      "status": "translated",
+      "source_hash": 4281722070
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0002",
+      "source": "営業での獲得マニー量補正 +5%",
+      "target": "Money Earned from Work +5%",
+      "status": "translated",
+      "source_hash": 3984608056
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0003",
+      "source": "獲得ユニゾンアピールEXP補正 +5%",
+      "target": "Unison Appeal EXP Gain +5%",
+      "status": "translated",
+      "source_hash": 1430006877
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0004",
+      "source": "営業での獲得マニー量補正 +5%",
+      "target": "Money Earned from Work +5%",
+      "status": "translated",
+      "source_hash": 3370849508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0005",
+      "source": "レッスンでの獲得成長度補正 +5%",
+      "target": "Lesson Growth Gain +5%",
+      "status": "translated",
+      "source_hash": 1884779393
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0006",
+      "source": "営業での獲得マニー量補正 +5%",
+      "target": "Money Earned from Work +5%",
+      "status": "translated",
+      "source_hash": 1659034735
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0007",
+      "source": "レッスンでの獲得成長度補正 +5%",
+      "target": "Lesson Growth Gain +5%",
+      "status": "translated",
+      "source_hash": 3663641354
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0008",
+      "source": "営業での獲得マニー量補正 +5%",
+      "target": "Money Earned from Work +5%",
+      "status": "translated",
+      "source_hash": 2185079644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0009",
+      "source": "レッスンでの獲得成長度補正 +5%",
+      "target": "Lesson Growth Gain +5%",
+      "status": "translated",
+      "source_hash": 981584953
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0010",
+      "source": "獲得ユニゾンアピールEXP補正 +5%",
+      "target": "Unison Appeal EXP Gain +5%",
+      "status": "translated",
+      "source_hash": 2334360365
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0011",
+      "source": "営業での獲得マニー量補正 +5%",
+      "target": "Money Earned from Work +5%",
+      "status": "translated",
+      "source_hash": 866116680
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0012",
+      "source": "レッスンでの獲得成長度補正 +5%",
+      "target": "Lesson Growth Gain +5%",
+      "status": "translated",
+      "source_hash": 556420006
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0013",
+      "source": "獲得クライマックスアピールEXP補正 +5%",
+      "target": "Climax Appeal EXP Gain +5%",
+      "status": "translated",
+      "source_hash": 2576755907
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0014",
+      "source": "営業での獲得マニー量補正 +5%",
+      "target": "Money Earned from Work +5%",
+      "status": "translated",
+      "source_hash": 71373946
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0015",
+      "source": "獲得ユニゾンアピールEXP補正 +5%",
+      "target": "Unison Appeal EXP Gain +5%",
+      "status": "translated",
+      "source_hash": 3170726687
+    }
+  ]
+}

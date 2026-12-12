@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "category": "commu_tutorial_freetime_cml_tutorial_02_0003_00",
+  "description": "Extracted from UE4 Commu DataTable CML_Tutorial_02_0003_00 (5 rows).",
+  "entries": [
+    {
+      "namespace": "CML_Tutorial_02_0003_00",
+      "key": "CM_Tutorial_02_0003_00_0000",
+      "source": "プルルルル……プルルルル……プルルルル……ピ",
+      "target": "*Ring… ring… ring…* *Beep*",
+      "status": "translated",
+      "source_hash": 3478621927,
+      "speaker": "B"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0003_00",
+      "key": "CM_Tutorial_02_0003_00_0001",
+      "source": "もしもし？\n千川さん、何かありましたか？",
+      "target": "Hello?\nSenkawa-san, did something come up?",
+      "status": "translated",
+      "source_hash": 1615947827,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0003_00",
+      "key": "CM_Tutorial_02_0003_00_0002",
+      "source": "プロデューサーさん、ご存じかもしれませんが、\n近くに有名な衣装屋さんがあります",
+      "target": "Producer-san, you may already know, but\nthere's a famous costume boutique nearby.",
+      "status": "translated",
+      "source_hash": 2392565373,
+      "speaker": "ちひろ"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0003_00",
+      "key": "CM_Tutorial_02_0003_00_0003",
+      "source": "そこは全てオーダーメイドで衣装を受注しています。\nルミナスの衣装を相談してみてはいかがですか？",
+      "target": "Everything they make is custom-tailored.\nWhy not consult them about LUMINOUS's outfits?",
+      "status": "translated",
+      "source_hash": 2384673700,
+      "speaker": "ちひろ"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0003_00",
+      "key": "CM_Tutorial_02_0003_00_0004",
+      "source": "それはいいですね、情報ありがとうございます。\n早速行ってみます！",
+      "target": "That sounds great—thanks for the tip!\nI'll head over right away!",
+      "status": "translated",
+      "source_hash": 1827240290,
+      "speaker": "P"
+    }
+  ]
+}

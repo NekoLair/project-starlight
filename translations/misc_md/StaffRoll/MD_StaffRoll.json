@@ -1,0 +1,4751 @@
+{
+  "schema_version": 1,
+  "category": "misc_md_staff_roll",
+  "description": "Extracted from UE4 MiscMD DataTable MD_StaffRoll (593 entries; populated from official Text_Localize_L/C/R + translated Text_Sub).",
+  "entries": [
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "1.Text_C",
+      "source": "アイドルマスター スターリットシーズン",
+      "target": "THE iDOLM@STER STARLIT SEASON",
+      "status": "translated",
+      "source_hash": 2534759763
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "6.Text_R",
+      "source": "窪岡 俊之",
+      "target": "Toshiyuki Kubooka",
+      "status": "translated",
+      "source_hash": 1976902009
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "12.Text_L",
+      "source": "天海 春香",
+      "target": "Haruka Amami",
+      "status": "translated",
+      "source_hash": 2188964682
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "12.Text_R",
+      "source": "中村 繪里子",
+      "target": "Eriko Nakamura",
+      "status": "translated",
+      "source_hash": 2822216976
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "13.Text_L",
+      "source": "如月 千早",
+      "target": "Chihaya Kisaragi",
+      "status": "translated",
+      "source_hash": 3434797249
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "13.Text_R",
+      "source": "今井 麻美",
+      "target": "Asami Imai",
+      "status": "translated",
+      "source_hash": 1187429966
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "14.Text_L",
+      "source": "星井 美希",
+      "target": "Miki Hoshii",
+      "status": "translated",
+      "source_hash": 3934514178
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "14.Text_R",
+      "source": "長谷川 明子",
+      "target": "Akiko Hasegawa",
+      "status": "translated",
+      "source_hash": 1687642965
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "15.Text_L",
+      "source": "萩原 雪歩",
+      "target": "Yukiho Hagiwara",
+      "status": "translated",
+      "source_hash": 2980967620
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "15.Text_R",
+      "source": "浅倉 杏美",
+      "target": "Azumi Asakura",
+      "status": "translated",
+      "source_hash": 3931413724
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "16.Text_L",
+      "source": "高槻 やよい",
+      "target": "Yayoi Takatsuki",
+      "status": "translated",
+      "source_hash": 3853602859
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "16.Text_R",
+      "source": "仁後 真耶子",
+      "target": "Mayako Nigo",
+      "status": "translated",
+      "source_hash": 3671098596
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "17.Text_L",
+      "source": "秋月 律子",
+      "target": "Ritsuko Akizuki",
+      "status": "translated",
+      "source_hash": 118889547
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "17.Text_R",
+      "source": "若林 直美",
+      "target": "Naomi Wakabayashi",
+      "status": "translated",
+      "source_hash": 2928709336
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "18.Text_L",
+      "source": "三浦 あずさ",
+      "target": "Azusa Miura",
+      "status": "translated",
+      "source_hash": 3101726028
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "18.Text_R",
+      "source": "たかはし 智秋",
+      "target": "Chiaki Takahashi",
+      "status": "translated",
+      "source_hash": 448965519
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "19.Text_L",
+      "source": "水瀬 伊織",
+      "target": "Iori Minase",
+      "status": "translated",
+      "source_hash": 2813619383
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "19.Text_R",
+      "source": "釘宮 理恵",
+      "target": "Rie Kugimiya",
+      "status": "translated",
+      "source_hash": 2601712133
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "20.Text_L",
+      "source": "菊地 真",
+      "target": "Makoto Kikuchi",
+      "status": "translated",
+      "source_hash": 3496990044
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "20.Text_R",
+      "source": "平田 宏美",
+      "target": "Hiromi Hirata",
+      "status": "translated",
+      "source_hash": 2157540009
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "21.Text_L",
+      "source": "双海 亜美/双海 真美",
+      "target": "Ami Futami / Mami Futami",
+      "status": "translated",
+      "source_hash": 2455259380
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "21.Text_R",
+      "source": "下田 麻美",
+      "target": "Asami Shimoda",
+      "status": "translated",
+      "source_hash": 1583360386
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "22.Text_L",
+      "source": "四条 貴音",
+      "target": "Takane Shijou",
+      "status": "translated",
+      "source_hash": 1734104363
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "22.Text_R",
+      "source": "原 由実",
+      "target": "Yumi Hara",
+      "status": "translated",
+      "source_hash": 765671034
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "23.Text_L",
+      "source": "我那覇 響",
+      "target": "Hibiki Ganaha",
+      "status": "translated",
+      "source_hash": 981441803
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "23.Text_R",
+      "source": "沼倉 愛美",
+      "target": "Manami Numakura",
+      "status": "translated",
+      "source_hash": 3548717666
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "24.Text_L",
+      "source": "安部 菜々",
+      "target": "Nana Abe",
+      "status": "translated",
+      "source_hash": 2544351221
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "24.Text_R",
+      "source": "三宅 麻理恵",
+      "target": "Marie Miyake",
+      "status": "translated",
+      "source_hash": 4291452188
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "25.Text_L",
+      "source": "神崎 蘭子",
+      "target": "Ranko Kanzaki",
+      "status": "translated",
+      "source_hash": 233519843
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "25.Text_R",
+      "source": "内田 真礼",
+      "target": "Maaya Uchida",
+      "status": "translated",
+      "source_hash": 2004713244
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "26.Text_L",
+      "source": "城ヶ崎 美嘉",
+      "target": "Mika Jougasaki",
+      "status": "translated",
+      "source_hash": 3469735635
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "26.Text_R",
+      "source": "佳村 はるか",
+      "target": "Haruka Yoshimura",
+      "status": "translated",
+      "source_hash": 356531754
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "27.Text_L",
+      "source": "双葉 杏",
+      "target": "Anzu Futaba",
+      "status": "translated",
+      "source_hash": 3147116860
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "27.Text_R",
+      "source": "五十嵐 裕美",
+      "target": "Hiromi Igarashi",
+      "status": "translated",
+      "source_hash": 3103755189
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "28.Text_L",
+      "source": "諸星 きらり",
+      "target": "Kirari Moroboshi",
+      "status": "translated",
+      "source_hash": 3299319441
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "28.Text_R",
+      "source": "松嵜 麗",
+      "target": "Rei Matsuzaki",
+      "status": "translated",
+      "source_hash": 1851256065
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "29.Text_L",
+      "source": "高垣 楓",
+      "target": "Kaede Takagaki",
+      "status": "translated",
+      "source_hash": 1606647698
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "29.Text_R",
+      "source": "早見 沙織",
+      "target": "Saori Hayami",
+      "status": "translated",
+      "source_hash": 2795601743
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "30.Text_L",
+      "source": "春日 未来",
+      "target": "Mirai Kasuga",
+      "status": "translated",
+      "source_hash": 3646538018
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "30.Text_R",
+      "source": "山崎 はるか",
+      "target": "Haruka Yamazaki",
+      "status": "translated",
+      "source_hash": 1520328748
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "31.Text_L",
+      "source": "最上 静香",
+      "target": "Shizuka Mogami",
+      "status": "translated",
+      "source_hash": 3084977448
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "31.Text_R",
+      "source": "田所 あずさ",
+      "target": "Azusa Tadokoro",
+      "status": "translated",
+      "source_hash": 3271485005
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "32.Text_L",
+      "source": "伊吹 翼",
+      "target": "Tsubasa Ibuki",
+      "status": "translated",
+      "source_hash": 2918649742
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "33.Text_L",
+      "source": "白石 紬",
+      "target": "Tsumugi Shiraishi",
+      "status": "translated",
+      "source_hash": 3045082636
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "33.Text_R",
+      "source": "南 早紀",
+      "target": "Saki Minami",
+      "status": "translated",
+      "source_hash": 1207339260
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "34.Text_L",
+      "source": "桜守 歌織",
+      "target": "Kaori Sakuramori",
+      "status": "translated",
+      "source_hash": 3787576177
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "34.Text_R",
+      "source": "香里 有佐",
+      "target": "Arisa Kori",
+      "status": "translated",
+      "source_hash": 3025529034
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "35.Text_L",
+      "source": "田中 琴葉",
+      "target": "Kotoha Tanaka",
+      "status": "translated",
+      "source_hash": 2347221167
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "35.Text_R",
+      "source": "種田 梨沙",
+      "target": "Risa Taneda",
+      "status": "translated",
+      "source_hash": 2509021774
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "36.Text_L",
+      "source": "白瀬 咲耶",
+      "target": "Sakuya Shirase",
+      "status": "translated",
+      "source_hash": 1243112799
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "36.Text_R",
+      "source": "八巻 アンナ",
+      "target": "Anna Yamaki",
+      "status": "translated",
+      "source_hash": 3736579663
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "37.Text_L",
+      "source": "小宮 果穂",
+      "target": "Kaho Komiya",
+      "status": "translated",
+      "source_hash": 2962258714
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "37.Text_R",
+      "source": "河野 ひより",
+      "target": "Hiyori Kono",
+      "status": "translated",
+      "source_hash": 1346867103
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "38.Text_L",
+      "source": "杜野 凛世",
+      "target": "Rinze Morino",
+      "status": "translated",
+      "source_hash": 14818979
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "38.Text_R",
+      "source": "丸岡 和佳奈",
+      "target": "Wakana Maruoka",
+      "status": "translated",
+      "source_hash": 2783293989
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "39.Text_L",
+      "source": "大崎 甘奈",
+      "target": "Amana Osaki",
+      "status": "translated",
+      "source_hash": 310586488
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "39.Text_R",
+      "source": "黒木 ほの香",
+      "target": "Honoka Kuroki",
+      "status": "translated",
+      "source_hash": 452021090
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "40.Text_L",
+      "source": "大崎 甜花",
+      "target": "Tenka Osaki",
+      "status": "translated",
+      "source_hash": 3967525246
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "40.Text_R",
+      "source": "前川 涼子",
+      "target": "Ryoko Maekawa",
+      "status": "translated",
+      "source_hash": 2434197204
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "41.Text_L",
+      "source": "田中 摩美々",
+      "target": "Mamimi Tanaka",
+      "status": "translated",
+      "source_hash": 3342587146
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "41.Text_R",
+      "source": "菅沼 千紗",
+      "target": "Chisa Suganuma",
+      "status": "translated",
+      "source_hash": 1927551856
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "42.Text_L",
+      "source": "奥空 心白",
+      "target": "Kohaku Okuzora",
+      "status": "translated",
+      "source_hash": 829960494
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "42.Text_R",
+      "source": "田中 あいみ",
+      "target": "Aimi Tanaka",
+      "status": "translated",
+      "source_hash": 995629773
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "43.Text_L",
+      "source": "玲音",
+      "target": "Leon",
+      "status": "translated",
+      "source_hash": 1090442041
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "43.Text_R",
+      "source": "茅原 実里",
+      "target": "Minori Chihara",
+      "status": "translated",
+      "source_hash": 3116723425
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "44.Text_L",
+      "source": "詩花",
+      "target": "Shika",
+      "status": "translated",
+      "source_hash": 3248437076
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "44.Text_R",
+      "source": "高橋 李依",
+      "target": "Rie Takahashi",
+      "status": "translated",
+      "source_hash": 3620245876
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "45.Text_L",
+      "source": "亜夜",
+      "target": "Aya",
+      "status": "translated",
+      "source_hash": 1889242603
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "45.Text_R",
+      "source": "日高 里菜",
+      "target": "Rina Hidaka",
+      "status": "translated",
+      "source_hash": 1283920872
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "46.Text_L",
+      "source": "音無 小鳥",
+      "target": "Kotori Otonashi",
+      "status": "translated",
+      "source_hash": 4045337827
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "46.Text_R",
+      "source": "滝田 樹里",
+      "target": "Juri Takita",
+      "status": "translated",
+      "source_hash": 1363572781
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "47.Text_L",
+      "source": "千川 ちひろ",
+      "target": "Chihiro Senkawa",
+      "status": "translated",
+      "source_hash": 1062051228
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "47.Text_R",
+      "source": "佐藤 利奈",
+      "target": "Rina Sato",
+      "status": "translated",
+      "source_hash": 1870575466
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "48.Text_L",
+      "source": "青羽 美咲",
+      "target": "Misaki Aoba",
+      "status": "translated",
+      "source_hash": 3177026035
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "48.Text_R",
+      "source": "安済 知佳",
+      "target": "Chika Anzai",
+      "status": "translated",
+      "source_hash": 1291412309
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "49.Text_L",
+      "source": "七草 はづき",
+      "target": "Hazuki Nanakusa",
+      "status": "translated",
+      "source_hash": 4287362458
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "49.Text_R",
+      "source": "山村 響",
+      "target": "Hibiku Yamamura",
+      "status": "translated",
+      "source_hash": 1472690945
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "50.Text_L",
+      "source": "高木 順二朗",
+      "target": "Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 801036271
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "50.Text_R",
+      "source": "大塚 芳忠",
+      "target": "Hochu Otsuka",
+      "status": "translated",
+      "source_hash": 3888161989
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "51.Text_L",
+      "source": "天井 努",
+      "target": "Tsutomu Amai",
+      "status": "translated",
+      "source_hash": 449735591
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "51.Text_R",
+      "source": "津田 健次郎",
+      "target": "Kenjiro Tsuda",
+      "status": "translated",
+      "source_hash": 2641355546
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "52.Text_L",
+      "source": "黒井 崇男",
+      "target": "Takao Kuroi",
+      "status": "translated",
+      "source_hash": 4005629587
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "52.Text_R",
+      "source": "子安 武人",
+      "target": "Takehito Koyasu",
+      "status": "translated",
+      "source_hash": 1886525881
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "53.Text_L",
+      "source": "奥空 眞弓",
+      "target": "Mayumi Okuzora",
+      "status": "translated",
+      "source_hash": 3159873607
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "53.Text_R",
+      "source": "勝生 真沙子",
+      "target": "Masako Katsuki",
+      "status": "translated",
+      "source_hash": 3611676449
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "54.Text_L",
+      "source": "アナウンサー",
+      "target": "Announcer",
+      "status": "translated",
+      "source_hash": 3892023979
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "54.Text_R",
+      "source": "柏瀬 拓樹",
+      "target": "Hiroki Kashiwase",
+      "status": "translated",
+      "source_hash": 4267271918
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "54.Text_Sub",
+      "source": "（APかっしー）",
+      "target": "(AP Kasshi)",
+      "status": "translated",
+      "source_hash": 636326879
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "55.Text_R",
+      "source": "佐藤 穂乃香",
+      "target": "Honoka Sato",
+      "status": "translated",
+      "source_hash": 1903771020
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "55.Text_Sub",
+      "source": "（APさとほの）",
+      "target": "(AP Satohono)",
+      "status": "translated",
+      "source_hash": 4137057749
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "56.Text_L",
+      "source": "学生",
+      "target": "Student",
+      "status": "translated",
+      "source_hash": 137635434
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "56.Text_R",
+      "source": "後藤 彩佐",
+      "target": "Ayasa Goto",
+      "status": "translated",
+      "source_hash": 3565811979
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "57.Text_R",
+      "source": "田中 美海",
+      "target": "Minami Tanaka",
+      "status": "translated",
+      "source_hash": 2014395015
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "64.Text_C",
+      "source": "株式会社イルカ",
+      "target": "ILCA, Inc.",
+      "status": "translated",
+      "source_hash": 1994165871
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "66.Text_R",
+      "source": "水谷 英之",
+      "target": "Hideyuki Mizutani",
+      "status": "translated",
+      "source_hash": 901557865
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "68.Text_R",
+      "source": "高橋 奈央",
+      "target": "Nao Takahashi",
+      "status": "translated",
+      "source_hash": 4271339594
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "69.Text_R",
+      "source": "泉 綾香",
+      "target": "Ayaka Izumi",
+      "status": "translated",
+      "source_hash": 552612181
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "70.Text_R",
+      "source": "市川 悟",
+      "target": "Satoru Ichikawa",
+      "status": "translated",
+      "source_hash": 759852756
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "71.Text_R",
+      "source": "松永 知子",
+      "target": "Tomoko Matsunaga",
+      "status": "translated",
+      "source_hash": 750222501
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "71.Text_Sub",
+      "source": "（株式会社マメクジラ）",
+      "target": "(Mamekujira Co., Ltd.)",
+      "status": "translated",
+      "source_hash": 1263095972
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "73.Text_R",
+      "source": "山田 政利",
+      "target": "Masatoshi Yamada",
+      "status": "translated",
+      "source_hash": 4032888435
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "75.Text_R",
+      "source": "恒﨑 勇紀",
+      "target": "Yuki Tsunezaki",
+      "status": "translated",
+      "source_hash": 2617446987
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "77.Text_R",
+      "source": "山岸 克誌",
+      "target": "Katsushi Yamagishi",
+      "status": "translated",
+      "source_hash": 2887792301
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "78.Text_R",
+      "source": "興津 正法",
+      "target": "Masanori Okitsu",
+      "status": "translated",
+      "source_hash": 811474250
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "79.Text_R",
+      "source": "加藤 瑞樹",
+      "target": "Mizuki Kato",
+      "status": "translated",
+      "source_hash": 275910484
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "81.Text_R",
+      "source": "赤石 龍彌",
+      "target": "Tatsuya Akaishi",
+      "status": "translated",
+      "source_hash": 2342859809
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "83.Text_R",
+      "source": "石原 慎也",
+      "target": "Shinya Ishihara",
+      "status": "translated",
+      "source_hash": 2112237181
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "83.Text_Sub",
+      "source": "（株式会社アポロソフト）",
+      "target": "(Apollosoft Co., Ltd.)",
+      "status": "translated",
+      "source_hash": 3851467269
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "85.Text_R",
+      "source": "横山 公信",
+      "target": "Tadaaki Yokoyama",
+      "status": "translated",
+      "source_hash": 3776308481
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "87.Text_R",
+      "source": "齋藤 力太",
+      "target": "Rikita Saitou",
+      "status": "translated",
+      "source_hash": 2087544343
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "88.Text_R",
+      "source": "津田 昌孝",
+      "target": "Masataka Tsuda",
+      "status": "translated",
+      "source_hash": 1488032024
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "89.Text_R",
+      "source": "宮脇 真吾",
+      "target": "Shingo Miyawaki",
+      "status": "translated",
+      "source_hash": 1983660225
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "89.Text_Sub",
+      "source": "（有限会社コネクト・ウィザード）",
+      "target": "(Connect Wizard Ltd.)",
+      "status": "translated",
+      "source_hash": 2117776141
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "90.Text_R",
+      "source": "吉田 順一",
+      "target": "Junichi Yoshida",
+      "status": "translated",
+      "source_hash": 4243965843
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "90.Text_Sub",
+      "source": "（有限会社コネクト・ウィザード）",
+      "target": "(Connect Wizard Ltd.)",
+      "status": "translated",
+      "source_hash": 2117776141
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "91.Text_R",
+      "source": "中島 真美",
+      "target": "Mami Nakajima",
+      "status": "translated",
+      "source_hash": 2804266485
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "91.Text_Sub",
+      "source": "（スパイラルセンス株式会社）",
+      "target": "(Spiral Sense Co., Ltd.)",
+      "status": "translated",
+      "source_hash": 2000538579
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "93.Text_R",
+      "source": "水谷 英之",
+      "target": "Hideyuki Mizutani",
+      "status": "translated",
+      "source_hash": 901557865
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "95.Text_R",
+      "source": "白本 奈緒",
+      "target": "Nao Hakumoto",
+      "status": "translated",
+      "source_hash": 2114366116
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "97.Text_R",
+      "source": "清水 雄一",
+      "target": "Yuichi Shimizu",
+      "status": "translated",
+      "source_hash": 3918353314
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "100.Text_R",
+      "source": "安藤 達也",
+      "target": "Tatsuya Ando",
+      "status": "translated",
+      "source_hash": 1800927065
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "102.Text_R",
+      "source": "深堀 勝之",
+      "target": "Katsuyuki Fukabori",
+      "status": "translated",
+      "source_hash": 3561268788
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "103.Text_R",
+      "source": "勢喜 由佳",
+      "target": "Yuka Seki",
+      "status": "translated",
+      "source_hash": 3871106272
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "104.Text_R",
+      "source": "大友 雅哉",
+      "target": "Masaya Otomo",
+      "status": "translated",
+      "source_hash": 88567647
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "105.Text_R",
+      "source": "石川 紘一",
+      "target": "Koichi Ishikawa",
+      "status": "translated",
+      "source_hash": 2568156830
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "106.Text_R",
+      "source": "保田 悠介",
+      "target": "Yusuke Yasuda",
+      "status": "translated",
+      "source_hash": 798831681
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "107.Text_R",
+      "source": "藤井 享祐",
+      "target": "Kyosuke Fujii",
+      "status": "translated",
+      "source_hash": 760384000
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "108.Text_R",
+      "source": "兼行 秀朋",
+      "target": "Hidetomo Kaneyuki",
+      "status": "translated",
+      "source_hash": 321249465
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "108.Text_Sub",
+      "source": "（株式会社エクストリーム）",
+      "target": "(extreme Co., Ltd.)",
+      "status": "translated",
+      "source_hash": 1042885459
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "109.Text_R",
+      "source": "内田 義人",
+      "target": "Yoshihito Uchida",
+      "status": "translated",
+      "source_hash": 3172857001
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "109.Text_Sub",
+      "source": "（シムス株式会社）",
+      "target": "(SIMS Co., Ltd.)",
+      "status": "translated",
+      "source_hash": 1679113083
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "110.Text_R",
+      "source": "深沢 賢次",
+      "target": "Kenji Fukasawa",
+      "status": "translated",
+      "source_hash": 2482076617
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "110.Text_Sub",
+      "source": "（株式会社スマートポイント）",
+      "target": "(SmartPoint Inc.)",
+      "status": "translated",
+      "source_hash": 1623214066
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "112.Text_R",
+      "source": "後藤 勇介",
+      "target": "Yusuke Goto",
+      "status": "translated",
+      "source_hash": 1629118951
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "113.Text_R",
+      "source": "松下 純也",
+      "target": "Junya Matsushita",
+      "status": "translated",
+      "source_hash": 18561260
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "114.Text_R",
+      "source": "渡辺 純",
+      "target": "Jun Watanabe",
+      "status": "translated",
+      "source_hash": 4198880622
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "115.Text_R",
+      "source": "武内 康則",
+      "target": "Yasunori Takeuchi",
+      "status": "translated",
+      "source_hash": 2858218651
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "117.Text_R",
+      "source": "岩本 東治郎",
+      "target": "Tojiro Iwamoto",
+      "status": "translated",
+      "source_hash": 3533136143
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "120.Text_R",
+      "source": "安井 章",
+      "target": "Akira Yasui",
+      "status": "translated",
+      "source_hash": 998106046
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "122.Text_R",
+      "source": "田澤 太陽",
+      "target": "Taiyo Tazawa",
+      "status": "translated",
+      "source_hash": 2632951134
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "124.Text_R",
+      "source": "宇佐美 由太",
+      "target": "Yuuta Usami",
+      "status": "translated",
+      "source_hash": 459453203
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "125.Text_R",
+      "source": "廣野 美由紀",
+      "target": "Miyuki Hirono",
+      "status": "translated",
+      "source_hash": 3337273864
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "127.Text_R",
+      "source": "須田 麗",
+      "target": "Urara Suda",
+      "status": "translated",
+      "source_hash": 4025782637
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "128.Text_R",
+      "source": "竹村 麻理菜",
+      "target": "Marina Takemura",
+      "status": "translated",
+      "source_hash": 2821930378
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "130.Text_R",
+      "source": "鹿野 あゆみ",
+      "target": "Ayumi Kano",
+      "status": "translated",
+      "source_hash": 3496841839
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "132.Text_R",
+      "source": "尾上 遥香",
+      "target": "Haruka Onoue",
+      "status": "translated",
+      "source_hash": 3705084911
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "133.Text_R",
+      "source": "吉田 操",
+      "target": "Misao Yoshida",
+      "status": "translated",
+      "source_hash": 2633382686
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "135.Text_R",
+      "source": "三塚 浩",
+      "target": "Hiroshi Mitsuzuka",
+      "status": "translated",
+      "source_hash": 4247661091
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "136.Text_R",
+      "source": "藤田 綾子",
+      "target": "Ayako Fujita",
+      "status": "translated",
+      "source_hash": 2558776510
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "138.Text_R",
+      "source": "鄭 欣遥",
+      "target": "Tei Kinyou",
+      "status": "translated",
+      "source_hash": 1447223294
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "139.Text_R",
+      "source": "大嶋 隆平",
+      "target": "Ryuhei Ohshima",
+      "status": "translated",
+      "source_hash": 503345142
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "140.Text_R",
+      "source": "奥﨑 亮貴",
+      "target": "Ryoki Okuzaki",
+      "status": "translated",
+      "source_hash": 624169525
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "141.Text_R",
+      "source": "齋藤 日乃",
+      "target": "Haruno Saito",
+      "status": "translated",
+      "source_hash": 4147409685
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "142.Text_R",
+      "source": "鈴木 政也",
+      "target": "Masaya Suzuki",
+      "status": "translated",
+      "source_hash": 2412676815
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "143.Text_R",
+      "source": "藤田 匡",
+      "target": "Tadashi Fujita",
+      "status": "translated",
+      "source_hash": 879287232
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "144.Text_R",
+      "source": "藤戸 大樹",
+      "target": "Hiroki Fujito",
+      "status": "translated",
+      "source_hash": 1548312287
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "146.Text_R",
+      "source": "浅井 瞳",
+      "target": "Hitomi Asai",
+      "status": "translated",
+      "source_hash": 3521211716
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "148.Text_R",
+      "source": "小船井 琢人",
+      "target": "Takuto Kobunai",
+      "status": "translated",
+      "source_hash": 4230962672
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "149.Text_R",
+      "source": "大脇 貴寛",
+      "target": "Takahiro Owaki",
+      "status": "translated",
+      "source_hash": 3932588070
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "150.Text_R",
+      "source": "浦上 真奈美",
+      "target": "Manami Urakami",
+      "status": "translated",
+      "source_hash": 2040204847
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "151.Text_R",
+      "source": "鵜飼 洋平",
+      "target": "Yohei Ukai",
+      "status": "translated",
+      "source_hash": 3873576485
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "152.Text_R",
+      "source": "出岡 司",
+      "target": "Tsukasa Izuoka",
+      "status": "translated",
+      "source_hash": 3914918701
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "153.Text_R",
+      "source": "山本 洋",
+      "target": "Hiroshi Yamamoto",
+      "status": "translated",
+      "source_hash": 1551207661
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "155.Text_R",
+      "source": "仲村 学",
+      "target": "Manabu Nakamura",
+      "status": "translated",
+      "source_hash": 2532036051
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "156.Text_R",
+      "source": "岩崎 圭",
+      "target": "Kei Iwasaki",
+      "status": "translated",
+      "source_hash": 698937449
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "158.Text_R",
+      "source": "田邉 茂",
+      "target": "Shigeru Tanabe",
+      "status": "translated",
+      "source_hash": 3155018160
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "159.Text_R",
+      "source": "仲宗根 将晃",
+      "target": "Masaaki Nakasone",
+      "status": "translated",
+      "source_hash": 3092345579
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "161.Text_R",
+      "source": "田中 銀次郎",
+      "target": "Ginjiro Tanaka",
+      "status": "translated",
+      "source_hash": 3954784454
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "162.Text_R",
+      "source": "吉松 勲",
+      "target": "Isao Yoshimatsu",
+      "status": "translated",
+      "source_hash": 999314223
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "163.Text_R",
+      "source": "作山 信絵",
+      "target": "Nobue Sakuyama",
+      "status": "translated",
+      "source_hash": 1491658967
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "164.Text_R",
+      "source": "登田 裕美",
+      "target": "Hiromi Toda",
+      "status": "translated",
+      "source_hash": 1823095132
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "165.Text_R",
+      "source": "石川 智丈",
+      "target": "Tomotake Ishikawa",
+      "status": "translated",
+      "source_hash": 2880549251
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "166.Text_R",
+      "source": "前田 哲生",
+      "target": "Tetsuo Maeda",
+      "status": "translated",
+      "source_hash": 1256465720
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "168.Text_R",
+      "source": "東 絢彦",
+      "target": "Ayahiko Azuma",
+      "status": "translated",
+      "source_hash": 979840931
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "170.Text_R",
+      "source": "小林 怜菜",
+      "target": "Reina Kobayashi",
+      "status": "translated",
+      "source_hash": 1689738638
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "171.Text_R",
+      "source": "丸野 正二",
+      "target": "Shoji Maruno",
+      "status": "translated",
+      "source_hash": 1110563040
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "172.Text_R",
+      "source": "漁野 百香",
+      "target": "Momoka Ryono",
+      "status": "translated",
+      "source_hash": 3211224474
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "173.Text_R",
+      "source": "浮ヶ谷 遼太",
+      "target": "Ryota Ukigaya",
+      "status": "translated",
+      "source_hash": 937681312
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "174.Text_R",
+      "source": "加藤 新人",
+      "target": "Arato Kato",
+      "status": "translated",
+      "source_hash": 2267633812
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "175.Text_R",
+      "source": "柴田 直樹",
+      "target": "Naoki Shibata",
+      "status": "translated",
+      "source_hash": 615614199
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "175.Text_Sub",
+      "source": "（株式会社アバン）",
+      "target": "(Aban Inc.)",
+      "status": "translated",
+      "source_hash": 2734641632
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "178.Text_R",
+      "source": "大竹 和可奈",
+      "target": "Wakana Ohtake",
+      "status": "translated",
+      "source_hash": 1706831793
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "180.Text_R",
+      "source": "小林 望",
+      "target": "Nozomi Kobayashi",
+      "status": "translated",
+      "source_hash": 4217628412
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "182.Text_R",
+      "source": "石川 奈都恵 ",
+      "target": "Natsue Ishikawa",
+      "status": "translated",
+      "source_hash": 1213289289
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "183.Text_R",
+      "source": "大沼 妙",
+      "target": "Tae Oonuma",
+      "status": "translated",
+      "source_hash": 2414867165
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "183.Text_Sub",
+      "source": "（アイリーベル株式会社）",
+      "target": "(Irie Bell Co., Ltd.)",
+      "status": "translated",
+      "source_hash": 1018280416
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "184.Text_R",
+      "source": "赤川 美春",
+      "target": "Miharu Akagawa",
+      "status": "translated",
+      "source_hash": 3010018589
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "184.Text_Sub",
+      "source": "（有限会社熱中日和）",
+      "target": "(Nettyubiyori Ltd.)",
+      "status": "translated",
+      "source_hash": 498835194
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "186.Text_R",
+      "source": "何 思韵",
+      "target": "Ka Shiin",
+      "status": "translated",
+      "source_hash": 4246019520
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "188.Text_R",
+      "source": "馬場 栞",
+      "target": "Shiori Baba",
+      "status": "translated",
+      "source_hash": 2800394231
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "189.Text_R",
+      "source": "アグアス",
+      "target": "aguasu",
+      "status": "translated",
+      "source_hash": 3034639029
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "190.Text_R",
+      "source": "水戸 杏奈",
+      "target": "Anna Mito",
+      "status": "translated",
+      "source_hash": 3282318144
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "192.Text_R",
+      "source": "堀 了正",
+      "target": "Ryoma Hori",
+      "status": "translated",
+      "source_hash": 1508591181
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "194.Text_R",
+      "source": "東 美江",
+      "target": "Yoshie Azuma",
+      "status": "translated",
+      "source_hash": 3532251718
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "195.Text_R",
+      "source": "河部 慎君",
+      "target": "Shinkun Kawabe",
+      "status": "translated",
+      "source_hash": 1139961170
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "197.Text_R",
+      "source": "永井 宏和",
+      "target": "Hirokazu Nagai",
+      "status": "translated",
+      "source_hash": 2075668242
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "199.Text_R",
+      "source": "アオキ タクト",
+      "target": "Takuto Aoki",
+      "status": "translated",
+      "source_hash": 2971726354
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "200.Text_R",
+      "source": "山崎 かれん",
+      "target": "Karen Yamasaki",
+      "status": "translated",
+      "source_hash": 2827753668
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "203.Text_R",
+      "source": "新井 佑季",
+      "target": "Yuuki Arai",
+      "status": "translated",
+      "source_hash": 1452797681
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "204.Text_R",
+      "source": "落合 凱士",
+      "target": "Kaito Ochiai",
+      "status": "translated",
+      "source_hash": 2326935996
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "205.Text_R",
+      "source": "木田 陽",
+      "target": "Akira Kida",
+      "status": "translated",
+      "source_hash": 1397355390
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "206.Text_R",
+      "source": "坂爪 芽生",
+      "target": "Megumi Sakazume",
+      "status": "translated",
+      "source_hash": 3117069621
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "207.Text_R",
+      "source": "佐々木 琴音",
+      "target": "Kotone Sasaki",
+      "status": "translated",
+      "source_hash": 1207819169
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "208.Text_R",
+      "source": "関谷 マコト",
+      "target": "Makoto Sekiya",
+      "status": "translated",
+      "source_hash": 3567969826
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "209.Text_R",
+      "source": "志度谷 昌平",
+      "target": "Shohei Shidotani",
+      "status": "translated",
+      "source_hash": 1958074990
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "210.Text_R",
+      "source": "前山 知宏",
+      "target": "Tomohiro Maeyama",
+      "status": "translated",
+      "source_hash": 872282847
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "211.Text_R",
+      "source": "竹下 彩子",
+      "target": "Ayako Takeshita",
+      "status": "translated",
+      "source_hash": 2185144415
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "211.Text_Sub",
+      "source": "（株式会社アイロリ・エンタテインメント）",
+      "target": "(IRORI Entertainment Inc.)",
+      "status": "translated",
+      "source_hash": 305005364
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "212.Text_R",
+      "source": "長澤 之弘",
+      "target": "Yukihiro Nagasawa",
+      "status": "translated",
+      "source_hash": 2507163948
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "212.Text_Sub",
+      "source": "（株式会社アイロリ・エンタテインメント）",
+      "target": "(IRORI Entertainment Inc.)",
+      "status": "translated",
+      "source_hash": 305005364
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "213.Text_R",
+      "source": "松浦 正明",
+      "target": "Masaaki Matsuura",
+      "status": "translated",
+      "source_hash": 1339878711
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "213.Text_Sub",
+      "source": "（アプリコットン株式会社）",
+      "target": "(Applicotton Co., Ltd.)",
+      "status": "translated",
+      "source_hash": 3581995047
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "214.Text_R",
+      "source": "鳩野 高嗣",
+      "target": "Takashi Hatono",
+      "status": "translated",
+      "source_hash": 332788066
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "214.Text_Sub",
+      "source": "（有限会社コネクト・ウィザード）",
+      "target": "(Connect Wizard Ltd.)",
+      "status": "translated",
+      "source_hash": 2117776141
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "219.Text_R",
+      "source": "高森 聡之",
+      "target": "Souji Takamori",
+      "status": "translated",
+      "source_hash": 2860060523
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "221.Text_R",
+      "source": "岩崎 拓矢",
+      "target": "Takuya Iwasaki",
+      "status": "translated",
+      "source_hash": 3417358627
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "228.Text_C",
+      "source": "株式会社クリーク・アンド・リバー社/シナリオスタジオ ライトセーバーズ",
+      "target": "CREEK & RIVER Co., Ltd. / Scenario Studio writesavers",
+      "status": "translated",
+      "source_hash": 198818416
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "229.Text_R",
+      "source": "川畑 恵相",
+      "target": "Keisuke Kawahata",
+      "status": "translated",
+      "source_hash": 1499041459
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "230.Text_R",
+      "source": "堀 沙綾",
+      "target": "Saaya Hori",
+      "status": "translated",
+      "source_hash": 1757934585
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "231.Text_R",
+      "source": "渡辺 真由美",
+      "target": "Mayumi Watanabe",
+      "status": "translated",
+      "source_hash": 847785121
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "232.Text_R",
+      "source": "安念 香織",
+      "target": "Kaori Annen",
+      "status": "translated",
+      "source_hash": 56116333
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "233.Text_R",
+      "source": "志麻 匠",
+      "target": "Takumi Shima",
+      "status": "translated",
+      "source_hash": 3864316710
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "236.Text_C",
+      "source": "株式会社CAT-HANDS",
+      "target": "CAT-HANDS Inc.",
+      "status": "translated",
+      "source_hash": 2062219411
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "237.Text_R",
+      "source": "小林 友哉",
+      "target": "Tomoya Kobayashi",
+      "status": "translated",
+      "source_hash": 518330716
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "240.Text_C",
+      "source": "株式会社ひつじぐも",
+      "target": "HITSUJIGUMO Co., Ltd.",
+      "status": "translated",
+      "source_hash": 3795359934
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "241.Text_R",
+      "source": "谷村 ヒロイ",
+      "target": "Hiroi Tanimura",
+      "status": "translated",
+      "source_hash": 1358489845
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "242.Text_R",
+      "source": "せっつ",
+      "target": "settzz",
+      "status": "translated",
+      "source_hash": 2021586111
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "242.Text_Sub",
+      "source": "（ROUNDWORKS）",
+      "target": "(ROUNDWORKS)",
+      "status": "translated",
+      "source_hash": 3252634297
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "243.Text_R",
+      "source": "鈴",
+      "target": "Suzu",
+      "status": "translated",
+      "source_hash": 2694503540
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "244.Text_R",
+      "source": "森 きいこ",
+      "target": "Kiiko Mori",
+      "status": "translated",
+      "source_hash": 1493912964
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "247.Text_R",
+      "source": "雨宮 黄英",
+      "target": "Kie Amamiya",
+      "status": "translated",
+      "source_hash": 2081953489
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "248.Text_R",
+      "source": "鷹羽 蒼天",
+      "target": "Souten Takanoha",
+      "status": "translated",
+      "source_hash": 1077923341
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "249.Text_R",
+      "source": "野本 唯乃",
+      "target": "Yuino Nomoto",
+      "status": "translated",
+      "source_hash": 3315108757
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "250.Text_R",
+      "source": "松浦 すみえ",
+      "target": "Sumie Matsuura",
+      "status": "translated",
+      "source_hash": 3654932001
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "251.Text_R",
+      "source": "株式会社シナリオテクノロジーミカガミ",
+      "target": "Scenario Technology Mikagami Ltd.",
+      "status": "translated",
+      "source_hash": 1048703431
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "252.Text_R",
+      "source": "合同会社青春脚本",
+      "target": "Seisyun Kyakuhon LLC",
+      "status": "translated",
+      "source_hash": 1985592732
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "255.Text_C",
+      "source": "有限会社テンキー",
+      "target": "TENKY Co., Ltd.",
+      "status": "translated",
+      "source_hash": 3828913275
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "256.Text_R",
+      "source": "韮沢 せり",
+      "target": "Seri Nirasawa",
+      "status": "translated",
+      "source_hash": 1150121426
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "257.Text_R",
+      "source": "春日 直登",
+      "target": "Naoto Kasuga",
+      "status": "translated",
+      "source_hash": 2789596061
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "258.Text_R",
+      "source": "上倉 元",
+      "target": "Gen Uekura",
+      "status": "translated",
+      "source_hash": 3342771398
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "259.Text_R",
+      "source": "曲木 一博",
+      "target": "Kazuhiro Mageki",
+      "status": "translated",
+      "source_hash": 3961807618
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "260.Text_R",
+      "source": "有限会社大高",
+      "target": "CREATIVE OFFICE OHTAKA",
+      "status": "translated",
+      "source_hash": 3804504960
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "261.Text_R",
+      "source": "成田 伸子",
+      "target": "Nobuko Narita",
+      "status": "translated",
+      "source_hash": 1666635250
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "262.Text_R",
+      "source": "真木 重和",
+      "target": "Shigekazu Maki",
+      "status": "translated",
+      "source_hash": 1618526022
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "265.Text_C",
+      "source": "株式会社タスクフォース",
+      "target": "TASK FORCE Co., Ltd.",
+      "status": "translated",
+      "source_hash": 502145017
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "266.Text_R",
+      "source": "川上 静香",
+      "target": "Shizuka Kawakami",
+      "status": "translated",
+      "source_hash": 4155252464
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "267.Text_R",
+      "source": "石井 達也",
+      "target": "Tatsuya Ishii",
+      "status": "translated",
+      "source_hash": 508257692
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "270.Text_R",
+      "source": "株式会社プライマルエージェント",
+      "target": "PrimalAgent Co., Ltd.",
+      "status": "translated",
+      "source_hash": 1193960472
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "273.Text_C",
+      "source": "株式会社D4A",
+      "target": "D4A Co., Ltd.",
+      "status": "translated",
+      "source_hash": 4241769397
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "274.Text_R",
+      "source": "田路 直樹",
+      "target": "Naoki Taji",
+      "status": "translated",
+      "source_hash": 3468629077
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "275.Text_R",
+      "source": "田嶋 一夫",
+      "target": "Kazuo Tashima",
+      "status": "translated",
+      "source_hash": 3745641604
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "276.Text_R",
+      "source": "山﨑 拓也",
+      "target": "Takuya Yamasaki",
+      "status": "translated",
+      "source_hash": 428379213
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "277.Text_R",
+      "source": "荒木 みなみ",
+      "target": "Minami Araki",
+      "status": "translated",
+      "source_hash": 1868397995
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "278.Text_R",
+      "source": "大西 将徳",
+      "target": "Masanori Onishi",
+      "status": "translated",
+      "source_hash": 1326566744
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "279.Text_R",
+      "source": "宮田 真良",
+      "target": "Masayoshi Miyata",
+      "status": "translated",
+      "source_hash": 1120899942
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "280.Text_R",
+      "source": "増田 瑞穂",
+      "target": "Mizuho Masuda",
+      "status": "translated",
+      "source_hash": 3729755760
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "281.Text_R",
+      "source": "松下 祐貴",
+      "target": "Yuki Matsushita",
+      "status": "translated",
+      "source_hash": 3419821311
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "284.Text_C",
+      "source": "上海扑楽軟件有限公司（Plusmile）",
+      "target": "PLUSMILE CORP.",
+      "status": "translated",
+      "source_hash": 3584438802
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "285.Text_R",
+      "source": "許 霖",
+      "target": "Xu Lin",
+      "status": "translated",
+      "source_hash": 357504383
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "287.Text_R",
+      "source": "祁 建鑫",
+      "target": "Qi Jianxin",
+      "status": "translated",
+      "source_hash": 265207875
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "289.Text_R",
+      "source": "李 向栄",
+      "target": "Li Xiangrong",
+      "status": "translated",
+      "source_hash": 2372152283
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "290.Text_R",
+      "source": "黄 梅珊",
+      "target": "Huang Meishan",
+      "status": "translated",
+      "source_hash": 1500242418
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "291.Text_R",
+      "source": "陳 輝",
+      "target": "Chen Hui",
+      "status": "translated",
+      "source_hash": 2832146389
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "292.Text_R",
+      "source": "奚 正峰",
+      "target": "Xi Zhengfeng",
+      "status": "translated",
+      "source_hash": 77492108
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "295.Text_C",
+      "source": "株式会社R.I.S.U.",
+      "target": "R.I.S.U. inc.",
+      "status": "translated",
+      "source_hash": 4231603965
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "296.Text_R",
+      "source": "内田 大輔",
+      "target": "Daisuke Uchida",
+      "status": "translated",
+      "source_hash": 1780022694
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "298.Text_R",
+      "source": "鈴木 あや",
+      "target": "Aya Suzuki",
+      "status": "translated",
+      "source_hash": 1716305756
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "299.Text_R",
+      "source": "猪野 匠",
+      "target": "Takumi Ino",
+      "status": "translated",
+      "source_hash": 2393129674
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "300.Text_R",
+      "source": "蜂谷 英樹",
+      "target": "Hideki Hachiya",
+      "status": "translated",
+      "source_hash": 4005402617
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "303.Text_C",
+      "source": "株式会社オプティカルフォース",
+      "target": "OPTICALFORCE, Ltd.",
+      "status": "translated",
+      "source_hash": 611196926
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "304.Text_R",
+      "source": "須藤 定夢",
+      "target": "Sadamu Sudoh",
+      "status": "translated",
+      "source_hash": 813985058
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "306.Text_R",
+      "source": "岸 大",
+      "target": "Masaru Kishi",
+      "status": "translated",
+      "source_hash": 3698148984
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "308.Text_R",
+      "source": "片田 沙良",
+      "target": "Sara Katada",
+      "status": "translated",
+      "source_hash": 4140589315
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "309.Text_R",
+      "source": "金野 義德",
+      "target": "Yoshinori Konno",
+      "status": "translated",
+      "source_hash": 998590812
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "310.Text_R",
+      "source": "玉野 希",
+      "target": "Nozomi Tamano",
+      "status": "translated",
+      "source_hash": 244507492
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "311.Text_R",
+      "source": "長谷川 晃子",
+      "target": "Akiko Hasegawa",
+      "status": "translated",
+      "source_hash": 3591353449
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "314.Text_C",
+      "source": "株式会社ディーワン",
+      "target": "D1 Inc.",
+      "status": "translated",
+      "source_hash": 1889967181
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "315.Text_R",
+      "source": "竹内 章好",
+      "target": "Akiyoshi Takeuchi",
+      "status": "translated",
+      "source_hash": 1854325909
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "317.Text_R",
+      "source": "小西 麻央",
+      "target": "Mao Konishi",
+      "status": "translated",
+      "source_hash": 2875903556
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "319.Text_R",
+      "source": "日諸 大暉",
+      "target": "Taiki Himoro",
+      "status": "translated",
+      "source_hash": 1835594458
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "320.Text_R",
+      "source": "斉藤 仁平",
+      "target": "Jinpei Saito",
+      "status": "translated",
+      "source_hash": 2696076714
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "321.Text_R",
+      "source": "本間 貴大",
+      "target": "Takahiro Honma",
+      "status": "translated",
+      "source_hash": 376328294
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "323.Text_R",
+      "source": "齋藤 ちひろ",
+      "target": "Chihiro Saito",
+      "status": "translated",
+      "source_hash": 747072746
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "326.Text_C",
+      "source": "株式会社ソリッド・キューブ",
+      "target": "Solid Cube Inc.",
+      "status": "translated",
+      "source_hash": 59168402
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "327.Text_R",
+      "source": "原田 奈美",
+      "target": "Nami Harada",
+      "status": "translated",
+      "source_hash": 3347918923
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "328.Text_R",
+      "source": "池谷 祐基",
+      "target": "Yuki Ikegaya",
+      "status": "translated",
+      "source_hash": 415790642
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "330.Text_R",
+      "source": "福島 桂子",
+      "target": "Keiko Hukushima",
+      "status": "translated",
+      "source_hash": 3311681453
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "331.Text_R",
+      "source": "能登 有沙",
+      "target": "Arisa Noto",
+      "status": "translated",
+      "source_hash": 3998737996
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "332.Text_R",
+      "source": "工藤 なる美",
+      "target": "Narumi Kudo",
+      "status": "translated",
+      "source_hash": 3872735185
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "333.Text_R",
+      "source": "松本 渚",
+      "target": "Nagisa Matsumoto",
+      "status": "translated",
+      "source_hash": 707748443
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "334.Text_R",
+      "source": "春日 麻里",
+      "target": "Mari Kasuga",
+      "status": "translated",
+      "source_hash": 1254052778
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "337.Text_R",
+      "source": "木須実 怜花",
+      "target": "Reika Kisumi",
+      "status": "translated",
+      "source_hash": 2014580347
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "338.Text_R",
+      "source": "中西 優香",
+      "target": "Yuka Nakanishi",
+      "status": "translated",
+      "source_hash": 3571150422
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "339.Text_R",
+      "source": "本田 彩華",
+      "target": "Ayaka Honda",
+      "status": "translated",
+      "source_hash": 1275710303
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "341.Text_R",
+      "source": "赤沼 秀実 ",
+      "target": "Hidemi Akanuma",
+      "status": "translated",
+      "source_hash": 4274199862
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "344.Text_C",
+      "source": "株式会社バンダイナムコスタジオ",
+      "target": "BANDAI NAMCO Studios Inc.",
+      "status": "translated",
+      "source_hash": 3399344283
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "345.Text_R",
+      "source": "石田 直秋",
+      "target": "Naoaki Ishida",
+      "status": "translated",
+      "source_hash": 3837319275
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "346.Text_R",
+      "source": "長谷川 明子",
+      "target": "Akiko Hasegawa",
+      "status": "translated",
+      "source_hash": 1687642965
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "347.Text_R",
+      "source": "天野 真里奈",
+      "target": "Marina Amano",
+      "status": "translated",
+      "source_hash": 1876727695
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "348.Text_R",
+      "source": "松元 由維",
+      "target": "Yui Matsumoto",
+      "status": "translated",
+      "source_hash": 3299322427
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "349.Text_R",
+      "source": "中山 功",
+      "target": "Isao Nakayama",
+      "status": "translated",
+      "source_hash": 1801517691
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "350.Text_R",
+      "source": "大曽根 淳",
+      "target": "Jun Osone",
+      "status": "translated",
+      "source_hash": 3494662859
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "353.Text_C",
+      "source": "株式会社ジーアングル",
+      "target": "G-angle Co., Ltd.",
+      "status": "translated",
+      "source_hash": 2591033095
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "354.Text_R",
+      "source": "角 早知子",
+      "target": "Sachiko Kaku",
+      "status": "translated",
+      "source_hash": 2501742782
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "356.Text_R",
+      "source": "塩崎 純平",
+      "target": "Junpei Shiozaki",
+      "status": "translated",
+      "source_hash": 2940499292
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "358.Text_R",
+      "source": "堀畑 智裕",
+      "target": "Tomohiro Horihata",
+      "status": "translated",
+      "source_hash": 952057876
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "360.Text_R",
+      "source": "中山 誠一",
+      "target": "Seiichi Nakayama",
+      "status": "translated",
+      "source_hash": 611414473
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "362.Text_R",
+      "source": "山崎 詩織",
+      "target": "Shiori Yamasaki",
+      "status": "translated",
+      "source_hash": 2819970136
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "364.Text_R",
+      "source": "青野 結衣",
+      "target": "Yui Aono",
+      "status": "translated",
+      "source_hash": 877288602
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "366.Text_R",
+      "source": "新家 正宏",
+      "target": "Masahiro Niinomi",
+      "status": "translated",
+      "source_hash": 2134292405
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "373.Text_R",
+      "source": "くろごま",
+      "target": "Kurogoma",
+      "status": "translated",
+      "source_hash": 2148414471
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "374.Text_R",
+      "source": "まな",
+      "target": "Mana",
+      "status": "translated",
+      "source_hash": 74124142
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "375.Text_R",
+      "source": "シャイニーカラーズ開発チーム",
+      "target": "Shiny Colors Development Team",
+      "status": "translated",
+      "source_hash": 2246886967
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "377.Text_R",
+      "source": "松本 ゆきを",
+      "target": "Yukio Matsumoto",
+      "status": "translated",
+      "source_hash": 1711827485
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "378.Text_R",
+      "source": "福井 香織",
+      "target": "Kaori Fukui",
+      "status": "translated",
+      "source_hash": 294871165
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "379.Text_R",
+      "source": "神谷 奈帆子",
+      "target": "Nahoko Kamiya",
+      "status": "translated",
+      "source_hash": 1488290454
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "380.Text_R",
+      "source": "八木橋 正純",
+      "target": "Masazumi Yagihashi",
+      "status": "translated",
+      "source_hash": 3584295897
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "382.Text_R",
+      "source": "村上 正信",
+      "target": "Masanobu Murakami",
+      "status": "translated",
+      "source_hash": 2548362164
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "382.Text_Sub",
+      "source": "（獣牙工房）",
+      "target": "(Juga Kobo)",
+      "status": "translated",
+      "source_hash": 176175356
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "385.Text_R",
+      "source": "アンドステア",
+      "target": "ANDSTIR",
+      "status": "translated",
+      "source_hash": 2173689791
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "386.Text_R",
+      "source": "株式会社アーツビジョン",
+      "target": "ARTSVISION Incorporated",
+      "status": "translated",
+      "source_hash": 3466664019
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "387.Text_R",
+      "source": "株式会社EARLY WING",
+      "target": "EARLY WING Co., Ltd.",
+      "status": "translated",
+      "source_hash": 2546465593
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "388.Text_R",
+      "source": "株式会社アイムエンタープライズ",
+      "target": "I'm Enterprise Inc.",
+      "status": "translated",
+      "source_hash": 492039593
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "389.Text_R",
+      "source": "株式会社アトミックモンキー",
+      "target": "Atomic Monkey Co., Ltd.",
+      "status": "translated",
+      "source_hash": 1506823687
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "390.Text_R",
+      "source": "株式会社青二プロダクション",
+      "target": "Aoni Production Co., Ltd.",
+      "status": "translated",
+      "source_hash": 4267810638
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "391.Text_R",
+      "source": "株式会社WITH LINE",
+      "target": "WITH LINE Co., Ltd.",
+      "status": "translated",
+      "source_hash": 1534693449
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "392.Text_R",
+      "source": "エイベックス・ピクチャーズ株式会社",
+      "target": "Avex Pictures Inc.",
+      "status": "translated",
+      "source_hash": 2101749046
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "393.Text_R",
+      "source": "株式会社大沢事務所",
+      "target": "OFFICE OSAWA CO., LTD.",
+      "status": "translated",
+      "source_hash": 661322440
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "394.Text_R",
+      "source": "株式会社クレイジーボックス",
+      "target": "CRAZY BOX",
+      "status": "translated",
+      "source_hash": 4232047759
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "395.Text_R",
+      "source": "株式会社賢プロダクション",
+      "target": "Kenproduction Company, Limited",
+      "status": "translated",
+      "source_hash": 1539154838
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "396.Text_R",
+      "source": "株式会社スターダストプロモーション",
+      "target": "Stardust Promotion, Inc.",
+      "status": "translated",
+      "source_hash": 2024137204
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "397.Text_R",
+      "source": "株式会社FIRST WIND production",
+      "target": "FIRST WIND production Co., Ltd.",
+      "status": "translated",
+      "source_hash": 844567466
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "398.Text_R",
+      "source": "フォレストリンク",
+      "target": "Forestlink",
+      "status": "translated",
+      "source_hash": 773628214
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "399.Text_R",
+      "source": "株式会社ホリプロインターナショナル",
+      "target": "HoriPro International Inc.",
+      "status": "translated",
+      "source_hash": 3139193130
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "400.Text_R",
+      "source": "株式会社マウスプロモーション",
+      "target": "MAUSU PROMOTION inc.",
+      "status": "translated",
+      "source_hash": 3538147508
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "401.Text_R",
+      "source": "株式会社リマックス",
+      "target": "REMAX Inc.",
+      "status": "translated",
+      "source_hash": 2981029994
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "402.Text_R",
+      "source": "株式会社81プロデュース",
+      "target": "81 Produce Co., Ltd.",
+      "status": "translated",
+      "source_hash": 1599623524
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "403.Text_R",
+      "source": "俳協",
+      "target": "HAIKYO",
+      "status": "translated",
+      "source_hash": 2349908300
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "404.Text_R",
+      "source": "有限会社ティーズファクトリー",
+      "target": "T's Factory Co., Ltd.",
+      "status": "translated",
+      "source_hash": 2268152538
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "405.Text_R",
+      "source": "有限会社プロ・フィット",
+      "target": "PRO☆FIT Inc.",
+      "status": "translated",
+      "source_hash": 722421304
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "408.Text_R",
+      "source": "株式会社HALF H・P STUDIO",
+      "target": "HALF H·P STUDIO Co., Ltd.",
+      "status": "translated",
+      "source_hash": 1956765778
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "409.Text_R",
+      "source": "小野 勝弘",
+      "target": "Katsuhiro Ono",
+      "status": "translated",
+      "source_hash": 4026016518
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "410.Text_R",
+      "source": "中村 明子",
+      "target": "Akiko Nakamura",
+      "status": "translated",
+      "source_hash": 2335857279
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "411.Text_R",
+      "source": "櫛村 千里",
+      "target": "Chisato Kushimura",
+      "status": "translated",
+      "source_hash": 1202435851
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "413.Text_R",
+      "source": "株式会社マジックカプセル",
+      "target": "Magic Capsule Co., Ltd.",
+      "status": "translated",
+      "source_hash": 2750836079
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "414.Text_R",
+      "source": "井口 泰一",
+      "target": "Taiichi Iguchi",
+      "status": "translated",
+      "source_hash": 1959086342
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "419.Text_R",
+      "source": "Ｐ’ｓ スタジオ",
+      "target": "P's STUDIO",
+      "status": "translated",
+      "source_hash": 1801947158
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "421.Text_R",
+      "source": "アオイスタジオ",
+      "target": "AOI STUDIO",
+      "status": "translated",
+      "source_hash": 97215545
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "422.Text_R",
+      "source": "株式会社タバック",
+      "target": "TAVAC Co., Ltd.",
+      "status": "translated",
+      "source_hash": 3597369405
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "423.Text_R",
+      "source": "スタジオファイン",
+      "target": "studioFine",
+      "status": "translated",
+      "source_hash": 3805081188
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "424.Text_R",
+      "source": "スリーエススタジオ",
+      "target": "Three S Studio",
+      "status": "translated",
+      "source_hash": 588123037
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "425.Text_R",
+      "source": "ラフター・ベース",
+      "target": "Rafter Base",
+      "status": "translated",
+      "source_hash": 3630188156
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "428.Text_R",
+      "source": "日本コロムビア株式会社",
+      "target": "NIPPON COLUMBIA CO., LTD.",
+      "status": "translated",
+      "source_hash": 2363268064
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "429.Text_R",
+      "source": "柏谷 智浩",
+      "target": "Tomohiro Kashiwaya",
+      "status": "translated",
+      "source_hash": 3229888941
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "430.Text_R",
+      "source": "伊香 賀進",
+      "target": "Susumu Ikoga",
+      "status": "translated",
+      "source_hash": 3346100457
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "432.Text_R",
+      "source": "株式会社バンダイナムコアーツ",
+      "target": "BANDAI NAMCO Arts Inc.",
+      "status": "translated",
+      "source_hash": 4251713865
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "433.Text_R",
+      "source": "関根 陽一",
+      "target": "Yoichi Sekine",
+      "status": "translated",
+      "source_hash": 2070146538
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "434.Text_R",
+      "source": "川野 勝広",
+      "target": "Katsuhiro Kawano",
+      "status": "translated",
+      "source_hash": 664310367
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "435.Text_R",
+      "source": "手塚 祐貴",
+      "target": "Yuki Tezuka",
+      "status": "translated",
+      "source_hash": 608559164
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "436.Text_R",
+      "source": "土橋 陣 ",
+      "target": "Jin Tsuchihashi",
+      "status": "translated",
+      "source_hash": 3155388874
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "437.Text_R",
+      "source": "佐川 純子",
+      "target": "Junko Sagawa",
+      "status": "translated",
+      "source_hash": 4255023262
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "438.Text_R",
+      "source": "作田 裕介",
+      "target": "Yusuke Sakuta",
+      "status": "translated",
+      "source_hash": 4126423215
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "441.Text_R",
+      "source": "株式会社KADOKAWA",
+      "target": "KADOKAWA CORPORATION",
+      "status": "translated",
+      "source_hash": 1058486444
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "442.Text_R",
+      "source": "小此木 哲朗",
+      "target": "Tetsuro Okonogi",
+      "status": "translated",
+      "source_hash": 2881208151
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "445.Text_R",
+      "source": "あらたとしひら",
+      "target": "Arata Toshihira",
+      "status": "translated",
+      "source_hash": 2580038495
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "448.Text_C",
+      "source": "株式会社デジタルハーツ",
+      "target": "DIGITAL HEARTS Co., Ltd.",
+      "status": "translated",
+      "source_hash": 3197963970
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "449.Text_R",
+      "source": "中瀬 雄介",
+      "target": "Yusuke Nakase",
+      "status": "translated",
+      "source_hash": 2109824370
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "450.Text_R",
+      "source": "髙木 崇史",
+      "target": "Takafumi Takagi",
+      "status": "translated",
+      "source_hash": 311459792
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "451.Text_R",
+      "source": "吉崎 香澄",
+      "target": "Kasumi Yoshizaki",
+      "status": "translated",
+      "source_hash": 1631594128
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "452.Text_R",
+      "source": "前山 純乃",
+      "target": "Ayano Maeyama",
+      "status": "translated",
+      "source_hash": 2184872288
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "453.Text_R",
+      "source": "柘植 信昭",
+      "target": "Nobuaki Tsuge",
+      "status": "translated",
+      "source_hash": 3414113380
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "454.Text_R",
+      "source": "濱上 愛",
+      "target": "Ai Hamaue",
+      "status": "translated",
+      "source_hash": 2391591680
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "455.Text_R",
+      "source": "越智 新",
+      "target": "Shin Ochi",
+      "status": "translated",
+      "source_hash": 712543955
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "456.Text_R",
+      "source": "中尾 拳斗",
+      "target": "Kento Nakao",
+      "status": "translated",
+      "source_hash": 2072808512
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "457.Text_R",
+      "source": "泉 優",
+      "target": "Yu Izumi",
+      "status": "translated",
+      "source_hash": 3079752090
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "458.Text_R",
+      "source": "波多野 早央里",
+      "target": "Saori Hatano",
+      "status": "translated",
+      "source_hash": 884535705
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "459.Text_R",
+      "source": "大神 任弘",
+      "target": "Takahiro Ogami",
+      "status": "translated",
+      "source_hash": 2966953947
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "460.Text_R",
+      "source": "花田 崇",
+      "target": "Takashi Hanada",
+      "status": "translated",
+      "source_hash": 2460884032
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "461.Text_R",
+      "source": "大畑 雄貴",
+      "target": "Yuki Ohata",
+      "status": "translated",
+      "source_hash": 930410530
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "462.Text_R",
+      "source": "占部 武志",
+      "target": "Takeshi Urabe",
+      "status": "translated",
+      "source_hash": 2598381733
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "463.Text_R",
+      "source": "岩見 圭祐",
+      "target": "Keisuke Iwami",
+      "status": "translated",
+      "source_hash": 170502077
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "464.Text_R",
+      "source": "小杉 優弥",
+      "target": "Yuya Kosugi",
+      "status": "translated",
+      "source_hash": 3805999056
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "465.Text_R",
+      "source": "岡村 直明",
+      "target": "Naoaki Okamura",
+      "status": "translated",
+      "source_hash": 1512013917
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "466.Text_R",
+      "source": "髙島 明博",
+      "target": "Akihiro Takashima",
+      "status": "translated",
+      "source_hash": 2299621549
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "467.Text_R",
+      "source": "渡辺 郁弥",
+      "target": "Fumiya Watanabe",
+      "status": "translated",
+      "source_hash": 2099216795
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "468.Text_R",
+      "source": "西澤 英",
+      "target": "Ei Nishizawa",
+      "status": "translated",
+      "source_hash": 402868545
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "469.Text_R",
+      "source": "角谷 真智子",
+      "target": "Machiko Kadoya",
+      "status": "translated",
+      "source_hash": 1605635105
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "470.Text_R",
+      "source": "上田 晃弘",
+      "target": "Akihiro Ueda",
+      "status": "translated",
+      "source_hash": 3766391069
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "471.Text_R",
+      "source": "中川 一",
+      "target": "Hajime Nakagawa",
+      "status": "translated",
+      "source_hash": 655194052
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "472.Text_R",
+      "source": "関 慧",
+      "target": "Kei Seki",
+      "status": "translated",
+      "source_hash": 1372241157
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "473.Text_R",
+      "source": "荒井 麻友美",
+      "target": "Mayumi Arai",
+      "status": "translated",
+      "source_hash": 3641463737
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "474.Text_R",
+      "source": "柿沢 拓也",
+      "target": "Takuya Kakizawa",
+      "status": "translated",
+      "source_hash": 1484977879
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "475.Text_R",
+      "source": "川野 祥平",
+      "target": "Shohei Kawano",
+      "status": "translated",
+      "source_hash": 1767318668
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "476.Text_R",
+      "source": "松岡 茂樹",
+      "target": "Shigeki Matsuoka",
+      "status": "translated",
+      "source_hash": 4245816668
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "477.Text_R",
+      "source": "村上 詩名",
+      "target": "Shiina Murakami",
+      "status": "translated",
+      "source_hash": 791275726
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "478.Text_R",
+      "source": "丸山 勝伍",
+      "target": "Shogo Maruyama",
+      "status": "translated",
+      "source_hash": 3018617210
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "479.Text_R",
+      "source": "松本 諭",
+      "target": "Satoshi Matsumoto",
+      "status": "translated",
+      "source_hash": 2675258425
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "480.Text_R",
+      "source": "浅尾 信",
+      "target": "Shin Asao",
+      "status": "translated",
+      "source_hash": 1701016409
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "481.Text_R",
+      "source": "平山 祐紀",
+      "target": "Yuki Hirayama",
+      "status": "translated",
+      "source_hash": 1998939472
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "482.Text_R",
+      "source": "土井 康平",
+      "target": "Kohei Doi",
+      "status": "translated",
+      "source_hash": 3367234544
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "483.Text_R",
+      "source": "伊藤 和樹",
+      "target": "Kazuki Ito",
+      "status": "translated",
+      "source_hash": 2575719557
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "484.Text_R",
+      "source": "佐藤 涼也",
+      "target": "Ryoya Sato",
+      "status": "translated",
+      "source_hash": 2190606999
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "485.Text_R",
+      "source": "川西 洵",
+      "target": "Jun Kawanishi",
+      "status": "translated",
+      "source_hash": 658283915
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "486.Text_R",
+      "source": "川口 晃徳",
+      "target": "Akinori Kawaguchi",
+      "status": "translated",
+      "source_hash": 2195203128
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "487.Text_R",
+      "source": "庄司 仁",
+      "target": "Hitoshi Shoji",
+      "status": "translated",
+      "source_hash": 3921903185
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "490.Text_C",
+      "source": "株式会社B.B.スタジオ",
+      "target": "B.B.STUDIO Co., Ltd.",
+      "status": "translated",
+      "source_hash": 523072125
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "491.Text_R",
+      "source": "國田 一勧",
+      "target": "Kazuyuki Kunita",
+      "status": "translated",
+      "source_hash": 3313839067
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "492.Text_R",
+      "source": "神里 匠",
+      "target": "Takumi Kamisato",
+      "status": "translated",
+      "source_hash": 247946973
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "493.Text_R",
+      "source": "安藤 賢昇",
+      "target": "Masanori Ando",
+      "status": "translated",
+      "source_hash": 3814190806
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "494.Text_R",
+      "source": "清水 亮",
+      "target": "Ryo Shimizu",
+      "status": "translated",
+      "source_hash": 1518890747
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "497.Text_R",
+      "source": "株式会社バンダイナムコスタジオ",
+      "target": "BANDAI NAMCO Studios Inc.",
+      "status": "translated",
+      "source_hash": 3399344283
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "498.Text_R",
+      "source": "柿沢 高弘",
+      "target": "Takahiro Kakizawa",
+      "status": "translated",
+      "source_hash": 1230911484
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "499.Text_R",
+      "source": "東 義人",
+      "target": "Yoshito Higashi",
+      "status": "translated",
+      "source_hash": 4216498829
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "500.Text_R",
+      "source": "金治 民朗",
+      "target": "Tamio Kanaji",
+      "status": "translated",
+      "source_hash": 509188388
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "501.Text_R",
+      "source": "堂家 紳士",
+      "target": "Shinshi Doke",
+      "status": "translated",
+      "source_hash": 3254002469
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "502.Text_R",
+      "source": "笹成 稀多郎",
+      "target": "Kitaro Sasanari",
+      "status": "translated",
+      "source_hash": 3316522401
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "503.Text_R",
+      "source": "飯島 弘通",
+      "target": "Hiromichi Iijima",
+      "status": "translated",
+      "source_hash": 208582830
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "504.Text_R",
+      "source": "吉武 敬一朗",
+      "target": "Keiichiro Yoshitake",
+      "status": "translated",
+      "source_hash": 299310503
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "505.Text_R",
+      "source": "中川 浩二",
+      "target": "Koji Nakagawa",
+      "status": "translated",
+      "source_hash": 1963663974
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "506.Text_R",
+      "source": "佐藤 貴文",
+      "target": "Takafumi Sato",
+      "status": "translated",
+      "source_hash": 593005814
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "507.Text_R",
+      "source": "齋藤 麻結",
+      "target": "Mayu Saito",
+      "status": "translated",
+      "source_hash": 3042991994
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "509.Text_R",
+      "source": "株式会社Cygames",
+      "target": "Cygames, Inc.",
+      "status": "translated",
+      "source_hash": 2600515583
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "511.Text_R",
+      "source": "株式会社BlasTrain",
+      "target": "BlasTrain Co., Ltd.",
+      "status": "translated",
+      "source_hash": 1188970194
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "512.Text_R",
+      "source": "斎藤 翔",
+      "target": "Sho Saito",
+      "status": "translated",
+      "source_hash": 2746575325
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "513.Text_R",
+      "source": "榮 みさき",
+      "target": "Misaki Sakae",
+      "status": "translated",
+      "source_hash": 1138021448
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "514.Text_R",
+      "source": "五十嵐 諒",
+      "target": "Ryo Igarashi",
+      "status": "translated",
+      "source_hash": 441503614
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "515.Text_R",
+      "source": "橋元 優歩",
+      "target": "Yuho Hashimoto",
+      "status": "translated",
+      "source_hash": 3650848596
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "516.Text_R",
+      "source": "石川 舞子",
+      "target": "Maiko Ishikawa",
+      "status": "translated",
+      "source_hash": 481024784
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "517.Text_R",
+      "source": "三浦 歩実",
+      "target": "Ayumi Miura",
+      "status": "translated",
+      "source_hash": 554833823
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "518.Text_R",
+      "source": "松尾 加奈子",
+      "target": "Kanako Matsuo",
+      "status": "translated",
+      "source_hash": 3800905081
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "519.Text_R",
+      "source": "出口 千春",
+      "target": "Chiharu Deguchi",
+      "status": "translated",
+      "source_hash": 3496159317
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "521.Text_R",
+      "source": "今井 翔太",
+      "target": "Shota Imai",
+      "status": "translated",
+      "source_hash": 336795130
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "523.Text_R",
+      "source": "八城 雄太",
+      "target": "Yuta Yashiro",
+      "status": "translated",
+      "source_hash": 448080457
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "526.Text_R",
+      "source": "「アイドルマスター スターリットシーズン」に",
+      "target": "\"THE iDOLM@STER STARLIT SEASON\"",
+      "status": "translated",
+      "source_hash": 1429870340
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "527.Text_R",
+      "source": "ご協力いただいた皆様",
+      "target": "— everyone who supported its creation",
+      "status": "translated",
+      "source_hash": 3556603625
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "545.Text_R",
+      "source": "Lyrics：真崎 エリカ",
+      "target": "Lyrics: Erica Masaki",
+      "status": "translated",
+      "source_hash": 838231342
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "546.Text_R",
+      "source": "Music：本多 友紀",
+      "target": "Music: Yuki Honda",
+      "status": "translated",
+      "source_hash": 169281958
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "546.Text_Sub",
+      "source": "（Arte Refact）",
+      "target": "(Arte Refact)",
+      "status": "translated",
+      "source_hash": 136537524
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "548.Text_L",
+      "source": "『夏のBang!!』",
+      "target": "\"Summer Bang!!\"",
+      "status": "translated",
+      "source_hash": 332766503
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "548.Text_R",
+      "source": "Lyrics：ミズノ ゲンキ",
+      "target": "Lyrics: Genki Mizuno",
+      "status": "translated",
+      "source_hash": 1855790808
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "549.Text_R",
+      "source": "Music：長谷川 智樹",
+      "target": "Music: Tomoki Hasegawa",
+      "status": "translated",
+      "source_hash": 1987269415
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "551.Text_L",
+      "source": "『アイシテの呪縛～Je vous aime～』",
+      "target": "\"The Curse of Love ～Je vous aime～\"",
+      "status": "translated",
+      "source_hash": 988912459
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "551.Text_R",
+      "source": "Lyrics：安藤 紗々",
+      "target": "Lyrics: Sasa Ando",
+      "status": "translated",
+      "source_hash": 2280939229
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "552.Text_R",
+      "source": "Music：白戸 佑輔",
+      "target": "Music: Yusuke Shirato",
+      "status": "translated",
+      "source_hash": 2334646853
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "554.Text_R",
+      "source": "Lyrics：森 由里子",
+      "target": "Lyrics: Yuriko Mori",
+      "status": "translated",
+      "source_hash": 997783559
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "555.Text_R",
+      "source": "Music：神前 暁",
+      "target": "Music: Satoru Kosaki",
+      "status": "translated",
+      "source_hash": 1136614133
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "555.Text_Sub",
+      "source": "（MONACA）",
+      "target": "(MONACA)",
+      "status": "translated",
+      "source_hash": 846947010
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "557.Text_R",
+      "source": "Lyrics：松井 洋平",
+      "target": "Lyrics: Yohei Matsui",
+      "status": "translated",
+      "source_hash": 2094862419
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "558.Text_R",
+      "source": "Music：小高 光太郎・UiNA",
+      "target": "Music: Kotaro Odaka / UiNA",
+      "status": "translated",
+      "source_hash": 1469470150
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "560.Text_R",
+      "source": "Lyrics：只野 菜摘",
+      "target": "Lyrics: Natsumi Tadano",
+      "status": "translated",
+      "source_hash": 1647676932
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "561.Text_R",
+      "source": "Music：石濱 翔",
+      "target": "Music: Kakeru Ishihama",
+      "status": "translated",
+      "source_hash": 2440749889
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "561.Text_Sub",
+      "source": "（MONACA）",
+      "target": "(MONACA)",
+      "status": "translated",
+      "source_hash": 846947010
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "563.Text_R",
+      "source": "Lyrics：中村 恵",
+      "target": "Lyrics: Megumi Nakamura",
+      "status": "translated",
+      "source_hash": 2158449020
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "564.Text_Sub",
+      "source": "（佐々木 宏人）",
+      "target": "(Hiroto Sasaki)",
+      "status": "translated",
+      "source_hash": 450379834
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "567.Text_R",
+      "source": "Music：神前 暁",
+      "target": "Music: Satoru Kosaki",
+      "status": "translated",
+      "source_hash": 1136614133
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "567.Text_Sub",
+      "source": "（MONACA）",
+      "target": "(MONACA)",
+      "status": "translated",
+      "source_hash": 846947010
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "570.Text_Sub",
+      "source": "（渡辺 量）",
+      "target": "(Ryo Watanabe)",
+      "status": "translated",
+      "source_hash": 4172202724
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "573.Text_Sub",
+      "source": "（佐藤 貴文）",
+      "target": "(Takafumi Sato)",
+      "status": "translated",
+      "source_hash": 2578606694
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "576.Text_R",
+      "source": "Music：神前 暁",
+      "target": "Music: Satoru Kosaki",
+      "status": "translated",
+      "source_hash": 1136614133
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "576.Text_Sub",
+      "source": "（MONACA）",
+      "target": "(MONACA)",
+      "status": "translated",
+      "source_hash": 846947010
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "578.Text_Sub",
+      "source": "（モモキ エイジ）",
+      "target": "(Eiji Momoki)",
+      "status": "translated",
+      "source_hash": 3087578579
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "579.Text_Sub",
+      "source": "（佐藤 貴文）",
+      "target": "(Takafumi Sato)",
+      "status": "translated",
+      "source_hash": 2578606694
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "581.Text_Sub",
+      "source": "（モモキ エイジ）",
+      "target": "(Eiji Momoki)",
+      "status": "translated",
+      "source_hash": 3087578579
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "582.Text_Sub",
+      "source": "（佐藤 貴文）",
+      "target": "(Takafumi Sato)",
+      "status": "translated",
+      "source_hash": 2578606694
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "584.Text_R",
+      "source": "Lyrics：藤本 記子",
+      "target": "Lyrics: Noriko Fujimoto",
+      "status": "translated",
+      "source_hash": 729873579
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "584.Text_Sub",
+      "source": "（Nostalgic Orchestra）",
+      "target": "(Nostalgic Orchestra)",
+      "status": "translated",
+      "source_hash": 2503483352
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "585.Text_R",
+      "source": "Music：堀江 晶太",
+      "target": "Music: Shota Horie",
+      "status": "translated",
+      "source_hash": 1507877829
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "587.Text_L",
+      "source": "『お願い！シンデレラ』",
+      "target": "\"Onegai! Cinderella\"",
+      "status": "translated",
+      "source_hash": 2811547679
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "588.Text_Sub",
+      "source": "（内田 哲也）",
+      "target": "(Tetsuya Uchida)",
+      "status": "translated",
+      "source_hash": 3924006125
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "590.Text_R",
+      "source": "Lyrics：森 由里子",
+      "target": "Lyrics: Yuriko Mori",
+      "status": "translated",
+      "source_hash": 997783559
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "591.Text_R",
+      "source": "Music：田中 秀和",
+      "target": "Music: Hidekazu Tanaka",
+      "status": "translated",
+      "source_hash": 724009272
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "591.Text_Sub",
+      "source": "（MONACA）",
+      "target": "(MONACA)",
+      "status": "translated",
+      "source_hash": 846947010
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "593.Text_R",
+      "source": "Lyrics：森 由里子",
+      "target": "Lyrics: Yuriko Mori",
+      "status": "translated",
+      "source_hash": 997783559
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "594.Text_R",
+      "source": "Music：田中 秀和",
+      "target": "Music: Hidekazu Tanaka",
+      "status": "translated",
+      "source_hash": 724009272
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "594.Text_Sub",
+      "source": "（MONACA）",
+      "target": "(MONACA)",
+      "status": "translated",
+      "source_hash": 846947010
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "596.Text_R",
+      "source": "Lyrics：こだま さおり",
+      "target": "Lyrics: Saori Kodama",
+      "status": "translated",
+      "source_hash": 4189652985
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "597.Text_R",
+      "source": "Music：山口 朗彦",
+      "target": "Music: Akihiko Yamaguchi",
+      "status": "translated",
+      "source_hash": 3887867756
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "599.Text_R",
+      "source": "Lyrics：松井 洋平",
+      "target": "Lyrics: Yohei Matsui",
+      "status": "translated",
+      "source_hash": 2094862419
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "600.Text_R",
+      "source": "Music：高田 暁",
+      "target": "Music: Kyo Takada",
+      "status": "translated",
+      "source_hash": 1146428298
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "602.Text_R",
+      "source": "Lyrics：真崎 エリカ",
+      "target": "Lyrics: Erica Masaki",
+      "status": "translated",
+      "source_hash": 838231342
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "603.Text_R",
+      "source": "Music：山田 智和",
+      "target": "Music: Tomokazu Yamada",
+      "status": "translated",
+      "source_hash": 2833361921
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "605.Text_L",
+      "source": "『オーバーマスター』",
+      "target": "\"Overmaster\"",
+      "status": "translated",
+      "source_hash": 510009885
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "605.Text_Sub",
+      "source": "（mft）",
+      "target": "(mft)",
+      "status": "translated",
+      "source_hash": 799031468
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "606.Text_Sub",
+      "source": "（中川 浩二）",
+      "target": "(Koji Nakagawa)",
+      "status": "translated",
+      "source_hash": 3834249726
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "608.Text_L",
+      "source": "『なんどでも笑おう』",
+      "target": "\"Let's Laugh Again and Again\"",
+      "status": "translated",
+      "source_hash": 2886970254
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "608.Text_R",
+      "source": "Lyrics：モモキ エイジ",
+      "target": "Lyrics: Eiji Momoki",
+      "status": "translated",
+      "source_hash": 2628571431
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "609.Text_Sub",
+      "source": "（佐藤 貴文）",
+      "target": "(Takafumi Sato)",
+      "status": "translated",
+      "source_hash": 2578606694
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "611.Text_L",
+      "source": "『ダンス・ダンス・ダンス』",
+      "target": "\"Dance Dance Dance\"",
+      "status": "translated",
+      "source_hash": 2284055813
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "614.Text_L",
+      "source": "『KAWAIIウォーズ』",
+      "target": "\"KAWAII Wars\"",
+      "status": "translated",
+      "source_hash": 3759169871
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "614.Text_R",
+      "source": "Lyrics：ササキ トモコ",
+      "target": "Lyrics: Tomoko Sasaki",
+      "status": "translated",
+      "source_hash": 2525701752
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "615.Text_R",
+      "source": "Music：ササキ トモコ",
+      "target": "Music: Tomoko Sasaki",
+      "status": "translated",
+      "source_hash": 2792773989
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "617.Text_L",
+      "source": "『全力★ドリーミングガールズ』",
+      "target": "\"All-Out★Dreaming Girls\"",
+      "status": "translated",
+      "source_hash": 1083150165
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "618.Text_R",
+      "source": "Music：坂東 邑真",
+      "target": "Music: Yuma Bando",
+      "status": "translated",
+      "source_hash": 2006796379
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "621.Text_R",
+      "source": "Music：滝澤 俊輔",
+      "target": "Music: Shunsuke Takizawa",
+      "status": "translated",
+      "source_hash": 1943342820
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "621.Text_Sub",
+      "source": "（TRYTONELABO）",
+      "target": "(TRYTONELABO)",
+      "status": "translated",
+      "source_hash": 1248911682
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "737.Text_C",
+      "source": "株式会社バンダイナムコエンターテインメント",
+      "target": "BANDAI NAMCO Entertainment Inc.",
+      "status": "translated",
+      "source_hash": 4007672939
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "739.Text_R",
+      "source": "吉崎 邦法",
+      "target": "Kuninori Yoshizaki",
+      "status": "translated",
+      "source_hash": 3653432332
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "740.Text_R",
+      "source": "三戸 亮",
+      "target": "Ryo Mito",
+      "status": "translated",
+      "source_hash": 571729194
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "741.Text_R",
+      "source": "桑原 顕",
+      "target": "Ken Kuwahara",
+      "status": "translated",
+      "source_hash": 244271362
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "742.Text_R",
+      "source": "柴田 裕司",
+      "target": "Yuji Shibata",
+      "status": "translated",
+      "source_hash": 3228037831
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "743.Text_R",
+      "source": "高橋 亮二",
+      "target": "Ryoji Takahashi",
+      "status": "translated",
+      "source_hash": 3881472663
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "744.Text_R",
+      "source": "深谷 泰宏",
+      "target": "Yasuhiro Fukaya",
+      "status": "translated",
+      "source_hash": 3945454346
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "745.Text_R",
+      "source": "巌 幸樹",
+      "target": "Kouki Iwao",
+      "status": "translated",
+      "source_hash": 2541760327
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "746.Text_R",
+      "source": "小野 亜紀英",
+      "target": "Akihide Ono",
+      "status": "translated",
+      "source_hash": 4140432817
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "747.Text_R",
+      "source": "佐野 隆太",
+      "target": "Ryuta Sano",
+      "status": "translated",
+      "source_hash": 2566716711
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "748.Text_R",
+      "source": "中田 雅也",
+      "target": "Masaya Nakada",
+      "status": "translated",
+      "source_hash": 4056643778
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "749.Text_R",
+      "source": "菊田 政仁",
+      "target": "Masahito Kikuta",
+      "status": "translated",
+      "source_hash": 3538580598
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "750.Text_R",
+      "source": "木村 歩",
+      "target": "Ayumu Kimura",
+      "status": "translated",
+      "source_hash": 1950584408
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "751.Text_R",
+      "source": "澤田 桂吾",
+      "target": "Keigo Sawada",
+      "status": "translated",
+      "source_hash": 1819564241
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "752.Text_R",
+      "source": "福原 健介",
+      "target": "Kensuke Fukuhara",
+      "status": "translated",
+      "source_hash": 1833302061
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "753.Text_R",
+      "source": "相澤 晋平",
+      "target": "Shimpei Aizawa",
+      "status": "translated",
+      "source_hash": 3244478506
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "754.Text_R",
+      "source": "下垣内 孝",
+      "target": "Takashi Shimogaito",
+      "status": "translated",
+      "source_hash": 1928093044
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "755.Text_R",
+      "source": "渡邊 宙",
+      "target": "Hiroshi Watanabe",
+      "status": "translated",
+      "source_hash": 4036069331
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "756.Text_R",
+      "source": "小山 夏希",
+      "target": "Natsuki Koyama",
+      "status": "translated",
+      "source_hash": 738433669
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "757.Text_R",
+      "source": "奥村 渉",
+      "target": "Wataru Okumura",
+      "status": "translated",
+      "source_hash": 1330558647
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "758.Text_R",
+      "source": "長沼 浩希",
+      "target": "Hiroki Naganuma",
+      "status": "translated",
+      "source_hash": 2324065873
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "759.Text_R",
+      "source": "佐々木 慎也",
+      "target": "Shinya Sasaki",
+      "status": "translated",
+      "source_hash": 3396226450
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "760.Text_R",
+      "source": "根津 拓実",
+      "target": "Takumi Netsu",
+      "status": "translated",
+      "source_hash": 3043515394
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "761.Text_R",
+      "source": "粕谷 香里",
+      "target": "Kaori Kasuya",
+      "status": "translated",
+      "source_hash": 2719494583
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "763.Text_R",
+      "source": "吉澤 正彦",
+      "target": "Masahiko Yoshizawa",
+      "status": "translated",
+      "source_hash": 2135381284
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "764.Text_R",
+      "source": "佐藤 未来",
+      "target": "Mirai Sato",
+      "status": "translated",
+      "source_hash": 1728546053
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "766.Text_R",
+      "source": "津久井 祐子",
+      "target": "Yuko Tsukui",
+      "status": "translated",
+      "source_hash": 2525120029
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "767.Text_R",
+      "source": "西澤 彩",
+      "target": "Aya Nishizawa",
+      "status": "translated",
+      "source_hash": 3852871273
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "768.Text_R",
+      "source": "横田 貴大",
+      "target": "Takahiro Yokota",
+      "status": "translated",
+      "source_hash": 3419785903
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "771.Text_R",
+      "source": "三戸 亮",
+      "target": "Ryo Mito",
+      "status": "translated",
+      "source_hash": 571729194
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "772.Text_R",
+      "source": "工藤 直樹",
+      "target": "Naoki Kudo",
+      "status": "translated",
+      "source_hash": 3784115198
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "773.Text_R",
+      "source": "野崎 俊太",
+      "target": "Shunta Nozaki",
+      "status": "translated",
+      "source_hash": 2843143349
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "774.Text_R",
+      "source": "ジェレミー クラーク",
+      "target": "Jeremy Clark",
+      "status": "translated",
+      "source_hash": 760390458
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "775.Text_R",
+      "source": "高野 遥",
+      "target": "Haruka Takano",
+      "status": "translated",
+      "source_hash": 3480689509
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "777.Text_R",
+      "source": "中島 光司",
+      "target": "Koji Nakajima",
+      "status": "translated",
+      "source_hash": 3875668950
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "778.Text_R",
+      "source": "佐竹 伸也",
+      "target": "Shinya Satake",
+      "status": "translated",
+      "source_hash": 4278137935
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "779.Text_R",
+      "source": "北山 めぐみ",
+      "target": "Megumi Kitayama",
+      "status": "translated",
+      "source_hash": 2777453360
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "780.Text_R",
+      "source": "中原 葵",
+      "target": "Aoi Nakahara",
+      "status": "translated",
+      "source_hash": 1778005653
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "781.Text_R",
+      "source": "石田 僚",
+      "target": "Ryo Ishida",
+      "status": "translated",
+      "source_hash": 2630527314
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "783.Text_R",
+      "source": "岡林 秀征",
+      "target": "Hideyuki Okabayashi",
+      "status": "translated",
+      "source_hash": 306358187
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "784.Text_R",
+      "source": "西端 悟",
+      "target": "Satoru Nishibata",
+      "status": "translated",
+      "source_hash": 4157388488
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "785.Text_R",
+      "source": "井上 孟人",
+      "target": "Takehito Inoue",
+      "status": "translated",
+      "source_hash": 403180266
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "786.Text_R",
+      "source": "渡部 美和",
+      "target": "Miwa Watanabe",
+      "status": "translated",
+      "source_hash": 460296095
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "788.Text_R",
+      "source": "茂木 陽一郎",
+      "target": "Yoichiro Mogi",
+      "status": "translated",
+      "source_hash": 1121154349
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "789.Text_R",
+      "source": "傍士 誠也",
+      "target": "Seiya Hoji",
+      "status": "translated",
+      "source_hash": 2235064227
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "790.Text_R",
+      "source": "黒木 祐花",
+      "target": "Yuka Kurogi",
+      "status": "translated",
+      "source_hash": 2826020558
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "792.Text_R",
+      "source": "大石 幸平",
+      "target": "Kohei Oishi",
+      "status": "translated",
+      "source_hash": 1219286972
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "793.Text_R",
+      "source": "ウィル チェン",
+      "target": "Will Chen",
+      "status": "translated",
+      "source_hash": 1823495363
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "794.Text_R",
+      "source": "橋場 雄大",
+      "target": "Takehiro Hashiba",
+      "status": "translated",
+      "source_hash": 1320309745
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "795.Text_R",
+      "source": "李 慶一",
+      "target": "Keiichi Lee",
+      "status": "translated",
+      "source_hash": 515089801
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "797.Text_R",
+      "source": "増山 直史",
+      "target": "Tadashi Masuyama",
+      "status": "translated",
+      "source_hash": 638720370
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "798.Text_R",
+      "source": "荒川 友美",
+      "target": "Tomomi Arakawa",
+      "status": "translated",
+      "source_hash": 3119568106
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "800.Text_R",
+      "source": "三本 昌史",
+      "target": "Masashi Mimoto",
+      "status": "translated",
+      "source_hash": 2723387174
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "801.Text_R",
+      "source": "光岡 由夏",
+      "target": "Yuka Mitsuoka",
+      "status": "translated",
+      "source_hash": 2985802021
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "802.Text_R",
+      "source": "狭間 和歌子",
+      "target": "Wakako Hazama",
+      "status": "translated",
+      "source_hash": 2451735193
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "803.Text_R",
+      "source": "小美野 日出文",
+      "target": "Hidefumi Komino",
+      "status": "translated",
+      "source_hash": 2739376733
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "804.Text_R",
+      "source": "石澤 雪枝",
+      "target": "Yukie Ishizawa",
+      "status": "translated",
+      "source_hash": 997326549
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "805.Text_R",
+      "source": "高山 祐介",
+      "target": "Yusuke Takayama",
+      "status": "translated",
+      "source_hash": 2370495835
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "806.Text_R",
+      "source": "吉川 純生",
+      "target": "Junki Yoshikawa",
+      "status": "translated",
+      "source_hash": 2551047678
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "807.Text_R",
+      "source": "北島 奈緒",
+      "target": "Nao Kitajima",
+      "status": "translated",
+      "source_hash": 1818073530
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "808.Text_R",
+      "source": "小野 靖",
+      "target": "Yasushi Ono",
+      "status": "translated",
+      "source_hash": 3883784318
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "809.Text_R",
+      "source": "武井 由香",
+      "target": "Yuka Takei",
+      "status": "translated",
+      "source_hash": 1594802407
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "810.Text_R",
+      "source": "佐藤 大地",
+      "target": "Daichi Sato",
+      "status": "translated",
+      "source_hash": 3706082523
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "811.Text_R",
+      "source": "岡田 涼太郎",
+      "target": "Ryotaro Okada",
+      "status": "translated",
+      "source_hash": 1632192868
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "812.Text_R",
+      "source": "梅木 馨",
+      "target": "Kei Umeki",
+      "status": "translated",
+      "source_hash": 2735803565
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "813.Text_R",
+      "source": "菱山 里美",
+      "target": "Satomi Hishiyama",
+      "status": "translated",
+      "source_hash": 1661505557
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "814.Text_R",
+      "source": "勝股 春樹",
+      "target": "Haruki Katsumata",
+      "status": "translated",
+      "source_hash": 255510407
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "815.Text_R",
+      "source": "竹原 朋子",
+      "target": "Tomoko Takehara",
+      "status": "translated",
+      "source_hash": 1576769026
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "816.Text_R",
+      "source": "岩波 明日香",
+      "target": "Asuka Iwanami",
+      "status": "translated",
+      "source_hash": 620640392
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "817.Text_R",
+      "source": "本間 凌太",
+      "target": "Ryota Homma",
+      "status": "translated",
+      "source_hash": 1369792539
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "818.Text_R",
+      "source": "鈴木 桃子",
+      "target": "Momoko Suzuki",
+      "status": "translated",
+      "source_hash": 1466438173
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "820.Text_R",
+      "source": "稲垣 浩文",
+      "target": "Hirofumi Inagaki",
+      "status": "translated",
+      "source_hash": 1309585210
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "821.Text_R",
+      "source": "河野 一聡",
+      "target": "Kazutoki Kono",
+      "status": "translated",
+      "source_hash": 893903005
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "822.Text_R",
+      "source": "又野 健太郎",
+      "target": "Kentaro Matano",
+      "status": "translated",
+      "source_hash": 465492257
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "823.Text_R",
+      "source": "八束 洋子",
+      "target": "Yoko Yatsuzuka",
+      "status": "translated",
+      "source_hash": 5858893
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "824.Text_R",
+      "source": "岸 ゆり",
+      "target": "Yuri Kishi",
+      "status": "translated",
+      "source_hash": 2057859299
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "825.Text_R",
+      "source": "青山 早紀",
+      "target": "Saki Aoyama",
+      "status": "translated",
+      "source_hash": 1747164302
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "826.Text_R",
+      "source": "谷口 沙央理",
+      "target": "Saori Taniguchi",
+      "status": "translated",
+      "source_hash": 2666562794
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "827.Text_R",
+      "source": "田中 聖憲",
+      "target": "Masanori Tanaka",
+      "status": "translated",
+      "source_hash": 2002188878
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "828.Text_R",
+      "source": "佐藤 安子",
+      "target": "Yasuko Sato",
+      "status": "translated",
+      "source_hash": 3330457131
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "829.Text_R",
+      "source": "新山 宏典",
+      "target": "Kosuke Niiyama",
+      "status": "translated",
+      "source_hash": 24601952
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "830.Text_R",
+      "source": "澤井 隆志",
+      "target": "Takashi Sawai",
+      "status": "translated",
+      "source_hash": 573832571
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "831.Text_R",
+      "source": "田崎 吉則",
+      "target": "Yoshinori Tasaki",
+      "status": "translated",
+      "source_hash": 1486994327
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "832.Text_R",
+      "source": "松崎 祐介",
+      "target": "Yusuke Matsuzaki",
+      "status": "translated",
+      "source_hash": 1172803131
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "833.Text_R",
+      "source": "竹田 峻哉",
+      "target": "Shunya Takeda",
+      "status": "translated",
+      "source_hash": 2901901612
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "834.Text_R",
+      "source": "鈴木 俊作",
+      "target": "Shunsaku Suzuki",
+      "status": "translated",
+      "source_hash": 1090469866
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "835.Text_R",
+      "source": "峰松 健一郎",
+      "target": "Kenichiro Minematsu",
+      "status": "translated",
+      "source_hash": 436841209
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "836.Text_R",
+      "source": "江島 誠",
+      "target": "Makoto Ejima",
+      "status": "translated",
+      "source_hash": 745072926
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "837.Text_R",
+      "source": "樋口 絢子",
+      "target": "Ayako Higuchi",
+      "status": "translated",
+      "source_hash": 1409996881
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "838.Text_R",
+      "source": "村井 伸太郎",
+      "target": "Shintaro Murai",
+      "status": "translated",
+      "source_hash": 2262647728
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "839.Text_R",
+      "source": "堤 悠介",
+      "target": "Yusuke Tsutsumi",
+      "status": "translated",
+      "source_hash": 2351426886
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "841.Text_R",
+      "source": "吉田 智哉",
+      "target": "Tomoya Yoshida",
+      "status": "translated",
+      "source_hash": 700417506
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "871.Text_R",
+      "source": "久多良木 勇人",
+      "target": "Hayato Kutaragi",
+      "status": "translated",
+      "source_hash": 163853232
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "900.Text_R",
+      "source": "坂上 陽三",
+      "target": "Yozo Sakagami",
+      "status": "translated",
+      "source_hash": 2480683941
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "929.Text_R",
+      "source": "桝井 大輔",
+      "target": "Daisuke Masui",
+      "status": "translated",
+      "source_hash": 2168585336
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "930.Text_R",
+      "source": "安子 太樹",
+      "target": "Taiki Yasuko",
+      "status": "translated",
+      "source_hash": 4273471532
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "958.Text_R",
+      "source": "宮河 恭夫",
+      "target": "Yasuo Miyakawa",
+      "status": "translated",
+      "source_hash": 3695993686
+    },
+    {
+      "namespace": "MD_StaffRoll",
+      "key": "959.Text_R",
+      "source": "藤原 孝史",
+      "target": "Koji Fujiwara",
+      "status": "translated",
+      "source_hash": 3218563443
+    }
+  ]
+}

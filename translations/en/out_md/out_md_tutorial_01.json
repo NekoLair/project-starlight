@@ -1,0 +1,1360 @@
+{
+  "schema_version": 1,
+  "category": "out_md_tutorial_01",
+  "description": "Out_MD.locres [tutorial] part 1/5 (169 entries, 169 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_00_00",
+      "source": "プロジェクトルミナスの活動を行います。\r\n曜日によって『<col_sys>歌唱メンバー活動日</>』と\r\n『<col_sys>オールメンバー活動日</>』のどちらかに分かれます",
+      "target": "Manage Project LUMINOUS's daily schedule.\r\nEach day is either a <col_sys>Vocal Member Activity Day</>\r\nor an <col_sys>All-Member Activity Day</>.",
+      "status": "translated",
+      "source_hash": 3399617982
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_00_01",
+      "source": "それぞれの楽曲ごとに、\r\n歌唱できるアイドルが決まっています。\r\nそのアイドルたちを『<col_sys>歌唱メンバー</>』と言います",
+      "target": "Each song has a set group of idols who can sing it.\r\nThey are that song's <col_sys>Vocal Members</>.",
+      "status": "translated",
+      "source_hash": 1914596059
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_00_02",
+      "source": "毎月ごとに『<col_sys>課題曲</>』が提示され、その歌唱メンバーを\r\n強化する日を『<col_sys>歌唱メンバー活動日</>』と言います",
+      "target": "Each month features an <col_sys>Assigned Song</>. Days spent\r\ntraining its singers are <col_sys>Vocal Member Activity Days</>.",
+      "status": "translated",
+      "source_hash": 1621869877
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_00_03",
+      "source": "歌唱メンバー活動日は、\r\nレッスンなどの活動に参加するアイドルを、\r\n課題曲の『<col_sys>歌唱メンバー</>』の中から選びます",
+      "target": "On Vocal Member Activity Days, pick idols for\r\nLessons and activities from the Assigned Song's\r\n<col_sys>Vocal Members</>.",
+      "status": "translated",
+      "source_hash": 3625427536
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_00_04",
+      "source": "プロジェクトルミナス全員が活動する日を\r\n『<col_sys>オールメンバー活動日</>』と言います",
+      "target": "Days when all of Project LUMINOUS can take part are\r\n<col_sys>All-Member Activity Days</>.",
+      "status": "translated",
+      "source_hash": 1170250473
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_00_05",
+      "source": "オールメンバー活動日は、まず『<col_sys>楽曲</>』を選びます。\r\n活動に参加するアイドルは、その選んだ楽曲の\r\n『<col_sys>歌唱メンバー</>』の中から選びます",
+      "target": "On All-Member Activity Days, choose a <col_sys>song</> first,\r\nthen pick idols from its <col_sys>Vocal Members</>.",
+      "status": "translated",
+      "source_hash": 4252827020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_00_06",
+      "source": "どちらの活動日も、メニュー『<col_sys>PRODUCE</>』から、\r\nその日に行う『<col_sys>活動</>』を選択して下さい",
+      "target": "On either type of day, pick that day's <col_sys>activity</>\r\nfrom the <col_sys>PRODUCE</> menu.",
+      "status": "translated",
+      "source_hash": 4022948450
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_000_10_00",
+      "source": "一度見たチュートリアルは、\r\nメニュー『<col_sys>MY NOTE</>』の『<col_sys>TUTORIAL</>』から、\r\n自由に見返すことができます",
+      "target": "Revisit past tutorials anytime under\r\n<col_sys>MY NOTE</> > <col_sys>TUTORIAL</>.",
+      "status": "translated",
+      "source_hash": 2948937464
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_001_00_00",
+      "source": "ルミナスの活動を行う前に、\r\n最初にするのが『<col_sys>ユニット編成</>』です",
+      "target": "Before starting LUMINOUS activities, set up your\r\n<col_sys>Unit Formation</>.",
+      "status": "translated",
+      "source_hash": 3407343779
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_001_00_01",
+      "source": "楽曲ごとの歌唱メンバーの中から、\r\nアイドルと、そのポジションを設定して下さい。\r\n設定したメンバーを『<col_sys>ユニット</>』と言います",
+      "target": "Choose idols from a song's Vocal Members and assign\r\ntheir positions to form a <col_sys>unit</>.",
+      "status": "translated",
+      "source_hash": 1940625350
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_001_00_02",
+      "source": "アイドルはそれぞれ、\r\n<col_sys>Vo.</>（ボーカル）、<col_sys>Da.</>（ダンス）、<col_sys>Vi.</>（ビジュアル）の\r\n３つのパラメータを持っています",
+      "target": "Each idol has three stats:\r\n<col_sys>Vo.</> (Vocal), <col_sys>Da.</> (Dance), and <col_sys>Vi.</> (Visual).",
+      "status": "translated",
+      "source_hash": 1629370408
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_001_00_03",
+      "source": "ユニットに選んだアイドルの『<col_sys>合計パラメータ</>』により、\r\nそのユニットの実力を表す『<col_sys>UNIT Lv</>』が決まります。\r\nこの『<col_sys>UNIT Lv</>』は、主にステージ活動で重要となります",
+      "target": "Your unit's <col_sys>combined stats</> set its <col_sys>UNIT Lv</>.\r\n<col_sys>UNIT Lv</> is most important during Stage activities.",
+      "status": "translated",
+      "source_hash": 3651297101
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_002_00_00",
+      "source": "レッスンは、集中訓練する『<col_sys>５名</>』のユニットを必ず選択します。\r\nその５名以外も、レッスンによって成長しますが、\r\n選択されたユニットのメンバーは、さらに『<col_sys>大きく成長</>』します",
+      "target": "Select a unit of <col_sys>5 idols</> to focus on in Lessons.\r\nEveryone grows, but those 5 <col_sys>grow much more</>.",
+      "status": "translated",
+      "source_hash": 3385456516
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_003_00_00",
+      "source": "アイドルのパラメータ『<col_sys>Vo.</>』を成長させるレッスンです。\r\n画面右から左へ、トレーナーからの『<col_sys>発声指示</>』が流れてきます",
+      "target": "This Lesson raises idols' <col_sys>Vo.</> stat.\r\nThe trainer's <col_sys>vocal cues</> scroll from right to left.",
+      "status": "translated",
+      "source_hash": 3363572377
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_003_00_01",
+      "source": "画面左の『<col_sys>リング</>』に、発声指示が重なったとき、\r\n指示ごとの『<col_sys>発声ボタン</>』を入力しましょう。\r\nボタンを入力している間、アイドルが発声を行います",
+      "target": "When a cue hits the left <col_sys>ring</>, press its\r\n<col_sys>vocal button</>. Your idol sings while you hold it.",
+      "status": "translated",
+      "source_hash": 1891659260
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_003_00_02",
+      "source": "指示ごとに『<col_sys>発声時間</>』の長さが違います。\r\nリングに重なっている間は、常に発声ボタンを押し続け、\r\n発声時間の終了と同じタイミングで、ボタンを離しましょう",
+      "target": "Each cue has a different <col_sys>duration</>. Hold the button\r\nwhile it overlaps the ring, then release as it ends.",
+      "status": "translated",
+      "source_hash": 1651884562
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_003_00_03",
+      "source": "３～５個の発声指示を『<col_sys>１セット</>』とし、そのセット内の\r\n指示を全て成功させると『<col_sys>スコア</>』を獲得します。\r\nなお、失敗してしまった場合は、すぐに次のセットへ進みます",
+      "target": "3 to 5 cues make <col_sys>one set</>. Clear all of them\r\nto earn <col_sys>score</>. Miss one, and the next set starts.",
+      "status": "translated",
+      "source_hash": 3670648183
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_003_00_04",
+      "source": "発声している間は『<col_sys>ブレスゲージ</>』が減少します。\r\nこのゲージが無くなってしまうと、そのセットは失敗となります。\r\n発声の合間に『<col_sys>ブレス回復ボタン</>』を押して、回復しましょう",
+      "target": "Singing drains the <col_sys>Breath Gauge</>—if it empties,\r\nthe set fails. Press the <col_sys>breath recovery button</>\r\nbetween cues to refill it.",
+      "status": "translated",
+      "source_hash": 1193188814
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_003_00_05",
+      "source": "制限時間が『<col_sys>０</>』になると、レッスン終了です。\r\n獲得したスコアによって『<col_sys>レッスンの結果</>』が決まります",
+      "target": "The Lesson ends when the timer hits <col_sys>0</>.\r\nYour score determines the <col_sys>Lesson result</>.",
+      "status": "translated",
+      "source_hash": 4288871083
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_004_00_00",
+      "source": "レッスンの結果は『<col_sys>４段階</>』あり、\r\nいい結果ほど、パラメータがアップします",
+      "target": "Lesson results have <col_sys>4 ranks</>.\r\nHigher ranks give bigger stat gains.",
+      "status": "translated",
+      "source_hash": 3430283722
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_004_00_01",
+      "source": "また、スコアをゲージ最大にすると『<col_sys>COMPLETE</>』ボーナスが\r\n発生します。この場合は制限時間の終了を待たず、\r\nその場ですぐにレッスンが終了します",
+      "target": "Maxing the score gauge triggers a <col_sys>COMPLETE</> bonus\r\nand ends the Lesson immediately.",
+      "status": "translated",
+      "source_hash": 1959370415
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_004_00_02",
+      "source": "COMPLETEボーナスが発生した場合、\r\nアイドルが『<col_sys>PERFECT</>』と同様に大きく成長し、\r\nさらに『<col_sys>プロデューサーEXP</>』にボーナスが入ります",
+      "target": "A COMPLETE bonus grants <col_sys>PERFECT</>-level stat growth\r\nplus extra <col_sys>Producer EXP</>.",
+      "status": "translated",
+      "source_hash": 1719415105
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_005_00_00",
+      "source": "アイドル１人１人と交流する『<col_sys>絆コミュ</>』を行います。\r\n絆コミュを進めると、お互いの信頼を深め、\r\nそのアイドルの能力を、さらに引き出すことができます",
+      "target": "Spend one-on-one time with idols in <col_sys>Kizuna Commus</>.\r\nBuilding trust draws out more of their potential.",
+      "status": "translated",
+      "source_hash": 3451913431
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_005_00_01",
+      "source": "フリータイムでは『<col_sys>行動回数</>』があります。\r\nアイドルと会うとその回数が減り『<col_sys>０</>』になると、\r\nその日のフリータイムは終了します",
+      "target": "You have limited <col_sys>actions</> during Free Time.\r\nMeeting an idol uses one; at <col_sys>0</>, Free Time ends.",
+      "status": "translated",
+      "source_hash": 1971086258
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_006_00_00",
+      "source": "絆コミュでは、アイドルと交流する中で、\r\n様々な受け答えを行い、プロデューサーとしての\r\n言動を『<col_sys>選択肢</>』として選びます",
+      "target": "During Kizuna Commus, decide how to respond as\r\nProducer by picking from dialogue <col_sys>choices</>.",
+      "status": "translated",
+      "source_hash": 3474850800
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_006_00_01",
+      "source": "相手をより理解した選択肢を選ぶことで、\r\nより多くの『<col_sys>親愛度</>』を得る事ができます。\r\nこの親愛度が最大になると『<col_sys>絆Lv</>』がアップします",
+      "target": "Replies that resonate with the idol earn more\r\n<col_sys>Affection</>. Maxing it raises their <col_sys>Kizuna Lv</>.",
+      "status": "translated",
+      "source_hash": 2007131285
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_006_00_02",
+      "source": "アイドルの親愛度や絆Lvは、\r\nメニュー『<col_sys>COMMU</>』の『<col_sys>IDOL</>』から確認できます",
+      "target": "Check each idol's Affection and Kizuna Lv under\r\n<col_sys>COMMU</> > <col_sys>IDOL</>.",
+      "status": "translated",
+      "source_hash": 1696058235
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_007_00_00",
+      "source": "アイドルのパラメータ『<col_sys>Da.</>』を成長させるレッスンです。\r\nこのレッスンの流れは、２段階あり、\r\n『<col_sys>お手本パート</>』と『<col_sys>入力パート</>』に分かれます",
+      "target": "This Lesson raises idols' <col_sys>Da.</> stat.\r\nIt alternates between a <col_sys>demo phase</> and an\r\n<col_sys>input phase</>.",
+      "status": "translated",
+      "source_hash": 3467378413
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_007_00_01",
+      "source": "まずトレーナーから、お手本が表示されます。\r\n『<col_sys>↑</>』『<col_sys>↓</>』『<col_sys>←</>』『<col_sys>→</>』のどれかが、続けて表示されるので、\r\nテンポと入力する方向を覚えましょう",
+      "target": "First, watch the trainer show a sequence of\r\n<col_sys>↑</>, <col_sys>↓</>, <col_sys>←</>, and <col_sys>→</> cues.\r\nMemorize both the directions and the tempo.",
+      "status": "translated",
+      "source_hash": 1981258120
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_007_00_02",
+      "source": "お手本パートの後、すぐに入力パートが始まります。\r\nお手本と同じ『<col_sys>テンポ</>』で入力しましょう",
+      "target": "The input phase follows immediately.\r\nEnter the directions at the exact same <col_sys>tempo</>.",
+      "status": "translated",
+      "source_hash": 1688352358
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_007_00_03",
+      "source": "ダンスを成功していくと、途中から『<col_sys>テンポアップ</>』します。\r\n慌てず落ち着いて、しっかり入力していきましょう",
+      "target": "As you clear Dance sets, the <col_sys>tempo speeds up</>.\r\nStay calm and keep your inputs steady.",
+      "status": "translated",
+      "source_hash": 3692974339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_007_00_04",
+      "source": "お手本パートと入力パート１回ずつで『<col_sys>１セット</>』とし、\r\nセット内のダンスを全て成功させると『<col_sys>スコア</>』を獲得します。\r\nなお、失敗してしまった場合は、すぐに次のセットへ進みます",
+      "target": "One demo and one input phase make <col_sys>one set</>. Clear\r\nall Dance inputs to earn <col_sys>score</>; a miss skips ahead.",
+      "status": "translated",
+      "source_hash": 1103718842
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_008_00_00",
+      "source": "アイドルのパラメータ『<col_sys>Vi.</>』を成長させるレッスンです。\r\n画面の左右のどちらかに、トレーナーから\r\n『<col_sys>ポーズ</>』と『<col_sys>表情</>』について『<col_sys>演技指示</>』が表示されます",
+      "target": "This Lesson raises idols' <col_sys>Vi.</> stat.\r\nThe trainer displays <col_sys>acting cues</> for a <col_sys>pose</>\r\nand <col_sys>expression</> on either side of the screen.",
+      "status": "translated",
+      "source_hash": 3339576662
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_008_00_01",
+      "source": "トレーナーの演技指示に合わせて、\r\nそれぞれ『<col_sys>ポーズ</>』と『<col_sys>表情</>』を入力しましょう。\r\n２つとも正しい入力をすると、演技成功です",
+      "target": "Input the matching <col_sys>pose</> and <col_sys>expression</> shown\r\nby the trainer. Get both right to succeed.",
+      "status": "translated",
+      "source_hash": 2142339635
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_008_00_02",
+      "source": "なお、入力には『<col_sys>制限時間</>』があります。\r\n時間が経つにつれ、トレーナーが徐々に赤くなり、\r\n真っ赤になると、演技失敗となってしまいます",
+      "target": "Each cue has a <col_sys>time limit</>. The trainer gradually\r\nturns red—if they turn fully red, the cue fails.",
+      "status": "translated",
+      "source_hash": 1828990429
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_008_00_03",
+      "source": "演技を成功させると『<col_sys>スコア</>』を獲得します。\r\nなお、失敗してしまった場合は、すぐに次の演技へと進みます",
+      "target": "Succeeding earns <col_sys>score</>.\r\nIf you miss, the next cue starts right away.",
+      "status": "translated",
+      "source_hash": 3585624760
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_009_00_00",
+      "source": "フリータイムでは、アイドルとの絆コミュとは別に、\r\nプロデューサーがアイドルプロデュースをしていく上で\r\n様々な手助けをしてくれる『<col_sys>関係者</>』が存在します",
+      "target": "Beyond Kizuna Commus, Free Time has <col_sys>associates</>\r\nwho support your Produce work as Producer.",
+      "status": "translated",
+      "source_hash": 3333953611
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_009_00_01",
+      "source": "そんな関係者と信頼を深めていく『<col_sys>信頼コミュ</>』は\r\nプロデューサーの能力を引き出してくれます。\r\nそれが『<col_sys>Ｐスキル</>（プロデューサースキル）』です",
+      "target": "Deepening trust through <col_sys>Trust Commus</> unlocks\r\n<col_sys>P Skills</> (Producer Skills) to strengthen your\r\nown abilities as Producer.",
+      "status": "translated",
+      "source_hash": 2114223918
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_009_00_02",
+      "source": "Pスキルには『<col_sys>アイドルのレッスン効果をアップする</>』など、\r\n様々な『<col_sys>効果</>』があり、アイドルのプロデュースを\r\n進める上で、とても重要な要素となります",
+      "target": "P Skills grant vital Produce <col_sys>effects</>, such as\r\n<col_sys>boosting idol Lesson gains</>.",
+      "status": "translated",
+      "source_hash": 1823592640
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_009_00_03",
+      "source": "また、関係者と信頼を深め、さらにプロデューサーが成長すると、\r\n『<col_sys>レッスンスタジオ壁紙変更</>』など、様々な『<col_sys>特典</>』をくれます。\r\nプロデュース活動が、より一層楽しくなるものが揃っています",
+      "target": "Growing closer to associates and leveling up as\r\nProducer also unlocks <col_sys>perks</> like\r\n<col_sys>Lesson Studio wallpapers</>.",
+      "status": "translated",
+      "source_hash": 3557668773
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_010_00_00",
+      "source": "信頼コミュが進行すると、関係者から『<col_sys>アポイントミッション</>』\r\nと言う『<col_sys>課題</>』が提示されます。信頼を試すこの課題をクリアする\r\nまで、関係者は会ってくれず、信頼コミュは進行しません",
+      "target": "As Trust Commus advance, associates assign an\r\n<col_sys>Appointment Mission</>—a <col_sys>task</> testing your trust.\r\nTrust Commus pause until you clear it.",
+      "status": "translated",
+      "source_hash": 997722132
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_010_00_01",
+      "source": "アポイントミッションをクリアすることで、\r\n関係者の『<col_sys>信頼Lv</>』がアップし、プロデューサーに\r\n新たに『<col_sys>Ｐスキル</>』を習得させてくれます",
+      "target": "Clearing it raises that associate's <col_sys>Trust Lv</>\r\nand teaches you a new <col_sys>P Skill</> as Producer.",
+      "status": "translated",
+      "source_hash": 2210688881
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_010_00_02",
+      "source": "関係者の『<col_sys>信頼Lv</>』や『<col_sys>アポイントミッション</>』の\r\n課題内容は、メニュー『<col_sys>COMMU</>』の『<col_sys>CONNECTION</>』から\r\n確認することができます",
+      "target": "Check each associate's <col_sys>Trust Lv</> and\r\n<col_sys>Appointment Mission</> under\r\n<col_sys>COMMU</> > <col_sys>CONNECTION</>.",
+      "status": "translated",
+      "source_hash": 2440151199
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_011_00_00",
+      "source": "スターリットシーズンでは、毎月ごとに『<col_sys>ファン人数</>』を\r\n増やしていくことが、大きな目標となります。\r\nこのファン人数を増やすのが『<col_sys>ステージ活動</>』です",
+      "target": "Growing your <col_sys>Fan Count</> each month is a major goal\r\nin Starlit Season. Earn fans via <col_sys>Stage activities</>.",
+      "status": "translated",
+      "source_hash": 986576137
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_011_00_01",
+      "source": "ステージ活動は、まずプロデュースタイムにて、\r\n『<col_sys>ステージ選択</>』を行います。そして『<col_sys>ステージ活動</>』は\r\nその日の『<col_sys>フリータイム後</>』に行います",
+      "target": "First, pick a <col_sys>Stage</> during Produce Time.\r\nThe <col_sys>Stage activity</> itself takes place\r\n<col_sys>after Free Time</> that day.",
+      "status": "translated",
+      "source_hash": 2188481132
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_012_00_00",
+      "source": "ステージ活動の編成では、その活動を行う『<col_sys>参加人数</>』を\r\n『<col_sys>１～５名</>』の中から、自由に切り替えることができます",
+      "target": "For Stage formations, freely set the <col_sys>unit size</>\r\nfrom <col_sys>1 to 5 idols</>.",
+      "status": "translated",
+      "source_hash": 940831278
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_012_00_01",
+      "source": "ユニットには、ステージ上での立ち位置を表す\r\n『<col_sys>1st～5th</>』までの『<col_sys>ポジション</>』があり、1stに設定した\r\nアイドルが、このユニットの『<col_sys>センター</>』となります",
+      "target": "Assign <col_sys>positions</> (<col_sys>1st to 5th</>) to set where idols\r\nstand on stage. The 1st idol is the <col_sys>center</>.",
+      "status": "translated",
+      "source_hash": 2158990667
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_012_00_02",
+      "source": "また、ユニットに選んだアイドルの\r\n『<col_sys>合計パラメータ</>』により、そのユニットの\r\n実力を表す『<col_sys>UNIT Lv</>』が決まります",
+      "target": "Your chosen idols' <col_sys>combined stats</> determine\r\nthe unit's <col_sys>UNIT Lv</>.",
+      "status": "translated",
+      "source_hash": 2451192485
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_012_00_03",
+      "source": "この『<col_sys>UNIT Lv</>』で、選択できるステージ難易度の抽選が\r\n変わります。駆け出しのユニットには『<col_sys>易しいステージ</>』が。\r\n実力のあるユニットには『<col_sys>難しいステージ</>』が候補となります",
+      "target": "<col_sys>UNIT Lv</> determines which Stage difficulties appear:\r\n<col_sys>easier Stages</> for new units, and <col_sys>harder Stages</>\r\nfor stronger ones.",
+      "status": "translated",
+      "source_hash": 715546048
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_012_00_04",
+      "source": "また、ステージでは『<col_sys>衣装</>』を設定し、アイドルの見た目を自由に\r\n変更することができます。なお、どれを選んでもアイドルの能力に\r\n変化はなく、ステージ活動には影響しません",
+      "target": "Freely customize idol <col_sys>outfits</> for Stages.\r\nOutfits are purely cosmetic and never affect stats\r\nor Stage results.",
+      "status": "translated",
+      "source_hash": 3077662073
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_012_00_05",
+      "source": "ステージによっては選択できずに『<col_sys>指定</>』となる場合があります。\r\n『<col_sys>参加人数</>』や、参加する『<col_sys>アイドル</>』と『<col_sys>ポジション</>』。\r\nそして『<col_sys>衣装</>』が対象です",
+      "target": "Some Stages <col_sys>lock</> certain settings: <col_sys>unit size</>,\r\n<col_sys>idols</>, <col_sys>positions</>, or <col_sys>outfits</>.",
+      "status": "translated",
+      "source_hash": 265093660
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_012_10_00",
+      "source": "ステージ活動に参加するユニットの『<col_sys>参加人数</>』は、\r\n活動選択前の『<col_sys>ユニット編成</>』で変更できます",
+      "target": "Change a Stage unit's <col_sys>unit size</> in\r\n<col_sys>Unit Formation</> before selecting the activity.",
+      "status": "translated",
+      "source_hash": 1567934824
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_013_00_00",
+      "source": "ステージでは『<col_sys>アピール</>』を適切に行うことで、\r\nお客さんの盛り上がりを表す『<col_sys>スコア</>』を獲得します",
+      "target": "On stage, time your <col_sys>appeals</> well to earn <col_sys>score</>\r\nand excite the crowd.",
+      "status": "translated",
+      "source_hash": 967184179
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_014_00_00",
+      "source": "楽曲のリズムに合わせて、アイドルごとの\r\n『<col_sys>アピールボタン</>』を押すと『<col_sys>アピール</>』を行います",
+      "target": "Press an idol's <col_sys>Appeal button</> in time with the\r\nmusic to perform an <col_sys>appeal</>.",
+      "status": "translated",
+      "source_hash": 1034943584
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_014_00_01",
+      "source": "アピールは『<col_sys>リング</>』に合う瞬間を狙いましょう。\r\nアピールボタンを押したタイミングにより、\r\nその『<col_sys>結果</>』が決まります",
+      "target": "Aim for the exact moment the beat hits the <col_sys>ring</>.\r\nYour button timing decides the <col_sys>result</>.",
+      "status": "translated",
+      "source_hash": 2232654597
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_014_00_02",
+      "source": "アピールの結果は４段階あり、それぞれ獲得するスコアが違います。\r\nリングに合う『<col_sys>ジャストタイミング</>』で、アピールボタンを押すと\r\n『<col_sys>PERFECT</>』となり、一番多くスコアを獲得します",
+      "target": "Appeals have 4 ranks with different score values.\r\nHit <col_sys>perfect timing</> on the ring for <col_sys>PERFECT</>—\r\nthe highest score possible.",
+      "status": "translated",
+      "source_hash": 2544252139
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_015_00_00",
+      "source": "アイドルそれぞれに『<col_sys>テンション</>』があり、\r\nこのテンションが高いと、獲得するスコアが大きくなり、\r\n逆に低いと、獲得するスコアが小さくなります",
+      "target": "Each idol has <col_sys>Tension</>. Higher Tension earns\r\nmore score from appeals; lower Tension earns less.",
+      "status": "translated",
+      "source_hash": 1008337277
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_015_00_01",
+      "source": "アピールを行うたび、そのアイドルのテンションが『<col_sys>ダウン</>』し、\r\n同時に右隣にいるアイドルのテンションが『<col_sys>アップ</>』します",
+      "target": "Appealing <col_sys>lowers</> that idol's Tension while\r\n<col_sys>raising</> the Tension of the idol to their right.",
+      "status": "translated",
+      "source_hash": 2225497624
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_015_00_02",
+      "source": "なお、一番右の『<col_sys>5th</>』アイドルがアピールを行うと、\r\n一番左の『<col_sys>4th</>』アイドルのテンションが、アップします",
+      "target": "When the rightmost <col_sys>5th</> idol appeals, it raises\r\nthe Tension of the leftmost <col_sys>4th</> idol.",
+      "status": "translated",
+      "source_hash": 2517879286
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_016_00_00",
+      "source": "アピールを行い、連続して『<col_sys>PERFECT</>』を出すと、\r\n１０連続ごとに『<col_sys>チェインボーナス</>』が発生します",
+      "target": "Every 10 consecutive <col_sys>PERFECT</> appeals triggers a\r\n<col_sys>Chain Bonus</>.",
+      "status": "translated",
+      "source_hash": 1053034074
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_016_00_01",
+      "source": "チェインボーナスが発生すると、\r\nスコアに『<col_sys>ボーナス</>』が入り、さらに、\r\nユニット全員が『<col_sys>テンションアップ</>』します",
+      "target": "A Chain Bonus awards a score <col_sys>bonus</> and\r\n<col_sys>raises Tension</> for the entire unit.",
+      "status": "translated",
+      "source_hash": 2256036159
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_016_00_02",
+      "source": "なお、ユニットの『<col_sys>参加人数</>』が少なくなるほど、\r\nチェインボーナスによる、テンションアップの効果は\r\n『<col_sys>大きく</>』なります",
+      "target": "The smaller your <col_sys>unit size</>, the <col_sys>bigger</> the\r\nTension boost from each Chain Bonus.",
+      "status": "translated",
+      "source_hash": 2496515793
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_016_00_03",
+      "source": "少人数でステージに挑戦する場合は、この『<col_sys>チェインボーナス</>』を\r\n獲得しないと、テンションをアップするのが難しくなります。\r\n積極的に狙っていきましょう",
+      "target": "Small units rely on <col_sys>Chain Bonuses</> to keep Tension\r\nup, so aim for streaks whenever possible.",
+      "status": "translated",
+      "source_hash": 745646516
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_016_10_00",
+      "source": "リハーサルでは、アピールの『<col_sys>遅延設定</>』を行います。\r\n『<col_sys>リング</>』に合う瞬間に、アピールボタンを押して下さい。\r\n自動で音のズレを調整します",
+      "target": "Rehearsal calibrates <col_sys>input delay</>. Press Appeal\r\non the <col_sys>ring</> to auto-adjust audio sync.",
+      "status": "translated",
+      "source_hash": 1537424668
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_016_10_01",
+      "source": "なお、リハーサルは後からでも行えます。\r\nオプションメニューの『<col_sys>モニター遅延設定</>』から\r\n行うことができるので、音のズレを感じたら試してみて下さい",
+      "target": "You can recalibrate anytime under Options >\r\n<col_sys>Monitor Delay</> if the audio feels off-sync.",
+      "status": "translated",
+      "source_hash": 3810482809
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_017_00_00",
+      "source": "ステージでは、アピールの他に、\r\nアイドルそれぞれの『<col_sys>思い出</>』の数だけ、\r\n特別なアピール『<col_sys>思い出アピール</>』を行えます",
+      "target": "On stage, you can also trigger a <col_sys>Memory Appeal</>\r\nfor each <col_sys>Memory</> your unit's idols hold.",
+      "status": "translated",
+      "source_hash": 1064434503
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_017_00_01",
+      "source": "アピールと同じように、リングに合うタイミングで\r\n『<col_sys>アピールボタン</>』を入力すると『<col_sys>思い出アピール</>』を行い、\r\nユニット全員が、スコアを獲得します",
+      "target": "Press the <col_sys>Appeal button</> on the ring's beat to fire\r\na <col_sys>Memory Appeal</> and earn score for the whole unit.",
+      "status": "translated",
+      "source_hash": 2278399010
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_017_00_02",
+      "source": "思い出アピ―ルを行うと、\r\n多くのスコアを獲得することができます。\r\nただし、使用回数には『<col_sys>制限</>』があります",
+      "target": "Memory Appeals earn huge score, but uses are\r\n<col_sys>limited</> per Stage.",
+      "status": "translated",
+      "source_hash": 2507682764
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_00_00",
+      "source": "アイドル１人１人がそれぞれ持つ、\r\n特別なパフォーマンスを『<col_sys>ユニゾンアピール</>』と言います",
+      "target": "Each idol's signature stage performance is called a\r\n<col_sys>Unison Appeal</>.",
+      "status": "translated",
+      "source_hash": 920117500
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_00_01",
+      "source": "アピールで『<col_sys>PERFECT</>』を出したり、\r\n思い出アピールを使用すると、ユニットの連携を表す\r\n『<col_sys>シンクロゲージ</>』が上昇していきます",
+      "target": "Landing <col_sys>PERFECT</> appeals or using Memory Appeals\r\nfills the unit's <col_sys>Synchro Gauge</>.",
+      "status": "translated",
+      "source_hash": 2389411737
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_00_02",
+      "source": "この『<col_sys>シンクロゲージ</>』をMAXにして、\r\n『<col_sys>ユニゾンボタン</>』を入力すると、会場をさらに盛り上げる\r\nアピール『<col_sys>ユニゾンアピール</>』を行います",
+      "target": "At MAX <col_sys>Synchro Gauge</>, press the <col_sys>Unison button</>\r\nto launch a crowd-pumping <col_sys>Unison Appeal</>.",
+      "status": "translated",
+      "source_hash": 2631805047
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_00_03",
+      "source": "ユニゾンアピールを使用すると、\r\n使用したアイドルが『<col_sys>連続</>』してアピールを行い、\r\n通常のアピールに比べ、より多くのスコアを獲得できます",
+      "target": "During a Unison Appeal, the idol chains <col_sys>consecutive</>\r\nappeals, earning far more score than normal.",
+      "status": "translated",
+      "source_hash": 610422546
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_00_04",
+      "source": "さらに、ユニゾンアピールごとの『<col_sys>追加効果</>』が発生します。\r\nアイドル個人や、ユニット全員に対して、テンションアップや、\r\nアピールのスコア獲得をアップしたりと、その効果は様々です",
+      "target": "Each Unison Appeal also triggers an <col_sys>extra effect</>,\r\nsuch as boosting Tension or appeal score for one\r\nidol or the whole unit.",
+      "status": "translated",
+      "source_hash": 3115677611
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_00_05",
+      "source": "ユニットのアイドルの中から、\r\n誰が使用するかを『<col_sys>切り替える</>』ことで、\r\n使用するユニゾンアピールも切り替わります",
+      "target": "<col_sys>Switch</> which idol activates it to change which\r\nUnison Appeal you perform.",
+      "status": "translated",
+      "source_hash": 17371342
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_10_00",
+      "source": "ユニゾンアピールには、それぞれ『<col_sys>Lv</>』があります。\r\nそのLvが高くなるほど、獲得する『<col_sys>スコア</>』が多くなり、\r\n同時に『<col_sys>追加効果</>』の影響が大きくなります",
+      "target": "Each Unison Appeal has a <col_sys>Lv</>. Higher Lv means\r\nmore <col_sys>score</> and stronger <col_sys>extra effects</>.",
+      "status": "translated",
+      "source_hash": 1404099514
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_10_01",
+      "source": "Lvを上げるには『<col_sys>ユニゾンアピールEXP</>』が必要です。\r\nステージ活動に参加したアイドルが、それぞれ獲得します",
+      "target": "Leveling it up takes <col_sys>Unison Appeal EXP</>,\r\nearned by every idol who performs on Stage.",
+      "status": "translated",
+      "source_hash": 3943480543
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_018_10_02",
+      "source": "また、ステージ中に『<col_sys>ユニゾンアピール</>』を使ったアイドルは、\r\nそのステージ活動に限り、獲得するユニゾンアピールEXPが、\r\nさらに『<col_sys>多く</>』なります",
+      "target": "Idols who trigger a <col_sys>Unison Appeal</> during a Stage\r\nearn even <col_sys>more</> Unison Appeal EXP afterward.",
+      "status": "translated",
+      "source_hash": 4189655857
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_019_00_00",
+      "source": "レッスンでのパラメータ成長の他に、\r\nアイドルの能力を新たに開花させたり、\r\nさらに引き出すことができます。それが『<col_sys>スキル</>』です",
+      "target": "Beyond stat growth from Lessons, unlock new idol\r\nabilities and potential with <col_sys>Skills</>.",
+      "status": "translated",
+      "source_hash": 929177057
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_019_10_00",
+      "source": "レッスンでは、編成した５名以外も全員が成長します。\r\n各アイドルの成長度は、メニュー『<col_sys>IDOL MANAGE</>』の\r\n『<col_sys>STATUS LIST</>』から、確認できます",
+      "target": "Everyone grows in Lessons, not just your unit of 5.\r\nTrack growth under <col_sys>IDOL MANAGE</> > <col_sys>STATUS LIST</>.",
+      "status": "translated",
+      "source_hash": 1376069287
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_019_10_01",
+      "source": "STATUS LISTの項目『<col_sys>PARAMETER</>』は、\r\nパラメータの総合に対し、その成長度を確認できます",
+      "target": "<col_sys>PARAMETER</> on the STATUS LIST shows each idol's\r\noverall stat growth.",
+      "status": "translated",
+      "source_hash": 3938009538
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_019_10_02",
+      "source": "STATUS LISTの項目『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』は、\r\nそれぞれのパラメータに対し、その成長度を確認できます",
+      "target": "<col_sys>Vo.</>, <col_sys>Da.</>, and <col_sys>Vi.</> on the STATUS LIST show\r\ngrowth for each individual stat.",
+      "status": "translated",
+      "source_hash": 4161596972
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_019_10_03",
+      "source": "また、各パラメータには『<col_sys>成長上限</>』が４段階あります。\r\nパラメータがその成長上限に達している場合、\r\nレッスンを行っても、それ以上は成長できません",
+      "target": "Each stat has 4 <col_sys>growth caps</>. Once capped,\r\nLessons will no longer raise that stat.",
+      "status": "translated",
+      "source_hash": 1085311305
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_019_10_04",
+      "source": "成長上限は『<col_sys>スキルボード</>』にて、\r\nスキル『<col_sys>リミットアップ</>』を習得すると、\r\nその上限が開放され、さらに成長できるようになります",
+      "target": "Learn <col_sys>Limit Up</> on the <col_sys>Skill Board</> to raise\r\na stat's cap and keep growing.",
+      "status": "translated",
+      "source_hash": 3714560496
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_019_10_05",
+      "source": "STATUS LISTの項目『<col_sys>SKILL</>』では、\r\n習得済みのスキル数を確認できます",
+      "target": "<col_sys>SKILL</> on the STATUS LIST shows how many skills\r\nan idol has learned.",
+      "status": "translated",
+      "source_hash": 1708906133
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_020_00_00",
+      "source": "メニュー『<col_sys>IDOL MANAGE</>』の『<col_sys>SKILL BOARD</>』から、\r\nアイドル１人１人に『<col_sys>スキル</>』を習得させることができます",
+      "target": "Teach idols <col_sys>skills</> individually under\r\n<col_sys>IDOL MANAGE</> > <col_sys>SKILL BOARD</>.",
+      "status": "translated",
+      "source_hash": 4066836651
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_020_00_01",
+      "source": "『<col_sys>スキル</>』には、アイドルの『<col_sys>パラメータ上限</>』をアップしたり、\r\nステージ活動で行う『<col_sys>アピールの効果</>』を向上したりと、\r\n様々なものがあります",
+      "target": "<col_sys>Skills</> raise <col_sys>stat caps</>, strengthen Stage\r\n<col_sys>appeal effects</>, and much more.",
+      "status": "translated",
+      "source_hash": 1255892942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_020_00_02",
+      "source": "スキルの習得には、２つの種類のポイントが必要です。\r\nそれは『<col_sys>スキルポイント（SP）</>』と『<col_sys>団結ポイント</>』です",
+      "target": "Learning skills requires two currencies:\r\n<col_sys>Skill Points (SP)</> and <col_sys>Unity Points</>.",
+      "status": "translated",
+      "source_hash": 1483655200
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_020_00_03",
+      "source": "『<col_sys>SP</>』は、アイドルと交流を深め、\r\nそのアイドルとの『<col_sys>親愛度</>』がアップすると、獲得できます",
+      "target": "Earn <col_sys>SP</> by bonding with an idol and raising\r\ntheir <col_sys>Affection</>.",
+      "status": "translated",
+      "source_hash": 3771903813
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_020_00_04",
+      "source": "『<col_sys>団結ポイント</>』は、複数メンバーの活動で得られるものです。\r\nレッスンなどの活動に参加したメンバーが獲得します。\r\nスキルを引き出す上では、みんなの団結が大切になります",
+      "target": "Idols earn <col_sys>Unity Points</> in group activities like\r\nLessons. Teamwork is key to unlocking skills.",
+      "status": "translated",
+      "source_hash": 2097518588
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_021_00_00",
+      "source": "毎週の日曜日は、月末に開催される『<col_sys>特別なステージ</>』を\r\n目標にして、歌唱メンバーでステージ活動を行います。\r\nこのステージを『<col_sys>週末ステージ</>』と言います",
+      "target": "Every Sunday, Vocal Members perform a <col_sys>Weekend Stage</>\r\nin preparation for the month-end <col_sys>special Stage</>.",
+      "status": "translated",
+      "source_hash": 4090690998
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_021_00_01",
+      "source": "週末ステージの日は、プロデュースタイムで\r\nステージを選んだ後、すぐに『<col_sys>ステージ活動</>』を行います。\r\n週末ステージの日に、フリータイムはありません",
+      "target": "On Weekend Stage days, picking a Stage during Produce\r\nTime launches the <col_sys>Stage activity</> immediately,\r\nwith no Free Time.",
+      "status": "translated",
+      "source_hash": 1265539795
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_00_00",
+      "source": "各アイドルごとに、それぞれ『<col_sys>思い出数</>』があり、\r\nユニット内の『<col_sys>思い出合計</>』が、ステージ活動で\r\n使用できる、思い出アピールの『<col_sys>回数</>』です",
+      "target": "Each idol has a <col_sys>Memory count</>. Your unit's\r\n<col_sys>total Memories</> equal its Stage Memory Appeal <col_sys>uses</>.",
+      "status": "translated",
+      "source_hash": 4044159633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_00_01",
+      "source": "なお、各アイドルの『<col_sys>思い出数</>』は、アイドルとの絆を\r\n深めていき『<col_sys>絆Lv</>』がアップすることで、増えていきます",
+      "target": "Raise an idol's <col_sys>Kizuna Lv</> to increase their\r\n<col_sys>Memory count</>.",
+      "status": "translated",
+      "source_hash": 1236311540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_00_02",
+      "source": "また、ユニット編成から、そのアイドルが習得している\r\n『<col_sys>ユニゾンアピールの効果</>』を、それぞれ確認できます",
+      "target": "Check each idol's <col_sys>Unison Appeal effects</> directly\r\nin Unit Formation.",
+      "status": "translated",
+      "source_hash": 1527067162
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_10_00",
+      "source": "アピールには『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』の\r\n３種類があり、ステージ中にどのアピールを行うかは、\r\nお客さんが求めるものに応える形で『<col_sys>自動</>』で切り替わります",
+      "target": "Appeals have 3 types: <col_sys>Vo.</>, <col_sys>Da.</>, and <col_sys>Vi.</>\r\nThey switch <col_sys>automatically</> on stage to match\r\nwhat the crowd wants.",
+      "status": "translated",
+      "source_hash": 2490089943
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_10_01",
+      "source": "アピールの種類が切り替わると、リングの色も変わます。\r\n色はそれぞれ『<col_sys>赤：Vo.</>』『<col_sys>青：Da.</>』『<col_sys>黄：Vi.</>』を表します",
+      "target": "The ring's color matches the active appeal type:\r\n<col_sys>Red: Vo.</>, <col_sys>Blue: Da.</>, <col_sys>Yellow: Vi.</>",
+      "status": "translated",
+      "source_hash": 752330418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_10_02",
+      "source": "アイドルの『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』パラメータが高いほど、\r\nアピールを行った際に獲得する『<col_sys>スコア</>』も、\r\nそのパラメータに応じて『<col_sys>多く</>』なります",
+      "target": "Higher <col_sys>Vo.</>, <col_sys>Da.</>, and <col_sys>Vi.</> stats earn\r\n<col_sys>more</> <col_sys>score</> from matching appeals.",
+      "status": "translated",
+      "source_hash": 1046612316
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_10_03",
+      "source": "ステージで高スコアを獲得するには、\r\n『<col_sys>パラメータ</>』と『<col_sys>テンション</>』のバランスが重要です。\r\n誰のアピールを行うかを考えながら、ステージを行いましょう",
+      "target": "High scores take a balance of <col_sys>stats</> and <col_sys>Tension</>.\r\nChoose who appeals next with both in mind.",
+      "status": "translated",
+      "source_hash": 2262724153
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_022_10_04",
+      "source": "また、ステージによっては『<col_sys>Vo.が多く求められる</>』など、\r\nアピールについて『<col_sys>リクエスト傾向</>』があります。\r\nステージ情報で確認し、それに合ったユニットを編成しましょう",
+      "target": "Some Stages have <col_sys>request trends</>, such as\r\n<col_sys>high Vo. demand</>. Check Stage info and build\r\nyour unit to match.",
+      "status": "translated",
+      "source_hash": 453596800
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_023_00_00",
+      "source": "ハコ（会場）を盛り上げることが、ライブの目的です。\r\nスコアを獲得していくと、会場の盛り上がりを表す\r\n『<col_sys>ハコユレ</>』が上がっていきます",
+      "target": "In a Live, your goal is to hype up the venue.\r\nEarning score raises <col_sys>Venue Hype</>.",
+      "status": "translated",
+      "source_hash": 4038657932
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_023_00_01",
+      "source": "この『<col_sys>ハコユレ</>』を上げていき、ステージ終了までに\r\n『<col_sys>クリア目標</>』まで上げると、ライブ成功です",
+      "target": "Raise <col_sys>Venue Hype</> to the <col_sys>clear target</> before\r\nthe Stage ends to succeed at the Live.",
+      "status": "translated",
+      "source_hash": 1208312041
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_024_00_00",
+      "source": "ステージを行うと『<col_sys>ファン人数</>』が増えていきます。\r\nこのファン人数が、一定数を超えるごとに、\r\nルミナスの『<col_sys>アイドルユニットグレード</>』がアップします",
+      "target": "Stages grow your <col_sys>Fan Count</>. Passing fan milestones\r\nraises LUMINOUS's <col_sys>Idol Unit Grade</>.",
+      "status": "translated",
+      "source_hash": 4105237727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_024_00_01",
+      "source": "アイドルユニットグレードとは、スターリットシーズンの\r\n大会運営が、参加しているユニットに指標として提示する、\r\nそのユニットの『<col_sys>ランク</>』です",
+      "target": "Idol Unit Grade is the official <col_sys>rank</> that\r\nStarlit Season organizers assign to each unit.",
+      "status": "translated",
+      "source_hash": 1275892666
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_00",
+      "source": "毎月ごとに、スターリットシーズンの大会運営が定める\r\n『<col_sys>目標ファン人数</>』を集めて下さい。集められないと、大会運営の\r\n基準を満たせずに落選し『<col_sys>ゲームオーバー</>』となってしまいます",
+      "target": "Hit the <col_sys>Target Fan Count</> set by Starlit Season\r\norganizers each month, or you'll be eliminated\r\nwith a <col_sys>Game Over</>.",
+      "status": "translated",
+      "source_hash": 4110748098
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_01",
+      "source": "スターリットシーズンの大会運営が行うステージを\r\n『<col_sys>選考ステージ</>』と呼び、２種類のものがあります",
+      "target": "Official Stages run by Starlit Season organizers\r\nare called <col_sys>Selection Stages</>. There are 2 types.",
+      "status": "translated",
+      "source_hash": 1303998119
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_02",
+      "source": "４月、７月、１０月には季節ごとの『<col_sys>祭典</>』が開催され、\r\n１１月には『<col_sys>最終選考会</>』が開催されます",
+      "target": "Seasonal <col_sys>Festivals</> take place in April, July,\r\nand October, with the <col_sys>Final Selection</> in November.",
+      "status": "translated",
+      "source_hash": 1594671433
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_03",
+      "source": "選考ステージがある月は、\r\nその月の『<col_sys>目標ファン人数</>』をクリアすることで、\r\n選考ステージの『<col_sys>挑戦権</>』を得ることができます",
+      "target": "Clear that month's <col_sys>Target Fan Count</> to earn\r\nthe <col_sys>right to enter</> its Selection Stage.",
+      "status": "translated",
+      "source_hash": 3887113772
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_04",
+      "source": "選考ステージを『<col_sys>成功</>』させると、翌月の\r\nスターリットシーズンへ進むことができます。なお、\r\n失敗してしまうと『<col_sys>ゲームオーバー</>』となってしまいます",
+      "target": "<col_sys>Clear</> the Selection Stage to advance to the next\r\nmonth of Starlit Season. Failing means <col_sys>Game Over</>.",
+      "status": "translated",
+      "source_hash": 2053611157
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_05",
+      "source": "選考ステージがない、５月、６月、８月、９月は、\r\n『<col_sys>目標ファン人数</>』を集めるため、月末に開催される、\r\n規模の大きいステージ『<col_sys>月末ステージ</>』に参加します",
+      "target": "May, June, August, and September have no Selection\r\nStage. Perform in the big <col_sys>Month-End Stage</> to\r\nhit your <col_sys>Target Fan Count</>.",
+      "status": "translated",
+      "source_hash": 3269196272
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_06",
+      "source": "この月末ステージを終えた後、\r\n最終的に『<col_sys>目標ファン人数</>』をクリアしていると、\r\n翌月のスターリットシーズンへ進むことができます",
+      "target": "If you've met the <col_sys>Target Fan Count</> after the\r\nMonth-End Stage, you advance in Starlit Season.",
+      "status": "translated",
+      "source_hash": 3496891934
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_025_00_07",
+      "source": "そのため、月末ステージを成功しても、ファン人数が\r\n足りなかった場合は『<col_sys>ゲームオーバー</>』となってしまいます",
+      "target": "Even if you clear the Month-End Stage, falling\r\nshort of the fan goal results in <col_sys>Game Over</>.",
+      "status": "translated",
+      "source_hash": 1758605691
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_026_00_00",
+      "source": "スターリットオーダーを達成するため、\r\n高木社長から、プロデューサーへ課題が出されます。\r\nこれを『<col_sys>プロデューサータスク</>』と言います",
+      "target": "President Takagi assigns <col_sys>Producer Tasks</> to help\r\nyou clear the Starlit Order as Producer.",
+      "status": "translated",
+      "source_hash": 4158328549
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_026_00_01",
+      "source": "プロデューサータスクは、毎週ごとに更新される課題で、\r\n『<col_sys>必須タスク</>』と『<col_sys>自由タスク</>』の２種類があります",
+      "target": "Producer Tasks refresh weekly and come in 2 types:\r\n<col_sys>Required Tasks</> and <col_sys>Optional Tasks</>.",
+      "status": "translated",
+      "source_hash": 1332177280
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_026_00_02",
+      "source": "必須タスクは、そのタスクの『<col_sys>達成期限内</>』に、\r\n必ず達成して下さい。達成できない場合は、プロデューサーとして\r\n力量不足となり、その場で『<col_sys>ゲームオーバー</>』となってしまいます",
+      "target": "Finish Required Tasks before their <col_sys>deadline</>—\r\nfailing as Producer triggers an immediate\r\n<col_sys>Game Over</>.",
+      "status": "translated",
+      "source_hash": 1574094446
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_026_00_03",
+      "source": "『<col_sys>自由タスク</>』は、達成すると『<col_sys>サポート支給</>』を得られます。\r\nスターリットシーズンを進める上で、より有利に\r\nなるような内容となるので、ぜひ挑戦してみて下さい",
+      "target": "Clearing <col_sys>Optional Tasks</> earns helpful <col_sys>support</>\r\nfor Starlit Season, so take them on whenever you can.",
+      "status": "translated",
+      "source_hash": 3849232651
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_027_00_00",
+      "source": "プロデュースタイムでは、曜日によって、\r\nこの日はレッスン、この日はステージなど、\r\n『<col_sys>活動する内容</>』が決まっています",
+      "target": "Each day of Produce Time has a set <col_sys>activity</>—\r\nsuch as a Lesson on one day and a Stage on another.",
+      "status": "translated",
+      "source_hash": 4134466552
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_027_00_01",
+      "source": "日々のプロデュースにおいて、ステージ活動を行い、\r\nファン人数を増やしていくことが重要となりますが、\r\nそのためには、レッスンで『<col_sys>アイドルの成長</>』が必要不可欠です",
+      "target": "Stages are key to gaining fans in daily Produce,\r\nand <col_sys>idol growth</> from Lessons is essential to win.",
+      "status": "translated",
+      "source_hash": 1322423453
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_027_00_02",
+      "source": "プロデュースタイムにて『<col_sys>PARAM</>』ボタンを押すと、\r\nVo.Da.Vi.レッスンのどれを行えばいいかの指標となる\r\n『<col_sys>パラメータ目標画面</>』を開けます",
+      "target": "Press <col_sys>PARAM</> in Produce Time to open the\r\n<col_sys>Parameter Target screen</> and see which Vo./Da./Vi.\r\nLesson to run.",
+      "status": "translated",
+      "source_hash": 1550269299
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_027_00_03",
+      "source": "この画面では、週末・月末のステージに対し、\r\nそれぞれクリアに必要な、Vo.Da.Vi.の『<col_sys>推奨値</>』と、\r\nアイドル全員の『<col_sys>現在値</>』を確認することができます",
+      "target": "Compare each idol's <col_sys>current stats</> against the\r\n<col_sys>recommended stats</> for Weekend and Month-End Stages.",
+      "status": "translated",
+      "source_hash": 3839581206
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_027_00_04",
+      "source": "各ステージの『<col_sys>推奨値を目標</>』にして、日々のレッスンを行い、\r\nアイドルたちのパラメータを『<col_sys>成長</>』させていきましょう",
+      "target": "Aim for each Stage's <col_sys>recommended stats</> in daily\r\nLessons to <col_sys>grow</> your idols.",
+      "status": "translated",
+      "source_hash": 2030855343
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_027_00_05",
+      "source": "なお『<col_sys>ステージの情報</>』から、各ステージの『<col_sys>クリア条件</>』。\r\n『<col_sys>リクエスト傾向</>』『<col_sys>推奨ユニット指標</>』『<col_sys>推奨思い出数</>』など、\r\nより詳細な情報を確認することもできます",
+      "target": "Check <col_sys>Stage info</> for <col_sys>clear conditions</>,\r\n<col_sys>request trends</>, <col_sys>recommended unit stats</>,\r\nand <col_sys>recommended Memories</>.",
+      "status": "translated",
+      "source_hash": 3249537994
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_027_00_90",
+      "source": "パラメータの現在値が、推奨値よりも高い場合は、\r\nそのパラメータの色が『<col_sys>赤く</>』表示されます。\r\nこの色を目印に、何が不足しているのかを確認することができます",
+      "target": "Stats above the recommended value appear in <col_sys>red</>,\r\nmaking it easy to spot which stats still need work.",
+      "status": "translated",
+      "source_hash": 3911313619
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_028_00_00",
+      "source": "メニュー『<col_sys>SCHEDULE</>』では、\r\n『<col_sys>CALENDAR</>』・『<col_sys>ORDER</>』・『<col_sys>TASK</>』の、\r\n３つの画面があります",
+      "target": "The <col_sys>SCHEDULE</> menu contains 3 screens:\r\n<col_sys>CALENDAR</>, <col_sys>ORDER</>, and <col_sys>TASK</>.",
+      "status": "translated",
+      "source_hash": 4291356739
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_028_00_01",
+      "source": "『<col_sys>CALENDAR</>』では、日付ごとに、\r\nレッスンやステージなど、どの『<col_sys>活動</>』を\r\n行うのかを確認できます",
+      "target": "<col_sys>CALENDAR</> shows each day's scheduled <col_sys>activity</>,\r\nsuch as Lessons or Stages.",
+      "status": "translated",
+      "source_hash": 1198821158
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_028_00_02",
+      "source": "『<col_sys>ORDER</>』では、スターリットオーダーの\r\n『<col_sys>内容</>』・『<col_sys>条件</>』・『<col_sys>進捗</>』を確認できます",
+      "target": "<col_sys>ORDER</> shows your Starlit Order's <col_sys>details</>,\r\n<col_sys>conditions</>, and <col_sys>progress</>.",
+      "status": "translated",
+      "source_hash": 1438720200
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_028_00_03",
+      "source": "『<col_sys>TASK</>』では、プロデューサータスクの\r\n『<col_sys>内容</>』・『<col_sys>条件</>』・『<col_sys>進捗</>』を確認できます",
+      "target": "<col_sys>TASK</> shows your Producer Tasks' <col_sys>details</>,\r\n<col_sys>conditions</>, and <col_sys>progress</>.",
+      "status": "translated",
+      "source_hash": 3984410541
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_028_00_10",
+      "source": "また『<col_sys>情報切り替えボタン</>』を押すことで、\r\nその月の『<col_sys>ファン人数指標</>』を確認することができます",
+      "target": "Press the <col_sys>info switch button</> to check that month's\r\n<col_sys>Fan Count Target</>.",
+      "status": "translated",
+      "source_hash": 862120157
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_028_00_11",
+      "source": "ファン人数指標は、各週末ステージの『<col_sys>予想獲得ファン人数</>』と、\r\n平日ステージで獲得が必要な『<col_sys>残り人数</>』の情報を、\r\nそれぞれ、確認することができます",
+      "target": "It displays <col_sys>projected fans</> from Weekend Stages\r\nand the <col_sys>remaining fans</> needed from weekday Stages.",
+      "status": "translated",
+      "source_hash": 2346618808
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_029_00_00",
+      "source": "『<col_sys>営業</>』は様々な依頼主から、オファーが来る活動です。\r\nクリアすることで『<col_sys>マニー</>』が支払われます",
+      "target": "<col_sys>Work</> consists of job offers from various clients.\r\nClear them to earn <col_sys>Money</>.",
+      "status": "translated",
+      "source_hash": 4269610334
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_029_00_01",
+      "source": "営業中、アイドルに『<col_sys>アドバイス</>』を行います。\r\n『<col_sys>選択肢</>』からアドバイスを選び、その営業を盛り上げる\r\nことができれば、より多くの『<col_sys>マニー</>』が支払われます",
+      "target": "Give the idol <col_sys>advice</> during Work. Pick the right\r\n<col_sys>choices</> to liven up the job for more <col_sys>Money</>.",
+      "status": "translated",
+      "source_hash": 1187082811
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_030_00_00",
+      "source": "営業は、アイドルごとにオファーがきています。\r\nそのため、そのアイドル『<col_sys>１人のみ</>』参加となります。\r\nなお、衣装は自由に変更することができます",
+      "target": "Work offers target a specific idol, so only that\r\n<col_sys>single idol</> participates. You can freely change\r\ntheir outfit.",
+      "status": "translated",
+      "source_hash": 62719233
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_031_00_00",
+      "source": "営業中の選択肢によって、\r\nその成果が『<col_sys>４つ</>』の評価に分かれます。\r\nいい評価ほど、マニーが『<col_sys>多く</>』支払われます",
+      "target": "Your choices during Work yield <col_sys>4</> possible ratings.\r\nBetter ratings pay <col_sys>more</> Money.",
+      "status": "translated",
+      "source_hash": 34142236
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_031_00_01",
+      "source": "営業には『<col_sys>成功</>』と『<col_sys>失敗</>』があります。１度成功すると\r\n終了となり、同じ営業を繰り返し行うことはできません。\r\n失敗の場合は、成功するまで再挑戦できます",
+      "target": "Work ends in <col_sys>success</> or <col_sys>failure</>. Cleared jobs\r\ncannot be repeated, but failed ones can be retried\r\nuntil you succeed.",
+      "status": "translated",
+      "source_hash": 3132399481
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_031_00_02",
+      "source": "営業に成功すると、そのアイドルが『<col_sys>SP</>』を獲得します。\r\n獲得した『<col_sys>SP</>』は、スキルボードで使用すると、\r\n新たにスキルを習得することができます",
+      "target": "Succeeding at Work grants that idol <col_sys>SP</>.\r\nSpend <col_sys>SP</> on the Skill Board to learn new skills.",
+      "status": "translated",
+      "source_hash": 2818650263
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_032_00_00",
+      "source": "プロジェクトルミナス全員が活動する日を\r\n『<col_sys>オールメンバー活動日</>』と言います",
+      "target": "Days when all of Project LUMINOUS can take part are\r\n<col_sys>All-Member Activity Days</>.",
+      "status": "translated",
+      "source_hash": 14090043
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_032_00_01",
+      "source": "オールメンバー活動日は、まず『<col_sys>楽曲</>』を選びます。\r\n活動に参加するアイドルは、その選んだ楽曲の\r\n『<col_sys>歌唱メンバー</>』の中から選びます",
+      "target": "On All-Member Activity Days, choose a <col_sys>song</> first,\r\nthen pick idols from its <col_sys>Vocal Members</>.",
+      "status": "translated",
+      "source_hash": 3093993566
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_033_00_00",
+      "source": "楽曲ごとに『<col_sys>３ユニット</>』まで編成できます。\r\n各楽曲のユニットに設定できるメンバーは、\r\nその楽曲の『<col_sys>歌唱メンバー</>』の中から選んで下さい",
+      "target": "Save up to <col_sys>3 units</> per song, choosing members\r\nfrom that song's <col_sys>Vocal Members</>.",
+      "status": "translated",
+      "source_hash": 23265830
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_034_00_00",
+      "source": "楽曲には、それぞれ流行があり、その楽曲の\r\n今の流行度合を示すものを『<col_sys>トレンド</>』と言います",
+      "target": "Each song has a <col_sys>Trend</> showing how popular\r\nit is right now.",
+      "status": "translated",
+      "source_hash": 90894709
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_034_00_01",
+      "source": "『<col_sys>トレンド</>』にはいくつかの段階があります。\r\nその段階により、ステージ活動の成果である『<col_sys>ファン人数</>』と\r\n『<col_sys>プロデューサーEXP</>』に、ボーナスが付与されます",
+      "target": "<col_sys>Trends</> cycle through stages that can grant\r\nbonuses to <col_sys>Fan Count</> and <col_sys>Producer EXP</> on Stage.",
+      "status": "translated",
+      "source_hash": 3184956944
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_034_00_02",
+      "source": "楽曲入手直後は、トレンド『<col_sys>FRESH</>』です。\r\n使用するとボーナスが付与されます。このトレンドにて、\r\n２週間経過すると『<col_sys>NORMAL</>』に変化します",
+      "target": "New songs start at <col_sys>FRESH</> and grant a bonus.\r\nAfter 2 weeks, they shift to <col_sys>NORMAL</>.",
+      "status": "translated",
+      "source_hash": 2942515710
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_034_00_03",
+      "source": "トレンド『<col_sys>NORMAL</>』では、ボーナスはありません。\r\n２週間経過すると『<col_sys>SIGN</>』に変化します",
+      "target": "<col_sys>NORMAL</> gives no bonus. After 2 weeks,\r\nit shifts to <col_sys>SIGN</>.",
+      "status": "translated",
+      "source_hash": 400514715
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_034_00_04",
+      "source": "トレンド『<col_sys>SIGN</>』は、流行一歩手前の状態です。\r\nボーナスはありませんが、ステージ活動で使用すると、\r\n次の日から『<col_sys>BREAK</>』に変化します",
+      "target": "<col_sys>SIGN</> means a song is about to take off. It gives\r\nno bonus yet, but using it on Stage shifts it to\r\n<col_sys>BREAK</> the next day.",
+      "status": "translated",
+      "source_hash": 2315806242
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_034_00_05",
+      "source": "トレンド『<col_sys>BREAK</>』は、流行している状態で、\r\nボーナスが付与されます。このトレンドにて\r\n１週間経過すると『<col_sys>NORMAL</>』に戻ります",
+      "target": "<col_sys>BREAK</> is peak popularity and grants a bonus.\r\nAfter 1 week, it returns to <col_sys>NORMAL</>.",
+      "status": "translated",
+      "source_hash": 850657607
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_034_00_06",
+      "source": "各月の『<col_sys>課題楽曲</>』については、月末のステージを\r\nクリアするまで、トレンド『<col_sys>NORMAL</>』で固定されます。\r\n翌月からトレンドの対象となり、状態が変化します",
+      "target": "Each month's <col_sys>Assigned Song</> stays at <col_sys>NORMAL</>\r\nuntil you clear the Month-End Stage. Its Trend\r\nbegins cycling the next month.",
+      "status": "translated",
+      "source_hash": 536981161
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_035_00_00",
+      "source": "フリータイムでは、アイドルや関係者と会う他に、\r\nショップなどの『<col_sys>施設</>』を利用することができます。\r\nなお、施設を利用しても、行動回数は減りません",
+      "target": "During Free Time, you can also visit <col_sys>facilities</>\r\nlike shops without spending an action.",
+      "status": "translated",
+      "source_hash": 81726568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_036_00_00",
+      "source": "ラッキーオーラでは『<col_sys>アイテム</>』を購入できます。\r\nそのアイテムは、レッスン・営業・ステージ活動など、\r\nプロデュースタイムにて、使用できます",
+      "target": "Buy <col_sys>items</> at Lucky Aura to use during Produce\r\nTime in Lessons, Work, and Stage activities.",
+      "status": "translated",
+      "source_hash": 100731727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_036_00_01",
+      "source": "アイテムを使用すると、ステージ活動でのスコアアップや、\r\nレッスン効果のアップなど、様々な効果があります。\r\n積極的に使用していきましょう",
+      "target": "Items offer helpful boosts like higher Stage scores\r\nand stronger Lesson gains—use them often.",
+      "status": "translated",
+      "source_hash": 3200085034
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_036_00_02",
+      "source": "また、アイテムを購入すればするほど、\r\n『<col_sys>メンバーズカード</>』のクラスがアップします。\r\nクラスに応じて、アイテム購入の『<col_sys>割引</>』をしてくれます",
+      "target": "Buying more items raises your <col_sys>Members Card</> tier,\r\nunlocking bigger <col_sys>discounts</> on purchases.",
+      "status": "translated",
+      "source_hash": 2886255556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_037_00_00",
+      "source": "レッスン、営業、ステージにて『<col_sys>アイテム</>』を\r\n使用したいときは、まずユニットを選択し、その\r\nユニット編成にて、アイテムを『<col_sys>設定</>』して下さい",
+      "target": "To use <col_sys>items</> in Lessons, Work, or Stages,\r\nselect a unit and <col_sys>equip</> them in Unit Formation.",
+      "status": "translated",
+      "source_hash": 129300050
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_037_00_01",
+      "source": "設定したアイテムは、活動時に使用され、\r\nその効果を『<col_sys>発揮</>』します。活動終了後に『<col_sys>消費</>』され、\r\nユニット編成の設定から、なくなります",
+      "target": "Equipped items <col_sys>activate</> during the activity, then\r\nare <col_sys>consumed</> and cleared from your formation.",
+      "status": "translated",
+      "source_hash": 3205009719
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_00_00",
+      "source": "所持しているアイテムは、メニュー『<col_sys>MY NOTE</>』の\r\n『<col_sys>ITEM LIST</>』から確認できます",
+      "target": "View your inventory under <col_sys>MY NOTE</> > <col_sys>ITEM LIST</>.",
+      "status": "translated",
+      "source_hash": 236121577
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_10_00",
+      "source": "ステージ活動中、Vo.Da.Vi.パラメータや、\r\nテンションの他に、獲得するスコアを多くする方法があります。\r\nそれが『<col_sys>スキルブースト</>』です",
+      "target": "Besides Vo./Da./Vi. stats and Tension, you can also\r\nraise Stage scores with <col_sys>Skill Boost</>.",
+      "status": "translated",
+      "source_hash": 1802884783
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_10_01",
+      "source": "各アイドルの右側に、スキルブーストを表す、\r\n『<col_sys>スキルブーストゲージ</>』があり、ゲージが高くなるほど、\r\n獲得するスコアが『<col_sys>多く</>』なります",
+      "target": "Each idol has a <col_sys>Skill Boost Gauge</> on their right.\r\nThe higher it fills, the <col_sys>more</> score you earn.",
+      "status": "translated",
+      "source_hash": 3553210826
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_10_02",
+      "source": "このスキルブーストゲージは、特定の『<col_sys>ユニゾンアピール</>』を\r\n使用すると『<col_sys>ゲージが上昇</>』します",
+      "target": "Certain <col_sys>Unison Appeals</> make the Skill Boost\r\n<col_sys>gauge rise</> when used.",
+      "status": "translated",
+      "source_hash": 3246136868
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_10_03",
+      "source": "ステージを始める前に、ユニット編成から、\r\nユニゾンアピールの『<col_sys>効果</>』を確認しておきましょう",
+      "target": "Check each Unison Appeal's <col_sys>effects</> in\r\nUnit Formation before taking the Stage.",
+      "status": "translated",
+      "source_hash": 2042657089
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_10_04",
+      "source": "また、スキルブーストゲージが『<col_sys>上昇した状態</>』で、\r\nステージを開始することができる『<col_sys>スキル</>』があります。\r\nそれが『<col_sys>スコアアップ</>』です",
+      "target": "<col_sys>Score Up</> <col_sys>skills</> let you start a Stage with\r\nthe Skill Boost Gauge <col_sys>already raised</>.",
+      "status": "translated",
+      "source_hash": 3826729464
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_10_05",
+      "source": "このスキルは『<col_sys>スキルボード</>』から習得することができます。\r\nなお『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』のどのスコアアップを\r\n習得できるかは、アイドルによってそれぞれ違います",
+      "target": "Learn them on the <col_sys>Skill Board</>. Which Score Up\r\n(<col_sys>Vo.</>, <col_sys>Da.</>, or <col_sys>Vi.</>) is available varies by idol.",
+      "status": "translated",
+      "source_hash": 1554720413
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_038_10_06",
+      "source": "ユニット編成にて、ユニットに参加しているアイドルが、\r\nこのスキルを『<col_sys>習得しているか</>』を、確認することができます。\r\n活動するユニットを決める際は、この情報も参考にしましょう",
+      "target": "Check whether idols have <col_sys>learned this skill</> in\r\nUnit Formation to help pick your best unit.",
+      "status": "translated",
+      "source_hash": 1310624115
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_039_00_00",
+      "source": "『<col_sys>クロスオーバーコミュ</>』とは、日々の活動の中で、\r\nアイドル同士の交流を見ることができるコミュです。\r\n『<col_sys>複数のアイドル</>』で、様々な組み合わせが楽しめます",
+      "target": "<col_sys>Crossover Commus</> show <col_sys>multiple idols</> interacting\r\nin daily life across all kinds of pairings.",
+      "status": "translated",
+      "source_hash": 262607092
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_039_00_01",
+      "source": "クロスオーバーコミュは『<col_sys>特定日</>』に発生するもの。\r\nまたは、そのコミュに登場するアイドルの『<col_sys>絆Lv</>』で\r\n発生する『<col_sys>開放条件</>』が必要なものがあります",
+      "target": "Some Crossover Commus trigger on a <col_sys>specific day</>;\r\nothers have an <col_sys>unlock condition</> tied to the\r\nidols' <col_sys>Kizuna Lv</>.",
+      "status": "translated",
+      "source_hash": 3072030609
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_039_00_02",
+      "source": "クロスオーバーコミュの『<col_sys>発生状況</>』『<col_sys>開放条件</>』などは、\r\nメニュー『<col_sys>IDOL</>』の『<col_sys>CROSS</>』から確認できます",
+      "target": "Check <col_sys>availability</> and <col_sys>unlock conditions</> under\r\n<col_sys>IDOL</> > <col_sys>CROSS</>.",
+      "status": "translated",
+      "source_hash": 2779699327
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_039_00_03",
+      "source": "また、コミュを開放していくと、事務所より\r\nプロデューサーへの日々の努力への『<col_sys>プレゼント</>』が送られます。\r\nその条件は『<col_sys>開放数</>』と『<col_sys>クロスボード</>』の２種類があります",
+      "target": "Unlocking Commus earns <col_sys>presents</> from the office\r\nfor your hard work as Producer, via <col_sys>unlock count</>\r\nor the <col_sys>Cross Board</>.",
+      "status": "translated",
+      "source_hash": 487767834
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_039_00_04",
+      "source": "『<col_sys>開放数</>』は、クロスオーバーコミュを見た数です。\r\n目標数を見るごとに、プレゼントがもらえます",
+      "target": "<col_sys>Unlock count</> tracks how many Crossover Commus\r\nyou've viewed, awarding presents at milestones.",
+      "status": "translated",
+      "source_hash": 2160428963
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_039_00_05",
+      "source": "『<col_sys>クロスボード</>』は、クロスオーバーコミュそれぞれに、\r\n番号が割り振られ、画面左のクロスボードに配置されています",
+      "target": "Each Crossover Commu has a numbered tile on the\r\n<col_sys>Cross Board</> on the left side of the screen.",
+      "status": "translated",
+      "source_hash": 947511494
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_039_00_06",
+      "source": "クロスオーバーコミュを開放していき、\r\nクロスボードの『<col_sys>縦</>』『<col_sys>横</>』『<col_sys>斜め</>』のどれか\r\n一列が揃うごとに、プレゼントがもらえます",
+      "target": "Complete any <col_sys>vertical</>, <col_sys>horizontal</>, or <col_sys>diagonal</>\r\nline on the Cross Board to earn a present.",
+      "status": "translated",
+      "source_hash": 718032680
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_040_00_00",
+      "source": "営業とステージ活動にて、各アイドル１名づつに対し、\r\nそれぞれ『<col_sys>衣装を変更</>』することができます",
+      "target": "You can <col_sys>change outfits</> individually for each\r\nidol in Work and Stage activities.",
+      "status": "translated",
+      "source_hash": 3139966868
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_040_00_01",
+      "source": "衣装を変更しても、見た目が変わるだけで、\r\nその活動の成果や結果には、何も影響はありません。\r\n自分好みの衣装を『<col_sys>自由</>』に選びましょう",
+      "target": "Outfits are purely cosmetic and never affect\r\nactivity results, so dress idols <col_sys>freely</>.",
+      "status": "translated",
+      "source_hash": 60059889
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_041_00_00",
+      "source": "レッスンに慣れてきたところで、アイドルたちで行う\r\n自主レッスン『<col_sys>オートレッスン</>』が可能になりました。\r\nミニゲームがなく、見ているだけで結果が出ます",
+      "target": "Idols can now run <col_sys>Auto Lessons</> on their own—\r\nno minigame required, just watch the results.",
+      "status": "translated",
+      "source_hash": 3130911369
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_041_00_01",
+      "source": "レッスンの結果は、アイドルごとに１人づつ、\r\n『<col_sys>GOOD</>』か『<col_sys>NORMAL</>』のいずれかが出ます。\r\nなお『<col_sys>絆Lv</>』が高いと『<col_sys>GOOD</>』が出やすくなります",
+      "target": "Each idol gets <col_sys>GOOD</> or <col_sys>NORMAL</> for the Lesson.\r\nHigher <col_sys>Kizuna Lv</> makes <col_sys>GOOD</> more likely.",
+      "status": "translated",
+      "source_hash": 35753452
+    }
+  ]
+}

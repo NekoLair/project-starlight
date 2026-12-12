@@ -1,0 +1,2446 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0202",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0202 (271 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_001",
+      "source": "今日は雑学クイズのバラエティ番組収録だ。\n優勝目指して頑張ってくれ、杏！",
+      "target": "Today we're taping a trivia quiz variety show.\nAim for first place and give it your all, Anzu!",
+      "status": "translated",
+      "source_hash": 3757950959,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_002",
+      "source": "えー……優勝とかどうでもいいよー。\nそのために頑張るのは、杏のポリシーに反するし",
+      "target": "Ugh… Winning sounds like way too much effort.\nTrying hard goes against Anzu's personal policy.",
+      "status": "translated",
+      "source_hash": 2269032369,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_003",
+      "source": "ポリシーって、『楽してアイドル』ってやつか？\nでも両方美味しいとこどりなんて、難しいだろ",
+      "target": "You mean that \"lazy idol\" policy of yours?\nStill, you can't have your cake and eat it too.",
+      "status": "translated",
+      "source_hash": 3886860936,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_004",
+      "source": "難しいことにあえて挑戦する……。\nそれが杏の美学なのであった。キリッ",
+      "target": "Bravely tackling the impossible…\nThat is the Anzu aesthetic. *smug*",
+      "status": "translated",
+      "source_hash": 981239491,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_005",
+      "source": "いいこと言ってる風だけど、\n結局、頑張らずに美味しい思いがしたいってことだな",
+      "target": "You make it sound noble, but you really just\nwant all the perks without lifting a finger.",
+      "status": "translated",
+      "source_hash": 4114336525,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_006",
+      "source": "まあ、特に優勝は目指さないで、\nできたらラッキーくらいでやってくるよ",
+      "target": "Well, I'm not gonna aim to win or anything.\nIf it happens, great. If not, whatever.",
+      "status": "translated",
+      "source_hash": 1562877498,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_007",
+      "source": "分かった。\nここはひとつ、杏らしい仕事っぷりを頼むよ",
+      "target": "Got it. Just go out there and show them\nAnzu's signature style.",
+      "status": "translated",
+      "source_hash": 1391307661,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_008",
+      "source": "オッケー、任せて。とりあえず、\n全力で頑張りすぎるのはどうかと思うんだよね",
+      "target": "Okay, leave it to me. Going full throttle\nall the time just seems exhausting anyway.",
+      "status": "translated",
+      "source_hash": 3372575518,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_009",
+      "source": "クイズを正解しつつ、外しつつ。\n程よくテキトーっていうのが杏らしいんじゃない？",
+      "target": "Get a few right, miss a few on purpose. Striking\na nice slacker balance is pure Anzu, right?",
+      "status": "translated",
+      "source_hash": 1983909003,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_010",
+      "source": "そうだな、杏の言うことも一理ある。\nじゃあ、杏には……",
+      "target": "Fair enough, you do have a point.\nAll right, Anzu, try to…",
+      "status": "translated",
+      "source_hash": 2435708384,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_011",
+      "source": "５０％の力を出す",
+      "target": "Give it 50% effort",
+      "status": "translated",
+      "source_hash": 1903601107,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_012",
+      "source": "８０％の力を出す",
+      "target": "Give it 80% effort",
+      "status": "translated",
+      "source_hash": 305303047,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_013",
+      "source": "１０％の力を出す",
+      "target": "Give it 10% effort",
+      "status": "translated",
+      "source_hash": 16564217,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_014",
+      "source": "１００％の力を出す",
+      "target": "Give it 100% effort",
+      "status": "translated",
+      "source_hash": 426824823,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_015",
+      "source": "５０％の力を出すくらいがいいんじゃないか？",
+      "target": "How about giving it around 50% effort?",
+      "status": "translated",
+      "source_hash": 2713044772,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_016",
+      "source": "そうだね。\nそのくらいがちょうど良さそうかも",
+      "target": "Yeah, that sounds about right.\nNot too hot, not too cold.",
+      "status": "translated",
+      "source_hash": 843222187,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_017",
+      "source": "半分とぼけて、半分良いとこ見せる。\nアイドルとしては良いバランスだよね",
+      "target": "Play dumb half the time, sharp the other.\nSolid balance for an idol, don't you think?",
+      "status": "translated",
+      "source_hash": 2579146650,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_018",
+      "source": "（杏は計算していたかのように、\n５０％の解答率でクイズに答えていった）",
+      "target": "(As if planned to the decimal, Anzu\nanswered right around 50% of the questions.)",
+      "status": "translated",
+      "source_hash": 3429617861,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_019",
+      "source": "（杏らしい解答率だと他の出演者からも好評で、\nディレクターも杏の仕事を褒めていた！）",
+      "target": "(The cast loved her laid-back accuracy, and the\ndirector praised Anzu's instincts on set!)",
+      "status": "translated",
+      "source_hash": 1608441054,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_020",
+      "source": "頑張って８０％の力を出してくれ！",
+      "target": "Push yourself and give it 80% effort!",
+      "status": "translated",
+      "source_hash": 89997873,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_021",
+      "source": "８０％って、そこそこ答えちゃうカンジだけど。\nまあ、プロデューサーがそういうなら",
+      "target": "80% means I'll actually have to answer quite\na few… Oh well, if you say so, Producer.",
+      "status": "translated",
+      "source_hash": 1480293137,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_022",
+      "source": "その代わり、ちゃんと報酬は用意しておいてね。\n具体的にはおいしい飴をこれくらい♪",
+      "target": "In exchange, make sure my bonus is ready.\nSpecifically, about this much tasty candy♪",
+      "status": "translated",
+      "source_hash": 1869521606,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_023",
+      "source": "（杏は宣言通り真剣にクイズに挑み、\n難問にも答えてスタジオを盛り上げた）",
+      "target": "(True to her word, Anzu took it seriously\nand lit up the studio nailing tough ones.)",
+      "status": "translated",
+      "source_hash": 867336519,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_024",
+      "source": "（面白い画が撮れたとディレクターも喜んでいたが、\n杏に報酬が足りないと怒られてしまった）",
+      "target": "(The director loved it, though Anzu chewed\nme out afterward for shorting her candy.)",
+      "status": "translated",
+      "source_hash": 522168413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_025",
+      "source": "１０％くらいでいいんじゃないか？",
+      "target": "About 10% effort should be plenty, right?",
+      "status": "translated",
+      "source_hash": 125982254,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_026",
+      "source": "えっ、そのくらいでいいの？\nそんじゃ、気楽に収録させてもらうね～",
+      "target": "Whoa, really? That's all?\nSweet, I'll just coast through taping then～",
+      "status": "translated",
+      "source_hash": 947176277,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_027",
+      "source": "（杏は宣言通り、\nクイズを数問答えただけで終えた……）",
+      "target": "(True to her word, Anzu wrapped up the show\nafter answering only a handful of questions…)",
+      "status": "translated",
+      "source_hash": 137750223,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_028",
+      "source": "（杏なりに良い仕事が出来たと喜んでいたが、\nディレクターには不評だった……）",
+      "target": "(Anzu seemed pleased with her minimal effort,\nbut the director was less than impressed…)",
+      "status": "translated",
+      "source_hash": 1453183018,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_029",
+      "source": "もちろん１００％に決まってる。\n全問正解を目指して頑張ろう！",
+      "target": "100%, obviously!\nAim for a perfect score and give it everything!",
+      "status": "translated",
+      "source_hash": 3569140213,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_030",
+      "source": "そういうキャラで、番組に呼ばれてないと思うけど。\nまあ、プロデューサーがそういうならやってみるよ",
+      "target": "Pretty sure that's not the vibe they want.\nWell, if you insist, Producer, I'll try.",
+      "status": "translated",
+      "source_hash": 4214398666,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_031",
+      "source": "（杏は共演者を寄せ付けない実力で、\n全問正解を果たしてみせた……）",
+      "target": "(Leaving the cast in the dust, Anzu\ncasually swept the board with 100%…)",
+      "status": "translated",
+      "source_hash": 2395702184,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_032",
+      "source": "（しかし、これではクイズ番組にならないと、\n後日、出演者を見直して再収録することになった）",
+      "target": "(Sadly, that ruined the quiz's balance, so\nthey had to recast and reshoot it later.)",
+      "status": "translated",
+      "source_hash": 3240899017,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_033",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(That job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_A_01_00_034",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(That job was a bust. Better luck next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_001",
+      "source": "（『杏ののんびり温泉旅』という、\n旅企画の依頼が杏にやってきた）",
+      "target": "(Anzu landed a travel show gig called\n\"Anzu's Laid-Back Hot Spring Trip.\")",
+      "status": "translated",
+      "source_hash": 3735386395,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_002",
+      "source": "ねえ、プロデューサー。この番組って、\nほんとに杏が温泉に入るだけでいいの？",
+      "target": "Hey, Producer. All I really have to do for this\nshow is soak in hot springs, right?",
+      "status": "translated",
+      "source_hash": 3444318821,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_003",
+      "source": "確か、そういう内容だったと思うが。\n……うん、企画書を見る限り、それだけの内容だ",
+      "target": "Pretty sure that was the pitch… Yep, going\nby the proposal, that's the whole thing.",
+      "status": "translated",
+      "source_hash": 2001377056,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_004",
+      "source": "ふふっ。さっすがプロデューサー。\nいい仕事を取ってきてくれるって信じてたよ",
+      "target": "Hehe. Nice work, Producer.\nI knew I could count on you to land a sweet gig.",
+      "status": "translated",
+      "source_hash": 2231655253,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_005",
+      "source": "あっ、でも、いくつかの温泉を巡るみたいで、\n徒歩で移動しながら町ぶらロケもするみたいだな",
+      "target": "Wait—you're visiting several springs, with\na walking tour around town between them.",
+      "status": "translated",
+      "source_hash": 3407547270,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_006",
+      "source": "ちょっと、それを早く言ってよ。\nぜんぜん話が違うじゃんかー",
+      "target": "Hold on, lead with that next time! That's\ncompletely different from what you just said!",
+      "status": "translated",
+      "source_hash": 662391900,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_007",
+      "source": "そんな歩き回るロケなんて、杏には無理だよ。\n想像しただけで疲れてきた……",
+      "target": "There's no way Anzu can survive a walking shoot.\nJust picturing it is already wiping me out…",
+      "status": "translated",
+      "source_hash": 3658275207,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_008",
+      "source": "そんなこと言うなよ。\n温泉街の町ぶらロケなんて楽しそうじゃないか",
+      "target": "Come on, don't say that. Strolling around\na hot spring town sounds fun, right?",
+      "status": "translated",
+      "source_hash": 1912384330,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_009",
+      "source": "まあ、温泉街自体はいいんだけどさ。\n徒歩で移動っていうのはどうにもならないの？",
+      "target": "I mean, the town part is fine and all, but…\nCan't we do something about the walking bit?",
+      "status": "translated",
+      "source_hash": 1991059453,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_010",
+      "source": "ちゃんと確認しなかった俺にも落ち度があるか……。\nここはひとつ……",
+      "target": "That's partly on me for not reading the fine\nprint… Alright, maybe we can…",
+      "status": "translated",
+      "source_hash": 2827359942,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_011",
+      "source": "ご当地飴を探す",
+      "target": "Hunt for local candy",
+      "status": "translated",
+      "source_hash": 1968558678,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_012",
+      "source": "タクシーを使う",
+      "target": "Take a taxi",
+      "status": "translated",
+      "source_hash": 2537990249,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_013",
+      "source": "迎えを呼ぶ",
+      "target": "Call a ride home",
+      "status": "translated",
+      "source_hash": 4004819486,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_014",
+      "source": "歩く",
+      "target": "Walk it",
+      "status": "translated",
+      "source_hash": 3291205917,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_015",
+      "source": "そうだ！　温泉街で、\nご当地飴を探すって企画を提案してみるよ",
+      "target": "I've got it! Let's pitch turning the town stroll\ninto a hunt for local specialty candies.",
+      "status": "translated",
+      "source_hash": 2916795124,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_016",
+      "source": "ご当地飴かぁ。うん、悪くないね。\nそれなら、面白そうな味もありそうだし",
+      "target": "Local candies, huh? Hmm, not a bad idea.\nThere might actually be some fun flavors around.",
+      "status": "translated",
+      "source_hash": 1587084783,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_017",
+      "source": "プロデューサー、後で温泉街の情報教えて。\nちょっと、調べておくから",
+      "target": "Send me the town info later, Producer.\nI'll do a quick sweep of the shops beforehand.",
+      "status": "translated",
+      "source_hash": 501213007,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_018",
+      "source": "（杏は下調べしておいたお店で、\n効率的にご当地飴をゲットしていった）",
+      "target": "(Using shops she'd researched ahead, Anzu\nefficiently scooped up all the local candy.)",
+      "status": "translated",
+      "source_hash": 1726483438,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_019",
+      "source": "（杏は最低限の労力を使って、温泉に入り大満足。\n番組も濃い内容となり、大評判の旅番組となった！）",
+      "target": "(She spent minimal effort, soaked happily,\nand the packed episode was a massive hit!)",
+      "status": "translated",
+      "source_hash": 3772236079,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_020",
+      "source": "よし。\nロケ用に専用のタクシーを用意しよう！",
+      "target": "All right. Let's arrange a\ndedicated taxi just for the shoot!",
+      "status": "translated",
+      "source_hash": 648149831,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_021",
+      "source": "えっ、ほんとに？\nプロデューサー、ありがと♪",
+      "target": "Wait, for real?\nThanks, Producer♪",
+      "status": "translated",
+      "source_hash": 3958195309,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_022",
+      "source": "町ぶらでタクシー移動っていうのも、\n杏らしくて面白いからな。相談してみるよ",
+      "target": "A \"walking tour\" by taxi is hilarious\nand so you. I'll run it by the crew.",
+      "status": "translated",
+      "source_hash": 864773527,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_023",
+      "source": "うん、杏らしくて面白い撮影ができると思うよ。\nねえねえ、タクシーの中で昼寝してもいいよね？",
+      "target": "Yeah, it'll make for super Anzu-style footage.\nHey, can I take naps in the backseat too?",
+      "status": "translated",
+      "source_hash": 2058622955,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_024",
+      "source": "（新しい発想と杏のキャラにあっているからと、\n杏のタクシー温泉街、町ぶらロケは採用された）",
+      "target": "(Praising the fresh angle, the staff\ngreenlit Anzu's taxi hot-spring tour.)",
+      "status": "translated",
+      "source_hash": 2316262077,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_025",
+      "source": "（タクシーで昼寝をして、温泉で癒される杏……。\nゆるゆるの杏の姿が可愛いと、高評価を得た！）",
+      "target": "(Napping in the cab, soaking in baths…\nViewers raved how cute and chill she was!)",
+      "status": "translated",
+      "source_hash": 3457784356,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_026",
+      "source": "収録が終わったら、\nすぐに帰れるように迎えを呼ぶよ",
+      "target": "I'll have a car ready to pick you up the second\ntaping wraps so you can head straight home.",
+      "status": "translated",
+      "source_hash": 2542665227,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_027",
+      "source": "えっ、それだけなの？　収録が始まったら、\nすぐに迎えを呼ぶかもしれないからねー",
+      "target": "Huh, that's it? Careful, or I'll call that ride\nthe instant the cameras start rolling～",
+      "status": "translated",
+      "source_hash": 1935623794,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_028",
+      "source": "（迎えを用意した結果、杏はいち早く帰ろうと\n最低限の収録で仕事を終わらせた……）",
+      "target": "(With her ride waiting, Anzu rushed to get\nthe bare minimum footage to go home…)",
+      "status": "translated",
+      "source_hash": 1056427089,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_029",
+      "source": "（番組を作る素材が少ないと、編集者が頭を抱え、\n番組が完成するかどうか……不安な状況だそうだ）",
+      "target": "(Editors are tearing their hair out over\nso little footage. Will it even air…?)",
+      "status": "translated",
+      "source_hash": 2693485141,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_030",
+      "source": "歩くしかないな。\nそういう企画なんだから、杏も理解してくれ",
+      "target": "You'll just have to walk.\nThat's the whole premise, so bear with it, Anzu.",
+      "status": "translated",
+      "source_hash": 3731780471,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_031",
+      "source": "ふーん。ディレクターに相談しないで、\nこの企画案のままね……。まっ、それでもいいけど",
+      "target": "Hmm. Not even gonna ask the director\nto tweak it? Well… fine, whatever.",
+      "status": "translated",
+      "source_hash": 811368528,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_032",
+      "source": "（杏は企画通り、温泉街を歩き町ぶらロケをしたが、\nどこか無理をしているような、顔を作っていた……）",
+      "target": "(Anzu walked the town as planned, looking\nso strained it felt like she was forced…)",
+      "status": "translated",
+      "source_hash": 1914999144,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_033",
+      "source": "（小さい子に無理をさせるな、とのクレームが\n入りそうだと判断され、番組はお蔵入りに……）",
+      "target": "(Fearing backlash over overworking a kid,\nthe network shelved the whole episode…)",
+      "status": "translated",
+      "source_hash": 2074157847,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_034",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(That job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_B_01_00_035",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(That job was a bust. Better luck next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_001",
+      "source": "杏、トーク番組の司会の仕事の件だけど……",
+      "target": "Anzu, about that talk show hosting gig…",
+      "status": "translated",
+      "source_hash": 1200898984,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_002",
+      "source": "えー、これから昼寝をしようと\n準備してたところなのに……",
+      "target": "Whaaat? I was literally getting all set up\nfor a nap right now…",
+      "status": "translated",
+      "source_hash": 3579115435,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_003",
+      "source": "しかも、トーク番組の司会者って、\n雰囲気とか読んで臨機応変に動かないといけないし",
+      "target": "Plus, hosting a talk show means reading the room\nand thinking on your feet the whole time.",
+      "status": "translated",
+      "source_hash": 819368363,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_004",
+      "source": "場の空気を読む仕事は、杏には向いてないと思うな。\n他の人に任せた方が上手くいくって",
+      "target": "Reading the room isn't Anzu's forte.\nYou'd be better off picking someone else.",
+      "status": "translated",
+      "source_hash": 833035507,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_005",
+      "source": "お、落ち着いてくれ杏。\n大物芸能人も多数出る、大事な番組なんだ",
+      "target": "C-Calm down, Anzu.\nBig-name celebs will be on this—it's a huge gig!",
+      "status": "translated",
+      "source_hash": 1657833528,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_006",
+      "source": "大物芸能人かあ……。それなら余計に杏じゃなくて、\n他の人が司会をした方が、スムーズに進むと思うけど",
+      "target": "Big-name celebs… All the more reason to\nlet someone else host so it runs smoothly.",
+      "status": "translated",
+      "source_hash": 1906356808,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_007",
+      "source": "とにかく、ずっと話していなくちゃいけないのが、\n杏的には困るなー",
+      "target": "Either way, having to keep talking nonstop\nis a major problem for Anzu.",
+      "status": "translated",
+      "source_hash": 1537609657,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_008",
+      "source": "それに、杏に大物芸能人の相手をさせたいなら、\nやる気が出る何かがないと……ちらっ",
+      "target": "If you want me entertaining VIPs, I'll need\nsomething to spark motivation… *glance*",
+      "status": "translated",
+      "source_hash": 2463658335,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_009",
+      "source": "……わかったよ。\n杏が仕事をしやすいように……",
+      "target": "…All right, fine.\nTo make the job easier on you, let's…",
+      "status": "translated",
+      "source_hash": 4061955766,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_010",
+      "source": "司会を共演者に振る",
+      "target": "Pass the mic to guests",
+      "status": "translated",
+      "source_hash": 3733639259,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_011",
+      "source": "ご褒美を用意する",
+      "target": "Prepare a reward",
+      "status": "translated",
+      "source_hash": 2796122379,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_012",
+      "source": "もうひとり\n司会者を用意する",
+      "target": "Bring in a co-host",
+      "status": "translated",
+      "source_hash": 2185480543,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_013",
+      "source": "適当に進める",
+      "target": "Wing it casually",
+      "status": "translated",
+      "source_hash": 3804139223,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_014",
+      "source": "司会を共演者に振ってみるのはどうだ？\n舵取りはしつつ、でもほぼ成り行きって感じで",
+      "target": "How about tossing the spotlight to the guests?\nKeep things steering gently and let it flow.",
+      "status": "translated",
+      "source_hash": 3965481285,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_015",
+      "source": "おっ、流石プロデューサー、いいアイディアだね。\nそれでいいなら、杏は大賛成だよ",
+      "target": "Ooh, nice idea, Producer! Leave it to you.\nIf that's allowed, Anzu's totally on board.",
+      "status": "translated",
+      "source_hash": 2613797075,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_016",
+      "source": "じゃ、台本に書いてない進行をするってことを、\nディレクターに伝えておいてねー",
+      "target": "Just give the director a heads-up that I'm going\noff-script to keep things moving～",
+      "status": "translated",
+      "source_hash": 3489897412,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_017",
+      "source": "（杏は言葉巧みに共演者へ話題を振り、\n最小限の労働で見事に司会を務めてみせた！）",
+      "target": "(Anzu deftly bounced topics between guests,\nnailing the host role with minimal effort!)",
+      "status": "translated",
+      "source_hash": 4035031953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_018",
+      "source": "（番組的にも今までにない進行だと、\nスタッフや視聴者から高評価を得た！）",
+      "target": "(Both the crew and viewers raved about her\nfresh, unconventional style of hosting!)",
+      "status": "translated",
+      "source_hash": 2184621324,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_019",
+      "source": "大物芸能人との共演も大変だろうから、\n特別な飴をご褒美につけるよ",
+      "target": "Sharing the stage with big stars is tough,\nso I'll have extra-special candy ready.",
+      "status": "translated",
+      "source_hash": 689009303,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_020",
+      "source": "特別な飴？　それって、味が特別ってこと？\nそれとも、量がスペシャルって感じ？",
+      "target": "Extra-special candy? Like, special flavor-wise?\nOr special as in a massive pile of it?",
+      "status": "translated",
+      "source_hash": 2528277953,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_021",
+      "source": "……質も量も特別な飴を約束する",
+      "target": "…I promise both top-shelf\nquality and quantity.",
+      "status": "translated",
+      "source_hash": 933497805,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_022",
+      "source": "ふふっ、さすがプロデューサー。\nそれじゃ、ご褒美のために頑張ろうかなー",
+      "target": "Hehe, you get me, Producer. Guess I can\nput in a little effort for that reward～",
+      "status": "translated",
+      "source_hash": 2664927120,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_023",
+      "source": "（ご褒美につられたのか、\n杏は司会を完璧に務めてみせた）",
+      "target": "(Motivated by the promise of sweets, Anzu pulled\noff the hosting gig without a single hitch.)",
+      "status": "translated",
+      "source_hash": 2789264646,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_024",
+      "source": "（番組も軽快なトークで盛り上がり、\nディレクターからも良い評価をもらえた！）",
+      "target": "(Her breezy banter kept the show lively, earning\nhigh praise from the director too!)",
+      "status": "translated",
+      "source_hash": 1659165718,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_025",
+      "source": "もうひとり司会者を用意してもらおう。\nそれなら、杏も疲れないだろ",
+      "target": "Let's have them bring in another host.\nThat way you won't wear yourself out.",
+      "status": "translated",
+      "source_hash": 3999772243,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_026",
+      "source": "アシスタントじゃなくて、司会者を用意するの？\nそれなら、杏も楽ができそうだね",
+      "target": "A full co-host, not just an assistant?\nNow that sounds like easy street for Anzu.",
+      "status": "translated",
+      "source_hash": 2323111505,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_027",
+      "source": "（杏は適当にコメントをし、\n進行役を別の司会者にほとんど委ねてしまった……）",
+      "target": "(Anzu tossed in casual remarks while\nletting the other host carry the show…)",
+      "status": "translated",
+      "source_hash": 2099855498,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_028",
+      "source": "（番組自体は滞りなく進んでいったが、\n杏をもっと活かしたいと、再収録となった……）",
+      "target": "(Taping went smoothly, but they called a\nreshoot to feature Anzu more prominently…)",
+      "status": "translated",
+      "source_hash": 2141800422,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_029",
+      "source": "むしろ、ゆるく司会するのはどうだ？\nダラっとした司会も面白いかもしれない",
+      "target": "Why not just keep your hosting super chill? A\nlaid-back, lazy MC vibe might actually be funny.",
+      "status": "translated",
+      "source_hash": 3357686841,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_030",
+      "source": "オッケー。まっ、ディレクターも\nそれを分かってて、杏を起用したんだろうからね",
+      "target": "Okay. The director probably knew what they\nwere signing up for casting Anzu anyway.",
+      "status": "translated",
+      "source_hash": 1669758748,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_031",
+      "source": "（杏は司会者らしからぬ、\n適当なトークで番組を進めていった……）",
+      "target": "(Anzu cruised through the show with some\ndecidedly un-host-like, half-hearted banter…)",
+      "status": "translated",
+      "source_hash": 3538989023,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_032",
+      "source": "（しかし、杏が力を抜きすぎて番組にならないと、\nディレクターからＮＧが入ってしまった……）",
+      "target": "(Sadly, she dialed it back too far, and the\ndirector called cut for lack of substance…)",
+      "status": "translated",
+      "source_hash": 2254958865,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_033",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(That job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "workchr_0202_C_01_00_034",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(That job was a bust. Better luck next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_001",
+      "source": "（事務所で仕事をしていると、\n疲れた顔の杏がやってきた）",
+      "target": "(While working at the office, Anzu shuffled over\nlooking completely wiped out.)",
+      "status": "translated",
+      "source_hash": 791650663,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_002",
+      "source": "どうした、杏。\n今日はいつも以上に覇気がないな",
+      "target": "What's wrong, Anzu?\nYou look even lower on energy than usual today.",
+      "status": "translated",
+      "source_hash": 2370428280,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_003",
+      "source": "ふわぁ……。ソファを美希ちゃんに取られちゃって、\n杏の昼寝する場所がなくて困ってるんだよ",
+      "target": "Yaaawn… Miki-chan took the sofa, so Anzu\nhas nowhere to nap. This is a crisis.",
+      "status": "translated",
+      "source_hash": 3570498908,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_004",
+      "source": "そういえば、さっきから寝ていたような……。\n美希を起こしてくるか",
+      "target": "Come to think of it, she's been out a while…\nWant me to go wake Miki up?",
+      "status": "translated",
+      "source_hash": 3354861217,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_005",
+      "source": "せっかく昼寝してるのに、起こすのはよそうよ。\n安眠を妨害される気持ち、杏にはよく分かるからね",
+      "target": "Nah, don't wake a sleeping girl. Anzu knows\nall too well how awful getting woken up feels.",
+      "status": "translated",
+      "source_hash": 3910502883,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_006",
+      "source": "なるほど。それなら……",
+      "target": "Fair enough. Then how about we…",
+      "status": "translated",
+      "source_hash": 1475267551,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_007",
+      "source": "ソファを増やす",
+      "target": "Get another sofa",
+      "status": "translated",
+      "source_hash": 2276686774,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_008",
+      "source": "美希と一緒に寝る",
+      "target": "Share the sofa with Miki",
+      "status": "translated",
+      "source_hash": 2204928619,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_009",
+      "source": "使わない",
+      "target": "Skip the nap",
+      "status": "translated",
+      "source_hash": 3223891904,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_010",
+      "source": "ソファを増やすのを検討してみるか",
+      "target": "Maybe we should look into getting another sofa.",
+      "status": "translated",
+      "source_hash": 279103345,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_011",
+      "source": "おおっ、さすがプロデューサー。\n円満解決するナイスなアイディアだね！",
+      "target": "Whoa, smooth thinking, Producer!\nWhat a peaceful, win-win solution!",
+      "status": "translated",
+      "source_hash": 1138517686,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_012",
+      "source": "でも、今すぐに用意するっていうのは無理だ。\n音無さんにも相談しないといけないからな",
+      "target": "We won't be able to get one today, though.\nI'll need to run it by Otonashi-san first.",
+      "status": "translated",
+      "source_hash": 1911781310,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_013",
+      "source": "美希と一緒に仲良く寝たらどうだ？",
+      "target": "Why not curl up and share the sofa with Miki?",
+      "status": "translated",
+      "source_hash": 1329275398,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_014",
+      "source": "うーん、潰されそうでちょっと怖いなあ……。\nそれにふたり一緒だと、狭くて快眠できないよ",
+      "target": "Hmm, I'd get squished, which is scary…\nPlus, two on one couch is way too cramped.",
+      "status": "translated",
+      "source_hash": 3307396545,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_015",
+      "source": "諦めて使わなければいいんじゃないか？",
+      "target": "Guess you'll just have to give up on the sofa.",
+      "status": "translated",
+      "source_hash": 2033897079,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_016",
+      "source": "その選択肢はないっ。\n昼寝したいときに昼寝しないでいつするのさ",
+      "target": "That option is strictly off the table! If you\ndon't nap when you're sleepy, when else do you?",
+      "status": "translated",
+      "source_hash": 2768928374,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_017",
+      "source": "はぁ、ソファで昼寝は諦めるとするよ……。\nしかたない、杏だけの安住の地を開拓してこようっと",
+      "target": "Sigh, guess the sofa's out for today… Time\nto pioneer a peaceful new nap haven for Anzu.",
+      "status": "translated",
+      "source_hash": 4289493617,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_01_018",
+      "source": "（杏、かなり眠たそうだったけど……。\nどこか他に、良い昼寝場所はあったかな？）",
+      "target": "(Anzu looked pretty sleepy… Wonder if\nthere's another good nap spot around here?)",
+      "status": "translated",
+      "source_hash": 167014004,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_001",
+      "source": "（杏とショッピングモールに買い出しに来た……）",
+      "target": "(Went out on a shopping run\nwith Anzu at the mall…)",
+      "status": "translated",
+      "source_hash": 894989172,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_002",
+      "source": "あっ、見て見て、プロデューサー。\nお菓子の移動販売だって",
+      "target": "Oh, look, look, Producer!\nIt's a mobile candy stand!",
+      "status": "translated",
+      "source_hash": 3631577951,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_003",
+      "source": "へぇ、本当だ。\nカラフルなお菓子がいっぱい並んでいるな",
+      "target": "Whoa, you're right.\nLook at all those colorful sweets lined up.",
+      "status": "translated",
+      "source_hash": 2938193521,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_004",
+      "source": "どれもおいしそうだけど、杏はやっぱ飴だね。\nプロデューサーは、どの飴がおいしそうだと思う？",
+      "target": "They all look tasty, though for Anzu it's gotta\nbe candy. Which one looks best, Producer?",
+      "status": "translated",
+      "source_hash": 3183263114,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_005",
+      "source": "おいしそうな飴か……。\nそうだな……",
+      "target": "Best-looking candy, huh…\nLet's see…",
+      "status": "translated",
+      "source_hash": 3976807736,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_006",
+      "source": "ピンク色の飴",
+      "target": "The pink candy",
+      "status": "translated",
+      "source_hash": 2591492541,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_007",
+      "source": "茶色の味",
+      "target": "The brown candy",
+      "status": "translated",
+      "source_hash": 2299129952,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_008",
+      "source": "深緑色の飴",
+      "target": "The dark green candy",
+      "status": "translated",
+      "source_hash": 574767403,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_009",
+      "source": "見た目からして、\nピンク色の飴だろうな……。",
+      "target": "Going purely by looks,\nit's gotta be the pink candy…",
+      "status": "translated",
+      "source_hash": 2790495798,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_010",
+      "source": "おっ、ストロベリー味って英語で書いてあるよ。\n甘い系かな、すっぱい系かな……気になるー",
+      "target": "Oh, the label says \"Strawberry\" in English.\nWonder if it's sweet or tart… Now I'm curious～",
+      "status": "translated",
+      "source_hash": 3336392054,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_011",
+      "source": "なんとなくだけど、茶色の飴かな",
+      "target": "Just a hunch, but maybe the brown candy?",
+      "status": "translated",
+      "source_hash": 499581780,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_012",
+      "source": "たぶん、コーヒー味じゃないかな？\nあんまり苦くなかったら、おいしそうかも",
+      "target": "Probably coffee-flavored, right? As long\nas it's not too bitter, it might be good.",
+      "status": "translated",
+      "source_hash": 3717900781,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_013",
+      "source": "深緑色の飴だな。\n見た目からして、面白い味がしそうだからな",
+      "target": "The dark green one.\nLooks like it'd have an interesting flavor.",
+      "status": "translated",
+      "source_hash": 430163823,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_014",
+      "source": "……青汁味って書いてあるよ。\nうう、本当においしいのかな……",
+      "target": "…The label says \"Kale Juice flavor.\"\nUgh, is that actually edible…?",
+      "status": "translated",
+      "source_hash": 1684119065,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_015",
+      "source": "せっかくだから、事務所に置く飴ってことで、\nどれか買っていこうか",
+      "target": "Since we're here, why don't we grab a bag\nto keep at the office?",
+      "status": "translated",
+      "source_hash": 1929987593,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_016",
+      "source": "ほんとに？　プロデューサー、太っ腹だね。\nお礼にひと袋だけ、杏が荷物持ちしてあげるよ♪",
+      "target": "Really? Feeling generous today, Producer!\nTo say thanks, Anzu will carry exactly one bag♪",
+      "status": "translated",
+      "source_hash": 2683267699,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_02_017",
+      "source": "『ひと袋だけ』って……\nそんな何袋も買わないぞ！？",
+      "target": "\"Exactly one bag\"?!\nHow many bags were you expecting me to buy?!",
+      "status": "translated",
+      "source_hash": 1061826589,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_001",
+      "source": "（ゲーム雑誌を買うため、\n杏と本屋にやって来たのだが……）",
+      "target": "(Brought Anzu to a bookstore to pick up\na gaming magazine, and yet…)",
+      "status": "translated",
+      "source_hash": 4060863864,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_002",
+      "source": "どうしたんだ、杏。\nお目当ての雑誌はあったんだろう？",
+      "target": "What's up, Anzu?\nDidn't you already find the magazine you wanted?",
+      "status": "translated",
+      "source_hash": 3004570476,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_003",
+      "source": "ちょっと、他の本でも読んでみようかなって。\nほら、杏のモットーって楽してアイドルでしょ？",
+      "target": "Thought I might check out some other books too.\nMy motto is \"live the easy idol life,\" remember?",
+      "status": "translated",
+      "source_hash": 843429670,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_004",
+      "source": "だから楽しながら稼ぐための方法を探そうと思って。\nねぇ、プロデューサー。どの本を読めばいいのかな？",
+      "target": "So I'm hunting ways to earn cash easily.\nHey, Producer, which book should I read?",
+      "status": "translated",
+      "source_hash": 2370676937,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_005",
+      "source": "動機はちょっと不純かもしれないが……\nそうだな、読むとしたら……",
+      "target": "Your motives are a little suspect, but…\nLet's see, if you're going to read one…",
+      "status": "translated",
+      "source_hash": 396787553,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_006",
+      "source": "睡眠学習の本",
+      "target": "A sleep-learning book",
+      "status": "translated",
+      "source_hash": 2409147365,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_007",
+      "source": "経済の入門書",
+      "target": "Intro to Economics",
+      "status": "translated",
+      "source_hash": 4229023091,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_008",
+      "source": "アイドルの雑誌",
+      "target": "An idol magazine",
+      "status": "translated",
+      "source_hash": 3489775107,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_009",
+      "source": "睡眠学習の本なんてどうだ。\n寝ている間に、知識を頭に詰め込むんだ",
+      "target": "How about a book on sleep-learning? Cram\nknowledge into your head while catching Z's.",
+      "status": "translated",
+      "source_hash": 1233667221,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_010",
+      "source": "睡眠学習……。なんだかマユツバものっぽいけど、\n寝ているだけでいいなら、試す価値はありそうだね",
+      "target": "Sleep-learning… Sounds sketchy, honestly,\nbut if I just sleep, it's worth a shot.",
+      "status": "translated",
+      "source_hash": 2546030465,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_011",
+      "source": "知識をつけたいんだったら、\n経済の入門書なんてどうだ？",
+      "target": "If you want real know-how, how about\nan introductory book on economics?",
+      "status": "translated",
+      "source_hash": 3934610754,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_012",
+      "source": "経済の本かぁ。たしかに実践的だけど、\n結果が出るには時間かかりそうだよね",
+      "target": "Economics, huh? Practical, sure, but it sounds\nlike it'd take forever to see any payoff.",
+      "status": "translated",
+      "source_hash": 2138232924,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_013",
+      "source": "アイドルの雑誌なんてどうだ？\n他のアイドルを参考にして、今後の活動に活かすんだ",
+      "target": "How about an idol magazine?\nStudy other idols and use it for your own work.",
+      "status": "translated",
+      "source_hash": 1347633930,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_014",
+      "source": "それじゃあ結局、働くことになってるじゃんか。\n働かずして報酬を得る方法を、杏は探してるんだって",
+      "target": "That just circles right back around to working!\nAnzu's looking for rewards without labor, okay?",
+      "status": "translated",
+      "source_hash": 2146723626,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_015",
+      "source": "だけど、型にはまった成功方法はないと思うぞ。\nそこは自分で切り開いていくものじゃないか",
+      "target": "There's no magic formula for success.\nThat's something you carve out yourself.",
+      "status": "translated",
+      "source_hash": 534948146,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_016",
+      "source": "おっ、それってナイスアイディアじゃない？\nアイドルの成功の仕方を、杏が本で教えるの",
+      "target": "Oh! Wait—isn't that a genius idea? Anzu could\nwrite a book teaching idols how to make it!",
+      "status": "translated",
+      "source_hash": 4132033771,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_017",
+      "source": "名付けて『杏直伝！　楽してアイドル道！』\nというわけだから、ライターの準備よろしくねー",
+      "target": "Title: \"Anzu's Way: The Easy Road to Idoldom!\"\nSo yeah, go hire a ghostwriter for me, okay～?",
+      "status": "translated",
+      "source_hash": 3514296791,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_03_018",
+      "source": "ライターの準備って……。\nそこまで言って、自分で書かないつもりなのか……",
+      "target": "A ghostwriter?! You came up with the\ntitle and still won't write it?!",
+      "status": "translated",
+      "source_hash": 1313277794,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_001",
+      "source": "（以前、杏が出演したバラエティ番組を\n一緒に見ていた……）",
+      "target": "(Watching a variety show Anzu appeared on\na while back together…)",
+      "status": "translated",
+      "source_hash": 3953161547,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_002",
+      "source": "うん、面白かったぞ。番組自体も良かったし、\n杏もしっかり番組内で、自分の役割を果たしていたな",
+      "target": "Yeah, that was great. The show itself was fun,\nand you really nailed your role on screen too.",
+      "status": "translated",
+      "source_hash": 2974602126,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_003",
+      "source": "まあねー。収録の雰囲気を察して、\nそれなりに働いてみたって感じかな",
+      "target": "Well, yeah～ I read the room on set\nand worked just hard enough to get by.",
+      "status": "translated",
+      "source_hash": 1014929038,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_004",
+      "source": "十分、活躍していたと思うけど……。\nやっぱりそれなりに、だったのか",
+      "target": "I'd say you carried your weight and then some…\nWait, that was you only trying \"just enough\"?!",
+      "status": "translated",
+      "source_hash": 3729312164,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_005",
+      "source": "あれだけの対応力があるんだったら、\nもっと、大きな番組にも出られると思うぞ",
+      "target": "With instincts that sharp, you could easily land\neven bigger shows, you know.",
+      "status": "translated",
+      "source_hash": 1354795060,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_006",
+      "source": "労働と報酬のバランスが見合っていればねー。あっ、\nもしかして、プロデューサーがご褒美をくれるとか",
+      "target": "Only if the payout matches the labor～ Oh, wait—\nare you offering Anzu a little bonus, Producer?",
+      "status": "translated",
+      "source_hash": 3336618697,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_007",
+      "source": "杏へのご褒美っていうと……",
+      "target": "A bonus for Anzu, huh… Let's see…",
+      "status": "translated",
+      "source_hash": 2692354997,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_008",
+      "source": "いろんな飴",
+      "target": "All kinds of candy",
+      "status": "translated",
+      "source_hash": 4168219081,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_009",
+      "source": "ゲームを数本",
+      "target": "A few video games",
+      "status": "translated",
+      "source_hash": 614284027,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_010",
+      "source": "洋服を数着",
+      "target": "A few new outfits",
+      "status": "translated",
+      "source_hash": 2794422771,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_011",
+      "source": "もっといろんな飴を用意しろってことか？",
+      "target": "You mean stocking up on\neven more kinds of candy?",
+      "status": "translated",
+      "source_hash": 1936821224,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_012",
+      "source": "ふふっ。よく分かってるじゃん。\nだらだら昼寝をしながら、食べる飴は最高だからね",
+      "target": "Hehe, you read my mind.\nLazing around napping with candy is peak bliss.",
+      "status": "translated",
+      "source_hash": 1745048888,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_013",
+      "source": "ゲームを増やせばいいのか？",
+      "target": "So you want me to get you more games?",
+      "status": "translated",
+      "source_hash": 2972047215,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_014",
+      "source": "うーん。それも嬉しいけど、\nじっくりとゲームをやる時間が欲しいよね",
+      "target": "I wouldn't say no, though what I really\nwant is uninterrupted time to play them.",
+      "status": "translated",
+      "source_hash": 3242662768,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_015",
+      "source": "可愛い洋服を用意すればいいのか？",
+      "target": "Should I get you some cute new clothes?",
+      "status": "translated",
+      "source_hash": 2858793090,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_016",
+      "source": "洋服はきらりが用意してくれるから大丈夫だよ。\nそれに、だらだら休めるＴシャツで十分だし",
+      "target": "Kirari handles my wardrobe, so I'm good.\nBesides, a comfy lounging tee is plenty.",
+      "status": "translated",
+      "source_hash": 866377206,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_017",
+      "source": "前提として、だらだらすることが\n条件に入っている気がするんだが……",
+      "target": "I get the distinct feeling \"slacking off\" is a\nmandatory prerequisite here…",
+      "status": "translated",
+      "source_hash": 2120764395,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_018",
+      "source": "ふふっ、よく気づいたね。プロデューサー。\n一番のご褒美は労働からの解放だからね",
+      "target": "Hehe, took you long enough, Producer. Freedom\nfrom labor is the ultimate reward, after all.",
+      "status": "translated",
+      "source_hash": 2470168119,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_019",
+      "source": "プロデューサーもいっぱい働いてるみたいだしさ、\n自分へのご褒美ってことで、１ヵ月くらい休も？",
+      "target": "You've been working nonstop too, Producer—\nhow about we reward ourselves with a month off?",
+      "status": "translated",
+      "source_hash": 3497853182,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_04_020",
+      "source": "１ヵ月は無理だな。でも、リフレッシュのために、\n休みの日を用意するのも悪くないか……",
+      "target": "A whole month is impossible. Still, a day\noff to recharge doesn't sound bad…",
+      "status": "translated",
+      "source_hash": 83373568,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_001",
+      "source": "（仕事が終わり、時間に余裕があったので、\n杏と一緒にゲームセンターへとやってきた）",
+      "target": "(Work wrapped up with time to spare, so I took\nAnzu out to an arcade.)",
+      "status": "translated",
+      "source_hash": 689160828,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_002",
+      "source": "ここのゲーセン、広いね～。\nあっ。あの筐体、甜花ちゃんと話してた新作のやつだ",
+      "target": "This arcade's huge～! Oh, that cabinet's\nthe new game Tenka-chan mentioned!",
+      "status": "translated",
+      "source_hash": 2994310975,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_003",
+      "source": "相変わらず、\n杏は甜花と仲が良いんだな",
+      "target": "You and Tenka really get along great, don't you?",
+      "status": "translated",
+      "source_hash": 2300477609,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_004",
+      "source": "うん、まあね。甜花ちゃんとは、\n趣味とか考えとか、杏と似ているところがあるみたい",
+      "target": "Yeah, pretty much. Tenka-chan and I seem to have\na lot in common—hobbies, mindset, all of it.",
+      "status": "translated",
+      "source_hash": 1007241515,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_005",
+      "source": "確かに、言われてみればそうだな。\n杏と甜花の共通点といえば……",
+      "target": "Now that you mention it, you really do.\nIf I had to name what you and Tenka share…",
+      "status": "translated",
+      "source_hash": 1034606081,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_006",
+      "source": "ゲーム好き",
+      "target": "Love of video games",
+      "status": "translated",
+      "source_hash": 637153864,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_007",
+      "source": "昼寝好き",
+      "target": "Love of napping",
+      "status": "translated",
+      "source_hash": 2412015448,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_008",
+      "source": "お菓子好き",
+      "target": "Love of sweets",
+      "status": "translated",
+      "source_hash": 293703714,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_009",
+      "source": "やっぱりゲーム好きなところか",
+      "target": "Definitely how much you both love video games.",
+      "status": "translated",
+      "source_hash": 2852928117,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_010",
+      "source": "うん。協力プレイとか対戦とかするよ。甜花ちゃんと\n事務所にいるときは、ゲームで忙しいんだよね",
+      "target": "Yep! Co-op, versus, all of it. With Tenka-chan\nat the office, we're swamped with gaming.",
+      "status": "translated",
+      "source_hash": 1612667819,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_011",
+      "source": "昼寝が好きなところかな？",
+      "target": "Probably how much you both love taking naps?",
+      "status": "translated",
+      "source_hash": 477184822,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_012",
+      "source": "そうだね。美希ちゃんも昼寝好きメンバーだけど。\nいつもみんなで、事務所のソファ争奪戦をしてるね",
+      "target": "True. Miki-chan's in the nap club too, though.\nWe're always fighting over the office sofa.",
+      "status": "translated",
+      "source_hash": 1054420124,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_013",
+      "source": "どっちもお菓子が好きだもんな",
+      "target": "You both sure have a sweet tooth.",
+      "status": "translated",
+      "source_hash": 2757318033,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_014",
+      "source": "いや、それは杏と甜花ちゃんだけじゃなくて、\nみんなお菓子は好きだと思うけど",
+      "target": "I mean, that's not just me and Tenka-chan.\nPretty sure everyone likes sweets.",
+      "status": "translated",
+      "source_hash": 1836363562,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_015",
+      "source": "まあ、甜花ちゃんだけじゃなくて、ルミナスに入って\nいろんな子に出会えて良かったと思ってるよ",
+      "target": "Well, Tenka-chan aside, joining LUMINOUS has\nbeen great for meeting all kinds of cool people.",
+      "status": "translated",
+      "source_hash": 87995900,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_05_016",
+      "source": "……そうか。その気持ちを大切にして、\nこれからも活動を頑張っていこうな",
+      "target": "…Glad to hear it. Hold onto that feeling,\nand let's keep giving it our best.",
+      "status": "translated",
+      "source_hash": 930332875,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_001",
+      "source": "（杏を連れて、近くのコンビニまで買い出しにきた）",
+      "target": "(Brought Anzu along on a quick errand run to the\nnearest convenience store.)",
+      "status": "translated",
+      "source_hash": 431158587,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_002",
+      "source": "ねぇプロデューサー。杏、歩くの疲れた～。\n買い出しを手伝ったんだから、ご褒美……あるよね？",
+      "target": "Hey, Producer. Walking wore me out～ I helped\nwith errands, so there's a reward… right?",
+      "status": "translated",
+      "source_hash": 3293770475,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_003",
+      "source": "ああ、そうだな。\nただし、ひとつだけだぞ",
+      "target": "Yeah, sure. Only one item, though.",
+      "status": "translated",
+      "source_hash": 2762501863,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_004",
+      "source": "（さて、何にするか……）",
+      "target": "(Let's see, what should I get her…)",
+      "status": "translated",
+      "source_hash": 2845996867,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_005",
+      "source": "アイス",
+      "target": "Ice cream",
+      "status": "translated",
+      "source_hash": 84348752,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_006",
+      "source": "ポテトチップス",
+      "target": "Potato chips",
+      "status": "translated",
+      "source_hash": 361990959,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_007",
+      "source": "あんまん",
+      "target": "Sweet red bean bun",
+      "status": "translated",
+      "source_hash": 550416327,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_008",
+      "source": "杏、買い出しに付き合ってくれたお礼だ",
+      "target": "Here, Anzu. Thanks for coming on the errand run.",
+      "status": "translated",
+      "source_hash": 3909167725,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_009",
+      "source": "アイスじゃん！　さっすがプロデューサー、\n杏のこと分かってるね～♪",
+      "target": "Ice cream! Leave it to you, Producer—\nyou know Anzu inside and out～♪",
+      "status": "translated",
+      "source_hash": 2114197382,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Score! Looks like she's thrilled with that…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_011",
+      "source": "杏、買い出しに付き合ってくれたお礼だ",
+      "target": "Here, Anzu. Thanks for coming on the errand run.",
+      "status": "translated",
+      "source_hash": 3909167725,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_012",
+      "source": "お、ポテチだ。ありがとプロデューサー。\nこの味気になってたんだよね",
+      "target": "Ooh, chips. Thanks, Producer.\nI've actually been wanting to try this flavor.",
+      "status": "translated",
+      "source_hash": 2300355207,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_013",
+      "source": "（喜んでくれたようだ）",
+      "target": "(Looks like she's happy with that.)",
+      "status": "translated",
+      "source_hash": 1221067295,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_014",
+      "source": "杏、買い出しに付き合ってくれたお礼だ",
+      "target": "Here, Anzu. Thanks for coming on the errand run.",
+      "status": "translated",
+      "source_hash": 3909167725,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_015",
+      "source": "あんまんかー。ありがたく貰っておくよ",
+      "target": "A red bean bun, huh… Well, thanks anyway.",
+      "status": "translated",
+      "source_hash": 3129397871,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_06_016",
+      "source": "（うーん……イマイチだったらしい）",
+      "target": "(Hmm… Guess that one\ndidn't quite hit the mark.)",
+      "status": "translated",
+      "source_hash": 971283904,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_001",
+      "source": "（仕事帰り、息抜きに杏とゲームセンターに寄った）",
+      "target": "(Stopped by an arcade with Anzu on the way home\nto unwind after work.)",
+      "status": "translated",
+      "source_hash": 1413254638,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_002",
+      "source": "杏、何かお勧めのゲームはないか？\n俺でも一緒にできそうなやつを……",
+      "target": "Any game recommendations, Anzu?\nSomething even I can play together with you…",
+      "status": "translated",
+      "source_hash": 3593954269,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_003",
+      "source": "あっ……！　杏、クレーンゲームがいいな。\nほら、いい感じの景品が入ってるよ。頑張ってね♪",
+      "target": "Ooh…! Anzu wants to play the claw machine!\nLook, there're sweet prizes inside. Good luck♪",
+      "status": "translated",
+      "source_hash": 3984129959,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_004",
+      "source": "……俺に取ってってことか",
+      "target": "…So you want me to win them for you.",
+      "status": "translated",
+      "source_hash": 401401504,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_005",
+      "source": "（杏が好きそうな景品は……）",
+      "target": "(Let's see, what prize would Anzu like…)",
+      "status": "translated",
+      "source_hash": 2257471850,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_006",
+      "source": "フィギュア",
+      "target": "A figure",
+      "status": "translated",
+      "source_hash": 403462250,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_007",
+      "source": "クッション",
+      "target": "A cushion",
+      "status": "translated",
+      "source_hash": 431986236,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_008",
+      "source": "タオル",
+      "target": "A towel",
+      "status": "translated",
+      "source_hash": 3812505177,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_009",
+      "source": "それじゃあ、フィギュアを狙ってみるか",
+      "target": "All right, let's try going for a figure.",
+      "status": "translated",
+      "source_hash": 1569054305,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_010",
+      "source": "あっ、杏が今やってるゲームのキャラだ。\nプロデューサー、あの右のキャラのがほしいな",
+      "target": "Oh, that's from the game I'm playing right now!\nProducer, I want the character on the right!",
+      "status": "translated",
+      "source_hash": 714868478,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_011",
+      "source": "（よし、フィギュア狙いで正解だったな！）",
+      "target": "(Nice, going for the figure was the right call!)",
+      "status": "translated",
+      "source_hash": 4217961083,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_012",
+      "source": "それじゃあ、クッションを狙ってみるか",
+      "target": "All right, let's try going for a cushion.",
+      "status": "translated",
+      "source_hash": 1288267956,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_013",
+      "source": "うん、比較的取りやすそうだよね。\nゲットできたら杏の昼寝用に使おうかな",
+      "target": "Ooh, that looks pretty easy to grab. If we\nwin it, maybe I'll use it as my nap pillow.",
+      "status": "translated",
+      "source_hash": 3705618774,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_014",
+      "source": "（うん、それなりに楽しんでいるみたいだ）",
+      "target": "(Yeah, seems like she's having a decent time.)",
+      "status": "translated",
+      "source_hash": 2867121337,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_015",
+      "source": "それじゃあ、タオルを狙ってみるか",
+      "target": "All right, let's try going for a towel.",
+      "status": "translated",
+      "source_hash": 2784945190,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_016",
+      "source": "タオルかあ……。今使ってるタオルが\n気に入ってるからな～……",
+      "target": "A towel, huh… I already really like the one\nI'm using right now, so…",
+      "status": "translated",
+      "source_hash": 3188458551,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_07_017",
+      "source": "（うーん、あんまり関心がないようだ）",
+      "target": "(Hmm, she doesn't seem too interested in that.)",
+      "status": "translated",
+      "source_hash": 1850651343,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_001",
+      "source": "なあ、杏。最近ルミナスの中で、\nモノマネが流行っているって聞いたぞ",
+      "target": "Hey, Anzu. I heard doing impressions has been\ntrending among the LUMINOUS idols lately.",
+      "status": "translated",
+      "source_hash": 176182953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_002",
+      "source": "杏も得意なモノマネがあったら、\nやってみせてくれよ",
+      "target": "If you've got a good impression up your sleeve,\nlet's hear it!",
+      "status": "translated",
+      "source_hash": 80263950,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_003",
+      "source": "いいけど……あ、じゃあクイズってことにしようか。\n間違えたら飴ちょうだいね。それじゃ、いくよ……",
+      "target": "Sure… Oh, let's make it a guessing game!\nGet it wrong and you owe me candy. Here goes…",
+      "status": "translated",
+      "source_hash": 957519387,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_004",
+      "source": "『ゲームしながら、お菓子……にへへ、幸せ……』",
+      "target": "\"Games and snacks… hehe, pure bliss…\"",
+      "status": "translated",
+      "source_hash": 22507618,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_005",
+      "source": "分かったぞ！　杏がモノマネしたのは……",
+      "target": "Aha, I know! The idol you're impersonating is…",
+      "status": "translated",
+      "source_hash": 4199832347,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_006",
+      "source": "甜花",
+      "target": "Tenka",
+      "status": "translated",
+      "source_hash": 3071926928,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_007",
+      "source": "美希",
+      "target": "Miki",
+      "status": "translated",
+      "source_hash": 356996161,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_008",
+      "source": "静香",
+      "target": "Shizuka",
+      "status": "translated",
+      "source_hash": 934171239,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_009",
+      "source": "甜花だな？",
+      "target": "Has to be Tenka, right?",
+      "status": "translated",
+      "source_hash": 3229553778,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_010",
+      "source": "ぐぬぬ、正解だよ。\n杏のモノマネがうますぎたみたいだね",
+      "target": "Urgh, bingo.\nGuess Anzu's impression was just too spot-on.",
+      "status": "translated",
+      "source_hash": 1037243044,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_011",
+      "source": "（よし、無事に当てられたぞ！）",
+      "target": "(Nice, nailed it!)",
+      "status": "translated",
+      "source_hash": 978454356,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_012",
+      "source": "美希じゃないか？",
+      "target": "Is it Miki?",
+      "status": "translated",
+      "source_hash": 1611909421,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_013",
+      "source": "ううん、ちがうよ。\nふふっ、約束どおり飴をもらおうか！",
+      "target": "Nope, wrong!\nHehe, fork over that candy like you promised!",
+      "status": "translated",
+      "source_hash": 1933385720,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_014",
+      "source": "（うっ……間違えてしまったか）",
+      "target": "(Oof… Guessed wrong.)",
+      "status": "translated",
+      "source_hash": 807725272,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_015",
+      "source": "もしかして、静香か？",
+      "target": "Could it be Shizuka?",
+      "status": "translated",
+      "source_hash": 211688830,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_016",
+      "source": "ざんねん、間違いだよ。\nはい、飴ちょうだい",
+      "target": "Too bad, wrong answer.\nNow hand over the candy, please.",
+      "status": "translated",
+      "source_hash": 3409018715,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_B_20_08_017",
+      "source": "（違ったようだ……）",
+      "target": "(Guess that wasn't it…)",
+      "status": "translated",
+      "source_hash": 456106806,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_C_30_01_001",
+      "source": "（杏の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Anzu wrapped up work, we headed out\ntogether for a little change of pace…)",
+      "status": "translated",
+      "source_hash": 1423862334,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_C_30_01_002",
+      "source": "（もうこんな時間か……。\n杏も楽しんでくれたようだな）",
+      "target": "(Whoa, look at the time…\nSounds like Anzu had a great time too.)",
+      "status": "translated",
+      "source_hash": 2532512983,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_C_30_01_003",
+      "source": "働かなくていいって素敵だよね。\n毎日がこの調子だったらいいのに……",
+      "target": "Not having to work is seriously the best.\nIf only every single day could be like this…",
+      "status": "translated",
+      "source_hash": 3675453664,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "Idolchr_0202_C_30_01_004",
+      "source": "プロデューサーのおかげでゆっくりできたし、たまに\nはお礼を言おうかな……だから明日も休んでいい？",
+      "target": "Thanks for letting me relax, Producer. Since I\nsaid thanks… can I have tomorrow off too?",
+      "status": "translated",
+      "source_hash": 4052878689,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_A_01_00_001",
+      "source": "杏じゃないか、おはよう！",
+      "target": "Hey, Anzu! Good morning!",
+      "status": "translated",
+      "source_hash": 4064696715,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_A_01_00_002",
+      "source": "あ。おはよ～、プロデューサー。\n今日も朝から元気だね……ふぁぁ",
+      "target": "Oh. Mornin', Producer～\nBright and chipper as ever today, huh… Yaaawn.",
+      "status": "translated",
+      "source_hash": 2857522616,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_A_01_00_003",
+      "source": "杏はちょっとお疲れ気味だな。\n最近のルミナスの調子はどんな感じだ？",
+      "target": "You look a little worn out, Anzu.\nHow have things been going with LUMINOUS lately?",
+      "status": "translated",
+      "source_hash": 2176098238,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_A_01_00_004",
+      "source": "うん。個性的な子が多くていいと思うよ。\nそれに、元気いっぱいな子がいると心強いよね",
+      "target": "Yeah, lots of unique girls, which is nice.\nHaving super energetic people is reassuring.",
+      "status": "translated",
+      "source_hash": 1504536717,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_A_01_00_005",
+      "source": "心強い……？　アイドルとして、\n信頼できる仲間って意味か？",
+      "target": "Reassuring…? You mean as fellow idols\nyou can really rely on?",
+      "status": "translated",
+      "source_hash": 1144762623,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_A_01_00_006",
+      "source": "うん。そういうことだよね。みんな元気だから、\n少しくらい杏が休んだって平気かなって！",
+      "target": "Yep! Since everyone's so full of energy,\nnobody'll mind if Anzu takes a tiny break!",
+      "status": "translated",
+      "source_hash": 162583040,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_A_01_00_007",
+      "source": "……杏も元気いっぱいな子に混ざって、\n積極的に活動をするんだぞ",
+      "target": "…You need to get in there with the\nenergetic ones and pitch in too, Anzu.",
+      "status": "translated",
+      "source_hash": 3174869195,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_B_02_00_001",
+      "source": "あっ、プロデューサー……",
+      "target": "Uh-oh, Producer…",
+      "status": "translated",
+      "source_hash": 2912964069,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_B_02_00_002",
+      "source": "おはよう、杏。\nん？　そっちは事務所と逆方向だぞ",
+      "target": "Morning, Anzu.\nWait—you're heading away from the office.",
+      "status": "translated",
+      "source_hash": 1541765829,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_B_02_00_003",
+      "source": "えーっと……杏は急用を思い出したから、\n今日はこれで失礼させてもらおうかなって！",
+      "target": "U-Uhh… Anzu just remembered an urgent errand,\nso I'll just excuse myself for the day!",
+      "status": "translated",
+      "source_hash": 1857288807,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_B_02_00_004",
+      "source": "急用なら仕方ないな。コンビニでみんなで食べる\n飴を買ったんだが、杏が食べる前になくなりそうだな",
+      "target": "Can't help it, then. Shame—the candy I bought\nfor everyone'll be gone before you get any.",
+      "status": "translated",
+      "source_hash": 2436801022,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_B_02_00_005",
+      "source": "ね、ねぇ。\nその飴、杏も食べたいんだけど",
+      "target": "H-Hey.\nAnzu wants some of that candy too, you know.",
+      "status": "translated",
+      "source_hash": 3781164613,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_B_02_00_006",
+      "source": "それじゃ、一緒に事務所に行こうか",
+      "target": "Then how about we head to the office together?",
+      "status": "translated",
+      "source_hash": 1143819935,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_B_02_00_007",
+      "source": "なんか、プロデューサーに\n上手くのせられた気がするけど……。ま、いっか",
+      "target": "Feels like you totally played me, Producer…\nEh, whatever. Candy's candy.",
+      "status": "translated",
+      "source_hash": 3725436684,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_C_03_00_001",
+      "source": "あれ、プロデューサーじゃん。\nまだ帰ってなかったの？",
+      "target": "Oh, hey, Producer.\nStill haven't gone home yet?",
+      "status": "translated",
+      "source_hash": 1156740600,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_C_03_00_002",
+      "source": "お疲れ様、杏。\n今帰りか？",
+      "target": "Good work today, Anzu.\nHeading home now?",
+      "status": "translated",
+      "source_hash": 2846909163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_C_03_00_003",
+      "source": "うん、今から帰るところだったけど……。\nプロデューサーもよく働くね",
+      "target": "Yeah, I was just about to head out…\nYou sure work hard, Producer.",
+      "status": "translated",
+      "source_hash": 4253493662,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_C_03_00_004",
+      "source": "ま、プロデューサーが頑張ってくれてるから、\n杏も安心してサボ……活動できてるよ",
+      "target": "Well, since you're busting your tail, Producer,\nAnzu can slack—uh, work in peace.",
+      "status": "translated",
+      "source_hash": 2847572128,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_C_03_00_005",
+      "source": "そうか。\n杏の役に立ててるのなら、よかったよ",
+      "target": "I see.\nWell, I'm glad I can be of help to you, Anzu.",
+      "status": "translated",
+      "source_hash": 736405258,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_C_03_00_006",
+      "source": "これからもその調子で、\nどんどん杏を楽させてね、プロデューサー♪",
+      "target": "Keep up the good work and keep making life easy\nfor Anzu, okay, Producer♪",
+      "status": "translated",
+      "source_hash": 2588876946,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_C_03_00_007",
+      "source": "……楽をさせるつもりは無いけれど、\n杏が望む活動ができるように、努力するよ",
+      "target": "…I'm not trying to let you slack off, but I'll\ndo my best so you can work the way you want to.",
+      "status": "translated",
+      "source_hash": 3247737934,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_D_01_00_001",
+      "source": "おはよう、プロデューサー。\n今日もテキトーによろしくー",
+      "target": "Morning, Producer.\nLet's keep things nice and chill today～",
+      "status": "translated",
+      "source_hash": 543578957,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_D_01_01_001",
+      "source": "おはよう、プロデューサー。\nお互い、これから労働なんてつらいよねー",
+      "target": "Morning, Producer.\nLabor sure is rough on the both of us, huh～",
+      "status": "translated",
+      "source_hash": 2333321588,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_E_02_00_001",
+      "source": "ふぅ……。ようやく労働から解放された……。\nあ、プロデューサー。お疲れ様ー",
+      "target": "Phew… Finally freed from the shackles of\nlabor… Oh, Producer. Good work today～",
+      "status": "translated",
+      "source_hash": 492057906,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0202",
+      "key": "runintochr_0202_E_02_01_001",
+      "source": "杏、すっごく頑張ったよね？\nだから１０連休くらいほしいなぁ……。チラチラ？",
+      "target": "Anzu worked super hard, right? So how\nabout a ten-day vacation…? *hint, hint?*",
+      "status": "translated",
+      "source_hash": 2026872447,
+      "speaker": "杏"
+    }
+  ]
+}

@@ -1,0 +1,4723 @@
+{
+  "schema_version": 1,
+  "category": "sns_idol_contact_chr_0105",
+  "description": "Extracted from UE4 SNS DataTable idol_contact_chr_0105 (524 rows).",
+  "entries": [
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_001",
+      "source": "お久しぶりです",
+      "target": "It's been a while",
+      "status": "translated",
+      "source_hash": 608503906,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_001_0001",
+      "source": "プロデューサー、雪歩です。こうして\nメッセージを送るのも久しぶりですね",
+      "target": "Producer, it's Yukiho. It's been\na long time since I messaged you.",
+      "status": "translated",
+      "source_hash": 2598270768,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_001_0002",
+      "source": "これからまた、プロデューサーと\n一緒だと思うと嬉しいです",
+      "target": "Thinking I'll be working with you\nagain makes me so happy, Producer.",
+      "status": "translated",
+      "source_hash": 202057434,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_001_0003",
+      "source": "大勢の人たちがいるレッスンは、しばらく\n緊張しちゃうかもですけど……<img id=\"emoji_04\"/>",
+      "target": "Lessons with so many people might\nmake me nervous for a bit…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1102472075,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_001_0004",
+      "source": "でも、みんな優しかったから、こんな私でも\n少しずつ仲良くなれそうな気がします",
+      "target": "Everyone's so kind, though, so\neven I can slowly make friends.",
+      "status": "translated",
+      "source_hash": 1426216565,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_001_0005",
+      "source": "それに、みんな実力もあって……\n特に心白ちゃんの歌には驚きました",
+      "target": "Everyone's so talented too…\nKohaku-chan's singing amazed me.",
+      "status": "translated",
+      "source_hash": 3490806572,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_001_0006",
+      "source": "私も頑張らないと、ですね<img id=\"emoji_06\"/>",
+      "target": "I have to do my best too!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1546914158,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_001_0007",
+      "source": "プロデューサー、改めて\nよろしくお願いしますぅ",
+      "target": "Producer, I'm really looking\nforward to working with you again～",
+      "status": "translated",
+      "source_hash": 2296979324,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_002",
+      "source": "お花見、楽しかったです",
+      "target": "Hanami was so much fun",
+      "status": "translated",
+      "source_hash": 224347493,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_002_0001",
+      "source": "プロデューサー、お疲れ様です",
+      "target": "Great work today, Producer.",
+      "status": "translated",
+      "source_hash": 3906310434,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_002_0002",
+      "source": "お花見、とっても盛り上がりましたね<img id=\"emoji_00\"/>",
+      "target": "The cherry blossom viewing party\nwas so lively!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 382696078,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_002_0003",
+      "source": "みんなの手づくりの桜も、\nすごく綺麗でしたぁ～",
+      "target": "The handmade blossoms everyone\nmade were so pretty too～",
+      "status": "translated",
+      "source_hash": 132622960,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_002_0004",
+      "source": "普通のお花見も好きですけど、\n今日はもっと特別だったというか……",
+      "target": "I like regular flower viewing,\nbut today felt extra special…",
+      "status": "translated",
+      "source_hash": 568529043,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_002_0005",
+      "source": "ルミナスのみんなとだからこそできる\nお花見っていう感じがしたんです",
+      "target": "Like a cherry blossom party only\neveryone in LUMINOUS could have.",
+      "status": "translated",
+      "source_hash": 86106419,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_002_0006",
+      "source": "おかげで、たくさん元気を\nもらっちゃいました",
+      "target": "Thanks to that, I got tons of\nenergy from everyone.",
+      "status": "translated",
+      "source_hash": 572852537,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_002_0007",
+      "source": "月末のライブも、みんなと一緒に\n頑張ろうと思います<img id=\"emoji_06\"/>",
+      "target": "I'll do my best with everyone at\nthe month-end live too!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 2703090764,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_003",
+      "source": "心白ちゃんのことなんですけど",
+      "target": "About Kohaku-chan…",
+      "status": "translated",
+      "source_hash": 2066961586,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_003_0001",
+      "source": "今日のこと、ビックリしました……",
+      "target": "What happened today really\nsurprised me…",
+      "status": "translated",
+      "source_hash": 3696487849,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_003_0002",
+      "source": "９６１プロの亜夜ちゃんが事務所に来て、\nなんだか、心白ちゃんにすごく怒っていて",
+      "target": "Aya-chan from 961Pro came to the\noffice, so angry at Kohaku-chan.",
+      "status": "translated",
+      "source_hash": 3413962222,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_003_0003",
+      "source": "心白ちゃんは心当たりがないって\n言ってましたけど、気になりますよね？",
+      "target": "Kohaku-chan said she had no idea\nwhy, which makes me worry…",
+      "status": "translated",
+      "source_hash": 2414783665,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_003_0004",
+      "source": "なんとなく、ですけど。二人を見てたら、\n昔は仲がよかったんじゃないかって思えて",
+      "target": "Just a hunch, but watching them,\nmaybe they used to be close?",
+      "status": "translated",
+      "source_hash": 2876332469,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_003_0005",
+      "source": "もしかしたら、\n喧嘩でもしちゃったんでしょうか<img id=\"emoji_04\"/>",
+      "target": "I wonder if they had a fight\nor something…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1666444715,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_003_0006",
+      "source": "仲直りできるといいんですけど……",
+      "target": "I really hope they can make up…",
+      "status": "translated",
+      "source_hash": 1355581897,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_003_0007",
+      "source": "あの、プロデューサーはどう思いますか？",
+      "target": "Um, what do you think, Producer?",
+      "status": "translated",
+      "source_hash": 3748438827,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_004",
+      "source": "ダメダメですぅ",
+      "target": "I'm hopeless at this～",
+      "status": "translated",
+      "source_hash": 2967105068,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_004_0001",
+      "source": "プロデューサーは、\nゲームって得意ですか<img id=\"emoji_02\"/>",
+      "target": "Producer, are you good at\nvideo games?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1598541597,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_004_0002",
+      "source": "今日、咲耶さんたちのインタビュー中、\nみんなでゲームをやりましたよね？",
+      "target": "During Sakuya-san and everyone's\ninterview, we played games, right?",
+      "status": "translated",
+      "source_hash": 151653959,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_004_0003",
+      "source": "私はお茶を淹れて、\n観戦だけするつもりだったんですけど……",
+      "target": "I just meant to brew tea and\nwatch from the side, but…",
+      "status": "translated",
+      "source_hash": 3462865921,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_004_0004",
+      "source": "途中で、杏ちゃんに３対１でいいからって\n誘われてプレイしてみたんです",
+      "target": "Anzu-chan invited me to play,\nsaying 3-on-1 was totally fine.",
+      "status": "translated",
+      "source_hash": 668902093,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_004_0005",
+      "source": "心白ちゃんにも教えてもらったんですけど\nゼンゼン勝てなかったんです～～！",
+      "target": "Kohaku-chan even coached me, but\nI couldn't win at all～～!",
+      "status": "translated",
+      "source_hash": 1067256645,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_004_0006",
+      "source": "うぅ、私、ゲームでもダメダメですぅ～。\nで、でも、心白ちゃんと杏ちゃんが",
+      "target": "Ugh, I'm hopeless at games too～\nB-But Kohaku-chan and Anzu-chan…",
+      "status": "translated",
+      "source_hash": 2512888142,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_004_0007",
+      "source": "改めてゲームを教えてくれるって言って\nくれたんです！　えへへ、うれしかったな",
+      "target": "Said they'll teach me how to play\nproperly! Ehehe, I was so happy.",
+      "status": "translated",
+      "source_hash": 3956451495,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_005",
+      "source": "みんなのおかげです",
+      "target": "Thanks to everyone",
+      "status": "translated",
+      "source_hash": 1939256616,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0001",
+      "source": "最近、みんな頑張ってますよね",
+      "target": "Everyone's been working so hard\nlately, haven't they?",
+      "status": "translated",
+      "source_hash": 2841138256,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0002",
+      "source": "ルミナスが始まった頃と比べても、\n歌もダンスもすごく上達したって思います",
+      "target": "Compared to when LUMINOUS began,\ntheir singing and dancing soared.",
+      "status": "translated",
+      "source_hash": 2402508993,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0003",
+      "source": "だから私、もしかしたら\n置いてかれちゃうかもって……",
+      "target": "So I worried a little that maybe\nI'd get left behind…",
+      "status": "translated",
+      "source_hash": 1863749563,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0004",
+      "source": "ちょっとだけ不安になってしまいました……",
+      "target": "It made me feel a bit anxious…",
+      "status": "translated",
+      "source_hash": 1205702780,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0005",
+      "source": "だけど、千早ちゃんや律子さんたちの\nおかげでなんとかできました",
+      "target": "Thanks to Chihaya-chan and\nRitsuko-san, though, I managed.",
+      "status": "translated",
+      "source_hash": 3725598133,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0006",
+      "source": "千早ちゃんのひたむきな姿勢を見てると、\n私も頑張らなきゃ、って気持ちになります",
+      "target": "Seeing Chihaya-chan's dedication\nmakes me want to try hard too.",
+      "status": "translated",
+      "source_hash": 2223374668,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0007",
+      "source": "それに、律子さんはいつも周りのことを\n見ていてくれて、頼もしいです",
+      "target": "And Ritsuko-san always watches\nover everyone—she's so reliable.",
+      "status": "translated",
+      "source_hash": 3747926676,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_005_0008",
+      "source": "他の子たちも一生懸命で……\n改めてみんなのすごさが分かりました<img id=\"emoji_05\"/>",
+      "target": "Everyone else tries so hard too…\nThey're all truly amazing!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4115845761,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_006",
+      "source": "焦らず少しずつ、ですよね",
+      "target": "Step by step, no rushing",
+      "status": "translated",
+      "source_hash": 3276210365,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_006_0001",
+      "source": "プロデューサー、\n今日のライブ、どうでしたか？",
+      "target": "Producer,\nhow was today's live?",
+      "status": "translated",
+      "source_hash": 981319568,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_006_0002",
+      "source": "今までで一番\n盛り上がったような気がします……！",
+      "target": "I feel like it was the most\nexciting one we've had yet…!",
+      "status": "translated",
+      "source_hash": 1490220255,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_006_0003",
+      "source": "で、でも……ディアマントのライブも\n迫力があって、すごかったです……",
+      "target": "B-But… Diamant's live was so\npowerful and amazing too…",
+      "status": "translated",
+      "source_hash": 1950907785,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_006_0004",
+      "source": "私たち、ディアマントに\n勝てるのかな……<img id=\"emoji_04\"/>",
+      "target": "Can we really beat Diamant,\nI wonder…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 2026805042,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_006_0005",
+      "source": "なんて、今から諦めたら\nダメダメですよね<img id=\"emoji_06\"/>",
+      "target": "No, giving up already would be\ntotally hopeless of me!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1151503986,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_006_0006",
+      "source": "これまでと同じように、\n一歩ずつ頑張って行こうと思います",
+      "target": "Just like before, I'll keep\nworking hard one step at a time.",
+      "status": "translated",
+      "source_hash": 3845461180,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_006_0007",
+      "source": "プロデューサー、見ていてくださいね<img id=\"emoji_00\"/>",
+      "target": "Please watch over me, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2429762326,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_007",
+      "source": "よかったです",
+      "target": "I'm so relieved",
+      "status": "translated",
+      "source_hash": 1462124765,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_007_0001",
+      "source": "心白ちゃんのこと、本当によかったです<img id=\"emoji_01\"/>",
+      "target": "I'm so glad things worked out\nwith Kohaku-chan!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1864740266,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_007_0002",
+      "source": "辞めるって聞いてから、私、どうしたら\nいいんだろうってずっと考えてて……",
+      "target": "Ever since I heard she might quit,\nI kept wondering what to do…",
+      "status": "translated",
+      "source_hash": 1839833070,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_007_0003",
+      "source": "だから、心白ちゃんがアイドルを\n続けたいって言ってくれたのが嬉しいです",
+      "target": "So hearing Kohaku-chan say she\nwants to stay an idol made me glad.",
+      "status": "translated",
+      "source_hash": 2245564766,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_007_0004",
+      "source": "ルミナスは、\n全員そろってルミナスですから<img id=\"emoji_00\"/>",
+      "target": "LUMINOUS is only LUMINOUS when\neveryone is here together!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3760569329,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_007_0005",
+      "source": "あとは、月末のライブに向けて\n全力を尽くすだけですね",
+      "target": "Now we just give it our all for\nthe month-end live!",
+      "status": "translated",
+      "source_hash": 2912143206,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_007_0006",
+      "source": "ダメダメな私だけど……",
+      "target": "Even if I'm hopeless sometimes…",
+      "status": "translated",
+      "source_hash": 493154042,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_007_0007",
+      "source": "私なりにできることを、\n一生懸命頑張りますぅ！",
+      "target": "I'll do everything I can with\nall my heart～!",
+      "status": "translated",
+      "source_hash": 1697197069,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_008",
+      "source": "みんなと一緒に頑張ります",
+      "target": "Trying hard with everyone",
+      "status": "translated",
+      "source_hash": 3117493242,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_008_0001",
+      "source": "プロデューサー、お疲れさまです。\n雪歩です",
+      "target": "Great work today, Producer.\nIt's Yukiho.",
+      "status": "translated",
+      "source_hash": 117105915,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_008_0002",
+      "source": "今日のレッスンでみんなを見ていたら、\nさらに動きがよくなっていました<img id=\"emoji_05\"/>",
+      "target": "Watching everyone in today's\nlesson, their moves improved more!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2871973779,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_008_0003",
+      "source": "この前のイベントがいい刺激に\nなったのかもしれません",
+      "target": "Maybe that last event gave\neveryone great inspiration.",
+      "status": "translated",
+      "source_hash": 2121008739,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_008_0004",
+      "source": "最近、自分ではダンスが上手に\nなった気がしていたんですけど……",
+      "target": "Lately I felt like my own dancing\nhad improved a little, but…",
+      "status": "translated",
+      "source_hash": 3707586970,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_008_0005",
+      "source": "みんなに負けないよう、\nもっともっと頑張らないとですね",
+      "target": "I'll have to work even harder so\nI don't fall behind everyone.",
+      "status": "translated",
+      "source_hash": 1013828699,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_008_0006",
+      "source": "みんなとのレッスンを楽しみながら、\n上達していけたらと思います<img id=\"emoji_05\"/>",
+      "target": "I hope to improve while enjoying\nlessons with everyone!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 977062657,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_009",
+      "source": "美味しかったです",
+      "target": "They were delicious",
+      "status": "translated",
+      "source_hash": 1020517446,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_009_0001",
+      "source": "今日は、お月見パーティーで\nお団子を食べ過ぎちゃいました～<img id=\"emoji_04\"/>",
+      "target": "I ate way too much dango at the\nmoon-viewing party today～<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3747418120,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_009_0002",
+      "source": "どれもとっても美味しそうで、\nついつい手が伸びちゃって",
+      "target": "They all looked so delicious,\nI just kept reaching for more.",
+      "status": "translated",
+      "source_hash": 3618508767,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_009_0003",
+      "source": "それから、意外な食材の組み合わせが\nけっこう美味しかったり……",
+      "target": "Some of the unusual ingredient\ncombos were surprisingly tasty…",
+      "status": "translated",
+      "source_hash": 1616455587,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_009_0004",
+      "source": "なんだか、いろんな事務所から集まった\nルミナスみたいで素敵だなって<img id=\"emoji_05\"/>",
+      "target": "Kind of like LUMINOUS, bringing\ndifferent agencies together!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3460022933,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_009_0005",
+      "source": "すっごく元気が湧いてきました",
+      "target": "It gave me tons of energy!",
+      "status": "translated",
+      "source_hash": 899719375,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_009_0006",
+      "source": "この気持ちのまま、\n今度のライブも頑張りますね<img id=\"emoji_06\"/>",
+      "target": "I'll carry this feeling into our\nnext live and do my best!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 293309665,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_009_0007",
+      "source": "お休みなさい、プロデューサー",
+      "target": "Good night, Producer.",
+      "status": "translated",
+      "source_hash": 1210665621,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_010",
+      "source": "素敵なイベントでした",
+      "target": "A wonderful event",
+      "status": "translated",
+      "source_hash": 1531472653,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0001",
+      "source": "うぅ……ハロウィンの仮装って、\nなんであんなに怖いんでしょうか……",
+      "target": "Uuu… Why are Halloween costumes\nalways so terrifying…?",
+      "status": "translated",
+      "source_hash": 2350228674,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0002",
+      "source": "お化けとかゾンビとか、ファンの人たちも\n仮装していて驚いちゃいました……！",
+      "target": "Ghosts, zombies—even the fans\nwere in costume! I jumped…!",
+      "status": "translated",
+      "source_hash": 409505107,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0003",
+      "source": "でも、ルミナスのみんなも含めて全員が\n楽しそうで、笑顔でいっぱいでしたね",
+      "target": "Everyone, including LUMINOUS,\nlooked so happy and smiley though.",
+      "status": "translated",
+      "source_hash": 3414300833,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0004",
+      "source": "じゃんけん大会にもたくさん人が\n来てくれて、大盛りあがりでした",
+      "target": "Tons of people joined the\nrock-paper-scissors game—so fun!",
+      "status": "translated",
+      "source_hash": 385941243,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0005",
+      "source": "私があんまり勝てなくて、最後の一人に\nなるまで時間がかかっちゃいましたけど<img id=\"emoji_04\"/>",
+      "target": "I kept losing, so it took forever\nto get down to one winner…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1717347765,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0006",
+      "source": "ファンの人たちの思い出になっていたら\n嬉しいですぅ～<img id=\"emoji_03\"/>",
+      "target": "I'd be happy if it became a nice\nmemory for the fans～<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 794383481,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0007",
+      "source": "さ、最後に……\nと、トリックオアトリート～～～<img id=\"emoji_01\"/>",
+      "target": "L-Lastly…\nT-Trick or treat～～～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2899607843,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_010_0008",
+      "source": "お、お菓子をくれないと\nプロデューサーに悪戯しちゃいますよ～",
+      "target": "I-If you don't give me sweets,\nI'll play a trick on you, Producer～",
+      "status": "translated",
+      "source_hash": 2405650471,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_011",
+      "source": "不思議でした",
+      "target": "It felt so strange",
+      "status": "translated",
+      "source_hash": 930978832,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_011_0001",
+      "source": "今日の中間ライブ、\nどうだったでしょうか？",
+      "target": "How was today's interim live,\nProducer?",
+      "status": "translated",
+      "source_hash": 2836698125,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_011_0002",
+      "source": "私、自分でも驚くくらい緊張せずに\nステージに上がれたんです<img id=\"emoji_05\"/>",
+      "target": "I went onstage without getting\nnervous—I surprised myself!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2510721994,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_011_0003",
+      "source": "短期間の準備でメドレーに挑戦しました\nけど、いつもと変わらずに安心できて……",
+      "target": "We did a Medley with short prep,\nbut I felt calm, just like usual…",
+      "status": "translated",
+      "source_hash": 2638029755,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_011_0004",
+      "source": "ルミナスのみんながいれば\n大丈夫なんだって思えました",
+      "target": "I felt like as long as LUMINOUS\nis with me, everything's okay.",
+      "status": "translated",
+      "source_hash": 3300556906,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_011_0005",
+      "source": "最終選考に向けて、みんなもさらに\nやる気になっているみたいです",
+      "target": "Everyone seems even more pumped\nfor the Final Selection too.",
+      "status": "translated",
+      "source_hash": 2222803721,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_011_0006",
+      "source": "残りの期間も、みんなと一緒に\nレッスンを頑張ります<img id=\"emoji_06\"/>",
+      "target": "I'll work hard at lessons with\neveryone for the time left!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 3867704604,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_011_0007",
+      "source": "最後までプロデュース、\nよろしくお願いしますぅ",
+      "target": "Please continue to produce us\nall the way to the end～",
+      "status": "translated",
+      "source_hash": 1894486960,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_012",
+      "source": "クリスマス、素敵でした",
+      "target": "Christmas was wonderful",
+      "status": "translated",
+      "source_hash": 49726909,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_012_0001",
+      "source": "今日はクリスマスパーティーを\n開いてくれて、ありがとうございました",
+      "target": "Thank you for throwing a\nChristmas party for us today.",
+      "status": "translated",
+      "source_hash": 959098575,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_012_0002",
+      "source": "まさか、ライブの後にあんなに素敵な\n時間が待ってるなんて……",
+      "target": "To think such a wonderful time\nawaited us after the live…",
+      "status": "translated",
+      "source_hash": 4148966098,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_012_0003",
+      "source": "全部、プロデューサーのおかげです",
+      "target": "It's all thanks to you, Producer.",
+      "status": "translated",
+      "source_hash": 3214103947,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_012_0004",
+      "source": "今日のことだけじゃなくて、ルミナスという\n場所を作ってくれたことも含めて、です",
+      "target": "Not just today—for creating a\nplace like LUMINOUS for us too.",
+      "status": "translated",
+      "source_hash": 1566936402,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_012_0005",
+      "source": "改めて、私たちのプロデューサーで\nいてくれて、ありがとうございます<img id=\"emoji_07\"/>",
+      "target": "Thank you again for being our\nProducer!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 4215297880,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_012_0006",
+      "source": "私たちも、最後まで全力で頑張りますね<img id=\"emoji_06\"/>",
+      "target": "We'll give it our absolute all\nright to the very end!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1796452007,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_012_0007",
+      "source": "それでは、お休みなさい",
+      "target": "Well then, good night.",
+      "status": "translated",
+      "source_hash": 810725372,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_013",
+      "source": "思い出と一緒に",
+      "target": "Together with our memories",
+      "status": "translated",
+      "source_hash": 3127602305,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_013_0001",
+      "source": "プロデューサー、お疲れさまです。\n雪歩ですぅ～",
+      "target": "Great work today, Producer.\nIt's Yukiho～",
+      "status": "translated",
+      "source_hash": 1473363721,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_013_0002",
+      "source": "ルミナスが最優秀ユニットに選ばれたこと、\n本当に嬉しいです",
+      "target": "I'm truly happy LUMINOUS was\nchosen as the top unit!",
+      "status": "translated",
+      "source_hash": 2908265639,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_013_0003",
+      "source": "私、まだドキドキしちゃってて……\nえへへ<img id=\"emoji_03\"/>",
+      "target": "My heart is still pounding…\nEhehe!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1353720407,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_013_0004",
+      "source": "これも、ここまでみんなで一生懸命\n頑張ってきた結果ですね",
+      "target": "This is the result of all of us\nworking so hard to get here.",
+      "status": "translated",
+      "source_hash": 3746794359,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_013_0005",
+      "source": "……だからこそ、みんなとお別れになるのは\nすごく寂しいです",
+      "target": "…Which makes saying goodbye to\neveryone feel so lonely.",
+      "status": "translated",
+      "source_hash": 2638588900,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_013_0006",
+      "source": "でも、思い出はずっと残りますよね。\nきっと、みんなの胸の中にも……",
+      "target": "Memories stay forever, though.\nIn everyone's hearts too, surely…",
+      "status": "translated",
+      "source_hash": 3400420734,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_013_0007",
+      "source": "私もこの気持ちを大切にして、\nこれからも頑張っていこうと思います<img id=\"emoji_06\"/>",
+      "target": "I'll treasure this feeling and\nkeep doing my best from now on!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1262534599,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_014",
+      "source": "またいつか、一緒に",
+      "target": "Together again someday",
+      "status": "translated",
+      "source_hash": 4229562430,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_014_0001",
+      "source": "最後のライブが終わりました……",
+      "target": "The final live is over…",
+      "status": "translated",
+      "source_hash": 3406032934,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_014_0002",
+      "source": "ディアマントとの共演、とっても\n緊張しました<img id=\"emoji_04\"/>",
+      "target": "Performing alongside Diamant\nmade me so nervous…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 710745813,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_014_0003",
+      "source": "でも、ファンの人もルミナスのみんなも\n楽しそうで、もちろん私も楽しくて……",
+      "target": "Seeing the fans and LUMINOUS\nhaving fun made me happy too…",
+      "status": "translated",
+      "source_hash": 810167659,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_014_0004",
+      "source": "終わっちゃうのがもったいないくらい、\n素敵な時間でした<img id=\"emoji_05\"/>",
+      "target": "It was such a wonderful time,\nit felt a shame for it to end.<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3323956811,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_014_0005",
+      "source": "……ルミナスも、これで解散なんですね。\nそう思うと寂しいですけど……",
+      "target": "…LUMINOUS is really disbanding\nnow. That makes me sad, but…",
+      "status": "translated",
+      "source_hash": 2868416477,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_014_0006",
+      "source": "でも、これからもみんなと遊んだり、\n一緒にお仕事をするかもしれませんよね",
+      "target": "We'll still hang out and maybe\neven work together again, right?",
+      "status": "translated",
+      "source_hash": 3671116236,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_014_0007",
+      "source": "その時を楽しみにして、\n頑張ろうと思いますぅ～<img id=\"emoji_05\"/>",
+      "target": "I'll look forward to that day\nand keep doing my best～<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3635766169,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_015",
+      "source": "安心しました",
+      "target": "What a relief",
+      "status": "translated",
+      "source_hash": 2136097399,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_015_0001",
+      "source": "プロデューサー、お疲れさまです。\n雪歩です",
+      "target": "Great work today, Producer.\nIt's Yukiho.",
+      "status": "translated",
+      "source_hash": 117105915,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_015_0002",
+      "source": "あの……事務所で会った時、\n距離を取ってしまってすみませんでした<img id=\"emoji_04\"/>",
+      "target": "Um… sorry for keeping my\ndistance at the office earlier.<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3297445539,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_015_0003",
+      "source": "二人っきりだと緊張しちゃって……",
+      "target": "Being alone together just made\nme a little nervous…",
+      "status": "translated",
+      "source_hash": 43988561,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_015_0004",
+      "source": "でも、プロデューサーと話していたら、\n緊張もすぐにどこかへ行っちゃいました",
+      "target": "Once I talked with you, Producer,\nmy nerves vanished right away.",
+      "status": "translated",
+      "source_hash": 403447310,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_015_0005",
+      "source": "あの時も言いましたけど、\nプロデューサーの笑顔のおかげです<img id=\"emoji_05\"/>",
+      "target": "Like I said then, it's all thanks\nto your smile, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 40325924,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_015_0006",
+      "source": "安心したおかげで、\n元気も湧いてきました",
+      "target": "Feeling so relieved gave me\nlots of energy too.",
+      "status": "translated",
+      "source_hash": 302417928,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_015_0007",
+      "source": "相変わらずダメダメな私ですけど、\nルミナスでも頑張っていけそうですぅ",
+      "target": "I'm still hopeless as ever, but\nI think I can do well in LUMINOUS～",
+      "status": "translated",
+      "source_hash": 3069615787,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_016",
+      "source": "好きなんです",
+      "target": "I really love it",
+      "status": "translated",
+      "source_hash": 3318648829,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_016_0001",
+      "source": "今日はコラムのことでアドバイスを\nくれて、ありがとうございました",
+      "target": "Thank you for your advice on my\ncolumn today.",
+      "status": "translated",
+      "source_hash": 1778620720,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_016_0002",
+      "source": "実はこれまでにも何度か、何を書こうか\n迷ったことがあったんです",
+      "target": "Honestly, I've struggled to pick\ntopics plenty of times before.",
+      "status": "translated",
+      "source_hash": 888305881,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_016_0003",
+      "source": "でも、そういう時間も嫌じゃありません。\n悩んだからこそ出るアイディアもありますし",
+      "target": "I don't mind that time, though—\ngood ideas come from thinking hard.",
+      "status": "translated",
+      "source_hash": 482343520,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_016_0004",
+      "source": "やっぱり、コラムのお仕事って\n楽しいです<img id=\"emoji_03\"/>",
+      "target": "Writing my column really is so\nmuch fun!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 603258703,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_016_0005",
+      "source": "歌やダンスと同じで、大変なところも\n含めて好きっていうか……",
+      "target": "Just like singing and dancing,\nI love it, hard parts and all…",
+      "status": "translated",
+      "source_hash": 2424943895,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_016_0006",
+      "source": "大変なお仕事ですけど、これからも\n頑張りますね<img id=\"emoji_06\"/>",
+      "target": "It's tough work, but I'll keep\ngiving it my best!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 80447229,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_016_0007",
+      "source": "あ、あの、プロデューサーも\n応援してくれると、嬉しいです……！",
+      "target": "U-Um, I'd be happy if you cheered\nfor me too, Producer…!",
+      "status": "translated",
+      "source_hash": 178469483,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_017",
+      "source": "大切なものなんですぅ",
+      "target": "It's precious to me～",
+      "status": "translated",
+      "source_hash": 3421989776,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_017_0001",
+      "source": "うぅ……私のスコップ、\nどこに行っちゃったんでしょうか……",
+      "target": "Uuu… Where could my shovel\nhave gone…?",
+      "status": "translated",
+      "source_hash": 3203415391,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_017_0002",
+      "source": "穴を掘るだけなら別のスコップでも\nできますけど……",
+      "target": "I could dig a hole with another\nshovel, sure, but…",
+      "status": "translated",
+      "source_hash": 2773388003,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_017_0003",
+      "source": "それじゃダメなんですぅ～！",
+      "target": "That's not the same at all～!",
+      "status": "translated",
+      "source_hash": 695777136,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_017_0004",
+      "source": "あのスコップ、ずっと使ってたから、\n手に馴染んでますし……",
+      "target": "I've used that shovel so long,\nit fits my hand perfectly…",
+      "status": "translated",
+      "source_hash": 1697714274,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_017_0005",
+      "source": "それに、春香ちゃんたちとの思い出も\nたくさん詰まってるんです……",
+      "target": "And it's packed with memories of\nHaruka-chan and everyone too…",
+      "status": "translated",
+      "source_hash": 1226503523,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_017_0006",
+      "source": "だから、どうしても見つけたくて……ううっ",
+      "target": "So I really, really want to find\nit… uuu…",
+      "status": "translated",
+      "source_hash": 4285896673,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_017_0007",
+      "source": "探し物が下手なダメダメな私なんて……\n穴掘って埋まることもできません～～～！",
+      "target": "Hopeless at finding things—I can't\neven dig a hole to bury myself～～～!",
+      "status": "translated",
+      "source_hash": 2183234649,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_018",
+      "source": "ありがとうございました",
+      "target": "Thank you so much",
+      "status": "translated",
+      "source_hash": 3117797199,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_018_0001",
+      "source": "プロデューサー、雪歩ですぅ！",
+      "target": "Producer, it's Yukiho～!",
+      "status": "translated",
+      "source_hash": 1550594992,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_018_0002",
+      "source": "今日はスコップを見つけるのを\n手伝ってくれて",
+      "target": "Thank you for helping me search\nfor my shovel today!",
+      "status": "translated",
+      "source_hash": 1698080669,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_018_0003",
+      "source": "本当に、本当に\nありがとうございました<img id=\"emoji_01\"/>",
+      "target": "Really, truly, thank you so\nvery much!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2023348400,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_018_0004",
+      "source": "スコップが戻ってきたのが嬉しくて、\n家の庭にさっそく穴を掘ってみました<img id=\"emoji_05\"/>",
+      "target": "I was so glad to have it back,\nI dug a hole in my yard right away!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1794960621,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_018_0005",
+      "source": "なんだか懐かしい感じがして、\nすごく安心しました",
+      "target": "It felt so familiar and put my\nheart completely at ease.",
+      "status": "translated",
+      "source_hash": 3276561057,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_018_0006",
+      "source": "あの、プロデューサー、\n本当にありがとうございました<img id=\"emoji_03\"/>",
+      "target": "Um, Producer, thank you again\nso very much!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 658258466,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_018_0007",
+      "source": "改めて、\nこれからもよろしくお願いしますぅ～",
+      "target": "Once again, I'm counting on you\nfrom now on～",
+      "status": "translated",
+      "source_hash": 88243932,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_019",
+      "source": "見てください",
+      "target": "Please watch me",
+      "status": "translated",
+      "source_hash": 2204595351,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0001",
+      "source": "今日はお騒がせしました",
+      "target": "Sorry for the fuss today.",
+      "status": "translated",
+      "source_hash": 1650259905,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0002",
+      "source": "実はあの後、真ちゃんと一緒に\n犬に慣れるための特訓をしました<img id=\"emoji_06\"/>",
+      "target": "After that, Makoto-chan helped me\npractice getting used to dogs!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 3534240441,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0003",
+      "source": "けど、本物の犬に触るのは\nやっぱり怖くて……",
+      "target": "Touching a real dog was still\nway too scary for me, though…",
+      "status": "translated",
+      "source_hash": 1869289948,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0004",
+      "source": "そうしたら真ちゃんが、最初は別のもので\n慣れようって言ってくれたんです",
+      "target": "So Makoto-chan suggested getting\nused to other things first.",
+      "status": "translated",
+      "source_hash": 3397765659,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0005",
+      "source": "犬の看板や、小さなぬいぐるみは、\n普通に触ることができました",
+      "target": "I could touch dog signs and small\nplushies without any trouble.",
+      "status": "translated",
+      "source_hash": 3366253519,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0006",
+      "source": "それで、次に響ちゃんにもお願いして、\nいぬ美ちゃんにも触れてみたんです……！",
+      "target": "Then I asked Hibiki-chan, and\nI even touched Inumi-chan…!",
+      "status": "translated",
+      "source_hash": 3093803834,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0007",
+      "source": "最初は少しだけ怖かったけど、いぬ美ちゃん、\nすごくいい子だったので、大丈夫でした～",
+      "target": "I was scared at first, but\nInumi-chan was so good, I did it～",
+      "status": "translated",
+      "source_hash": 2806990374,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_019_0008",
+      "source": "でも、たくさんの犬はまだ怖いので、\nもうちょっとだけ特訓を続けようと思います",
+      "target": "Lots of dogs are still scary, so\nI'll keep training a little more.",
+      "status": "translated",
+      "source_hash": 2366552392,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_020",
+      "source": "みんなを見習います",
+      "target": "Following everyone's lead",
+      "status": "translated",
+      "source_hash": 297553398,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_020_0001",
+      "source": "私、昔に比べたら少しは成長できたかなって\n思ってたんですけど……",
+      "target": "I thought I'd grown a little bit\ncompared to the old me, but…",
+      "status": "translated",
+      "source_hash": 520139848,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_020_0002",
+      "source": "やっぱり、ダメダメなままだった\nみたいですぅ",
+      "target": "Looks like I'm still as hopeless\nas ever～",
+      "status": "translated",
+      "source_hash": 700629505,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_020_0003",
+      "source": "……でも、\nここでくじけちゃいけませんよね",
+      "target": "…Still, I can't let myself get\ndiscouraged here, right?",
+      "status": "translated",
+      "source_hash": 840226181,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_020_0004",
+      "source": "ルミナスのみんなは、大変なことでも\n一生懸命頑張ってます",
+      "target": "Everyone in LUMINOUS works hard\neven when things get tough.",
+      "status": "translated",
+      "source_hash": 4254997754,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_020_0005",
+      "source": "今日のレッスンでも、ミスしたところを\n何度でもやり直したりしてました",
+      "target": "In today's lesson too, they\nredid mistakes over and over.",
+      "status": "translated",
+      "source_hash": 1633491490,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_020_0006",
+      "source": "みんなを見習って、私も頑張ります<img id=\"emoji_06\"/>",
+      "target": "I'll follow everyone's example\nand do my best too!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 2552534926,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_020_0007",
+      "source": "プロデューサー、見ててくださいね",
+      "target": "Please watch me, Producer.",
+      "status": "translated",
+      "source_hash": 1309632089,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_021",
+      "source": "自主レッスンでした",
+      "target": "Solo lesson",
+      "status": "translated",
+      "source_hash": 2118303780,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_021_0001",
+      "source": "あの後、さっそく自主レッスンをしようと\n思ってレッスン場に行ったんです",
+      "target": "Afterward, I went to the studio\nto do a solo lesson right away.",
+      "status": "translated",
+      "source_hash": 1804544919,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_021_0002",
+      "source": "そこで、美嘉ちゃんとばったり会って、\n一緒にレッスンすることにしました<img id=\"emoji_05\"/>",
+      "target": "I bumped into Mika-chan there,\nso we did a lesson together!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4267312730,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_021_0003",
+      "source": "私、やっぱりダメダメで足りてないところが\nたくさんあったんですけど",
+      "target": "I'm still hopeless and lacking\nin so many areas, but…",
+      "status": "translated",
+      "source_hash": 736704523,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_021_0004",
+      "source": "美嘉ちゃんが丁寧に教えてくれたおかげで、\n少し苦手が克服できた気がします",
+      "target": "Thanks to Mika-chan's patient\ncoaching, I improved a weak spot.",
+      "status": "translated",
+      "source_hash": 3222825359,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_021_0005",
+      "source": "それに、休憩中にも色々話したんですよ",
+      "target": "We chatted lots during breaks\ntoo.",
+      "status": "translated",
+      "source_hash": 1540702561,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_021_0006",
+      "source": "美嘉ちゃんと一緒の\nレッスン、楽しかったなぁ……",
+      "target": "Having a lesson with Mika-chan\nwas so much fun…",
+      "status": "translated",
+      "source_hash": 2937044062,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_021_0007",
+      "source": "この調子で明日からも頑張ってみますね<img id=\"emoji_06\"/>",
+      "target": "I'll keep this momentum going\ntomorrow too!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 4261415954,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_022",
+      "source": "褒められちゃいました",
+      "target": "I got praised!",
+      "status": "translated",
+      "source_hash": 2976029100,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_022_0001",
+      "source": "今日のレッスン、たくさん褒められて\n最初はちょっと恥ずかしかったんですけど",
+      "target": "Getting praised so much in\ntoday's lesson made me shy, but…",
+      "status": "translated",
+      "source_hash": 2721046382,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_022_0002",
+      "source": "プロデューサーの言葉で、\n素直に上手くなれたかもって思えました<img id=\"emoji_05\"/>",
+      "target": "Your words, Producer, made me\nbelieve I really did improve!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2510967168,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_022_0003",
+      "source": "悩んでたことを解決できたのも、\nプロデューサーのおかげです",
+      "target": "Solving what was troubling me is\nall thanks to you too, Producer.",
+      "status": "translated",
+      "source_hash": 3215837681,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_022_0004",
+      "source": "だから、あの……この前は\n見ててください、なんて書きましたけど",
+      "target": "So, um… I wrote \"watch me\"\nearlier, didn't I?",
+      "status": "translated",
+      "source_hash": 969155161,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_022_0005",
+      "source": "やっぱり私、一緒にいてもらわないと\nダメダメみたいです……",
+      "target": "Turns out I'm still hopeless\nwithout you by my side…",
+      "status": "translated",
+      "source_hash": 4188283909,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_022_0006",
+      "source": "こんな私ですけど、これからも……\nそばにいてくれたら嬉しいですぅ",
+      "target": "Even though I'm like this, I'd be\nso happy if you stayed by my side～",
+      "status": "translated",
+      "source_hash": 225232103,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_022_0007",
+      "source": "改めて、よろしくお願いしますね",
+      "target": "Once again, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 255569135,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_023",
+      "source": "ドキドキでしたぁ",
+      "target": "My heart was racing～",
+      "status": "translated",
+      "source_hash": 4227415514,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_023_0001",
+      "source": "プロデューサー、雪歩です",
+      "target": "Producer, it's Yukiho.",
+      "status": "translated",
+      "source_hash": 2821413439,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_023_0002",
+      "source": "対談……\nすっごく楽しかったです<img id=\"emoji_01\"/>",
+      "target": "The roundtable talk…\nwas so much fun!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4222809567,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_023_0003",
+      "source": "真ちゃんも咲耶さんも、私のこと\nあんな風に思ってるなんて……えへへ<img id=\"emoji_07\"/>",
+      "target": "To think Makoto-chan and\nSakuya-san see me that way… ehehe!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 1691998387,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_023_0004",
+      "source": "コラムの文章を考えていても、\nつい二人の顔が頭に思い浮かんじゃうんです",
+      "target": "Even while drafting my column,\ntheir faces keep popping up.",
+      "status": "translated",
+      "source_hash": 3773760773,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_023_0005",
+      "source": "書きたいことはたくさんあるのに\n何度も手が止まっちゃってます",
+      "target": "I have so much to write, but my\nhand keeps stopping.",
+      "status": "translated",
+      "source_hash": 767875398,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_023_0006",
+      "source": "うぅ、今になって\n恥ずかしくなってきちゃいましたぁ〜！",
+      "target": "Uuu, now I'm getting embarrassed\nall over again～!",
+      "status": "translated",
+      "source_hash": 3674068468,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_024",
+      "source": "プロデューサーを信じてます",
+      "target": "I believe in you, Producer",
+      "status": "translated",
+      "source_hash": 4053365936,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_024_0001",
+      "source": "今日はありがとうございました",
+      "target": "Thank you very much for today.",
+      "status": "translated",
+      "source_hash": 3612919107,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_024_0002",
+      "source": "私のコラムで雑誌を救えるかもって……\nプロデューサーの言葉、嬉しかったです",
+      "target": "Saying my column could save the\nmagazine made me so happy, Producer.",
+      "status": "translated",
+      "source_hash": 985640967,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_024_0003",
+      "source": "でも、嬉しかったのは\nそのことだけじゃないんです",
+      "target": "That wasn't the only thing that\nmade me happy, though.",
+      "status": "translated",
+      "source_hash": 1689827140,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_024_0004",
+      "source": "編集局長さんに提案したアイディア、\n二人ともルミナスのことでしたよね",
+      "target": "Both of us pitched LUMINOUS as our\nidea to the editor-in-chief, huh!",
+      "status": "translated",
+      "source_hash": 3412154223,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_024_0005",
+      "source": "プロデューサーもそう思ってくれてるなら、\n私もこれでいいんだって信じられます<img id=\"emoji_05\"/>",
+      "target": "Knowing you feel the same way,\nProducer, lets me believe in this!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 147746150,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_024_0006",
+      "source": "雑誌が廃刊にならないように、\n頑張っていいコラムを書きますね<img id=\"emoji_00\"/>",
+      "target": "I'll write a great column so the\nmagazine won't be canceled!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1230750537,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_025",
+      "source": "また今度、お願いします",
+      "target": "Please, next time too",
+      "status": "translated",
+      "source_hash": 1535850016,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_025_0001",
+      "source": "今日はずっとそばにいてくれて\nありがとうございました<img id=\"emoji_00\"/>",
+      "target": "Thank you for staying right by\nmy side all day today!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1143072271,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_025_0002",
+      "source": "プロデューサーはいつも、\n大変な時にそばにいてくれますね",
+      "target": "You're always there for me when\nthings get tough, Producer.",
+      "status": "translated",
+      "source_hash": 2100440617,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_025_0003",
+      "source": "私のことを信じて、励ましてくれて……",
+      "target": "Believing in me and cheering me\non like that…",
+      "status": "translated",
+      "source_hash": 1837845722,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_025_0004",
+      "source": "それに応えたいって思うと、私、\nやる気がどんどん湧いてくるんです",
+      "target": "Wanting to live up to that fills\nme with motivation.",
+      "status": "translated",
+      "source_hash": 272410236,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_025_0005",
+      "source": "なので、えっと……",
+      "target": "So, um…",
+      "status": "translated",
+      "source_hash": 676061230,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_025_0006",
+      "source": "空いてる時でいいので、\nまた今度、一緒にいてくれますか……？",
+      "target": "Whenever you're free, would you\nspend time with me again…?",
+      "status": "translated",
+      "source_hash": 3647173139,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_025_0007",
+      "source": "よ、よろしくお願いします～<img id=\"emoji_04\"/>",
+      "target": "P-Pretty please～<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3262053420,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_026",
+      "source": "やりました……！",
+      "target": "We did it…!",
+      "status": "translated",
+      "source_hash": 2539669984,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_026_0001",
+      "source": "雑誌の廃刊、取りやめになって\n本当に嬉しいです<img id=\"emoji_00\"/>",
+      "target": "I'm so happy the magazine isn't\nbeing canceled after all!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2602358636,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_026_0002",
+      "source": "前にＳＮＳを見た時は、このままじゃ\nダメかもって落ち込んじゃいましたけど",
+      "target": "When I saw SNS before, I got so\ndown thinking I'd messed up…",
+      "status": "translated",
+      "source_hash": 3372497861,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_026_0003",
+      "source": "自分のやりたいと思ったお仕事、\nちゃんと続けてよかったです",
+      "target": "I'm really glad I kept at the\njob I truly wanted to do.",
+      "status": "translated",
+      "source_hash": 3375043492,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_026_0004",
+      "source": "これも、プロデューサーが\nずっと支えてくれたおかげですぅ～",
+      "target": "It's all thanks to you supporting\nme the whole way, Producer～",
+      "status": "translated",
+      "source_hash": 1650638274,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_026_0005",
+      "source": "今後はもっと、コラムのお仕事も\n他のお仕事も頑張っていこうと思います",
+      "target": "I'll work even harder on both my\ncolumn and all my other jobs.",
+      "status": "translated",
+      "source_hash": 1713994389,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_026_0006",
+      "source": "だから、プロデューサー……",
+      "target": "So, Producer…",
+      "status": "translated",
+      "source_hash": 2230277007,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_026_0007",
+      "source": "これからも、\n私の一番近くにいてくださいね<img id=\"emoji_07\"/>",
+      "target": "Please stay right beside me from\nnow on too, okay?<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 1625808150,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_027",
+      "source": "みんなとお出かけでした",
+      "target": "An outing with everyone",
+      "status": "translated",
+      "source_hash": 3622664864,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_027_0001",
+      "source": "プロデューサーに言われた通り、\n凛世ちゃんをお茶に誘ってみました",
+      "target": "Just like you suggested, Producer,\nI invited Rinze-chan for tea.",
+      "status": "translated",
+      "source_hash": 3964980748,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_027_0002",
+      "source": "そしたら、その場にいた他のみんなも\n一緒に来ることになって……",
+      "target": "Then everyone else who was there\nended up coming along too…",
+      "status": "translated",
+      "source_hash": 951283511,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_027_0003",
+      "source": "みんなでのんびりお茶をしました",
+      "target": "We all had a relaxing tea time\ntogether.",
+      "status": "translated",
+      "source_hash": 731936957,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_027_0004",
+      "source": "凛世ちゃんともたくさんお話して、\n色んな話を聞けました～",
+      "target": "I talked lots with Rinze-chan\nand heard so many neat stories～",
+      "status": "translated",
+      "source_hash": 2441964516,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_027_0005",
+      "source": "勇気を出して声をかけてみて\nよかったですぅ<img id=\"emoji_05\"/>",
+      "target": "I'm glad I worked up the courage\nto ask her!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1282456794,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_028",
+      "source": "ひらめきました！",
+      "target": "A flash of inspiration!",
+      "status": "translated",
+      "source_hash": 2787466668,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_028_0001",
+      "source": "いきなりですけど、\n犬から逃げる方法を考えてみました",
+      "target": "Out of the blue, I thought of a\nway to escape from dogs!",
+      "status": "translated",
+      "source_hash": 3001107451,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_028_0002",
+      "source": "追いかけられたら、穴を掘って隠れれば\nいいんじゃないかと思ったんです<img id=\"emoji_06\"/>",
+      "target": "If one chases me, I could just\ndig a hole and hide inside!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1326874796,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_028_0003",
+      "source": "ど、どうでしょうか？",
+      "target": "W-What do you think?",
+      "status": "translated",
+      "source_hash": 1607601143,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_028_0004",
+      "source": "……あっ。で、でも、先に掘っておかないと\n追いつかれちゃいますよね……",
+      "target": "…Oh. B-But if I don't dig it\nfirst, it'll catch up to me…",
+      "status": "translated",
+      "source_hash": 562420314,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_028_0005",
+      "source": "はぁ……やっぱり、逃げずに\n克服するしかないんでしょうか……",
+      "target": "Sigh… I guess I have no choice\nbut to overcome my fear…",
+      "status": "translated",
+      "source_hash": 3850700263,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_029",
+      "source": "お願いですぅ",
+      "target": "A little favor～",
+      "status": "translated",
+      "source_hash": 1833483449,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_029_0001",
+      "source": "今日の話ですけど……",
+      "target": "About what we discussed today…",
+      "status": "translated",
+      "source_hash": 2327767918,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_029_0002",
+      "source": "確かにお仕事の幅は\n広げていかないとダメですよね",
+      "target": "I really do need to broaden the\nrange of jobs I can handle.",
+      "status": "translated",
+      "source_hash": 662819525,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_029_0003",
+      "source": "どんなお仕事が来てもいいように、\n準備をしておくのって大切だと思うんです",
+      "target": "Preparing so I'm ready for any\nkind of job is important, right?",
+      "status": "translated",
+      "source_hash": 1134321287,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_029_0004",
+      "source": "あの、プロデューサー、今度練習を\n手伝ってもらえませんか？",
+      "target": "Um, Producer, could you help me\npractice sometime soon?",
+      "status": "translated",
+      "source_hash": 125398359,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_029_0005",
+      "source": "まずはトークを頑張ってみたいと思います。\n話し相手、よろしくお願いします<img id=\"emoji_06\"/>",
+      "target": "I'd like to start with talk skills.\nPlease be my practice partner!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1726609950,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_030",
+      "source": "もしも住むなら……",
+      "target": "If I ever lived there…",
+      "status": "translated",
+      "source_hash": 1600214981,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_030_0001",
+      "source": "プロデューサーは、今の私でも十分だって\n言ってくれましたけど……",
+      "target": "You said I'm fine just the way\nI am, Producer, but…",
+      "status": "translated",
+      "source_hash": 2774003633,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_030_0002",
+      "source": "スタイルの話を別にしても、\n海外で暮らすのってちょっと憧れなんです",
+      "target": "Aside from my figure, living\noverseas does sound lovely.",
+      "status": "translated",
+      "source_hash": 135699976,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_030_0003",
+      "source": "例えば……\n海の近くの真っ白な家とか",
+      "target": "Like… a pure white house\nright by the ocean.",
+      "status": "translated",
+      "source_hash": 602523028,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_030_0004",
+      "source": "窓を開くと\n穏やかな海風が頬を撫でて……",
+      "target": "Opening the window as a gentle\nsea breeze brushes my cheek…",
+      "status": "translated",
+      "source_hash": 242065161,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_030_0005",
+      "source": "えへへ……そんな場所でゆったり\n暮らしていくのも楽しそうですぅ<img id=\"emoji_05\"/>",
+      "target": "Ehehe… living peacefully in a\nplace like that sounds so nice～<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 62293952,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_031",
+      "source": "今度、事務所で",
+      "target": "At the office next time",
+      "status": "translated",
+      "source_hash": 674395721,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_031_0001",
+      "source": "突然すみません<img id=\"emoji_04\"/>",
+      "target": "Sorry for texting suddenly!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1926904164,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_031_0002",
+      "source": "実は今、日本茶専門のお店に来てるんです",
+      "target": "Actually, I'm at a Japanese tea\nspecialty shop right now.",
+      "status": "translated",
+      "source_hash": 2285590224,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_031_0003",
+      "source": "美味しい茶葉を買いましたから、\n今度事務所に持っていきます<img id=\"emoji_03\"/>",
+      "target": "I bought tasty tea leaves, so\nI'll bring them to the office!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3774091876,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_031_0004",
+      "source": "私のお茶が落ち着くと言ってくれたので、\nいつものお礼になったらって……",
+      "target": "You said my tea relaxes you, so\nas a thank-you for everything…",
+      "status": "translated",
+      "source_hash": 3306286414,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_031_0005",
+      "source": "ほんのちょっとでも、\n毎日の癒やしになったら嬉しいですぅ",
+      "target": "I'd be happy if it gives you even\na little daily comfort～",
+      "status": "translated",
+      "source_hash": 801057050,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_032",
+      "source": "私のイメージ",
+      "target": "My public image",
+      "status": "translated",
+      "source_hash": 2200450140,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_032_0001",
+      "source": "プロデューサー……",
+      "target": "Producer…",
+      "status": "translated",
+      "source_hash": 777842210,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_032_0002",
+      "source": "もしかして、私の一般的なイメージって\n穴掘りなんでしょうか",
+      "target": "Is my general public image\nreally \"digging holes\"…?",
+      "status": "translated",
+      "source_hash": 304949708,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_032_0003",
+      "source": "穴掘りなんて可愛くないですし、\n全然アイドルらしくないですぅ～<img id=\"emoji_00\"/>",
+      "target": "Digging holes isn't cute at all,\nor idol-like in the slightest～<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 392873557,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_032_0004",
+      "source": "こんなダメダメな私は、やっぱり\n穴掘って埋まって……",
+      "target": "Someone as hopeless as me really\nshould just dig a hole and…",
+      "status": "translated",
+      "source_hash": 68110222,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_032_0005",
+      "source": "……って、また……うぅ。\nやっぱり私、ダメダメですぅ～～～<img id=\"emoji_04\"/>",
+      "target": "…Wait, I did it again… uuu.\nI really am hopeless～～～<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 2391018913,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_033",
+      "source": "みんなも喜んでくれました",
+      "target": "Everyone was happy too",
+      "status": "translated",
+      "source_hash": 3111225771,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_033_0001",
+      "source": "プロデューサー、こんばんは",
+      "target": "Good evening, Producer.",
+      "status": "translated",
+      "source_hash": 4259922651,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_033_0002",
+      "source": "まさか、私がキャンペーンガールを\nやることになるとは思いませんでした<img id=\"emoji_05\"/>",
+      "target": "I never imagined I'd ever get to\nbe a campaign girl!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 909732377,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_033_0003",
+      "source": "こんな私でも、大ファンなんて\n言ってもらえて……えへへ",
+      "target": "Even someone like me had people\nsay they're big fans… ehehe.",
+      "status": "translated",
+      "source_hash": 2870732345,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_033_0004",
+      "source": "サンプルとして、お茶もたくさん\nいただいちゃいました<img id=\"emoji_00\"/>",
+      "target": "They even gave me tons of free\ntea samples!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2251915097,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_033_0005",
+      "source": "事務所のみんなも喜んでくれて、\nいいことずくめですぅ",
+      "target": "Everyone at the office loved\nthem—nothing but good things～",
+      "status": "translated",
+      "source_hash": 3283471376,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_034",
+      "source": "聞いてみたいですぅ",
+      "target": "I want to ask you～",
+      "status": "translated",
+      "source_hash": 2980709736,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_034_0001",
+      "source": "ラジオのお仕事、なんとかやり切れて\nよかったです<img id=\"emoji_03\"/>",
+      "target": "I'm glad I somehow managed to\nget through the radio job!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1845050664,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_034_0002",
+      "source": "改めてアイドルらしさみたいなものを\n意識できて、とても新鮮でした～",
+      "target": "Thinking about what makes an idol\nagain felt really fresh～",
+      "status": "translated",
+      "source_hash": 256658519,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_034_0003",
+      "source": "……ところで、プロデューサーはどんな私が\n一番アイドルらしいと思いますか？",
+      "target": "…By the way, Producer, when do\nI seem most idol-like to you?",
+      "status": "translated",
+      "source_hash": 3911914620,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_034_0004",
+      "source": "よ、よかったら、今度会った時に\n教えてほしいですぅ～",
+      "target": "I-If you don't mind, please tell\nme the next time we meet～",
+      "status": "translated",
+      "source_hash": 1296037817,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_034_0005",
+      "source": "そ、それじゃ、お休みなさい",
+      "target": "W-Well then, good night.",
+      "status": "translated",
+      "source_hash": 2451872079,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_035",
+      "source": "少しだけですけど",
+      "target": "Just a little bit, though",
+      "status": "translated",
+      "source_hash": 1156903181,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_035_0001",
+      "source": "最近、難しい曲でもすんなり覚えられる\nようになってきたんです",
+      "target": "Lately I've been able to memorize\neven tricky songs pretty smoothly.",
+      "status": "translated",
+      "source_hash": 654518588,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_035_0002",
+      "source": "これも私が成長したからでしょうか？",
+      "target": "Does this mean I've grown a bit?",
+      "status": "translated",
+      "source_hash": 3322313987,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_035_0003",
+      "source": "今度は、曲の細かい表現がもっと上手に\nできるように頑張ろうと思いますぅ<img id=\"emoji_06\"/>",
+      "target": "Next I'll work hard on nailing\nthe finer details of each song～<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 261559084,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_036",
+      "source": "やっとできるようになりました",
+      "target": "I can finally do it",
+      "status": "translated",
+      "source_hash": 3849201319,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_036_0001",
+      "source": "今日、トレーナーさんからダンスの動きを\n褒めてもらいました<img id=\"emoji_05\"/>",
+      "target": "Today the trainer praised my\ndance movements!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2830440656,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_036_0002",
+      "source": "ずっと苦手だったステップもスムーズに\nできるようになって……えへへ",
+      "target": "Even the steps I always struggled\nwith went smoothly… ehehe.",
+      "status": "translated",
+      "source_hash": 959463526,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_036_0003",
+      "source": "なんだか、次のレッスンが楽しみです～",
+      "target": "I'm actually looking forward to\nour next lesson～",
+      "status": "translated",
+      "source_hash": 3111849526,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_037",
+      "source": "どうでしょうか",
+      "target": "What do you think?",
+      "status": "translated",
+      "source_hash": 2971290245,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_037_0001",
+      "source": "カメラマンさんから、表現の幅が\n広がってきたって言ってもらえました",
+      "target": "The photographer told me my range\nof expressions has really grown.",
+      "status": "translated",
+      "source_hash": 3710412092,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_037_0002",
+      "source": "それで、プロデューサーに見てほしくて……\n迷惑かもですけど、一足先に送っちゃいます",
+      "target": "I wanted you to see, Producer…\nHope it's okay to send one early.",
+      "status": "translated",
+      "source_hash": 1849265366,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_037_0003",
+      "source": "事務所に行った時に、感想を聞かせて\nもらえたら嬉しいですぅ～",
+      "target": "I'd be happy to hear what you\nthink at the office～",
+      "status": "translated",
+      "source_hash": 3921081456,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_038",
+      "source": "もっと頑張ります",
+      "target": "I'll work even harder",
+      "status": "translated",
+      "source_hash": 3853225007,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_038_0001",
+      "source": "ルミナスのみんなとのレッスンは\nなんだか緊張しちゃいます<img id=\"emoji_04\"/>",
+      "target": "Lessons with everyone in LUMINOUS\nstill make me nervous…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 781984106,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_038_0002",
+      "source": "でも、一緒に頑張るって\nすごく大切なことだと思うから……",
+      "target": "Working hard together is really\nimportant, though, so…",
+      "status": "translated",
+      "source_hash": 4098646353,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_038_0003",
+      "source": "今度はもっと積極的に\n取り組んでみようと思います<img id=\"emoji_06\"/>",
+      "target": "Next time I'll try to be even\nmore proactive!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 176806378,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_039",
+      "source": "楽しい時間でした",
+      "target": "Such a fun time",
+      "status": "translated",
+      "source_hash": 306581566,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_039_0001",
+      "source": "ルミナスのみんなと一緒のお仕事、\nなんとか上手くできました～",
+      "target": "Working with everyone in LUMINOUS\nwent pretty smoothly～",
+      "status": "translated",
+      "source_hash": 241088838,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_039_0002",
+      "source": "終わったあとにみんなと行った\n買い物も、すごく楽しかったです<img id=\"emoji_03\"/>",
+      "target": "Going shopping with everyone\nafterward was super fun too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1124538642,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_039_0003",
+      "source": "えへへ、もっと仲良くなって、\nいろんなお話をしたいですぅ～",
+      "target": "Ehehe, I want to get even closer\nand chat about all kinds of things～",
+      "status": "translated",
+      "source_hash": 869161730,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_040",
+      "source": "今日のライブ",
+      "target": "Today's live",
+      "status": "translated",
+      "source_hash": 2555416035,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_040_0001",
+      "source": "今日のライブ、\n緊張しましたけど",
+      "target": "I was so nervous for\ntoday's live, but…",
+      "status": "translated",
+      "source_hash": 2706184505,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_040_0002",
+      "source": "ファンのおかげで、\n無事にライブを成功させられました<img id=\"emoji_00\"/>",
+      "target": "Thanks to the fans, we made the\nlive a huge success!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2042946491,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_040_0003",
+      "source": "ファンのみんな……本当に優しくて、\nもっと頑張りたいですぅ",
+      "target": "The fans are truly so kind…\nIt makes me want to try even harder～",
+      "status": "translated",
+      "source_hash": 743645640,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_041",
+      "source": "オーディション",
+      "target": "The audition",
+      "status": "translated",
+      "source_hash": 1339602384,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_041_0001",
+      "source": "審査員さんの視線に緊張しちゃいましたけど\n上手くいってよかったです",
+      "target": "The judges' gazes made me nervous,\nbut I'm glad it went well.",
+      "status": "translated",
+      "source_hash": 1837132721,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_041_0002",
+      "source": "でも、まだまだです。\nダメダメな私ですけど……",
+      "target": "Still, I have a long way to go.\nEven if I'm hopeless sometimes…",
+      "status": "translated",
+      "source_hash": 702273974,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_041_0003",
+      "source": "次のオーディションに活かせるように\nもっとレッスンしないといけませんね<img id=\"emoji_06\"/>",
+      "target": "I need to do more lessons so I'm\nready for the next audition!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 3242763180,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_042",
+      "source": "目指していきたいです",
+      "target": "I'll aim higher",
+      "status": "translated",
+      "source_hash": 523373828,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_042_0001",
+      "source": "今日のフェス、勝てて嬉しかったです\nでも、センターは緊張します……",
+      "target": "I'm glad we won today's Fes!\nStanding at center made me nervous…",
+      "status": "translated",
+      "source_hash": 4118024568,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_042_0002",
+      "source": "次はそうならないよう、\nもっとレッスンしていこうと思います",
+      "target": "I'll do even more lessons so I\ndon't get like that next time.",
+      "status": "translated",
+      "source_hash": 1939116302,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_042_0003",
+      "source": "ルミナスの、足を引っ張らないように、\n気合いを入れていきますね<img id=\"emoji_06\"/>",
+      "target": "I'll give it my all so I don't\nhold LUMINOUS back!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 2135096395,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_043",
+      "source": "一緒にいるだけでも",
+      "target": "Just being together",
+      "status": "translated",
+      "source_hash": 1797463341,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_043_0001",
+      "source": "今日はみんなと本屋さんに行って、\nとっても素敵な時間を過ごせました",
+      "target": "Going to the bookstore with\neveryone today was so lovely.",
+      "status": "translated",
+      "source_hash": 179327083,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_043_0002",
+      "source": "お仕事みたいな目的がなくても、ただ\nゆっくり話してるだけで楽しかったです～",
+      "target": "Even with no plans, just hanging\nout and chatting was so much fun～",
+      "status": "translated",
+      "source_hash": 3347762834,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_043_0003",
+      "source": "また、行きたいな～。あ、今後は、\nのんびりお茶を飲むのもいいかも<img id=\"emoji_05\"/>",
+      "target": "I want to go again～ Oh, maybe\nrelaxing over tea next time!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3649119356,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_044",
+      "source": "きっと、努力の結果……ですよね",
+      "target": "Fruits of effort… right?",
+      "status": "translated",
+      "source_hash": 2737686201,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_044_0001",
+      "source": "私、前より成長できている気がするんです",
+      "target": "I feel like I've grown a bit\ncompared to before.",
+      "status": "translated",
+      "source_hash": 2746124104,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_044_0002",
+      "source": "みんなと一緒に活動をしていると、\n弱気な自分から抜け出せそうで",
+      "target": "Working with everyone makes me\nfeel I can outgrow my timid self.",
+      "status": "translated",
+      "source_hash": 644459910,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_044_0003",
+      "source": "まだまだダメダメなところもあるけれど、\n前を向いて、頑張っていこうと思いますぅ<img id=\"emoji_01\"/>",
+      "target": "I'm still hopeless in spots, but\nI'll look forward and do my best～<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 149353721,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_045",
+      "source": "再会してから感じたこと",
+      "target": "Since we reunited",
+      "status": "translated",
+      "source_hash": 930699946,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_045_0001",
+      "source": "プロデューサー、\n最近すごくお仕事頑張ってますよね",
+      "target": "Producer, you've been working\nreally hard lately, haven't you?",
+      "status": "translated",
+      "source_hash": 2834598970,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_045_0002",
+      "source": "頼りがいがあるっていうか……\nすごいと思いますぅ",
+      "target": "You're so dependable…\nI really think you're amazing～",
+      "status": "translated",
+      "source_hash": 3447119630,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_045_0003",
+      "source": "でも、私も頼り切りじゃいけませんよね。\n成長を見せられるように頑張ります<img id=\"emoji_00\"/>",
+      "target": "I can't just rely on you forever,\nthough. I'll show you my growth!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3540782110,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_046",
+      "source": "意外な結果でした",
+      "target": "A surprising result",
+      "status": "translated",
+      "source_hash": 2958084274,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_046_0001",
+      "source": "今日、春香ちゃんたちと\nお茶菓子を作りました",
+      "target": "Today I made tea sweets with\nHaruka-chan and the others.",
+      "status": "translated",
+      "source_hash": 3444344430,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_046_0002",
+      "source": "未来ちゃんのアイディアで、お菓子の上に\nホイップクリームを乗せてみたんです",
+      "target": "On Mirai-chan's idea, we topped\nthe sweets with whipped cream.",
+      "status": "translated",
+      "source_hash": 3568570902,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_046_0003",
+      "source": "そうしたら、すっごく美味しくて……\nお茶ともバッチリ合いましたぁ～<img id=\"emoji_03\"/>",
+      "target": "Turns out it was super delicious…\nand went great with tea too～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 635202514,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_047",
+      "source": "お父さんが……",
+      "target": "My dad is…",
+      "status": "translated",
+      "source_hash": 526993863,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_047_0001",
+      "source": "この前、家の改装があったんですぅ。\n私のライブ映像を見る部屋を作るって……",
+      "target": "We remodeled our house recently～\nTo build a room for my live videos…",
+      "status": "translated",
+      "source_hash": 2634425386,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_047_0002",
+      "source": "たくさん人が入れそうな部屋に、おっきな\nテレビとかスピーカーとか置いてるんです",
+      "target": "A huge room with a massive TV\nand giant speakers inside!",
+      "status": "translated",
+      "source_hash": 484140869,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_047_0003",
+      "source": "応援してもらえるのは嬉しいんですけど、\nやることが極端過ぎですぅ～～～<img id=\"emoji_00\"/>",
+      "target": "I'm glad he supports me, but he\ntakes things way too far～～～<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3934579795,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_048",
+      "source": "思ったよりも怖くなかったです",
+      "target": "Less scary than I thought",
+      "status": "translated",
+      "source_hash": 2577635576,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_048_0001",
+      "source": "歌織さんって、大人っぽくて素敵ですよね。\n私も見習おうと思ってるんです",
+      "target": "Kaori-san is so mature and lovely.\nI want to follow her example.",
+      "status": "translated",
+      "source_hash": 3509760235,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_048_0002",
+      "source": "それでこの前、歌織さんの趣味……乗馬を\n教えてもらったんですけど……",
+      "target": "So the other day, she taught me\nher hobby… horseback riding…",
+      "status": "translated",
+      "source_hash": 3753307743,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_048_0003",
+      "source": "わたし、ちゃんとお馬さんに乗れたんです！\nすごく楽しかったなぁ～<img id=\"emoji_03\"/>",
+      "target": "And I actually rode a real horse!\nIt was so much fun～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 598430136,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_049",
+      "source": "励まされますぅ",
+      "target": "It encourages me～",
+      "status": "translated",
+      "source_hash": 3798126343,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_049_0001",
+      "source": "この前、駅のホームでルミナスの\n宣伝ポスターを見かけました",
+      "target": "I spotted a LUMINOUS promo poster\non the train platform recently.",
+      "status": "translated",
+      "source_hash": 323819847,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_049_0002",
+      "source": "私がポスターになってるの、\nちょっとだけ恥ずかしいですけど……",
+      "target": "Seeing myself on a poster is\nstill a little embarrassing, but…",
+      "status": "translated",
+      "source_hash": 3044844696,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_049_0003",
+      "source": "同時に、嬉しさも感じたんです。\nそれに、元気も湧いてきました～！",
+      "target": "It made me really happy too,\nand filled me with energy～!",
+      "status": "translated",
+      "source_hash": 2946322471,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_050",
+      "source": "学校のことです",
+      "target": "About school",
+      "status": "translated",
+      "source_hash": 3820189724,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_050_0001",
+      "source": "英語の授業が難しくなってきてて、もっと\nちゃんと理解しなきゃと思ってるんです",
+      "target": "English class is getting harder,\nand I want to understand it well.",
+      "status": "translated",
+      "source_hash": 3061586116,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_050_0002",
+      "source": "テストを乗り切るだけじゃなくて、\nそのあとも使っていけるものですし……",
+      "target": "Not just for passing tests—it's\nsomething useful afterward too…",
+      "status": "translated",
+      "source_hash": 3012946644,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_050_0003",
+      "source": "プロデューサーは海外に行ってましたよね。\n今度、英語のコツを教えてくれませんか？",
+      "target": "You lived overseas, Producer.\nCould you teach me English tips?",
+      "status": "translated",
+      "source_hash": 3281104153,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_051",
+      "source": "身近な場所",
+      "target": "A nearby spot",
+      "status": "translated",
+      "source_hash": 1240476514,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_051_0001",
+      "source": "プロデューサー、知ってますか？\n事務所の近くに素敵な場所があるんです",
+      "target": "Did you know, Producer? There's\na lovely spot near the office.",
+      "status": "translated",
+      "source_hash": 3058155396,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_051_0002",
+      "source": "イチョウ並木が綺麗な通りで、人が少ない\n時間だと、すごく幻想的なんですよ<img id=\"emoji_03\"/>",
+      "target": "A street lined with ginkgo trees—\nwhen it's quiet, it's magical!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 287429826,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_051_0003",
+      "source": "今度場所を教えますから、\nよかったら寄り道してみてくださいね",
+      "target": "I'll show you where it is soon,\nso stop by sometime if you'd like.",
+      "status": "translated",
+      "source_hash": 2898219246,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_052",
+      "source": "大丈夫でしょうか",
+      "target": "Are you doing okay?",
+      "status": "translated",
+      "source_hash": 682100484,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_052_0001",
+      "source": "プロデューサー、最近忙しいですか？\nお仕事、いつも大変そうですよね",
+      "target": "Have you been busy, Producer?\nWork always looks so hectic.",
+      "status": "translated",
+      "source_hash": 3411237629,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_052_0002",
+      "source": "私たちの為に頑張ってくれてるのは\n分かってるんですけど、心配です<img id=\"emoji_04\"/>",
+      "target": "I know you're working hard for\nus, but I still get worried…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3714348955,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_052_0003",
+      "source": "お茶ならいつでも淹れますから、\nたまには事務所でゆっくりしてくださいね",
+      "target": "I'll brew you tea anytime, so\nplease relax at the office too.",
+      "status": "translated",
+      "source_hash": 2842843995,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_053",
+      "source": "お仕事で",
+      "target": "For work",
+      "status": "translated",
+      "source_hash": 571435973,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_053_0001",
+      "source": "子供の頃に行った遊園地に行きました。\nすごく懐かしい気分になっちゃいました<img id=\"emoji_03\"/>",
+      "target": "I visited the amusement park I\nwent to as a kid—so nostalgic!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2539903810,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_053_0002",
+      "source": "今度、遊びに行こうかと思ってるんです\nけど……い、一緒にどうですか？",
+      "target": "I was thinking of going back for\nfun soon… w-would you come too?",
+      "status": "translated",
+      "source_hash": 675888384,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_053_0003",
+      "source": "返事は会った時でいいので、考えておいて\nもらえると……お、お願いしますぅ～～～！",
+      "target": "You can answer when we meet,\nso please think about it～～～!",
+      "status": "translated",
+      "source_hash": 3876928900,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_054",
+      "source": "新しい挑戦です",
+      "target": "A brand-new challenge",
+      "status": "translated",
+      "source_hash": 1201225956,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_054_0001",
+      "source": "プロデューサー、お疲れさまです。\n雪歩です",
+      "target": "Great work today, Producer.\nIt's Yukiho.",
+      "status": "translated",
+      "source_hash": 117105915,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_054_0002",
+      "source": "最近、コラムの取材でいろんなところに\n行ってるんです",
+      "target": "Lately I've been visiting lots of\nplaces for column research.",
+      "status": "translated",
+      "source_hash": 1961467113,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_054_0003",
+      "source": "今回は鎌倉に行ってきました<img id=\"emoji_00\"/>",
+      "target": "This time I went to Kamakura!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3733525436,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_054_0004",
+      "source": "それで、神社仏閣を回っている途中で、\n新しい挑戦をしてみたんです",
+      "target": "While visiting shrines and\ntemples, I tried something new.",
+      "status": "translated",
+      "source_hash": 3785723415,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_054_0005",
+      "source": "なんと……俳句を詠んでみました<img id=\"emoji_06\"/>",
+      "target": "Believe it or not… I composed\na haiku!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 2098505123,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_054_0006",
+      "source": "今度のコラムに掲載しようと思います",
+      "target": "I plan to put it in my next\ncolumn.",
+      "status": "translated",
+      "source_hash": 3946729972,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_054_0007",
+      "source": "新しい挑戦をするのって、\n私にもコラムにも、いい刺激になりそうです",
+      "target": "Trying new things feels like great\ninspiration for me and my column.",
+      "status": "translated",
+      "source_hash": 1501751804,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_055",
+      "source": "プロデューサーもぜひ",
+      "target": "Please try them, Producer",
+      "status": "translated",
+      "source_hash": 684625193,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_055_0001",
+      "source": "プロデューサー、こんばんは。\nコラムの取材の話です",
+      "target": "Good evening, Producer.\nAbout my column research…",
+      "status": "translated",
+      "source_hash": 1409196267,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_055_0002",
+      "source": "今回はいちご狩りについてのコラムを\n書こうと思って、さっそく体験してきました",
+      "target": "I wanted to write about strawberry\npicking, so I went to try it!",
+      "status": "translated",
+      "source_hash": 791444001,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_055_0003",
+      "source": "やっぱり、新鮮だと味が全然違いますね",
+      "target": "Freshly picked ones really do\ntaste completely different.",
+      "status": "translated",
+      "source_hash": 2544663023,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_055_0004",
+      "source": "まるで、女の子の複雑な気持ちがそのまま\n果実になったような甘酸っぱさで……",
+      "target": "Sweet and tart, like a girl's\ncomplex feelings turned to fruit…",
+      "status": "translated",
+      "source_hash": 1019391012,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_055_0005",
+      "source": "ちょっぴり切ない文章が\n書けそうな気がしますぅ<img id=\"emoji_05\"/>",
+      "target": "I feel like I can write a slightly\nbittersweet piece～<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2072282652,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_055_0006",
+      "source": "お土産にいちごを買ったので、\nプロデューサーもぜひ食べてみてくださいね",
+      "target": "I bought strawberries as a gift,\nso please eat some too, Producer.",
+      "status": "translated",
+      "source_hash": 2263563213,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_056",
+      "source": "不思議な景色でした",
+      "target": "A mysterious view",
+      "status": "translated",
+      "source_hash": 1938321397,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_056_0001",
+      "source": "コラムの取材に行ってきました<img id=\"emoji_00\"/>",
+      "target": "I went out for column research!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2991730991,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_056_0002",
+      "source": "目的はある有名な海岸です。\n何が有名かというと……",
+      "target": "My destination was a famous coast.\nWhat makes it famous is…",
+      "status": "translated",
+      "source_hash": 3700916308,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_056_0003",
+      "source": "信じられないかもしれませんけど、\n海の中に電柱が立ってるんです",
+      "target": "You might not believe it, but\nutility poles stand in the sea!",
+      "status": "translated",
+      "source_hash": 74445403,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_056_0004",
+      "source": "驚きましたか？",
+      "target": "Surprised?",
+      "status": "translated",
+      "source_hash": 773920023,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_056_0005",
+      "source": "今は使われていないらしくて、\n不思議な寂しさがありました",
+      "target": "They aren't used anymore, giving\nthem a strange, lonely beauty.",
+      "status": "translated",
+      "source_hash": 1904058952,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_056_0006",
+      "source": "いつかは撤去されちゃうかもですけど、\nコラムの中にあの景色を残そうと思います",
+      "target": "They may be removed someday, so\nI'll preserve them in my column.",
+      "status": "translated",
+      "source_hash": 993584951,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_057",
+      "source": "また新たな挑戦です",
+      "target": "Another new challenge",
+      "status": "translated",
+      "source_hash": 69365679,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_057_0001",
+      "source": "プロデューサー、雪歩です",
+      "target": "Producer, it's Yukiho.",
+      "status": "translated",
+      "source_hash": 2821413439,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_057_0002",
+      "source": "お仕事が終わったあと、コラムの\n取材も兼ねてお台場で遊んできました",
+      "target": "After work, I hung out in Odaiba\nwhile doing column research.",
+      "status": "translated",
+      "source_hash": 4009288306,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_057_0003",
+      "source": "甘奈ちゃんと甜花ちゃんの二人と\n一緒に、ショッピングモールに行ったんです",
+      "target": "I went to a shopping mall with\nAmana-chan and Tenka-chan.",
+      "status": "translated",
+      "source_hash": 2258296134,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_057_0004",
+      "source": "普段はあんまり行かないんですけど、\nすごいところでした……<img id=\"emoji_00\"/>",
+      "target": "I rarely visit places like that,\nand it was amazing…<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1885439696,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_057_0005",
+      "source": "建物の中なのに、ヨーロッパの街みたいに\nなっているところがあったんです",
+      "target": "Even indoors, there was an area\nstyled like a European town!",
+      "status": "translated",
+      "source_hash": 361107882,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_057_0006",
+      "source": "あの景色を表すためにも、今度は\n英語の文章に挑戦してみようと思いますぅ<img id=\"emoji_06\"/>",
+      "target": "To capture that view, I'll try\nwriting a bit in English too～<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 4134767923,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_058",
+      "source": "癒やされてきましたぁ",
+      "target": "Feeling refreshed～",
+      "status": "translated",
+      "source_hash": 192705340,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_058_0001",
+      "source": "この前、コラムの取材に行ってきました<img id=\"emoji_03\"/>",
+      "target": "I went for column research again!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3974319174,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_058_0002",
+      "source": "今回は滝を見に行ったんです",
+      "target": "This time I went to see a\nwaterfall.",
+      "status": "translated",
+      "source_hash": 623629109,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_058_0003",
+      "source": "大自然って、ダメダメな私でも\n受け入れてくれるような包容力があって",
+      "target": "Nature feels so vast, like it\naccepts even hopeless old me…",
+      "status": "translated",
+      "source_hash": 272844225,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_058_0004",
+      "source": "すごく安心しますよね……",
+      "target": "It puts my heart right at ease…",
+      "status": "translated",
+      "source_hash": 479915747,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_058_0005",
+      "source": "私もマイナスイオンをたくさん浴びて、\n癒やしてもらっちゃいました<img id=\"emoji_05\"/>",
+      "target": "I soaked up tons of negative ions\nand felt completely refreshed!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3069964520,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_058_0006",
+      "source": "この優しくて元気を与えるような感じを、\n上手く文章で表現できるように",
+      "target": "So I can capture that gentle,\nuplifting feeling in my writing,",
+      "status": "translated",
+      "source_hash": 647659535,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_058_0007",
+      "source": "これからも頑張っていきますね<img id=\"emoji_05\"/>",
+      "target": "I'll keep doing my best!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3257929796,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_059",
+      "source": "取材のはずが……",
+      "target": "Meant to be research…",
+      "status": "translated",
+      "source_hash": 3847088883,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_059_0001",
+      "source": "今回のコラム取材は浅草でした<img id=\"emoji_05\"/>",
+      "target": "This time my column research\nwas in Asakusa!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2920348556,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_059_0002",
+      "source": "鎌倉の時と同じように、お寺の取材を\nしようと思ってたんですけど……",
+      "target": "Just like Kamakura, I planned to\ncover the temples, except…",
+      "status": "translated",
+      "source_hash": 3514067643,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_059_0003",
+      "source": "実は、行く前に紬ちゃんが\nおすすめの甘味処を教えてくれたんです",
+      "target": "Before I left, Tsumugi-chan told\nme her favorite sweets shops.",
+      "status": "translated",
+      "source_hash": 4159282238,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_059_0004",
+      "source": "何軒か教えてもらったんですけど、\nそのお店がどこも素敵で……",
+      "target": "She recommended several, and\nevery single one was so lovely…",
+      "status": "translated",
+      "source_hash": 1920986734,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_059_0005",
+      "source": "気付いたら取材の時間が\nなくなっちゃいました<img id=\"emoji_04\"/>",
+      "target": "Before I knew it, I'd run out of\ntime for research!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1059751069,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_059_0006",
+      "source": "うぅ……反省ですぅ～～！\n今度はしっかり取材してきます！",
+      "target": "Uuu… I'm so sorry～～!\nI'll research properly next time!",
+      "status": "translated",
+      "source_hash": 3505688877,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_060",
+      "source": "新しいものも古いものも",
+      "target": "Both old and new",
+      "status": "translated",
+      "source_hash": 2683250151,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_060_0001",
+      "source": "コラムの取材で、\nちょっとめずらしい場所に行ってきました<img id=\"emoji_00\"/>",
+      "target": "I visited a rather unusual place\nfor column research!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1429523691,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_060_0002",
+      "source": "……横須賀にある小さな島です",
+      "target": "…A small island in Yokosuka.",
+      "status": "translated",
+      "source_hash": 4080146196,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_060_0003",
+      "source": "その島は、昔は要塞として\n使われていたそうなんですよ",
+      "target": "Apparently, that island used to\nbe a fortress long ago.",
+      "status": "translated",
+      "source_hash": 513163719,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_060_0004",
+      "source": "今でも当時の様子が感じられるくらい、\nいろんなものが残ってました……",
+      "target": "So many remnants from that era\nare still standing today…",
+      "status": "translated",
+      "source_hash": 3629196737,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_060_0005",
+      "source": "でも、たくさんの自然に包まれていて、\nとても荘厳な時の流れを感じて……",
+      "target": "Surrounded by lush nature, I felt\nthe solemn passage of time…",
+      "status": "translated",
+      "source_hash": 3542179882,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_060_0006",
+      "source": "独特の雰囲気に飲まれて、思わずその場で\nコラムを書いちゃってました<img id=\"emoji_05\"/>",
+      "target": "Swept up by the atmosphere, I\nwrote my column right on the spot!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2774286906,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_061",
+      "source": "夏らしい景色でした",
+      "target": "A summery view",
+      "status": "translated",
+      "source_hash": 171493773,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_061_0001",
+      "source": "ずいぶん暑くなってきましたね<img id=\"emoji_04\"/>",
+      "target": "It's gotten quite hot lately!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 597111919,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_061_0002",
+      "source": "コラムにも季節感を出したいので、\n夏ならではの場所に行ってきました",
+      "target": "To give my column a seasonal feel,\nI visited a classic summer spot.",
+      "status": "translated",
+      "source_hash": 682983444,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_061_0003",
+      "source": "神奈川にある有名なひまわり畑です<img id=\"emoji_00\"/>\n一面の黄色に圧倒されちゃいました",
+      "target": "A famous sunflower field in\nKanagawa!<img id=\"emoji_00\"/> Endless yellow!",
+      "status": "translated",
+      "source_hash": 3519631292,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_061_0004",
+      "source": "ひまわりっていつもまっすぐ上を向いてて、\nすごく前向きですよね",
+      "target": "Sunflowers always face straight\nup—they look so positive.",
+      "status": "translated",
+      "source_hash": 1315905230,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_061_0005",
+      "source": "なんだか元気をもらえるっていうか、\n私もちょっとだけ前向きになれました",
+      "target": "They gave me energy and made me\nfeel a bit more positive too.",
+      "status": "translated",
+      "source_hash": 2226790541,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_061_0006",
+      "source": "今なら、いつもよりも元気な文章が\n書けるような気がします<img id=\"emoji_06\"/>",
+      "target": "Right now I think I can write an\nextra cheerful column!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1686603522,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_062",
+      "source": "見たことありますか？",
+      "target": "Have you ever seen it?",
+      "status": "translated",
+      "source_hash": 2500721388,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_062_0001",
+      "source": "プロデューサーは、\n富士山に登ったことありますか<img id=\"emoji_02\"/>",
+      "target": "Producer, have you ever climbed\nMt. Fuji?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2757625663,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_062_0002",
+      "source": "実はこの前、\nコラムの取材で箱根に行ったんです",
+      "target": "I went to Hakone for column\nresearch the other day.",
+      "status": "translated",
+      "source_hash": 4164711256,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_062_0003",
+      "source": "芦ノ湖も感動したんですけど、なにより\nいつもより富士山がすごく近くて",
+      "target": "Lake Ashi moved me, and above all,\nMt. Fuji was so much closer!",
+      "status": "translated",
+      "source_hash": 2636827994,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_062_0004",
+      "source": "富士山って、\nあんなに大きかったんですね<img id=\"emoji_00\"/>",
+      "target": "I never realized Mt. Fuji was\nthat massive!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3889140110,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_062_0005",
+      "source": "空の青さや雲の白さ、\nこことは違って見えるのかなぁ……",
+      "target": "Do the blue sky and white clouds\nlook different up there…?",
+      "status": "translated",
+      "source_hash": 2032295173,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_062_0006",
+      "source": "あの大きさを表現できるよう、壮大で\nドラマチックなコラムを書いてみますね<img id=\"emoji_05\"/>",
+      "target": "To capture that scale, I'll write\na grand, dramatic column!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1032058184,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_063",
+      "source": "これもコラムの一面です",
+      "target": "Another side of my column",
+      "status": "translated",
+      "source_hash": 196527666,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_063_0001",
+      "source": "プロデューサー、お疲れさまです。\n雪歩です",
+      "target": "Great work today, Producer.\nIt's Yukiho.",
+      "status": "translated",
+      "source_hash": 117105915,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_063_0002",
+      "source": "またコラムの取材で素敵な場所に\n行ってきました",
+      "target": "I visited another lovely spot\nfor column research.",
+      "status": "translated",
+      "source_hash": 194875448,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_063_0003",
+      "source": "埼玉にある大きな公園で、\n特に彼岸花が有名なんだそうです<img id=\"emoji_05\"/>",
+      "target": "A big park in Saitama famous\nespecially for spider lilies!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1620816052,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_063_0004",
+      "source": "彼岸花って儚くて、見ているだけで\n創作意欲が刺激されちゃいました",
+      "target": "Spider lilies look so fleeting—\njust watching them inspired me.",
+      "status": "translated",
+      "source_hash": 1790464001,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_063_0005",
+      "source": "寂しげなのに惹きつけられる……\n人の気持ちって不思議ですね",
+      "target": "Melancholy yet captivating…\nHuman feelings are mysterious.",
+      "status": "translated",
+      "source_hash": 3626711207,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_064",
+      "source": "散策も兼ねて",
+      "target": "A little stroll too",
+      "status": "translated",
+      "source_hash": 1792044916,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_064_0001",
+      "source": "今回は横浜に行って来ました",
+      "target": "This time I went to Yokohama.",
+      "status": "translated",
+      "source_hash": 1664598470,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_064_0002",
+      "source": "港町を散策しながら、コラムの文章を\n考えようと思ってたんです",
+      "target": "I planned to stroll the port town\nwhile drafting my column, but…",
+      "status": "translated",
+      "source_hash": 612570863,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_064_0003",
+      "source": "でも途中で四条さんにばったり会って、\n一緒にラーメンを食べることになったんです<img id=\"emoji_05\"/>",
+      "target": "I bumped into Shijou-san and we\nended up eating ramen together!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1898151150,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_064_0004",
+      "source": "有名なラーメン屋さんが多いみたいで、\nおすすめのお店に案内してもらいました<img id=\"emoji_00\"/>",
+      "target": "There are lots of famous ramen\nshops—she guided me to a great one!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 920139511,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_064_0005",
+      "source": "一緒に食べたラーメン、\nすっごく美味しかったですぅ<img id=\"emoji_03\"/>",
+      "target": "The ramen we ate together was\nsooo delicious～<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1994130244,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_064_0006",
+      "source": "それに、また今度食べに行こうって\n言ってくれて、最高に幸せですぅ～～～<img id=\"emoji_01\"/>",
+      "target": "She even asked to go again soon!\nI'm the happiest ever～～～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1290858853,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_065",
+      "source": "たくさんの招き猫",
+      "target": "So many lucky cats",
+      "status": "translated",
+      "source_hash": 769089811,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_065_0001",
+      "source": "コラムの取材に行ってきました<img id=\"emoji_00\"/>",
+      "target": "I went out for column research!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2991730991,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_065_0002",
+      "source": "今回は都内のお寺です<img id=\"emoji_05\"/>",
+      "target": "This time to a temple in Tokyo!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4089515118,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_065_0003",
+      "source": "紅葉がとっても綺麗で、その場でいい詩が\n思い浮かんじゃいました<img id=\"emoji_03\"/>",
+      "target": "The autumn leaves were gorgeous,\nand a poem came right to me!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2488074077,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_065_0004",
+      "source": "でも、それより印象的だったのは\nたくさんの招き猫です<img id=\"emoji_00\"/>",
+      "target": "Even more striking, though, were\nall the beckoning lucky cats!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1782297748,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_065_0005",
+      "source": "小さい猫から大きな猫まで１０００匹近い\n招き猫がずらっと並んでるんです<img id=\"emoji_01\"/>",
+      "target": "Nearly 1,000 lucky cats, tiny to\nhuge, all lined up in rows!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2478460324,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_065_0006",
+      "source": "すごかったですぅ～。また今度\nみんなと行ってみようと思います<img id=\"emoji_05\"/>",
+      "target": "It was amazing～ I want to visit\nagain with everyone sometime!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1462983563,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_066",
+      "source": "夜の星空も素敵です",
+      "target": "Starry skies are lovely",
+      "status": "translated",
+      "source_hash": 2463246201,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_066_0001",
+      "source": "プロデューサー、聞いてもいいですか？",
+      "target": "Producer, may I ask something?",
+      "status": "translated",
+      "source_hash": 2797268672,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_066_0002",
+      "source": "澄み切った空に浮かぶ星々って、どうして\nあんなにロマンチックなんでしょうか",
+      "target": "Why are stars shining in a clear\nnight sky so romantic?",
+      "status": "translated",
+      "source_hash": 745329619,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_066_0003",
+      "source": "有名なプラネタリウムの施設に\n行ってきたんですけど、本当に綺麗で……",
+      "target": "I visited a famous planetarium,\nand it was truly breathtaking…",
+      "status": "translated",
+      "source_hash": 1509153344,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_066_0004",
+      "source": "お星さまがキラキラ瞬いてたの、\nまだ目に焼き付いちゃってます<img id=\"emoji_00\"/>",
+      "target": "The twinkling stars are still\nburned into my memory!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 93915408,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_066_0005",
+      "source": "昔の人が、星座に想いを馳せて物語を\n考えたのも納得でした",
+      "target": "I can see why ancient people\nwove stories from constellations.",
+      "status": "translated",
+      "source_hash": 2498225190,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_066_0006",
+      "source": "私も星の輝きに負けないくらい、\nロマンチックな文章を書こうと思います<img id=\"emoji_05\"/>",
+      "target": "I'll write a piece as romantic\nas the starlight itself!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1910445041,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_067",
+      "source": "思い出せないんですぅ",
+      "target": "I can't remember it～",
+      "status": "translated",
+      "source_hash": 2729210584,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_067_0001",
+      "source": "プロデューサー、温泉はお好きですか？",
+      "target": "Producer, do you like hot springs?",
+      "status": "translated",
+      "source_hash": 949020408,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_067_0002",
+      "source": "私は大好きです<img id=\"emoji_03\"/>\n寒い季節は特に恋しくなっちゃいます",
+      "target": "I love them!<img id=\"emoji_03\"/> Especially when\nthe weather gets cold.",
+      "status": "translated",
+      "source_hash": 129004809,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_067_0003",
+      "source": "だから、というわけではないんですけど、\n大型の温泉施設に行ってきました",
+      "target": "Not solely for that reason, but\nI visited a big hot spring resort.",
+      "status": "translated",
+      "source_hash": 2549129373,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_067_0004",
+      "source": "温泉に入ってリラックスしてると、\n詩も思い浮かびやすいんです",
+      "target": "Relaxing in a hot spring makes\npoems come to mind so easily.",
+      "status": "translated",
+      "source_hash": 3790566009,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_067_0005",
+      "source": "今回もいい文章をいくつか思いつきました<img id=\"emoji_00\"/>\nただ、温泉だったのでメモできなくて……",
+      "target": "I thought of great lines too!<img id=\"emoji_00\"/>\nCouldn't take notes in the bath…",
+      "status": "translated",
+      "source_hash": 1725260250,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_067_0006",
+      "source": "一つだけ、どうしても思い出せないんです。\nいい詩だったのに、残念ですぅ……",
+      "target": "There's one I just can't recall.\nIt was a great poem—what a shame～",
+      "status": "translated",
+      "source_hash": 73274090,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_068",
+      "source": "一人だとちょっと……",
+      "target": "Alone is a bit…",
+      "status": "translated",
+      "source_hash": 3730570150,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_068_0001",
+      "source": "最近、いろんなところで\nイルミネーションを見ますよね",
+      "target": "You see winter illuminations\neverywhere lately, don't you?",
+      "status": "translated",
+      "source_hash": 4066353558,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_068_0002",
+      "source": "コラムにも取り入れようと思って、\n都内の大きな公園で取材をしてきました<img id=\"emoji_03\"/>",
+      "target": "I went to a big Tokyo park to\ncover them for my column!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3402385268,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_068_0003",
+      "source": "ただ……綺麗な景色ではあったんですけど、\nカップルがとっても多くて<img id=\"emoji_04\"/>",
+      "target": "The view was gorgeous, though…\nthere were SO many couples!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 140146743,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_068_0004",
+      "source": "あの公園、デートスポットとしても\n有名だったみたいです",
+      "target": "Turns out that park is a famous\ndate spot too.",
+      "status": "translated",
+      "source_hash": 680710775,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_068_0005",
+      "source": "どのカップルも\nみんな幸せそうな笑顔でしたけど……",
+      "target": "Every couple had such happy\nsmiles on their faces, but…",
+      "status": "translated",
+      "source_hash": 490707258,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_068_0006",
+      "source": "見ているこっちが\n恥ずかしくなっちゃいました～<img id=\"emoji_04\"/>",
+      "target": "Just watching them made me get\nall embarrassed～<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3481912436,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_069",
+      "source": "違いがあるんです",
+      "target": "There's a difference!",
+      "status": "translated",
+      "source_hash": 3307516187,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_069_0001",
+      "source": "プロデューサーは、春と言われて\n何を思い浮かべますか？",
+      "target": "What comes to mind when you\nthink of spring, Producer?",
+      "status": "translated",
+      "source_hash": 2179086510,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_069_0002",
+      "source": "私はやっぱり新茶ですぅ<img id=\"emoji_03\"/>",
+      "target": "For me, it's first-flush tea～<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1646125658,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_069_0003",
+      "source": "あんまり知られてないかもですけど、\n実は新茶と他のお茶には違いがあって",
+      "target": "Not many people know, but\nfirst-flush tea is a bit different.",
+      "status": "translated",
+      "source_hash": 163916141,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_069_0004",
+      "source": "新茶の方が栄養が多くて、\n健康にいいんですよ<img id=\"emoji_05\"/>",
+      "target": "It has more nutrients and is\nextra good for your health!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2530905523,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_069_0005",
+      "source": "みんなが元気で過ごせるよう\n今度美味しい茶葉を持っていきますね",
+      "target": "I'll bring tasty tea leaves soon\nso everyone stays healthy.",
+      "status": "translated",
+      "source_hash": 3635109868,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_069_0006",
+      "source": "プロデューサーも、楽しみにしててください",
+      "target": "Look forward to it, Producer!",
+      "status": "translated",
+      "source_hash": 165836244,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_070",
+      "source": "小さい頃を思い出しました",
+      "target": "Reminded me of childhood",
+      "status": "translated",
+      "source_hash": 3776620076,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_070_0001",
+      "source": "プロデューサー、お疲れさまです",
+      "target": "Great work today, Producer.",
+      "status": "translated",
+      "source_hash": 3153354260,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_070_0002",
+      "source": "今日も暑かったので、お仕事のあとに\nルミナスのみんなとアイスを食べました",
+      "target": "It was hot again, so after work\nI ate ice cream with LUMINOUS.",
+      "status": "translated",
+      "source_hash": 223175154,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_070_0003",
+      "source": "それも、カップのじゃなくて\n棒アイスです<img id=\"emoji_05\"/>",
+      "target": "Not the cup kind—popsicles on a\nstick!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1187392105,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_070_0004",
+      "source": "棒アイスなんて小さい頃以来で、\nちょっと懐かしい気持ちになりました",
+      "target": "I hadn't had one since I was a\nkid; it felt so nostalgic.",
+      "status": "translated",
+      "source_hash": 92283193,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_070_0005",
+      "source": "しかもアタリが出たんです<img id=\"emoji_00\"/>",
+      "target": "And I got a winning stick!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 912118746,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_070_0006",
+      "source": "えへへ、すごくうれしかったです。\nみんなもすごくビックリしてました～",
+      "target": "Ehehe, I was so happy.\nEveryone was super surprised too～",
+      "status": "translated",
+      "source_hash": 3208734357,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_071",
+      "source": "おすすめのジャンル",
+      "target": "Recommended genres",
+      "status": "translated",
+      "source_hash": 911973317,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_071_0001",
+      "source": "この前、本屋さんで\n素敵な本を見つけたんです",
+      "target": "I found a wonderful book at the\nbookstore the other day.",
+      "status": "translated",
+      "source_hash": 975642402,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_071_0002",
+      "source": "ファンタジーの恋愛物で、\nシリーズが何冊も出てるんですよ<img id=\"emoji_05\"/>",
+      "target": "A fantasy romance with lots of\nvolumes in the series!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 101570340,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_071_0003",
+      "source": "レッスンやお仕事もありますから、\nほどほどにしなきゃって思ってるんですけど",
+      "target": "With lessons and work, I know I\nshould pace myself, but…",
+      "status": "translated",
+      "source_hash": 4073226319,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_071_0004",
+      "source": "つい先が気になって、\n夜遅くまで読んじゃってます<img id=\"emoji_04\"/>",
+      "target": "I'm so hooked on what's next,\nI stay up late reading!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 2857210716,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_071_0005",
+      "source": "プロデューサーは普段、\nどんな本を読みますか？",
+      "target": "What kinds of books do you\nusually read, Producer?",
+      "status": "translated",
+      "source_hash": 1702659700,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_071_0006",
+      "source": "よかったら今度、教えてください～",
+      "target": "Please tell me sometime～",
+      "status": "translated",
+      "source_hash": 1244025518,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_072",
+      "source": "事務所に行った時に……",
+      "target": "When I go to the office…",
+      "status": "translated",
+      "source_hash": 3727555794,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_072_0001",
+      "source": "あっという間に冬ですね。\n急に寒い日が多くなった気がします",
+      "target": "Winter arrived in a blink.\nSo many chilly days all at once.",
+      "status": "translated",
+      "source_hash": 2899030960,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_072_0002",
+      "source": "体を冷やさないように、今日はルミナスの\nみんなと服を見に行ってきました<img id=\"emoji_03\"/>",
+      "target": "To stay warm, I went clothes\nshopping with LUMINOUS today!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2686319927,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_072_0003",
+      "source": "その帰り道に、すごく素敵なマグカップを\n見つけたんです",
+      "target": "On the way home, I spotted a\nreally lovely mug.",
+      "status": "translated",
+      "source_hash": 2166661485,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_072_0004",
+      "source": "いつも頑張ってるプロデューサーへの\nお礼になったらって思って",
+      "target": "I thought it'd make a nice gift\nfor all your hard work, Producer,",
+      "status": "translated",
+      "source_hash": 2446591226,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_072_0005",
+      "source": "つい買っちゃいました",
+      "target": "I went ahead and bought it.",
+      "status": "translated",
+      "source_hash": 1160957130,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_072_0006",
+      "source": "私なんかが選んだものじゃ、\n趣味が合わないかもですけど",
+      "target": "Something picked by me might not\nmatch your taste, though…",
+      "status": "translated",
+      "source_hash": 2935122444,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_072_0007",
+      "source": "今度、渡してもいいでしょうか……<img id=\"emoji_04\"/>",
+      "target": "Would it be okay if I gave it\nto you next time…?<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3230715906,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_073",
+      "source": "成果が出てきた気がしますぅ",
+      "target": "I think it's paying off～",
+      "status": "translated",
+      "source_hash": 3081184470,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_073_0001",
+      "source": "プロデューサー、聞いてください<img id=\"emoji_00\"/>",
+      "target": "Listen to this, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2147270326,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_073_0002",
+      "source": "今日、体育の授業で\nバレーボールをしたんです",
+      "target": "Today we played volleyball in\nPE class at school.",
+      "status": "translated",
+      "source_hash": 605895034,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_073_0003",
+      "source": "そうしたら、前よりちゃんと動けて\n得点にも貢献できたんです<img id=\"emoji_05\"/>",
+      "target": "I moved way better than before\nand even scored points!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2569907204,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_073_0004",
+      "source": "これも、レッスンで体力がついたおかげ\nかもしれません",
+      "target": "Maybe it's thanks to building up\nstamina through lessons.",
+      "status": "translated",
+      "source_hash": 1535034809,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_073_0005",
+      "source": "今までは、運動会とかクラスのみんなの\n足を引っ張っちゃってましたけど",
+      "target": "Before, I always held my class\nback at sports days, but…",
+      "status": "translated",
+      "source_hash": 786983805,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_073_0006",
+      "source": "これからは、少しだけ役に立てそうな\n気がしますぅ<img id=\"emoji_05\"/>",
+      "target": "From now on, I feel like I can\nactually help out a little～<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2853736439,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_074",
+      "source": "ゆっくり見てみたいです",
+      "target": "Exploring at my own pace",
+      "status": "translated",
+      "source_hash": 3518785156,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_074_0001",
+      "source": "私、電車の乗り換えって\nけっこう手間取っちゃう方なんですぅ",
+      "target": "I'm usually pretty clumsy with\ntrain transfers～",
+      "status": "translated",
+      "source_hash": 267085944,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_074_0002",
+      "source": "でも、この前事務所までの乗り換えで\n近道を発見したんです<img id=\"emoji_00\"/>",
+      "target": "I just found a shortcut for my\ntransfer to the office, though!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1276325817,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_074_0003",
+      "source": "お休みの日に偶然通って、\nお散歩をしてたら見つけたんですよ<img id=\"emoji_05\"/>",
+      "target": "I happened to pass by on a walk\non my day off and spotted it!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1218855560,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_074_0004",
+      "source": "新しい事務所の周りも、\nまだまだ知らない場所だらけですよね",
+      "target": "There's still so much I don't\nknow around the new office.",
+      "status": "translated",
+      "source_hash": 3604472086,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_074_0005",
+      "source": "今度ゆっくりお散歩して、\n色々見つけてみようと思います",
+      "target": "I'll go for a leisurely stroll\nsoon and discover new places.",
+      "status": "translated",
+      "source_hash": 3867287361,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_074_0006",
+      "source": "よかったら、プロデューサーも一緒に\nお散歩しましょう",
+      "target": "If you'd like, let's go for a\nwalk together too, Producer.",
+      "status": "translated",
+      "source_hash": 2477506858,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_075",
+      "source": "素敵なことがありました",
+      "target": "Something lovely happened",
+      "status": "translated",
+      "source_hash": 1001766842,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_075_0001",
+      "source": "こんばんは。雪歩です",
+      "target": "Good evening. It's Yukiho.",
+      "status": "translated",
+      "source_hash": 4132548558,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_075_0002",
+      "source": "夕方にお茶菓子を買いに行ったら、\nお店の人に飴をもらっちゃいました",
+      "target": "When I bought tea sweets tonight,\nthe shopkeeper gave me candy.",
+      "status": "translated",
+      "source_hash": 3421018032,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_075_0003",
+      "source": "いつも買いに来てくれるからおまけだって\n言ってくれたんですぅ<img id=\"emoji_03\"/>",
+      "target": "They said it's a little bonus for\ncoming to shop so often～<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1681975652,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_075_0004",
+      "source": "ほんの小さなことですけど、\nこういうのって嬉しいですね",
+      "target": "It's just a tiny thing, but\nmoments like that feel so nice.",
+      "status": "translated",
+      "source_hash": 2181212539,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_075_0005",
+      "source": "なので、私も小さな幸せの\nお裾分けです",
+      "target": "So I'm sharing a bit of that\nsmall happiness with you.",
+      "status": "translated",
+      "source_hash": 1666560125,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_075_0006",
+      "source": "プロデューサーにも、何か\nいいことがありますように<img id=\"emoji_05\"/>",
+      "target": "I hope something good happens\nto you too, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4203367837,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_076",
+      "source": "将来のこと、考えちゃいました",
+      "target": "Thinking about the future",
+      "status": "translated",
+      "source_hash": 3537640456,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_076_0001",
+      "source": "今日は事務所に行かなかったので、\n家の防音室で自主レッスンをしていました",
+      "target": "I didn't go to the office today, so\nI did a solo lesson at home.",
+      "status": "translated",
+      "source_hash": 2433297253,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_076_0002",
+      "source": "レッスンはしっかりできたんですけど……",
+      "target": "The lesson went well, though…",
+      "status": "translated",
+      "source_hash": 3831279068,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_076_0003",
+      "source": "やっぱり、レッスンはみんなでした方が\n楽しいですね<img id=\"emoji_04\"/>",
+      "target": "Lessons really are way more fun\nwith everyone together.<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 2625378126,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_076_0004",
+      "source": "歌だけじゃなくて、なんでも一人で\nやるのは寂しいって感じちゃいました……",
+      "target": "Not just singing—doing anything\nall alone feels so lonely…",
+      "status": "translated",
+      "source_hash": 2505608094,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_076_0005",
+      "source": "そこで、ふと思ったんです。将来、\nもし家を出たらどうなっちゃうんだろうって",
+      "target": "Then I wondered what would happen\nif I ever moved out someday.",
+      "status": "translated",
+      "source_hash": 1907997675,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_076_0006",
+      "source": "私、一人暮らしなんて絶対に無理ですぅ！",
+      "target": "I could never live alone—no way～!",
+      "status": "translated",
+      "source_hash": 4215733214,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_076_0007",
+      "source": "プロデューサー。\n私、どうしたらいいんでしょうか……",
+      "target": "Producer.\nWhat on earth should I do…?",
+      "status": "translated",
+      "source_hash": 610700426,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_077",
+      "source": "教えてください！",
+      "target": "Please teach me!",
+      "status": "translated",
+      "source_hash": 2979839366,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_077_0001",
+      "source": "プロデューサーって、いつも\nいろんなお話に対応できますよね",
+      "target": "Producer, you can always handle\nany topic people bring up.",
+      "status": "translated",
+      "source_hash": 39789271,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_077_0002",
+      "source": "打ち合わせの時もそうですし、\nみんなと話してても……",
+      "target": "In meetings, and when chatting\nwith everyone too…",
+      "status": "translated",
+      "source_hash": 2164460586,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_077_0003",
+      "source": "そういう幅広い知識って、\nどうしたら身に付くんでしょう",
+      "target": "How do you build up such broad\nknowledge like that?",
+      "status": "translated",
+      "source_hash": 3288158816,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_077_0004",
+      "source": "本を読むとか……でしょうか？",
+      "target": "By reading books… maybe?",
+      "status": "translated",
+      "source_hash": 499023549,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_077_0005",
+      "source": "私もたくさん知識を身につけて、お仕事や\nコラムに活かせたらって思うんです<img id=\"emoji_06\"/>",
+      "target": "I want to learn lots too and use\nit for work and my column!<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 2625789500,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_077_0006",
+      "source": "よかったら、プロデューサーが\nどんな本を読んでいるか教えてください！",
+      "target": "If you don't mind, tell me what\nbooks you read, Producer!",
+      "status": "translated",
+      "source_hash": 4022660011,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_078",
+      "source": "睡眠は大切です",
+      "target": "Sleep is important",
+      "status": "translated",
+      "source_hash": 113578525,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_078_0001",
+      "source": "突然ですけど……プロデューサー、\n最近ちゃんと寝られてますか？",
+      "target": "Sudden question, Producer…\nHave you been sleeping well lately?",
+      "status": "translated",
+      "source_hash": 2598299337,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_078_0002",
+      "source": "忙しい日が続いてるので、\n少し心配しています<img id=\"emoji_04\"/>",
+      "target": "You've been so busy day after\nday, so I'm a little worried.<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3340779930,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_078_0003",
+      "source": "もし寝られないようでしたら\n寝る前に温かいものを飲んでください",
+      "target": "If you have trouble sleeping, try\na warm drink before bed.",
+      "status": "translated",
+      "source_hash": 1842986098,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_078_0004",
+      "source": "睡眠の質がよくなるって\nこの前読んだ本で知りました",
+      "target": "A book I read recently said it\nimproves your sleep quality.",
+      "status": "translated",
+      "source_hash": 2883017803,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_078_0005",
+      "source": "あ、でもお茶は逆効果なので、\nそれ以外のものにしてくださいね",
+      "target": "Oh, tea has the opposite effect,\nthough, so pick something else!",
+      "status": "translated",
+      "source_hash": 289032963,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_078_0006",
+      "source": "よかったら、試してみてください。\nおやすみなさい、プロデューサー<img id=\"emoji_05\"/>",
+      "target": "Give it a try if you'd like.\nGood night, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1803638696,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_079",
+      "source": "もし海外に行くなら",
+      "target": "If I ever go overseas",
+      "status": "translated",
+      "source_hash": 3305526135,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_079_0001",
+      "source": "プロデューサーは、\nもう一度海外に行きたいですか？",
+      "target": "Producer, do you want to go\noverseas again someday?",
+      "status": "translated",
+      "source_hash": 550266988,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_079_0002",
+      "source": "ちょっと気になったので、\n質問しちゃいました……",
+      "target": "I just got a little curious,\nso I thought I'd ask…",
+      "status": "translated",
+      "source_hash": 2928301279,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_079_0003",
+      "source": "海外ってどんなところなんでしょうか。\nやっぱり、日本とは違うのかな……",
+      "target": "What is it like overseas?\nReally different from Japan…?",
+      "status": "translated",
+      "source_hash": 1168981352,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_079_0004",
+      "source": "もし……あるかは分かりませんけど、\n私が海外でお仕事をする機会があったら",
+      "target": "I don't know if it'll ever happen,\nbut if I ever get to work overseas,",
+      "status": "translated",
+      "source_hash": 3768885944,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_079_0005",
+      "source": "その時は、プロデューサーに\nついてきてほしいなって……",
+      "target": "I'd really want you to come\nalong with me, Producer…",
+      "status": "translated",
+      "source_hash": 2001087796,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_079_0006",
+      "source": "も、もしもの時は、\nその……よろしくお願いしますぅ～！",
+      "target": "I-If that ever happens, um…\nplease come with me～!",
+      "status": "translated",
+      "source_hash": 2240837743,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_TITLE_0105_080",
+      "source": "ちゃんと進めているでしょうか",
+      "target": "Am I moving forward?",
+      "status": "translated",
+      "source_hash": 1309625709,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_080_0001",
+      "source": "私、これまでアイドルとしていろいろな\n経験をしてきたと思うんです",
+      "target": "I feel like I've gained all sorts\nof experience as an idol so far.",
+      "status": "translated",
+      "source_hash": 3162582984,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_080_0002",
+      "source": "でも、最近ちょっと気になることがあって",
+      "target": "Lately, though, something's been\non my mind…",
+      "status": "translated",
+      "source_hash": 2126067799,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_080_0003",
+      "source": "プロデューサーの考えるトップアイドルって\nどんなアイドルでしょうか<img id=\"emoji_02\"/>",
+      "target": "What kind of idol is a \"top idol\"\nin your eyes, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3865729775,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_080_0004",
+      "source": "私、ちゃんとそこに向かって進めてますか？",
+      "target": "Am I really moving forward\ntoward that goal?",
+      "status": "translated",
+      "source_hash": 3159911971,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_080_0005",
+      "source": "今更ですけど、\n改めて聞かせてもらえたら嬉しいです",
+      "target": "It's a bit late to ask, but I'd\nbe glad to hear your answer.",
+      "status": "translated",
+      "source_hash": 3614468880,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "idol_contact_chr_0105",
+      "key": "SNS_0105_080_0006",
+      "source": "その夢に向かって、プロデューサーと一緒に\nいつまでも進んで行きたいですから<img id=\"emoji_05\"/>",
+      "target": "I want to keep walking toward that\ndream with you forever, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 233895266,
+      "speaker": "雪歩"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "category": "commu_gameover_stage_cml_gameover_03_0000_00",
+  "description": "Extracted from UE4 Commu DataTable CML_GameOver_03_0000_00 (4 rows).",
+  "entries": [
+    {
+      "namespace": "CML_GameOver_03_0000_00",
+      "key": "CM_GameOver_03_0000_00_001",
+      "source": "選考ステージが上手くいかなかったようだね。\n君には期待していたのだが、残念な結果となった",
+      "target": "So the Selection Stage didn't go as hoped…\nI believed in you. This is a bitter outcome.",
+      "status": "translated",
+      "source_hash": 2009348153,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_03_0000_00",
+      "key": "CM_GameOver_03_0000_00_002",
+      "source": "『スターリットシーズン』は終了だ……。\n本日をもって、ルミナスは解散としよう",
+      "target": "Starlit Season is over…\nEffective today, LUMINOUS will be disbanded.",
+      "status": "translated",
+      "source_hash": 586851959,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_03_0000_00",
+      "key": "CM_GameOver_03_0000_00_003",
+      "source": "だが、みんなにとってもいい経験となったと思う。\n……もちろん君にもだ",
+      "target": "Still, I believe it was a good experience\nfor all. …And for you as well, of course.",
+      "status": "translated",
+      "source_hash": 2002936611,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_03_0000_00",
+      "key": "CM_GameOver_03_0000_00_004",
+      "source": "アイドルや関係者には私から謝罪しておこう。\n……ひどい顔をしている。君もしっかり休むといい",
+      "target": "I'll apologize to the idols and staff myself.\n…You look awful. Go get some proper rest.",
+      "status": "translated",
+      "source_hash": 2328152025,
+      "speaker": "高木"
+    }
+  ]
+}

@@ -1,0 +1,2364 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0109",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0109 (262 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_001",
+      "source": "このテレビ番組、７６．５ｋｍを駆け抜けろって……\n本当にこんな企画、響にできるのか？",
+      "target": "This TV show wants her to run 76.5 km…?\nCan Hibiki really pull off a stunt like this?",
+      "status": "translated",
+      "source_hash": 2613016475,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_002",
+      "source": "確かに大変そうだけど、大丈夫！\nどんな距離でも走り抜けてみせるぞ！",
+      "target": "Sure, it sounds tough, but I've got this!\nNo matter the distance, I'll run all the way!",
+      "status": "translated",
+      "source_hash": 442482972,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_003",
+      "source": "……響だったら、本当に完走しそうだな。\n少し変わったチャレンジにして、盛り上げてみようか",
+      "target": "…Knowing Hibiki, she might actually finish it.\nLet's add a fun twist to spice things up.",
+      "status": "translated",
+      "source_hash": 523229478,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_004",
+      "source": "少し変わったチャレンジ？\nどんなやり方で挑戦してみるの？",
+      "target": "A fun twist?\nHow are we gonna tackle it?",
+      "status": "translated",
+      "source_hash": 2616701546,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_005",
+      "source": "そうだな。せっかくの企画だから……",
+      "target": "Hmm. Since it's a special occasion…",
+      "status": "translated",
+      "source_hash": 152779587,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_006",
+      "source": "ハム蔵たちと走る",
+      "target": "Run with Hamuzo & friends",
+      "status": "translated",
+      "source_hash": 875474527,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_007",
+      "source": "普通にひとりで走る",
+      "target": "Just run it solo",
+      "status": "translated",
+      "source_hash": 2142022506,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_008",
+      "source": "他のアイドルと走る",
+      "target": "Run with other idols",
+      "status": "translated",
+      "source_hash": 285716807,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_009",
+      "source": "俺も一緒に走る",
+      "target": "Run alongside her myself",
+      "status": "translated",
+      "source_hash": 723470812,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_010",
+      "source": "それじゃ、ハム蔵たちを連れて、\n一緒に走ればいいんじゃないかな？",
+      "target": "Well, how about bringing Hamuzo and the others\nto run alongside you?",
+      "status": "translated",
+      "source_hash": 4267110171,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_011",
+      "source": "おおっ、それはナイスアイディアだぞ！\nきっと楽しいチャレンジになるよね",
+      "target": "Ooh, that's a great idea!\nThat'll make it way more fun!",
+      "status": "translated",
+      "source_hash": 3941831480,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_012",
+      "source": "よーし、じゃあ、早速準備してくる！\nハム蔵たち、みんなを集めて特訓開始さー！",
+      "target": "All right, I'll go get everything ready!\nGather 'round, Hamuzo—time for special training!",
+      "status": "translated",
+      "source_hash": 2067888147,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_013",
+      "source": "（その後、響は家族と共に７６．５ｋｍを見事\n完走し、家族との愛情と絆をお茶の間に届けた！）",
+      "target": "(Hibiki and her animal family finished the\n76.5 km run, sharing their bond with viewers!)",
+      "status": "translated",
+      "source_hash": 3423800292,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_014",
+      "source": "いや、やっぱり、響がひとりで走った方がいい。\nシンプルな方が喜ばれることもあるからな",
+      "target": "Actually, it's better if Hibiki runs solo.\nSometimes keeping it simple wins people over.",
+      "status": "translated",
+      "source_hash": 1336203149,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_015",
+      "source": "ふーん、そういうものなの？\n自分には分からないけど、それでやってみるさー",
+      "target": "Huh, is that how it goes?\nI don't really get it, but I'll give it a shot!",
+      "status": "translated",
+      "source_hash": 921608016,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_016",
+      "source": "やるからには、全力で走り抜いてみせるぞ！",
+      "target": "If I'm doing this, I'll give it my all\nand run straight to the finish!",
+      "status": "translated",
+      "source_hash": 3314996601,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_017",
+      "source": "（孤独に耐え、ひとりで走る孤高のランナーの姿は、\n多くの人に感動と勇気を与えることとなった！）",
+      "target": "(Braving the course all alone, the lone runner\nmoved and inspired countless viewers!)",
+      "status": "translated",
+      "source_hash": 1029376034,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_018",
+      "source": "それじゃあ、せっかくだし他のアイドルも誘って、\nみんなで走ってみるのはどうだ？",
+      "target": "In that case, why not invite the other idols\nand have everyone run together?",
+      "status": "translated",
+      "source_hash": 2732687693,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_019",
+      "source": "おおっ、それはナイスアイディアだぞ！\nみんなと一緒に走れるなんて、絶対楽しいさー！",
+      "target": "Ooh, that's a great idea!\nRunning with everyone is bound to be a blast!",
+      "status": "translated",
+      "source_hash": 1596315200,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_020",
+      "source": "ん……待てよ。みんなで走るには、みんなの\nスケジュールを合わせないといけないな……",
+      "target": "Wait… If everyone's gonna run together,\nI'll need to coordinate all their schedules…",
+      "status": "translated",
+      "source_hash": 1498926214,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_021",
+      "source": "ええっ！　そんな大事なことを忘れてたの！？\n今から、みんな集まってくれるといいんだけど……",
+      "target": "What?! You forgot something that important?!\nI sure hope everyone can still make it…",
+      "status": "translated",
+      "source_hash": 2200482025,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_022",
+      "source": "（結局、みんなのスケジュールの調整ができず、\n企画自体が延期になってしまった……）",
+      "target": "(In the end, we couldn't align everyone's\nschedules, and the segment got postponed…)",
+      "status": "translated",
+      "source_hash": 3131893622,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_023",
+      "source": "よし、それじゃあ俺が一緒に走ろう！",
+      "target": "All right, then I'll run alongside you!",
+      "status": "translated",
+      "source_hash": 3038637428,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_024",
+      "source": "プロデューサーが一緒に走ってくれるの！？\nそれなら今すぐ、１００本ダッシュの特訓だぞ！",
+      "target": "You're gonna run with me, Producer?!\nThen let's start training right now—100 sprints!",
+      "status": "translated",
+      "source_hash": 3466584665,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_025",
+      "source": "はぁはぁ……。ひ、響……！\nま、待ってくれ……。もう、足が……　",
+      "target": "*Pant, pant*… H-Hibiki…!\nW-Wait up… My legs are…!",
+      "status": "translated",
+      "source_hash": 356832399,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_026",
+      "source": "プロデューサー！　自分で言い出しといて、\n全然ついてこれてないじゃないかー！",
+      "target": "Producer! You're the one who offered,\nand you can't even keep up!",
+      "status": "translated",
+      "source_hash": 357215112,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_027",
+      "source": "（俺が響の足を引っ張ってしまい、\n企画自体を見直すことになってしまった……）",
+      "target": "(I ended up holding Hibiki back, and the whole\nsegment had to be reconsidered…)",
+      "status": "translated",
+      "source_hash": 1240335252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_028",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_A_01_00_029",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_001",
+      "source": "（故郷を紹介する番組に響が出演することになった。\n沖縄の魅力を紹介するチャンスだと張り切っている）",
+      "target": "(Hibiki's appearing on a hometown spotlight\nshow. She's pumped to share Okinawa's charms.)",
+      "status": "translated",
+      "source_hash": 4192456484,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_002",
+      "source": "う～ん……。沖縄にはイイところがいっぱい\nあるから、どこを紹介すればいいのか迷うぞ～",
+      "target": "Hmm… Okinawa has so many awesome spots,\nI can't decide which ones to talk about!",
+      "status": "translated",
+      "source_hash": 2260886133,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_003",
+      "source": "ねえ、プロデューサー。沖縄の何を話せば、\nみんなに魅力が伝わるのかな？",
+      "target": "Hey, Producer. What should I talk about\nto show everyone how great Okinawa is?",
+      "status": "translated",
+      "source_hash": 1439546192,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_004",
+      "source": "沖縄の魅力かぁ……。\nうーん、そうだなぁ……",
+      "target": "Okinawa's charms, huh…\nHmm, let's see…",
+      "status": "translated",
+      "source_hash": 3425107045,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_005",
+      "source": "食べ物について",
+      "target": "Talk about the food",
+      "status": "translated",
+      "source_hash": 2554688749,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_006",
+      "source": "海について",
+      "target": "Talk about the ocean",
+      "status": "translated",
+      "source_hash": 3999617967,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_007",
+      "source": "史跡について",
+      "target": "Talk about historic sites",
+      "status": "translated",
+      "source_hash": 4249277028,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_008",
+      "source": "天気について",
+      "target": "Talk about the weather",
+      "status": "translated",
+      "source_hash": 2283529002,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_009",
+      "source": "よし、沖縄の食べ物について話してみよう！",
+      "target": "Alright, try talking about Okinawan food!",
+      "status": "translated",
+      "source_hash": 3128328766,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_010",
+      "source": "うん、やっぱりそれがいいよね！\n自分、食べ物のことならいくらでも話せるさー",
+      "target": "Yeah, that's definitely the best pick!\nI could talk about food all day long!",
+      "status": "translated",
+      "source_hash": 2560976279,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_011",
+      "source": "はいさーい！　今日は沖縄の黒糖を使った、\nサーターアンダギーのお店を紹介するぞ！",
+      "target": "Haisai! Today I'm showing off a shop that makes\nsata andagi with Okinawan brown sugar!",
+      "status": "translated",
+      "source_hash": 1787343793,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_012",
+      "source": "（響の紹介したサーターアンダギーは大反響！\n問い合わせが殺到して、大ブームとなった！）",
+      "target": "(The sata andagi Hibiki featured was a massive\nhit! Orders poured in, sparking a huge craze!)",
+      "status": "translated",
+      "source_hash": 2334765306,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_013",
+      "source": "よし、沖縄の海について話してみよう",
+      "target": "Alright, try talking about Okinawa's ocean.",
+      "status": "translated",
+      "source_hash": 4234528060,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_014",
+      "source": "うん！　こっちの海にはない、\n沖縄の海の魅力をたっぷり伝えるね！",
+      "target": "Yeah! I'll share all the wonders of Okinawa's\nocean that you won't find anywhere else!",
+      "status": "translated",
+      "source_hash": 2053686334,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_015",
+      "source": "はいさーい！　沖縄には、なかなか見かけない\nカラフルで美味しい魚がいっぱいいるんだぞ！",
+      "target": "Haisai! Okinawa's waters are packed with rare,\ncolorful fish—and they're delicious, too!",
+      "status": "translated",
+      "source_hash": 611682766,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_016",
+      "source": "（響は地元ならではの知識を披露し、\n共演者の関心を集めることとなった！）",
+      "target": "(Hibiki showed off her local know-how and\ncaptivated all the other guests on set!)",
+      "status": "translated",
+      "source_hash": 1049809991,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_017",
+      "source": "よし、沖縄の史跡について話したらどうだ？\n観光スポット的なところはないのか？",
+      "target": "How about Okinawa's historic sites?\nAren't there some famous sightseeing spots?",
+      "status": "translated",
+      "source_hash": 2869050898,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_018",
+      "source": "史跡？　う～ん。沖縄の歴史についてなら、\n話せなくもないけど……。挑戦してみるね",
+      "target": "Historic sites? Hmm… I guess I know a bit\nabout Okinawan history… I'll give it a try.",
+      "status": "translated",
+      "source_hash": 262771212,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_019",
+      "source": "沖縄には『糸数城』『玉城城』があって、\n歴史ある史跡に触れ合える場所なんだぞ！",
+      "target": "Okinawa has Itokazu Castle and Tamagusuku\nCastle where you can feel the history!",
+      "status": "translated",
+      "source_hash": 278609154,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_020",
+      "source": "（響は沖縄の歴史について説明をしたが、\n慣れない話題のため、うまく話せなかった……）",
+      "target": "(Hibiki tried explaining Okinawa's history, but\nshe stumbled over the unfamiliar topic…)",
+      "status": "translated",
+      "source_hash": 1417530170,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_021",
+      "source": "じゃあ、沖縄の天気について話してみようか！\nそこから、沖縄についての話を広げるんだ",
+      "target": "Then how about talking about Okinawa's weather?\nYou can use that to branch out from there.",
+      "status": "translated",
+      "source_hash": 3297070719,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_022",
+      "source": "沖縄の天気？　何年も住んでたから、\n天気のことならいくらでも話せるぞ！",
+      "target": "Okinawa's weather? I lived there for years,\nso I could talk about it forever!",
+      "status": "translated",
+      "source_hash": 3625628375,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_023",
+      "source": "はいさーい！　沖縄はこっちと比べて、冬は暖かいし\n梅雨明けも早くて、住みやすいところさー",
+      "target": "Haisai! Okinawa's winters are warm, rainy\nseason ends early—it's a great place to live!",
+      "status": "translated",
+      "source_hash": 2782405553,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_024",
+      "source": "（……ただの沖縄の天気の紹介になってしまい、\n沖縄の魅力を全く伝えることはできなかった）",
+      "target": "(…It ended up as just a weather report,\nfailing to convey Okinawa's real appeal at all.)",
+      "status": "translated",
+      "source_hash": 3680554579,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_025",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_B_01_00_026",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_001",
+      "source": "（今日は『とびだせ動物ワールド』の撮影。\n今回は響の家族を紹介する予定だ）",
+      "target": "(Today's shoot is \"Jump Out! Animal World.\"\nWe plan to introduce Hibiki's animal family.)",
+      "status": "translated",
+      "source_hash": 3928762763,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_002",
+      "source": "まずは自分といつも一緒にいる、\nハムスターのハム蔵を紹介……",
+      "target": "First up, let me introduce my constant\ncompanion, my hamster Hamuzo—",
+      "status": "translated",
+      "source_hash": 209428942,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_003",
+      "source": "あっ、機材が倒れて……！\nあ、危ないっ……！！",
+      "target": "Whoa, the equipment's tipping—!\nL-Look out…!!",
+      "status": "translated",
+      "source_hash": 3756398247,
+      "speaker": "ＡＤ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_004",
+      "source": "がっしゃーん！！",
+      "target": "*CRASH!!*",
+      "status": "translated",
+      "source_hash": 3047889359
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_005",
+      "source": "ギュ！",
+      "target": "Squeak!",
+      "status": "translated",
+      "source_hash": 2802792362,
+      "speaker": "ハム蔵"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_006",
+      "source": "わっ！　は、ハム蔵～～！？\nどこに行くんだ～！？",
+      "target": "Whoa! H-Hamuzo—?!\nWhere are you going?!",
+      "status": "translated",
+      "source_hash": 389659982,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_007",
+      "source": "（まずい！\n音に驚いてハム蔵が逃げてしまった！）",
+      "target": "(Oh no!\nThe loud noise spooked Hamuzo and he bolted!)",
+      "status": "translated",
+      "source_hash": 4252461204,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_008",
+      "source": "（響はカメラの前から離れられない……！\nどうやってハム蔵を連れ戻せばいいだろう……？）",
+      "target": "(Hibiki can't step away from the cameras…!\nHow should I bring Hamuzo back?)",
+      "status": "translated",
+      "source_hash": 537015429,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_009",
+      "source": "おやつで誘き寄せる",
+      "target": "Lure him with snacks",
+      "status": "translated",
+      "source_hash": 2206826785,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_010",
+      "source": "響に任せる",
+      "target": "Leave it to Hibiki",
+      "status": "translated",
+      "source_hash": 3021240793,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_011",
+      "source": "呼びまわってみる",
+      "target": "Call out for him",
+      "status": "translated",
+      "source_hash": 3076169853,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_012",
+      "source": "自分で見つける",
+      "target": "Search for him myself",
+      "status": "translated",
+      "source_hash": 1335164530,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_013",
+      "source": "（ハム蔵はヒマワリの種が好きだったな。\n用意しておいたおやつで……）",
+      "target": "(Hamuzo loves sunflower seeds, right?\nWith the treats I packed just in case…)",
+      "status": "translated",
+      "source_hash": 3519415203,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_014",
+      "source": "ギュ～♪",
+      "target": "Squee～♪",
+      "status": "translated",
+      "source_hash": 163656627,
+      "speaker": "ハム蔵"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_015",
+      "source": "（おっ、きたきた。おやつ作戦は成功だ！\nこれで撮影は無事に続行できそうだな！）",
+      "target": "(Aha, here he comes! Operation Snack worked!\nLooks like the shoot can go on smoothly now!)",
+      "status": "translated",
+      "source_hash": 949466695,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_016",
+      "source": "プロデューサー、さっきはありがとう！\nおかげで、すっごく助かったぞ！",
+      "target": "Producer, thanks for earlier!\nYou really saved the day!",
+      "status": "translated",
+      "source_hash": 1315268997,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_017",
+      "source": "それにハム蔵の好物、覚えててくれたんだね！\n自分、すっごくうれしいさー！",
+      "target": "Plus, you remembered Hamuzo's favorite treat!\nThat makes me super happy!",
+      "status": "translated",
+      "source_hash": 33504537,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_018",
+      "source": "（撮影も無事に終わり、\n響からの信頼も勝ち取れたぞ）",
+      "target": "(The shoot wrapped up without a hitch,\nand I earned even more of Hibiki's trust.)",
+      "status": "translated",
+      "source_hash": 2235761540,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_019",
+      "source": "（いや、ここは余計なことをせずに響に任せよう）",
+      "target": "(No, I shouldn't meddle—let's\nleave it to Hibiki.)",
+      "status": "translated",
+      "source_hash": 1689777143,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_020",
+      "source": "なんくるないさー。ハム蔵は、ちょっとだけ\n驚いただけだぞ。ほら、怖くないから出ておいでー",
+      "target": "No worries! Hamuzo just got a tiny fright.\nCome on out, buddy—nothing to be scared of!",
+      "status": "translated",
+      "source_hash": 1225391618,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_021",
+      "source": "ギュ～？",
+      "target": "Squeak～?",
+      "status": "translated",
+      "source_hash": 3614993826,
+      "speaker": "ハム蔵"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_022",
+      "source": "（おっ……ハム蔵が出てきたぞ！\nやっぱり響の言うことはちゃんと聞くんだな）",
+      "target": "(Whoa… Hamuzo came right back out!\nHe really listens to everything Hibiki says.)",
+      "status": "translated",
+      "source_hash": 3467061344,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_023",
+      "source": "この子がハム蔵だぞ！\n少し臆病だけど、とってもしっかり者なんだ！",
+      "target": "Everyone, this is Hamuzo!\nHe gets spooked easily, but he's super reliable!",
+      "status": "translated",
+      "source_hash": 399775943,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_024",
+      "source": "（おお、感動の再会！　これは撮れ高ありそうだ。\nやっぱり響に任せて正解だったな）",
+      "target": "(What a heartwarming reunion! Great footage,\ntoo. Leaving it to Hibiki was the right call.)",
+      "status": "translated",
+      "source_hash": 3264175926,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_025",
+      "source": "（よし、ここは俺がハム蔵を呼び出すしかない）",
+      "target": "(Alright, I just have to\ncall Hamuzo out myself.)",
+      "status": "translated",
+      "source_hash": 3437426380,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_026",
+      "source": "おーい、ハム蔵ー。\nあ、いたいた！　響ー、いたぞーー！！",
+      "target": "Heeey, Hamuzooo!\nOh, there he is! Hibikiii, I found hiiim!!",
+      "status": "translated",
+      "source_hash": 2876153202,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_027",
+      "source": "ちょっ、ちょっと……プロデューサー！\nそんな大声を出したら……",
+      "target": "W-Wait… Producer!\nIf you yell that loud—",
+      "status": "translated",
+      "source_hash": 3996651541,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_028",
+      "source": "ちょっとちょっと、困るよ！\n君の声、思いっきり入っちゃってるから！",
+      "target": "Hey, hey, cut that out! Your voice came\nthrough loud and clear on the mic!",
+      "status": "translated",
+      "source_hash": 1471495413,
+      "speaker": "番組ディレクター"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_029",
+      "source": "プロデューサー、収録中に大声を出すなんて……。\nハム蔵探すのに、必死になりすぎちゃったんだね……",
+      "target": "Producer, shouting during filming like that…\nYou got too carried away looking for him…",
+      "status": "translated",
+      "source_hash": 1847431261,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_030",
+      "source": "（俺の声のせいで撮影は中断……。\nいろんな人に迷惑をかけてしまった）",
+      "target": "(My yelling brought the shoot to a halt…\nI caused trouble for everyone on set.)",
+      "status": "translated",
+      "source_hash": 3846507673,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_031",
+      "source": "（仕方ない、俺が見つけ出すしかない）",
+      "target": "(No choice—I'll have to track him down myself.)",
+      "status": "translated",
+      "source_hash": 2211461720,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_032",
+      "source": "（ここにもいない、ここにも……！\nいったいどこに……）",
+      "target": "(Not here, not over there either…!\nWhere could he have gone…?)",
+      "status": "translated",
+      "source_hash": 2281824532,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_033",
+      "source": "ぷ、プロデューサー！\nこっちに来ちゃダメだって！？",
+      "target": "P-Producer!\nYou can't come over here—!",
+      "status": "translated",
+      "source_hash": 2253776386,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_034",
+      "source": "ちょっとちょっと君、困るよ！\n思いっきりカメラに映り込んじゃってるじゃない！",
+      "target": "Hey, hey, buddy, come on!\nYou walked right into the middle of the shot!",
+      "status": "translated",
+      "source_hash": 1723676449,
+      "speaker": "番組ディレクター"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_035",
+      "source": "プロデューサー……。\n収録が始めからやり直しになっちゃったぞ……",
+      "target": "Producer…\nNow we have to start the whole shoot over…",
+      "status": "translated",
+      "source_hash": 32154309,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_036",
+      "source": "（結局、俺のせいで番組はめちゃくちゃ……。\nディレクターに怒られてしまった）",
+      "target": "(I ruined the shoot because of my blunder…\nAnd got an earful from the director.)",
+      "status": "translated",
+      "source_hash": 2216635664,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_037",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "workchr_0109_C_01_00_038",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_001",
+      "source": "（響がダンスの自主レッスンをしていると聞き、\n見学に来てみたのだが……）",
+      "target": "(I heard Hibiki was doing a solo dance Lesson,\nso I stopped by to watch, but…)",
+      "status": "translated",
+      "source_hash": 1523000558,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_002",
+      "source": "あっ、お疲れ様、プロデューサー。もしかして、\n自分のカンペキなダンスを見に来たの？",
+      "target": "Oh, hey, Producer! Good work today. Did you\ncome to check out my perfect dance moves?",
+      "status": "translated",
+      "source_hash": 1710758769,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_003",
+      "source": "ああ、響のダンスは上手だからな。\nみんなの指導をするのに、すごく参考になるよ",
+      "target": "Yeah, your dance skills are top-notch.\nWatching you helps me coach everyone else, too.",
+      "status": "translated",
+      "source_hash": 1189345441,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_004",
+      "source": "ま、自分はアレが違うからね、アレが。\nもちろんプロデューサーは分かってるでしょ？",
+      "target": "Well, I've got that special something, right?\nOf course you know what I mean, Producer!",
+      "status": "translated",
+      "source_hash": 3466069157,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_005",
+      "source": "（うーん、アレってなんだろう？）",
+      "target": "(Hmm… What's that \"something\" she means?)",
+      "status": "translated",
+      "source_hash": 2021130355,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_006",
+      "source": "気持ち",
+      "target": "Your feelings",
+      "status": "translated",
+      "source_hash": 2292114931,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_007",
+      "source": "リズム感",
+      "target": "Sense of rhythm",
+      "status": "translated",
+      "source_hash": 1836887215,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_008",
+      "source": "運動神経",
+      "target": "Athletic reflexes",
+      "status": "translated",
+      "source_hash": 3263281013,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_009",
+      "source": "アレって、\nダンスをする時の気持ちのことだろう？",
+      "target": "That \"something\" is the feeling you put into\nyour dance, right?",
+      "status": "translated",
+      "source_hash": 3899911162,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_010",
+      "source": "そう、その通りだぞ！　自分、気持ちを込めた\nダンスなら、誰にも負けないさー！",
+      "target": "Bingo, you nailed it! When it comes to putting\nheart into a dance, I won't lose to anyone!",
+      "status": "translated",
+      "source_hash": 3125928273,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_011",
+      "source": "アレって、\nもしかしてリズム感のことか？",
+      "target": "Could that \"something\" be\nyour sense of rhythm?",
+      "status": "translated",
+      "source_hash": 1447722920,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_012",
+      "source": "リズム感は大切さー。\nだけど、やっぱり気持ちが大事だぞ！",
+      "target": "Rhythm's important and all, sure. But what\nreally matters is putting heart into it!",
+      "status": "translated",
+      "source_hash": 122602951,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_013",
+      "source": "アレか……運動神経のことか？",
+      "target": "That \"something\"… Your athletic reflexes?",
+      "status": "translated",
+      "source_hash": 4193389916,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_014",
+      "source": "自分、運動は得意だけど、そうじゃなくて！\n気持ちが大事なんだってば！",
+      "target": "I mean, I'm athletic, yeah, but not that!\nI'm talking about putting your heart into it!",
+      "status": "translated",
+      "source_hash": 3589973470,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_015",
+      "source": "確かに、ダンスに感情を込めることで\n艶が出たりするもんな……",
+      "target": "True, pouring emotion into a dance really gives\nit that extra flair…",
+      "status": "translated",
+      "source_hash": 1423124187,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_016",
+      "source": "うんうん！　でも、気持ちだけでもダメだから、\n毎日しっかりレッスンしないと！",
+      "target": "Right! Still, heart alone isn't enough—I gotta\nkeep up my Lessons every single day!",
+      "status": "translated",
+      "source_hash": 851479362,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_017",
+      "source": "なるほど……さすが響だな",
+      "target": "I see… Leave it to you, Hibiki.",
+      "status": "translated",
+      "source_hash": 380745388,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_018",
+      "source": "えへへ、なんたって自分はカンペキだからね！\n新しいダンスだって……えっと、あれ？　うぎゃー！",
+      "target": "Hehe, I am perfection itself, after all!\nEven this new dance is… Wait, huh? Whoaa!",
+      "status": "translated",
+      "source_hash": 4084198566,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_01_019",
+      "source": "（調子に乗ってステップを間違えたようだ……。\nま、こういうところも響らしいか）",
+      "target": "(Looks like she got carried away and tripped…\nWell, that's pretty typical Hibiki too.)",
+      "status": "translated",
+      "source_hash": 98852201,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_001",
+      "source": "（響が事務所で編み物をしている。\n随分、熱心にやっているみたいだけど……）",
+      "target": "(Hibiki's knitting at the office.\nShe looks super focused on it…)",
+      "status": "translated",
+      "source_hash": 2202958651,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_002",
+      "source": "響、何を編んでるんだ？",
+      "target": "Hibiki, what are you knitting?",
+      "status": "translated",
+      "source_hash": 3460774912,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_003",
+      "source": "あ、プロデューサー。\nきらりに頼まれてひざ掛けを編んでるんだ",
+      "target": "Oh, Producer.\nKirari asked me to knit her a lap blanket.",
+      "status": "translated",
+      "source_hash": 674958917,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_004",
+      "source": "へー、響はきらりと仲がいいのか？\n意外な組み合わせに思えるけど……",
+      "target": "Oh yeah? Are you and Kirari pretty close?\nSeems like an unexpected duo…",
+      "status": "translated",
+      "source_hash": 509543679,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_005",
+      "source": "編み物が得意だって話したら、今度\n教えてくれって。きらり、面白い子だよね！",
+      "target": "When I mentioned I knit, she asked me to\nteach her sometime. Kirari's such a fun girl!",
+      "status": "translated",
+      "source_hash": 1900927273,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_006",
+      "source": "（へえ、響はきらりのどこに惹かれたんだろう）",
+      "target": "(Huh, I wonder what drew Hibiki to Kirari.)",
+      "status": "translated",
+      "source_hash": 665721673,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_007",
+      "source": "かわいいところかな",
+      "target": "Her cute side",
+      "status": "translated",
+      "source_hash": 3499510749,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_008",
+      "source": "元気なところかな",
+      "target": "Her energetic vibe",
+      "status": "translated",
+      "source_hash": 3905731862,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_009",
+      "source": "しゃべり方かな",
+      "target": "The way she talks",
+      "status": "translated",
+      "source_hash": 67495049,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_010",
+      "source": "響はきらりのかわいいところに惹かれたのかな？",
+      "target": "Did Kirari's cute side win you over?",
+      "status": "translated",
+      "source_hash": 2086550842,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_011",
+      "source": "うん！　きらりのキラキラは、誰にも\nマネできない、きらりだけの可愛さだと思うぞ♪",
+      "target": "Yeah! Kirari's sparkle is totally unique—\nnobody else can match her kind of cute♪",
+      "status": "translated",
+      "source_hash": 3027182984,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_012",
+      "source": "響はきらりの元気なところに惹かれたのかな？",
+      "target": "Did Kirari's boundless energy win you over?",
+      "status": "translated",
+      "source_hash": 957526493,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_013",
+      "source": "そうだね。きらりの元気さって、\nみんなに幸せを分けてくれる感じがするさー！",
+      "target": "Yeah! Kirari's energy feels like it shares\nhappiness with everyone around her!",
+      "status": "translated",
+      "source_hash": 355205012,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_014",
+      "source": "響はきらりのしゃべり方に惹かれたのかな？",
+      "target": "Did the way Kirari talks win you over?",
+      "status": "translated",
+      "source_hash": 426719790,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_015",
+      "source": "んー……確かに、きらりのしゃべり方とか\nきらりが使う言葉は面白いかな？",
+      "target": "Hmm… Well, I do think the way Kirari talks\nand the words she uses are pretty fun!",
+      "status": "translated",
+      "source_hash": 3517673482,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_016",
+      "source": "きらりは自分には無い魅力を持ってて、\n一緒にいるだけで、楽しくなれる女の子だぞ！",
+      "target": "Kirari's got a charm all her own—just being\naround her puts me in a great mood!",
+      "status": "translated",
+      "source_hash": 1030842340,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_017",
+      "source": "なるほど……。でも、きらりも響のことを、\n同じように思ってるかもしれないな",
+      "target": "I see… You know, Kirari probably feels\nthe exact same way about you.",
+      "status": "translated",
+      "source_hash": 4059178496,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_02_018",
+      "source": "そ、そうかな？\nだったら自分、すごくうれしいぞ！",
+      "target": "Y-You think so?\nIf she does, that makes me super happy!",
+      "status": "translated",
+      "source_hash": 334490361,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_001",
+      "source": "（撮影の帰りに、\n響とゲームセンターに寄ることになった）",
+      "target": "(On the way back from a shoot,\nHibiki and I stopped by an arcade.)",
+      "status": "translated",
+      "source_hash": 1041053960,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_002",
+      "source": "あ、卓球台だ！　ねー、プロデューサー！\nせっかくだから自分と勝負しようよ！",
+      "target": "Oh, a ping-pong table! Hey, Producer!\nSince we're here, let's play a match!",
+      "status": "translated",
+      "source_hash": 2332858205,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_003",
+      "source": "ああ、もちろんかまわないけど……",
+      "target": "Sure, I don't mind at all, but…",
+      "status": "translated",
+      "source_hash": 706671619,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_004",
+      "source": "自分、卓球は得意なんだぞ！\n手加減したら許さないからね！",
+      "target": "I'm awesome at ping-pong, you know!\nDon't you dare go easy on me!",
+      "status": "translated",
+      "source_hash": 3167526902,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_005",
+      "source": "（手加減は無用ってことか。\nさて、ここはどうするか……）",
+      "target": "(So holding back is out of the question.\nAlright, what should I do here…)",
+      "status": "translated",
+      "source_hash": 427879112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_006",
+      "source": "本気で勝負",
+      "target": "Go all out",
+      "status": "translated",
+      "source_hash": 51274719,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_007",
+      "source": "普通に勝負",
+      "target": "Play normally",
+      "status": "translated",
+      "source_hash": 716486966,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_008",
+      "source": "手を抜いて勝負",
+      "target": "Go easy on her",
+      "status": "translated",
+      "source_hash": 3683674898,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_009",
+      "source": "よし、それじゃあ本気で行くぞ！\n負けても文句言うなよ！",
+      "target": "Alright, then I'm going all out!\nNo complaining if you lose!",
+      "status": "translated",
+      "source_hash": 344911952,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_010",
+      "source": "おっ、やる気十分だね、プロデューサー♪\n自分も手加減無しで、本気でいくさー！",
+      "target": "Ooh, fired up, are we, Producer?♪\nI won't hold back either—here I come!",
+      "status": "translated",
+      "source_hash": 539708125,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_011",
+      "source": "（実に白熱した戦いだった！\n響も楽しそうで、何よりだな！）",
+      "target": "(What an intense match! Hibiki looked like\nshe had a blast, which is all that matters!)",
+      "status": "translated",
+      "source_hash": 224649076,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_012",
+      "source": "（よし、楽しく普通にプレイしよう）",
+      "target": "(Alright, let's just have a fun, normal match.)",
+      "status": "translated",
+      "source_hash": 638937048,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_013",
+      "source": "えいっ！　えいっ！　なかなかやるね！\n次はプロデューサーがサーブの番だぞ！",
+      "target": "Hiyah! Hah! Not bad at all!\nYour turn to serve next, Producer!",
+      "status": "translated",
+      "source_hash": 2676836409,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_014",
+      "source": "（明日も仕事があるし、\n手を抜いてプレイしようかな……）",
+      "target": "(We've got work tomorrow too…\nMaybe I'll take it easy and go light on her…)",
+      "status": "translated",
+      "source_hash": 2833393386,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_015",
+      "source": "プロデューサー、手を抜いてるのバレバレだぞ！\nちゃんと真面目にやってよね！",
+      "target": "Producer, it's super obvious you're\nholding back! Play for real, come on!",
+      "status": "translated",
+      "source_hash": 3139220899,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_016",
+      "source": "（あ、やっぱりバレちゃったか……。\n仕方ない、全力でやるか）",
+      "target": "(Ah, caught red-handed, huh…\nGuess I have no choice—time to go all out.)",
+      "status": "translated",
+      "source_hash": 3551186606,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_017",
+      "source": "いい汗かいたー！　楽しかったぞ！",
+      "target": "Worked up a great sweat! That was awesome!",
+      "status": "translated",
+      "source_hash": 886471888,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_018",
+      "source": "そうだな、今度はルミナスメンバーも誘って、\nみんなで卓球大会でもしようか",
+      "target": "Yeah. Next time, let's invite the LUMINOUS\nmembers and hold a big ping-pong tournament!",
+      "status": "translated",
+      "source_hash": 3383214480,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_03_019",
+      "source": "おおっ、それいいね！\n事務所に戻ったらさっそく声をかけてみるさー！",
+      "target": "Ooh, love it! I'll ask everyone as\nsoon as we get back to the office!",
+      "status": "translated",
+      "source_hash": 749255164,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_001",
+      "source": "（響とショッピングモールに来てるんだけど……。\nさっきから響が親子連れをチラチラ見てる気がする）",
+      "target": "(I'm at the mall with Hibiki, and…\nShe's been glancing at families passing by.)",
+      "status": "translated",
+      "source_hash": 3143821259,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_002",
+      "source": "さっきから家族連れに\n目が行っているみたいだな……",
+      "target": "You've been looking at the families\nwalking by for a while now…",
+      "status": "translated",
+      "source_hash": 1519179300,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_003",
+      "source": "沖縄にいる家族のことを思い出しているのか？",
+      "target": "Are you thinking about your\nfamily back in Okinawa?",
+      "status": "translated",
+      "source_hash": 1023324728,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_004",
+      "source": "えっ……だ、大丈夫だぞ！\n自分には一緒に暮らしてる家族がいるからね！",
+      "target": "Huh… I-I'm totally fine!\nI've got my family living right here with me!",
+      "status": "translated",
+      "source_hash": 938204310,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_005",
+      "source": "（でも、全然平気ってことはないだろうしな……。\n連絡を取るように勧めてみるか）",
+      "target": "(Still, she must miss them at least a little…\nMaybe I should suggest she reach out.)",
+      "status": "translated",
+      "source_hash": 4222065690,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_006",
+      "source": "手紙を書くように\n勧めてみる",
+      "target": "Suggest writing a letter",
+      "status": "translated",
+      "source_hash": 720048233,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_007",
+      "source": "電話するように\n勧めてみる",
+      "target": "Suggest giving them a call",
+      "status": "translated",
+      "source_hash": 2620041738,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_008",
+      "source": "会いに行くように\n勧めてみる",
+      "target": "Suggest going to visit",
+      "status": "translated",
+      "source_hash": 2950770611,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_009",
+      "source": "たまには、手紙でも書いてみたらどうだ？",
+      "target": "Why not write them a letter once in a while?",
+      "status": "translated",
+      "source_hash": 2467679879,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_010",
+      "source": "て、手紙！？ 　あ、改めて書くと照れるけど……！\nた、たまにはそういうのもアリかもしれないね",
+      "target": "A-A letter?! Writing one properly feels kinda\nembarrassing… Maybe once in a while, though!",
+      "status": "translated",
+      "source_hash": 2954014906,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_011",
+      "source": "（恥ずかしそうだけど前向きに考えているみたいだ。\nよし、いい提案ができたみたいだな……）",
+      "target": "(She seems shy about it, yet pretty positive.\nNice, looks like that was a solid suggestion.)",
+      "status": "translated",
+      "source_hash": 1563445529,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_012",
+      "source": "たまには電話でもしてみたらどうだ？",
+      "target": "Why not give them a call once in a while?",
+      "status": "translated",
+      "source_hash": 2655700311,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_013",
+      "source": "電話ならいつもしてるけど……。\nまあ、そうだね。今夜もしてみるさー！",
+      "target": "I mean, I call them all the time, but…\nYeah, true! I'll give them a ring tonight too!",
+      "status": "translated",
+      "source_hash": 2829680517,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_014",
+      "source": "（悪くない提案だったかな……。\n響は少しだけ元気を取り戻したようだ）",
+      "target": "(Not a bad suggestion, I guess…\nHibiki seems to have cheered up a little.)",
+      "status": "translated",
+      "source_hash": 3981368429,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_015",
+      "source": "たまには、向こうの家族へ会いに、\n沖縄に帰ってみたらどうだ？",
+      "target": "Why not head back to Okinawa once in a while\nto see your family?",
+      "status": "translated",
+      "source_hash": 1349511703,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_016",
+      "source": "うーん。すぐに行けるのなら、行きたいけど……。\n自分にはルミナスの活動があるから無理だぞ……",
+      "target": "Hmm. I'd go in a heartbeat if I could, but…\nI can't with all our LUMINOUS activities…",
+      "status": "translated",
+      "source_hash": 4230687541,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_017",
+      "source": "（失敗した……。\n慰めるつもりが逆効果になってしまった……）",
+      "target": "(Whoops… I meant to cheer her\nup, and it totally backfired…)",
+      "status": "translated",
+      "source_hash": 1130741297,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_018",
+      "source": "とにかく、今はルミナスのみんなもいるから、\n寂しいと思う暇なんてないさー！",
+      "target": "Anyway, I've got everyone in LUMINOUS now,\nso I don't even have time to feel lonely!",
+      "status": "translated",
+      "source_hash": 4183982732,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_019",
+      "source": "それじゃあ今度、ルミナスメンバーで、\nどこかに遊びに行こうか",
+      "target": "Then next time, how about we take the LUMINOUS\nmembers and all go out somewhere fun?",
+      "status": "translated",
+      "source_hash": 3244106025,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_04_020",
+      "source": "本当！？　それじゃ、自分は海に行きたいぞ！\n約束だからね、プロデューサー！",
+      "target": "Really?! Then I wanna go to the beach!\nIt's a promise, Producer!",
+      "status": "translated",
+      "source_hash": 573475314,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_001",
+      "source": "（事務所に置いてあった旅行雑誌を、\n響が熱心に読んでいる……）",
+      "target": "(Hibiki's eagerly flipping through a travel\nmagazine left at the office…)",
+      "status": "translated",
+      "source_hash": 2118032796,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_002",
+      "source": "ねえ、プロデューサーが行っていた海外って、\nどんなところだったの？",
+      "target": "Hey, what was it like overseas when you went\nover there, Producer?",
+      "status": "translated",
+      "source_hash": 2586099596,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_003",
+      "source": "うーん、俺が行ったところは、\nビルばかりで日本とあまり変わらなかったな",
+      "target": "Hmm, the place I went was all skyscrapers,\nso it wasn't much different from Japan.",
+      "status": "translated",
+      "source_hash": 3114921599,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_004",
+      "source": "ふ～ん、そうなんだ。\nじゃあ、次に行くとしたら、どこに行ってみたい？",
+      "target": "Huh, really?\nSo where would you want to go next time?",
+      "status": "translated",
+      "source_hash": 3016007335,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_005",
+      "source": "そうだな。今、思いついたのは、\n海外というよりは……",
+      "target": "Let's see. What comes to mind right now\nisn't so much overseas as…",
+      "status": "translated",
+      "source_hash": 2295800721,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_006",
+      "source": "沖縄かな",
+      "target": "Okinawa, maybe",
+      "status": "translated",
+      "source_hash": 17684040,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_007",
+      "source": "山のあるところ",
+      "target": "Somewhere in the mountains",
+      "status": "translated",
+      "source_hash": 1765053769,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_008",
+      "source": "近くの公園かな",
+      "target": "A nearby park, maybe",
+      "status": "translated",
+      "source_hash": 3537734656,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_009",
+      "source": "沖縄に行ってみたいな",
+      "target": "I'd love to visit Okinawa.",
+      "status": "translated",
+      "source_hash": 4244041205,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_010",
+      "source": "おお、だったら自分が案内するぞ！\nいつでも大歓迎さー！",
+      "target": "Ooh, then I'll be your tour guide!\nYou're welcome anytime!",
+      "status": "translated",
+      "source_hash": 557089514,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_011",
+      "source": "山のあるところがいいかな",
+      "target": "Somewhere with mountains sounds nice.",
+      "status": "translated",
+      "source_hash": 1306385840,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_012",
+      "source": "やっぱり自然があるところがいいよね！\n自分も、山で家族と遊ぶのは大好きさー！",
+      "target": "Nature really is the best, huh! I love\nplaying in the mountains with my family too!",
+      "status": "translated",
+      "source_hash": 392402917,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_013",
+      "source": "近くの公園とかがいいかな",
+      "target": "A nearby park or something, maybe?",
+      "status": "translated",
+      "source_hash": 2170374934,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_014",
+      "source": "そういう所は、いつでも行けそうだぞ。もっと\n気分転換できる場所のほうがよさそうだけど……",
+      "target": "You could go somewhere like that anytime.\nA real change of pace sounds way better…",
+      "status": "translated",
+      "source_hash": 757308720,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_015",
+      "source": "プロデューサーが行きたい所なら、\n今度、自分も一緒に出掛けてみたいなー",
+      "target": "Wherever you want to go, Producer,\nI'd love to tag along with you next time!",
+      "status": "translated",
+      "source_hash": 1964180955,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_016",
+      "source": "そうだな。\n響と一緒なら、どこに行っても楽しいだろうな",
+      "target": "Yeah.\nAnywhere would be fun with you, Hibiki.",
+      "status": "translated",
+      "source_hash": 2154830113,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_05_017",
+      "source": "え、あ、か、勘違いしちゃだめだぞ！？\nその時はルミナスのみんなも一緒だからね！",
+      "target": "W-Wait, d-don't get the wrong idea, okay?!\nEveryone in LUMINOUS is coming too!",
+      "status": "translated",
+      "source_hash": 566825983,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_001",
+      "source": "（撮影後、気分転換を兼ねてファミレスに来た）",
+      "target": "(After the shoot, we stopped by a family\nrestaurant to unwind a bit.)",
+      "status": "translated",
+      "source_hash": 2980363905,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_002",
+      "source": "今日は撮影頑張ったから、\nお腹いっぱい食べるぞ！",
+      "target": "I worked super hard at the shoot today,\nso I'm eating till I'm stuffed!",
+      "status": "translated",
+      "source_hash": 1336804508,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_003",
+      "source": "ファミレスは色んなメニューがあるからな。\nどれにしようか迷うよな",
+      "target": "Family restaurants have so many options.\nIt's hard to pick just one.",
+      "status": "translated",
+      "source_hash": 3956989690,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_004",
+      "source": "（さて、響が好きなのは……）",
+      "target": "(Now then, what does Hibiki like…?)",
+      "status": "translated",
+      "source_hash": 477007063,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_005",
+      "source": "肉類",
+      "target": "Meat dishes",
+      "status": "translated",
+      "source_hash": 2039626419,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_006",
+      "source": "麺類",
+      "target": "Noodle dishes",
+      "status": "translated",
+      "source_hash": 1160874430,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_007",
+      "source": "デザート",
+      "target": "Dessert",
+      "status": "translated",
+      "source_hash": 2347383241,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_008",
+      "source": "響、今日は特別に高いステーキを頼んでみるか？",
+      "target": "Hibiki, want to splurge on a fancy steak today?",
+      "status": "translated",
+      "source_hash": 2461698279,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_009",
+      "source": "えっ、いいの、プロデューサー！　やったー！\nじゃあご飯も大盛りにして、ガッツリ食べるさー！",
+      "target": "Whoa, really, Producer?! Awesome! Then I'm\ngetting extra rice and digging right in!",
+      "status": "translated",
+      "source_hash": 2157395872,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_010",
+      "source": "（うんうん、すごく喜んでくれているな……！）",
+      "target": "(Yeah, she looks thrilled…!)",
+      "status": "translated",
+      "source_hash": 3368576647,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_011",
+      "source": "響、ラーメン食べるか？",
+      "target": "Hibiki, feel like some ramen?",
+      "status": "translated",
+      "source_hash": 2838982839,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_012",
+      "source": "うん、そうしようかな！\nラーメン、大盛にしていいよねっ！",
+      "target": "Yeah, that sounds good!\nCan I order a large bowl?!",
+      "status": "translated",
+      "source_hash": 63569891,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_013",
+      "source": "（よし、どうやら喜んでくれたみたいだ）",
+      "target": "(Nice, looks like she's happy with that.)",
+      "status": "translated",
+      "source_hash": 4070636161,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_014",
+      "source": "響、今日はパフェなんてどうだ？",
+      "target": "Hibiki, how about a parfait today?",
+      "status": "translated",
+      "source_hash": 2430559872,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_015",
+      "source": "うーん……パフェは好きだけど、\nもっとガッツリしたものが食べたいぞ……",
+      "target": "Hmm… I like parfaits and all, but\nI'm craving something way heartier…",
+      "status": "translated",
+      "source_hash": 3945311556,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_06_016",
+      "source": "（うーん、まあ喜んでくれた……のかな？）",
+      "target": "(Hmm, well, I think she's happy… maybe?)",
+      "status": "translated",
+      "source_hash": 3506629421,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_001",
+      "source": "（最近、事務所でクイズが流行ってるらしい……。\n響もドヤ顔でクイズを出してきた）",
+      "target": "(Trivia quizzes are all the rage at the office.\nHibiki hit me with one, beaming proudly.)",
+      "status": "translated",
+      "source_hash": 3323086490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_002",
+      "source": "プロデューサー、問題だぞ！\nキリンの睡眠時間は、どのくらいだと思う？",
+      "target": "Producer, pop quiz!\nHow long do you think a giraffe sleeps each day?",
+      "status": "translated",
+      "source_hash": 718336244,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_003",
+      "source": "うーん、難しいな……",
+      "target": "Hmm, that's a tough one…",
+      "status": "translated",
+      "source_hash": 929655624,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_004",
+      "source": "（さて、答えは……）",
+      "target": "(Alright, the answer is…)",
+      "status": "translated",
+      "source_hash": 595128824,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_005",
+      "source": "２０分",
+      "target": "20 minutes",
+      "status": "translated",
+      "source_hash": 622065855,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_006",
+      "source": "８時間",
+      "target": "8 hours",
+      "status": "translated",
+      "source_hash": 3154724569,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_007",
+      "source": "３時間",
+      "target": "3 hours",
+      "status": "translated",
+      "source_hash": 3449545431,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_008",
+      "source": "２０分かな？",
+      "target": "Is it 20 minutes?",
+      "status": "translated",
+      "source_hash": 2086750515,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_009",
+      "source": "おおっ、大正解！　敵からいつでも逃げられるように\n熟睡しないんだって！　すごいよね、キリン！",
+      "target": "Whoa, spot-on! They never sleep deeply so they\ncan flee predators anytime! Pretty cool, huh?!",
+      "status": "translated",
+      "source_hash": 1247178682,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_010",
+      "source": "（よし、どうやら正解したようだ）",
+      "target": "(Nice, looks like I got it right.)",
+      "status": "translated",
+      "source_hash": 735007536,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_011",
+      "source": "うーん、８時間かな？",
+      "target": "Hmm, 8 hours maybe?",
+      "status": "translated",
+      "source_hash": 3465273217,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_012",
+      "source": "残念、不正解だぞ！　８時間かぁ～。\n自分、毎日それくらいしっかり寝たいぞ",
+      "target": "Too bad, wrong! Eight hours, huh… I wish I\ncould get a solid eight hours every night!",
+      "status": "translated",
+      "source_hash": 3094601320,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_013",
+      "source": "（うーん、違ったか……\n８時間はちょっと長すぎか……）",
+      "target": "(Hmm, missed it…\nEight hours was way too long, huh…)",
+      "status": "translated",
+      "source_hash": 556345938,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_014",
+      "source": "３時間かな？",
+      "target": "3 hours, maybe?",
+      "status": "translated",
+      "source_hash": 1784325516,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_015",
+      "source": "残念、不正解だぞ！　って、もしかして\nプロデューサーは３時間しか寝てないの？",
+      "target": "Too bad, wrong! Wait—don't tell me\nyou only sleep three hours a night, Producer?!",
+      "status": "translated",
+      "source_hash": 1030590648,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_07_016",
+      "source": "（うーん、違ったか……\nちょっと最近、寝不足かな？）",
+      "target": "(Hmm, missed it…\nMaybe I have been short on sleep lately…)",
+      "status": "translated",
+      "source_hash": 670342674,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_001",
+      "source": "ねえ、プロデューサー。今度、ルミナスのみんなと、\n思い出作りにどこかへ遊びに行きたいさー♪",
+      "target": "Hey, Producer! Let's take everyone in LUMINOUS\non an outing soon to make some memories♪",
+      "status": "translated",
+      "source_hash": 4259177306,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_002",
+      "source": "なるほど、それはいい考えだな",
+      "target": "I see. That's a great idea.",
+      "status": "translated",
+      "source_hash": 3744010138,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_003",
+      "source": "（行くとしたら、どこがいいかな？）",
+      "target": "(If we do go, where should we pick?)",
+      "status": "translated",
+      "source_hash": 3016915077,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_004",
+      "source": "動物園",
+      "target": "The zoo",
+      "status": "translated",
+      "source_hash": 3098033605,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_005",
+      "source": "海",
+      "target": "The beach",
+      "status": "translated",
+      "source_hash": 2544049994,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_006",
+      "source": "カフェ",
+      "target": "A cafe",
+      "status": "translated",
+      "source_hash": 1217561699,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_007",
+      "source": "じゃあ、動物園なんかどうだ？",
+      "target": "Then how about the zoo?",
+      "status": "translated",
+      "source_hash": 2129288038,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_008",
+      "source": "動物園！？　それは名案だぞ！\nみんなと一緒に動物と触れ合いたいなー",
+      "target": "The zoo?! Now that's a brilliant idea! I'd love\nto hang out with all the animals together!",
+      "status": "translated",
+      "source_hash": 1839255946,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_009",
+      "source": "（よしよし、凄く喜んでくれてるな）",
+      "target": "(Nice, she's super excited about that.)",
+      "status": "translated",
+      "source_hash": 682725366,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_010",
+      "source": "じゃあ、海なんかどうだ？",
+      "target": "Then how about the beach?",
+      "status": "translated",
+      "source_hash": 2681434316,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_011",
+      "source": "おおっ、みんなで海か～。それは楽しそうだぞ。\n何をして遊ぶか、いまのうちに考えておくね！",
+      "target": "Ooh, a beach trip with everyone! That sounds\nfun! I'll start planning what games we can play!",
+      "status": "translated",
+      "source_hash": 1797363701,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_012",
+      "source": "（うんうん、喜んでくれたな）",
+      "target": "(Yeah, she's definitely happy about that.)",
+      "status": "translated",
+      "source_hash": 2741827352,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_013",
+      "source": "カフェなんてどうだ？",
+      "target": "How about a cafe?",
+      "status": "translated",
+      "source_hash": 218296487,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_014",
+      "source": "う～ん。思い出作りとは、ちょっと違うけど……。\nみんなでご飯食べながら話すのは楽しいかな？",
+      "target": "Hmm… Not quite a memory-making trip, but…\nChatting with everyone over a meal sounds fun!",
+      "status": "translated",
+      "source_hash": 1204884420,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_B_20_08_015",
+      "source": "（まあ、喜んでくれたみたいだな）",
+      "target": "(Well, seems like she's still happy with it.)",
+      "status": "translated",
+      "source_hash": 4221349201,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_C_30_01_001",
+      "source": "（響の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Hibiki finished work, we decided to head\nout for a quick change of pace…)",
+      "status": "translated",
+      "source_hash": 2004739627,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_C_30_01_002",
+      "source": "（もうこんな時間か……。\n響も楽しんでくれたようだな）",
+      "target": "(Look how late it got…\nGlad Hibiki seemed to enjoy herself.)",
+      "status": "translated",
+      "source_hash": 3127505375,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_C_30_01_003",
+      "source": "プロデューサー、今日はありがとうね。\n自分、おかげでとっても元気になったさー！",
+      "target": "Thanks for today, Producer!\nI'm feeling totally recharged now!",
+      "status": "translated",
+      "source_hash": 1299394414,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "Idolchr_0109_C_30_01_004",
+      "source": "うーん。楽しかったぞ～！　ねぇねぇ、\nプロデューサー。今度はいぬ美達も一緒でいいかな？",
+      "target": "Mmm, that was so fun! Hey, Producer,\ncan we bring Inumi and the others next time?",
+      "status": "translated",
+      "source_hash": 86138207,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_A_01_00_001",
+      "source": "お？　響じゃないか。\nおーい",
+      "target": "Oh? If it isn't Hibiki.\nHey!",
+      "status": "translated",
+      "source_hash": 263302121,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_A_01_00_002",
+      "source": "あ、プロデューサー。はいさーい！\n今日も自分は絶好調だぞー♪",
+      "target": "Oh, Producer! Haisai!\nI'm in top form today, too♪",
+      "status": "translated",
+      "source_hash": 1405007481,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_A_01_00_003",
+      "source": "それは頼もしいな。\nどうだ、ルミナスのみんなの調子は",
+      "target": "Good to hear.\nHow's everyone else in LUMINOUS doing?",
+      "status": "translated",
+      "source_hash": 2779651545,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_A_01_00_004",
+      "source": "みんな、なかなかやるよね♪\n自分も負けてられないさー！",
+      "target": "Everyone's bringing their A-game♪\nI can't afford to fall behind either!",
+      "status": "translated",
+      "source_hash": 1058209019,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_A_01_00_005",
+      "source": "そうか。響は心強いな。\nその意気でがんばってくれ",
+      "target": "I see. You're always reassuring, Hibiki.\nKeep that spirit up!",
+      "status": "translated",
+      "source_hash": 667876127,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_A_01_00_006",
+      "source": "うん、任せてよね！\n歌もダンスもカンペキにこなしてみせるぞ！",
+      "target": "You bet, leave it to me!\nI'll nail both singing and dance perfectly!",
+      "status": "translated",
+      "source_hash": 4078540317,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_A_01_00_007",
+      "source": "頼りにしてるぞ。\nそれじゃ、事務所に行こうか",
+      "target": "I'm counting on you.\nAlright, shall we head to the office?",
+      "status": "translated",
+      "source_hash": 1098310050,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_001",
+      "source": "はいさい！\nこんなところで会うなんて、珍しいね！",
+      "target": "Haisai!\nFancy running into you right here!",
+      "status": "translated",
+      "source_hash": 604006192,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_002",
+      "source": "おお、響か。おはよう。事務所に行く道だから、\nそんなことないと思うけど……",
+      "target": "Oh, morning, Hibiki. It's on the way to the\noffice, so it's not that rare, though…",
+      "status": "translated",
+      "source_hash": 278352772,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_003",
+      "source": "でも、毎朝会うことってないし、\nやっぱり珍しいことだと思うぞ",
+      "target": "Still, we don't bump into each other every\nmorning, so I say it counts as rare!",
+      "status": "translated",
+      "source_hash": 842850220,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_004",
+      "source": "言われてみると……そうかな。\nせっかくだから、一緒に事務所に行こうか",
+      "target": "Come to think of it… maybe so. Since we\nmet up, let's walk to the office together.",
+      "status": "translated",
+      "source_hash": 2516556357,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_005",
+      "source": "いいの？\nえへへ、じゃあ、一緒に行こうっ！",
+      "target": "Really?\nHehe, then let's go together!",
+      "status": "translated",
+      "source_hash": 2823891554,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_006",
+      "source": "響、なんだか調子がよさそうだな？",
+      "target": "You seem to be in a great mood today, Hibiki.",
+      "status": "translated",
+      "source_hash": 4263478962,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_007",
+      "source": "今日は朝からいいことがあったからね！\nだから、元気いっぱいだぞ！",
+      "target": "Something awesome happened first thing\nthis morning! So I'm bursting with energy!",
+      "status": "translated",
+      "source_hash": 1412041223,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_B_02_00_008",
+      "source": "それは頼もしいな。\nよし、事務所に行こうか",
+      "target": "Glad to hear it.\nAlright, let's head to the office.",
+      "status": "translated",
+      "source_hash": 682808837,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_C_03_00_001",
+      "source": "あ……プロデューサー！",
+      "target": "Oh… Producer!",
+      "status": "translated",
+      "source_hash": 2767541423,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_C_03_00_002",
+      "source": "おお、響か。\nどうしたんだ、何か用事か？",
+      "target": "Oh, Hibiki.\nWhat's up? Did you need something?",
+      "status": "translated",
+      "source_hash": 2508111011,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_C_03_00_003",
+      "source": "用事ってほどでもないけど……。ただ……。\nいつもプロデュースしてくれて、ありがとうって……",
+      "target": "Nothing huge, really… I just wanted to say\nthanks for always being there to produce me…",
+      "status": "translated",
+      "source_hash": 1163607559,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_C_03_00_004",
+      "source": "ああ、こちらこそ。響は毎日、レッスンや仕事に\n積極的で、他のアイドルの良い刺激になっているぞ",
+      "target": "Thank you, too. Your drive during Lessons and\njobs every day really inspires the other idols.",
+      "status": "translated",
+      "source_hash": 802461175,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_C_03_00_005",
+      "source": "ほ、本当！？　そういうことなら、\n自分、これからも頑張るさー！",
+      "target": "R-Really?! In that case,\nI'll keep giving it everything I've got!",
+      "status": "translated",
+      "source_hash": 448198905,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_C_03_00_006",
+      "source": "ああ、響だけにしか出来ない活躍を\nこれからも期待しているからな！",
+      "target": "Yeah! I'm counting on you to shine in ways\nonly you can, Hibiki!",
+      "status": "translated",
+      "source_hash": 4054419743,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_D_01_00_001",
+      "source": "はいさい、プロデューサー！\n今日もはりきっていこう！",
+      "target": "Haisai, Producer!\nLet's give it our all today too!",
+      "status": "translated",
+      "source_hash": 512011413,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_D_01_01_001",
+      "source": "ねぇ、プロデューサー。今日はみんなが自分のご飯を\n食べちゃったんだ！　うがー！　お腹空いたぞー！",
+      "target": "Hey, Producer! Everyone ate up my lunch today!\nGaaah! I'm starving!",
+      "status": "translated",
+      "source_hash": 2191967253,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_E_02_00_001",
+      "source": "プロデューサー、お疲れ様！\n明日はどんな活動をするのか、楽しみにしてるぞ♪",
+      "target": "Great work today, Producer!\nI can't wait to see what we're doing tomorrow♪",
+      "status": "translated",
+      "source_hash": 2303087221,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0109",
+      "key": "runintochr_0109_E_02_01_001",
+      "source": "プロデューサー、ちょっと疲れてない？\n栄養たっぷりのご飯、いっぱい食べるといいさー♪",
+      "target": "Producer, you looking a little worn out?\nMake sure you eat a big, nutritious meal♪",
+      "status": "translated",
+      "source_hash": 1064017242,
+      "speaker": "響"
+    }
+  ]
+}

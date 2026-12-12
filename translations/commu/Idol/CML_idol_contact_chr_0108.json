@@ -1,0 +1,2410 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0108",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0108 (267 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_001",
+      "source": "（仕事の合間に、貴音と繁華街を歩いている）",
+      "target": "(Between jobs, I'm walking\ndowntown with Takane.)",
+      "status": "translated",
+      "source_hash": 2248389834,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_002",
+      "source": "人が多いんだな。\nこの辺り、貴音はよく来るのか？",
+      "target": "Sure is crowded.\nDo you come around here often, Takane?",
+      "status": "translated",
+      "source_hash": 3207473419,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_003",
+      "source": "はい。この辺りは日本でも有数の、\n美味なるらーめんのお店が数多集まる街ですから",
+      "target": "Indeed. This district boasts one of the finest\ngatherings of delectable ramen shops in Japan.",
+      "status": "translated",
+      "source_hash": 1171218156,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_004",
+      "source": "そういえば……プロデューサーは、\n海外生活中、らーめんを食されたりは……？",
+      "target": "Now that I think on it… Producer, while\nabroad, did you ever partake of ramen?",
+      "status": "translated",
+      "source_hash": 1811661960,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_005",
+      "source": "えっ、海外研修先でのラーメン？\nうーん、どうだったかな……",
+      "target": "Huh? Ramen during my training overseas?\nHmm, let me think…",
+      "status": "translated",
+      "source_hash": 2950773860,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_006",
+      "source": "現地のラーメンを\n食べたぞ",
+      "target": "I tried the local ramen",
+      "status": "translated",
+      "source_hash": 1463097232,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_007",
+      "source": "日本のラーメンを\n食べたぞ",
+      "target": "I ate Japanese ramen",
+      "status": "translated",
+      "source_hash": 903211782,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_008",
+      "source": "食べなかった",
+      "target": "I didn't eat any",
+      "status": "translated",
+      "source_hash": 1978764069,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_009",
+      "source": "現地ならではのラーメンを食べたぞ。\n日本のラーメンとは全く別物だが、美味しかったよ",
+      "target": "I tried the local take on ramen. It was totally\ndifferent from Japanese ramen, but really good.",
+      "status": "translated",
+      "source_hash": 21109413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_010",
+      "source": "まぁ……その国に最も適したらーめん、\nということですね。とても興味深いです",
+      "target": "My… A style of ramen best suited to that land,\nI take it. How fascinating.",
+      "status": "translated",
+      "source_hash": 174403772,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_011",
+      "source": "現地展開している日本のラーメン屋さんに行ったな。\n同じ味つけだから、なんだかホッとしたよ",
+      "target": "I went to a Japanese ramen chain they had there.\nThe flavor was identical, so it was comforting.",
+      "status": "translated",
+      "source_hash": 583213513,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_012",
+      "source": "そうなのですね、海外でも日本のものが……。\nやはり、母国の味は偉大ですね",
+      "target": "Is that so? Even abroad, a taste of Japan…\nTruly, one's homeland flavors are peerless.",
+      "status": "translated",
+      "source_hash": 475695279,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_013",
+      "source": "ラーメン屋さんはたくさんあったけど、\n機会に恵まれなくて、食べずじまいだったよ",
+      "target": "There were plenty of ramen shops around,\nactually, but I never got the chance to try one.",
+      "status": "translated",
+      "source_hash": 2719760264,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_014",
+      "source": "なんと……！\nそれはもったいないことを……",
+      "target": "Goodness…!\nWhat a lamentable missed opportunity…",
+      "status": "translated",
+      "source_hash": 116840434,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_015",
+      "source": "とにかく、海外でもラーメンは人気だったぞ",
+      "target": "Anyway, ramen was really popular overseas, too.",
+      "status": "translated",
+      "source_hash": 3670553039,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_016",
+      "source": "なるほど。らーめんはやはり……世界にも通じる食、\nというわけですね",
+      "target": "I see. So ramen is indeed a cuisine understood\nacross the entire world.",
+      "status": "translated",
+      "source_hash": 3835125185,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_017",
+      "source": "ああ。だから、貴音が海外で活動するようになっても\n安心だぞ！　良かったな",
+      "target": "Yeah. So even if you end up working overseas,\nTakane, you'll be all set! That's a relief.",
+      "status": "translated",
+      "source_hash": 3076349062,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_01_018",
+      "source": "ふふっ、いずれそのような舞台に立つこと、\n楽しみにしております",
+      "target": "Hehe, I shall look forward to the day\nI stand upon such a stage.",
+      "status": "translated",
+      "source_hash": 3096555688,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_001",
+      "source": "（ん？　貴音がテレビを見ている。\n声をかけてみよう……）",
+      "target": "(Hm? Takane is watching TV.\nLet's go say hello…)",
+      "status": "translated",
+      "source_hash": 2088837649,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_002",
+      "source": "貴音、何を見ているんだ？",
+      "target": "Takane, what are you watching?",
+      "status": "translated",
+      "source_hash": 78114752,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_003",
+      "source": "９６１プロの方が特集されている番組です。\n玲音も詩花も亜夜も……真、輝いております",
+      "target": "A program featuring the idols of 961Pro.\nLeon, Shika, and Aya… Truly, they shine.",
+      "status": "translated",
+      "source_hash": 3205001674,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_004",
+      "source": "確かに輝いているかもしれないな",
+      "target": "They really do shine brightly, don't they?",
+      "status": "translated",
+      "source_hash": 3209025705,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_005",
+      "source": "……一体、アイドルとしての到達点は、\nどのようなものなのかと、思案しておりました",
+      "target": "…I was pondering what the ultimate pinnacle\nof an idol's journey might look like.",
+      "status": "translated",
+      "source_hash": 899355686,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_006",
+      "source": "アイドルとしての到達点、か……",
+      "target": "The ultimate pinnacle of an idol, huh…",
+      "status": "translated",
+      "source_hash": 2226075407,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_007",
+      "source": "多くのファンがいる",
+      "target": "Having lots of fans",
+      "status": "translated",
+      "source_hash": 1816197367,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_008",
+      "source": "すごい場所でライブ",
+      "target": "A Live at a grand venue",
+      "status": "translated",
+      "source_hash": 1723661038,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_009",
+      "source": "有名な曲を歌う",
+      "target": "Singing a famous song",
+      "status": "translated",
+      "source_hash": 2450435581,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_010",
+      "source": "大前提として、多くのファンがいることじゃないか？",
+      "target": "First and foremost, wouldn't it be having\nlots of fans?",
+      "status": "translated",
+      "source_hash": 1570239262,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_011",
+      "source": "確かに……ファンに愛されればこそ、\nさらに輝くアイドルとなれるでしょうか",
+      "target": "Indeed… It is precisely through the fans' love\nthat an idol may shine brighter still.",
+      "status": "translated",
+      "source_hash": 1512251222,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_012",
+      "source": "トップアイドルといえば、\nすごい場所でライブをすることじゃないか？",
+      "target": "Speaking of top idols, wouldn't it be putting on\na Live at an incredible venue?",
+      "status": "translated",
+      "source_hash": 1632432378,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_013",
+      "source": "そうですね、誰もが知るような大きな場所で\nライブをすれば、皆様の思い出にもなるでしょう……",
+      "target": "True enough. Performing a Live at a famed\nvenue would surely linger in everyone's minds…",
+      "status": "translated",
+      "source_hash": 3423449465,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_014",
+      "source": "たとえば……有名な曲を歌うことじゃないか？",
+      "target": "For example… singing a song everyone knows?",
+      "status": "translated",
+      "source_hash": 2000189202,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_015",
+      "source": "誰しもが知るようなひっと曲……。\n簡単なようでいて、とても難しきこと",
+      "target": "A hit song known to all… It sounds\nsimple, yet it is exceedingly difficult.",
+      "status": "translated",
+      "source_hash": 3021733634,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_016",
+      "source": "それに、やはり……\n多くの民に愛されてこそのアイドルですね",
+      "target": "And above all… an idol exists only through\nthe love of the people.",
+      "status": "translated",
+      "source_hash": 2605284545,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_017",
+      "source": "そうかもな。でも、貴音にももう、\n応援してくれている人がたくさんいるよ",
+      "target": "Maybe so. Still, Takane, you already have plenty\nof people cheering you on.",
+      "status": "translated",
+      "source_hash": 73063633,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_018",
+      "source": "それにルミナスも、もっとすごいユニットになる！\n俺はみんなを信じているぞ",
+      "target": "And LUMINOUS is going to become an even greater\nunit! I believe in all of you.",
+      "status": "translated",
+      "source_hash": 2680134511,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_019",
+      "source": "アイドルのその先を見るために、\n皆と励むことが、私の新しき使命ですね",
+      "target": "Striving alongside everyone to glimpse what lies\nbeyond… That is my newfound mission.",
+      "status": "translated",
+      "source_hash": 3170201056,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_02_020",
+      "source": "ああ、そのためにも一緒に頑張ろうな",
+      "target": "Yeah. Let's give it our\nall together to get there.",
+      "status": "translated",
+      "source_hash": 3996990224,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_001",
+      "source": "（バルコニーで貴音が休憩している。\n声をかけてみよう……）",
+      "target": "(Takane is taking a break on the balcony.\nLet's talk to her…)",
+      "status": "translated",
+      "source_hash": 979746293,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_002",
+      "source": "お疲れ様、貴音。\n何をしているんだ？",
+      "target": "Good work today, Takane.\nWhat are you up to?",
+      "status": "translated",
+      "source_hash": 1043138719,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_003",
+      "source": "おすすめのらーめん店をりさーちしておりました。\n近くにも何軒もありますが、まだ食べたことがなく",
+      "target": "I was researching recommended ramen shops.\nThere are several nearby I have yet to visit.",
+      "status": "translated",
+      "source_hash": 457696464,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_004",
+      "source": "（新事務所近くのラーメン屋さんか。\nどこをオススメすればいいか……）",
+      "target": "(Ramen shops near the new office, huh?\nWhich one should I recommend…)",
+      "status": "translated",
+      "source_hash": 293494392,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_005",
+      "source": "行ったことのある\n魚介系醤油",
+      "target": "Seafood soy ramen I know",
+      "status": "translated",
+      "source_hash": 2183585861,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_006",
+      "source": "九州の店長が作る\nこってり豚骨",
+      "target": "Rich Kyushu tonkotsu",
+      "status": "translated",
+      "source_hash": 3842390309,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_007",
+      "source": "新規オープンした\n話題のつけ麺屋",
+      "target": "A trendy new tsukemen shop",
+      "status": "translated",
+      "source_hash": 624344809,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_008",
+      "source": "近くに魚介系の出汁で有名な醤油ラーメンの\nお店があったな。俺も行ったが、うまかったぞ",
+      "target": "There's a soy-sauce ramen place nearby famous\nfor its seafood broth. I went—it was delicious.",
+      "status": "translated",
+      "source_hash": 297397836,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_009",
+      "source": "なんと。それは真、魅力的な。プロデューサーも\n食されたらーめん、是非とも味わってみたいものです",
+      "target": "Oh my, how truly enticing. I would dearly love\nto savor the ramen that you enjoyed, Producer.",
+      "status": "translated",
+      "source_hash": 2797299439,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_010",
+      "source": "こってり豚骨はどうだ？　九州出身の店長が\n本場博多の味を売りにしている店らしいぞ",
+      "target": "How about rich tonkotsu? I hear the owner's from\nKyushu and serves authentic Hakata-style ramen.",
+      "status": "translated",
+      "source_hash": 2823496127,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_011",
+      "source": "本場の味……ということですね。\nあの力強き味わいを選ぶとは、さすがです",
+      "target": "An authentic taste, you say…\nI would expect no less than that bold choice.",
+      "status": "translated",
+      "source_hash": 821348707,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_012",
+      "source": "話題のつけ麺屋さんがオープンしたらしいな。\nいつもにぎわってるぞ",
+      "target": "A trendy new tsukemen place just opened nearby.\nIt's always packed.",
+      "status": "translated",
+      "source_hash": 2477273291,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_013",
+      "source": "なるほど……つけ麺とは。ですが、らーめんすら\n未だ勉強中の身……。とても難しきものです……",
+      "target": "I see… Tsukemen, is it? Yet I am still merely\na student of ramen… How daunting a path…",
+      "status": "translated",
+      "source_hash": 4060381732,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_014",
+      "source": "何にせよ、新事務所の近くはラーメン屋さんが\nたくさんあるから、選び放題だと思うぞ",
+      "target": "Either way, there are tons of ramen shops near\nthe new office, so you'll be spoiled for choice.",
+      "status": "translated",
+      "source_hash": 662565726,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_015",
+      "source": "ええ、とても心が躍ります。\n次の休みにでも、早速訪ねることにします",
+      "target": "Indeed, my heart is quite aflutter. I shall\npay them a visit on my very next day off.",
+      "status": "translated",
+      "source_hash": 1510203430,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_016",
+      "source": "ああ。\nこれでしばらくの楽しみができたな",
+      "target": "Yeah.\nThat'll keep you busy for a good while.",
+      "status": "translated",
+      "source_hash": 1340864677,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_017",
+      "source": "しばらく？\n十軒くらいならば、一日で回れるかと……",
+      "target": "A good while? Ten shops or so may\neasily be visited in a day…",
+      "status": "translated",
+      "source_hash": 731546177,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_03_018",
+      "source": "そ、そうか……。\nあんまり無理するなよ",
+      "target": "R-Right…\nJust don't overdo it, okay?",
+      "status": "translated",
+      "source_hash": 3859241386,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_001",
+      "source": "（次の仕事への移動で、\n貴音と繁華街を歩いている……）",
+      "target": "(On the way to the next job,\nI'm walking downtown with Takane…)",
+      "status": "translated",
+      "source_hash": 162743317,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_002",
+      "source": "お、街頭の大型ビジョンに、静香が映ってるな。\nあれは……この前の撮影した広告だ",
+      "target": "Oh, Shizuka's on the big street screen.\nThat's… the ad we shot the other day.",
+      "status": "translated",
+      "source_hash": 2772897742,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_003",
+      "source": "ええ、本当ですね。てれびのなかでも、\n凛として……星の如く、輝いています",
+      "target": "Why, so she is. Even on television, she stands\npoised and radiant… shining just like a star.",
+      "status": "translated",
+      "source_hash": 3904417106,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_004",
+      "source": "静香は最近、頑張っていますね。\n見ていて、真、励みになります",
+      "target": "Shizuka has been working so hard of late.\nWatching her is truly inspiring.",
+      "status": "translated",
+      "source_hash": 335575307,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_005",
+      "source": "そうだな、静香も一生懸命頑張ってる。\n特に……",
+      "target": "Yeah, she's really giving it her all.\nEspecially with…",
+      "status": "translated",
+      "source_hash": 2879708851,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_006",
+      "source": "レッスン",
+      "target": "Lessons",
+      "status": "translated",
+      "source_hash": 1018178756,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_007",
+      "source": "仕事",
+      "target": "Work",
+      "status": "translated",
+      "source_hash": 2142714053,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_008",
+      "source": "うどん作り",
+      "target": "Making udon",
+      "status": "translated",
+      "source_hash": 2252047102,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_009",
+      "source": "レッスンをすごく頑張ってるな。\nルミナスで、いい刺激を受けてくれているのかな",
+      "target": "She's been working super hard in Lessons.\nMaybe LUMINOUS is giving her good inspiration.",
+      "status": "translated",
+      "source_hash": 380534231,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_010",
+      "source": "ええ。静香は努力家ですが、皆の影響を受け、\n更に励んでいるように思えます",
+      "target": "Indeed. Shizuka is diligent by nature, yet\nseeing everyone spurs her to greater heights.",
+      "status": "translated",
+      "source_hash": 3103110040,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_011",
+      "source": "最近は特に、仕事を頑張っているな",
+      "target": "She's been putting extra\neffort into work lately.",
+      "status": "translated",
+      "source_hash": 4224326699,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_012",
+      "source": "仕事を頑張るのも、アイドルとして、\n真、大切な心がけかと",
+      "target": "Dedicating oneself to every engagement is a most\nvital virtue for an idol.",
+      "status": "translated",
+      "source_hash": 3709947691,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_013",
+      "source": "うどん作りに凝っているみたいだな",
+      "target": "She seems really into making udon lately.",
+      "status": "translated",
+      "source_hash": 2520312228,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_014",
+      "source": "確かに静香はうどんに対して真摯ですが、\nそれはアイドルとはあまり関係がないのでは……",
+      "target": "Shizuka is certainly earnest about her udon, yet\nwhat bearing does that have on being an idol…?",
+      "status": "translated",
+      "source_hash": 3494523024,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_015",
+      "source": "しかし、こうして街頭で改めて見てみると、\nどれだけ頑張ってるか、客観的によく分かるな",
+      "target": "Still, seeing her on a street screen like this\nreally shows just how hard she's been working.",
+      "status": "translated",
+      "source_hash": 2777509199,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_016",
+      "source": "はい。私も懸命に励む静香を見て……\n負けぬよう励まねばと、強く思うのです",
+      "target": "Yes. Seeing Shizuka strive so earnestly fills me\nwith resolve not to fall behind.",
+      "status": "translated",
+      "source_hash": 2117552014,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_017",
+      "source": "道は違えど、麺を愛する者同士。\n静香と共に私も精進せねば",
+      "target": "Though our paths differ, we share a love of\nnoodles. I must devote myself alongside Shizuka.",
+      "status": "translated",
+      "source_hash": 1566036662,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_04_018",
+      "source": "そうだな、ふたりがもっと活躍できるよう\n俺ももっと頑張るよ",
+      "target": "Right. I'll work even harder too,\nso the two of you can shine even more.",
+      "status": "translated",
+      "source_hash": 3452277252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_001",
+      "source": "（休憩中の貴音がＴＶを見ている。\n声をかけてみよう……）",
+      "target": "(Takane is watching TV during her break.\nLet's go talk to her…)",
+      "status": "translated",
+      "source_hash": 225417510,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_002",
+      "source": "貴音、何を見ているんだ……って、京都特集、か？",
+      "target": "Takane, what are you\nwatching… A Kyoto special?",
+      "status": "translated",
+      "source_hash": 846253177,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_003",
+      "source": "ええ、プロデューサー。時間が出来たのならば、\nこのような場所をゆっくりと散策したいものです",
+      "target": "Indeed, Producer. Should we ever find the time,\nI would love to stroll leisurely through Kyoto.",
+      "status": "translated",
+      "source_hash": 3601297082,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_004",
+      "source": "ああ、俺もそう思う。\nしかし、京都か……",
+      "target": "Yeah, me too.\nKyoto, huh…",
+      "status": "translated",
+      "source_hash": 4228900995,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_005",
+      "source": "歴史のあるところ",
+      "target": "Historic spots",
+      "status": "translated",
+      "source_hash": 2008999755,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_006",
+      "source": "静かなところ",
+      "target": "Quiet places",
+      "status": "translated",
+      "source_hash": 2831044946,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_007",
+      "source": "にぎやかなところ",
+      "target": "Lively areas",
+      "status": "translated",
+      "source_hash": 1212303448,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_008",
+      "source": "貴音は京都の、歴史のあるところが気になるのか？",
+      "target": "Are you interested in Kyoto's historic sites?",
+      "status": "translated",
+      "source_hash": 2425815411,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_009",
+      "source": "流石はプロデューサー。京都が長き歴史で紡いできた\n洗練された文化。真、興味深いです",
+      "target": "You know me well, Producer. The refined culture\nwoven through Kyoto's history fascinates me.",
+      "status": "translated",
+      "source_hash": 518580387,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_010",
+      "source": "静かなお寺とか、神社とか、\n貴音にとても似合うだろうな",
+      "target": "Quiet temples and shrines…\nI bet those would suit you really well, Takane.",
+      "status": "translated",
+      "source_hash": 1784582431,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_011",
+      "source": "そうでしょうか……。言われてみれば確かに、\n京都の静かな寺社は趣深く、とても心惹かれます",
+      "target": "Do you think so…? Now that you mention it,\nKyoto's tranquil temples and shrines call to me.",
+      "status": "translated",
+      "source_hash": 1370434451,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_012",
+      "source": "京都は、にぎやかな観光地だからな。\n貴音も、京都の人気スポットが気になるのか？",
+      "target": "Kyoto's a bustling tourist hub, after all.\nAre you curious about its popular spots, Takane?",
+      "status": "translated",
+      "source_hash": 2229759281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_013",
+      "source": "まぁ……確かに、てれびでも\nたくさんの旅行の方を見ますね",
+      "target": "My… Indeed, one sees a great many travelers\nthere on television as well.",
+      "status": "translated",
+      "source_hash": 2412853611,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_014",
+      "source": "しばらくはゆっくり休めないだろうけど、\n旅行を目標に頑張るのもいいな",
+      "target": "We won't get a long break for a while, but\na trip is a nice goal to work toward.",
+      "status": "translated",
+      "source_hash": 2425531298,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_015",
+      "source": "歴史深き街は、昼と夜……異なる顔を見せます。\n故に、歴史情緒ある街の星空は格別かと",
+      "target": "An ancient city shows different faces by day\nand night. Its starry sky must be peerless.",
+      "status": "translated",
+      "source_hash": 2265078078,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_016",
+      "source": "京都の星空か……。\nちゃんと見たことなかったな",
+      "target": "Kyoto's starry sky, huh…\nI've never really stopped to look at it.",
+      "status": "translated",
+      "source_hash": 2312236338,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_05_017",
+      "source": "ふふっ。ではいつか、京都の星空を眺めましょう。\nきっとそれは……良き想い出になるでしょうから",
+      "target": "Hehe. Then let us gaze upon Kyoto's stars one\nday. I know it will make a cherished memory.",
+      "status": "translated",
+      "source_hash": 1968209901,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_001",
+      "source": "（貴音と昼食のために、ファミレスにやってきた）",
+      "target": "(I brought Takane to a family\nrestaurant for lunch.)",
+      "status": "translated",
+      "source_hash": 3005335728,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_002",
+      "source": "ふぁみれすには、多くのめにゅーがあるのですね。\nプロデューサーのおすすめはどれでしょうか？",
+      "target": "A family restaurant offers quite the menu.\nWhich dish do you recommend, Producer?",
+      "status": "translated",
+      "source_hash": 1411949212,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_003",
+      "source": "そうだな、貴音も好きそうなものだと……",
+      "target": "Let's see… Something you'd like, Takane…",
+      "status": "translated",
+      "source_hash": 1569956895,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_004",
+      "source": "（ええと、何がいいだろう……）",
+      "target": "(Hmm, what would be best…)",
+      "status": "translated",
+      "source_hash": 1312009366,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_005",
+      "source": "大盛りチャレンジ",
+      "target": "Mega-portion challenge",
+      "status": "translated",
+      "source_hash": 3622248901,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_006",
+      "source": "和食膳",
+      "target": "Japanese set meal",
+      "status": "translated",
+      "source_hash": 978683520,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_007",
+      "source": "あんみつ",
+      "target": "Anmitsu",
+      "status": "translated",
+      "source_hash": 4157964615,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_008",
+      "source": "貴音、大盛りチャレンジのメニューがあるぞ！\nメガ盛りカツ丼、４０分で完食ならお代はタダだ！",
+      "target": "Look, Takane, a mega-portion challenge! Finish\na giant katsudon in 40 minutes, and it's free!",
+      "status": "translated",
+      "source_hash": 3672524666,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_009",
+      "source": "なんと……！　空腹を満たせる上に無料……？\nプロデューサー……この挑戦、受けて立ちましょう！",
+      "target": "What…?! It sates one's hunger and is free?\nProducer… I shall accept this challenge!",
+      "status": "translated",
+      "source_hash": 325101183,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Nice! She looks thrilled…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_011",
+      "source": "貴音、和食膳なんて、どうだ？",
+      "target": "Takane, how about the Japanese set meal?",
+      "status": "translated",
+      "source_hash": 1209997747,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_012",
+      "source": "とても興味深いです。\nありがとうございます、プロデューサー",
+      "target": "That sounds most intriguing.\nThank you, Producer.",
+      "status": "translated",
+      "source_hash": 1594615939,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_013",
+      "source": "（ふう、どうやら喜んでくれたみたいだ）",
+      "target": "(Phew, seems she's happy with that.)",
+      "status": "translated",
+      "source_hash": 3649559163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_014",
+      "source": "貴音、あんみつとかどうだ？",
+      "target": "Takane, how about some anmitsu?",
+      "status": "translated",
+      "source_hash": 531343890,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_015",
+      "source": "昼食にあんみつですか……少し物足りませんが\nせっかくのおすすめなので、頂くとしましょう",
+      "target": "Anmitsu for lunch…? It is somewhat light, yet\nsince you recommended it, I shall partake.",
+      "status": "translated",
+      "source_hash": 223710321,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_06_016",
+      "source": "（うーん、\nあんまり喜んでくれなかったみたいだ……）",
+      "target": "(Hmm, she doesn't seem too thrilled about\nthat choice…)",
+      "status": "translated",
+      "source_hash": 3251520405,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_001",
+      "source": "（仕事をしていたら、貴音がやってきた）",
+      "target": "(While I was working, Takane stopped by.)",
+      "status": "translated",
+      "source_hash": 2064439444,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_002",
+      "source": "（どうやら、ルミナスの間で\nクイズが流行っているらしい）",
+      "target": "(Apparently, quizzes are all the rage\namong LUMINOUS right now.)",
+      "status": "translated",
+      "source_hash": 2108755225,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_003",
+      "source": "それではプロデューサー、謎かけです。\nらーめんどんぶりの渦巻きは、一体何でしょう？",
+      "target": "Then let us have a riddle, Producer.\nWhat does the swirl on a ramen bowl represent?",
+      "status": "translated",
+      "source_hash": 2787415210,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_004",
+      "source": "あの渦巻き模様の意味か……",
+      "target": "The meaning behind that swirl pattern, huh…",
+      "status": "translated",
+      "source_hash": 1360582207,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_005",
+      "source": "雷",
+      "target": "Lightning",
+      "status": "translated",
+      "source_hash": 3278583104,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_006",
+      "source": "竜巻",
+      "target": "A tornado",
+      "status": "translated",
+      "source_hash": 1233854234,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_007",
+      "source": "雲",
+      "target": "Clouds",
+      "status": "translated",
+      "source_hash": 4105553266,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_008",
+      "source": "ううーん……悩むけど、雷とか？",
+      "target": "Hmm… Tough one, maybe lightning?",
+      "status": "translated",
+      "source_hash": 2565930368,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_009",
+      "source": "ふふ、正解です。あれは『雷紋』というそうです。\n流石はプロデューサー、様々な知識をお持ちですね",
+      "target": "Hehe, correct. It is called a \"raimon\" motif.\nTrue to form, Producer, you know quite a lot.",
+      "status": "translated",
+      "source_hash": 1853933820,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_010",
+      "source": "（よし、正解だった！）",
+      "target": "(Yes, nailed it!)",
+      "status": "translated",
+      "source_hash": 378676816,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_011",
+      "source": "くるくるしてるし、竜巻とか？",
+      "target": "It's all spiraly, so… a tornado?",
+      "status": "translated",
+      "source_hash": 1268397599,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_012",
+      "source": "不正解です。龍を描いたどんぶりもありますが、\nあの渦巻は竜巻ではないのです",
+      "target": "Incorrect. Though some bowls depict dragons,\nthat spiral pattern is not a tornado.",
+      "status": "translated",
+      "source_hash": 40362537,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_013",
+      "source": "（違ったみたいだ……残念）",
+      "target": "(Guess that wasn't it… Too bad.)",
+      "status": "translated",
+      "source_hash": 4005482325,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_014",
+      "source": "雲っぽいよな。あれは、雲だ！",
+      "target": "Looks kind of like a cloud. It's clouds!",
+      "status": "translated",
+      "source_hash": 2564008007,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_015",
+      "source": "残念ですが、不正解です。\nまた私の謎掛けにお付き合いください……ふふ",
+      "target": "Alas, that is incorrect.\nDo humor another of my riddles sometime… Hehe.",
+      "status": "translated",
+      "source_hash": 3076159432,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_07_016",
+      "source": "（うーん、違ったか。正解はなんだったんだろう？）",
+      "target": "(Hmm, wrong again. What was the right answer?)",
+      "status": "translated",
+      "source_hash": 3518369761,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_001",
+      "source": "（気分転換を兼ねて、貴音とゲームセンターに来た）",
+      "target": "(I brought Takane to an\narcade for a change of pace.)",
+      "status": "translated",
+      "source_hash": 1724224117,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_002",
+      "source": "はて？　あれは……？\nプロデューサー、あの面妖な箱は何でしょうか？",
+      "target": "Hm? What is that…? Producer, what might\nthat peculiar contraption be?",
+      "status": "translated",
+      "source_hash": 1297817729,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_003",
+      "source": "ああ、クレーンゲームのことか？\nあのクレーンで取れた景品がもらえるんだ",
+      "target": "Oh, you mean the crane game?\nWhatever prize you grab with the claw is yours.",
+      "status": "translated",
+      "source_hash": 2292038000,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_004",
+      "source": "そうだ、折角だから、どれか取ってみようか。\n狙うのはどれがいいかな……",
+      "target": "Hey, since we're here, let's try winning one.\nWhich prize should we go for…",
+      "status": "translated",
+      "source_hash": 345982914,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_005",
+      "source": "食品サンプルの\nストラップ",
+      "target": "Food-replica keychain",
+      "status": "translated",
+      "source_hash": 1236175283,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_006",
+      "source": "ビッグサイズの\nお菓子",
+      "target": "Jumbo-sized snacks",
+      "status": "translated",
+      "source_hash": 973224310,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_007",
+      "source": "動物の\nぬいぐるみ",
+      "target": "Animal plushie",
+      "status": "translated",
+      "source_hash": 3684461355,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_008",
+      "source": "食品サンプルのストラップを狙ってみようか",
+      "target": "Want to go for a food-replica keychain?",
+      "status": "translated",
+      "source_hash": 85472241,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_009",
+      "source": "食品さんぷる？　あれは作り物なのですか？\nなんと精巧な……！　本当に食べられそうですね",
+      "target": "A food replica? You mean it is not real? How\nexquisitely crafted…! It looks truly edible.",
+      "status": "translated",
+      "source_hash": 2805218342,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_010",
+      "source": "（すごく嬉しそうだ！　これは絶対に取らないと！）",
+      "target": "(She looks delighted! I\nhave to win this for her!)",
+      "status": "translated",
+      "source_hash": 2714123651,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_011",
+      "source": "みんなで食べられるし、お菓子とかがいいかな",
+      "target": "Maybe snacks, so everyone can share them?",
+      "status": "translated",
+      "source_hash": 815690360,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_012",
+      "source": "それはとても良き考えかと。皆が楽しめるものを\n選ぶとは、流石プロデューサーです",
+      "target": "A splendid notion. Choosing a treat for all to\nenjoy—I expect no less from you, Producer.",
+      "status": "translated",
+      "source_hash": 290362784,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_013",
+      "source": "（良かった。よし、頑張って手に入れるぞ！）",
+      "target": "(Great. All right, time to win this!)",
+      "status": "translated",
+      "source_hash": 594016897,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_014",
+      "source": "動物のぬいぐるみを狙ってみるか。\n種類がたくさんあるけど、どれがいいかな",
+      "target": "Let's try for an animal plushie.\nThere's a bunch of kinds—which one do you want?",
+      "status": "translated",
+      "source_hash": 3282929949,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_015",
+      "source": "あの……どうか、端の方に置いてある、蛇の\nりあるなぬいぐるみ以外にしてください……！",
+      "target": "Um… Please, anything except that lifelike\nserpent plushie tucked away in the corner…!",
+      "status": "translated",
+      "source_hash": 4066890386,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_B_20_08_016",
+      "source": "（貴音がリアルな蛇のぬいぐるみに怯えてしまい、\nあまり喜ばれなかった）",
+      "target": "(Takane got spooked by the realistic snake\nplushie, so that didn't go over very well.)",
+      "status": "translated",
+      "source_hash": 1822772446,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_C_30_01_001",
+      "source": "（貴音の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Takane finished work, we decided to head\nout for a little change of pace…)",
+      "status": "translated",
+      "source_hash": 1981831420,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_C_30_01_002",
+      "source": "（もうこんな時間か……。\n貴音も楽しんでくれたようだな）",
+      "target": "(Look at the time already…\nSeems like Takane had a good time, too.)",
+      "status": "translated",
+      "source_hash": 2035922879,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_C_30_01_003",
+      "source": "本日は、よきひとときを過ごさせていただきました。\nこの思いを胸に、引き続き精進してまいります",
+      "target": "I had a most wonderful time today.\nCarrying this joy, I shall continue to strive.",
+      "status": "translated",
+      "source_hash": 1230359545,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "Idolchr_0108_C_30_01_004",
+      "source": "プロデューサー。真、楽しき時間でした。\n機会があれば、またお願いします",
+      "target": "Producer. Truly, it was a delightful outing.\nShould the chance arise, let us go again.",
+      "status": "translated",
+      "source_hash": 21670755,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_A_01_00_001",
+      "source": "あそこにいるのは……。\nおーい、貴音じゃないか",
+      "target": "Wait, over there…\nHey, isn't that Takane?",
+      "status": "translated",
+      "source_hash": 83805973,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_A_01_00_002",
+      "source": "プロデューサー、おはようございます",
+      "target": "Good morning, Producer.",
+      "status": "translated",
+      "source_hash": 4272260002,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_A_01_00_003",
+      "source": "おはよう、貴音。\nスターリットシーズン頑張ろうな！",
+      "target": "Morning, Takane.\nLet's give Starlit Season our all!",
+      "status": "translated",
+      "source_hash": 3960920049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_A_01_00_004",
+      "source": "はい。ともに競い合い、ともに分かち合い、\n高みを目指せれば、と思います",
+      "target": "Indeed. Competing together, sharing together,\nlet us strive for the highest peaks.",
+      "status": "translated",
+      "source_hash": 2377186902,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_A_01_00_005",
+      "source": "貴音たちならきっとできるよ",
+      "target": "If it's you and the others,\nI know you can do it.",
+      "status": "translated",
+      "source_hash": 3166012103,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_A_01_00_006",
+      "source": "プロデューサーにそう言って貰えることが、一番の\n励みになります。これからもよろしくお願いします",
+      "target": "Hearing those words from you, Producer, is the\ngreatest encouragement. I look to your guidance.",
+      "status": "translated",
+      "source_hash": 3494911721,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_A_01_00_007",
+      "source": "ああ、もちろんだ。\nみんなで最後まで行こうな",
+      "target": "Yeah, of course.\nLet's see this through together to the very end.",
+      "status": "translated",
+      "source_hash": 4107632282,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_B_02_00_001",
+      "source": "おや、プロデューサー。\nいらしたのですね",
+      "target": "Oh, Producer.\nSo you have arrived.",
+      "status": "translated",
+      "source_hash": 1892339869,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_B_02_00_002",
+      "source": "貴音、おはよう",
+      "target": "Morning, Takane.",
+      "status": "translated",
+      "source_hash": 68903821,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_B_02_00_003",
+      "source": "このようなところで出会うとは、\n真、珍しきものですね",
+      "target": "How truly rare it is for our paths\nto cross in a place such as this.",
+      "status": "translated",
+      "source_hash": 865526513,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_B_02_00_004",
+      "source": "ああ。貴音も事務所に行くところだよな？\n良かったら一緒に行こう",
+      "target": "Yeah. You're heading to the office too, right?\nWant to walk together?",
+      "status": "translated",
+      "source_hash": 714630774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_B_02_00_005",
+      "source": "ええ、ぜひ。これもきっと何かのお導き。\n有難きご縁に感謝しなければ",
+      "target": "Gladly. This too must be a guiding hand of fate.\nI must give thanks for such a fortunate meeting.",
+      "status": "translated",
+      "source_hash": 3829855976,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_B_02_00_006",
+      "source": "そうだな。よし、今日も１日頑張ろう！",
+      "target": "Yeah. All right, let's do our best today!",
+      "status": "translated",
+      "source_hash": 77389654,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_B_02_00_007",
+      "source": "はい。\nふふっ、本日はとても良き日になりそうです♪",
+      "target": "Yes.\nHehe, today promises to be a most splendid day♪",
+      "status": "translated",
+      "source_hash": 2216598847,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_C_03_00_001",
+      "source": "プロデューサー、お疲れさまです。\nお仕事はお済みですか？",
+      "target": "Good work today, Producer.\nHave you finished your duties?",
+      "status": "translated",
+      "source_hash": 2458605416,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_C_03_00_002",
+      "source": "ああ、今終わって帰るところだ。\n貴音こそ、お疲れさま",
+      "target": "Yeah, just wrapped up and heading home.\nGood work today yourself, Takane.",
+      "status": "translated",
+      "source_hash": 2632478733,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_C_03_00_003",
+      "source": "はい……プロデューサー。いつも私たちを\nプロデュース頂き、ありがとうございます",
+      "target": "Yes… Producer. Thank you for always\nproducing us so faithfully.",
+      "status": "translated",
+      "source_hash": 2685935955,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_C_03_00_004",
+      "source": "そんな、俺は大したことはしてないよ。\nルミナスのみんなも頑張ってくれてるからな",
+      "target": "Come on, I'm not doing anything that special.\nEveryone in LUMINOUS is working hard, after all.",
+      "status": "translated",
+      "source_hash": 30227990,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_C_03_00_005",
+      "source": "ええ。これからも、るみなすの発展を\n目指して、ともに精進して参りましょう",
+      "target": "Indeed. Let us continue striving side by side\nto carry LUMINOUS ever onward.",
+      "status": "translated",
+      "source_hash": 3596407665,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_C_03_00_006",
+      "source": "ああ、これからもよろしく頼むよ。貴音",
+      "target": "Yeah, I'm counting on you, Takane.",
+      "status": "translated",
+      "source_hash": 1202261304,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_C_03_00_007",
+      "source": "はい……私は私のなすべきことを極めて参ります",
+      "target": "Yes… I shall master all that I am meant to do.",
+      "status": "translated",
+      "source_hash": 3457954168,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_D_01_00_001",
+      "source": "プロデューサー、おはようございます。\n本日は真、良き天気ですね",
+      "target": "Good morning, Producer.\nTruly, we are blessed with fine weather today.",
+      "status": "translated",
+      "source_hash": 4108450004,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_D_01_01_001",
+      "source": "おはようございます、プロデューサー。\n本日の調子はいかがでしょう？",
+      "target": "Good morning, Producer.\nHow do you fare on this fine day?",
+      "status": "translated",
+      "source_hash": 1473071414,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_E_02_00_001",
+      "source": "プロデューサー、本日もお疲れ様でした。\nゆっくりと、お休みください",
+      "target": "Thank you for your hard work today, Producer.\nPlease get plenty of rest.",
+      "status": "translated",
+      "source_hash": 1737077124,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "runintochr_0108_E_02_01_001",
+      "source": "お疲れ様です、プロデューサー。\nこのような静かな夜は、真、心が落ち着きますね",
+      "target": "Good work today, Producer. A quiet evening\nsuch as this truly calms the soul.",
+      "status": "translated",
+      "source_hash": 634174098,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_001",
+      "source": "（貴音に、ラーメン食べ歩き番組の\nゲスト出演依頼が来た）",
+      "target": "(Takane got a guest offer for a ramen\nfood-tour TV show.)",
+      "status": "translated",
+      "source_hash": 3915220876,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_002",
+      "source": "貴音の食レポか……。\n仕事とはいえ、楽しみだな！",
+      "target": "Takane doing a food report…\nEven if it's work, I'm looking forward to this!",
+      "status": "translated",
+      "source_hash": 2424425202,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_003",
+      "source": "らーめんの食れぽ……。非常に有り難いことですが、\n同時にとても……悩ましきものです",
+      "target": "A ramen food report… While I am most grateful,\nit is also… deeply perplexing.",
+      "status": "translated",
+      "source_hash": 2998837816,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_004",
+      "source": "ん？　どうして困ってるんだ……？",
+      "target": "Hm? What's troubling you…?",
+      "status": "translated",
+      "source_hash": 2165927508,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_005",
+      "source": "はい……考えれば考えるほどに、らーめんの魅力を\n伝えることが如何に困難か、と……戸惑うのです",
+      "target": "Well… The more I ponder it, the more daunting\nconveying ramen's true charm becomes…",
+      "status": "translated",
+      "source_hash": 3391945636,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_006",
+      "source": "なるほど。\n確かにラーメンには、色んな種類もあるしな",
+      "target": "I see.\nThere really are all kinds of ramen, after all.",
+      "status": "translated",
+      "source_hash": 2496009416,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_007",
+      "source": "ええ、それに麺やすーぷ、具材……。\nどれを取ってもあまりに奥深きもの……",
+      "target": "Yes, and the noodles, the broth, the toppings…\nEvery element possesses such boundless depth…",
+      "status": "translated",
+      "source_hash": 3399915122,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_008",
+      "source": "プロデューサーは、らーめんのどこを語れば、\nより多くの魅力を伝えられるとお考えでしょうか？",
+      "target": "Producer, which aspect of ramen do you believe\nwould best convey its charm to viewers?",
+      "status": "translated",
+      "source_hash": 497070628,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_009",
+      "source": "そうだなあ……。\n貴音に語ってほしいラーメンの魅力は……",
+      "target": "Let's see… The side of ramen\nI'd love you to talk about is…",
+      "status": "translated",
+      "source_hash": 924718470,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_010",
+      "source": "スープについて",
+      "target": "The broth",
+      "status": "translated",
+      "source_hash": 846289574,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_011",
+      "source": "麺について",
+      "target": "The noodles",
+      "status": "translated",
+      "source_hash": 1202998007,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_012",
+      "source": "調味料について",
+      "target": "The seasonings",
+      "status": "translated",
+      "source_hash": 2984501765,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_013",
+      "source": "油について",
+      "target": "The oils",
+      "status": "translated",
+      "source_hash": 2121693354,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_014",
+      "source": "スープについてかな。けど、貴音がいつも通り\nラーメンを楽しむだけでも、魅力は伝わるぞ",
+      "target": "The broth, maybe. Though just watching you enjoy\nthe ramen as usual will get its charm across.",
+      "status": "translated",
+      "source_hash": 2103299195,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_015",
+      "source": "すーぷ……！　さすがです、プロデューサー。\n私も魅力の要は、すーぷにあるのでは、と……",
+      "target": "The broth…! How astute of you, Producer. I\nwondered if the heart of it lay in the broth…",
+      "status": "translated",
+      "source_hash": 799597747,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_016",
+      "source": "ふふっ、何か掴めた気がいたします。\nらーめんの奥深き魅力、存分にれぽーといたします！",
+      "target": "Hehe, I feel as though I have grasped it.\nI shall report ramen's profound charm in full!",
+      "status": "translated",
+      "source_hash": 1007823893,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_017",
+      "source": "このすーぷ……ぱんちのある豚骨の味を残しながら、\n柚子の風味が、後味を爽やかに演出しています……！",
+      "target": "This broth… keeps tonkotsu's bold punch,\nyet a hint of yuzu leaves a crisp finish!",
+      "status": "translated",
+      "source_hash": 509236018,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_018",
+      "source": "（貴音のスープへのこだわりが満ちた食レポは、\n周りのお客さんも共感して大盛況に終わった！）",
+      "target": "(Takane's passionate broth report won over\nother diners too, making the shoot a huge hit!)",
+      "status": "translated",
+      "source_hash": 1147845440,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_019",
+      "source": "（更に貴音が、すごい量のラーメンをおいしそうに\n平らげたおかげで、店も番組も大好評だった！）",
+      "target": "(Plus, watching her happily polish off mountains\nof ramen drew rave reviews for shop and show!)",
+      "status": "translated",
+      "source_hash": 434755730,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_020",
+      "source": "まずは麺じゃないか？　それぞれ好みも違うしな。\n貴音の好みもあるだろう？",
+      "target": "How about the noodles first? Everyone's got\ntheir own preference—including you, right?",
+      "status": "translated",
+      "source_hash": 3680462759,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_021",
+      "source": "確かに麺もまた奥深きもの……。\nプロデューサーは真、慧眼をお持ちで……",
+      "target": "Indeed, the noodles hold deep complexity too…\nYou possess a truly discerning eye, Producer…",
+      "status": "translated",
+      "source_hash": 3892340346,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_022",
+      "source": "畏まりました。\n麺を中心に、良き食れぽをお届けいたしましょう",
+      "target": "Understood. I shall deliver a\nfine report centered on noodles.",
+      "status": "translated",
+      "source_hash": 3146320617,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_023",
+      "source": "太麺細麺ちぢれ麺、ゆで方も様々……。\nこのらーめんにはこの細麺が合うかと",
+      "target": "Thick, thin, wavy, boiled to varied firmness…\nFor this bowl, these fine noodles are ideal.",
+      "status": "translated",
+      "source_hash": 1873743210,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_024",
+      "source": "（貴音の麺についての食レポは的確で、\n周りのお客さんも頷き、番組も好評だった！）",
+      "target": "(Takane's spot-on noodle commentary had nearby\ndiners nodding along, and the show was a hit!)",
+      "status": "translated",
+      "source_hash": 3885400578,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_025",
+      "source": "うーん、そうだな、悩ましいが……。\n調味料なんてどうだ？",
+      "target": "Hmm, tough call…\nHow about focusing on the seasonings?",
+      "status": "translated",
+      "source_hash": 3303818894,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_026",
+      "source": "このらーめん……醤油の旨味が立っています。\nかえしに使われているのは、おそらくたまり醤油……",
+      "target": "This ramen… brings out the umami of soy sauce.\nThe seasoning base must be tamari soy sauce…",
+      "status": "translated",
+      "source_hash": 1069840013,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_027",
+      "source": "（貴音は頑張ってくれたが、店側のこだわりは\n別のところにあり、あまり盛り上がらなかった……）",
+      "target": "(Takane did her best, but the shop's pride lay\nelsewhere, so things didn't really take off…)",
+      "status": "translated",
+      "source_hash": 2393941460,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_028",
+      "source": "意外と話題にならないが、\nラーメンにかかせない油なんてどうだ？",
+      "target": "People don't talk about it much, but how about\nthe aromatic oil that makes ramen what it is?",
+      "status": "translated",
+      "source_hash": 3268424295,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_029",
+      "source": "ん、こちらのらーめんの油は鶏油ですね。\nこってりとしつつもらーどよりはあっさりとして……",
+      "target": "Ah, the oil in this ramen is chicken fat. Rich,\nyet lighter on the palate than pork lard…",
+      "status": "translated",
+      "source_hash": 441102004,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_030",
+      "source": "（貴音は頑張ってくれたけれど、油はマニアック\n過ぎたのか、話題も広がらなかった……）",
+      "target": "(Takane tried hard, but focusing on oil was\ntoo niche, and the conversation fell flat…)",
+      "status": "translated",
+      "source_hash": 877947762,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_031",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_A_01_00_032",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job didn't go well. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_001",
+      "source": "（番組の企画で、貴音はレポーターとして\nプラネタリウムについて話すことになった）",
+      "target": "(For a TV segment, Takane's been\ntapped to report on a planetarium.)",
+      "status": "translated",
+      "source_hash": 3811387123,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_002",
+      "source": "貴音は天体観測が好きだったよな。\nプラネタリウムにも、興味はあるのか？",
+      "target": "You love stargazing, right, Takane?\nAre you interested in planetariums, too?",
+      "status": "translated",
+      "source_hash": 1387304671,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_003",
+      "source": "はい、素晴らしき星空を眺めることができる、\n夢のように美しき場所です",
+      "target": "Yes. It is a place of dreamlike beauty where\none may gaze upon a magnificent starry sky.",
+      "status": "translated",
+      "source_hash": 1635607690,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_004",
+      "source": "いつもは、ただ空を眺めるばかりですが、\nここでは月や星々の営みを知ることができる……",
+      "target": "Usually I merely gaze at the night sky, yet here\none can learn the workings of moon and stars…",
+      "status": "translated",
+      "source_hash": 1946152750,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_005",
+      "source": "人の文化は、空を彩るまばゆいばかりの星々まで\n映しとれるようになったのですね……",
+      "target": "Human ingenuity has come so far as to mirror\neven the dazzling stars adorning the heavens…",
+      "status": "translated",
+      "source_hash": 2161368343,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_006",
+      "source": "ああ、気持ちはわかるぞ。\nその勢いで、レポートを頑張ろうか",
+      "target": "Yeah, I get how you feel.\nKeep that passion going for the report!",
+      "status": "translated",
+      "source_hash": 2263833392,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_007",
+      "source": "そうですね。ですが……美しき夜空の\nなにを話せば良いでしょうか……？",
+      "target": "Indeed. However… what aspect of the lovely\nnight sky ought I speak of…?",
+      "status": "translated",
+      "source_hash": 782190460,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_008",
+      "source": "月や星々、あまたの惑星、それにはっきりとは見えぬ\nさまざまな光まで、伝えたい事ばかりで……",
+      "target": "The moon, stars, myriad planets, even faint\nglimmers—there is so much I wish to share…",
+      "status": "translated",
+      "source_hash": 2329518116,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_009",
+      "source": "なら、伝えるものを絞って考えたらどうだ？\nたとえば……",
+      "target": "Then how about narrowing your focus?\nFor example…",
+      "status": "translated",
+      "source_hash": 994790113,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_010",
+      "source": "月",
+      "target": "The moon",
+      "status": "translated",
+      "source_hash": 2842176086,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_011",
+      "source": "星",
+      "target": "The stars",
+      "status": "translated",
+      "source_hash": 1701064519,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_012",
+      "source": "地球",
+      "target": "The Earth",
+      "status": "translated",
+      "source_hash": 1204827215,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_013",
+      "source": "太陽",
+      "target": "The sun",
+      "status": "translated",
+      "source_hash": 3675435408,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_014",
+      "source": "そうだな、月に注目するのはどうだ？\n月は昔から歌や物語の題材にと、大人気だろ",
+      "target": "Let's see… How about focusing on the moon?\nIt's inspired songs and tales for ages.",
+      "status": "translated",
+      "source_hash": 75527086,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_015",
+      "source": "月、ですか……ええ、妙案かと。\n月は地球から一番近い天体ですが、謎の多き星",
+      "target": "The moon…? Yes, a splendid idea. It is\nEarth's closest neighbor, yet full of mystery.",
+      "status": "translated",
+      "source_hash": 2702139098,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_016",
+      "source": "それに……プロデューサーの仰るとおり、人々を\n惹きつけてやまない存在です。私も、然り……",
+      "target": "And… just as you say, Producer, it endlessly\ncaptivates people's hearts. Myself included…",
+      "status": "translated",
+      "source_hash": 1041099792,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_017",
+      "source": "そうか、貴音も興味があるなら話しやすいだろう。\n貴音の思う、月の魅力を存分に話してくれ！",
+      "target": "Then it'll be easy for you to talk about! Tell\neveryone everything you love about the moon!",
+      "status": "translated",
+      "source_hash": 3314306787,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_018",
+      "source": "私にとっても大切な月。月は一番近い存在ですが、\n月の裏側は、地球からは決して見えないのです……",
+      "target": "The moon means much to me. Though nearest to us,\nits far side remains ever unseen from Earth…",
+      "status": "translated",
+      "source_hash": 802183036,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_019",
+      "source": "（貴音のプラネタリウム企画は、月の神秘的な魅力も\n気持ちを込めて語り、高視聴率を記録した！）",
+      "target": "(Takane spoke from the heart on the moon's\nmystic allure, earning sky-high ratings!)",
+      "status": "translated",
+      "source_hash": 2253391425,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_020",
+      "source": "たくさんの星とかどうだろう？\nプラネタリウムと言えば、星ってイメージがあるしな！",
+      "target": "How about the stars? When you think planetarium,\nstars are the first thing that comes to mind!",
+      "status": "translated",
+      "source_hash": 2650932309,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_021",
+      "source": "真、天空にはあまたの星々が輝いております。\n語ることは尽きぬでしょう",
+      "target": "Truly, countless stars gleam across the sky.\nOne could never run out of things to tell.",
+      "status": "translated",
+      "source_hash": 1033532600,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_022",
+      "source": "ああ。貴音が天体観測で身につけた知識も\n一緒に話すといいぞ！",
+      "target": "Yeah. Be sure to weave in everything you've\nlearned from your own stargazing, too!",
+      "status": "translated",
+      "source_hash": 2230074078,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_023",
+      "source": "空を彩る美しき星空を見ながら、\n皆様にも楽しんでいただけるよう励みます",
+      "target": "As we gaze at the lovely starlit sky, I shall do\nmy utmost to ensure everyone enjoys the show.",
+      "status": "translated",
+      "source_hash": 3965434849,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_024",
+      "source": "（貴音が語る星々の話は、天文学に即した話題や\n神話にも及び、スタジオのみんなにも好評だった！）",
+      "target": "(Blending astronomy with myth, Takane's talk\non the stars won praise from the whole studio!)",
+      "status": "translated",
+      "source_hash": 1241963178,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_025",
+      "source": "あえて地球を語ってみたらどうだろう？",
+      "target": "What if we went against the grain and talked\nabout the Earth?",
+      "status": "translated",
+      "source_hash": 1311823777,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_026",
+      "source": "地球、ですか……？　確かに地球も惑星ですが……。\nプロデューサーがそう仰るのなら……",
+      "target": "The Earth…? True, it is a planet as well…\nIf you say so, Producer, then I shall try…",
+      "status": "translated",
+      "source_hash": 1613919763,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_027",
+      "source": "（貴音は地球の事を丁寧に紹介したが、\n話したい事も多く、時間切れになってしまった……）",
+      "target": "(Takane covered the Earth thoughtfully, but had\ntoo much to say and ran out of airtime…)",
+      "status": "translated",
+      "source_hash": 2501144920,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_028",
+      "source": "太陽はどうだろう？\n地球にとっては大事なものだしな！",
+      "target": "How about the sun?\nIt's pretty important to the Earth, after all!",
+      "status": "translated",
+      "source_hash": 493442701,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_029",
+      "source": "地球にとってはとても大切なものですが……今回の\nぷろぐらむに太陽は入っていないようでしたが……",
+      "target": "It is indeed vital to Earth, yet… the sun\ndoes not appear to be in today's program…",
+      "status": "translated",
+      "source_hash": 3607159153,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_030",
+      "source": "（貴音は太陽の魅力を語ったが、実際のプログラムと\nちぐはぐな内容のため、うまく話せなかった……）",
+      "target": "(Takane praised the sun, but it clashed with the\nactual program, making the report awkward…)",
+      "status": "translated",
+      "source_hash": 277559275,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_031",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_B_01_00_032",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job didn't go well. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_001",
+      "source": "今回の仕事は旅番組か。\n古都巡りなんて、貴音にぴったりの仕事だな！",
+      "target": "A travel show for this job, huh? Touring\nthe ancient capital is tailor-made for you!",
+      "status": "translated",
+      "source_hash": 3446434378,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_002",
+      "source": "はい、古都巡りの仕事、真、喜ばしきことです……。\nどの季節に来ても、趣深き場所ですから",
+      "target": "Yes, touring the ancient capital is a true\njoy… It holds deep charm in every season.",
+      "status": "translated",
+      "source_hash": 1618115126,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_003",
+      "source": "そうだな。しかも、企画で回るルートは、\n貴音が決めていいそうだぞ！",
+      "target": "Right. Plus, they said you get to pick\nthe route for the segment yourself!",
+      "status": "translated",
+      "source_hash": 3223934353,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_004",
+      "source": "ありがたいことです……。\n……ですが、古都だからこそ悩ましく感じております",
+      "target": "I am most grateful…\nYet its very richness makes choosing difficult.",
+      "status": "translated",
+      "source_hash": 1726357580,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_005",
+      "source": "魅力的な史跡、寺院、食事処……。\n真、たくさんで……どこを紹介すべきか、と……",
+      "target": "Alluring ruins, temples, dining spots… So\nvery many… Where ought I begin to guide them?",
+      "status": "translated",
+      "source_hash": 2917796790,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_006",
+      "source": "そうか……確かにそうだな。\nどこもかしこも見どころ満載だからな",
+      "target": "Yeah… I can see why.\nEvery corner's packed with sights to see.",
+      "status": "translated",
+      "source_hash": 992599720,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_007",
+      "source": "はい、今回はとても有名な古都ですから、\nとても選びきれず……",
+      "target": "Indeed. Since this ancient capital is so\nrenowned, I simply cannot narrow it down…",
+      "status": "translated",
+      "source_hash": 2297876998,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_008",
+      "source": "プロデューサー、お知恵をお借りすることは\nできますでしょうか？",
+      "target": "Producer, might I borrow your wisdom on this?",
+      "status": "translated",
+      "source_hash": 2461385752,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_009",
+      "source": "ああ、分かった。貴音の古都めぐりの企画に\nぴったりなのは……",
+      "target": "Sure, leave it to me. The perfect focus for\nyour ancient capital tour would be…",
+      "status": "translated",
+      "source_hash": 2669396468,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_010",
+      "source": "大仏",
+      "target": "The Great Buddha",
+      "status": "translated",
+      "source_hash": 1962297048,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_011",
+      "source": "老舗の食事処",
+      "target": "Historic eateries",
+      "status": "translated",
+      "source_hash": 3670074314,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_012",
+      "source": "広大な公園",
+      "target": "Sprawling parks",
+      "status": "translated",
+      "source_hash": 1755125801,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_013",
+      "source": "寺院",
+      "target": "Temples",
+      "status": "translated",
+      "source_hash": 1122668908,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_014",
+      "source": "大仏かな。大仏を巡るルートなんてどうだ？\n有名な大仏を中心に、ルートを考えるんだ",
+      "target": "The Great Buddha, maybe. How about building the\nroute around the famous Great Buddha statues?",
+      "status": "translated",
+      "source_hash": 2300356956,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_015",
+      "source": "大仏は、人々の幸福を願って作られたと聞きます。\nそこを中心に古都を巡るのは、とても良き案かと",
+      "target": "They say Great Buddhas were built for people's\nhappiness. Centering the tour on them is wise.",
+      "status": "translated",
+      "source_hash": 3437194736,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_016",
+      "source": "ああ。それに、貴音の落ち着いた雰囲気や\n声にもぴったりだと思うぞ",
+      "target": "Yeah. Plus, it's a great match for your calm\npresence and voice, Takane.",
+      "status": "translated",
+      "source_hash": 2470714168,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_017",
+      "source": "ふふっ、私が大仏にぴったり？\n真、光栄なことです",
+      "target": "Hehe, I am well suited to the Great Buddha?\nWhy, what a profound honor.",
+      "status": "translated",
+      "source_hash": 3498550726,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_018",
+      "source": "それでは、大仏に恥じぬようしっかりと準備して、\n企画に取り組もうと思います",
+      "target": "Then I shall prepare diligently so I may prove\nworthy of the Great Buddha on this segment.",
+      "status": "translated",
+      "source_hash": 1996312203,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_019",
+      "source": "（貴音は大仏を丁寧に案内した。彼女の知識や、\nミステリアスな雰囲気もマッチして好評だった！）",
+      "target": "(Takane guided viewers past the Great Buddha.\nHer poise and lore made it a massive hit!)",
+      "status": "translated",
+      "source_hash": 3248152648,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_020",
+      "source": "（視聴率もよく、この企画を見た別番組からの\nオファーがあって、仕事の幅が広がったぞ！）",
+      "target": "(Ratings soared, and offers from other shows\nrolled in, expanding her horizons!)",
+      "status": "translated",
+      "source_hash": 1752122770,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_021",
+      "source": "食事処……老舗の食事処なんてどうだ？\n有名な観光名所は、よく紹介されているしな！",
+      "target": "Eateries… How about classic restaurants?\nFamous landmarks get covered all the time!",
+      "status": "translated",
+      "source_hash": 2181607655,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_022",
+      "source": "食事処……。\n古都の紹介になるのでしょうか……？",
+      "target": "Eateries…? Would that truly\nshowcase the ancient capital…?",
+      "status": "translated",
+      "source_hash": 1160280743,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_023",
+      "source": "ああ、伝統的な味と古都の魅力に\n触れられるような食事処を紹介していこう！",
+      "target": "Sure! Let's highlight spots where you can taste\ntradition and feel the old capital's charm.",
+      "status": "translated",
+      "source_hash": 306357644,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_024",
+      "source": "なるほど……器や景色、伝統の味と\n古都ならではの魅力を兼ね備えた場所を……",
+      "target": "I see… Places uniting fine tableware, views,\nand traditional tastes of the old capital…",
+      "status": "translated",
+      "source_hash": 2668668038,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_025",
+      "source": "（伝統の味はもちろん、そこで作られた器や、\n店からの景色など穴場の食事処を巡った）",
+      "target": "(We toured hidden gems boasting local pottery,\nscenic views, and time-honored cuisine.)",
+      "status": "translated",
+      "source_hash": 673835815,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_026",
+      "source": "（結果、いつもと少し違った切り口の紹介が好評で、\n制作陣からも次もお願いしたいと言われたぞ！）",
+      "target": "(The fresh angle won raves, and the crew already\nwants to book Takane again!)",
+      "status": "translated",
+      "source_hash": 1044399993,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_027",
+      "source": "公園かな？　古都には大きな公園があるよな。\nそういうのはどうだ？",
+      "target": "Parks, maybe? The old capital's got some huge\nparks, right? How about those?",
+      "status": "translated",
+      "source_hash": 451092932,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_028",
+      "source": "公園……ですか？　そうですね。公園には\n歴史も詰まっておりますので、あるいは……",
+      "target": "Parks…? Indeed. A park holds much history\nwithin its grounds, so perhaps…",
+      "status": "translated",
+      "source_hash": 2621020694,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_029",
+      "source": "ああ、その魅力を届けるのもいいと思うぞ！",
+      "target": "Yeah, sharing that charm sounds great too!",
+      "status": "translated",
+      "source_hash": 296473790,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_030",
+      "source": "（貴音は公園の歴史を頑張って紹介したが、\n公園の数自体が少なく、撮れ高を稼げなかった……）",
+      "target": "(Takane worked hard on park history, but there\nweren't enough parks to fill the episode…)",
+      "status": "translated",
+      "source_hash": 1685077762,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_031",
+      "source": "寺院だな。たくさんの寺院がある。\nそこから選ぶのがいいんじゃないか？",
+      "target": "Temples. There are so many historic temples.\nPicking from those seems like the way to go!",
+      "status": "translated",
+      "source_hash": 29474809,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_032",
+      "source": "古都には歴史が深く、多くの寺院があります。\nですが……それだけでいいのでしょうか……？",
+      "target": "The old capital holds countless storied temples.\nYet… will that alone suffice…?",
+      "status": "translated",
+      "source_hash": 1432615027,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_033",
+      "source": "（貴音は様々な寺院の紹介をしたが、視聴者に伝える\nポイントに悩み、トークが広がらなかった……）",
+      "target": "(Takane covered many temples, but struggled to\nfind a clear angle, leaving the segment flat…)",
+      "status": "translated",
+      "source_hash": 493821012,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_034",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0108",
+      "key": "workchr_0108_C_01_00_035",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job didn't go well. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    }
+  ]
+}

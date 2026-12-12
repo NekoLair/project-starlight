@@ -1,0 +1,1942 @@
+{
+  "schema_version": 1,
+  "category": "commu_name",
+  "description": "Extracted from UE4 Commu DataTable CML_Name (215 rows).",
+  "entries": [
+    {
+      "namespace": "CML_Name",
+      "key": "1",
+      "source": "？？？",
+      "target": "???",
+      "status": "translated",
+      "source_hash": 2653765083,
+      "speaker": "？？？"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "2",
+      "source": "一同",
+      "target": "Everyone",
+      "status": "translated",
+      "source_hash": 1349904537,
+      "speaker": "一同"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "3",
+      "source": "全員",
+      "target": "Everyone",
+      "status": "translated",
+      "source_hash": 3875022421,
+      "speaker": "全員"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "4",
+      "source": "３人",
+      "target": "All Three",
+      "status": "translated",
+      "source_hash": 233549221,
+      "speaker": "３人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "5",
+      "source": "静香たち",
+      "target": "Shizuka & Friends",
+      "status": "translated",
+      "source_hash": 3099962259,
+      "speaker": "静香たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "6",
+      "source": "美希たち",
+      "target": "Miki & Friends",
+      "status": "translated",
+      "source_hash": 1850131286,
+      "speaker": "美希たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "7",
+      "source": "心白・亜夜",
+      "target": "Kohaku & Aya",
+      "status": "translated",
+      "source_hash": 434559755,
+      "speaker": "心白・亜夜"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "8",
+      "source": "杏・きらり",
+      "target": "Anzu & Kirari",
+      "status": "translated",
+      "source_hash": 3067738914,
+      "speaker": "杏・きらり"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "9",
+      "source": "伊織・あずさ",
+      "target": "Iori & Azusa",
+      "status": "translated",
+      "source_hash": 4189407565,
+      "speaker": "伊織・あずさ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "10",
+      "source": "静香・千早",
+      "target": "Shizuka & Chihaya",
+      "status": "translated",
+      "source_hash": 3074261039,
+      "speaker": "静香・千早"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "11",
+      "source": "杏・菜々",
+      "target": "Anzu & Nana",
+      "status": "translated",
+      "source_hash": 1939609588,
+      "speaker": "杏・菜々"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "12",
+      "source": "亜美・真美",
+      "target": "Ami & Mami",
+      "status": "translated",
+      "source_hash": 1660983294,
+      "speaker": "亜美・真美"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "13",
+      "source": "真美＆亜美",
+      "target": "Mami & Ami",
+      "status": "translated",
+      "source_hash": 1155604271,
+      "speaker": "真美＆亜美"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "14",
+      "source": "亜美＆真美",
+      "target": "Ami & Mami",
+      "status": "translated",
+      "source_hash": 2339610802,
+      "speaker": "亜美＆真美"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "15",
+      "source": "蘭子＆P",
+      "target": "Ranko & Producer",
+      "status": "translated",
+      "source_hash": 1711479361,
+      "speaker": "蘭子＆P"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "16",
+      "source": "P&蘭子",
+      "target": "Producer & Ranko",
+      "status": "translated",
+      "source_hash": 4055866261,
+      "speaker": "P&蘭子"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "17",
+      "source": "春香の声",
+      "target": "Haruka's Voice",
+      "status": "translated",
+      "source_hash": 1006531847,
+      "speaker": "春香の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "18",
+      "source": "真の声",
+      "target": "Makoto's Voice",
+      "status": "translated",
+      "source_hash": 1535872486,
+      "speaker": "真の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "19",
+      "source": "菜々の声",
+      "target": "Nana's Voice",
+      "status": "translated",
+      "source_hash": 3116721591,
+      "speaker": "菜々の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "20",
+      "source": "翼の声",
+      "target": "Tsubasa's Voice",
+      "status": "translated",
+      "source_hash": 3728981435,
+      "speaker": "翼の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "21",
+      "source": "甘奈の声",
+      "target": "Amana's Voice",
+      "status": "translated",
+      "source_hash": 4026782328,
+      "speaker": "甘奈の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "22",
+      "source": "きらりの声",
+      "target": "Kirari's Voice",
+      "status": "translated",
+      "source_hash": 3754590266,
+      "speaker": "きらりの声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "23",
+      "source": "歌織の声",
+      "target": "Kaori's Voice",
+      "status": "translated",
+      "source_hash": 3822054280,
+      "speaker": "歌織の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "24",
+      "source": "伊織の声",
+      "target": "Iori's Voice",
+      "status": "translated",
+      "source_hash": 2627284843,
+      "speaker": "伊織の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "25",
+      "source": "Pログ",
+      "target": "Producer Log",
+      "status": "translated",
+      "source_hash": 3456213643,
+      "speaker": "Pログ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "26",
+      "source": "蘭子ログ",
+      "target": "Ranko Log",
+      "status": "translated",
+      "source_hash": 1895327932,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "27",
+      "source": "（蘭子ログ）",
+      "target": "(Ranko Log)",
+      "status": "translated",
+      "source_hash": 2047132247,
+      "speaker": "（蘭子ログ）"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "28",
+      "source": "青羽",
+      "target": "Aoba",
+      "status": "translated",
+      "source_hash": 3908819530,
+      "speaker": "青羽"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "29",
+      "source": "千川",
+      "target": "Senkawa",
+      "status": "translated",
+      "source_hash": 1616328170,
+      "speaker": "千川"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "30",
+      "source": "七草",
+      "target": "Nanakusa",
+      "status": "translated",
+      "source_hash": 4210451648,
+      "speaker": "七草"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "31",
+      "source": "サウナ好きのオッサン",
+      "target": "Sauna-Loving Guy",
+      "status": "translated",
+      "source_hash": 4172692093,
+      "speaker": "サウナ好きのオッサン"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "32",
+      "source": "ペンギン",
+      "target": "Penguin",
+      "status": "translated",
+      "source_hash": 4235071221,
+      "speaker": "ペンギン"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "33",
+      "source": "ハム蔵",
+      "target": "Hamuzo",
+      "status": "translated",
+      "source_hash": 2050464729,
+      "speaker": "ハム蔵"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "34",
+      "source": "子猫",
+      "target": "Kitten",
+      "status": "translated",
+      "source_hash": 810708948,
+      "speaker": "子猫"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "35",
+      "source": "猫の声",
+      "target": "Cat's Voice",
+      "status": "translated",
+      "source_hash": 4236112671,
+      "speaker": "猫の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "36",
+      "source": "子犬",
+      "target": "Puppy",
+      "status": "translated",
+      "source_hash": 1092520801,
+      "speaker": "子犬"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "37",
+      "source": "子犬の群れ",
+      "target": "Pack of Puppies",
+      "status": "translated",
+      "source_hash": 849781601,
+      "speaker": "子犬の群れ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "38",
+      "source": "安楽木 ユミ",
+      "target": "Yumi Araki",
+      "status": "translated",
+      "source_hash": 290089240,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "39",
+      "source": "Mr.木間暮",
+      "target": "Mr. Kimagure",
+      "status": "translated",
+      "source_hash": 390154913,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "40",
+      "source": "織田 芽衣",
+      "target": "Mei Oda",
+      "status": "translated",
+      "source_hash": 814226435,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "41",
+      "source": "トゥインクル・巌",
+      "target": "Twinkle Iwao",
+      "status": "translated",
+      "source_hash": 673258498,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "42",
+      "source": "将太・イムラ",
+      "target": "Shota Imura",
+      "status": "translated",
+      "source_hash": 949167256,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "43",
+      "source": "ＴＶアナウンサー",
+      "target": "TV Announcer",
+      "status": "translated",
+      "source_hash": 1241532940,
+      "speaker": "ＴＶアナウンサー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "44",
+      "source": "アナウンサー",
+      "target": "Announcer",
+      "status": "translated",
+      "source_hash": 3892023979,
+      "speaker": "アナウンサー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "45",
+      "source": "振付師",
+      "target": "Choreographer",
+      "status": "translated",
+      "source_hash": 144390871,
+      "speaker": "振付師"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "46",
+      "source": "司会",
+      "target": "Host",
+      "status": "translated",
+      "source_hash": 536043194,
+      "speaker": "司会"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "47",
+      "source": "ルミナス",
+      "target": "LUMINOUS",
+      "status": "translated",
+      "source_hash": 506288870,
+      "speaker": "ルミナス"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "48",
+      "source": "ディレクター",
+      "target": "Director",
+      "status": "translated",
+      "source_hash": 1914058598,
+      "speaker": "ディレクター"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "49",
+      "source": "番組司会",
+      "target": "Show Host",
+      "status": "translated",
+      "source_hash": 1754270321,
+      "speaker": "番組司会"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "50",
+      "source": "スタイリスト",
+      "target": "Stylist",
+      "status": "translated",
+      "source_hash": 3359406992,
+      "speaker": "スタイリスト"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "51",
+      "source": "ＴＶディレクター",
+      "target": "TV Director",
+      "status": "translated",
+      "source_hash": 3756912577,
+      "speaker": "ＴＶディレクター"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "52",
+      "source": "カメラマン",
+      "target": "Cameraman",
+      "status": "translated",
+      "source_hash": 2282086975,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "53",
+      "source": "現地調査員",
+      "target": "Field Researcher",
+      "status": "translated",
+      "source_hash": 4149490530,
+      "speaker": "現地調査員"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "54",
+      "source": "司会者",
+      "target": "MC",
+      "status": "translated",
+      "source_hash": 1373316705,
+      "speaker": "司会者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "55",
+      "source": "ＡＤ",
+      "target": "AD",
+      "status": "translated",
+      "source_hash": 1392573205,
+      "speaker": "ＡＤ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "56",
+      "source": "番組ディレクター",
+      "target": "Show Director",
+      "status": "translated",
+      "source_hash": 1771067050,
+      "speaker": "番組ディレクター"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "57",
+      "source": "占い師",
+      "target": "Fortune Teller",
+      "status": "translated",
+      "source_hash": 2793296770,
+      "speaker": "占い師"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "58",
+      "source": "監督",
+      "target": "Director",
+      "status": "translated",
+      "source_hash": 2682797762,
+      "speaker": "監督"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "59",
+      "source": "パーソナリティー",
+      "target": "Radio Personality",
+      "status": "translated",
+      "source_hash": 2534885717,
+      "speaker": "パーソナリティー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "60",
+      "source": "デザイナー",
+      "target": "Designer",
+      "status": "translated",
+      "source_hash": 1338607169,
+      "speaker": "デザイナー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "61",
+      "source": "店長",
+      "target": "Store Manager",
+      "status": "translated",
+      "source_hash": 1052578389,
+      "speaker": "店長"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "62",
+      "source": "記者",
+      "target": "Reporter",
+      "status": "translated",
+      "source_hash": 821144569,
+      "speaker": "記者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "63",
+      "source": "記事",
+      "target": "Article",
+      "status": "translated",
+      "source_hash": 2789659067,
+      "speaker": "記事"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "64",
+      "source": "スタッフ",
+      "target": "Staff",
+      "status": "translated",
+      "source_hash": 389646457,
+      "speaker": "スタッフ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "65",
+      "source": "美術館オーナー",
+      "target": "Museum Owner",
+      "status": "translated",
+      "source_hash": 1772268334,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "66",
+      "source": "番組スタッフ",
+      "target": "Show Staff",
+      "status": "translated",
+      "source_hash": 587030423,
+      "speaker": "番組スタッフ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "67",
+      "source": "メインパーソナリティ",
+      "target": "Main Host",
+      "status": "translated",
+      "source_hash": 556447648,
+      "speaker": "メインパーソナリティ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "68",
+      "source": "雑誌編集者",
+      "target": "Magazine Editor",
+      "status": "translated",
+      "source_hash": 2410691818,
+      "speaker": "雑誌編集者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "69",
+      "source": "店員さん",
+      "target": "Store Clerk",
+      "status": "translated",
+      "source_hash": 3978202630,
+      "speaker": "店員さん"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "70",
+      "source": "芸人",
+      "target": "Comedian",
+      "status": "translated",
+      "source_hash": 2004084628,
+      "speaker": "芸人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "71",
+      "source": "編集者",
+      "target": "Editor",
+      "status": "translated",
+      "source_hash": 3871361673,
+      "speaker": "編集者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "72",
+      "source": "編集局長",
+      "target": "Editor-in-Chief",
+      "status": "translated",
+      "source_hash": 1319500094,
+      "speaker": "編集局長"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "73",
+      "source": "クライアント",
+      "target": "Client",
+      "status": "translated",
+      "source_hash": 3628457776,
+      "speaker": "クライアント"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "74",
+      "source": "姫役の女優",
+      "target": "Actress (Princess)",
+      "status": "translated",
+      "source_hash": 4265452947,
+      "speaker": "姫役の女優"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "75",
+      "source": "バーテンダー",
+      "target": "Bartender",
+      "status": "translated",
+      "source_hash": 977883614,
+      "speaker": "バーテンダー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "76",
+      "source": "店員",
+      "target": "Clerk",
+      "status": "translated",
+      "source_hash": 922439770,
+      "speaker": "店員"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "77",
+      "source": "雑誌記者",
+      "target": "Magazine Reporter",
+      "status": "translated",
+      "source_hash": 1530429368,
+      "speaker": "雑誌記者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "78",
+      "source": "ＴＶ関係者",
+      "target": "TV Staff",
+      "status": "translated",
+      "source_hash": 3292428326,
+      "speaker": "ＴＶ関係者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "79",
+      "source": "業者",
+      "target": "Vendor",
+      "status": "translated",
+      "source_hash": 3859384455,
+      "speaker": "業者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "80",
+      "source": "パティシエ",
+      "target": "Pastry Chef",
+      "status": "translated",
+      "source_hash": 4092130963,
+      "speaker": "パティシエ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "81",
+      "source": "店主",
+      "target": "Shopkeeper",
+      "status": "translated",
+      "source_hash": 1856188161,
+      "speaker": "店主"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "82",
+      "source": "演出家",
+      "target": "Stage Director",
+      "status": "translated",
+      "source_hash": 69093508,
+      "speaker": "演出家"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "83",
+      "source": "ウェイトレス",
+      "target": "Waitress",
+      "status": "translated",
+      "source_hash": 319819215,
+      "speaker": "ウェイトレス"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "84",
+      "source": "配達員",
+      "target": "Courier",
+      "status": "translated",
+      "source_hash": 4132599252,
+      "speaker": "配達員"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "85",
+      "source": "企画者",
+      "target": "Planner",
+      "status": "translated",
+      "source_hash": 366754876,
+      "speaker": "企画者"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "86",
+      "source": "会場スタッフ",
+      "target": "Venue Staff",
+      "status": "translated",
+      "source_hash": 3169361640,
+      "speaker": "会場スタッフ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "87",
+      "source": "場内アナウンス",
+      "target": "PA Announcement",
+      "status": "translated",
+      "source_hash": 1239842628,
+      "speaker": "場内アナウンス"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "88",
+      "source": "アナウンス",
+      "target": "Announcement",
+      "status": "translated",
+      "source_hash": 3916478548,
+      "speaker": "アナウンス"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "89",
+      "source": "学生Ａ",
+      "target": "Student A",
+      "status": "translated",
+      "source_hash": 1526232410,
+      "speaker": "学生Ａ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "90",
+      "source": "学生Ｂ",
+      "target": "Student B",
+      "status": "translated",
+      "source_hash": 1213061812,
+      "speaker": "学生Ｂ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "91",
+      "source": "男子学生Ａ",
+      "target": "Male Student A",
+      "status": "translated",
+      "source_hash": 3958821665,
+      "speaker": "男子学生Ａ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "92",
+      "source": "男子学生Ｂ",
+      "target": "Male Student B",
+      "status": "translated",
+      "source_hash": 4181949647,
+      "speaker": "男子学生Ｂ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "93",
+      "source": "女性Ａ",
+      "target": "Woman A",
+      "status": "translated",
+      "source_hash": 4125208022,
+      "speaker": "女性Ａ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "94",
+      "source": "女性Ｂ",
+      "target": "Woman B",
+      "status": "translated",
+      "source_hash": 3881042488,
+      "speaker": "女性Ｂ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "95",
+      "source": "アイドル",
+      "target": "Idol",
+      "status": "translated",
+      "source_hash": 1467697138,
+      "speaker": "アイドル"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "96",
+      "source": "アイドル１",
+      "target": "Idol 1",
+      "status": "translated",
+      "source_hash": 386398728,
+      "speaker": "アイドル１"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "97",
+      "source": "アイドル２",
+      "target": "Idol 2",
+      "status": "translated",
+      "source_hash": 95573478,
+      "speaker": "アイドル２"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "98",
+      "source": "ギャラリー１",
+      "target": "Onlooker 1",
+      "status": "translated",
+      "source_hash": 128014918,
+      "speaker": "ギャラリー１"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "99",
+      "source": "ギャラリー２",
+      "target": "Onlooker 2",
+      "status": "translated",
+      "source_hash": 353695144,
+      "speaker": "ギャラリー２"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "100",
+      "source": "女性ファン１",
+      "target": "Female Fan 1",
+      "status": "translated",
+      "source_hash": 891361792,
+      "speaker": "女性ファン１"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "101",
+      "source": "女性ファン２",
+      "target": "Female Fan 2",
+      "status": "translated",
+      "source_hash": 664057326,
+      "speaker": "女性ファン２"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "102",
+      "source": "律子のファン",
+      "target": "Ritsuko's Fan",
+      "status": "translated",
+      "source_hash": 1887265937,
+      "speaker": "律子のファン"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "103",
+      "source": "律子のファン１",
+      "target": "Ritsuko's Fan 1",
+      "status": "translated",
+      "source_hash": 4157556913,
+      "speaker": "律子のファン１"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "104",
+      "source": "律子のファン２",
+      "target": "Ritsuko's Fan 2",
+      "status": "translated",
+      "source_hash": 3850037087,
+      "speaker": "律子のファン２"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "105",
+      "source": "静香のファン",
+      "target": "Shizuka's Fan",
+      "status": "translated",
+      "source_hash": 3065483085,
+      "speaker": "静香のファン"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "106",
+      "source": "翼のファン",
+      "target": "Tsubasa's Fan",
+      "status": "translated",
+      "source_hash": 78399246,
+      "speaker": "翼のファン"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "107",
+      "source": "ファン",
+      "target": "Fan",
+      "status": "translated",
+      "source_hash": 3919368470,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "108",
+      "source": "ファン一同",
+      "target": "All Fans",
+      "status": "translated",
+      "source_hash": 2826283858,
+      "speaker": "ファン一同"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "109",
+      "source": "ファンの声援",
+      "target": "Cheering Fans",
+      "status": "translated",
+      "source_hash": 1592677830,
+      "speaker": "ファンの声援"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "110",
+      "source": "お客さん",
+      "target": "Customer",
+      "status": "translated",
+      "source_hash": 196617631,
+      "speaker": "お客さん"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "111",
+      "source": "お客",
+      "target": "Customer",
+      "status": "translated",
+      "source_hash": 4070028481,
+      "speaker": "お客"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "112",
+      "source": "観客",
+      "target": "Audience",
+      "status": "translated",
+      "source_hash": 2808000979,
+      "speaker": "観客"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "113",
+      "source": "騒がしい客",
+      "target": "Rowdy Customer",
+      "status": "translated",
+      "source_hash": 1993784300,
+      "speaker": "騒がしい客"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "114",
+      "source": "リスナー",
+      "target": "Listener",
+      "status": "translated",
+      "source_hash": 3688934032,
+      "speaker": "リスナー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "115",
+      "source": "こども",
+      "target": "Child",
+      "status": "translated",
+      "source_hash": 480673901,
+      "speaker": "こども"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "116",
+      "source": "こどもたち",
+      "target": "Children",
+      "status": "translated",
+      "source_hash": 1327184207,
+      "speaker": "こどもたち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "117",
+      "source": "女の子",
+      "target": "Girl",
+      "status": "translated",
+      "source_hash": 3977555938,
+      "speaker": "女の子"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "118",
+      "source": "男の子",
+      "target": "Boy",
+      "status": "translated",
+      "source_hash": 1391935101,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "119",
+      "source": "男性",
+      "target": "Man",
+      "status": "translated",
+      "source_hash": 558376486,
+      "speaker": "男性"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "120",
+      "source": "学生",
+      "target": "Student",
+      "status": "translated",
+      "source_hash": 137635434,
+      "speaker": "学生"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "121",
+      "source": "おばさん",
+      "target": "Older Woman",
+      "status": "translated",
+      "source_hash": 3368722320,
+      "speaker": "おばさん"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "122",
+      "source": "老婆",
+      "target": "Elderly Woman",
+      "status": "translated",
+      "source_hash": 4274690434,
+      "speaker": "老婆"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "123",
+      "source": "ナンパ男",
+      "target": "Flirtatious Guy",
+      "status": "translated",
+      "source_hash": 3762783533,
+      "speaker": "ナンパ男"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "124",
+      "source": "初老の紳士",
+      "target": "Elderly Gentleman",
+      "status": "translated",
+      "source_hash": 2675322546,
+      "speaker": "初老の紳士"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "125",
+      "source": "お手紙",
+      "target": "Letter",
+      "status": "translated",
+      "source_hash": 2416816771,
+      "speaker": "お手紙"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "126",
+      "source": "元気",
+      "target": "Genki",
+      "status": "translated",
+      "source_hash": 3415319814,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "127",
+      "source": "ユウ",
+      "target": "Yuu",
+      "status": "translated",
+      "source_hash": 3298162068,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "128",
+      "source": "トレーナー",
+      "target": "Trainer",
+      "status": "translated",
+      "source_hash": 902539482,
+      "speaker": "トレーナー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "129",
+      "source": "有名ディレクター",
+      "target": "Famous Director",
+      "status": "translated",
+      "source_hash": 1835773189,
+      "speaker": "有名ディレクター"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "130",
+      "source": "ＴＶ局社長",
+      "target": "TV Station President",
+      "status": "translated",
+      "source_hash": 47738693,
+      "speaker": "ＴＶ局社長"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "131",
+      "source": "イベントスタッフ",
+      "target": "Event Staff",
+      "status": "translated",
+      "source_hash": 2945814952,
+      "speaker": "イベントスタッフ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "132",
+      "source": "通行人",
+      "target": "Passerby",
+      "status": "translated",
+      "source_hash": 2314031013,
+      "speaker": "通行人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "133",
+      "source": "かすみ",
+      "target": "Kasumi",
+      "status": "translated",
+      "source_hash": 3883107944,
+      "speaker": "かすみ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "134",
+      "source": "浩司",
+      "target": "Koji",
+      "status": "translated",
+      "source_hash": 1842341757,
+      "speaker": "浩司"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "135",
+      "source": "ファン達",
+      "target": "Fans",
+      "status": "translated",
+      "source_hash": 1696806807,
+      "speaker": "ファン達"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "136",
+      "source": "買い物客",
+      "target": "Shopper",
+      "status": "translated",
+      "source_hash": 2667769782,
+      "speaker": "買い物客"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "137",
+      "source": "ボイストレーナー",
+      "target": "Voice Trainer",
+      "status": "translated",
+      "source_hash": 1312815163,
+      "speaker": "ボイストレーナー"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "138",
+      "source": "マスター",
+      "target": "Master",
+      "status": "translated",
+      "source_hash": 444152832,
+      "speaker": "マスター"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "139",
+      "source": "小鳥の声",
+      "target": "Kotori's Voice",
+      "status": "translated",
+      "source_hash": 600639654,
+      "speaker": "小鳥の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "140",
+      "source": "客席",
+      "target": "Crowd",
+      "status": "translated",
+      "source_hash": 2565011084,
+      "speaker": "客席"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "141",
+      "source": "おっちゃん",
+      "target": "Old Guy",
+      "status": "translated",
+      "source_hash": 3775179221,
+      "speaker": "おっちゃん"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "142",
+      "source": "女",
+      "target": "Woman",
+      "status": "translated",
+      "source_hash": 1000588625,
+      "speaker": "女"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "143",
+      "source": "男",
+      "target": "Man",
+      "status": "translated",
+      "source_hash": 511882687,
+      "speaker": "男"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "144",
+      "source": "４人",
+      "target": "All Four",
+      "status": "translated",
+      "source_hash": 120497340,
+      "speaker": "４人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "145",
+      "source": "未来の声",
+      "target": "Mirai's Voice",
+      "status": "translated",
+      "source_hash": 2531075626,
+      "speaker": "未来の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "146",
+      "source": "雪歩たち",
+      "target": "Yukiho & Friends",
+      "status": "translated",
+      "source_hash": 271670311,
+      "speaker": "雪歩たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "147",
+      "source": "千早たち",
+      "target": "Chihaya & Friends",
+      "status": "translated",
+      "source_hash": 63092187,
+      "speaker": "千早たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "148",
+      "source": "伊織たち",
+      "target": "Iori & Friends",
+      "status": "translated",
+      "source_hash": 2529583313,
+      "speaker": "伊織たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "149",
+      "source": "響たち",
+      "target": "Hibiki & Friends",
+      "status": "translated",
+      "source_hash": 1047814675,
+      "speaker": "響たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "150",
+      "source": "心白たち",
+      "target": "Kohaku & Friends",
+      "status": "translated",
+      "source_hash": 1107815010,
+      "speaker": "心白たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "151",
+      "source": "春香たち",
+      "target": "Haruka & Friends",
+      "status": "translated",
+      "source_hash": 832649917,
+      "speaker": "春香たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "152",
+      "source": "律子たち",
+      "target": "Ritsuko & Friends",
+      "status": "translated",
+      "source_hash": 3573324561,
+      "speaker": "律子たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "153",
+      "source": "真たち",
+      "target": "Makoto & Friends",
+      "status": "translated",
+      "source_hash": 1372897884,
+      "speaker": "真たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "154",
+      "source": "亜美たち",
+      "target": "Ami & Friends",
+      "status": "translated",
+      "source_hash": 2977104890,
+      "speaker": "亜美たち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "155",
+      "source": "春香・心白・亜夜",
+      "target": "Haruka, Kohaku & Aya",
+      "status": "translated",
+      "source_hash": 1504996534,
+      "speaker": "春香・心白・亜夜"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "156",
+      "source": "心白・詩花",
+      "target": "Kohaku & Shika",
+      "status": "translated",
+      "source_hash": 2833408436,
+      "speaker": "心白・詩花"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "157",
+      "source": "真・菜々・甘奈",
+      "target": "Makoto, Nana & Amana",
+      "status": "translated",
+      "source_hash": 2965952775,
+      "speaker": "真・菜々・甘奈"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "158",
+      "source": "真・響・未来",
+      "target": "Makoto, Hibiki & Mirai",
+      "status": "translated",
+      "source_hash": 184284850,
+      "speaker": "真・響・未来"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "159",
+      "source": "真・詩花・心白",
+      "target": "Makoto, Shika & Kohaku",
+      "status": "translated",
+      "source_hash": 1139158650,
+      "speaker": "真・詩花・心白"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "160",
+      "source": "未来・甜花",
+      "target": "Mirai & Tenka",
+      "status": "translated",
+      "source_hash": 921132120,
+      "speaker": "未来・甜花"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "161",
+      "source": "杏・甜花",
+      "target": "Anzu & Tenka",
+      "status": "translated",
+      "source_hash": 1516154003,
+      "speaker": "杏・甜花"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "162",
+      "source": "春香・真・響",
+      "target": "Haruka, Makoto & Hibiki",
+      "status": "translated",
+      "source_hash": 3942855740,
+      "speaker": "春香・真・響"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "163",
+      "source": "春香・美希",
+      "target": "Haruka & Miki",
+      "status": "translated",
+      "source_hash": 3201672631,
+      "speaker": "春香・美希"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "164",
+      "source": "あずさ・菜々",
+      "target": "Azusa & Nana",
+      "status": "translated",
+      "source_hash": 1886888806,
+      "speaker": "あずさ・菜々"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "165",
+      "source": "事務会一同",
+      "target": "Office Clerks",
+      "status": "translated",
+      "source_hash": 1982536654,
+      "speaker": "事務会一同"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "166",
+      "source": "奥空眞弓の声",
+      "target": "Mayumi Okuzora's Voice",
+      "status": "translated",
+      "source_hash": 3546625860,
+      "speaker": "奥空眞弓の声"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "167",
+      "source": "２人",
+      "target": "Both",
+      "status": "translated",
+      "source_hash": 3242306875,
+      "speaker": "２人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "168",
+      "source": "甘奈・甜花",
+      "target": "Amana & Tenka",
+      "status": "translated",
+      "source_hash": 1581542529,
+      "speaker": "甘奈・甜花"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "169",
+      "source": "杏・きらり",
+      "target": "Anzu & Kirari",
+      "status": "translated",
+      "source_hash": 3067738914,
+      "speaker": "杏＆きらり"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "170",
+      "source": "心白・亜夜",
+      "target": "Kohaku & Aya",
+      "status": "translated",
+      "source_hash": 434559755,
+      "speaker": "心白＆亜夜"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "171",
+      "source": "若い女性",
+      "target": "Young Woman",
+      "status": "translated",
+      "source_hash": 4025488953,
+      "speaker": "若い女性"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "172",
+      "source": "若い男性",
+      "target": "Young Man",
+      "status": "translated",
+      "source_hash": 1245350342,
+      "speaker": "若い男性"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "173",
+      "source": "女子学生",
+      "target": "Female Student",
+      "status": "translated",
+      "source_hash": 3893118604,
+      "speaker": "女子学生"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "174",
+      "source": "男子学生",
+      "target": "Male Student",
+      "status": "translated",
+      "source_hash": 3748883339,
+      "speaker": "男子学生"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "175",
+      "source": "従業員",
+      "target": "Employee",
+      "status": "translated",
+      "source_hash": 3680805644,
+      "speaker": "従業員"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "176",
+      "source": "子どもたち",
+      "target": "Children",
+      "status": "translated",
+      "source_hash": 566850965,
+      "speaker": "子どもたち"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "177",
+      "source": "美希・杏",
+      "target": "Miki & Anzu",
+      "status": "translated",
+      "source_hash": 1767885336,
+      "speaker": "美希・杏"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "178",
+      "source": "美嘉・果穂",
+      "target": "Mika & Kaho",
+      "status": "translated",
+      "source_hash": 1956984515,
+      "speaker": "美嘉・果穂"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "179",
+      "source": "５人",
+      "target": "All Five",
+      "status": "translated",
+      "source_hash": 3414467618,
+      "speaker": "５人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "180",
+      "source": "７人",
+      "target": "All Seven",
+      "status": "translated",
+      "source_hash": 2309071711,
+      "speaker": "７人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "181",
+      "source": "８人",
+      "target": "All Eight",
+      "status": "translated",
+      "source_hash": 1350676979,
+      "speaker": "８人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "182",
+      "source": "１０人",
+      "target": "All Ten",
+      "status": "translated",
+      "source_hash": 269844857,
+      "speaker": "１０人"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "183",
+      "source": "亜美・真美・果穂",
+      "target": "Ami, Mami & Kaho",
+      "status": "translated",
+      "source_hash": 10161456,
+      "speaker": "亜美・真美・果穂"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "184",
+      "source": "亜美・翼",
+      "target": "Ami & Tsubasa",
+      "status": "translated",
+      "source_hash": 2878871816,
+      "speaker": "亜美・翼"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "185",
+      "source": "伊織・亜夜",
+      "target": "Iori & Aya",
+      "status": "translated",
+      "source_hash": 2849789163,
+      "speaker": "伊織・亜夜"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "186",
+      "source": "伊織・雪歩・真",
+      "target": "Iori, Yukiho & Makoto",
+      "status": "translated",
+      "source_hash": 1759549649,
+      "speaker": "伊織・雪歩・真"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "187",
+      "source": "果穂・杏",
+      "target": "Kaho & Anzu",
+      "status": "translated",
+      "source_hash": 1814305430,
+      "speaker": "果穂・杏"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "188",
+      "source": "果穂・菜々",
+      "target": "Kaho & Nana",
+      "status": "translated",
+      "source_hash": 1483190179,
+      "speaker": "果穂・菜々"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "189",
+      "source": "響・真",
+      "target": "Hibiki & Makoto",
+      "status": "translated",
+      "source_hash": 3997616015,
+      "speaker": "響・真"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "190",
+      "source": "春香・きらり・伊織",
+      "target": "Haruka, Kirari & Iori",
+      "status": "translated",
+      "source_hash": 2338893357,
+      "speaker": "春香・きらり・伊織"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "191",
+      "source": "春香・心白",
+      "target": "Haruka & Kohaku",
+      "status": "translated",
+      "source_hash": 640523190,
+      "speaker": "春香・心白"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "192",
+      "source": "春香・千早",
+      "target": "Haruka & Chihaya",
+      "status": "translated",
+      "source_hash": 2666799042,
+      "speaker": "春香・千早"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "193",
+      "source": "春香・千早・美希",
+      "target": "Haruka, Chihaya & Miki",
+      "status": "translated",
+      "source_hash": 2359594892,
+      "speaker": "春香・千早・美希"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "194",
+      "source": "春香・美希・千早",
+      "target": "Haruka, Miki & Chihaya",
+      "status": "translated",
+      "source_hash": 2401636183,
+      "speaker": "春香・美希・千早"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "195",
+      "source": "心白・菜々・甘奈",
+      "target": "Kohaku, Nana & Amana",
+      "status": "translated",
+      "source_hash": 4157232102,
+      "speaker": "心白・菜々・甘奈"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "196",
+      "source": "心白・真",
+      "target": "Kohaku & Makoto",
+      "status": "translated",
+      "source_hash": 2452967422,
+      "speaker": "心白・真"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "197",
+      "source": "心白・静香・蘭子",
+      "target": "Kohaku, Shizuka & Ranko",
+      "status": "translated",
+      "source_hash": 4005690006,
+      "speaker": "心白・静香・蘭子"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "198",
+      "source": "心白・美嘉・甜花",
+      "target": "Kohaku, Mika & Tenka",
+      "status": "translated",
+      "source_hash": 3543304327,
+      "speaker": "心白・美嘉・甜花"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "199",
+      "source": "真・杏・凛世",
+      "target": "Makoto, Anzu & Rinze",
+      "status": "translated",
+      "source_hash": 1503756819,
+      "speaker": "真・杏・凛世"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "200",
+      "source": "真・響・貴音",
+      "target": "Makoto, Hibiki & Takane",
+      "status": "translated",
+      "source_hash": 481914676,
+      "speaker": "真・響・貴音"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "201",
+      "source": "真美・翼",
+      "target": "Mami & Tsubasa",
+      "status": "translated",
+      "source_hash": 1685649072,
+      "speaker": "真美・翼"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "202",
+      "source": "静香・蘭子",
+      "target": "Shizuka & Ranko",
+      "status": "translated",
+      "source_hash": 3307788238,
+      "speaker": "静香・蘭子"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "203",
+      "source": "雪歩・やよい・真",
+      "target": "Yukiho, Yayoi & Makoto",
+      "status": "translated",
+      "source_hash": 1362752345,
+      "speaker": "雪歩・やよい・真"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "204",
+      "source": "雪歩・伊織・貴音",
+      "target": "Yukiho, Iori & Takane",
+      "status": "translated",
+      "source_hash": 674645914,
+      "speaker": "雪歩・伊織・貴音"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "205",
+      "source": "雪歩・蘭子",
+      "target": "Yukiho & Ranko",
+      "status": "translated",
+      "source_hash": 1332634677,
+      "speaker": "雪歩・蘭子"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "206",
+      "source": "千早・心白",
+      "target": "Chihaya & Kohaku",
+      "status": "translated",
+      "source_hash": 1410205232,
+      "speaker": "千早・心白"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "207",
+      "source": "美希・亜美・真美",
+      "target": "Miki, Ami & Mami",
+      "status": "translated",
+      "source_hash": 1711636154,
+      "speaker": "美希・亜美・真美"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "208",
+      "source": "未来・菜々・凛世",
+      "target": "Mirai, Nana & Rinze",
+      "status": "translated",
+      "source_hash": 96320972,
+      "speaker": "未来・菜々・凛世"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "209",
+      "source": "未来・心白",
+      "target": "Mirai & Kohaku",
+      "status": "translated",
+      "source_hash": 205640840,
+      "speaker": "未来・心白"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "210",
+      "source": "律子・あずさ",
+      "target": "Ritsuko & Azusa",
+      "status": "translated",
+      "source_hash": 1656246203,
+      "speaker": "律子・あずさ"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "211",
+      "source": "玲音・詩花・亜夜",
+      "target": "Leon, Shika & Aya",
+      "status": "translated",
+      "source_hash": 765815067,
+      "speaker": "玲音・詩花・亜夜"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "212",
+      "source": "ラジオ司会",
+      "target": "Radio Host",
+      "status": "translated",
+      "source_hash": 1416727401,
+      "speaker": "ラジオ司会"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "213",
+      "source": "子ども",
+      "target": "Child",
+      "status": "translated",
+      "source_hash": 416105441,
+      "speaker": "子ども"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "214",
+      "source": "真美・亜美",
+      "target": "Mami & Ami",
+      "status": "translated",
+      "source_hash": 2895259747,
+      "speaker": "真美・亜美"
+    },
+    {
+      "namespace": "CML_Name",
+      "key": "215",
+      "source": "雪歩・甜花",
+      "target": "Yukiho & Tenka",
+      "status": "translated",
+      "source_hash": 3204726640,
+      "speaker": "雪歩・甜花"
+    }
+  ]
+}

@@ -1,0 +1,1576 @@
+{
+  "schema_version": 1,
+  "category": "in_md_05",
+  "description": "In_MD.locres part 5/8 (TEXT_01_CAP_DETAIL_SF43 .. TEXT_01_FR_NAME_0504, 172 JP).",
+  "locres_target": "In_MD",
+  "entries": [
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF43",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 2338553887
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF44",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 380942502
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF45",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2919817155
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF46",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3166531629
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF47",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 67180360
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF48",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1549928222
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF49",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3839778939
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF50",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1434201967
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF51",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3988801546
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF52",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 4285917156
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF53",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1204387969
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF54",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3659446328
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF55",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1654841181
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF56",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1880584371
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF57",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3366655958
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF58",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 2429028224
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF59",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 678715621
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF60",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3690145932
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SMF11",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1688817142
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SSF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 746816032
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_WSF11",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3974196890
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_WSF12",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 4266967412
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_WSF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 1651403129
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0355",
+      "source": "充填！ビクトリーショット",
+      "target": "Charge! Victory Shot",
+      "status": "translated",
+      "source_hash": 4169706837
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0357",
+      "source": "世界はゴスで１つになる",
+      "target": "Goth Unites the World",
+      "status": "translated",
+      "source_hash": 1384211934
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0360",
+      "source": "私たちの流儀",
+      "target": "Our Way",
+      "status": "translated",
+      "source_hash": 1104763524
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0373_1",
+      "source": "誰だってプリンセス",
+      "target": "Anyone Can Be a Princess",
+      "status": "translated",
+      "source_hash": 2016666465
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0373_2",
+      "source": "誰だってプリンセス",
+      "target": "Anyone Can Be a Princess",
+      "status": "translated",
+      "source_hash": 1787186319
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0373_3",
+      "source": "誰だってプリンセス",
+      "target": "Anyone Can Be a Princess",
+      "status": "translated",
+      "source_hash": 3527027690
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0374_1",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 212536046
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0374_2",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 505324800
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0374_3",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 2795684453
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0377_1",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 2067126302
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0377_2",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 1770026992
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0377_3",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 3510374549
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0394",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 396091263
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0507",
+      "source": "ラッキースター！",
+      "target": "Lucky Star!",
+      "status": "translated",
+      "source_hash": 4116500058
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0509_1",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 3957223072
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0509_2",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 4184588622
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0509_3",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 1104651819
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0512_1",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 874797887
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0512_2",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 647099601
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0512_3",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 2653787060
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0601",
+      "source": "届けたい心の声",
+      "target": "A Voice from the Heart",
+      "status": "translated",
+      "source_hash": 2812887926
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0609",
+      "source": "過ぎ去りしあの日々に",
+      "target": "To Those Days Gone By",
+      "status": "translated",
+      "source_hash": 1646095257
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0616",
+      "source": "誰だってプリンセス",
+      "target": "Anyone Can Be a Princess",
+      "status": "translated",
+      "source_hash": 4141120337
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0628",
+      "source": "誰だってプリンセス",
+      "target": "Anyone Can Be a Princess",
+      "status": "translated",
+      "source_hash": 2558790529
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0702",
+      "source": "アライブアタック",
+      "target": "Alive Attack",
+      "status": "translated",
+      "source_hash": 783917303
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0704",
+      "source": "プリコグフィールド",
+      "target": "Precog Field",
+      "status": "translated",
+      "source_hash": 198377259
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0706",
+      "source": "ダズリングナイト",
+      "target": "Dazzling Knight",
+      "status": "translated",
+      "source_hash": 2715498400
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0708",
+      "source": "目指すはトップ！",
+      "target": "Aim for the Top!",
+      "status": "translated",
+      "source_hash": 1090797715
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0710",
+      "source": "君が望むなら",
+      "target": "If You Wish",
+      "status": "translated",
+      "source_hash": 1209690338
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0712",
+      "source": "万事オッケー！",
+      "target": "Everything's A-OK!",
+      "status": "translated",
+      "source_hash": 3792937065
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0801",
+      "source": "期待の新星！",
+      "target": "Rising Star!",
+      "status": "translated",
+      "source_hash": 1318621288
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0802",
+      "source": "期待の新星！",
+      "target": "Rising Star!",
+      "status": "translated",
+      "source_hash": 1546469254
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0803",
+      "source": "期待の新星！",
+      "target": "Rising Star!",
+      "status": "translated",
+      "source_hash": 3834730723
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0804",
+      "source": "突き抜けて明日へ",
+      "target": "Break Into Tomorrow",
+      "status": "translated",
+      "source_hash": 2034655322
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0805",
+      "source": "俺たちは最高だ！",
+      "target": "We're the Best!",
+      "status": "translated",
+      "source_hash": 3254388543
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0806",
+      "source": "俺たちは最高だ！",
+      "target": "We're the Best!",
+      "status": "translated",
+      "source_hash": 3545213137
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0807",
+      "source": "俺たちは最高だ！",
+      "target": "We're the Best!",
+      "status": "translated",
+      "source_hash": 1811140532
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0808",
+      "source": "ぴょんぴょんダンス♪",
+      "target": "Hop Hop Dance♪",
+      "status": "translated",
+      "source_hash": 865132514
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0809",
+      "source": "ＳＡＹ“ＨＥＬＬＯ！！”",
+      "target": "ＳＡＹ“ＨＥＬＬＯ！！”",
+      "status": "translated",
+      "source_hash": 2334963847
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0810",
+      "source": "ＳＡＹ“ＨＥＬＬＯ！！”",
+      "target": "ＳＡＹ“ＨＥＬＬＯ！！”",
+      "status": "translated",
+      "source_hash": 982448019
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0811",
+      "source": "ＳＡＹ“ＨＥＬＬＯ！！”",
+      "target": "ＳＡＹ“ＨＥＬＬＯ！！”",
+      "status": "translated",
+      "source_hash": 2184351990
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0812",
+      "source": "放課後の約束♪",
+      "target": "After-School Promise♪",
+      "status": "translated",
+      "source_hash": 2424782616
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0815",
+      "source": "いつかセンパイと！",
+      "target": "Someday with My Senpai!",
+      "status": "translated",
+      "source_hash": 223348641
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0818_1",
+      "source": "スパイシースマイル",
+      "target": "Spicy Smile",
+      "status": "translated",
+      "source_hash": 1749202419
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0818_2",
+      "source": "スパイシースマイル",
+      "target": "Spicy Smile",
+      "status": "translated",
+      "source_hash": 2063014429
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_0818_3",
+      "source": "スパイシースマイル",
+      "target": "Spicy Smile",
+      "status": "translated",
+      "source_hash": 3259727224
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_AF01",
+      "source": "シンクロナイズド",
+      "target": "Synchronized",
+      "status": "translated",
+      "source_hash": 4075675658
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_AF02",
+      "source": "私たちの流儀",
+      "target": "Our Way",
+      "status": "translated",
+      "source_hash": 3763884004
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_CF01",
+      "source": "群青色の青春",
+      "target": "Ultramarine Youth",
+      "status": "translated",
+      "source_hash": 1968031081
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_CF02",
+      "source": "世界はゴスで１つになる",
+      "target": "Goth Unites the World",
+      "status": "translated",
+      "source_hash": 1744333447
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_CMF21",
+      "source": "ラッキースター！",
+      "target": "Lucky Star!",
+      "status": "translated",
+      "source_hash": 3254915147
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_CSF11",
+      "source": "トライアングルテーマ",
+      "target": "Triangle Theme",
+      "status": "translated",
+      "source_hash": 2317934493
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_CSF12",
+      "source": "からめる、キャラメル",
+      "target": "Coat It in Caramel",
+      "status": "translated",
+      "source_hash": 2560454771
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_CSF21",
+      "source": "ペアフレーム３５号",
+      "target": "Pair Frame No. 35",
+      "status": "translated",
+      "source_hash": 78108798
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_DF01",
+      "source": "ＮｏｔＥｎｏｕｇｈ！",
+      "target": "ＮｏｔＥｎｏｕｇｈ！",
+      "status": "translated",
+      "source_hash": 2293513500
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_DF02",
+      "source": "ナチュラル・パワー",
+      "target": "Natural Power",
+      "status": "translated",
+      "source_hash": 2583794418
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_DF03",
+      "source": "からめる、キャラメル",
+      "target": "Coat It in Caramel",
+      "status": "translated",
+      "source_hash": 582874519
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_DF04",
+      "source": "誰だってプリンセス",
+      "target": "Anyone Can Be a Princess",
+      "status": "translated",
+      "source_hash": 3211447598
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_DF05",
+      "source": "群青色の青春",
+      "target": "Ultramarine Youth",
+      "status": "translated",
+      "source_hash": 131508811
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_DF06",
+      "source": "充填！ビクトリーショット",
+      "target": "Charge! Victory Shot",
+      "status": "translated",
+      "source_hash": 358811045
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_KSF11",
+      "source": "これが見たかったのね",
+      "target": "What I Wanted to See",
+      "status": "translated",
+      "source_hash": 401803567
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_KSF21",
+      "source": "なないろの奇跡",
+      "target": "Seven-Colored Miracle",
+      "status": "translated",
+      "source_hash": 2575044300
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_KSF22",
+      "source": "なんて素敵なＧかしら",
+      "target": "What a Wonderful G!",
+      "status": "translated",
+      "source_hash": 2345247010
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_LF01",
+      "source": "いつか灰に還る日",
+      "target": "The Day We Return to Ash",
+      "status": "translated",
+      "source_hash": 4222067283
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_LF02",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 3910274493
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF01_1",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 284603032
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF01_2",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 37952886
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF01_3",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 3137305107
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF02_1",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 1734893672
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF02_2",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 1977470854
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF02_3",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 3445729507
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF03_1",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 4241304583
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF03_2",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 4000875497
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF03_3",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 1455744140
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF04_1",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 2287322504
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF04_2",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 2598398566
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF04_3",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 576457987
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF05_1",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 334531047
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF05_2",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 21308937
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF05_3",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 3120120172
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF06_1",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 1684953879
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF06_2",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 1994126585
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MF06_3",
+      "source": "アンゴルモアの勅命",
+      "target": "Angolmois Edict",
+      "status": "translated",
+      "source_hash": 3462894492
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MSF11",
+      "source": "失恋惑星感情帯",
+      "target": "Heartbreak Emotion Belt",
+      "status": "translated",
+      "source_hash": 2479920378
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MSF12",
+      "source": "いつか灰に還る日",
+      "target": "The Day We Return to Ash",
+      "status": "translated",
+      "source_hash": 2170895124
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MSF21",
+      "source": "ＬＯＷ：ＴＥＥＮ",
+      "target": "ＬＯＷ：ＴＥＥＮ",
+      "status": "translated",
+      "source_hash": 492802841
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_MSF22",
+      "source": "最終章：永遠のふたり",
+      "target": "Final Chapter: Eternal Pair",
+      "status": "translated",
+      "source_hash": 267009271
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_NSF11",
+      "source": "ラストクエスチョン",
+      "target": "Last Question",
+      "status": "translated",
+      "source_hash": 1014618416
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_NSF21",
+      "source": "サイバー・ハイパー",
+      "target": "Cyber Hyper",
+      "status": "translated",
+      "source_hash": 3002523347
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_QSF01",
+      "source": "いつか灰に還る日",
+      "target": "The Day We Return to Ash",
+      "status": "translated",
+      "source_hash": 1820983978
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_QSF02",
+      "source": "からめる、キャラメル",
+      "target": "Coat It in Caramel",
+      "status": "translated",
+      "source_hash": 2118102340
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_QSF03",
+      "source": "ＭＡＴＣＨ↑ＵＰ",
+      "target": "ＭＡＴＣＨ↑ＵＰ",
+      "status": "translated",
+      "source_hash": 3330525729
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF17",
+      "source": "さくらんぼのため息",
+      "target": "A Cherry's Sigh",
+      "status": "translated",
+      "source_hash": 2058069173
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF18",
+      "source": "選ばれた世界線",
+      "target": "The Chosen World Line",
+      "status": "translated",
+      "source_hash": 583578851
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF19",
+      "source": "私たちの流儀",
+      "target": "Our Way",
+      "status": "translated",
+      "source_hash": 2591347590
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF20",
+      "source": "ＬＯＷ：ＴＥＥＮ",
+      "target": "ＬＯＷ：ＴＥＥＮ",
+      "status": "translated",
+      "source_hash": 1777572847
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF21",
+      "source": "全てを巻き込む力",
+      "target": "All-Encompassing Power",
+      "status": "translated",
+      "source_hash": 3511680138
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF22",
+      "source": "なんて素敵なＧかしら",
+      "target": "What a Wonderful G!",
+      "status": "translated",
+      "source_hash": 3287962468
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF23",
+      "source": "ペアフレーム３５号",
+      "target": "Pair Frame No. 35",
+      "status": "translated",
+      "source_hash": 2068198401
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF24",
+      "source": "君がいればＳＵＮＤＡＹ",
+      "target": "With You, It's Sunday!",
+      "status": "translated",
+      "source_hash": 3868265656
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF25",
+      "source": "失恋惑星感情帯",
+      "target": "Heartbreak Emotion Belt",
+      "status": "translated",
+      "source_hash": 1580035037
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF26",
+      "source": "ラストクエスチョン",
+      "target": "Last Question",
+      "status": "translated",
+      "source_hash": 1285080115
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF27",
+      "source": "君とＪＵＭＰＩＮＧ！",
+      "target": "JUMPING with You!",
+      "status": "translated",
+      "source_hash": 4096041814
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF28",
+      "source": "これが見たかったのね",
+      "target": "What I Wanted to See",
+      "status": "translated",
+      "source_hash": 2890380032
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF29",
+      "source": "アイシアイサレ",
+      "target": "Love and Be Loved",
+      "status": "translated",
+      "source_hash": 352048229
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF30",
+      "source": "なないろの奇跡",
+      "target": "Seven-Colored Miracle",
+      "status": "translated",
+      "source_hash": 2774113137
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF31",
+      "source": "超・乱れ撃ちだドン！",
+      "target": "Super Wild Barrage—Don!",
+      "status": "translated",
+      "source_hash": 501611540
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF32",
+      "source": "トライアングルテーマ",
+      "target": "Triangle Theme",
+      "status": "translated",
+      "source_hash": 256922618
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF33",
+      "source": "いつか灰に還る日",
+      "target": "The Day We Return to Ash",
+      "status": "translated",
+      "source_hash": 3085710495
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF34",
+      "source": "雨と涙と銀の弾",
+      "target": "Rain, Tears, and Silver Bullets",
+      "status": "translated",
+      "source_hash": 708512806
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF35",
+      "source": "からめる、キャラメル",
+      "target": "Coat It in Caramel",
+      "status": "translated",
+      "source_hash": 2458348355
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF36",
+      "source": "サイバー・ハイパー",
+      "target": "Cyber Hyper",
+      "status": "translated",
+      "source_hash": 2150810797
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF37",
+      "source": "最終章：永遠のふたり",
+      "target": "Final Chapter: Eternal Pair",
+      "status": "translated",
+      "source_hash": 948872136
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF38",
+      "source": "月光、蒼く染めて",
+      "target": "Moonlight, Dye It Blue",
+      "status": "translated",
+      "source_hash": 1626190750
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF39",
+      "source": "ナチュラル・パワー",
+      "target": "Natural Power",
+      "status": "translated",
+      "source_hash": 3629241595
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF40",
+      "source": "成り立てフレッシュ！",
+      "target": "Freshly Formed!",
+      "status": "translated",
+      "source_hash": 2946273896
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF41",
+      "source": "放課後の狩人たち",
+      "target": "The After-School Hunters",
+      "status": "translated",
+      "source_hash": 388035853
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF42",
+      "source": "今がチャンスよ♪",
+      "target": "Now's the Chance♪",
+      "status": "translated",
+      "source_hash": 93674211
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF43",
+      "source": "さくらんぼのため息",
+      "target": "A Cherry's Sigh",
+      "status": "translated",
+      "source_hash": 3173596550
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF44",
+      "source": "シンクロナイズド",
+      "target": "Synchronized",
+      "status": "translated",
+      "source_hash": 553518399
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF45",
+      "source": "私たちの流儀",
+      "target": "Our Way",
+      "status": "translated",
+      "source_hash": 2554487386
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF46",
+      "source": "とろける吐息",
+      "target": "Melting Sigh",
+      "status": "translated",
+      "source_hash": 2331495860
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF47",
+      "source": "からめる、キャラメル",
+      "target": "Coat It in Caramel",
+      "status": "translated",
+      "source_hash": 843819729
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF48",
+      "source": "幸福万有引力",
+      "target": "Gravity of Happiness",
+      "status": "translated",
+      "source_hash": 1781054087
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF49",
+      "source": "セブンカラーズ",
+      "target": "Seven Colors",
+      "status": "translated",
+      "source_hash": 3532971490
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF50",
+      "source": "群青色の青春",
+      "target": "Ultramarine Youth",
+      "status": "translated",
+      "source_hash": 1664520950
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF51",
+      "source": "放課後の狩人たち",
+      "target": "The After-School Hunters",
+      "status": "translated",
+      "source_hash": 3683317139
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF52",
+      "source": "ココロに響くオモイ",
+      "target": "Echoes of My Heart",
+      "status": "translated",
+      "source_hash": 3376372349
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF53",
+      "source": "いつか灰に還る日",
+      "target": "The Day We Return to Ash",
+      "status": "translated",
+      "source_hash": 1904426264
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF54",
+      "source": "ＬＯＷ：ＴＥＥＮ",
+      "target": "ＬＯＷ：ＴＥＥＮ",
+      "status": "translated",
+      "source_hash": 3964929441
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF55",
+      "source": "最終章：永遠のふたり",
+      "target": "Final Chapter: Eternal Pair",
+      "status": "translated",
+      "source_hash": 1424515780
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF56",
+      "source": "シンクロナイズド",
+      "target": "Synchronized",
+      "status": "translated",
+      "source_hash": 1180552490
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF57",
+      "source": "ＮｏｔＥｎｏｕｇｈ！",
+      "target": "ＮｏｔＥｎｏｕｇｈ！",
+      "status": "translated",
+      "source_hash": 4276202063
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF58",
+      "source": "月光、蒼く染めて",
+      "target": "Moonlight, Dye It Blue",
+      "status": "translated",
+      "source_hash": 2793585177
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF59",
+      "source": "世界はゴスで１つになる",
+      "target": "Goth Unites the World",
+      "status": "translated",
+      "source_hash": 507436412
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SF60",
+      "source": "ダウンチューニング",
+      "target": "Downtuning",
+      "status": "translated",
+      "source_hash": 3988362517
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SMF11",
+      "source": "私たちの流儀",
+      "target": "Our Way",
+      "status": "translated",
+      "source_hash": 2890644621
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_SSF21",
+      "source": "君とＪＵＭＰＩＮＧ！",
+      "target": "JUMPING with You!",
+      "status": "translated",
+      "source_hash": 3831591771
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_WSF11",
+      "source": "さくらんぼのため息",
+      "target": "A Cherry's Sigh",
+      "status": "translated",
+      "source_hash": 604217313
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_WSF12",
+      "source": "君がいればＳＵＮＤＡＹ",
+      "target": "With You, It's Sunday!",
+      "status": "translated",
+      "source_hash": 917909519
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_NAME_WSF21",
+      "source": "アイシアイサレ",
+      "target": "Love and Be Loved",
+      "status": "translated",
+      "source_hash": 2861340674
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7601",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 2594523561
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7602",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 2282808903
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7603",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 816611618
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7604",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 2910566811
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7605",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 365420286
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7606",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 124940560
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7701",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 16778694
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7702",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>自分のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Own Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 330672680
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7703",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>自分のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Own Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 2869546317
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7704",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>自分のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Own Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 920581620
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7705",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2388824721
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_DETAIL_7706",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2631351679
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0001",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 1077789883
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0094",
+      "source": "ガミＰエンジェルズ",
+      "target": "Gami-P Angels",
+      "status": "translated",
+      "source_hash": 1756114850
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0334",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 2398282138
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0335",
+      "source": "少女リベリオン",
+      "target": "Girl Rebellion",
+      "status": "translated",
+      "source_hash": 911116031
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0336",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 620439825
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0353",
+      "source": "少女リベリオン",
+      "target": "Girl Rebellion",
+      "status": "translated",
+      "source_hash": 3578450084
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0355",
+      "source": "アイドル勇士ゴー３",
+      "target": "Idol Warriors Go 3",
+      "status": "translated",
+      "source_hash": 4028731256
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0357",
+      "source": "５ＯＴＨＩＣ／ＰＡＲＴＹ",
+      "target": "５ＯＴＨＩＣ／ＰＡＲＴＹ",
+      "status": "translated",
+      "source_hash": 1512589299
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0360",
+      "source": "戒律少女Σ",
+      "target": "Discipline Girls Σ",
+      "status": "translated",
+      "source_hash": 1232107689
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0373_1",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 1275180980
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0373_2",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 1588861018
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0373_3",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 3859316543
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0374_1",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 949575227
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0374_2",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 707588565
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0374_3",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 2458949296
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0377_1",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 1325894859
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0377_2",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 1571955493
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0377_3",
+      "source": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "target": "Ｇｉｒｌｓ→Ｌａｄｉｅｓ",
+      "status": "translated",
+      "source_hash": 3842917440
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0394",
+      "source": "亜夜",
+      "target": "Aya",
+      "status": "translated",
+      "source_hash": 523435346
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_FR_NAME_0504",
+      "source": "メイビー☆プリンセス",
+      "target": "Maybe☆Princess",
+      "status": "translated",
+      "source_hash": 4013966233
+    }
+  ]
+}

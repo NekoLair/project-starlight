@@ -1,0 +1,1968 @@
+{
+  "schema_version": 1,
+  "category": "out_ui_01",
+  "description": "Out-of-Stage Menus & Office UI part 1/6 (ALBUM_DLC_TAB_001 .. HOME_DAY_SCHEDULE_004) from Out_UI.locres.",
+  "locres_target": "Out_UI",
+  "entries": [
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_DLC_TAB_001",
+      "source": "SPECIAL",
+      "target": "SPECIAL",
+      "status": "translated",
+      "source_hash": 266178673
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_DLC_TAB_002",
+      "source": "DLC 1",
+      "target": "DLC 1",
+      "status": "translated",
+      "source_hash": 493371295
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_DLC_TAB_003",
+      "source": "DLC 2",
+      "target": "DLC 2",
+      "status": "translated",
+      "source_hash": 2782157050
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_DLC_TAB_004",
+      "source": "DLC 3",
+      "target": "DLC 3",
+      "status": "translated",
+      "source_hash": 939745347
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_DLC_TAB_005",
+      "source": "DLC 4",
+      "target": "DLC 4",
+      "status": "translated",
+      "source_hash": 2160002854
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_DLC_TAB_006",
+      "source": "DLC 5",
+      "target": "DLC 5",
+      "status": "translated",
+      "source_hash": 2450172104
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_MENU_000",
+      "source": "MAIN\r\nSTORY",
+      "target": "MAIN\r\nSTORY",
+      "status": "translated",
+      "source_hash": 1145965371
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_MENU_001",
+      "source": "CROSSOVER",
+      "target": "CROSSOVER",
+      "status": "translated",
+      "source_hash": 4243745886
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_MENU_002",
+      "source": "CLIMAX\r\nCHALLENGE",
+      "target": "CLIMAX\r\nCHALLENGE",
+      "status": "translated",
+      "source_hash": 3997680560
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_MENU_003",
+      "source": "DLC\r\nSTORY",
+      "target": "DLC\r\nSTORY",
+      "status": "translated",
+      "source_hash": 1459332309
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TAB_002",
+      "source": "OTHER",
+      "target": "OTHER",
+      "status": "translated",
+      "source_hash": 3901511956
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TEXT_002",
+      "source": "GROUP COMMU",
+      "target": "GROUP COMMU",
+      "status": "translated",
+      "source_hash": 1273072268
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TEXT_003",
+      "source": "IDOL COMMU",
+      "target": "IDOL COMMU",
+      "status": "translated",
+      "source_hash": 4083019241
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TEXT_004",
+      "source": "CLIMAX CHALLENGE",
+      "target": "CLIMAX CHALLENGE",
+      "status": "translated",
+      "source_hash": 1854592336
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TEXT_008",
+      "source": "MAIN STORY",
+      "target": "MAIN STORY",
+      "status": "translated",
+      "source_hash": 610036456
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TEXT_011",
+      "source": "SPECIAL",
+      "target": "SPECIAL",
+      "status": "translated",
+      "source_hash": 2516461052
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_001",
+      "source": "開幕",
+      "target": "Opening",
+      "status": "translated",
+      "source_hash": 3478013413
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_002",
+      "source": "北東",
+      "target": "Northeast",
+      "status": "translated",
+      "source_hash": 3724274187
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_003",
+      "source": "南",
+      "target": "South",
+      "status": "translated",
+      "source_hash": 1699188078
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_004",
+      "source": "上方",
+      "target": "Kamigata",
+      "status": "translated",
+      "source_hash": 4170233303
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_005",
+      "source": "西",
+      "target": "West",
+      "status": "translated",
+      "source_hash": 1076679346
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_006",
+      "source": "中央",
+      "target": "Central",
+      "status": "translated",
+      "source_hash": 1385790812
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_007",
+      "source": "首都",
+      "target": "Capital",
+      "status": "translated",
+      "source_hash": 3928300089
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ALBUM_TOUR_TAB_008",
+      "source": "終幕",
+      "target": "Finale",
+      "status": "translated",
+      "source_hash": 2990934639
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "APPEAL_TEXT_000",
+      "source": "対象",
+      "target": "Target",
+      "status": "translated",
+      "source_hash": 1502033137
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "APPEAL_TEXT_001",
+      "source": "APPEAL LEARNED!",
+      "target": "APPEAL LEARNED!",
+      "status": "translated",
+      "source_hash": 3778761620
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "APPEAL_TEXT_002",
+      "source": "APPEAL AWAKENED!",
+      "target": "APPEAL AWAKENED!",
+      "status": "translated",
+      "source_hash": 4086234234
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "APPEAL_TEXT_003",
+      "source": "自分１人",
+      "target": "Solo",
+      "status": "translated",
+      "source_hash": 1261607711
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "APPEAL_TEXT_004",
+      "source": "ユニット",
+      "target": "Unit",
+      "status": "translated",
+      "source_hash": 3605373862
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "APPEAL_TEXT_005",
+      "source": "ライバル",
+      "target": "Rival",
+      "status": "translated",
+      "source_hash": 1851376835
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BONDS_MISSON_000",
+      "source": "KIZUNA MISSION",
+      "target": "KIZUNA MISSION",
+      "status": "translated",
+      "source_hash": 3190358429
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BONDS_MISSON_001",
+      "source": "APPOINT MISSION",
+      "target": "APPOINT MISSION",
+      "status": "translated",
+      "source_hash": 110454520
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BONDS_TEXT_000",
+      "source": "絆Lv",
+      "target": "Kizuna Lv",
+      "status": "translated",
+      "source_hash": 2213475880
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BONDS_TEXT_001",
+      "source": "信頼Lv",
+      "target": "Trust Lv",
+      "status": "translated",
+      "source_hash": 995266893
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BONDS_TEXT_002",
+      "source": "PARAMETER UP",
+      "target": "PARAMETER UP",
+      "status": "translated",
+      "source_hash": 703020707
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BONDS_TEXT_003",
+      "source": "GET PRODUCER SKILL",
+      "target": "GET PRODUCER SKILL",
+      "status": "translated",
+      "source_hash": 2438683078
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BONDS_TEXT_004",
+      "source": "OMOIDE UP",
+      "target": "OMOIDE UP",
+      "status": "translated",
+      "source_hash": 210526591
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BOOT_SEQUENCE_000",
+      "source": "このゲームはオートセーブ機能に対応しています。\r\nオートセーブ中には、このアイコンが表示されますので\r\nその際はPlayStation®４本体の電源を切らないでください。",
+      "target": "This game supports autosave.\r\nThis icon appears while autosaving, so please\r\ndo not turn off your PlayStation®4 console.",
+      "status": "translated",
+      "source_hash": 3649313636
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BOOT_SEQUENCE_001",
+      "source": "ご注意",
+      "target": "Notice",
+      "status": "translated",
+      "source_hash": 1631091713
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BOOT_SEQUENCE_002",
+      "source": "ゲームソフトを権利者の許諾なく、\r\nインターネットを通じて配信、配布する行為、\r\n また、違法なインターネット配信と知りながら \r\nダウンロードする行為は法律で固く禁じられております。\r\n\r\nみなさまのご理解とご協力をお願いいたします。",
+      "target": "Distributing or sharing this game software over the\r\nInternet without the rights holder's permission, and\r\ndownloading it knowing the distribution is illegal,\r\nare strictly prohibited by law.\r\n\r\nThank you for your understanding and cooperation.",
+      "status": "translated",
+      "source_hash": 1938674671
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BOOT_SEQUENCE_003",
+      "source": "LANGUAGE",
+      "target": "LANGUAGE",
+      "status": "translated",
+      "source_hash": 3409032330
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BOOT_SEQUENCE_004",
+      "source": "このゲームはオートセーブ機能に対応しています。\r\nオートセーブ中には、このアイコンが表示されますので\r\nアプリケーションを終了させたり、本体の電源を切らないでください。",
+      "target": "This game supports autosave.\r\nThis icon appears while autosaving, so please\r\ndo not close the application or turn off your system.",
+      "status": "translated",
+      "source_hash": 1457949747
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BOOT_SEQUENCE_NO",
+      "source": "同意しない",
+      "target": "Disagree",
+      "status": "translated",
+      "source_hash": 586254290
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BOOT_SEQUENCE_YES",
+      "source": "同意する",
+      "target": "Agree",
+      "status": "translated",
+      "source_hash": 2707196644
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_001",
+      "source": "OK",
+      "target": "OK",
+      "status": "translated",
+      "source_hash": 3519559670
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_002",
+      "source": "閉じる",
+      "target": "Close",
+      "status": "translated",
+      "source_hash": 3279788056
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_003",
+      "source": "戻る",
+      "target": "Back",
+      "status": "translated",
+      "source_hash": 2076311421
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_004",
+      "source": "次へ",
+      "target": "Next",
+      "status": "translated",
+      "source_hash": 3860252612
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_CAMERA_001",
+      "source": "ズームイン",
+      "target": "Zoom In",
+      "status": "translated",
+      "source_hash": 891898195
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_CAMERA_002",
+      "source": "ズームアウト",
+      "target": "Zoom Out",
+      "status": "translated",
+      "source_hash": 664594109
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_CAMERA_003",
+      "source": "モデル上下移動",
+      "target": "Move Model Up/Down",
+      "status": "translated",
+      "source_hash": 2669707736
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_CAMERA_004",
+      "source": "モデル回転",
+      "target": "Rotate Model",
+      "status": "translated",
+      "source_hash": 49789281
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_CAMERA_005",
+      "source": "カメラアングル移動",
+      "target": "Adjust Camera Angle",
+      "status": "translated",
+      "source_hash": 3125534212
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_CAMERA_006",
+      "source": "カメラ初期化",
+      "target": "Reset Camera",
+      "status": "translated",
+      "source_hash": 2835247594
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_CAMERA_007",
+      "source": "カメラモード終了",
+      "target": "Exit Camera Mode",
+      "status": "translated",
+      "source_hash": 272766607
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_COMMU_000",
+      "source": "メニュー",
+      "target": "Menu",
+      "status": "translated",
+      "source_hash": 2330037304
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_COMMU_001",
+      "source": "ログ選択",
+      "target": "Select Log",
+      "status": "translated",
+      "source_hash": 845015901
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_COMMU_002",
+      "source": "ボイス再生",
+      "target": "Play Voice",
+      "status": "translated",
+      "source_hash": 552092851
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_COMMU_003",
+      "source": "スキップ ",
+      "target": "Skip ",
+      "status": "translated",
+      "source_hash": 2555651030
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_COMMU_004",
+      "source": "早送り",
+      "target": "Fast Forward",
+      "status": "translated",
+      "source_hash": 92478319
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_COSTUME_000",
+      "source": "衣装飾りの表示切替",
+      "target": "Toggle Costume Accessories",
+      "status": "translated",
+      "source_hash": 2366731742
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_MYNOTE_000",
+      "source": "アイドルユニットグレード",
+      "target": "Idol Unit Grade",
+      "status": "translated",
+      "source_hash": 175488719
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_MYNOTE_001",
+      "source": "称号変更",
+      "target": "Change Title",
+      "status": "translated",
+      "source_hash": 2999572906
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_PARAM",
+      "source": "PARAM",
+      "target": "PARAM",
+      "status": "translated",
+      "source_hash": 4114857398
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_SE",
+      "source": "SE再生",
+      "target": "Play SE",
+      "status": "translated",
+      "source_hash": 3822519526
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_UNIT_000",
+      "source": "衣装設定",
+      "target": "Costume Settings",
+      "status": "translated",
+      "source_hash": 1786716182
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "BUTTON_TEXT_UNIT_001",
+      "source": "決定した\r\nステージの情報",
+      "target": "Selected\r\nStage Info",
+      "status": "translated",
+      "source_hash": 3536013171
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_TEXT_000",
+      "source": "SCHEDULE",
+      "target": "SCHEDULE",
+      "status": "translated",
+      "source_hash": 528642925
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_TEXT_001",
+      "source": "TOPICS",
+      "target": "TOPICS",
+      "status": "translated",
+      "source_hash": 2805863432
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_TEXT_002",
+      "source": "EVENT",
+      "target": "EVENT",
+      "status": "translated",
+      "source_hash": 3045833702
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_TITLE_000",
+      "source": "C",
+      "target": "C",
+      "status": "translated",
+      "source_hash": 4275157393
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_TITLE_001",
+      "source": "ALENDAR",
+      "target": "ALENDAR",
+      "status": "translated",
+      "source_hash": 1181605620
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_TITLE_002",
+      "source": "{0}月活動予定",
+      "target": "Month {0} Activity Schedule",
+      "status": "translated",
+      "source_hash": 1423470874
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_WEEK_000",
+      "source": "Sun",
+      "target": "Sun",
+      "status": "translated",
+      "source_hash": 260118573
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_WEEK_001",
+      "source": "Mon",
+      "target": "Mon",
+      "status": "translated",
+      "source_hash": 3074260808
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_WEEK_002",
+      "source": "Tue",
+      "target": "Tue",
+      "status": "translated",
+      "source_hash": 2777206950
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_WEEK_003",
+      "source": "Wed",
+      "target": "Wed",
+      "status": "translated",
+      "source_hash": 489994179
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_WEEK_004",
+      "source": "Thu",
+      "target": "Thu",
+      "status": "translated",
+      "source_hash": 2162397050
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_WEEK_005",
+      "source": "Fri",
+      "target": "Fri",
+      "status": "translated",
+      "source_hash": 945809439
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CALENDAR_WEEK_006",
+      "source": "Sat",
+      "target": "Sat",
+      "status": "translated",
+      "source_hash": 719996913
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CLEAR_DATA_000",
+      "source": "CLEAR DATA",
+      "target": "CLEAR DATA",
+      "status": "translated",
+      "source_hash": 302496966
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CLEAR_DATA_001",
+      "source": "個別エンディング選択から再開する",
+      "target": "Resume from Individual Ending Selection",
+      "status": "translated",
+      "source_hash": 2864438179
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CLEAR_DATA_002",
+      "source": "クリアデータの引き継ぎプレイをする",
+      "target": "Carry Over Clear Data",
+      "status": "translated",
+      "source_hash": 3087955021
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_GUIDE_000",
+      "source": "コミュリスト ",
+      "target": "Commu List ",
+      "status": "translated",
+      "source_hash": 2253044606
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_GUIDE_001",
+      "source": "プレゼントリスト",
+      "target": "Gift List",
+      "status": "translated",
+      "source_hash": 1056365595
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_GUIDE_002",
+      "source": "クロスボード ",
+      "target": "Cross Board ",
+      "status": "translated",
+      "source_hash": 742618101
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_HEDDER_001",
+      "source": "時期開放",
+      "target": "Timed Unlock",
+      "status": "translated",
+      "source_hash": 650432556
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_TAB_001",
+      "source": "LUMINOUS",
+      "target": "LUMINOUS",
+      "status": "translated",
+      "source_hash": 4235149651
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_TAB_004",
+      "source": "CROSS",
+      "target": "CROSS",
+      "status": "translated",
+      "source_hash": 3417420129
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_TEXT_000",
+      "source": "親愛度",
+      "target": "Affection",
+      "status": "translated",
+      "source_hash": 337159162
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_TEXT_001",
+      "source": "ミッションクリア報酬",
+      "target": "Mission Clear Rewards",
+      "status": "translated",
+      "source_hash": 2896479391
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_TEXT_002",
+      "source": "コミュ全体進捗",
+      "target": "Commu Total",
+      "status": "translated",
+      "source_hash": 3188812657
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_TEXT_003",
+      "source": "達成進捗",
+      "target": "Completion Progress",
+      "status": "translated",
+      "source_hash": 112004116
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMUNITY_TEXT_005",
+      "source": "<mis_def>{0}月から開放</>",
+      "target": "<mis_def>Available from Month {0}</>",
+      "status": "translated",
+      "source_hash": 600200136
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_DOME_001",
+      "source": "STARLIT DOME 完成予想図",
+      "target": "STARLIT DOME Concept Art",
+      "status": "translated",
+      "source_hash": 2483045312
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_000",
+      "source": "開催",
+      "target": "Held",
+      "status": "translated",
+      "source_hash": 327018096
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_001",
+      "source": "スターリットシーズンに関して　",
+      "target": "About Starlit Season ",
+      "status": "translated",
+      "source_hash": 2881585429
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_002",
+      "source": "スターリットシーズン最終イベントに関して",
+      "target": "About the Final Starlit Season Event",
+      "status": "translated",
+      "source_hash": 3111399163
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_0400",
+      "source": "{0}月開催",
+      "target": "Held in Month {0}",
+      "status": "translated",
+      "source_hash": 169236009
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_0401",
+      "source": "『スターリットシーズン』の5つのステージ",
+      "target": "The Five Stages of Starlit Season",
+      "status": "translated",
+      "source_hash": 2997498188
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_0402",
+      "source": "クリスタルウィンター",
+      "target": "Crystal Winter",
+      "status": "translated",
+      "source_hash": 2686426786
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_0403",
+      "source": "サマードルフィン",
+      "target": "Summer Dolphin",
+      "status": "translated",
+      "source_hash": 413399495
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_0404",
+      "source": "スプリングナイト",
+      "target": "Spring Night",
+      "status": "translated",
+      "source_hash": 2239021438
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_0405",
+      "source": "ハロウィンオータム",
+      "target": "Halloween Autumn",
+      "status": "translated",
+      "source_hash": 1036559899
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_0406",
+      "source": "最終選考会",
+      "target": "Final Selection",
+      "status": "translated",
+      "source_hash": 796723701
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_1200",
+      "source": "イベント開催会場",
+      "target": "Event Venue",
+      "status": "translated",
+      "source_hash": 1262707288
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_1201",
+      "source": "最終イベント",
+      "target": "Final Event",
+      "status": "translated",
+      "source_hash": 4093576509
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_EVENT_INFO_1202",
+      "source": "スターリットシーズン最終イベントについて",
+      "target": "About the Final Starlit Season Event",
+      "status": "translated",
+      "source_hash": 3779766995
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_000",
+      "source": "プロジェクトルミナス 月間目標",
+      "target": "Project LUMINOUS Monthly Goal",
+      "status": "translated",
+      "source_hash": 2307644393
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_001",
+      "source": "月末ステージ",
+      "target": "Month-End Stage",
+      "status": "translated",
+      "source_hash": 825736332
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_002",
+      "source": "今月の目標とするファン人数は…",
+      "target": "This month's target fan count is…",
+      "status": "translated",
+      "source_hash": 595727202
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_003",
+      "source": "人以上",
+      "target": "or more",
+      "status": "translated",
+      "source_hash": 2604561415
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_004",
+      "source": "選考ステージ",
+      "target": "Selection Stage",
+      "status": "translated",
+      "source_hash": 115952830
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_005",
+      "source": "大会指定",
+      "target": "Tourney",
+      "status": "translated",
+      "source_hash": 3193252827
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_006",
+      "source": "P指定",
+      "target": "P-Designated",
+      "status": "translated",
+      "source_hash": 2900395061
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_007",
+      "source": "締切（選考会出場）",
+      "target": "Entry Limit",
+      "status": "translated",
+      "source_hash": 341631824
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_008",
+      "source": "締切（月末ステージ）",
+      "target": "Deadline (Month-End Stage)",
+      "status": "translated",
+      "source_hash": 1279259398
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_009",
+      "source": "予測獲得ファン人数",
+      "target": "Expected Fans",
+      "status": "translated",
+      "source_hash": 4102263907
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_010",
+      "source": "月次：目標ファン人数",
+      "target": "Monthly: Target Fan Count",
+      "status": "translated",
+      "source_hash": 1159846775
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_ORDER_011",
+      "source": "週末ステージ",
+      "target": "Weekend Stage",
+      "status": "translated",
+      "source_hash": 4254972946
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_PAUSE_000",
+      "source": "スキップする",
+      "target": "Skip",
+      "status": "translated",
+      "source_hash": 1151484338
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_PAUSE_001",
+      "source": "コミュ終了",
+      "target": "End Commu",
+      "status": "translated",
+      "source_hash": 4229834455
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_PAUSE_002",
+      "source": "バックログを見る",
+      "target": "View Backlog",
+      "status": "translated",
+      "source_hash": 4004219193
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_000",
+      "source": "Perfect!!",
+      "target": "Perfect!!",
+      "status": "translated",
+      "source_hash": 3983107665
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_001",
+      "source": "Good!",
+      "target": "Good!",
+      "status": "translated",
+      "source_hash": 1440022836
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_002",
+      "source": "Normal",
+      "target": "Normal",
+      "status": "translated",
+      "source_hash": 1197518554
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_003",
+      "source": "  Bad…",
+      "target": "  Bad…",
+      "status": "translated",
+      "source_hash": 4292659647
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_004",
+      "source": "Extreme Clear!!",
+      "target": "Extreme Clear!!",
+      "status": "translated",
+      "source_hash": 1644949766
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_005",
+      "source": "Clear!",
+      "target": "Clear!",
+      "status": "translated",
+      "source_hash": 3669464675
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_006",
+      "source": "Failed",
+      "target": "Failed",
+      "status": "translated",
+      "source_hash": 3355589005
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_SELECT_RESULT_007",
+      "source": "Worst Failed…",
+      "target": "Worst Failed…",
+      "status": "translated",
+      "source_hash": 1891524328
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TITLE_000",
+      "source": "C",
+      "target": "C",
+      "status": "translated",
+      "source_hash": 36545688
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TITLE_001",
+      "source": "OMMU",
+      "target": "OMMU",
+      "status": "translated",
+      "source_hash": 3130115069
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TITLE_002",
+      "source": "STORY",
+      "target": "STORY",
+      "status": "translated",
+      "source_hash": 2820959251
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_000",
+      "source": "タッチ",
+      "target": "Touch",
+      "status": "translated",
+      "source_hash": 2767447987
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_001",
+      "source": "を押す",
+      "target": "Press",
+      "status": "translated",
+      "source_hash": 474972374
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_002",
+      "source": "連打",
+      "target": "Rapid Tap",
+      "status": "translated",
+      "source_hash": 251277112
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_003",
+      "source": "を連打する",
+      "target": "Mash",
+      "status": "translated",
+      "source_hash": 3058059357
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_004",
+      "source": "長押し",
+      "target": "Hold",
+      "status": "translated",
+      "source_hash": 730951908
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_005",
+      "source": "を長く押す",
+      "target": "Press and Hold",
+      "status": "translated",
+      "source_hash": 2469205889
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_006",
+      "source": "撫でる",
+      "target": "Stroke",
+      "status": "translated",
+      "source_hash": 2174269551
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TOUCH_BUTTON_007",
+      "source": "を移動",
+      "target": "Move",
+      "status": "translated",
+      "source_hash": 958717706
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_000",
+      "source": "企画提案書\r\nLUMINOUS TV番組出演依頼",
+      "target": "Project Proposal\r\nLUMINOUS TV Appearance Request",
+      "status": "translated",
+      "source_hash": 1578708537
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_A_001",
+      "source": "アイドルドキュメンタリー",
+      "target": "Idol Documentary",
+      "status": "translated",
+      "source_hash": 327987581
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_A_002",
+      "source": "情熱！アイドル列伝！",
+      "target": "Passion! Idol Chronicles!",
+      "status": "translated",
+      "source_hash": 20520595
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_A_003",
+      "source": "新アイドル発見！アイドル㊙密着取材",
+      "target": "New Idol Discovery! Secret Close-Up Report",
+      "status": "translated",
+      "source_hash": 3112532470
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_A_004",
+      "source": "アイドルの日々を自分たちで取材＆撮影",
+      "target": "Idols Film & Report on Their Daily Lives",
+      "status": "translated",
+      "source_hash": 609370447
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_A_005",
+      "source": "番組のハイライトは……",
+      "target": "The show's highlight is…",
+      "status": "translated",
+      "source_hash": 2632853034
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_B_001",
+      "source": "アイドル専門の歌番組",
+      "target": "A Music Show Dedicated to Idols",
+      "status": "translated",
+      "source_hash": 3156606135
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_B_002",
+      "source": "HELLO☆アイドルフューチャー",
+      "target": "HELLO☆Idol Future",
+      "status": "translated",
+      "source_hash": 2928694105
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_B_003",
+      "source": "出演オーディションへの挑戦",
+      "target": "Audition Challenge",
+      "status": "translated",
+      "source_hash": 371995708
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_B_004",
+      "source": "オーディション挑戦の全てを自分たちで取材＆撮影",
+      "target": "Idols Cover & Film Their Entire Audition Challenge",
+      "status": "translated",
+      "source_hash": 2348485765
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_B_005",
+      "source": "歌番組への出演挑戦",
+      "target": "Aiming for a Music Show Appearance",
+      "status": "translated",
+      "source_hash": 860318688
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_TVPLAN_C_001",
+      "source": "２つの番組がリンクしたドキュメンタリー企画\r\n宣伝効果も抜群！",
+      "target": "A documentary linking two shows!\r\nAmazing publicity value, too!",
+      "status": "translated",
+      "source_hash": 3645032433
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNITY_000",
+      "source": "団結コミュ",
+      "target": "Unity Commu",
+      "status": "translated",
+      "source_hash": 2697758596
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNITY_001",
+      "source": "参加者の選択",
+      "target": "Select Participants",
+      "status": "translated",
+      "source_hash": 410050785
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNITY_002",
+      "source": "参加者候補",
+      "target": "Eligible Participants",
+      "status": "translated",
+      "source_hash": 180702991
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNITY_003",
+      "source": "提案者の選択",
+      "target": "Select Proposer",
+      "status": "translated",
+      "source_hash": 2994284650
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNITY_004",
+      "source": "{0}の提案",
+      "target": "{0}'s Proposal",
+      "status": "translated",
+      "source_hash": 799936723
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNIT_000",
+      "source": "推薦\r\n理由",
+      "target": "Scout\r\nNote",
+      "status": "translated",
+      "source_hash": 757972167
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNIT_001",
+      "source": "推薦者",
+      "target": "Recommended By",
+      "status": "translated",
+      "source_hash": 2509364130
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNIT_002",
+      "source": "推薦代理者",
+      "target": "Proxy Recommender",
+      "status": "translated",
+      "source_hash": 2267313228
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNIT_TITLE_001",
+      "source": "スペシャルユニット選出資料①\r\nメンバー候補推奨プロフィール",
+      "target": "Special Unit Selection Dossier ①\r\nRecommended Candidate Profiles",
+      "status": "translated",
+      "source_hash": 2808089558
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNIT_TITLE_002",
+      "source": "スペシャルユニット選出資料②\r\nメンバー候補推奨プロフィール",
+      "target": "Special Unit Selection Dossier ②\r\nRecommended Candidate Profiles",
+      "status": "translated",
+      "source_hash": 3050677304
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "COMMU_UNIT_TITLE_003",
+      "source": "スペシャルユニット選出資料③\r\nメンバー候補推奨プロフィール",
+      "target": "Special Unit Selection Dossier ③\r\nRecommended Candidate Profiles",
+      "status": "translated",
+      "source_hash": 225035101
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_BONUS_000",
+      "source": "OPEN BONUS",
+      "target": "OPEN BONUS",
+      "status": "translated",
+      "source_hash": 2700157367
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_BONUS_001",
+      "source": "BINGO BONUS",
+      "target": "BINGO BONUS",
+      "status": "translated",
+      "source_hash": 407717586
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_BONUS_003",
+      "source": "open",
+      "target": "open",
+      "status": "translated",
+      "source_hash": 2990837337
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_BONUS_NUM_001",
+      "source": "{0}個",
+      "target": "{0}",
+      "status": "translated",
+      "source_hash": 4100458789
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_COMPLETE",
+      "source": "COMPLETE",
+      "target": "COMPLETE",
+      "status": "translated",
+      "source_hash": 1022408335
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_CUTIN_000",
+      "source": "BINGO!!",
+      "target": "BINGO!!",
+      "status": "translated",
+      "source_hash": 1952780764
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_CUTIN_001",
+      "source": "OPEN!!",
+      "target": "OPEN!!",
+      "status": "translated",
+      "source_hash": 3436803769
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_INFO_000",
+      "source": "登場アイドル",
+      "target": "Featured Idols",
+      "status": "translated",
+      "source_hash": 2342043174
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_INFO_001",
+      "source": "現在レベル / 開放条件 ",
+      "target": "Current Level / Unlock Requirement ",
+      "status": "translated",
+      "source_hash": 858052931
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_INFO_002",
+      "source": "メインストーリーの進行で開放",
+      "target": "Unlocked by Main Story Progress",
+      "status": "translated",
+      "source_hash": 563181229
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_INFO_003",
+      "source": "まだ観ていません",
+      "target": "Not Watched Yet",
+      "status": "translated",
+      "source_hash": 2569867720
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_INFO_004",
+      "source": "隣接するマスの開放で条件を表示",
+      "target": "Unlock an adjacent square to view requirements",
+      "status": "translated",
+      "source_hash": 83503473
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_LINE_000",
+      "source": "line",
+      "target": "line",
+      "status": "translated",
+      "source_hash": 2329529973
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_OPEN",
+      "source": "コミュ開放状況",
+      "target": "Commu Unlock Status",
+      "status": "translated",
+      "source_hash": 1487410048
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CROSSBOARD_RECEIVED",
+      "source": "受取済",
+      "target": "Claimed",
+      "status": "translated",
+      "source_hash": 2126081536
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_ORDER_CHECK_002",
+      "source": "CHECK!",
+      "target": "CHECK!",
+      "status": "translated",
+      "source_hash": 2551086190
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_ORDER_CLEAR",
+      "source": "ORDER CLEAR!!",
+      "target": "ORDER CLEAR!!",
+      "status": "translated",
+      "source_hash": 1859229724
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_ORDER_FAILED",
+      "source": "ORDER FAILED...",
+      "target": "ORDER FAILED…",
+      "status": "translated",
+      "source_hash": 4283809497
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_ORDER_START",
+      "source": "ORDER!",
+      "target": "ORDER!",
+      "status": "translated",
+      "source_hash": 3480928387
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_TASK_CHECK",
+      "source": "PRODUCER TASK",
+      "target": "PRODUCER TASK",
+      "status": "translated",
+      "source_hash": 2607904394
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_TASK_CLEAR",
+      "source": "PRODUCER TASK CLEAR!!",
+      "target": "PRODUCER TASK CLEAR!!",
+      "status": "translated",
+      "source_hash": 544482661
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_TASK_FAILED",
+      "source": "PRODUCER TASK FAILED...",
+      "target": "PRODUCER TASK FAILED…",
+      "status": "translated",
+      "source_hash": 1727010999
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "CUTIN_TASK_START",
+      "source": "PRODUCER TASK!",
+      "target": "PRODUCER TASK!",
+      "status": "translated",
+      "source_hash": 2178907642
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DAYRESULT_TITLE_000",
+      "source": "D",
+      "target": "D",
+      "status": "translated",
+      "source_hash": 2655483036
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DAYRESULT_TITLE_001",
+      "source": "AY",
+      "target": "AY",
+      "status": "translated",
+      "source_hash": 653988857
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DAYRESULT_TITLE_002",
+      "source": "R",
+      "target": "R",
+      "status": "translated",
+      "source_hash": 877575191
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DAYRESULT_TITLE_003",
+      "source": "ESULT",
+      "target": "ESULT",
+      "status": "translated",
+      "source_hash": 2364726130
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DAY_END_TEXT_000",
+      "source": "Good Night",
+      "target": "Good Night",
+      "status": "translated",
+      "source_hash": 2219296392
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_000",
+      "source": "SHOPPING",
+      "target": "SHOPPING",
+      "status": "translated",
+      "source_hash": 2517200055
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_001",
+      "source": "COOKING",
+      "target": "COOKING",
+      "status": "translated",
+      "source_hash": 783616978
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_002",
+      "source": "CAKE SPONGE STAFF",
+      "target": "CAKE SPONGE STAFF",
+      "status": "translated",
+      "source_hash": 1006675004
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_003",
+      "source": "CREAM STAFF",
+      "target": "CREAM STAFF",
+      "status": "translated",
+      "source_hash": 2226963289
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_004",
+      "source": "FRUITS STAFF",
+      "target": "FRUITS STAFF",
+      "status": "translated",
+      "source_hash": 426507232
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_005",
+      "source": "TOPPING STAFF",
+      "target": "TOPPING STAFF",
+      "status": "translated",
+      "source_hash": 2715262085
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_006",
+      "source": "SPONGE & CREAM STAFF",
+      "target": "SPONGE & CREAM STAFF",
+      "status": "translated",
+      "source_hash": 3009557355
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_COMMU_GROUP_007",
+      "source": "DECORATION STAFF",
+      "target": "DECORATION STAFF",
+      "status": "translated",
+      "source_hash": 199119886
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_STORY_TEXT_000",
+      "source": "第{0}話",
+      "target": "Episode {0}",
+      "status": "translated",
+      "source_hash": 434550359
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_STORY_TEXT_001",
+      "source": "ステージ参加アイドル",
+      "target": "Stage Participants",
+      "status": "translated",
+      "source_hash": 2707083570
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_001_1",
+      "source": "北東ブロック１",
+      "target": "Northeast Block 1",
+      "status": "translated",
+      "source_hash": 4027800166
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_001_2",
+      "source": "北東ブロック２",
+      "target": "Northeast Block 2",
+      "status": "translated",
+      "source_hash": 3802592648
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_002_1",
+      "source": "中央ブロック１",
+      "target": "Central Block 1",
+      "status": "translated",
+      "source_hash": 2274199702
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_002_2",
+      "source": "中央ブロック２",
+      "target": "Central Block 2",
+      "status": "translated",
+      "source_hash": 2503485304
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_003_1",
+      "source": "南ブロック１",
+      "target": "South Block 1",
+      "status": "translated",
+      "source_hash": 472433913
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_003_2",
+      "source": "南ブロック２",
+      "target": "South Block 2",
+      "status": "translated",
+      "source_hash": 245197591
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_004_1",
+      "source": "西ブロック１",
+      "target": "West Block 1",
+      "status": "translated",
+      "source_hash": 1756376438
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_004_2",
+      "source": "西ブロック２",
+      "target": "West Block 2",
+      "status": "translated",
+      "source_hash": 2047181464
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_005_1",
+      "source": "上方ブロック１",
+      "target": "Kamigata Block 1",
+      "status": "translated",
+      "source_hash": 4078264601
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_005_2",
+      "source": "上方ブロック２",
+      "target": "Kamigata Block 2",
+      "status": "translated",
+      "source_hash": 3785412343
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_006_1",
+      "source": "首都ブロック１",
+      "target": "Capital Block 1",
+      "status": "translated",
+      "source_hash": 2223748073
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_AREA_006_2",
+      "source": "首都ブロック２",
+      "target": "Capital Block 2",
+      "status": "translated",
+      "source_hash": 2520652807
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_LIST_001",
+      "source": "1stアイドル固定",
+      "target": "1st Idol Fixed",
+      "status": "translated",
+      "source_hash": 2130466947
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_LIST_002",
+      "source": "メンバー制限",
+      "target": "Member Restriction",
+      "status": "translated",
+      "source_hash": 1816786797
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_000",
+      "source": "都道府県選択",
+      "target": "Select Prefecture",
+      "status": "translated",
+      "source_hash": 3110530129
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_001",
+      "source": "エリア選択",
+      "target": "Select Area",
+      "status": "translated",
+      "source_hash": 31099700
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_003",
+      "source": "ランキング",
+      "target": "Rankings",
+      "status": "translated",
+      "source_hash": 2882749375
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_004",
+      "source": "CLEAR",
+      "target": "CLEAR",
+      "status": "translated",
+      "source_hash": 906263302
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_005",
+      "source": "STAGE",
+      "target": "STAGE",
+      "status": "translated",
+      "source_hash": 2394430563
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_006",
+      "source": "FINAL",
+      "target": "FINAL",
+      "status": "translated",
+      "source_hash": 2618143629
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_007",
+      "source": "AREA",
+      "target": "AREA",
+      "status": "translated",
+      "source_hash": 615634152
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_008",
+      "source": "END",
+      "target": "END",
+      "status": "translated",
+      "source_hash": 2094187710
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_009",
+      "source": "ブロック１",
+      "target": "Block 1",
+      "status": "translated",
+      "source_hash": 3295585243
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_010",
+      "source": "ブロック２",
+      "target": "Block 2",
+      "status": "translated",
+      "source_hash": 1976364239
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_011",
+      "source": "ユニゾンアピール\r\nブースト",
+      "target": "Unison Appeal\r\nBoost",
+      "status": "translated",
+      "source_hash": 3446705066
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "DLC_TOUR_TEXT_012",
+      "source": "ポジション：1st",
+      "target": "Position: 1st",
+      "status": "translated",
+      "source_hash": 3754239044
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_IDOL_001",
+      "source": "Vo.",
+      "target": "Vo.",
+      "status": "translated",
+      "source_hash": 689017321
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_IDOL_002",
+      "source": "Da.",
+      "target": "Da.",
+      "status": "translated",
+      "source_hash": 1000619527
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_IDOL_003",
+      "source": "Vi.",
+      "target": "Vi.",
+      "status": "translated",
+      "source_hash": 2199411042
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_RANK_001",
+      "source": "GRADE 1",
+      "target": "GRADE 1",
+      "status": "translated",
+      "source_hash": 2034239798
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_RANK_002",
+      "source": "GRADE 2",
+      "target": "GRADE 2",
+      "status": "translated",
+      "source_hash": 1811261144
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_RANK_003",
+      "source": "GRADE 3",
+      "target": "GRADE 3",
+      "status": "translated",
+      "source_hash": 3544826301
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_TEXT_001",
+      "source": "GRADE 1",
+      "target": "GRADE 1",
+      "status": "translated",
+      "source_hash": 1708596244
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_TEXT_002",
+      "source": "GRADE 2",
+      "target": "GRADE 2",
+      "status": "translated",
+      "source_hash": 2002957306
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_TEXT_003",
+      "source": "GRADE 3",
+      "target": "GRADE 3",
+      "status": "translated",
+      "source_hash": 3487487135
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_TEXT_004",
+      "source": "翌日から編成可能",
+      "target": "Can Join Unit Tomorrow",
+      "status": "translated",
+      "source_hash": 1376381990
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "GROUP_TEXT_005",
+      "source": "翌日から可能",
+      "target": "Available Tomorrow",
+      "status": "translated",
+      "source_hash": 3937766211
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_DAY_SCHEDULE_000",
+      "source": "・レッスン",
+      "target": "• Lesson",
+      "status": "translated",
+      "source_hash": 2080731692
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_DAY_SCHEDULE_001",
+      "source": "・営業",
+      "target": "• Work",
+      "status": "translated",
+      "source_hash": 3300463945
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_DAY_SCHEDULE_002",
+      "source": "・ステージ",
+      "target": "• Stage",
+      "status": "translated",
+      "source_hash": 3591158439
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_DAY_SCHEDULE_003",
+      "source": "・レッスン\r\n・営業",
+      "target": "• Lesson\r\n• Work",
+      "status": "translated",
+      "source_hash": 1857084866
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_DAY_SCHEDULE_004",
+      "source": "・レッスン\r\n・ステージ",
+      "target": "• Lesson\r\n• Stage",
+      "status": "translated",
+      "source_hash": 4083672443
+    }
+  ]
+}

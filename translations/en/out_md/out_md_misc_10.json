@@ -1,0 +1,1704 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_10",
+  "description": "Out_MD.locres [misc] part 10/10 (212 entries, 176 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_014",
+      "source": "長野",
+      "target": "Nagano",
+      "status": "translated",
+      "source_hash": 4247744160
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_015",
+      "source": "静岡",
+      "target": "Shizuoka",
+      "status": "translated",
+      "source_hash": 1167264197
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_016",
+      "source": "石川",
+      "target": "Ishikawa",
+      "status": "translated",
+      "source_hash": 1462150699
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_017",
+      "source": "愛知",
+      "target": "Aichi",
+      "status": "translated",
+      "source_hash": 4019896654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_019",
+      "source": "佐賀",
+      "target": "Saga",
+      "status": "translated",
+      "source_hash": 256226941
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_020",
+      "source": "大分",
+      "target": "Oita",
+      "status": "translated",
+      "source_hash": 4240637460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_021",
+      "source": "熊本",
+      "target": "Kumamoto",
+      "status": "translated",
+      "source_hash": 1149147505
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_022",
+      "source": "宮崎",
+      "target": "Miyazaki",
+      "status": "translated",
+      "source_hash": 1456158367
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_023",
+      "source": "鹿児島",
+      "target": "Kagoshima",
+      "status": "translated",
+      "source_hash": 4000797178
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_024",
+      "source": "沖縄",
+      "target": "Okinawa",
+      "status": "translated",
+      "source_hash": 1939892547
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_025",
+      "source": "福岡",
+      "target": "Fukuoka",
+      "status": "translated",
+      "source_hash": 3407613478
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_026",
+      "source": "長崎",
+      "target": "Nagasaki",
+      "status": "translated",
+      "source_hash": 3651772872
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_028",
+      "source": "山口",
+      "target": "Yamaguchi",
+      "status": "translated",
+      "source_hash": 964089595
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_029",
+      "source": "島根",
+      "target": "Shimane",
+      "status": "translated",
+      "source_hash": 2177544606
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_030",
+      "source": "鳥取",
+      "target": "Tottori",
+      "status": "translated",
+      "source_hash": 812187274
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_031",
+      "source": "高知",
+      "target": "Kochi",
+      "status": "translated",
+      "source_hash": 2295634415
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_032",
+      "source": "徳島",
+      "target": "Tokushima",
+      "status": "translated",
+      "source_hash": 2590062081
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_033",
+      "source": "香川",
+      "target": "Kagawa",
+      "status": "translated",
+      "source_hash": 584929636
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_034",
+      "source": "愛媛",
+      "target": "Ehime",
+      "status": "translated",
+      "source_hash": 3205130717
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_035",
+      "source": "広島",
+      "target": "Hiroshima",
+      "status": "translated",
+      "source_hash": 129371832
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_037",
+      "source": "岡山",
+      "target": "Okayama",
+      "status": "translated",
+      "source_hash": 2915026483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_038",
+      "source": "兵庫",
+      "target": "Hyogo",
+      "status": "translated",
+      "source_hash": 4124890725
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_039",
+      "source": "滋賀",
+      "target": "Shiga",
+      "status": "translated",
+      "source_hash": 1298182400
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_040",
+      "source": "奈良",
+      "target": "Nara",
+      "status": "translated",
+      "source_hash": 984479635
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_041",
+      "source": "和歌山",
+      "target": "Wakayama",
+      "status": "translated",
+      "source_hash": 2182189302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_042",
+      "source": "三重",
+      "target": "Mie",
+      "status": "translated",
+      "source_hash": 2426683160
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_043",
+      "source": "京都",
+      "target": "Kyoto",
+      "status": "translated",
+      "source_hash": 672684157
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_044",
+      "source": "大阪",
+      "target": "Osaka",
+      "status": "translated",
+      "source_hash": 3050266820
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_046",
+      "source": "群馬",
+      "target": "Gunma",
+      "status": "translated",
+      "source_hash": 533112911
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_047",
+      "source": "栃木",
+      "target": "Tochigi",
+      "status": "translated",
+      "source_hash": 2809843498
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_048",
+      "source": "茨城",
+      "target": "Ibaraki",
+      "status": "translated",
+      "source_hash": 4279885692
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_049",
+      "source": "山梨",
+      "target": "Yamanashi",
+      "status": "translated",
+      "source_hash": 1202042905
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_050",
+      "source": "千葉",
+      "target": "Chiba",
+      "status": "translated",
+      "source_hash": 4127717133
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_051",
+      "source": "神奈川",
+      "target": "Kanagawa",
+      "status": "translated",
+      "source_hash": 1320915048
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_052",
+      "source": "東京Ａ",
+      "target": "Tokyo A",
+      "status": "translated",
+      "source_hash": 1544437638
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_053",
+      "source": "埼玉",
+      "target": "Saitama",
+      "status": "translated",
+      "source_hash": 3836893411
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_NAME_055",
+      "source": "東京Ｂ",
+      "target": "Tokyo B",
+      "status": "translated",
+      "source_hash": 3252225855
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_001",
+      "source": "北東ブロック１『<pop_G>北海道</>』が開放されました",
+      "target": "Northeast Block 1 \"<pop_G>Hokkaido</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 3419474578
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_002",
+      "source": "北東ブロック２『<pop_G>宮城</>』が開放されました",
+      "target": "Northeast Block 2 \"<pop_G>Miyagi</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 3647251836
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_004",
+      "source": "中央ブロック２『<pop_G>石川</>』が開放されました",
+      "target": "Central Block 2 \"<pop_G>Ishikawa</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 4228905632
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_005",
+      "source": "中央ブロック１『<pop_G>愛知</>』が開放されました",
+      "target": "Central Block 1 \"<pop_G>Aichi</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 1152622021
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_007",
+      "source": "南ブロック１『<pop_G>福岡</>』が開放されました",
+      "target": "South Block 1 \"<pop_G>Fukuoka</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 4005188942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_008",
+      "source": "南ブロック２『<pop_G>長崎</>』が開放されました",
+      "target": "South Block 2 \"<pop_G>Nagasaki</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 3067692312
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_010",
+      "source": "西ブロック２『<pop_G>愛媛</>』が開放されました",
+      "target": "West Block 2 \"<pop_G>Ehime</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 3217517929
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_011",
+      "source": "西ブロック１『<pop_G>広島</>』が開放されました",
+      "target": "West Block 1 \"<pop_G>Hiroshima</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 125504012
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_013",
+      "source": "上方ブロック２『<pop_G>京都</>』が開放されました",
+      "target": "Kamigata Block 2 \"<pop_G>Kyoto</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 2909979271
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_014",
+      "source": "上方ブロック１『<pop_G>大阪</>』が開放されました",
+      "target": "Kamigata Block 1 \"<pop_G>Osaka</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 816183870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_016",
+      "source": "首都ブロック１『<pop_G>東京Ａ</>』が開放されました",
+      "target": "Capital Block 1 \"<pop_G>Tokyo A</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 2594976437
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_BLOCK_UNLOCK_017",
+      "source": "首都ブロック２『<pop_G>東京Ｂ</>』が開放されました",
+      "target": "Capital Block 2 \"<pop_G>Tokyo B</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 571495888
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_INFO_00",
+      "source": "ユニゾンアピール『<pop_G>{0}</>』を\r\n習得できるようになりました！\r\n　\r\n施設『<pop_G>ユニゾンアカデミー</>』にて、\r\n新たに習得することができます",
+      "target": "Unison Appeal \"<pop_G>{0}</>\"\r\nis now available to learn!\r\n\r\nYou can learn it at\r\n<pop_G>Unison Academy</>.",
+      "status": "translated",
+      "source_hash": 576847750
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_KEY_NAME_001",
+      "source": "アイドル大使",
+      "target": "Idol Ambassador",
+      "status": "translated",
+      "source_hash": 416680101
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_KEY_NAME_002",
+      "source": "ユニゾンアピールボーナス",
+      "target": "Unison Appeal Bonus",
+      "status": "translated",
+      "source_hash": 174303051
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_MENU_POP_UP_001",
+      "source": "日本全国凱旋ステージ\r\n『<pop_G>るみなすじゃぱん47</>』を終了しますか？",
+      "target": "End the Nationwide Victory Stage\r\n\"<pop_G>LUMINOUS Japan 47</>\"?",
+      "status": "translated",
+      "source_hash": 457258827
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_MENU_POP_UP_002",
+      "source": "ネットワークの接続がされていません。\r\nネットワークに接続して再度お試しください。",
+      "target": "No network connection detected.\r\nConnect to a network and try again.",
+      "status": "translated",
+      "source_hash": 167024805
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TOUR_NAME_001",
+      "source": "日本全国凱旋ステージ『るみなすじゃぱん47』",
+      "target": "Nationwide Victory Stage \"LUMINOUS Japan 47\"",
+      "status": "translated",
+      "source_hash": 3670719062
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TRIAL_OPEN_INFO_00",
+      "source": "トレジャートライアルの難易度\r\n『<pop_G>NORMAL</>』が開放されました！",
+      "target": "Treasure Trial difficulty\r\n\"<pop_G>NORMAL</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 3012309143
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TRIAL_OPEN_INFO_01",
+      "source": "トレジャートライアルの難易度\r\n『<pop_G>HARD</>』が開放されました！",
+      "target": "Treasure Trial difficulty\r\n\"<pop_G>HARD</>\" has been unlocked!",
+      "status": "translated",
+      "source_hash": 187717618
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_001",
+      "source": "ひよこユニット",
+      "target": "Chick Unit",
+      "status": "translated",
+      "source_hash": 411996872
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_002",
+      "source": "半人前ユニット",
+      "target": "Half-Fledged Unit",
+      "status": "translated",
+      "source_hash": 171654438
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_003",
+      "source": "駆け出しユニット",
+      "target": "Rookie Unit",
+      "status": "translated",
+      "source_hash": 2995214915
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_004",
+      "source": "成長中ユニット",
+      "target": "Growing Unit",
+      "status": "translated",
+      "source_hash": 793797370
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_005",
+      "source": "要注目ユニット",
+      "target": "Up-and-Coming Unit",
+      "status": "translated",
+      "source_hash": 2548827551
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_006",
+      "source": "ブレイクユニット",
+      "target": "Breakout Unit",
+      "status": "translated",
+      "source_hash": 2237246065
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_007",
+      "source": "国民的ユニット",
+      "target": "National Unit",
+      "status": "translated",
+      "source_hash": 1038470420
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_008",
+      "source": "レジェンドユニット",
+      "target": "Legend Unit",
+      "status": "translated",
+      "source_hash": 1703337282
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_009",
+      "source": "アルティメットユニット",
+      "target": "Ultimate Unit",
+      "status": "translated",
+      "source_hash": 3711613479
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRankTitle_010",
+      "source": "スターリットユニット",
+      "target": "Starlit Unit",
+      "status": "translated",
+      "source_hash": 1821963571
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_002",
+      "source": "20000人以上",
+      "target": "20,000+",
+      "status": "translated",
+      "source_hash": 843010772
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_003",
+      "source": "200000人以上",
+      "target": "200,000+",
+      "status": "translated",
+      "source_hash": 2323854769
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_004",
+      "source": "500000人以上",
+      "target": "500,000+",
+      "status": "translated",
+      "source_hash": 391384328
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_005",
+      "source": "800000人以上",
+      "target": "800,000+",
+      "status": "translated",
+      "source_hash": 2951244397
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_006",
+      "source": "1400000人以上",
+      "target": "1,400,000+",
+      "status": "translated",
+      "source_hash": 3177039235
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_007",
+      "source": "2000000人以上",
+      "target": "2,000,000+",
+      "status": "translated",
+      "source_hash": 98673382
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_008",
+      "source": "3000000人以上",
+      "target": "3,000,000+",
+      "status": "translated",
+      "source_hash": 1568846512
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_009",
+      "source": "6000000人以上",
+      "target": "6,000,000+",
+      "status": "translated",
+      "source_hash": 3846100437
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtIdolRank_010",
+      "source": "10000000人以上",
+      "target": "10,000,000+",
+      "status": "translated",
+      "source_hash": 1419549377
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_001",
+      "source": "メルヘンの世界にようこそ。ワンダーランドのハート\r\nの王国は来訪者を驚きと楽しみで満たしてくれます。",
+      "target": "Welcome to a fairy-tale world. The Heart Kingdom of\r\nWonderland fills every visitor with surprise and joy.",
+      "status": "translated",
+      "source_hash": 1178978551
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_002",
+      "source": "先鋭的な世界観と光が織りなす革新と驚愕のステージ\r\nに大興奮は間違いなし！　いざ未来のステージへ！",
+      "target": "An avant-garde world woven with light: a stage of\r\ninnovation and awe. Now, to the stage of the future!",
+      "status": "translated",
+      "source_hash": 1425041177
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_003",
+      "source": "ワクワクとドキドキを詰めてビックリバコを作って\r\nみました♪　中は開けての☆お楽しみです。",
+      "target": "We packed every thrill into a jack-in-the-box♪\r\nOpen it up for a surprise☆",
+      "status": "translated",
+      "source_hash": 3964403836
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_004",
+      "source": "キャンプファイヤーワークス定番のステージ！\r\nライブの熱狂に飲まれすぎないようご注意あれ！",
+      "target": "A Campfire Works classic stage!\r\nDon't get swept away by the live show's excitement!",
+      "status": "translated",
+      "source_hash": 1905998021
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_005",
+      "source": "有名アイドルを幾人も輩出したライブハウス。\r\n多くのアイドル達がここでライブを行っています。",
+      "target": "A live house that has launched many famous idols.\r\nCountless idols perform here.",
+      "status": "translated",
+      "source_hash": 3374800800
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_006",
+      "source": "趣ある市民会館。普段は、地元の音楽団や劇団が\r\nイベントホールを使用しています。",
+      "target": "A charming civic hall. Local bands and theater troupes\r\nusually use this event hall.",
+      "status": "translated",
+      "source_hash": 3683840078
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_007",
+      "source": "武道の普及を旨として設立された武道家の聖地。\r\n有名なアーティストの公演が多く、栄誉の会場です。",
+      "target": "A sanctuary for martial artists, founded to spread\r\nthe art. Many famous acts perform here—an honor indeed.",
+      "status": "translated",
+      "source_hash": 1663997739
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_008",
+      "source": "国内最大級の野外ステージ。普段は総合施設なので\r\n広さは桁違い。幅広い年齢層に親しまれる公園です。",
+      "target": "One of Japan's largest outdoor stages. Part of a\r\nsprawling park complex beloved by all ages.",
+      "status": "translated",
+      "source_hash": 994936701
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_009",
+      "source": "アイドル文化を世界に発信する為に作られた国立の\r\nステージ。アイドル達の聖地、あるいは到達点です。",
+      "target": "A national stage built to share idol culture with the\r\nworld. A holy ground—and a goal—for every idol.",
+      "status": "translated",
+      "source_hash": 2213666840
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_010",
+      "source": "白く照り返す砂浜、さんさんと輝く太陽！\r\nここはホットに盛り上がるビーチステージです！！",
+      "target": "White sands glinting in the blazing sun!\r\nThis is a beach stage that's hot, hot, hot!!",
+      "status": "translated",
+      "source_hash": 844345100
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_011",
+      "source": "白く照り返す砂浜、さんさんと輝く太陽！\r\nここはホットに盛り上がるビーチステージです！！",
+      "target": "White sands glinting in the blazing sun!\r\nThis is a beach stage that's hot, hot, hot!!",
+      "status": "translated",
+      "source_hash": 2330970217
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_012",
+      "source": "莫大な予算を投じて建築された世界最高クラスの\r\n会場。海外の宮殿をイメージして作られています。",
+      "target": "A world-class venue built with an enormous budget,\r\nmodeled after an overseas palace.",
+      "status": "translated",
+      "source_hash": 2556061575
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_013",
+      "source": "歯車が動くと星空がゆっくりと天球を巡る会場です。\r\nトップを目指すアイドル達を優しく見守るように。",
+      "target": "As the gears turn, a starry sky circles overhead,\r\nwatching gently over idols aiming for the top.",
+      "status": "translated",
+      "source_hash": 551944418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_014",
+      "source": "歯車が動くと星空がゆっくりと天球を巡る会場です。\r\nトップを目指すアイドル達を優しく見守るように。",
+      "target": "As the gears turn, a starry sky circles overhead,\r\nwatching gently over idols aiming for the top.",
+      "status": "translated",
+      "source_hash": 3174119515
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_015",
+      "source": "歯車が動くと星空がゆっくりと天球を巡る会場です。\r\nトップを目指すアイドル達を優しく見守るように。",
+      "target": "As the gears turn, a starry sky circles overhead,\r\nwatching gently over idols aiming for the top.",
+      "status": "translated",
+      "source_hash": 93151038
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_016",
+      "source": "歯車が動くと星空がゆっくりと天球を巡る会場です。\r\nトップを目指すアイドル達を優しく見守るように。",
+      "target": "As the gears turn, a starry sky circles overhead,\r\nwatching gently over idols aiming for the top.",
+      "status": "translated",
+      "source_hash": 389607632
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_017",
+      "source": "虹色にきらめく水しぶき。夏のステージといえば\r\nヤシの木とイルカに囲まれたスプラッシュガーデン！",
+      "target": "Rainbow sprays sparkle in the sun. Summer means\r\nSplash Garden, ringed by palms and dolphins!",
+      "status": "translated",
+      "source_hash": 2944702389
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_018",
+      "source": "虹色にきらめく水しぶき。夏のステージといえば\r\nヤシの木とイルカに囲まれたスプラッシュガーデン！",
+      "target": "Rainbow sprays sparkle in the sun. Summer means\r\nSplash Garden, ringed by palms and dolphins!",
+      "status": "translated",
+      "source_hash": 4159145955
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_019",
+      "source": "虹色にきらめく水しぶき。夏のステージといえば\r\nヤシの木とイルカに囲まれたスプラッシュガーデン！",
+      "target": "Rainbow sprays sparkle in the sun. Summer means\r\nSplash Garden, ringed by palms and dolphins!",
+      "status": "translated",
+      "source_hash": 1331421318
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_020",
+      "source": "悪夢？　いいえ、これはとっても不思議でハッピーな\r\nカーニバルのためのステージなのです。",
+      "target": "A nightmare? No—this is a stage for a wonderfully\r\nstrange and happy carnival.",
+      "status": "translated",
+      "source_hash": 3168577775
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_021",
+      "source": "ステージに君臨する美しい女王に相応しいドーム。\r\n961プロが心血を注いで作り上げたライブ会場です。",
+      "target": "A dome fit for the beautiful queen reigning onstage.\r\n961Pro poured its heart and soul into this Live venue.",
+      "status": "translated",
+      "source_hash": 73453450
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_022",
+      "source": "数多の憧れを背負う天井開閉式の超大型ドーム。\r\n輝く星々の歌と踊りを、月が優しく見守ります。",
+      "target": "A colossal retractable-roof dome bearing countless\r\ndreams. The moon watches over the stars' song and dance.",
+      "status": "translated",
+      "source_hash": 383082596
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_023",
+      "source": "数多のアイドル達が歌ってきたライブステージ。\r\nライトの色はアイドルにあわせて変幻自在です。",
+      "target": "A live stage where countless idols have sung.\r\nThe lights shift color to suit each idol.",
+      "status": "translated",
+      "source_hash": 2926118657
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_024",
+      "source": "広がる空と海の青さが美しいホール。\r\nステージに立つアーティストをさらに輝かせます。",
+      "target": "A hall of beautiful open sky and endless blue sea.\r\nIt makes every artist onstage shine even brighter.",
+      "status": "translated",
+      "source_hash": 868106168
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_025",
+      "source": "宇宙を行く船のように、新たな時代を音楽で切り開く\r\nアーティスト達をイメージした会場です。",
+      "target": "Like a ship sailing through space, this venue honors\r\nartists carving a new era with music.",
+      "status": "translated",
+      "source_hash": 2332186845
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_026",
+      "source": "どんな愛も受け入れ伝えるライブ会場。どれだけ愛は\r\n歌われようとも、また愛の歌が生まれるのです。",
+      "target": "A live venue that embraces and shares every kind of\r\nlove. No matter how many songs are sung, new ones are born.",
+      "status": "translated",
+      "source_hash": 2578970419
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_027",
+      "source": "一瞬の輝きを永遠に刻むために。\r\n星々がたどり着いた、最高のステージ！",
+      "target": "To etch a fleeting sparkle into eternity—\r\nthe greatest stage the stars have ever reached!",
+      "status": "translated",
+      "source_hash": 554405974
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_028",
+      "source": "海上に設置された、特別なステージ。\r\n歌声は海を超え、夜を明るく照らします！",
+      "target": "A special stage set out on the open sea.\r\nSongs carry across the waves and light up the night!",
+      "status": "translated",
+      "source_hash": 2036891648
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_029",
+      "source": "ハローハロー！　私達は未来を掴み取るため、輝いて\r\nみせる。アイドル登竜門として有名なスタジオです。",
+      "target": "Hello, hello! We'll shine our brightest to seize the\r\nfuture—at this studio famed as an idol's proving ground.",
+      "status": "translated",
+      "source_hash": 3251955557
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_030",
+      "source": "一瞬の輝きを永遠に刻むために。\r\n星々がたどり着いた、最高のステージ！",
+      "target": "To etch a fleeting sparkle into eternity—\r\nthe greatest stage the stars have ever reached!",
+      "status": "translated",
+      "source_hash": 1886824561
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageExp_031",
+      "source": "海上に設置された、特別なステージ。\r\n歌声は海を超え、夜を明るく照らします！",
+      "target": "A special stage set out on the open sea.\r\nSongs carry across the waves and light up the night!",
+      "status": "translated",
+      "source_hash": 3368734484
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_001",
+      "source": "ワンダーアリーナ",
+      "target": "Wonder Arena",
+      "status": "translated",
+      "source_hash": 1363806173
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_002",
+      "source": "デルタライトアリーナ",
+      "target": "Delta Light Arena",
+      "status": "translated",
+      "source_hash": 1140828211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_003",
+      "source": "サプライズ☆アリーナ",
+      "target": "Surprise ☆ Arena",
+      "status": "translated",
+      "source_hash": 4215525206
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_004",
+      "source": "デルタライトキャンプ",
+      "target": "Delta Light Camp",
+      "status": "translated",
+      "source_hash": 1721038831
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_005",
+      "source": "ライブハウス",
+      "target": "Live House",
+      "status": "translated",
+      "source_hash": 3727200394
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_006",
+      "source": "イベントホール",
+      "target": "Event Hall",
+      "status": "translated",
+      "source_hash": 3432857444
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_007",
+      "source": "武道館",
+      "target": "Budokan",
+      "status": "translated",
+      "source_hash": 1948342273
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_008",
+      "source": "スマイルパーク特設ステージ",
+      "target": "Smile Park Special Stage",
+      "status": "translated",
+      "source_hash": 742541399
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_009",
+      "source": "国立ライブフォーラム",
+      "target": "National Live Forum",
+      "status": "translated",
+      "source_hash": 2499686194
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_010",
+      "source": "SANDY BEACH",
+      "target": "SANDY BEACH",
+      "status": "translated",
+      "source_hash": 626810918
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_011",
+      "source": "SANDY BEACH",
+      "target": "SANDY BEACH",
+      "status": "translated",
+      "source_hash": 2648704835
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_012",
+      "source": "インペリアルホール",
+      "target": "Imperial Hall",
+      "status": "translated",
+      "source_hash": 2404755629
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_013",
+      "source": "カレイドパビリオン",
+      "target": "Kaleido Pavilion",
+      "status": "translated",
+      "source_hash": 938069960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_014",
+      "source": "カレイドパビリオン",
+      "target": "Kaleido Pavilion",
+      "status": "translated",
+      "source_hash": 2856253297
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_015",
+      "source": "カレイドパビリオン",
+      "target": "Kaleido Pavilion",
+      "status": "translated",
+      "source_hash": 310546452
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_016",
+      "source": "カレイドパビリオン",
+      "target": "Kaleido Pavilion",
+      "status": "translated",
+      "source_hash": 3620858
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_017",
+      "source": "スプラッシュガーデン",
+      "target": "Splash Garden",
+      "status": "translated",
+      "source_hash": 3096139935
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_018",
+      "source": "スプラッシュガーデン",
+      "target": "Splash Garden",
+      "status": "translated",
+      "source_hash": 3773319369
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_019",
+      "source": "スプラッシュガーデン",
+      "target": "Splash Garden",
+      "status": "translated",
+      "source_hash": 1481912236
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_020",
+      "source": "ナイトメアカーニバル",
+      "target": "Nightmare Carnival",
+      "status": "translated",
+      "source_hash": 2882758597
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_021",
+      "source": "クイーンズゲートドーム",
+      "target": "Queensgate Dome",
+      "status": "translated",
+      "source_hash": 326041760
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_022",
+      "source": "スターリットドーム",
+      "target": "Starlit Dome",
+      "status": "translated",
+      "source_hash": 31108942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_023",
+      "source": "CLUBスクエア",
+      "target": "CLUB Square",
+      "status": "translated",
+      "source_hash": 3110520875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_024",
+      "source": "スカイヒルズホール",
+      "target": "Sky Hills Hall",
+      "status": "translated",
+      "source_hash": 615641234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_025",
+      "source": "スターシップフロント",
+      "target": "Starship Front",
+      "status": "translated",
+      "source_hash": 2618136567
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_026",
+      "source": "LOVEフラッグシアター",
+      "target": "LOVE Flag Theater",
+      "status": "translated",
+      "source_hash": 2394437657
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_027",
+      "source": "スターリットスカイ",
+      "target": "Starlit Sky",
+      "status": "translated",
+      "source_hash": 906256252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_028",
+      "source": "スターリットレインボー",
+      "target": "Starlit Rainbow",
+      "status": "translated",
+      "source_hash": 1852264234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_029",
+      "source": "アイドルフューチャー",
+      "target": "Idol Future",
+      "status": "translated",
+      "source_hash": 3604686927
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_030",
+      "source": "スターリットスカイ",
+      "target": "Starlit Sky",
+      "status": "translated",
+      "source_hash": 1736009563
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtStageName_031",
+      "source": "スターリットレインボー",
+      "target": "Starlit Rainbow",
+      "status": "translated",
+      "source_hash": 3754229822
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit01",
+      "source": "1人",
+      "target": "1 member",
+      "status": "translated",
+      "source_hash": 2247262565
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit02",
+      "source": "2人",
+      "target": "2 members",
+      "status": "translated",
+      "source_hash": 2538024587
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit03",
+      "source": "3人",
+      "target": "3 members",
+      "status": "translated",
+      "source_hash": 804997614
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit04",
+      "source": "4人",
+      "target": "4 members",
+      "status": "translated",
+      "source_hash": 2989257047
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit05",
+      "source": "5人",
+      "target": "5 members",
+      "status": "translated",
+      "source_hash": 177215026
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit06",
+      "source": "15人",
+      "target": "15 members",
+      "status": "translated",
+      "source_hash": 405125596
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit07",
+      "source": "13人",
+      "target": "13 members",
+      "status": "translated",
+      "source_hash": 2694438585
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit08",
+      "source": "29人",
+      "target": "29 members",
+      "status": "translated",
+      "source_hash": 4177186543
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit09",
+      "source": "32人",
+      "target": "32 members",
+      "status": "translated",
+      "source_hash": 1078372746
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit10",
+      "source": "2人まで",
+      "target": "Up to 2 members",
+      "status": "translated",
+      "source_hash": 4058310302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit11",
+      "source": "3人まで",
+      "target": "Up to 3 members",
+      "status": "translated",
+      "source_hash": 1230537211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit12",
+      "source": "4人まで",
+      "target": "Up to 4 members",
+      "status": "translated",
+      "source_hash": 1542270485
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit13",
+      "source": "5人まで",
+      "target": "Up to 5 members",
+      "status": "translated",
+      "source_hash": 3813755248
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit14",
+      "source": "15人まで",
+      "target": "Up to 15 members",
+      "status": "translated",
+      "source_hash": 2122740169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit15",
+      "source": "13人まで",
+      "target": "Up to 13 members",
+      "status": "translated",
+      "source_hash": 3325695660
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit16",
+      "source": "29人まで",
+      "target": "Up to 29 members",
+      "status": "translated",
+      "source_hash": 3566188866
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TxtUnitLimit17",
+      "source": "32人まで",
+      "target": "Up to 32 members",
+      "status": "translated",
+      "source_hash": 1815338535
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITNAME_DLC_001",
+      "source": "765プロ&アルバノクト",
+      "target": "765Pro & Albanoct",
+      "status": "translated",
+      "source_hash": 822220995
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITNAME_DLC_002",
+      "source": "ルミナス・アズール",
+      "target": "LUMINOUS Azure",
+      "status": "translated",
+      "source_hash": 599242541
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITNAME_DLC_003",
+      "source": "ルミナス・ルーフス",
+      "target": "LUMINOUS Rufus",
+      "status": "translated",
+      "source_hash": 2601242696
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITNAME_DLC_004",
+      "source": "ルミナス・ジャッロ",
+      "target": "LUMINOUS Giallo",
+      "status": "translated",
+      "source_hash": 115140849
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITNAME_DLC_005",
+      "source": "765プロダクション",
+      "target": "765 Production",
+      "status": "translated",
+      "source_hash": 3193999252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITY_MENU_POP_UP_001",
+      "source": "以下の{0}名で今週の土曜日に\r\n団結コミュを行いますか？\r\n\r\n{1}\r\n{2}",
+      "target": "Hold a Unity Commu with these {0} members\r\nthis Saturday?\r\n\r\n{1}\r\n{2}",
+      "status": "translated",
+      "source_hash": 2311938740
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITY_MENU_POP_UP_002",
+      "source": "提案者：{0}",
+      "target": "Proposer: {0}",
+      "status": "translated",
+      "source_hash": 2608385370
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNITY_MENU_POP_UP_003",
+      "source": "参加者：{0}",
+      "target": "Participants: {0}",
+      "status": "translated",
+      "source_hash": 600091199
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNIT_EDIT_ERROR_00",
+      "source": "活動を行うユニットを決定できません。\r\n『<pop_G>未設定</>』のポジションにアイドルを設定するか、\r\n画面右上の『<pop_G>参加人数</>』を調整して下さい",
+      "target": "Cannot determine the active unit.\r\nSet an idol in a \"<pop_G>Not Set</>\" position, or\r\nadjust \"<pop_G>Participants</>\" at the top right.",
+      "status": "translated",
+      "source_hash": 1885789991
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UNIT_EDIT_ERROR_01",
+      "source": "活動を行うユニットを決定できません。\r\n『<pop_G>未設定</>』のポジションにアイドルを設定して下さい",
+      "target": "Cannot determine the active unit.\r\nSet an idol in a \"<pop_G>Not Set</>\" position.",
+      "status": "translated",
+      "source_hash": 3369777218
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UPDATE_ADVISE_POPUP_001",
+      "source": "新しいバージョンがあります。\r\nアプリケーションを終了し、\r\nアップデートすることをお勧めします",
+      "target": "A new version is available.\r\nClose the application and\r\nupdate to the latest version.",
+      "status": "translated",
+      "source_hash": 3205150710
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UPDATE_ADVISE_POPUP_002",
+      "source": "アプリケーションを終了させ\r\n最新バージョンに更新してください",
+      "target": "Close the application and\r\nupdate to the latest version.",
+      "status": "translated",
+      "source_hash": 2914981912
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UPGRADE_DETAIL_01",
+      "source": "ルミナスショップから移動して、\r\n製品版の『アイドルマスター スターリットシーズン 通常版』を購入する事ができます。\r\n※体験版からセーブデータを引き継いでプレイすることが可能です。",
+      "target": "Head to the LUMINOUS SHOP to buy the full\r\nTHE iDOLM@STER Starlit Season Standard Edition.\r\n* You can carry over your demo save data.",
+      "status": "translated",
+      "source_hash": 2667711181
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UPGRADE_DETAIL_02",
+      "source": "ルミナスショップから移動して、製品版の\r\n『アイドルマスター スターリットシーズン デジタルデラックスエディション』を\r\n購入する事ができます。\r\n※体験版からセーブデータを引き継いでプレイすることが可能です。",
+      "target": "Head to the LUMINOUS SHOP to buy the full\r\nTHE iDOLM@STER Starlit Season Digital Deluxe Edition.\r\n* You can carry over your demo save data.",
+      "status": "translated",
+      "source_hash": 2377622819
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UPGRADE_DONE_POPUP_001",
+      "source": "体験版から製品版へアップグレードされました",
+      "target": "Upgraded from the demo to the full version.",
+      "status": "translated",
+      "source_hash": 3800712908
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UPGRADE_TITLE_01",
+      "source": "アイドルマスター スターリットシーズン　通常版",
+      "target": "THE iDOLM@STER Starlit Season Standard Edition",
+      "status": "translated",
+      "source_hash": 2960338363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "UPGRADE_TITLE_02",
+      "source": "アイドルマスター スターリットシーズン　デジタルデラックスエディション",
+      "target": "THE iDOLM@STER Starlit Season Digital Deluxe Edition",
+      "status": "translated",
+      "source_hash": 2730918485
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_01",
+      "source": "45kg",
+      "target": "45kg",
+      "status": "translated",
+      "source_hash": 2949782972
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_02",
+      "source": "49kg",
+      "target": "49kg",
+      "status": "translated",
+      "source_hash": 3177689682
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_03",
+      "source": "41kg",
+      "target": "41kg",
+      "status": "translated",
+      "source_hash": 98293047
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_04",
+      "source": "41kg",
+      "target": "41kg",
+      "status": "translated",
+      "source_hash": 2550984078
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_05",
+      "source": "30kg",
+      "target": "30kg",
+      "status": "translated",
+      "source_hash": 548440811
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_06",
+      "source": "43kg",
+      "target": "43kg",
+      "status": "translated",
+      "source_hash": 839197957
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_07",
+      "source": "42kg",
+      "target": "42kg",
+      "status": "translated",
+      "source_hash": 2327396960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_08",
+      "source": "44kg",
+      "target": "44kg",
+      "status": "translated",
+      "source_hash": 3537523254
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_09",
+      "source": "43kg",
+      "target": "43kg",
+      "status": "translated",
+      "source_hash": 1785083219
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_10",
+      "source": "44kg",
+      "target": "44kg",
+      "status": "translated",
+      "source_hash": 3687086663
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_11",
+      "source": "60kg",
+      "target": "60kg",
+      "status": "translated",
+      "source_hash": 1668816162
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_12",
+      "source": "45kg",
+      "target": "45kg",
+      "status": "translated",
+      "source_hash": 1909306060
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_13",
+      "source": "45kg",
+      "target": "45kg",
+      "status": "translated",
+      "source_hash": 3379680681
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_14",
+      "source": "43kg",
+      "target": "43kg",
+      "status": "translated",
+      "source_hash": 1420225808
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 3961162357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_16",
+      "source": "43kg",
+      "target": "43kg",
+      "status": "translated",
+      "source_hash": 4272891291
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_17",
+      "source": "46kg",
+      "target": "46kg",
+      "status": "translated",
+      "source_hash": 1175667454
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_18",
+      "source": "41kg",
+      "target": "41kg",
+      "status": "translated",
+      "source_hash": 510677672
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_19",
+      "source": "42kg",
+      "target": "42kg",
+      "status": "translated",
+      "source_hash": 2798400973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_20",
+      "source": "37kg",
+      "target": "37kg",
+      "status": "translated",
+      "source_hash": 1431010724
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_21",
+      "source": "43kg",
+      "target": "43kg",
+      "status": "translated",
+      "source_hash": 3992394433
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_22",
+      "source": "48kg",
+      "target": "48kg",
+      "status": "translated",
+      "source_hash": 4282561839
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_23",
+      "source": "40kg",
+      "target": "40kg",
+      "status": "translated",
+      "source_hash": 1207882314
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_24",
+      "source": "44kg",
+      "target": "44kg",
+      "status": "translated",
+      "source_hash": 3660180211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_25",
+      "source": "42kg",
+      "target": "42kg",
+      "status": "translated",
+      "source_hash": 1653968278
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_26",
+      "source": "42kg",
+      "target": "42kg",
+      "status": "translated",
+      "source_hash": 1881154168
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_27",
+      "source": "61.5kg",
+      "target": "61.5kg",
+      "status": "translated",
+      "source_hash": 3365684509
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_28",
+      "source": "40kg",
+      "target": "40kg",
+      "status": "translated",
+      "source_hash": 2432652619
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_29",
+      "source": "49kg",
+      "target": "49kg",
+      "status": "translated",
+      "source_hash": 675492398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_30",
+      "source": "45kg",
+      "target": "45kg",
+      "status": "translated",
+      "source_hash": 2581691706
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_31",
+      "source": "47kg",
+      "target": "47kg",
+      "status": "translated",
+      "source_hash": 559749727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_32",
+      "source": "44kg",
+      "target": "44kg",
+      "status": "translated",
+      "source_hash": 870888881
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_33",
+      "source": "43kg",
+      "target": "43kg",
+      "status": "translated",
+      "source_hash": 2337592020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_34",
+      "source": "44kg",
+      "target": "44kg",
+      "status": "translated",
+      "source_hash": 377743981
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Weight_35",
+      "source": "49kg",
+      "target": "49kg",
+      "status": "translated",
+      "source_hash": 2923400456
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "setam_option00",
+      "source": "決定・キャンセルボタン",
+      "target": "Confirm/Cancel buttons",
+      "status": "translated",
+      "source_hash": 946226248
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "setam_option02",
+      "source": "Aタイプ：〇決定・×キャンセル　Bタイプ：×決定・〇キャンセル",
+      "target": "Type A: ○Confirm ×Cancel / Type B: ×Confirm ○Cancel",
+      "status": "translated",
+      "source_hash": 2456784067
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "setam_option03",
+      "source": "Aタイプ",
+      "target": "Type A",
+      "status": "translated",
+      "source_hash": 718531494
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "setam_option04",
+      "source": "Bタイプ",
+      "target": "Type B",
+      "status": "translated",
+      "source_hash": 3070546719
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "setam_option05",
+      "source": "決定とキャンセル操作のボタンを設定します。",
+      "target": "Set the buttons for Confirm and Cancel.",
+      "status": "translated",
+      "source_hash": 263763066
+    }
+  ]
+}

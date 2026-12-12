@@ -1,0 +1,1232 @@
+{
+  "schema_version": 1,
+  "category": "out_md_skills_items_02",
+  "description": "Out_MD.locres [skills_items] part 2/2 (153 entries, 152 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0016",
+      "source": "レッスンでの獲得成長度補正 +5%",
+      "target": "Lesson Growth Gain +5%",
+      "status": "translated",
+      "source_hash": 2924010737
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0017",
+      "source": "獲得ユニゾンアピールEXP補正 +5%",
+      "target": "Unison Appeal EXP Gain +5%",
+      "status": "translated",
+      "source_hash": 385137556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0018",
+      "source": "獲得クライマックスアピールEXP補正 +5%",
+      "target": "Climax Appeal EXP Gain +5%",
+      "status": "translated",
+      "source_hash": 1318562754
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextDetail_0019",
+      "source": "獲得ユニゾンアピールEXP補正 +10%",
+      "target": "Unison Appeal EXP Gain +10%",
+      "status": "translated",
+      "source_hash": 4130065575
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0001",
+      "source": "レッスン成長 +3%",
+      "target": "Lesson Growth +3%",
+      "status": "translated",
+      "source_hash": 340346525
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0002",
+      "source": "マニー +５%",
+      "target": "Money +5%",
+      "status": "translated",
+      "source_hash": 117238131
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0003",
+      "source": "ユニゾンアピールEXP +5%",
+      "target": "Unison Appeal EXP +5%",
+      "status": "translated",
+      "source_hash": 3191901718
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0004",
+      "source": "マニー +5%",
+      "target": "Money +5%",
+      "status": "translated",
+      "source_hash": 597145263
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0005",
+      "source": "レッスン成長 +5%",
+      "target": "Lesson Growth +5%",
+      "status": "translated",
+      "source_hash": 2603340234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0006",
+      "source": "マニー +５%",
+      "target": "Money +5%",
+      "status": "translated",
+      "source_hash": 2308865572
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0007",
+      "source": "レッスン成長 +5%",
+      "target": "Lesson Growth +5%",
+      "status": "translated",
+      "source_hash": 824318273
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0008",
+      "source": "マニー +５%",
+      "target": "Money +5%",
+      "status": "translated",
+      "source_hash": 1765869847
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0009",
+      "source": "レッスン成長 +5%",
+      "target": "Lesson Growth +5%",
+      "status": "translated",
+      "source_hash": 3523047026
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0010",
+      "source": "ユニゾンアピールEXP +5%",
+      "target": "Unison Appeal EXP +5%",
+      "status": "translated",
+      "source_hash": 1616847206
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0011",
+      "source": "マニー +５%",
+      "target": "Money +5%",
+      "status": "translated",
+      "source_hash": 3638773251
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0012",
+      "source": "レッスン成長 +3%",
+      "target": "Lesson Growth +3%",
+      "status": "translated",
+      "source_hash": 3394693613
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0013",
+      "source": "クライマックスアピールEXP +5%",
+      "target": "Climax Appeal EXP +5%",
+      "status": "translated",
+      "source_hash": 1927974536
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0014",
+      "source": "マニー +５%",
+      "target": "Money +5%",
+      "status": "translated",
+      "source_hash": 4013798961
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0015",
+      "source": "ユニゾンアピールEXP +5%",
+      "target": "Unison Appeal EXP +5%",
+      "status": "translated",
+      "source_hash": 1468125524
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0016",
+      "source": "レッスン成長 +5%",
+      "target": "Lesson Growth +5%",
+      "status": "translated",
+      "source_hash": 1161068218
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0017",
+      "source": "ユニゾンアピールEXP +5%",
+      "target": "Unison Appeal EXP +5%",
+      "status": "translated",
+      "source_hash": 4253555167
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0018",
+      "source": "クライマックスアピールEXP +10%",
+      "target": "Climax Appeal EXP +10%",
+      "status": "translated",
+      "source_hash": 2783644041
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PS_TextName_0019",
+      "source": "ユニゾンアピールEXP +10%",
+      "target": "Unison Appeal EXP +10%",
+      "status": "translated",
+      "source_hash": 492269292
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_001",
+      "source": "Vo.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vo. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1685290522
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_002",
+      "source": "Vo.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vo. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1992741364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_003",
+      "source": "Vo.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vo. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3464148625
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_004",
+      "source": "Vo.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vo. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1403883048
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_005",
+      "source": "Da.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Da. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3943819597
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_006",
+      "source": "Da.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Da. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 4188292771
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_007",
+      "source": "Da.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Da. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1092100550
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_008",
+      "source": "Da.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Da. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 427504016
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_009",
+      "source": "Vi.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vi. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 2714195701
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_010",
+      "source": "Vi.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vi. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 275061217
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_011",
+      "source": "Vi.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vi. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 2832825988
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_012",
+      "source": "Vi.パラメータの成長上限を開放\r\n上限値　{0} → {1}",
+      "target": "Raises Vi. stat growth cap\r\nMax Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3127693674
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_013",
+      "source": "思い出アピールを使用した時の\r\nテンション増加量が上昇",
+      "target": "Increases Tension gained when\r\nusing Memory Appeal",
+      "status": "translated",
+      "source_hash": 47232527
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_014",
+      "source": "思い出アピールを使用した時の\r\nシンクロゲージ増加量が上昇",
+      "target": "Increases Synchro Gauge gain when\r\nusing Memory Appeal",
+      "status": "translated",
+      "source_hash": 2668072630
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_015",
+      "source": "思い出アピールを使用した時に\r\nライバルのシンクロゲージが減少\r\n<col_R>※フェスのみ有効</>",
+      "target": "Lowers rival's Synchro Gauge\r\non Memory Appeal\r\n<col_R>*Fes only</>",
+      "status": "translated",
+      "source_hash": 666626515
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_016",
+      "source": "２回連続で思い出アピールを使用する事で\r\nシンクロゲージ増加量が上昇\r\n<col_R>※使用はスキルを持った２人が必要</>",
+      "target": "Chain 2 Memory Appeals to\r\nboost Synchro Gauge gain\r\n<col_R>*Needs 2 idols w/ skill</>",
+      "status": "translated",
+      "source_hash": 890127933
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_017",
+      "source": "３回連続で思い出アピールを使用する事で\r\nシンクロゲージ増加量が上昇\r\n<col_R>※使用はスキルを持った３人が必要</>",
+      "target": "Chain 3 Memory Appeals to\r\nboost Synchro Gauge gain\r\n<col_R>*Needs 3 idols w/ skill</>",
+      "status": "translated",
+      "source_hash": 2377261400
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_018",
+      "source": "３回連続で思い出アピールを使用する事で\r\nシンクロゲージ増加量が上昇\r\n<col_R>※使用はスキルを持った4人が必要</>",
+      "target": "Chain 4 Memory Appeals to\r\nboost Synchro Gauge gain\r\n<col_R>*Needs 4 idols w/ skill</>",
+      "status": "translated",
+      "source_hash": 3587256590
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_019",
+      "source": "３回連続で思い出アピールを使用する事で\r\nシンクロゲージ増加量が上昇\r\n<col_R>※使用はスキルを持った5人が必要</>",
+      "target": "Chain 5 Memory Appeals to\r\nboost Synchro Gauge gain\r\n<col_R>*Needs 5 idols w/ skill</>",
+      "status": "translated",
+      "source_hash": 1835882091
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_020",
+      "source": "ユニゾンアピール使用前に思い出を消費して\r\n複数メンバーのユニゾンアピール効果を発生\r\n<col_R>※使用はスキルを持った２～５人が必要</>",
+      "target": "Spend Memories on Unison Appeal\r\nto trigger multi-idol effects\r\n<col_R>*Needs 2-5 idols w/ skill</>",
+      "status": "translated",
+      "source_hash": 2666143234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_021",
+      "source": "ライバルから受けるテンション減少効果を\r\n軽減\r\n<col_R>※フェスのみ有効</>",
+      "target": "Reduces the Tension loss\r\ninflicted by rivals\r\n<col_R>*Fes only</>",
+      "status": "translated",
+      "source_hash": 643201383
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_022",
+      "source": "Vo.のスキルブースト量が少し上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Slightly increases Vo. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 887346825
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_023",
+      "source": "Vo.のスキルブースト量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Vo. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 2355081708
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_024",
+      "source": "Vo.のスキルブースト量が大きく上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Greatly increases Vo. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 294160725
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_025",
+      "source": "Da.のスキルブースト量が少し上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Slightly increases Da. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 2838818352
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_026",
+      "source": "Da.のスキルブースト量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Da. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 3145810398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_027",
+      "source": "Da.のスキルブースト量が大きく上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Greatly increases Da. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 54339259
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_028",
+      "source": "Vi.のスキルブースト量が少し上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Slightly increases Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1532901101
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_029",
+      "source": "Vi.のスキルブースト量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 3823260040
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_030",
+      "source": "Vi.のスキルブースト量が大きく上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Greatly increases Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1379933852
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_031",
+      "source": "Vo.Da.のスキルブースト量が少し上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Slightly raises Vo.Da. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 3942414841
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_032",
+      "source": "Vo.Da.のスキルブースト量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Vo.Da. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 4165588503
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_033",
+      "source": "Vo.Da.のスキルブースト量が大きく上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Greatly raises Vo.Da. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1089843570
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_034",
+      "source": "Da.Vi.のスキルブースト量が少し上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Slightly raises Da.Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 3710028235
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_035",
+      "source": "Da.Vi.のスキルブースト量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Da.Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1704914606
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_036",
+      "source": "Da.Vi.のスキルブースト量が大きく上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Greatly raises Da.Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1999323456
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_037",
+      "source": "Vo.Vi.のスキルブースト量が少し上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Slightly raises Vo.Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 3482789413
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_038",
+      "source": "Vo.Vi.のスキルブースト量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Vo.Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 2549364339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_039",
+      "source": "Vo.Vi.のスキルブースト量が大きく上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Greatly raises Vo.Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 793268502
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_040",
+      "source": "Vo.Da.Vi.のスキルブースト量が少し上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Slightly raises All Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1485117317
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_041",
+      "source": "Vo.Da.Vi.のスキルブースト量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Vo.Da.Vi. Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 3761860832
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_042",
+      "source": "Vo.Da.Vi.のスキルブースト量が大きく上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Greatly raises All Skill Boost\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 4069318414
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_043",
+      "source": "テンションの増加量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Tension gain\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1244706923
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_044",
+      "source": "テンションの増加量が上昇\r\n効果はステージ活動中、常に有効",
+      "target": "Increases Tension gain\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 3622273234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_045",
+      "source": "テンションの減少量が低下\r\n効果はステージ活動中、常に有効",
+      "target": "Reduces Tension loss\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 1868294071
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_046",
+      "source": "テンションの減少量が低下\r\n効果はステージ活動中、常に有効",
+      "target": "Reduces Tension loss\r\nAlways active while on stage",
+      "status": "translated",
+      "source_hash": 2112768089
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_047",
+      "source": "ライバルのユニゾンアピールを中断し\r\n自らのユニゾンアピールを使用する\r\n<col_R>※フェスのみ有効</>",
+      "target": "Interrupt rival's Unison Appeal\r\nwith your own Unison Appeal\r\n<col_R>*Fes only</>",
+      "status": "translated",
+      "source_hash": 3310497596
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_048",
+      "source": "ライバルのクライマックスを中断し\r\n自らのユニットのクライマックスを使用する\r\n<col_R>※フェスのみ有効</>",
+      "target": "Interrupt rival's Climax with\r\nyour own unit's Climax\r\n<col_R>*Fes only</>",
+      "status": "translated",
+      "source_hash": 2637250410
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_049",
+      "source": "ユニゾンアピールをセットするための\r\nポテンシャルを１枠開放",
+      "target": "Unlocks 1 Potential slot for\r\nequipping a Unison Appeal",
+      "status": "translated",
+      "source_hash": 630020111
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_050",
+      "source": "ユニゾンアピールをセットするための\r\nポテンシャルを１枠開放",
+      "target": "Unlocks 1 Potential slot for\r\nequipping a Unison Appeal",
+      "status": "translated",
+      "source_hash": 2486114075
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_051",
+      "source": "ユニゾンアピールをセットするための\r\nポテンシャルを１枠開放",
+      "target": "Unlocks 1 Potential slot for\r\nequipping a Unison Appeal",
+      "status": "translated",
+      "source_hash": 747860094
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_052",
+      "source": "ユニゾンアピールをセットするための\r\nポテンシャルを１枠開放",
+      "target": "Unlocks 1 Potential slot for\r\nequipping a Unison Appeal",
+      "status": "translated",
+      "source_hash": 1042734992
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_088",
+      "source": "Vo.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vo. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3399363109
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_089",
+      "source": "Vo.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vo. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1914850624
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_090",
+      "source": "Vo.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vo. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3279946324
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_091",
+      "source": "Vo.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vo. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 2067555633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_092",
+      "source": "Da.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Da. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1770638047
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_093",
+      "source": "Da.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Da. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3509956026
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_094",
+      "source": "Da.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Da. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1289917699
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_095",
+      "source": "Da.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Da. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 4099863142
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_096",
+      "source": "Vi.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vi. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3874184584
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_097",
+      "source": "Vi.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vi. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 1582775021
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_098",
+      "source": "Vi.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vi. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 104082107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_099",
+      "source": "Vi.パラメータを成長させる\r\n成長値　{0} → {1}",
+      "target": "Raises the Vi. stat\r\nGrowth Value: {0} → {1}",
+      "status": "translated",
+      "source_hash": 3196603870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillDetail_999",
+      "source": "ロックされているスキル\r\n今はまだ習得できない",
+      "target": "Locked skill\r\nCannot be learned yet",
+      "status": "translated",
+      "source_hash": 589395791
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_001",
+      "source": "Vo.リミットアップ★",
+      "target": "Vo. Limit Up ★",
+      "status": "translated",
+      "source_hash": 1051130459
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_002",
+      "source": "Vo.リミットアップ★★",
+      "target": "Vo. Limit Up ★★",
+      "status": "translated",
+      "source_hash": 739464629
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_003",
+      "source": "Vo.リミットアップ★★★",
+      "target": "Vo. Limit Up ★★★",
+      "status": "translated",
+      "source_hash": 2494509776
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_004",
+      "source": "Vo.リミットアップ★★★★",
+      "target": "Vo. Limit Up ★★★★",
+      "status": "translated",
+      "source_hash": 158861929
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_005",
+      "source": "Da.リミットアップ★",
+      "target": "Da. Limit Up ★",
+      "status": "translated",
+      "source_hash": 2982440204
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_006",
+      "source": "Da.リミットアップ★★",
+      "target": "Da. Limit Up ★★",
+      "status": "translated",
+      "source_hash": 2742141666
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_007",
+      "source": "Da.リミットアップ★★★",
+      "target": "Da. Limit Up ★★★",
+      "status": "translated",
+      "source_hash": 466462087
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_008",
+      "source": "Da.リミットアップ★★★★",
+      "target": "Da. Limit Up ★★★★",
+      "status": "translated",
+      "source_hash": 1135523281
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_009",
+      "source": "Vi.リミットアップ★",
+      "target": "Vi. Limit Up ★",
+      "status": "translated",
+      "source_hash": 4212314804
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_010",
+      "source": "Vi.リミットアップ★★",
+      "target": "Vi. Limit Up ★★",
+      "status": "translated",
+      "source_hash": 1253088672
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_011",
+      "source": "Vi.リミットアップ★★★",
+      "target": "Vi. Limit Up ★★★",
+      "status": "translated",
+      "source_hash": 4060936901
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_012",
+      "source": "Vi.リミットアップ★★★★",
+      "target": "Vi. Limit Up ★★★★",
+      "status": "translated",
+      "source_hash": 3770242347
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_013",
+      "source": "思い出アピール★",
+      "target": "Memory Appeal ★",
+      "status": "translated",
+      "source_hash": 1476735566
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_014",
+      "source": "思い出アピール★★",
+      "target": "Memory Appeal ★★",
+      "status": "translated",
+      "source_hash": 3318876919
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_015",
+      "source": "思い出アピール★★★",
+      "target": "Memory Appeal ★★★",
+      "status": "translated",
+      "source_hash": 2104389010
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_016",
+      "source": "思い出ドライブ（DUO）",
+      "target": "Memory Drive (DUO)",
+      "status": "translated",
+      "source_hash": 1876673148
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_017",
+      "source": "思い出ドライブ（TRIO）",
+      "target": "Memory Drive (TRIO)",
+      "status": "translated",
+      "source_hash": 3613893913
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_018",
+      "source": "思い出ドライブ（QUARTET）",
+      "target": "Memory Drive (QUARTET)",
+      "status": "translated",
+      "source_hash": 2399450447
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_019",
+      "source": "思い出ドライブ（QUINTET）",
+      "target": "Memory Drive (QUINTET)",
+      "status": "translated",
+      "source_hash": 934859306
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_020",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 3292502595
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_021",
+      "source": "テンションガード",
+      "target": "Tension Guard",
+      "status": "translated",
+      "source_hash": 2089024806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_022",
+      "source": "Vo.スコアアップ★",
+      "target": "Vo. Score Up ★",
+      "status": "translated",
+      "source_hash": 1849053896
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_023",
+      "source": "Vo.スコアアップ★★",
+      "target": "Vo. Score Up ★★",
+      "status": "translated",
+      "source_hash": 3599381933
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_024",
+      "source": "Vo.スコアアップ★★★",
+      "target": "Vo. Score Up ★★★",
+      "status": "translated",
+      "source_hash": 1264389396
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_025",
+      "source": "Da.スコアアップ★",
+      "target": "Da. Score Up ★",
+      "status": "translated",
+      "source_hash": 4091636337
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_026",
+      "source": "Da.スコアアップ★★",
+      "target": "Da. Score Up ★★",
+      "status": "translated",
+      "source_hash": 3780429215
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_027",
+      "source": "Da.スコアアップ★★★",
+      "target": "Da. Score Up ★★★",
+      "status": "translated",
+      "source_hash": 1508418298
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_028",
+      "source": "Vi.スコアアップ★",
+      "target": "Vi. Score Up ★",
+      "status": "translated",
+      "source_hash": 25932460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_029",
+      "source": "Vi.スコアアップ★★",
+      "target": "Vi. Score Up ★★",
+      "status": "translated",
+      "source_hash": 3107444169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_030",
+      "source": "Vi.スコアアップ★★★",
+      "target": "Vi. Score Up ★★★",
+      "status": "translated",
+      "source_hash": 144022237
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_031",
+      "source": "Vo.Da.スコアアップ★",
+      "target": "Vo.Da. Score Up ★",
+      "status": "translated",
+      "source_hash": 2955541944
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_032",
+      "source": "Vo.Da.スコアアップ★★",
+      "target": "Vo.Da. Score Up ★★",
+      "status": "translated",
+      "source_hash": 2728153686
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_033",
+      "source": "Vo.Da.スコアアップ★★★",
+      "target": "Vo.Da. Score Up ★★★",
+      "status": "translated",
+      "source_hash": 438318387
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_034",
+      "source": "Da.Vi.スコアアップ★",
+      "target": "Da.Vi. Score Up ★",
+      "status": "translated",
+      "source_hash": 2281115018
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_035",
+      "source": "Da.Vi.スコアアップ★★",
+      "target": "Da.Vi. Score Up ★★",
+      "status": "translated",
+      "source_hash": 1061907183
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_036",
+      "source": "Da.Vi.スコアアップ★★★",
+      "target": "Da.Vi. Score Up ★★★",
+      "status": "translated",
+      "source_hash": 771671297
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_037",
+      "source": "Vo.Vi.スコアアップ★",
+      "target": "Vo.Vi. Score Up ★",
+      "status": "translated",
+      "source_hash": 2504172132
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_038",
+      "source": "Vo.Vi.スコアアップ★★",
+      "target": "Vo.Vi. Score Up ★★",
+      "status": "translated",
+      "source_hash": 3441537586
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_039",
+      "source": "Vo.Vi.スコアアップ★★★",
+      "target": "Vo.Vi. Score Up ★★★",
+      "status": "translated",
+      "source_hash": 1973278039
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_040",
+      "source": "Vo.Da.Vi.スコアアップ★",
+      "target": "Vo.Da.Vi. Score Up ★",
+      "status": "translated",
+      "source_hash": 38835140
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_041",
+      "source": "Vo.Da.Vi.スコアアップ★★",
+      "target": "Vo.Da.Vi. Score Up ★★",
+      "status": "translated",
+      "source_hash": 3136091297
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_042",
+      "source": "Vo.Da.Vi.スコアアップ★★★",
+      "target": "Vo.Da.Vi. Score Up ★★★",
+      "status": "translated",
+      "source_hash": 2824428367
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_043",
+      "source": "テンションアップ",
+      "target": "Tension Up",
+      "status": "translated",
+      "source_hash": 283458602
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_044",
+      "source": "テンションアップ",
+      "target": "Tension Up",
+      "status": "translated",
+      "source_hash": 2368865427
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_045",
+      "source": "テンションキープ",
+      "target": "Tension Keep",
+      "status": "translated",
+      "source_hash": 898524150
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_046",
+      "source": "テンションキープ",
+      "target": "Tension Keep",
+      "status": "translated",
+      "source_hash": 658230296
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_047",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 2676468605
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_048",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 3353656107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_049",
+      "source": "ポテンシャル開放１",
+      "target": "Potential Unlock 1",
+      "status": "translated",
+      "source_hash": 2136529998
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_050",
+      "source": "ポテンシャル開放２",
+      "target": "Potential Unlock 2",
+      "status": "translated",
+      "source_hash": 3472528218
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_051",
+      "source": "ポテンシャル開放３",
+      "target": "Potential Unlock 3",
+      "status": "translated",
+      "source_hash": 1984361535
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_052",
+      "source": "ポテンシャル開放４",
+      "target": "Potential Unlock 4",
+      "status": "translated",
+      "source_hash": 1693670353
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_088",
+      "source": "Vo.パラメータアップ★",
+      "target": "Vo. Parameter Up ★",
+      "status": "translated",
+      "source_hash": 2420878948
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_089",
+      "source": "Vo.パラメータアップ★★",
+      "target": "Vo. Parameter Up ★★",
+      "status": "translated",
+      "source_hash": 687327489
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_090",
+      "source": "Vo.パラメータアップ★★★",
+      "target": "Vo. Parameter Up ★★★",
+      "status": "translated",
+      "source_hash": 2572518933
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_091",
+      "source": "Vo.パラメータアップ★★★★",
+      "target": "Vo. Parameter Up ★★★★",
+      "status": "translated",
+      "source_hash": 568975728
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_092",
+      "source": "Da.パラメータアップ★",
+      "target": "Da. Parameter Up ★",
+      "status": "translated",
+      "source_hash": 861687454
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_093",
+      "source": "Da.パラメータアップ★★",
+      "target": "Da. Parameter Up ★★",
+      "status": "translated",
+      "source_hash": 2346723835
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_094",
+      "source": "Da.パラメータアップ★★★",
+      "target": "Da. Parameter Up ★★★",
+      "status": "translated",
+      "source_hash": 372707650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_095",
+      "source": "Da.パラメータアップ★★★★",
+      "target": "Da. Parameter Up ★★★★",
+      "status": "translated",
+      "source_hash": 2928375335
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_096",
+      "source": "Vi.パラメータアップ★",
+      "target": "Vi. Parameter Up ★",
+      "status": "translated",
+      "source_hash": 3158235593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_097",
+      "source": "Vi.パラメータアップ★★",
+      "target": "Vi. Parameter Up ★★",
+      "status": "translated",
+      "source_hash": 75677356
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_098",
+      "source": "Vi.パラメータアップ★★★",
+      "target": "Vi. Parameter Up ★★★",
+      "status": "translated",
+      "source_hash": 1558294266
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_099",
+      "source": "Vi.パラメータアップ★★★★",
+      "target": "Vi. Parameter Up ★★★★",
+      "status": "translated",
+      "source_hash": 3831351711
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "SkillName_999",
+      "source": "＊＊＊＊＊＊＊＊",
+      "target": "＊＊＊＊＊＊＊＊",
+      "status": "translated",
+      "source_hash": 2046096142
+    }
+  ]
+}

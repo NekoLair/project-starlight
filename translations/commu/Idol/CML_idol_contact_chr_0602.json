@@ -1,0 +1,2428 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0602",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0602 (269 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_001",
+      "source": "（今日は亜夜のファン交流イベントの手伝いを\nする日だ。急いで会場に向かうとしよう……）",
+      "target": "(Today I'm helping at Aya's fan\nmeetup. Better hurry to the venue…)",
+      "status": "translated",
+      "source_hash": 3581969538,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_002",
+      "source": "プロデューサー。\n時間前に来るなんて、いい心掛けね",
+      "target": "Producer.\nShowing up early—good initiative on your part.",
+      "status": "translated",
+      "source_hash": 685860077,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_003",
+      "source": "約束はちゃんと守らないとな。それで、今日の\nファン交流イベントはどんなことをするんだ？",
+      "target": "A promise is a promise. So, what do you\nhave planned for today's fan meetup?",
+      "status": "translated",
+      "source_hash": 1630197733,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_004",
+      "source": "ふふっ、それは始まってからのお楽しみ……\nといいたいところだけど",
+      "target": "Heh, I'd love to tell you to wait until\nit starts and see for yourself, though…",
+      "status": "translated",
+      "source_hash": 1932664013,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_005",
+      "source": "今回はＡＲ演出を盛り込んだ\nライブパートが、一番の見せ場ね",
+      "target": "The main highlight this time is a live\nstage segment packed with AR visuals.",
+      "status": "translated",
+      "source_hash": 2110267739,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_006",
+      "source": "へぇ、ＡＲか……。さすが亜夜だな。イベントでも、\n常に最新の流行を取り入れるってわけだな",
+      "target": "Whoa, AR…? Leave it to you, Aya. Always\nbringing the latest trends even to fan events.",
+      "status": "translated",
+      "source_hash": 699481415,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_007",
+      "source": "……まぁ、そこまで\n大がかりなことはできないけどね",
+      "target": "…Well, it's not like we can pull off\nanything too massive on this scale.",
+      "status": "translated",
+      "source_hash": 3113402334,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_008",
+      "source": "けど、あたしなりにファンを楽しませるために、\nいろいろ考えてるのよ",
+      "target": "Still, I've been brainstorming all kinds of ways\nto give the fans a great time in my own style.",
+      "status": "translated",
+      "source_hash": 269930518,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_009",
+      "source": "いつも似たようなイベント内容じゃ、\nファンのみんなが退屈しちゃうでしょ？",
+      "target": "If every event felt the same as the last,\nthe fans would just get bored, wouldn't they?",
+      "status": "translated",
+      "source_hash": 204024090,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_010",
+      "source": "……すみません！\nそろそろ時間ですっ！",
+      "target": "…Excuse me!\nIt's almost time to start!",
+      "status": "translated",
+      "source_hash": 1175204080,
+      "speaker": "イベントスタッフ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_011",
+      "source": "あら、もうそんな時間？\n……じゃあ、行ってくるわね",
+      "target": "Oh, is it that late already?\n…All right, I'm heading out.",
+      "status": "translated",
+      "source_hash": 3049715501,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_012",
+      "source": "あたしが創る最高のステージ、\nその目にしっかりと焼き付けなさいっ！",
+      "target": "Keep your eyes glued to the greatest stage\nI've ever built!",
+      "status": "translated",
+      "source_hash": 2750285204,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_013",
+      "source": "ああ、がんばってこいよ！",
+      "target": "Yeah, go knock 'em dead!",
+      "status": "translated",
+      "source_hash": 1570024261,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_014",
+      "source": "……みんな！　今日はあたしのために\n来てくれて、本当にありがとう！",
+      "target": "…Everyone! Thank you so much for coming out\nfor me today!",
+      "status": "translated",
+      "source_hash": 1547061843,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_015",
+      "source": "みんなが、心の底から熱くなれる\n最高のイベントにしてみせるわ！",
+      "target": "I'm going to make this the best event ever—one\nthat gets your hearts burning from deep within!",
+      "status": "translated",
+      "source_hash": 1729408111,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_016",
+      "source": "それじゃ、早速ライブパートから行くわよ！\nみんな、全力でついてきなさいっ！！",
+      "target": "Let's kick things off right away with the live\nset! Give me everything you've got and keep up!!",
+      "status": "translated",
+      "source_hash": 460230375,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_017",
+      "source": "（ＡＲを使って背景を曲に合わせて変えるのか。\nこれはなかなか興味深い演出だな……）",
+      "target": "(Using AR to shift the backdrop with\nthe song? Neat piece of staging…)",
+      "status": "translated",
+      "source_hash": 894021289,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_018",
+      "source": "（その後も順調にライブパートは進行していった。\nそして、ライブも終盤に差し掛かったころ……）",
+      "target": "(The live set rolled along smoothly.\nThen, as the concert neared its finale…)",
+      "status": "translated",
+      "source_hash": 2524366060,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_019",
+      "source": "あれ？　今、なんか映像がぶれなかった？",
+      "target": "Huh? Did the visuals just\nglitch out a second ago?",
+      "status": "translated",
+      "source_hash": 2614113165,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_020",
+      "source": "本当だ。何かトラブルかな……",
+      "target": "You're right. Wonder if something went wrong…",
+      "status": "translated",
+      "source_hash": 184158319,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_021",
+      "source": "（確かに映像にノイズが入った気がする。\n機材の故障か？　ひとまず様子を見に行こう）",
+      "target": "(That looked like static in the\nprojection. Gear trouble? Better check.)",
+      "status": "translated",
+      "source_hash": 4256082117,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_022",
+      "source": "あ、プロデューサー……",
+      "target": "Oh, Producer…",
+      "status": "translated",
+      "source_hash": 3355156039,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_023",
+      "source": "亜夜、何かのトラブルか……\nってどうしたんだ？",
+      "target": "Aya, did something break…?\nWait, what's wrong?",
+      "status": "translated",
+      "source_hash": 2152265368,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_024",
+      "source": "少し前からＡＲの機材の調子が悪かったんだけど、\nさっき、完全に故障しちゃったみたい……",
+      "target": "The AR gear was acting up a bit,\nand just now it died completely…",
+      "status": "translated",
+      "source_hash": 3496169421,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_025",
+      "source": "それで、どうしましょう？\nこれだと、残りの歌唱パートは……",
+      "target": "What should we do?\nAt this rate, for the remaining songs…",
+      "status": "translated",
+      "source_hash": 2086254738,
+      "speaker": "イベントスタッフ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_026",
+      "source": "そうね……",
+      "target": "Let's see…",
+      "status": "translated",
+      "source_hash": 991111031,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_027",
+      "source": "（機材について俺にできることはないが、\nイベントの進行ならアドバイスできるか……）",
+      "target": "(I can't fix the gear, but maybe I\ncan advise on the show's pacing…)",
+      "status": "translated",
+      "source_hash": 1302232083,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_028",
+      "source": "亜夜、聞いてくれ。ここは……",
+      "target": "Aya, listen to me. Right now, you should…",
+      "status": "translated",
+      "source_hash": 3981682908,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_029",
+      "source": "機材を使わずに\n歌う",
+      "target": "Sing without the gear",
+      "status": "translated",
+      "source_hash": 2430941355,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_030",
+      "source": "機材を修理して\n歌う",
+      "target": "Fix the gear first",
+      "status": "translated",
+      "source_hash": 4109224514,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_031",
+      "source": "亜夜、歌うんだ。\n流行りの演出とかじゃない、生身の亜夜自身の声で",
+      "target": "Aya, just sing. Not with flashy trendy effects—\nwith your own raw, unadorned voice.",
+      "status": "translated",
+      "source_hash": 438215974,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_032",
+      "source": "っ！　そうね……そうだったわね。\n今からセトリを調整するわ。みんな手伝って！",
+      "target": "Ah! You're right… Of course. I'll adjust\nthe setlist right now. Everyone, help out!",
+      "status": "translated",
+      "source_hash": 1368097081,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_033",
+      "source": "はい、分かりました！",
+      "target": "Yes, understood!",
+      "status": "translated",
+      "source_hash": 1521173180,
+      "speaker": "イベントスタッフ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_034",
+      "source": "もちろん、あなたも手伝ってくれるわよね？",
+      "target": "Obviously you're going to\nlend a hand too, right?",
+      "status": "translated",
+      "source_hash": 3890316077,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_035",
+      "source": "ああ、任せてくれ！",
+      "target": "Yeah, leave it to me!",
+      "status": "translated",
+      "source_hash": 57990628,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_036",
+      "source": "（その後、生の歌声でファンを魅了した亜夜は、\n見事にライブパートを乗り切った）",
+      "target": "(Aya wowed the crowd with pure live\nvocals and nailed the concert.)",
+      "status": "translated",
+      "source_hash": 2631863268,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_037",
+      "source": "（イベントも終始大盛況で、トラブルを\nものともしない亜夜に、惜しみない拍手が送られた）",
+      "target": "(The event was a massive hit, earning Aya\nthunderous applause despite the mishap.)",
+      "status": "translated",
+      "source_hash": 2790283610,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_038",
+      "source": "（よし！　今回の仕事は大成功だ！）",
+      "target": "(All right! Today's job was a huge success!)",
+      "status": "translated",
+      "source_hash": 4133158109,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_039",
+      "source": "亜夜が演出にこだわっているのは分かる。だから、\nここは機材をきちんと直してから、再開すべきだ",
+      "target": "I know you care about staging. Get\nthe gear fixed before resuming.",
+      "status": "translated",
+      "source_hash": 106125902,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_040",
+      "source": "そうね……。\nみんな、申し訳ないけれど、お願いできる？",
+      "target": "You have a point… Sorry to ask,\neveryone, but could you handle that?",
+      "status": "translated",
+      "source_hash": 4265470491,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_041",
+      "source": "は、はい……。\nよし、改めて機材のチェックをしよう！",
+      "target": "Y-Yes, right away…\nAll right, let's run another check on the rig!",
+      "status": "translated",
+      "source_hash": 1815265801,
+      "speaker": "イベントスタッフ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_042",
+      "source": "（しかし、結果的に機材トラブルが長引いてしまい、\nイベント自体を中止することになってしまった……）",
+      "target": "(Sadly, the gear trouble dragged on\nso long the event was canceled…)",
+      "status": "translated",
+      "source_hash": 1434524094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "spworkchr_0602_A_01_00_043",
+      "source": "（……今回の仕事は失敗だ。次こそは！）",
+      "target": "(…Today's job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 2746245421,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_001",
+      "source": "（次の予定まで時間がある……。そういえば、\n音無さんに文房具の買い出しを頼まれていたな）",
+      "target": "(Got time before my next meeting…\nOtonashi-san asked for stationery.)",
+      "status": "translated",
+      "source_hash": 2078004390,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_002",
+      "source": "これでよし、と。しかし、子ども向けの鉛筆が\nあんなに人気だとは知らなかった……ん？",
+      "target": "That should do it. Man, I had no idea\nkids' pencils were this popular… Hm?",
+      "status": "translated",
+      "source_hash": 3769248839,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_003",
+      "source": "あら、ルミナスのプロデューサーじゃない。\nこんなところでどうしたの？",
+      "target": "Oh, if it isn't LUMINOUS's Producer.\nWhat are you doing out here?",
+      "status": "translated",
+      "source_hash": 2133504849,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_004",
+      "source": "いや、ちょっと買い物を頼まれてな……。\nそういう亜夜は、トレンド調査か？",
+      "target": "Just running a quick shopping errand…\nWhat about you, Aya? Scouting the latest trends?",
+      "status": "translated",
+      "source_hash": 1096876204,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_005",
+      "source": "そんなところよ。見たい映画が始まるまでの\n時間つぶしで、ね。……あ、そうだ",
+      "target": "More or less. Just killing time until a\nmovie I want to see starts. …Oh, I know.",
+      "status": "translated",
+      "source_hash": 3345060588,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_006",
+      "source": "暇つぶしに聞いてあげる。このショッピングモールで\nトレンド調査に最適な場所ってどこだと思う？",
+      "target": "I'll ask you to pass the time. Where in this\nmall do you think is best to scout trends?",
+      "status": "translated",
+      "source_hash": 413222297,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_007",
+      "source": "え？　うーん、そうだな……",
+      "target": "Huh? Hmm, let's see…",
+      "status": "translated",
+      "source_hash": 2988566428,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_008",
+      "source": "（色々なお店もあるし、飲食店が並ぶエリア、\n子どもたちが遊ぶエリアもある……ここは）",
+      "target": "(There are all sorts of shops—a dining district,\na kids' play zone… In that case…)",
+      "status": "translated",
+      "source_hash": 3573433995,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_009",
+      "source": "子どもが遊ぶエリア",
+      "target": "The kids' play area",
+      "status": "translated",
+      "source_hash": 3343105340,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_010",
+      "source": "本屋",
+      "target": "The bookstore",
+      "status": "translated",
+      "source_hash": 2891567859,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_011",
+      "source": "飲食店のエリア",
+      "target": "The dining area",
+      "status": "translated",
+      "source_hash": 3157581882,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_012",
+      "source": "子どもが遊ぶエリアなんてどうだろう。\n意外に子どもって流行に敏感な所があるから……",
+      "target": "How about the kids' play area? Kids can be\nsurprisingly in tune with whatever's trending.",
+      "status": "translated",
+      "source_hash": 2062713109,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_013",
+      "source": "それに、さっき文房具店で、\n子どもたちが鉛筆を大量に購入しているのを見たぞ",
+      "target": "Besides, at the stationery shop, I saw\nkids buying pencils by the handful.",
+      "status": "translated",
+      "source_hash": 3583402691,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_014",
+      "source": "そういえば最近、『陸を走る魚』シリーズの鉛筆が\n発売したんだっけ……",
+      "target": "Come to think of it, didn't that\nLand-Running Fish pencil line just drop?",
+      "status": "translated",
+      "source_hash": 4269186672,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_015",
+      "source": "子どもが流行に敏感、確かにその通りだと思うわ。\n意外にちゃんと考えているじゃない",
+      "target": "Kids have sharp noses for trends—yeah,\nyou're right. Not bad thinking.",
+      "status": "translated",
+      "source_hash": 3753052153,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_016",
+      "source": "やっぱり本屋じゃないか？\nトレンド雑誌とかも置いてあると思うし……",
+      "target": "Wouldn't the bookstore be obvious?\nThey're bound to have trend magazines.",
+      "status": "translated",
+      "source_hash": 2203751526,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_017",
+      "source": "無難な回答ね。\nま、それもそうか……",
+      "target": "What a safe, predictable answer.\nWell, I suppose you're not wrong…",
+      "status": "translated",
+      "source_hash": 1590567819,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_018",
+      "source": "そういえば、ここにある本屋さんって、\nトレンド雑誌の特集に力を入れているって話だったわ",
+      "target": "Come to think of it, I heard this\nbookstore goes all out on trend mags.",
+      "status": "translated",
+      "source_hash": 916924096,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_019",
+      "source": "飲食店エリアはどうだ？\n流行りの店とか、あるんじゃないか？",
+      "target": "What about the dining area? There must be\nsome trendy hot spots in there, right?",
+      "status": "translated",
+      "source_hash": 1721143006,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_020",
+      "source": "流行りのお店ね……。まずは事前に\nそういうお店をリサーチするのが先じゃないかしら？",
+      "target": "Trendy spots? Wouldn't you look\nthose up first instead of wandering?",
+      "status": "translated",
+      "source_hash": 672709672,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_021",
+      "source": "う、言われてみれば確かに……",
+      "target": "Urk—when you put it like that, yeah…",
+      "status": "translated",
+      "source_hash": 514839784,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_022",
+      "source": "まぁ、ここにはスフレケーキが有名な喫茶店が\nあるけど。……そうね、いい機会かも",
+      "target": "Still, there's a café famous for\nsoufflé cakes. Might be a good excuse.",
+      "status": "translated",
+      "source_hash": 2351811282,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_023",
+      "source": "ありがとう。\n早速行ってみることにするわ",
+      "target": "Thanks.\nI'll go check it out right away.",
+      "status": "translated",
+      "source_hash": 4066313034,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_024",
+      "source": "それじゃ、あたしはこれで。\nじゃあね",
+      "target": "Anyway, I'll be off now.\nSee you.",
+      "status": "translated",
+      "source_hash": 770683590,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_025",
+      "source": "あ、ああ……",
+      "target": "S-Sure…",
+      "status": "translated",
+      "source_hash": 3555456098,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_01_026",
+      "source": "（トレンド調査か……。\n時間があるとき俺もやってみるとしよう）",
+      "target": "(Trend scouting, huh… Maybe I should\ntry doing some myself when I have time.)",
+      "status": "translated",
+      "source_hash": 3211000113,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_001",
+      "source": "（所用を終えて、事務所に戻る途中……）",
+      "target": "(Heading back to the office\nafter finishing an errand…)",
+      "status": "translated",
+      "source_hash": 449190560,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_002",
+      "source": "９６１プロの事務所か、いつ見てもすごいビルだな。\n……うちとは大違いだ",
+      "target": "961Pro's office, huh? That building never stops\nimpressing me… Total opposite of ours.",
+      "status": "translated",
+      "source_hash": 3155731978,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_003",
+      "source": "ねぇ、うちの事務所の前でぼんやりと立って……\nいったいなにをしているの？",
+      "target": "Hey, why are you standing around spacing out\nin front of our office building…?",
+      "status": "translated",
+      "source_hash": 3492963533,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_004",
+      "source": "うわっ！　……って亜夜か。\nいや、大きい事務所だなって考えてたんだよ",
+      "target": "Whoa! …Oh, it's you, Aya.\nNo, I was just thinking how huge your office is.",
+      "status": "translated",
+      "source_hash": 1681032350,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_005",
+      "source": "それでここに？\nま、別にいいけど……",
+      "target": "And that's why you stopped here?\nWell, whatever…",
+      "status": "translated",
+      "source_hash": 3939627660,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_006",
+      "source": "しかし、ここで亜夜に会うとはな。\nやっぱり亜夜も９６１プロ所属なんだって実感したよ",
+      "target": "Still, running into you right here really\ndrives home that you're a 961Pro idol, Aya.",
+      "status": "translated",
+      "source_hash": 4015846261,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_007",
+      "source": "やっぱりって……。\nなに当たり前のことを言ってるの？",
+      "target": "\"Really drives home\"…?\nWhy are you stating the obvious?",
+      "status": "translated",
+      "source_hash": 3212171275,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_008",
+      "source": "……なぁ、亜夜ってどうして\n９６１プロに所属したんだ？",
+      "target": "…Hey, Aya, what made you decide to join 961Pro\nin the first place?",
+      "status": "translated",
+      "source_hash": 3884176610,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_009",
+      "source": "急な質問ね……。夢を叶えるためよ。\n誰よりもすごいアイドルになるっていう夢をね",
+      "target": "Sudden question… To make my dream come true.\nMy dream of becoming the greatest idol of all.",
+      "status": "translated",
+      "source_hash": 2861134294,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_010",
+      "source": "誰よりもすごい、か。\n確かに、９６１プロには……",
+      "target": "Greatest idol of all, huh?\nIt's true that 961Pro has…",
+      "status": "translated",
+      "source_hash": 3078985444,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_011",
+      "source": "玲音と詩花がいる",
+      "target": "Leon and Shika",
+      "status": "translated",
+      "source_hash": 1226904930,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_012",
+      "source": "黒井社長がいる",
+      "target": "President Kuroi",
+      "status": "translated",
+      "source_hash": 4213352128,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_013",
+      "source": "亜夜がいる",
+      "target": "You, Aya",
+      "status": "translated",
+      "source_hash": 835429720,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_014",
+      "source": "玲音と詩花がいるからな。\nふたりとも誰もが認めるトップアイドルだし……",
+      "target": "It has Leon and Shika, after all.\nEveryone recognizes them both as top idols…",
+      "status": "translated",
+      "source_hash": 3593837309,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_015",
+      "source": "ふふっ、分かってるじゃない！",
+      "target": "Heh, at least you understand that much!",
+      "status": "translated",
+      "source_hash": 4180968611,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_016",
+      "source": "玲音さんと詩花さんを擁している事務所、\n実力も実績も十分だわ",
+      "target": "An agency with Leon-san and Shika-san\nhas plenty of talent and clout.",
+      "status": "translated",
+      "source_hash": 1485436133,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_017",
+      "source": "黒井社長がいるからな。\nこの規模の事務所を経営する、手腕は確かだと思う",
+      "target": "It has President Kuroi. Anyone\nrunning an agency that size has skill.",
+      "status": "translated",
+      "source_hash": 3505018407,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_018",
+      "source": "そうね。今のアイドル業界において、\n黒井社長の名前を知らない人はいないわ",
+      "target": "True. In the idol industry today, there isn't a\nsoul who doesn't know President Kuroi's name.",
+      "status": "translated",
+      "source_hash": 257886707,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_019",
+      "source": "その黒井社長が経営する事務所は、\nもちろん業界で一番よ",
+      "target": "And an agency led by President Kuroi is\nnaturally number one in the business.",
+      "status": "translated",
+      "source_hash": 539524494,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_020",
+      "source": "将来有望な亜夜がいるからな",
+      "target": "It has a rising star like you, Aya.",
+      "status": "translated",
+      "source_hash": 460725024,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_021",
+      "source": "はぁ？　あたしがいる理由があたしって、\nなにを言ってるのよ？",
+      "target": "Huh? How could I be the reason I joined?\nWhat are you even talking about?",
+      "status": "translated",
+      "source_hash": 2828416332,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_022",
+      "source": "あれ、言われてみればそうか……。\nすまない、やっぱり実績がある事務所だからだよな",
+      "target": "Oh, good point… Sorry, I meant because it's an\nagency with such a proven track record.",
+      "status": "translated",
+      "source_hash": 4178791023,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_023",
+      "source": "そうね。\nここはアイドルを目指すために最高の環境だと思うわ",
+      "target": "Right. I think it's the finest\nplace to chase idol stardom.",
+      "status": "translated",
+      "source_hash": 1253777110,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_024",
+      "source": "だから、あたしはここにいる。あたしが\n目指すアイドルへの、一番確実な道だから……",
+      "target": "That's why I'm here. Because it's the surest\npath to becoming the idol I aim to be…",
+      "status": "translated",
+      "source_hash": 926891351,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_025",
+      "source": "って、もうこんな時間！\nそろそろ行くわ。あなたも早く帰りなさいよね",
+      "target": "Wait, look at the time!\nI have to get going. You should head home too.",
+      "status": "translated",
+      "source_hash": 1634517773,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_02_026",
+      "source": "（誰よりもすごいアイドルを目指すため、か。\nルミナスだって、負けていられない……！）",
+      "target": "(Aiming to be greater than anyone else, huh…\nLUMINOUS can't afford to fall behind either…!)",
+      "status": "translated",
+      "source_hash": 2280171562,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_001",
+      "source": "さて、そろそろ戻ろうかな……。\nん？　亜夜じゃないか、お疲れ様！",
+      "target": "All right, time to head back…\nHm? Oh, Aya! Good work today!",
+      "status": "translated",
+      "source_hash": 792670824,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_002",
+      "source": "あら、プロデューサー。お疲れさま。\n今日は仕事？",
+      "target": "Oh, Producer. Good work.\nAre you out on a job today?",
+      "status": "translated",
+      "source_hash": 1144826952,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_003",
+      "source": "ああ、ちょっと打ち合わせがあってな。\nそういう亜夜も仕事か？",
+      "target": "Yeah, just wrapped up a quick meeting.\nAre you on the clock too, Aya?",
+      "status": "translated",
+      "source_hash": 1304457377,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_004",
+      "source": "あたしはバラエティ番組の打ち合わせよ。\n放送されるまで楽しみにしていなさい",
+      "target": "I had a meeting for a variety show.\nLook forward to seeing it when it airs.",
+      "status": "translated",
+      "source_hash": 3398192194,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_005",
+      "source": "ああ、そうするよ。だけど、亜夜がバラエティに\n出るって、なんだかめずらしい気がするな",
+      "target": "Will do. Still, you appearing on a variety\nshow… feels kind of unusual, doesn't it?",
+      "status": "translated",
+      "source_hash": 970819879,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_006",
+      "source": "めずらしいって……。アイドルなんだし、世間の\nニーズに合わせて色々な番組に出るのが普通じゃない",
+      "target": "Unusual? I'm an idol—appearing on\nall kinds of shows is totally normal.",
+      "status": "translated",
+      "source_hash": 2401670163,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_007",
+      "source": "色々な挑戦が、自分自身の糧になるし、\nトップアイドルになるためには必要なことだと思うわ",
+      "target": "Taking on new challenges fuels your growth—and\nit's essential if you want to become a top idol.",
+      "status": "translated",
+      "source_hash": 3343789335,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_008",
+      "source": "それもそうだな。\nけど、亜夜が挑戦しやすそうな仕事っていうと……",
+      "target": "Fair enough. Speaking of which, a\ngig that'd suit you right away…",
+      "status": "translated",
+      "source_hash": 3664003699,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_009",
+      "source": "情報番組の\nキャスター",
+      "target": "Info-show news anchor",
+      "status": "translated",
+      "source_hash": 3164986261,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_010",
+      "source": "子ども向け番組の\nお姉さん",
+      "target": "Kids' show host",
+      "status": "translated",
+      "source_hash": 1989655345,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_011",
+      "source": "お笑い番組の\n芸人",
+      "target": "Variety show comedian",
+      "status": "translated",
+      "source_hash": 3096988293,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_012",
+      "source": "トレンド調査が得意な亜夜なら、\n情報番組のキャスターなんて似合いそうだよな",
+      "target": "With how sharp you are on trends, I bet you'd\nmake a great news anchor on an info show.",
+      "status": "translated",
+      "source_hash": 2565003084,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_013",
+      "source": "嬉しいけど、様々な知識を得る必要が\nあるから、なかなかできる仕事じゃないわ",
+      "target": "Flattering, but that takes broad\nknowledge—not a job anyone can do.",
+      "status": "translated",
+      "source_hash": 2110558829,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_014",
+      "source": "だけど、亜夜なら大丈夫じゃないか？\nトークスキルもあるし",
+      "target": "You'd be fine, wouldn't you?\nYou've got the speaking skills for it, too.",
+      "status": "translated",
+      "source_hash": 694678437,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_015",
+      "source": "まぁ、それは……そうだけど",
+      "target": "Well… I suppose that part's true.",
+      "status": "translated",
+      "source_hash": 4208198177,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_016",
+      "source": "だから、目標に見据えるのは悪くないんじゃないか？\n挑戦し甲斐はあると思うぞ",
+      "target": "So it wouldn't hurt to set it as a future goal,\nright? Seems like a challenge worth taking on.",
+      "status": "translated",
+      "source_hash": 222043161,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_017",
+      "source": "ま、先のことだとは思うけど、\n少しだけ考慮してもいいかもね。感謝するわ",
+      "target": "It's a ways off, sure, but I'll keep\nit in mind. Thanks for the trust.",
+      "status": "translated",
+      "source_hash": 2894165174,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_018",
+      "source": "子ども向け番組のお姉さんなんてどうだ？\n亜夜って面倒見の良いところがあると思うんだ",
+      "target": "How about hosting a kids' show? You've got a\npretty caring, big-sister side to you, Aya.",
+      "status": "translated",
+      "source_hash": 4172315112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_019",
+      "source": "それにカプセルトイとか、子どもが好きそうなものの\n知識にも明るいし、いいと思うんだけど",
+      "target": "Plus you know tons about capsule\ntoys and kids' trends. Great fit!",
+      "status": "translated",
+      "source_hash": 3112482563,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_020",
+      "source": "か、カプセルトイはあくまで趣味だから、\nそれをアイドル活動にまで活かす気はないわ",
+      "target": "C-Capsule toys are strictly a personal hobby! I\nhave zero plans to drag them into my idol work!",
+      "status": "translated",
+      "source_hash": 1438496014,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_021",
+      "source": "けど、面倒見がいい、か。なんだか悪くないわね。\nそれに、ちょっとだけ面白そう",
+      "target": "Still, \"caring,\" huh… That doesn't sound\nhalf bad. And honestly, it sounds kind of fun.",
+      "status": "translated",
+      "source_hash": 880849567,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_022",
+      "source": "お笑い番組の芸人なんてどうだ？　亜夜の口調って\n実はツッコミに合っている気がするんだよ",
+      "target": "How about comedy? The way you talk\nreally fits playing the straight man.",
+      "status": "translated",
+      "source_hash": 3378417814,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_023",
+      "source": "はぁ、なにを言うかと思えば……\nそんな理由でやるわけないでしょう",
+      "target": "Sigh… I wondered what you were going to say.\nLike I'd do comedy just because of how I talk.",
+      "status": "translated",
+      "source_hash": 411459302,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_024",
+      "source": "それに、真面目に活動している人に失礼だわ",
+      "target": "Besides, that's disrespectful to the comedians\nwho take the craft seriously.",
+      "status": "translated",
+      "source_hash": 665624161,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_025",
+      "source": "う、た、確かにその通りだな……",
+      "target": "Urk… Y-Yeah, you're completely right…",
+      "status": "translated",
+      "source_hash": 491838424,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_026",
+      "source": "なんにせよ、今は色々なことに挑戦して\n力をつけないとね。……あなたも頑張りなさい？",
+      "target": "Either way, I need to try everything\nand grow. …You work hard too!",
+      "status": "translated",
+      "source_hash": 1363741770,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_027",
+      "source": "もちろん、俺達だって亜夜たちに負けていられない\nからな。全力で挑戦していくよ",
+      "target": "Of course—can't let you leave us\nbehind. We'll give it everything.",
+      "status": "translated",
+      "source_hash": 1983213330,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_028",
+      "source": "ふふっ、楽しみにしているわね。\nそれじゃ、またね、プロデューサー",
+      "target": "Heh, I'll look forward to it.\nSee you around, Producer.",
+      "status": "translated",
+      "source_hash": 3347347275,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_03_029",
+      "source": "ああ！　……よし、戻ったら\n次の仕事を考えないと！",
+      "target": "Yeah! …All right, once I'm back at the office,\ntime to brainstorm our next jobs!",
+      "status": "translated",
+      "source_hash": 88679413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_001",
+      "source": "（ルミナスの仕事終わり、偶然亜夜と会った……）",
+      "target": "(After wrapping up a LUMINOUS\ngig, I bumped into Aya…)",
+      "status": "translated",
+      "source_hash": 1330616425,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_002",
+      "source": "ねぇ、ちょっと聞いてもいい？",
+      "target": "Hey, can I ask you something?",
+      "status": "translated",
+      "source_hash": 1946146130,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_003",
+      "source": "ん、改まってどうしたんだ？\n俺でよければ、何でも聞いてくれ",
+      "target": "Hm, what's got you so serious? Ask away—if it's\nsomething I can answer, I'm all ears.",
+      "status": "translated",
+      "source_hash": 2919561066,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_004",
+      "source": "あのさ……あなたがプロデュースをするうえで、\n心がけていることを教えてくれない？",
+      "target": "Well… when you produce idols, what's the main\nthing you try to keep in mind?",
+      "status": "translated",
+      "source_hash": 1960153091,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_005",
+      "source": "心がけていることって、アイドルに対してか？\n答えるのはいいけど、どうしてまた？",
+      "target": "Keep in mind—like toward the idols? I don't mind\ntelling you, but what brought this on?",
+      "status": "translated",
+      "source_hash": 3575155541,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_006",
+      "source": "ディアマントに入る前、少しだけプロデュースの\n手伝いをしててね。それで興味があるのよ",
+      "target": "Before joining Diamant, I helped out a little\nwith producer work. That's why I'm curious.",
+      "status": "translated",
+      "source_hash": 415636825,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_007",
+      "source": "なるほど。そうだなぁ……。\n心がけていることといえば……",
+      "target": "I see. Let's see here…\nIf we're talking priorities, I'd say…",
+      "status": "translated",
+      "source_hash": 1933367707,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_008",
+      "source": "アイドルの\nモチベーション",
+      "target": "The idols' motivation",
+      "status": "translated",
+      "source_hash": 27204209,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_009",
+      "source": "アイドルの\nコンディション",
+      "target": "The idols' condition",
+      "status": "translated",
+      "source_hash": 2432791464,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_010",
+      "source": "アイドルの\nレッスンメニュー",
+      "target": "Their lesson plans",
+      "status": "translated",
+      "source_hash": 3153163877,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_011",
+      "source": "アイドルのモチベーションを維持することだな。\nアイドルの気持ちが一番大事だから",
+      "target": "Keeping the idols motivated. How an idol feels\nmatters more than anything else.",
+      "status": "translated",
+      "source_hash": 1190821951,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_012",
+      "source": "アイドルの気持ち、確かに大切だと思うわ。\nそれって、どうやって維持するの？",
+      "target": "An idol's mindset—yes, that definitely matters.\nSo how do you actually keep that motivation up?",
+      "status": "translated",
+      "source_hash": 814677175,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_013",
+      "source": "普段から、しっかりコミュニケーションをとる。\nその中で、なにをすべきかが見えてくるんだ",
+      "target": "Communicating closely day to day.\nTalking makes what's needed clear.",
+      "status": "translated",
+      "source_hash": 499253855,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_014",
+      "source": "アイドルのコンディション管理かな。\nアイドルは体力勝負なところもあるし……",
+      "target": "Managing their physical condition,\nprobably. Idols need real stamina…",
+      "status": "translated",
+      "source_hash": 424004520,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_015",
+      "source": "まぁ、否定はできないわよね。\nけど、なかなか分かりづらいと思うんだけど……",
+      "target": "Well, I can't deny that.\nSeems tough to read from the outside, though…",
+      "status": "translated",
+      "source_hash": 1885904022,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_016",
+      "source": "目を配ることが大事かな。どんなサインも逃さない\nよう、しっかり様子を見るように心がけているよ",
+      "target": "Paying close attention. I watch\ncarefully so I don't miss any sign.",
+      "status": "translated",
+      "source_hash": 2023757831,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_017",
+      "source": "アイドルのレッスンメニューかな",
+      "target": "Designing each idol's lesson plan, I'd say.",
+      "status": "translated",
+      "source_hash": 2386223657,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_018",
+      "source": "レッスンメニューって\n当たり前のことだと思うけど……",
+      "target": "Planning lessons?\nIsn't that just basic common sense…?",
+      "status": "translated",
+      "source_hash": 3449069440,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_019",
+      "source": "確かにその通りだ。けど、アイドルによって\nなりたいアイドル像が異なるからな",
+      "target": "True enough. But every idol has a different\nvision of the kind of idol she wants to become.",
+      "status": "translated",
+      "source_hash": 3128957904,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_020",
+      "source": "それぞれの希望に合わせてしっかり\n指導内容を考える……重要なことだと思う",
+      "target": "Tailoring their training carefully to match each\ngirl's hopes—I think that's really important.",
+      "status": "translated",
+      "source_hash": 2191629644,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_021",
+      "source": "ふぅん……なるほどね。\nありがとう、参考になったわ",
+      "target": "Hmm… I see.\nThanks, that gave me something to think about.",
+      "status": "translated",
+      "source_hash": 176955972,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_022",
+      "source": "俺の意見が役にたったのなら、幸いだよ",
+      "target": "If my two cents helped at all, I'm glad.",
+      "status": "translated",
+      "source_hash": 2787686360,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_023",
+      "source": "ほんの少しだけどね……。けど、あなたって\nちゃんとプロデューサーしてるのね",
+      "target": "Just a tiny bit, mind you… Still, you really\ndo act like a proper Producer, don't you?",
+      "status": "translated",
+      "source_hash": 3201684011,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_024",
+      "source": "ちゃんとって……ひどいな。\nこれでも毎日頑張っているんだぞ",
+      "target": "\"Proper\"…? Come on, that's harsh.\nI bust my tail every single day, you know.",
+      "status": "translated",
+      "source_hash": 440609630,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_025",
+      "source": "ふふっ、冗談よ。……そうだ。いつかあたしが\nプロデューサーになったら、その時は勝負しましょう",
+      "target": "Heh, teasing. …If I ever become a\nproducer, let's settle it head-on.",
+      "status": "translated",
+      "source_hash": 2617999874,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_026",
+      "source": "え、亜夜がプロデューサーに？\nど、どういうことだ？",
+      "target": "Huh, you as a producer?\nW-Wait, what do you mean by that?",
+      "status": "translated",
+      "source_hash": 918723939,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_027",
+      "source": "もしもの話よ。いつか……\nそういう道に進むのもいいかなって思ってるの",
+      "target": "Just a hypothetical. Maybe walking\nthat path someday wouldn't be bad.",
+      "status": "translated",
+      "source_hash": 2116212641,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_028",
+      "source": "けど、今のあたしはアイドルだから。\nそのつもりでよろしくね。じゃあね、プロデューサー",
+      "target": "Right now, though, I'm an idol—don't you\nforget it. See you around, Producer.",
+      "status": "translated",
+      "source_hash": 1645282430,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_04_029",
+      "source": "あ、亜夜……って、行ってしまった。\nうーん、なんだったんだろう？",
+      "target": "H-Hey, Aya—and she's gone.\nHmm, what was all that about?",
+      "status": "translated",
+      "source_hash": 1097816504,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_001",
+      "source": "（仕事終わり、偶然亜夜と会った俺は、\n亜夜の控室で話をすることになった……）",
+      "target": "(After work, I bumped into Aya and ended\nup talking with her in her green room…)",
+      "status": "translated",
+      "source_hash": 174914832,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_002",
+      "source": "実は、動画配信について\n少し相談に乗ってもらいたいのよ",
+      "target": "Truth is, I wanted to get your advice\non something about my video streams.",
+      "status": "translated",
+      "source_hash": 10767132,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_003",
+      "source": "動画配信の相談？\nなにかあったのか？",
+      "target": "Advice on your streams?\nDid something happen?",
+      "status": "translated",
+      "source_hash": 3597190102,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_004",
+      "source": "べ、別に大したことじゃないんだけど、その……",
+      "target": "I-It's really no big deal, just, well…",
+      "status": "translated",
+      "source_hash": 921399907,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_005",
+      "source": "亜夜にしては歯切れが悪いな。\n……もしかして、視聴者の数が減ったとか？",
+      "target": "Unusual to hear you beat around the bush, Aya.\n…Wait, have your viewer numbers been dropping?",
+      "status": "translated",
+      "source_hash": 1191844197,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_006",
+      "source": "うっ……はぁ。実はそうなのよ。\nこのところ視聴者の数が減っているの",
+      "target": "Urk… Sigh. Yeah, that's actually it.\nMy viewership has been slipping lately.",
+      "status": "translated",
+      "source_hash": 2017265437,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_007",
+      "source": "うーん。十分面白いと思うんだけどな。\nいつものトレンド発信とカプセルトイ紹介だよな",
+      "target": "Hmm, I think they're fun! Your usual\ntrend updates and capsule toys.",
+      "status": "translated",
+      "source_hash": 2460414777,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_008",
+      "source": "ええ。……もしかしてマンネリ化しているのかも。\nねぇ、なにか新しい案とかある？",
+      "target": "Right. …Maybe the format's just getting stale.\nHey, do you have any fresh ideas?",
+      "status": "translated",
+      "source_hash": 3210689413,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_009",
+      "source": "新しい案か……そうだな",
+      "target": "Fresh ideas, huh… Let's see.",
+      "status": "translated",
+      "source_hash": 2263843641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_010",
+      "source": "ゲームプレイ\n配信",
+      "target": "Gaming streams",
+      "status": "translated",
+      "source_hash": 2803561802,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_011",
+      "source": "流行りの洋服\n配信",
+      "target": "Trendy fashion streams",
+      "status": "translated",
+      "source_hash": 2168950022,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_012",
+      "source": "グルメチャレンジ\n配信",
+      "target": "Food challenge streams",
+      "status": "translated",
+      "source_hash": 2421139396,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_013",
+      "source": "ゲームプレイの配信はどうだ？　流行っているし、\nトークのうまい亜夜ならいけると思うぞ",
+      "target": "How about gaming streams? They're huge right\nnow, and your sharp talk would crush it.",
+      "status": "translated",
+      "source_hash": 2721916711,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_014",
+      "source": "配信ジャンルとしては人気があるわね。でも、\nそれってゲームが好きな人が配信するものじゃない？",
+      "target": "Popular genre, sure. But shouldn't\npeople who love games stream that?",
+      "status": "translated",
+      "source_hash": 3087939661,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_015",
+      "source": "あたしはゲームをあまりやったことないから、\n他の配信の人たちに失礼じゃないかしら……",
+      "target": "I've barely played games—wouldn't\nthat be rude to real game streamers?",
+      "status": "translated",
+      "source_hash": 2053708977,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_016",
+      "source": "大丈夫。亜夜が真剣にゲームをプレイしていれば、\n失礼にはならないよ",
+      "target": "Not at all. As long as you play\nseriously, nobody will find it rude.",
+      "status": "translated",
+      "source_hash": 274338332,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_017",
+      "source": "なにより、亜夜の配信を応援してくれる人は、\nもっと亜夜の色々な一面を見たいと思っているはずだ",
+      "target": "Above all, the fans supporting your streams\nprobably want to see new sides of you.",
+      "status": "translated",
+      "source_hash": 460068535,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_018",
+      "source": "なるほど……そういう見方もあるわね。\nうん、参考になったわ！",
+      "target": "I see… That's one way to look at it. Okay,\nyou've given me a solid angle to work with!",
+      "status": "translated",
+      "source_hash": 3745911798,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_019",
+      "source": "流行りの洋服を亜夜が紹介するのはどうだろう。\nかわいいんだし、視聴者も喜ぶと思うぞ",
+      "target": "What if you showcased trendy outfits?\nYou're cute—I bet your viewers would love it.",
+      "status": "translated",
+      "source_hash": 3079618509,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_020",
+      "source": "か、かわいいって、変なこと言わないでよ。\nでも、流行りの洋服か……悪くないわね",
+      "target": "C-Cute?! Don't blurt out weird stuff!\nThough trendy fashion… isn't bad.",
+      "status": "translated",
+      "source_hash": 2695352131,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_021",
+      "source": "……けど、あたし配信中ってお面を被っているわよ。\nそれでもいいのかしら？",
+      "target": "…Wait, I wear a mask during my streams, you\nknow. Would fashion content even work like that?",
+      "status": "translated",
+      "source_hash": 641068884,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_022",
+      "source": "あ、そういえばそうか……。いや、お面との\nギャップが、案外受けるかもしれない",
+      "target": "Oh, right, the mask… Actually, the contrast\nwith the mask might end up being a huge hit.",
+      "status": "translated",
+      "source_hash": 3291336048,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_023",
+      "source": "グルメチャレンジとかどうだ？\n大食いに挑戦とか、結構やっている人いるよな",
+      "target": "What about food challenges? Plenty of streamers\ndo things like massive-eating challenges, right?",
+      "status": "translated",
+      "source_hash": 147766568,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_024",
+      "source": "……食べ過ぎて体重が増えたら、大変じゃない。\nアイドルに支障が出るのはダメよ！",
+      "target": "…If I overeat and gain weight, I'm\nin trouble. Nothing hurts my work!",
+      "status": "translated",
+      "source_hash": 4104142755,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_025",
+      "source": "そ、そうだよな……悪い",
+      "target": "R-Right, of course… My bad.",
+      "status": "translated",
+      "source_hash": 1332547112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_026",
+      "source": "なんにせよ、一番大切なのは、\n亜夜が楽しんで配信をすることだ",
+      "target": "Either way, the most important thing is that you\nactually enjoy streaming.",
+      "status": "translated",
+      "source_hash": 4017553298,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_027",
+      "source": "あ……そうよね。ありがとう、プロデューサー。\n大事なことを忘れてたわ",
+      "target": "Oh… You're right. Thanks, Producer.\nI'd lost sight of something really important.",
+      "status": "translated",
+      "source_hash": 476205506,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_028",
+      "source": "とはいえ、視聴者に喜んでもらうのも大切だよな。\nよし、もう少し考えてみようか",
+      "target": "Still, keeping the viewers happy matters too,\nright? Okay, let's brainstorm a little more.",
+      "status": "translated",
+      "source_hash": 3776788370,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_029",
+      "source": "ええ、お願い！",
+      "target": "Yes, please!",
+      "status": "translated",
+      "source_hash": 3917739024,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_05_030",
+      "source": "（その後、動画のアイディアを時間の許す限り\n出し合った。これでなんとかなるかな……）",
+      "target": "(We bounced stream ideas until\ntime ran out. Hope that does it…)",
+      "status": "translated",
+      "source_hash": 4169371928,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_001",
+      "source": "（仕事終わり、亜夜と偶然会った俺はファミレスで\n一緒に食事をすることにした）",
+      "target": "(After work, I ran into Aya and we decided to\ngrab a meal together at a family restaurant.)",
+      "status": "translated",
+      "source_hash": 3244104194,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_002",
+      "source": "どれどれ……超激辛カレーと王道のハンバーグ……。\nスイーツは、オリジナル和風パフェか",
+      "target": "Let's see… Super-spicy curry,\nHamburg steak, and Japanese parfait.",
+      "status": "translated",
+      "source_hash": 1855593411,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_003",
+      "source": "今の３つがこの店のオススメらしい。\n亜夜はどうする？",
+      "target": "Those three are apparently the restaurant's\ntop picks. What'll you have, Aya?",
+      "status": "translated",
+      "source_hash": 902547742,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_004",
+      "source": "そうね……。せっかくだからあなたに選んで\nもらおうかしら。あたしが何を食べたいか、分かる？",
+      "target": "Hmm… Since you're here, why don't I let you\npick? Think you can guess what I want to eat?",
+      "status": "translated",
+      "source_hash": 1416130658,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_005",
+      "source": "俺が選ぶのか？\nうーん、そうだな……",
+      "target": "Wait, I have to pick?\nUh, let's see…",
+      "status": "translated",
+      "source_hash": 358099021,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_006",
+      "source": "ＳＮＳで話題の\n和風パフェ",
+      "target": "Trending Japanese parfait",
+      "status": "translated",
+      "source_hash": 2920453557,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_007",
+      "source": "王道の\nハンバーグ",
+      "target": "Classic Hamburg steak",
+      "status": "translated",
+      "source_hash": 1906663232,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_008",
+      "source": "超激辛の\nカレー",
+      "target": "Super-spicy curry",
+      "status": "translated",
+      "source_hash": 292543767,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_009",
+      "source": "やっぱり和風パフェかな？\nこれ、確かＳＮＳで話題になっているやつだよな",
+      "target": "The Japanese parfait, right? Isn't that the one\nthat's been blowing up on social media lately?",
+      "status": "translated",
+      "source_hash": 3996800032,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_010",
+      "source": "ふーん、ちゃんと分かってるじゃない♪\n玄米茶と栗とおいものコラボ……楽しみだわ！",
+      "target": "Heh, nailed it♪ Genmaicha, chestnut,\nand sweet potato… Can't wait!",
+      "status": "translated",
+      "source_hash": 229139812,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_011",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Nice! She looks thrilled with that choice…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_012",
+      "source": "王道のハンバーグはどうだ？\n奇をてらわないシンプルさに惹かれるものがあるぞ",
+      "target": "How about the classic Hamburg steak? There's\nreal appeal in simple, honest comfort food.",
+      "status": "translated",
+      "source_hash": 2465504127,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_013",
+      "source": "そうね、いいと思うわ。あたしとしては、パフェも\n気になるところだけど、今回はこっちにしましょう",
+      "target": "Good pick. I eyed the parfait too,\nhonestly, but let's go with this.",
+      "status": "translated",
+      "source_hash": 3420413424,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_014",
+      "source": "（ふう、どうやら喜んでくれたみたいだ）",
+      "target": "(Whew, looks like she's happy with that.)",
+      "status": "translated",
+      "source_hash": 3649559163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_015",
+      "source": "超激辛のカレーじゃないか？\nなんというか、チャレンジ精神がうずく感じだよな",
+      "target": "The super-spicy curry, maybe? It kind of sparks\nthat competitive challenge spirit, doesn't it?",
+      "status": "translated",
+      "source_hash": 3814546787,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_016",
+      "source": "残念。あたしが食べたかったのは、パフェよ。\nそれに辛い物はあまり得意じゃないの",
+      "target": "Too bad. What I actually wanted was the parfait.\nBesides, I can't really handle spicy food.",
+      "status": "translated",
+      "source_hash": 944743182,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_06_017",
+      "source": "（うーん、これじゃなかったか……）",
+      "target": "(Ugh, swung and missed on that one…)",
+      "status": "translated",
+      "source_hash": 1226239436,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_001",
+      "source": "（仕事終わり、亜夜と偶然会った俺は\nゲームセンターに寄ることになった）",
+      "target": "(After work, I bumped into Aya and ended\nup tagging along with her to an arcade.)",
+      "status": "translated",
+      "source_hash": 2142396557,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_002",
+      "source": "ほら、早くしなさいよ！\n急がないと、なくなっちゃうじゃない",
+      "target": "Come on, hurry up!\nIf we don't move, it's going to be gone!",
+      "status": "translated",
+      "source_hash": 328705849,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_003",
+      "source": "さすがに大丈夫だと思うけど……。それにしても、\n亜夜がそこまで慌てるなんてめずらしいな",
+      "target": "I'm sure it's still there… Rare\nto see you this worked up, Aya.",
+      "status": "translated",
+      "source_hash": 2064504010,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_004",
+      "source": "そ、そう？　……実はすごく欲しい景品があるの。\nこの店にまだ在庫が残ってるって知って、つい……",
+      "target": "R-Really? Truth is, there's a prize\nI want, and this arcade has stock…",
+      "status": "translated",
+      "source_hash": 3199723442,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_005",
+      "source": "そうだったのか……。\n亜夜が欲しい物って、もしかして……",
+      "target": "Aha, so that's why…\nWait, could the prize you're after be…",
+      "status": "translated",
+      "source_hash": 2319250435,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_006",
+      "source": "草の形をした\nぬいぐるみ",
+      "target": "The grass-shaped plushie",
+      "status": "translated",
+      "source_hash": 920059049,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_007",
+      "source": "地方限定の\nめずらしいお菓子",
+      "target": "Rare regional snacks",
+      "status": "translated",
+      "source_hash": 554560072,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_008",
+      "source": "筋トレ\nアイテム",
+      "target": "Workout gear",
+      "status": "translated",
+      "source_hash": 1408317657,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_009",
+      "source": "このぬいぐるみか？　\n草のようなデザイン……これ、見覚えがあるな",
+      "target": "This plushie, right? Shaped like a tuft\nof grass… Hey, this looks familiar.",
+      "status": "translated",
+      "source_hash": 2951688064,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_010",
+      "source": "『踊る草』シリーズよ。ちゃんと覚えてたみたいね。\nこれ、限定なの！　よーし、絶対に取るわよっ！",
+      "target": "The Dancing Grass line! You\nremembered! Limited edition—it's mine!",
+      "status": "translated",
+      "source_hash": 2126548634,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_011",
+      "source": "（その後、目当ての景品を無事入手した亜夜。\nすごく喜んでいたな……！）",
+      "target": "(Aya managed to win the prize she was after.\nMan, she looked over the moon about it…!)",
+      "status": "translated",
+      "source_hash": 3852226384,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_012",
+      "source": "めずらしいお菓子の詰め合わせか？\n地方限定のものも含まれているみたいけど……",
+      "target": "This assortment of rare snacks? Looks like it\neven has limited regional treats mixed in…",
+      "status": "translated",
+      "source_hash": 972813859,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_013",
+      "source": "地方限定には興味があるけど、これじゃないわ。\nけど、そうね……後でこっちの方も挑戦しましょうか",
+      "target": "Regional snacks sound nice, not that.\nMaybe I'll try that machine next.",
+      "status": "translated",
+      "source_hash": 3258023889,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_014",
+      "source": "（その後、目当ての景品とお菓子を手に入れた亜夜。\n出費は大きかったようだが、喜んでいたみたいだ）",
+      "target": "(Aya won both her target prize and\nsnacks. Cost a bit, but she's happy.)",
+      "status": "translated",
+      "source_hash": 1909129981,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_015",
+      "source": "筋トレアイテムか？\n確かにめずらしいとは思うけど……",
+      "target": "The workout gear?\nIt's definitely an unusual prize to see here…",
+      "status": "translated",
+      "source_hash": 1368923278,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_016",
+      "source": "全然違うわよ！　はぁ……もういいわ。\n集中したいから、少し静かにしてちょうだい",
+      "target": "Not even close! Sigh… Forget it.\nI need to focus, so keep quiet for a second.",
+      "status": "translated",
+      "source_hash": 3520610775,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_07_017",
+      "source": "（うーん、間違えてしまったようだ……）",
+      "target": "(Oof, looks like I guessed totally wrong…)",
+      "status": "translated",
+      "source_hash": 390470984,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_001",
+      "source": "（立ち寄ったレッスンスタジオで\n亜夜に出会った……）",
+      "target": "(I stopped by a lesson studio\nand ran into Aya…)",
+      "status": "translated",
+      "source_hash": 3237122265,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_002",
+      "source": "レッスン中の亜夜に会うなんて、めずらしいな",
+      "target": "Running into you mid-lesson is a rare sight.",
+      "status": "translated",
+      "source_hash": 614257438,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_003",
+      "source": "言われてみればそうね。今、色々なアイドルを\n研究して、自分の欠点を見つめているんだけど……",
+      "target": "Yeah. Right now I'm studying other\nidols to face my own flaws…",
+      "status": "translated",
+      "source_hash": 3266534343,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_004",
+      "source": "ねぇ、今からする動きで、\nどのアイドルを研究しているか、答えられる？",
+      "target": "Hey, watch this move I'm about to do. Can\nyou tell which idol I'm studying from it?",
+      "status": "translated",
+      "source_hash": 1416944987,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_005",
+      "source": "……いくわよっ！",
+      "target": "…Here goes!",
+      "status": "translated",
+      "source_hash": 1917789165,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_006",
+      "source": "この動きは……よし、分かった！\nずばり……",
+      "target": "That movement… Got it! I know!\nIt's definitely…",
+      "status": "translated",
+      "source_hash": 1959043058,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_007",
+      "source": "春香",
+      "target": "Haruka",
+      "status": "translated",
+      "source_hash": 240707541,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_008",
+      "source": "心白",
+      "target": "Kohaku",
+      "status": "translated",
+      "source_hash": 2378132032,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_009",
+      "source": "玲音",
+      "target": "Leon",
+      "status": "translated",
+      "source_hash": 1090442041,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_010",
+      "source": "春香だよな。間違いない",
+      "target": "That's Haruka, isn't it? No doubt about it.",
+      "status": "translated",
+      "source_hash": 279333163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_011",
+      "source": "へぇ、正解よ。\n伊達に７６５プロのプロデューサーじゃないわね",
+      "target": "Heh, bingo.\nYou aren't 765Pro's Producer for nothing.",
+      "status": "translated",
+      "source_hash": 2795594769,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_012",
+      "source": "（無事正解することができた！\n亜夜も喜んでくれているみたいだ……）",
+      "target": "(Nailed the guess! And Aya seems pretty pleased\nabout it too…)",
+      "status": "translated",
+      "source_hash": 2401575462,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_013",
+      "source": "心白だよな。その動きに見覚えがあるぞ",
+      "target": "That's Kohaku, right? Those moves look familiar.",
+      "status": "translated",
+      "source_hash": 1065984339,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_014",
+      "source": "不正解よ。７６５プロのアイドルの動きをしたつもり\nなんだけど……あたしもまだまだみたいね",
+      "target": "Wrong. I was mimicking a 765Pro idol's moves…\nGuess I still have a long way to go.",
+      "status": "translated",
+      "source_hash": 1573386916,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_015",
+      "source": "（うーん、７６５プロのアイドルだったのか……。\nこれは恥ずかしい間違いだ……）",
+      "target": "(Oh man, it was one of the 765Pro idols…\nThat's an embarrassing miss…)",
+      "status": "translated",
+      "source_hash": 1125706225,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_016",
+      "source": "玲音だよな！　強気なところなんか似ていたぞ",
+      "target": "That's Leon! The fierce\nenergy looks just like her.",
+      "status": "translated",
+      "source_hash": 2466023910,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_017",
+      "source": "……全然ダメ。どこをどう見たら玲音さんの動きに\n見えるわけ？　もっとしっかり見なさいよ……",
+      "target": "…Not even close. How'd that look\nlike Leon-san's dancing? Look closer!",
+      "status": "translated",
+      "source_hash": 4213067848,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_B_20_08_018",
+      "source": "（どうやら思い切り間違えたようだ。\nうーん、もう少しきちんと答えるべきだったか……）",
+      "target": "(Whoa, I blew that guess completely.\nGuess I should've thought before answering…)",
+      "status": "translated",
+      "source_hash": 3371550821,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_C_30_01_001",
+      "source": "（亜夜の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Aya finished work, we decided to head out\ntogether for a change of pace…)",
+      "status": "translated",
+      "source_hash": 2097183889,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_C_30_01_002",
+      "source": "（もうこんな時間か……。\n亜夜も楽しんでくれたようだな）",
+      "target": "(Look how late it got…\nLooks like Aya had a good time too.)",
+      "status": "translated",
+      "source_hash": 2001067311,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_C_30_01_003",
+      "source": "今日はお疲れ様。あなたが選んだ場所にしては、\nいい感じだったんじゃない？",
+      "target": "Good work today. For a spot you picked out,\nit actually turned out pretty decent, didn't it?",
+      "status": "translated",
+      "source_hash": 1663125039,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "Idolchr_0602_C_30_01_004",
+      "source": "今日はありがとう、いい気分転換になったわ。\n……それじゃ、またね",
+      "target": "Thanks for today—it was a nice refresher.\n…Anyway, see you around.",
+      "status": "translated",
+      "source_hash": 491653308,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_001",
+      "source": "出社する前に、参考資料が買えてよかったな。\nん？　あそこにいるのは……",
+      "target": "Glad I grabbed these reference\nbooks before work. Hm? Over there…",
+      "status": "translated",
+      "source_hash": 2927083702,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_002",
+      "source": "……あら、\nルミナスのプロデューサーじゃない",
+      "target": "…Oh, if it isn't\nLUMINOUS's Producer.",
+      "status": "translated",
+      "source_hash": 2863856472,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_003",
+      "source": "おはよう、亜夜。\nこんなところで会うなんて奇遇だな",
+      "target": "Morning, Aya.\nWhat a coincidence running into you here.",
+      "status": "translated",
+      "source_hash": 2030081605,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_004",
+      "source": "そうね。あなたに出会うなんて\n運がいいのか、悪いのか……",
+      "target": "Right. Not sure if bumping into you first\nthing counts as good luck or bad luck…",
+      "status": "translated",
+      "source_hash": 3838166302,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_005",
+      "source": "こは……ルミナスの調子はどうかしら？",
+      "target": "How's Koha—er, how is LUMINOUS doing lately?",
+      "status": "translated",
+      "source_hash": 1762858535,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_006",
+      "source": "ああ、みんな充実した活動をしていて、\nいい感じだぞ。もちろん心白もな",
+      "target": "Yeah, everyone's putting in great work and\nlooking sharp. Including Kohaku, of course.",
+      "status": "translated",
+      "source_hash": 981953624,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_007",
+      "source": "……それならいいんだけど。\nま、せいぜい頑張ってちょうだい",
+      "target": "…Well, good for you, I guess.\nJust try your best to keep up.",
+      "status": "translated",
+      "source_hash": 2101495122,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_A_01_00_008",
+      "source": "ああ、亜夜の方も頑張れよ！",
+      "target": "Will do—give it your best out there too, Aya!",
+      "status": "translated",
+      "source_hash": 2378871881,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_B_02_00_001",
+      "source": "あら……奇遇ね",
+      "target": "Oh… Fancy seeing you here.",
+      "status": "translated",
+      "source_hash": 57691358,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_B_02_00_002",
+      "source": "おはよう、亜夜。\nって、なんだその顔は……",
+      "target": "Morning, Aya.\nWait, what's with that look…?",
+      "status": "translated",
+      "source_hash": 2302166173,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_B_02_00_003",
+      "source": "はぁ……朝からあなたに会うなんて、\n今日はついていないわ……",
+      "target": "Sigh… Running into you first thing in the\nmorning means my luck is shot for today…",
+      "status": "translated",
+      "source_hash": 3603529237,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_B_02_00_004",
+      "source": "……あ。ねぇ、今度ちょっと面白いイベントが\nあるんだけど付き合ってくれない？",
+      "target": "…Oh. Hey, there's a fun event coming up soon.\nCare to tag along with me?",
+      "status": "translated",
+      "source_hash": 2238625893,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_B_02_00_005",
+      "source": "ああ、それくらい構わないぞ。\n予定が空いたら連絡するよ",
+      "target": "Sure, I don't mind.\nI'll let you know once my schedule opens up.",
+      "status": "translated",
+      "source_hash": 2551163474,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_B_02_00_006",
+      "source": "ふんっ……しっかり覚えてなさいっ！\n忘れたら、承知しないわよ！",
+      "target": "Hmph… You'd better remember!\nIf you forget, I won't forgive you!",
+      "status": "translated",
+      "source_hash": 4129960651,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_B_02_00_007",
+      "source": "大丈夫、任せてくれ。……おっと、そろそろ時間だ。\nそれじゃあ、またな！",
+      "target": "Don't worry, count on me. …Whoa,\nlook at the time. Catch you later!",
+      "status": "translated",
+      "source_hash": 1328862448,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_001",
+      "source": "……ふぅ。\n今日の仕事はここまでにしよう",
+      "target": "…Whew.\nLet's call it a day here.",
+      "status": "translated",
+      "source_hash": 3455455163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_002",
+      "source": "お邪魔するわ！\nあ、プロデューサー、いたわね！",
+      "target": "Pardon the intrusion!\nOh, Producer, you're still here!",
+      "status": "translated",
+      "source_hash": 2064064085,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_003",
+      "source": "亜夜じゃないか、どうしたんだ？",
+      "target": "Aya? What brings you by?",
+      "status": "translated",
+      "source_hash": 1726560607,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_004",
+      "source": "この近くを偶然通りかかったから、\n少し挨拶しようと思ったのよ",
+      "target": "I just happened to be passing nearby,\nso I figured I'd stop in and say hello.",
+      "status": "translated",
+      "source_hash": 2503742935,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_005",
+      "source": "最近、あなたたちも頑張ってるじゃない？\nだから、少しはその活躍を労ってあげようと、ね",
+      "target": "You've all been working hard lately,\nright? Figured I'd acknowledge it.",
+      "status": "translated",
+      "source_hash": 3012102377,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_006",
+      "source": "そうだったのか……。けど、悪いな、\n今日はみんな、上がってるんだ",
+      "target": "Oh, really…? Sorry, though—everyone\nelse already headed home for the day.",
+      "status": "translated",
+      "source_hash": 500455897,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_007",
+      "source": "あら、そうだったのね……。\nそれなら、今日のところはあなたに言っておくわ",
+      "target": "Oh, is that right… In that case,\nI'll leave the message with you today.",
+      "status": "translated",
+      "source_hash": 4119697499,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_008",
+      "source": "これからも、あたしたちのライバルとして、\n相応しい活動をきちんとしなさい",
+      "target": "Keep putting in work worthy of being our rivals\nfrom here on out too.",
+      "status": "translated",
+      "source_hash": 2144982495,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_009",
+      "source": "その上で、ディアマントがアイドルとして\n上だってこと、きちんと証明してみせるわ！",
+      "target": "And once you do, we'll prove beyond a shadow of\na doubt that Diamant stands above you as idols!",
+      "status": "translated",
+      "source_hash": 530492561,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_010",
+      "source": "（そう言って、亜夜は去っていった……）",
+      "target": "(With that parting shot, Aya turned and left…)",
+      "status": "translated",
+      "source_hash": 2221951691,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_C_03_00_011",
+      "source": "（ルミナスだって、日々成長している。\nいつの日か、きっとディアマントよりも……）",
+      "target": "(LUMINOUS is growing every single day too.\nSomeday, we're bound to surpass even Diamant…)",
+      "status": "translated",
+      "source_hash": 1276324132,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_D_01_00_001",
+      "source": "おはよう、プロデューサー。相変わらず間の抜けた\n表情をしているわね。シャキッとしなさい",
+      "target": "Morning, Producer. Looking as spacey as\never, I see. Snap out of it and wake up.",
+      "status": "translated",
+      "source_hash": 2684687576,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_D_01_01_001",
+      "source": "あら、こんなところで会うなんて、珍しいわね。\n雨とか降らないといいけど……なんて冗談よ",
+      "target": "Oh, running into you here is rare.\nHope it doesn't start raining… Just kidding.",
+      "status": "translated",
+      "source_hash": 2015514652,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_E_02_00_001",
+      "source": "こんばんは、プロデューサー。\n車から見かけたから、挨拶しておこうと思って",
+      "target": "Good evening, Producer. I spotted you\nfrom the car, so I stopped to say hi.",
+      "status": "translated",
+      "source_hash": 1151211625,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0602",
+      "key": "runintochr_0602_E_02_01_001",
+      "source": "ちょっと！　こんな時間までなにやってるのよ。\n……あんまり無理するんじゃないわよ",
+      "target": "Hey! What are you still doing up at this hour?\n…Don't push yourself too hard, okay?",
+      "status": "translated",
+      "source_hash": 1001387941,
+      "speaker": "亜夜"
+    }
+  ]
+}

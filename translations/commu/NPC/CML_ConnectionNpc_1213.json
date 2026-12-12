@@ -1,0 +1,2788 @@
+{
+  "schema_version": 1,
+  "category": "commu_npc_cml_connectionnpc_1213",
+  "description": "Extracted from UE4 Commu DataTable CML_ConnectionNpc_1213 (309 rows).",
+  "entries": [
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0001",
+      "source": "メールで連絡したら、\nこの川原で会おうって返事が来ていたけど",
+      "target": "When I emailed him, he wrote back saying,\n\"Let's meet at the riverbank,\" but…",
+      "status": "translated",
+      "source_hash": 3193420570,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0002",
+      "source": "確か、野球帽が目印って話だよな……。\nどこにいるんだろう？",
+      "target": "If I remember right, his baseball\ncap's the clue… Where could he be?",
+      "status": "translated",
+      "source_hash": 3018150035,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0003",
+      "source": "川原……なんにもないな。\nそのせいか、いつもより空が高く見える気がする",
+      "target": "A riverbank… There's nothing out here. Maybe\nthat's why the sky looks higher than usual.",
+      "status": "translated",
+      "source_hash": 3382898582,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0004",
+      "source": "周りに高い建物が無いからな、その分空に目が行く",
+      "target": "There are no tall buildings around, so your eyes\nnaturally drift up to the sky.",
+      "status": "translated",
+      "source_hash": 3536260820,
+      "speaker": "？？？"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0005",
+      "source": "え！？　そ、その野球帽……。\nもしかして、あなたが？",
+      "target": "Huh?! Th-That baseball cap…\nCould you be…?",
+      "status": "translated",
+      "source_hash": 1323572066,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0006",
+      "source": "名乗るような名前は持ち合わせていない。\nただ、話す都合上ついた名前はある……",
+      "target": "I don't carry a name worth introducing. Still,\nfor convenience's sake, there is one I go by…",
+      "status": "translated",
+      "source_hash": 1668773133,
+      "speaker": "？？？"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0007",
+      "source": "……『川原さん』ですか？",
+      "target": "…\"Kawahara-san\"?",
+      "status": "translated",
+      "source_hash": 3812078035,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0008",
+      "source": "そう呼ばれているようだな……ボクは……。\nキミが高木社長のところのプロデューサーか",
+      "target": "So they seem to call me… And you're the\nProducer from President Takagi's office?",
+      "status": "translated",
+      "source_hash": 3553469642,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0009",
+      "source": "はい！",
+      "target": "Yes, sir!",
+      "status": "translated",
+      "source_hash": 183059655,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0010",
+      "source": "話はそれだけか？",
+      "target": "Is that all you came to say?",
+      "status": "translated",
+      "source_hash": 2202942773,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0011",
+      "source": "い、いえ！　あの、何からお話すればいいか……",
+      "target": "N-No! Um, I just wasn't sure where to start…",
+      "status": "translated",
+      "source_hash": 4062240212,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0012",
+      "source": "なら、自分の話からすればいい。\n話を聞こう",
+      "target": "Then start with your own story.\nI'm listening.",
+      "status": "translated",
+      "source_hash": 39038506,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0013",
+      "source": "はい！　自分はプロジェクトルミナスという\nアイドルユニットのプロデューサーをしています",
+      "target": "Right! I'm the Producer for an idol unit\ncalled Project LUMINOUS.",
+      "status": "translated",
+      "source_hash": 1270621822,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0014",
+      "source": "ルミナスは複数の事務所からアイドルが集まり、\n結成されたユニットです",
+      "target": "LUMINOUS is a unit formed by idols brought\ntogether from several different agencies.",
+      "status": "translated",
+      "source_hash": 3272713006,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0015",
+      "source": "アイドルたちはみんな個性的で、\nいい子たちばかりです",
+      "target": "Every single one of the idols has her own flair,\nand they're all wonderful girls.",
+      "status": "translated",
+      "source_hash": 1833184552,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0016",
+      "source": "……それはキミ自身の、自分の話なのか？",
+      "target": "…Is that really your story—about yourself?",
+      "status": "translated",
+      "source_hash": 889566334,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0017",
+      "source": "自分の話ですか……。今俺は、アイドルの話も\n自分の話も、一緒にして話していました",
+      "target": "About myself…? Just now, I talked about\nthe idols and myself as if we were the same.",
+      "status": "translated",
+      "source_hash": 3659844109,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0018",
+      "source": "なるほど……それで？",
+      "target": "I see… Go on.",
+      "status": "translated",
+      "source_hash": 3794136903,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0019",
+      "source": "プロデューサーとして、アイドルに何ができるのか。\nそれだけを考えているのですが……",
+      "target": "What can I do for the idols as their Producer?\nThat's all I've been thinking about, yet…",
+      "status": "translated",
+      "source_hash": 3605571932,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0020",
+      "source": "プロデューサーにできることは話すことだけだ",
+      "target": "The only thing a Producer\ncan do is talk with them.",
+      "status": "translated",
+      "source_hash": 2666737926,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0021",
+      "source": "そして、キミをプロデューサーにしてくれるのは\nルミナスのメンバーたちだ",
+      "target": "And the ones who truly make you a Producer\nare the members of LUMINOUS themselves.",
+      "status": "translated",
+      "source_hash": 3797054082,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0022",
+      "source": "ルミナスのメンバー……",
+      "target": "The members of LUMINOUS…",
+      "status": "translated",
+      "source_hash": 188806172,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0023",
+      "source": "キミはアイドルたちと話さなければならない",
+      "target": "You must talk with the idols.",
+      "status": "translated",
+      "source_hash": 2046266396,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0024",
+      "source": "この川原のように、\n他の建物があると見えてこない風景がある",
+      "target": "Just like this riverbank, there are sights\nyou cannot see when buildings block the way.",
+      "status": "translated",
+      "source_hash": 3004641129,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0025",
+      "source": "人間も同じだ、この川原と同じで\nひとりと向かい合っていくことで見える風景がある",
+      "target": "People are the same. Just like here, some sights\nonly appear when you face someone one-on-one.",
+      "status": "translated",
+      "source_hash": 956447162,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0026",
+      "source": "……ひとりひとりとのコミュニケーションが\n大切ということですね",
+      "target": "…So communication with each individual girl\nis what matters most.",
+      "status": "translated",
+      "source_hash": 1024677828,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0027",
+      "source": "それが、プロデューサーとしての経験を\n深めてくれるだろう",
+      "target": "That is what will deepen your experience\nas a Producer.",
+      "status": "translated",
+      "source_hash": 3769242635,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0028",
+      "source": "……社長の言う通りですね。川原さんと話して、\n何を自分が話したかったかが少し分かった気がします",
+      "target": "…The President was right. Talking with you,\nI feel like I finally see what I wanted to say.",
+      "status": "translated",
+      "source_hash": 39413848,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0029",
+      "source": "あの、またお会いできますか？",
+      "target": "Um, may I come see you again?",
+      "status": "translated",
+      "source_hash": 469555355,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0030",
+      "source": "高木社長からも連絡は来ている。\nこれから言う課題をクリアしたら、話を聞こう",
+      "target": "President Takagi already reached out to me.\nClear my next task, and I'll hear you out.",
+      "status": "translated",
+      "source_hash": 1994030363,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0031",
+      "source": "アイドルとのコミュニケーションを重ねなさい。\nこれをクリアしたら、また来るといい",
+      "target": "Keep building communication with your idols.\nOnce you've cleared this, come back again.",
+      "status": "translated",
+      "source_hash": 912192132,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0032",
+      "source": "メンバーとのコミュニケーションを、重ねる……。\n分かりました！",
+      "target": "Keep building communication with the members…\nUnderstood!",
+      "status": "translated",
+      "source_hash": 1709747203,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0033",
+      "source": "風景だ……。\nキミが見た風景を話してくれ……",
+      "target": "The sights…\nTell me about the sights you witnessed…",
+      "status": "translated",
+      "source_hash": 2676718262,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0034",
+      "source": "川原さん、ありがとうございます！",
+      "target": "Thank you very much, Kawahara-san!",
+      "status": "translated",
+      "source_hash": 3603692186,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0035",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0036",
+      "source": "（でも、連絡先はわかっているし、また会えるよな）",
+      "target": "(Well, I have his contact\ninfo, so we'll meet again.)",
+      "status": "translated",
+      "source_hash": 2970111901,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_01_00_0037",
+      "source": "（……川の流れのように、掴み所のない人だったな。\nよし、まずは課題に挑んでみよう）",
+      "target": "(…He's as elusive as a flowing river.\nAlright, first let's take on his task!)",
+      "status": "translated",
+      "source_hash": 4212898052,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0001",
+      "source": "（課題に取り組んだことをメールで連絡したら、\nこの川原で会おうって返事が届いたけど……）",
+      "target": "(When I emailed to say I'd worked on his task,\nhe replied to meet at the riverbank, yet…)",
+      "status": "translated",
+      "source_hash": 1364382188,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0002",
+      "source": "川面の輝きをどう思う？",
+      "target": "What do you make of the shimmer on the water?",
+      "status": "translated",
+      "source_hash": 1593753912,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0003",
+      "source": "わ、川原さんっ！",
+      "target": "Wh-Kawahara-san!",
+      "status": "translated",
+      "source_hash": 2760868348,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0004",
+      "source": "何を驚いている、呼び出したのはキミだろ",
+      "target": "Why so startled? You're\nthe one who called me out.",
+      "status": "translated",
+      "source_hash": 1166213439,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0005",
+      "source": "い、いえ……。\n川原さんが急に現れたので……",
+      "target": "N-No, it's just…\nYou appeared out of nowhere, Kawahara-san…",
+      "status": "translated",
+      "source_hash": 1553119347,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0006",
+      "source": "ボクはキミを見て、死角から動いているからね。\nつまり、キミからは見えていないということだ",
+      "target": "I watch you and move from your blind spot.\nWhich means you simply can't see me coming.",
+      "status": "translated",
+      "source_hash": 4261942295,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0007",
+      "source": "（うーん、なんていうか掴みどころのない、\n不思議な人だ……）",
+      "target": "(Hmm… How do I put it? He's such a mysterious,\nelusive guy…)",
+      "status": "translated",
+      "source_hash": 873874107,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0008",
+      "source": "あの、メールでもお伝えしましたが、\nメンバーとのコミュニケーションを重ねました！",
+      "target": "Um, as I mentioned in my email, I've been\nbuilding up my communication with the members!",
+      "status": "translated",
+      "source_hash": 2863558864,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0009",
+      "source": "それで、キミはどんな風景を見たんだ？",
+      "target": "So, what kind of sight did you see?",
+      "status": "translated",
+      "source_hash": 794794574,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0010",
+      "source": "信頼が風景として見えた気がします",
+      "target": "I feel like I saw trust itself as a sight.",
+      "status": "translated",
+      "source_hash": 1881891805,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0011",
+      "source": "信頼が？",
+      "target": "Trust?",
+      "status": "translated",
+      "source_hash": 2874697751,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0012",
+      "source": "言葉にするのは難しいのですが、\nお互いの感じること、与えるものが見えるというか",
+      "target": "Hard to put into words, but it's like I could\nsee what we each feel and give to one another.",
+      "status": "translated",
+      "source_hash": 3704067608,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0013",
+      "source": "アイドルたちと、いろいろな話をすることで\nどんどん研ぎ澄まされていく感じがしたんです",
+      "target": "Talking about all kinds of things with the idols\nmade my senses feel sharper and sharper.",
+      "status": "translated",
+      "source_hash": 2682654284,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0014",
+      "source": "水底へようこそ。\nキミに祝福あれ",
+      "target": "Welcome to the depths.\nMay blessings be upon you.",
+      "status": "translated",
+      "source_hash": 465563087,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0015",
+      "source": "（！？　何だか不思議と力が湧いて来るような……）",
+      "target": "(!? Somehow, I feel a strange\nsurge of strength…)",
+      "status": "translated",
+      "source_hash": 716779419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0016",
+      "source": "ボクの言葉はキミに潜在している力を肯定するのみ。\n既にキミの力は深まっている",
+      "target": "My words merely affirm the strength latent\nin you. Your power has already deepened.",
+      "status": "translated",
+      "source_hash": 908385093,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0017",
+      "source": "川が長く、広く、深くなり、海へと繋がるようにね",
+      "target": "Just as a river grows long, wide, and deep,\nuntil at last it joins the sea.",
+      "status": "translated",
+      "source_hash": 1855546594,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0018",
+      "source": "……なんだか、自信がついたような気がします。\nありがとうございます！",
+      "target": "…Somehow, I feel more confident already.\nThank you very much!",
+      "status": "translated",
+      "source_hash": 1081963772,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0019",
+      "source": "川原さんと話してると、もっとルミナスのメンバーと\n会話をしなきゃ、って思うようになります",
+      "target": "Talking with you makes me feel like I need\nto talk even more with the LUMINOUS members.",
+      "status": "translated",
+      "source_hash": 1873728157,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0020",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_02_00_0021",
+      "source": "（川原さんの課題でこんな力がついていたなんて……\n何だか不思議な人だな……）",
+      "target": "(To think his task gave me strength like this…\nHe really is a mysterious man…)",
+      "status": "translated",
+      "source_hash": 537169812,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0001",
+      "source": "（あれからまた、メンバーとの会話を重ねた。\n川原に行けば、あの人に会えるだろうか……）",
+      "target": "(I've had more talks with the members since.\nIf I go to the riverbank, will I see him…?)",
+      "status": "translated",
+      "source_hash": 2126649868,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0002",
+      "source": "川原か……。\nなんだか石を拾いたくなるな……",
+      "target": "A riverbank, huh…\nSomehow it makes me want to pick up stones…",
+      "status": "translated",
+      "source_hash": 3920514363,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0003",
+      "source": "ここは下流だ、角の取れた丸い石が多い",
+      "target": "We're downstream here, so most of the stones\nhave been worn smooth and round.",
+      "status": "translated",
+      "source_hash": 560606622,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0004",
+      "source": "上流のゴツゴツとした塊のような石もいいものだ。\n庭石にはあえて、そのような石を使う趣もある",
+      "target": "Jagged, rugged stones upstream have charm too.\nGardens deliberately use them for character.",
+      "status": "translated",
+      "source_hash": 510531060,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0005",
+      "source": "川原さん、いつの間に……！？\nあの、石が好きなんですか？",
+      "target": "Kawahara-san, since when were you…?!\nUm, do you like stones?",
+      "status": "translated",
+      "source_hash": 3457800799,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0006",
+      "source": "石は売れる。\nボクの稼ぎのひとつだ",
+      "target": "Stones sell.\nIt's one way I make a living.",
+      "status": "translated",
+      "source_hash": 2113616604,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0007",
+      "source": "川原さんって石屋さん……なんですか？",
+      "target": "Wait, Kawahara-san… are you a stonemason?",
+      "status": "translated",
+      "source_hash": 2068138038,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0008",
+      "source": "石屋とはなんだ？\nキミは自分の言っていることが分かっているのか？",
+      "target": "What do you mean, \"stonemason\"?\nDo you even hear what you're saying?",
+      "status": "translated",
+      "source_hash": 480865927,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0009",
+      "source": "すみません、石を売る人をなんと言うか、\n分からなくて……",
+      "target": "Sorry! I just didn't know what you call someone\nwho sells stones…",
+      "status": "translated",
+      "source_hash": 3608608858,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0010",
+      "source": "昔ならば、空間プロデューサーという仕事が近い。\n９０年代、随分と前の話だ",
+      "target": "Back in the day, \"spatial producer\" was close.\nIn the '90s—quite a long time ago now.",
+      "status": "translated",
+      "source_hash": 1381871202,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0011",
+      "source": "え！？\n川原さん、プロデューサーなんですか？",
+      "target": "Huh?!\nKawahara-san, you're a producer?!",
+      "status": "translated",
+      "source_hash": 1342885903,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0012",
+      "source": "ボクは違うと思っている……。\nそもそも、今の話と本業を混同しないで欲しい",
+      "target": "I wouldn't say that… In fact, please\ndon't confuse this with my real work.",
+      "status": "translated",
+      "source_hash": 3535563523,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0013",
+      "source": "す、すみません……。\nそれで、今日もお話を聞いていただけたらと",
+      "target": "S-Sorry about that… Anyway, I was\nhoping you'd hear me out today too.",
+      "status": "translated",
+      "source_hash": 2260543752,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0014",
+      "source": "話を聞こう",
+      "target": "I'm listening.",
+      "status": "translated",
+      "source_hash": 4175192196,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0015",
+      "source": "年末のステージに立つためには、\n毎月毎に一定の人気を集める必要があります",
+      "target": "To stand on the year-end stage, we need to\nbuild steady popularity every single month.",
+      "status": "translated",
+      "source_hash": 754814748,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0016",
+      "source": "だからこそ、ルミナスのメンバーには常にリラックス\nした状態で、活動を行ってもらいたいんです",
+      "target": "That's why I want LUMINOUS members to stay\nrelaxed and comfortable throughout their work.",
+      "status": "translated",
+      "source_hash": 3689866803,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0017",
+      "source": "そのために、プロデューサーとして、\nどうすればいいんでしょうか？",
+      "target": "As their Producer, what should I do\nto make that happen?",
+      "status": "translated",
+      "source_hash": 2277718870,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0018",
+      "source": "キミはアイドルたちと話さなければならない",
+      "target": "You must talk with the idols.",
+      "status": "translated",
+      "source_hash": 2046266396,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0019",
+      "source": "ゴツゴツとした石も角が取れれば丸くなる。\n話すことで、アイドルを磨くことになる",
+      "target": "Even jagged stones turn smooth as edges wear.\nTalking with them is how you polish an idol.",
+      "status": "translated",
+      "source_hash": 2891869062,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0020",
+      "source": "キミの課題だ……",
+      "target": "This is your task…",
+      "status": "translated",
+      "source_hash": 3412099,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0021",
+      "source": "もっと多く、アイドルとのコミュニケーションを\n重ねなさい。これをクリアしたら、また来るといい",
+      "target": "Build up even more communication with the idols.\nOnce you've cleared this, come back again.",
+      "status": "translated",
+      "source_hash": 3753246715,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0022",
+      "source": "もっと多くメンバーとのコミュニケーションを……。\n分かりました、大切な事ですよね！",
+      "target": "More communication with the members…\nGot it—it really is essential, isn't it!",
+      "status": "translated",
+      "source_hash": 2768029257,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0023",
+      "source": "何だか、胸の中がスッキリしました。\nありがとうございます！",
+      "target": "Somehow, my chest feels a whole lot lighter.\nThank you very much!",
+      "status": "translated",
+      "source_hash": 1560523234,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0024",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_03_00_0025",
+      "source": "（川原さんの言葉は心のモヤモヤを払ってくれるな。\nこれからもルミナスとの繋がり、大切にしていこう）",
+      "target": "(Kawahara-san's words always clear my doubts.\nI'll keep cherishing my ties with LUMINOUS!)",
+      "status": "translated",
+      "source_hash": 4200966256,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0001",
+      "source": "（課題に取り組んだことをメールで連絡したら、\nこの川原で会おうって返事が届いたけど……）",
+      "target": "(When I emailed to say I'd worked on his task,\nhe replied to meet at the riverbank, yet…)",
+      "status": "translated",
+      "source_hash": 1364382188,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0002",
+      "source": "いい石を拾ってね、とても平らなんだ。\n石切をしたら、２０回以上水面を跳ねて対岸に消えた",
+      "target": "I found a fine, flat stone. When I skipped it,\nit bounced over 20 times and vanished across.",
+      "status": "translated",
+      "source_hash": 1495800851,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0003",
+      "source": "わ、川原さんっ！",
+      "target": "Wh-Kawahara-san!",
+      "status": "translated",
+      "source_hash": 2760868348,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0004",
+      "source": "何を驚いている、呼び出したのはキミだろ",
+      "target": "Why so startled? You're\nthe one who called me out.",
+      "status": "translated",
+      "source_hash": 1166213439,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0005",
+      "source": "そ、そうでした……。\nあの、川原さんからの課題をクリアしました！",
+      "target": "R-Right, I did… Um, I cleared the\ntask you gave me, Kawahara-san!",
+      "status": "translated",
+      "source_hash": 944055221,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0006",
+      "source": "それで、キミはどんな風景を見たんだ？",
+      "target": "So, what kind of sight did you see?",
+      "status": "translated",
+      "source_hash": 794794574,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0007",
+      "source": "自分が選び続けている風景ですかね……",
+      "target": "A sight of myself constantly\nmaking choices, maybe…",
+      "status": "translated",
+      "source_hash": 491402418,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0008",
+      "source": "選ぶ？",
+      "target": "Making choices?",
+      "status": "translated",
+      "source_hash": 4097478224,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0009",
+      "source": "メンバーと話すたびに\n答えて、応えることを考えます",
+      "target": "Every time I talk with the members, I think hard\nabout how to answer and respond to them.",
+      "status": "translated",
+      "source_hash": 3604880465,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0010",
+      "source": "なにを言うべきか決めないといけません。\nそんな自分をどこか客観視している俺がいました",
+      "target": "I have to decide what words to say. Part of\nme was watching myself do that objectively.",
+      "status": "translated",
+      "source_hash": 2252344460,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0011",
+      "source": "相手にどう向かいあうか？　どんな言葉を掛けるか？\n自分ひとつで、答えは変わってくるなと思いました",
+      "target": "How do I face them? What words should I offer?\nIt hit me how much hinges on me alone.",
+      "status": "translated",
+      "source_hash": 293975649,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0012",
+      "source": "水底へようこそ。\nキミに祝福あれ",
+      "target": "Welcome to the depths.\nMay blessings be upon you.",
+      "status": "translated",
+      "source_hash": 465563087,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0013",
+      "source": "（！？　何だか不思議と力が湧いて来るような……）",
+      "target": "(!? Somehow, I feel a strange\nsurge of strength…)",
+      "status": "translated",
+      "source_hash": 716779419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0014",
+      "source": "ボクの言葉はキミに潜在している力を肯定するのみ。\n既にキミの力は深まっている",
+      "target": "My words merely affirm the strength latent\nin you. Your power has already deepened.",
+      "status": "translated",
+      "source_hash": 908385093,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0015",
+      "source": "キミの息は、まだ保ちそうだ。さらに潜ればいい",
+      "target": "Your breath looks like it can still hold out.\nYou need only dive deeper.",
+      "status": "translated",
+      "source_hash": 251783942,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0016",
+      "source": "自信が出てきました。\nありがとうございます！",
+      "target": "I'm starting to feel real confidence.\nThank you very much!",
+      "status": "translated",
+      "source_hash": 4266428970,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0017",
+      "source": "川原さんと話してると、もっとルミナスのメンバーと\n話したくなりますね！",
+      "target": "Talking with you makes me want to talk even more\nwith the LUMINOUS members!",
+      "status": "translated",
+      "source_hash": 2380033050,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0018",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_04_00_0019",
+      "source": "（川原さんの課題でこんな力がついていたなんて……\n何だか不思議な人だな……）",
+      "target": "(To think his task gave me strength like this…\nHe really is a mysterious man…)",
+      "status": "translated",
+      "source_hash": 537169812,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0001",
+      "source": "（メールで連絡したら、\nこの川原で会おうって返事だけ来ていたけど……）",
+      "target": "(When I emailed him, the only reply I got was\n\"Let's meet at the riverbank,\" yet…)",
+      "status": "translated",
+      "source_hash": 1027358419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0002",
+      "source": "川原か……。対岸には何があるんだろう……？",
+      "target": "The riverbank, huh…\nWhat's on the far shore…?",
+      "status": "translated",
+      "source_hash": 3286464720,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0003",
+      "source": "見ても見えないから、見る",
+      "target": "You look precisely because you cannot see.",
+      "status": "translated",
+      "source_hash": 824601556,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0004",
+      "source": "川の向こうは、彼岸の地、あの世と繋がっていると\n昔の人は考えたようだ",
+      "target": "People of old believed the far bank connected to\nthe yonder shore—to the next world.",
+      "status": "translated",
+      "source_hash": 3078318442,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0005",
+      "source": "何を見たのか、見たかったのか……。\nそれだけ、向こうを見続けていたということだ",
+      "target": "What did they see—or wish to see…?\nIt shows just how long they kept gazing across.",
+      "status": "translated",
+      "source_hash": 2045958088,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0006",
+      "source": "川原さん！？　\n何だか、現代の人じゃないみたいな……",
+      "target": "Kawahara-san?!\nYou sound like you're not even from this era…",
+      "status": "translated",
+      "source_hash": 591217046,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0007",
+      "source": "ただの死生観だ",
+      "target": "Merely a view of life and death.",
+      "status": "translated",
+      "source_hash": 2012800049,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0008",
+      "source": "ますます、川原さんが何者なのか、\n見えなくなってきました……",
+      "target": "More and more, I'm losing sight of\nwho you really are, Kawahara-san…",
+      "status": "translated",
+      "source_hash": 3466621190,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0009",
+      "source": "……見えないといえば、ルミナスのみんなと\nコミュニケーションを取っていて思うんです",
+      "target": "…Speaking of not seeing, there's something\nI've noticed while communicating with LUMINOUS.",
+      "status": "translated",
+      "source_hash": 3858466642,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0010",
+      "source": "話を聞こう",
+      "target": "I'm listening.",
+      "status": "translated",
+      "source_hash": 4175192196,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0011",
+      "source": "ひとりひとりと話すと、見えるものが全然違います。\n自分がどこまで見えているのか……",
+      "target": "Every girl shows me something different.\nI wonder how much I'm really seeing…",
+      "status": "translated",
+      "source_hash": 409734438,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0012",
+      "source": "自分がどこまで対応できているのか……\n自分の幅や見方を広げたいんです",
+      "target": "Or how well I'm actually keeping up…\nI want to broaden my range and perspective.",
+      "status": "translated",
+      "source_hash": 72664427,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0013",
+      "source": "そうすることで、ひとりひとりに秘められた能力を\nもっと引き出せると思うんです",
+      "target": "If I can do that, I think I'll be able to draw\nout even more of each girl's hidden potential.",
+      "status": "translated",
+      "source_hash": 2482487892,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0014",
+      "source": "こんな時、プロデューサーって、\nどうすればいいんでしょうか？",
+      "target": "At a time like this, what is a Producer\nsupposed to do?",
+      "status": "translated",
+      "source_hash": 1215395371,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0015",
+      "source": "キミはアイドルたちと話さなければならない",
+      "target": "You must talk with the idols.",
+      "status": "translated",
+      "source_hash": 2046266396,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0016",
+      "source": "見えないからこそ、見たい。\nエンターテインメントに通じるものがある",
+      "target": "Because it's unseen, we long to see it.\nThat holds something akin to entertainment.",
+      "status": "translated",
+      "source_hash": 1236766500,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0017",
+      "source": "キミの課題だ……",
+      "target": "This is your task…",
+      "status": "translated",
+      "source_hash": 3412099,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0018",
+      "source": "もっと多く、アイドルとのコミュニケーションを\n重ねなさい。これをクリアしたら、また来るといい",
+      "target": "Build up even more communication with the idols.\nOnce you've cleared this, come back again.",
+      "status": "translated",
+      "source_hash": 3753246715,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0019",
+      "source": "わかりました。\nもっと多く、コミュニケーションを重ねてきます！",
+      "target": "Understood. I'll go build up even\nmore communication with them!",
+      "status": "translated",
+      "source_hash": 3939902573,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0020",
+      "source": "気持ちが落ち着きました。腰を据えていきます！\nありがとうございます",
+      "target": "My mind feels settled now. I'll take it steady!\nThank you very much.",
+      "status": "translated",
+      "source_hash": 1422169980,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0021",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_05_00_0022",
+      "source": "（こんな何もない場所に気づきがあるなんて……。\n人との出会いで自分の経験値が上がってるのかな）",
+      "target": "(To find insight in a place with nothing…\nMaybe meeting people is leveling me up.)",
+      "status": "translated",
+      "source_hash": 2626722867,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0001",
+      "source": "（メールで連絡したら、\nこの川原で会おうって返事だけ来ていたけど……）",
+      "target": "(When I emailed him, the only reply I got was\n\"Let's meet at the riverbank,\" yet…)",
+      "status": "translated",
+      "source_hash": 1027358419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0002",
+      "source": "対岸に渡り、向こうを見てきた。\n同じような川原だったよ",
+      "target": "I crossed to the far bank and took a look.\nIt was much the same riverbank.",
+      "status": "translated",
+      "source_hash": 2970951065,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0003",
+      "source": "こ、こんにちは、川原さん",
+      "target": "H-Hello, Kawahara-san.",
+      "status": "translated",
+      "source_hash": 1981606112,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0004",
+      "source": "死角は取ったはずだが……驚かないようだ",
+      "target": "I made sure to take your blind spot…\nyet you don't seem surprised.",
+      "status": "translated",
+      "source_hash": 1941459658,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0005",
+      "source": "心構えが変わってきたみたいです",
+      "target": "I think my mindset has started to change.",
+      "status": "translated",
+      "source_hash": 843502978,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0006",
+      "source": "変化は進化だ。\nボクもキミの変化に対応しないといけないね",
+      "target": "Change is evolution.\nIt seems I'll have to adapt to your changes too.",
+      "status": "translated",
+      "source_hash": 2760208506,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0007",
+      "source": "ありがとうございます。\nあの、課題をクリアしてきました",
+      "target": "Thank you very much.\nUm, I've cleared the task you gave me.",
+      "status": "translated",
+      "source_hash": 2576725195,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0008",
+      "source": "それで、キミはどんな風景を見たんだ？",
+      "target": "So, what kind of sight did you see?",
+      "status": "translated",
+      "source_hash": 794794574,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0009",
+      "source": "そうですね。\nみんなの秘めた能力でしょうか……",
+      "target": "Let's see…\nEveryone's hidden abilities, I think…",
+      "status": "translated",
+      "source_hash": 3844914679,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0010",
+      "source": "それぞれと信頼を築くことで、\n器を大きくしたり、新たな力を開花させたり……",
+      "target": "By building trust with each of them, they grow\nstronger inside and bloom with new talents…",
+      "status": "translated",
+      "source_hash": 3911971529,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0011",
+      "source": "そんなことがプロデューサーにはできるんだ、と\n改めて思いました",
+      "target": "It made me realize anew that a Producer really\ncan help make something like that happen.",
+      "status": "translated",
+      "source_hash": 3957590321,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0012",
+      "source": "アイドルたちと話すことで、\n何かがより見えた気がしたんです",
+      "target": "Talking with the idols made me feel like I could\nsee everything all the more clearly.",
+      "status": "translated",
+      "source_hash": 844671959,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0013",
+      "source": "キミはメンバーとしっかりと話せているようだね",
+      "target": "You seem to be talking well with your members.",
+      "status": "translated",
+      "source_hash": 4223892504,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0014",
+      "source": "アイドルもキミを見ている。そんなキミを通して、\nアイドルは自分自身を知る事だろう",
+      "target": "The idols are watching you too. Through you,\nthey'll come to understand themselves.",
+      "status": "translated",
+      "source_hash": 439950672,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0015",
+      "source": "水底へようこそ。\nキミに祝福あれ",
+      "target": "Welcome to the depths.\nMay blessings be upon you.",
+      "status": "translated",
+      "source_hash": 465563087,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0016",
+      "source": "（！？　何だか不思議と力が湧いて来るような……）",
+      "target": "(!? Somehow, I feel a strange\nsurge of strength…)",
+      "status": "translated",
+      "source_hash": 716779419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0017",
+      "source": "ボクの言葉はキミに潜在している力を肯定するのみ。\n既にキミの力は深まっている",
+      "target": "My words merely affirm the strength latent\nin you. Your power has already deepened.",
+      "status": "translated",
+      "source_hash": 908385093,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0018",
+      "source": "キミの息は、まだ保ちそうだ。さらに潜ればいい",
+      "target": "Your breath looks like it can still hold out.\nYou need only dive deeper.",
+      "status": "translated",
+      "source_hash": 251783942,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0019",
+      "source": "自信が出てきました。\nありがとうございます！",
+      "target": "I'm starting to feel real confidence.\nThank you very much!",
+      "status": "translated",
+      "source_hash": 4266428970,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0020",
+      "source": "川原さんと話してると、もっとルミナスのメンバーと\n話したくなりますね！",
+      "target": "Talking with you makes me want to talk even more\nwith the LUMINOUS members!",
+      "status": "translated",
+      "source_hash": 2380033050,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0021",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_06_00_0022",
+      "source": "（川原さんの課題でこんな力がついていたなんて……\n何だか不思議な人だな……）",
+      "target": "(To think his task gave me strength like this…\nHe really is a mysterious man…)",
+      "status": "translated",
+      "source_hash": 537169812,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0001",
+      "source": "（メールで連絡したら、\nこの川原で会おうって返事だけ来ていたけど……）",
+      "target": "(When I emailed him, the only reply I got was\n\"Let's meet at the riverbank,\" yet…)",
+      "status": "translated",
+      "source_hash": 1027358419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0002",
+      "source": "川原かぁ……。当たり前だけど、\n川って海に繋がっているんだよな……",
+      "target": "A riverbank, huh… It goes without saying,\nbut every river flows out to the sea…",
+      "status": "translated",
+      "source_hash": 2675179443,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0003",
+      "source": "繋がっているな。そして流れるがゆえに淀まない",
+      "target": "It does. And because it\nflows, it never stagnates.",
+      "status": "translated",
+      "source_hash": 3427421683,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0004",
+      "source": "同じようでいて同じ水ではない。\n今、このひと時を共有するのは……",
+      "target": "It looks the same, yet it's never the same\nwater. That we share this single moment now…",
+      "status": "translated",
+      "source_hash": 424603016,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0005",
+      "source": "縁だな",
+      "target": "Is a bond of fate.",
+      "status": "translated",
+      "source_hash": 1146881259,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0006",
+      "source": "川原さんっておいくつなんですか？\n社長とも、ずいぶん親しげな感じですし……",
+      "target": "How old are you, Kawahara-san?\nYou seem pretty close with the President, too…",
+      "status": "translated",
+      "source_hash": 2369336307,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0007",
+      "source": "キミよりは上だな。世代が違うとも言える",
+      "target": "Older than you. From another generation, even.",
+      "status": "translated",
+      "source_hash": 147631923,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0008",
+      "source": "そうだったんですね。けど、縁って不思議ですね。\n川原さんとも縁で繋がっている気がします",
+      "target": "I see. Still, fate is a funny thing.\nI feel like fate connected me to you too.",
+      "status": "translated",
+      "source_hash": 3533450718,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0009",
+      "source": "歳とか、性別、立場を越えて、縁は繋がりますよね。\nルミナスをプロデュースして実感しています",
+      "target": "Bonds cross age, gender, and status alike.\nI've felt it firsthand as I produce LUMINOUS.",
+      "status": "translated",
+      "source_hash": 3290017056,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0010",
+      "source": "話を聞こう",
+      "target": "I'm listening.",
+      "status": "translated",
+      "source_hash": 4175192196,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0011",
+      "source": "ひとりひとりが繋がって、ユニットができる。\nユニットから、またひとりひとりに繋がっていく……",
+      "target": "Each person connects to form a unit, and from\nthe unit, those ties reach back to each girl…",
+      "status": "translated",
+      "source_hash": 2417063104,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0012",
+      "source": "関係者のみなさんもそうです。\n繋がっていくたびに力をいただきます",
+      "target": "It's the same with everyone in the industry.\nEvery connection gives us new strength.",
+      "status": "translated",
+      "source_hash": 3876686609,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0013",
+      "source": "その恩返しをしたいと思うのですが、\nどうすればいいのでしょうか？",
+      "target": "I want to repay all that kindness,\nbut how should I go about it?",
+      "status": "translated",
+      "source_hash": 1603231811,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0014",
+      "source": "キミはアイドルたちと話さなければならない",
+      "target": "You must talk with the idols.",
+      "status": "translated",
+      "source_hash": 2046266396,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0015",
+      "source": "メンバーとの繋がりを確かなものとし、\nステージで華を開くことが、みんなへの恩返しだ",
+      "target": "Make your bond with the members firm, and\nbloom on stage—that is how you repay everyone.",
+      "status": "translated",
+      "source_hash": 1707005427,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0016",
+      "source": "キミの課題だ……",
+      "target": "This is your task…",
+      "status": "translated",
+      "source_hash": 3412099,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0017",
+      "source": "もっと多く、アイドルとのコミュニケーションを\n重ねなさい。これをクリアしたら、また来るといい",
+      "target": "Build up even more communication with the idols.\nOnce you've cleared this, come back again.",
+      "status": "translated",
+      "source_hash": 3753246715,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0018",
+      "source": "わかりました。\nもっと多く、コミュニケーションを重ねてきます！",
+      "target": "Understood. I'll go build up even\nmore communication with them!",
+      "status": "translated",
+      "source_hash": 3939902573,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0019",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0020",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_07_00_0021",
+      "source": "（人と話していると、色々と気づかされるな。\n縁を大事に、ルミナスの活動に生かしていこう！）",
+      "target": "(Talking with people teaches you so much.\nI'll treasure these ties for LUMINOUS's sake!)",
+      "status": "translated",
+      "source_hash": 3242333505,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0001",
+      "source": "（メールで連絡したら、\nこの川原で会おうって返事だけ来ていたけど……）",
+      "target": "(When I emailed him, the only reply I got was\n\"Let's meet at the riverbank,\" yet…)",
+      "status": "translated",
+      "source_hash": 1027358419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0002",
+      "source": "また対岸の川原に行ってきたんだが、\n今日はいい石を拾えたよ",
+      "target": "I went over to the far riverbank again,\nand today I found a rather nice stone.",
+      "status": "translated",
+      "source_hash": 1496265731,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0003",
+      "source": "良かったです！　もしかして、\nこの前、川原さんが投げた石だったりしませんか？",
+      "target": "That's great! Wait… could it be the stone\nyou skipped across the water last time?",
+      "status": "translated",
+      "source_hash": 2743954381,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0004",
+      "source": "少し似ているような気もするけど、\n違うような気もする",
+      "target": "It feels somewhat similar,\nyet also like a different one.",
+      "status": "translated",
+      "source_hash": 1216632758,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0005",
+      "source": "縁があって拾った、ということですかね",
+      "target": "I guess fate brought you to pick it up, then.",
+      "status": "translated",
+      "source_hash": 3298062337,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0006",
+      "source": "……そうだと思う。\n……高木社長もいい拾い物をしたのかもしれない",
+      "target": "…I think so. …Perhaps President\nTakagi made a good find too.",
+      "status": "translated",
+      "source_hash": 382678370,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0007",
+      "source": "ありがとうございます。\nあの、課題をクリアしてきました",
+      "target": "Thank you very much.\nUm, I've cleared the task you gave me.",
+      "status": "translated",
+      "source_hash": 2576725195,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0008",
+      "source": "それで、キミはどんな風景を見たんだ？",
+      "target": "So, what kind of sight did you see?",
+      "status": "translated",
+      "source_hash": 794794574,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0009",
+      "source": "メンバーと話す時って、時に押し、時に引く、\n変化を受け入れ、時にただ何もせずに信じて待つ",
+      "target": "Talking with them means pushing, pulling back,\naccepting change, or waiting in quiet trust.",
+      "status": "translated",
+      "source_hash": 3337833071,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0010",
+      "source": "……包むように……逆らうように、足掻いている。\nそういうイメージって――",
+      "target": "…Embracing them, or fighting the current…\nThat kind of image—",
+      "status": "translated",
+      "source_hash": 491938427,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0011",
+      "source": "川原さん、\nそういうイメージって、なんでしょうか？",
+      "target": "Kawahara-san,\nwhat does an image like that mean?",
+      "status": "translated",
+      "source_hash": 278397338,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0012",
+      "source": "ボクに聞いてどうする？",
+      "target": "What good does asking me do?",
+      "status": "translated",
+      "source_hash": 964680658,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0013",
+      "source": "川原さんには、深い何かを感じます。\nだから俺も、川原さんに聞いてみたくなったんです",
+      "target": "I sense something deep within you, Kawahara-san.\nThat's why I wanted to ask you.",
+      "status": "translated",
+      "source_hash": 290793313,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0014",
+      "source": "……そういうことか。\n……ボクの話ということか……",
+      "target": "…Ah, I see.\n…So you mean my own story…",
+      "status": "translated",
+      "source_hash": 4127567602,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0015",
+      "source": "……波だな。海かもしれない",
+      "target": "…Waves. Or perhaps the sea itself.",
+      "status": "translated",
+      "source_hash": 3979177346,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0016",
+      "source": "なるほど！　海ですか……",
+      "target": "I see! The sea…",
+      "status": "translated",
+      "source_hash": 1948667665,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0017",
+      "source": "プロデューサーは海の様な心にて人に接するものだ。\n足掻くキミは、溺れているようだがね。ともあれ……",
+      "target": "A Producer meets others with a sea-like heart.\nStruggling so, you seem half-drowned. Still…",
+      "status": "translated",
+      "source_hash": 1859416342,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0018",
+      "source": "水底へようこそ。\nキミに祝福あれ",
+      "target": "Welcome to the depths.\nMay blessings be upon you.",
+      "status": "translated",
+      "source_hash": 465563087,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0019",
+      "source": "（！？　何だか不思議と力が湧いて来るような……）",
+      "target": "(!? Somehow, I feel a strange\nsurge of strength…)",
+      "status": "translated",
+      "source_hash": 716779419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0020",
+      "source": "ボクの言葉はキミに潜在している力を肯定するのみ。\n既にキミの力は深まっている",
+      "target": "My words merely affirm the strength latent\nin you. Your power has already deepened.",
+      "status": "translated",
+      "source_hash": 908385093,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0021",
+      "source": "キミの息は、まだ保ちそうだ。さらに潜ればいい",
+      "target": "Your breath looks like it can still hold out.\nYou need only dive deeper.",
+      "status": "translated",
+      "source_hash": 251783942,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0022",
+      "source": "自信が出てきました。\nありがとうございます！",
+      "target": "I'm starting to feel real confidence.\nThank you very much!",
+      "status": "translated",
+      "source_hash": 4266428970,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0023",
+      "source": "川原さんと話してると、もっとルミナスのメンバーと\n話したくなりますね！",
+      "target": "Talking with you makes me want to talk even more\nwith the LUMINOUS members!",
+      "status": "translated",
+      "source_hash": 2380033050,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0024",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_08_00_0025",
+      "source": "（川原さんの課題でこんな力がついていたなんて……\n何だか不思議な人だな……）",
+      "target": "(To think his task gave me strength like this…\nHe really is a mysterious man…)",
+      "status": "translated",
+      "source_hash": 537169812,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0001",
+      "source": "（メールで連絡したら、\nこの川原で会おうって返事だけ来ていたけど……）",
+      "target": "(When I emailed him, the only reply I got was\n\"Let's meet at the riverbank,\" yet…)",
+      "status": "translated",
+      "source_hash": 1027358419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0002",
+      "source": "川原さんは、ここで何を見ているのかな……？",
+      "target": "I wonder what Kawahara-san watches out here…?",
+      "status": "translated",
+      "source_hash": 728614096,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0003",
+      "source": "色々とお話をしてきたけど、\n川原さん、空間プロデューサーって言ってたよな……",
+      "target": "We've talked a lot, and he did say he used\nto be a spatial producer, didn't he…",
+      "status": "translated",
+      "source_hash": 2802194136,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0004",
+      "source": "うちの社長と同年代、もしくは近辺の年齢だとして、\nもしかして業界の大先輩なんじゃ……",
+      "target": "If he's around our President's age, maybe he's\nactually a huge veteran in the industry…",
+      "status": "translated",
+      "source_hash": 3694532303,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0005",
+      "source": "人のことを詮索する前に、\n自分自身をもっと知った方がいいんじゃないか？",
+      "target": "Before prying into someone's past, shouldn't\nyou get to know yourself a little better?",
+      "status": "translated",
+      "source_hash": 4191532780,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0006",
+      "source": "か、川原さん！？",
+      "target": "K-Kawahara-san?!",
+      "status": "translated",
+      "source_hash": 1391869746,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0007",
+      "source": "死角が取れたのかな。……キミがまだまだなのか、\nボクがまだ進化できるということなのか……",
+      "target": "Looks like I got your blind spot. Are you still\ngreen, or does it mean I can still evolve…?",
+      "status": "translated",
+      "source_hash": 2656770214,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0008",
+      "source": "まあ、いい。\n今日は何の話かな？",
+      "target": "Oh well.\nWhat are we talking about today?",
+      "status": "translated",
+      "source_hash": 272584621,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0009",
+      "source": "川原さんのアドバイスは、みんなとの\nコミュニケーションの参考にさせてもらっています！",
+      "target": "Your advice has been a huge help with my\ncommunication with everyone, Kawahara-san!",
+      "status": "translated",
+      "source_hash": 1518412671,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0010",
+      "source": "それで、どうして川原さんは\nアイドルたちと話をするように言うのか",
+      "target": "So, I've been wondering why you always tell me\nto go talk with the idols…",
+      "status": "translated",
+      "source_hash": 522554148,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0011",
+      "source": "それを知りたくて……。\n川原さんの話が聞きたいんです",
+      "target": "I want to understand why…\nI want to hear your story, Kawahara-san.",
+      "status": "translated",
+      "source_hash": 3746634482,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0012",
+      "source": "ボクの話、か……",
+      "target": "My story, huh…",
+      "status": "translated",
+      "source_hash": 1426279553,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0013",
+      "source": "川原さんのおかげで、プロデューサーとしての\n経験値を上げることができました",
+      "target": "Thanks to you, I've been able to gain so much\nexperience as a Producer.",
+      "status": "translated",
+      "source_hash": 4256640153,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0014",
+      "source": "だから、川原さんのことを知ることで、\nもっと経験値を積むことができると思ったんです",
+      "target": "So I thought if I learned more about you,\nI could grow even further.",
+      "status": "translated",
+      "source_hash": 1112994894,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0015",
+      "source": "川原さんが何を見ているかを知ることで、\n自分の見るべきものが分かる気がして……",
+      "target": "Knowing what you're looking at might help me\nsee what I ought to be looking at myself…",
+      "status": "translated",
+      "source_hash": 3560596418,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0016",
+      "source": "ダメでしょうか？",
+      "target": "Would that be too much to ask?",
+      "status": "translated",
+      "source_hash": 379117297,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0017",
+      "source": "…………。\nそろそろ、この川原とも別れようかと思っていたんだ",
+      "target": "…\nI think it's about time I left this riverbank.",
+      "status": "translated",
+      "source_hash": 79066383,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0018",
+      "source": "わかった。\n課題をクリアしたら話をしよう",
+      "target": "Very well.\nClear one more task, and I'll tell you.",
+      "status": "translated",
+      "source_hash": 52995688,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0019",
+      "source": "ボクからキミへの最後の課題だ……",
+      "target": "This is my final task for you…",
+      "status": "translated",
+      "source_hash": 3284922506,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0020",
+      "source": "もっと多く、アイドルとのコミュニケーションを\n重ねなさい。これをクリアしたら、また来るといい",
+      "target": "Build up even more communication with the idols.\nOnce you've cleared this, come back again.",
+      "status": "translated",
+      "source_hash": 3753246715,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0021",
+      "source": "わかりました。\nコミュニケーションを重ねてきます！",
+      "target": "Understood!\nI'll go build up my communication with them!",
+      "status": "translated",
+      "source_hash": 224856870,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0022",
+      "source": "頑張ります！",
+      "target": "I'll give it my all!",
+      "status": "translated",
+      "source_hash": 4267949093,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0023",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_09_00_0024",
+      "source": "（プロデューサーとして自分に何ができるのか……。\nルミナスのみんなと、もっと話していかないとな！）",
+      "target": "(What can I do as their Producer…?\nI need to keep talking more with LUMINOUS!)",
+      "status": "translated",
+      "source_hash": 2373529550,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0001",
+      "source": "（あれからまた、メンバーとの会話を重ねた。\n川原に会いに行こう……）",
+      "target": "(I've had more talks with the members since\nthen. Time to go meet Kawahara-san…)",
+      "status": "translated",
+      "source_hash": 1337373177,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0002",
+      "source": "この前、ルミナスのステージを観させてもらった",
+      "target": "I went to see LUMINOUS's stage show recently.",
+      "status": "translated",
+      "source_hash": 1251951154,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0003",
+      "source": "えっ、そうなんですか！",
+      "target": "Whoa, you did?!",
+      "status": "translated",
+      "source_hash": 939972296,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0004",
+      "source": "ふふ、また驚かせることができたようだ",
+      "target": "Heh. Looks like I managed to surprise you again.",
+      "status": "translated",
+      "source_hash": 3256907044,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0005",
+      "source": "当たり前ですよ！\n言っていただければ、きちんとご挨拶したのに……",
+      "target": "Of course you did! If you'd told me,\nI would've greeted you properly…",
+      "status": "translated",
+      "source_hash": 2248250729,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0006",
+      "source": "観るだけで充分だ",
+      "target": "Just watching was enough.",
+      "status": "translated",
+      "source_hash": 1732959441,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0007",
+      "source": "ありがとうございます。\n……そうだ、最後の課題をクリアしてきました",
+      "target": "Thank you very much.\n…Oh right, I cleared your final task!",
+      "status": "translated",
+      "source_hash": 415810921,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0008",
+      "source": "そうだろうね。\nいいユニットだ、そうボクは思ったよ",
+      "target": "I'm sure you did. They're a fine unit—\nthat was my impression watching them.",
+      "status": "translated",
+      "source_hash": 4069225734,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0009",
+      "source": "水底へようこそ。\nキミに祝福あれ",
+      "target": "Welcome to the depths.\nMay blessings be upon you.",
+      "status": "translated",
+      "source_hash": 465563087,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0010",
+      "source": "（！？　何だか不思議と力が湧いて来るような……）",
+      "target": "(!? Somehow, I feel a strange\nsurge of strength…)",
+      "status": "translated",
+      "source_hash": 716779419,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0011",
+      "source": "ボクの言葉はキミに潜在している力を肯定するのみ。\n既にキミの力は深まっている",
+      "target": "My words merely affirm the strength latent\nin you. Your power has already deepened.",
+      "status": "translated",
+      "source_hash": 908385093,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0012",
+      "source": "自信がついた気がします。ありがとうございます。\n川原さんも水底にいらっしゃいますよね？",
+      "target": "I feel so much more confident. Thank you.\nYou're down here in the depths too, aren't you?",
+      "status": "translated",
+      "source_hash": 912086291,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0013",
+      "source": "キミに、ボクが見ているものを話す約束だったね",
+      "target": "I promised to tell you\nwhat I've been looking at.",
+      "status": "translated",
+      "source_hash": 2196439348,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0014",
+      "source": "海の底から上を見てみるといい",
+      "target": "Try looking up from the bottom of the sea.",
+      "status": "translated",
+      "source_hash": 597845182,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0015",
+      "source": "上をですか？",
+      "target": "Looking up?",
+      "status": "translated",
+      "source_hash": 3751818505,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0016",
+      "source": "光が幾重にも交差し、より輝きを増している",
+      "target": "Layers of light cross and weave together,\nshining brighter than ever.",
+      "status": "translated",
+      "source_hash": 3338231742,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0017",
+      "source": "ボクたちが目指すべき輝きは上にある",
+      "target": "The brilliance we must seek lies higher up.",
+      "status": "translated",
+      "source_hash": 1144471017,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0018",
+      "source": "……輝きは上にある……。\nあっ、川原さん……今、ボクたちと言いましたか？",
+      "target": "…The brilliance lies higher up…\nWait, Kawahara-san… did you just say \"we\"?",
+      "status": "translated",
+      "source_hash": 3741398644,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0019",
+      "source": "ボクも、また輝きを追う者だからね。\nキミは仲間であり、ライバルだ",
+      "target": "Because I too am someone chasing that\nbrilliance. You are my comrade—and my rival.",
+      "status": "translated",
+      "source_hash": 2040733398,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0020",
+      "source": "それだけじゃありません、\n川原さんは、俺の師匠です！",
+      "target": "Not just that—\nKawahara-san, you're my mentor!",
+      "status": "translated",
+      "source_hash": 2247349558,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0021",
+      "source": "師匠か……。そんなつもりは無かったのだけどね。\nキミと話していて楽しかったよ",
+      "target": "A mentor, huh… I never intended to be one.\nStill, I enjoyed talking with you.",
+      "status": "translated",
+      "source_hash": 3898116552,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0022",
+      "source": "川原が『チケットをありがとう』。\nそう言っていたと、高木社長に伝えてくれ",
+      "target": "Tell President Takagi that Kawahara says,\n\"Thank you for the ticket.\"",
+      "status": "translated",
+      "source_hash": 1896013776,
+      "speaker": "川原"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0023",
+      "source": "今まで、ありがとうございました。\n川原さん、これからも話を聞いてください！",
+      "target": "Thank you for everything so far!\nKawahara-san, please keep listening to me!",
+      "status": "translated",
+      "source_hash": 2224925679,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0024",
+      "source": "って、あれ？　いないぞ……",
+      "target": "Wait, huh? He's gone…",
+      "status": "translated",
+      "source_hash": 740747561,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_A_10_00_0025",
+      "source": "（みんな、輝きを目指しているんだ……。\n戻るぞ、ルミナスのメンバーが待ってる！）",
+      "target": "(Everyone's aiming for that brilliance…\nTime to head back—LUMINOUS is waiting for me!)",
+      "status": "translated",
+      "source_hash": 506181257,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0001",
+      "source": "おじさん！！",
+      "target": "Mister!!",
+      "status": "translated",
+      "source_hash": 3853216794,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0002",
+      "source": "えっ？　……おじさんって、俺の事かい？",
+      "target": "Huh? …Wait, \"mister\"? Do you mean me?",
+      "status": "translated",
+      "source_hash": 2875982482,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0003",
+      "source": "他にいないじゃん！",
+      "target": "Who else is around?!",
+      "status": "translated",
+      "source_hash": 685825434,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0004",
+      "source": "キミとは、どこかで会ったことがあるかな？\nん……？　どこかで見たような野球帽だけど",
+      "target": "Have we met somewhere before? Hmm…?\nThat baseball cap looks kinda familiar…",
+      "status": "translated",
+      "source_hash": 2484922255,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0005",
+      "source": "ボクはおじさんのこと、知らないよ。\nはい、これ",
+      "target": "I don't know you, Mister.\nHere, take this.",
+      "status": "translated",
+      "source_hash": 3827672817,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0006",
+      "source": "うん？　なんだい？",
+      "target": "Hm? What is it?",
+      "status": "translated",
+      "source_hash": 3923623002,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0007",
+      "source": "川原さんから届けてほしいって、言われたんだよ",
+      "target": "Kawahara-san asked me to deliver it to you.",
+      "status": "translated",
+      "source_hash": 3569060867,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0008",
+      "source": "そうだ、川原さんと同じ野球帽だ！\nありがとう！　なんだろう？　手紙か……",
+      "target": "Oh, it's just like Kawahara-san's baseball cap!\nThanks! What's this? A letter…?",
+      "status": "translated",
+      "source_hash": 2012258687,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0009",
+      "source": "『コミュニケーション会話の心得１\n会話の雰囲気を変える』",
+      "target": "\"Communication Tips 1:\nChange the Conversation's Atmosphere\"",
+      "status": "translated",
+      "source_hash": 2463624856,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0010",
+      "source": "もういいよね、じゃあねー",
+      "target": "That's it, right? See ya!",
+      "status": "translated",
+      "source_hash": 2966192754,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_01_00_0011",
+      "source": "（ありがとう、川原さん。\n会話の雰囲気を変えるか……使ってみようかな）",
+      "target": "(Thank you, Kawahara-san. Change the chat's\natmosphere… Maybe I'll give it a try.)",
+      "status": "translated",
+      "source_hash": 1915699589,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0001",
+      "source": "おじさん！！",
+      "target": "Mister!!",
+      "status": "translated",
+      "source_hash": 3853216794,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0002",
+      "source": "またキミか、どうしたんだい？",
+      "target": "Oh, it's you again. What's up?",
+      "status": "translated",
+      "source_hash": 1175728137,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0003",
+      "source": "おじさんに、会いに来たんだー",
+      "target": "I came to see you, Mister!",
+      "status": "translated",
+      "source_hash": 940044382,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0004",
+      "source": "ああ、ごめんよ。\nまた川原さんからのお使いかな？",
+      "target": "Haha, right, sorry.\nAnother errand from Kawahara-san?",
+      "status": "translated",
+      "source_hash": 2615335799,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0005",
+      "source": "うん、これ",
+      "target": "Yep, here.",
+      "status": "translated",
+      "source_hash": 2543621902,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0006",
+      "source": "なんでキミは、\n川原さんのお使いをしているんだ？",
+      "target": "Why are you running errands\nfor Kawahara-san anyway?",
+      "status": "translated",
+      "source_hash": 2379623264,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0007",
+      "source": "川原さんに頼まれたら断れないからさ！",
+      "target": "Because when Kawahara-san asks, I can't say no!",
+      "status": "translated",
+      "source_hash": 3235305754,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0008",
+      "source": "そうなんだ……。\nなんだろう、今度の手紙は……？",
+      "target": "Oh, I see…\nI wonder what this letter says…?",
+      "status": "translated",
+      "source_hash": 1622963386,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0009",
+      "source": "『コミュニケーション会話の心得２\n会話の雰囲気を変える』",
+      "target": "\"Communication Tips 2:\nChange the Conversation's Atmosphere\"",
+      "status": "translated",
+      "source_hash": 679668367,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0010",
+      "source": "もういいよね、じゃあねー",
+      "target": "That's it, right? See ya!",
+      "status": "translated",
+      "source_hash": 2966192754,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_02_00_0011",
+      "source": "（ありがとう、川原さん。\n会話の雰囲気を変えるか……使ってみよう）",
+      "target": "(Thank you, Kawahara-san. Change the chat's\natmosphere… I'll give this a shot.)",
+      "status": "translated",
+      "source_hash": 2588217885,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0001",
+      "source": "おじさん！！",
+      "target": "Mister!!",
+      "status": "translated",
+      "source_hash": 3853216794,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0002",
+      "source": "ああ、キミか。\nそういえば、キミの名前はなんて言うんだ？",
+      "target": "Oh, hey there.\nCome to think of it, what's your name?",
+      "status": "translated",
+      "source_hash": 3891141154,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0003",
+      "source": "ボクの名前かい？　\n名前は簡単に教えちゃダメなんだ",
+      "target": "My name?\nI'm not supposed to just tell people my name!",
+      "status": "translated",
+      "source_hash": 4174663239,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0004",
+      "source": "川原さんと同じようにあだ名で呼んでよ、おじさん",
+      "target": "Give me a nickname just\nlike Kawahara-san, Mister!",
+      "status": "translated",
+      "source_hash": 678793564,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0005",
+      "source": "なるほど、じゃあ手紙を届けてくれたから\n郵便から郵だけをとりだして『ユウ』はどうかな？",
+      "target": "Got it. Since you deliver mail—\"yuubin\"—how\nabout we take the \"Yuu\" and call you that?",
+      "status": "translated",
+      "source_hash": 3385937330,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0006",
+      "source": "『ＹＯＵ』は、英語でキミとかあなたって意味なんだ\nキミを呼ぶには、いいあだ名だと思うんだけど",
+      "target": "It sounds just like \"YOU\" in English, too.\nPretty fitting when I call out to you, right?",
+      "status": "translated",
+      "source_hash": 755412863,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0007",
+      "source": "『ユウ』だね。分かったよ、おじさん",
+      "target": "\"Yuu,\" huh? Okay, got it, Mister!",
+      "status": "translated",
+      "source_hash": 633853644,
+      "speaker": "男の子"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0008",
+      "source": "それより、はい、これ。\n川原さんからの手紙だよ",
+      "target": "Anyway, here you go.\nIt's a letter from Kawahara-san.",
+      "status": "translated",
+      "source_hash": 3206480029,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0009",
+      "source": "ありがとう……。\nなんだろう、今度の手紙は……？",
+      "target": "Thanks…\nI wonder what this letter says…?",
+      "status": "translated",
+      "source_hash": 2432380920,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0010",
+      "source": "『コミュニケーション会話の心得３\n会話の雰囲気を変える』",
+      "target": "\"Communication Tips 3:\nChange the Conversation's Atmosphere\"",
+      "status": "translated",
+      "source_hash": 1095636610,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0011",
+      "source": "もういくね、じゃあねー",
+      "target": "Gotta run now! See ya!",
+      "status": "translated",
+      "source_hash": 1318791555,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_03_00_0012",
+      "source": "（ありがとう、川原さん。\n会話の雰囲気を変えるか……使ってみよう）",
+      "target": "(Thank you, Kawahara-san. Change the chat's\natmosphere… I'll give this a shot.)",
+      "status": "translated",
+      "source_hash": 2588217885,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0001",
+      "source": "おじさん！！",
+      "target": "Mister!!",
+      "status": "translated",
+      "source_hash": 3853216794,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0002",
+      "source": "ユウか。\nいつもありがとう！",
+      "target": "Oh, Yuu.\nThanks as always!",
+      "status": "translated",
+      "source_hash": 695071014,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0003",
+      "source": "お礼なんていらないよ。\n川原さんに格好いい石をもらったんだー",
+      "target": "You don't gotta thank me!\nKawahara-san gave me a super cool stone!",
+      "status": "translated",
+      "source_hash": 3596025536,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0004",
+      "source": "へえ、それはよかったな",
+      "target": "Oh yeah? Good for you!",
+      "status": "translated",
+      "source_hash": 2479000879,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0005",
+      "source": "うん！　磨いたピカピカの石なんだ",
+      "target": "Yeah! He polished it all shiny and smooth!",
+      "status": "translated",
+      "source_hash": 20658966,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0006",
+      "source": "さすが川原さん……",
+      "target": "Leave it to Kawahara-san…",
+      "status": "translated",
+      "source_hash": 1763862467,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0007",
+      "source": "あ、そうだ。\nはい、これ",
+      "target": "Oh, right!\nHere you go.",
+      "status": "translated",
+      "source_hash": 1008292290,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0008",
+      "source": "ありがとう……。\nなんだろう、今度の手紙は……？",
+      "target": "Thanks…\nI wonder what this letter says…?",
+      "status": "translated",
+      "source_hash": 2432380920,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0009",
+      "source": "『コミュニケーション会話の心得４\n会話の雰囲気を変える』",
+      "target": "\"Communication Tips 4:\nChange the Conversation's Atmosphere\"",
+      "status": "translated",
+      "source_hash": 2270815456,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0010",
+      "source": "もういいよね、じゃあねー",
+      "target": "That's it, right? See ya!",
+      "status": "translated",
+      "source_hash": 2966192754,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_04_00_0011",
+      "source": "（ありがとう、川原さん。\n会話の雰囲気を変えるか……使ってみよう）",
+      "target": "(Thank you, Kawahara-san. Change the chat's\natmosphere… I'll give this a shot.)",
+      "status": "translated",
+      "source_hash": 2588217885,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0001",
+      "source": "おじさん！！",
+      "target": "Mister!!",
+      "status": "translated",
+      "source_hash": 3853216794,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0002",
+      "source": "やぁ、元気だね。\nいつもありがとう！",
+      "target": "Hey there! You're full of energy today.\nThanks as always!",
+      "status": "translated",
+      "source_hash": 310483886,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0003",
+      "source": "おじさん、ボクの名前を知ってるの？",
+      "target": "Mister, do you know my real name?!",
+      "status": "translated",
+      "source_hash": 3700224365,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0004",
+      "source": "ん、どういうことだ？",
+      "target": "Hm? What do you mean?",
+      "status": "translated",
+      "source_hash": 4284708810,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0005",
+      "source": "今、『元気だね』って、いったよね？\nボクの名前、元気っていうんだ！",
+      "target": "You just said \"full of energy,\" right?\nMy name's Genki—that's literally what it means!",
+      "status": "translated",
+      "source_hash": 4163987292,
+      "speaker": "ユウ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0006",
+      "source": "そうなのか、偶然だな……",
+      "target": "Really? What a coincidence…",
+      "status": "translated",
+      "source_hash": 1154346695,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0007",
+      "source": "この偶然が、川原さんのいっていた\nこのおじさんとの縁なのかな",
+      "target": "Maybe this is the \"fate\" Kawahara-san meant\nbetween me and you, Mister!",
+      "status": "translated",
+      "source_hash": 3183013038,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0008",
+      "source": "今さらなんだが、\n川原さんと元気くんは、どんな関係なのかな？",
+      "target": "It's a bit late to ask, but how do you and\nKawahara-san know each other, Genki?",
+      "status": "translated",
+      "source_hash": 2137873136,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0009",
+      "source": "川原さんは、石の水切りの師匠なんだ！\n師匠に頼まれたら断れないよ",
+      "target": "Kawahara-san's my stone-skipping master!\nWhen your master asks you, you can't say no!",
+      "status": "translated",
+      "source_hash": 1612474289,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0010",
+      "source": "そういえば、石の水切りの話していたな……。\nそんなにすごい腕前なのか",
+      "target": "Now that you mention it, he did talk\nabout that… Is he really that skilled?",
+      "status": "translated",
+      "source_hash": 839439444,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0011",
+      "source": "うん！　日本一だと思う",
+      "target": "Yeah! Best in Japan, I bet!",
+      "status": "translated",
+      "source_hash": 2082491599,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0012",
+      "source": "俺も川原さんはスゴイ人だと思う。\n弟子の元気くんは、川原さんの本名、知ってるの？",
+      "target": "I think Kawahara-san's amazing too. As his\npupil, Genki, do you know his real name?",
+      "status": "translated",
+      "source_hash": 3689823425,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0013",
+      "source": "知らないよ",
+      "target": "Nope!",
+      "status": "translated",
+      "source_hash": 4232466001,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0014",
+      "source": "知りたくないのかい？",
+      "target": "Aren't you curious?",
+      "status": "translated",
+      "source_hash": 1492151142,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0015",
+      "source": "別にいいよ、川原さんは川原さんだから",
+      "target": "Nah, I'm good. Kawahara-san is Kawahara-san!",
+      "status": "translated",
+      "source_hash": 3460175173,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0016",
+      "source": "あ、そうそう。\nはい、これ",
+      "target": "Oh, that's right!\nHere you go.",
+      "status": "translated",
+      "source_hash": 695244885,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0017",
+      "source": "ありがとう……。\nなんだろう、今度の手紙は……？",
+      "target": "Thanks…\nI wonder what this letter says…?",
+      "status": "translated",
+      "source_hash": 2432380920,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0018",
+      "source": "『コミュニケーション会話の心得５\n会話の雰囲気を変える』",
+      "target": "\"Communication Tips 5:\nChange the Conversation's Atmosphere\"",
+      "status": "translated",
+      "source_hash": 4002748653,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0019",
+      "source": "川原さんが手紙を届けるのは、\nこれが最後だろうって言ってたよ",
+      "target": "Kawahara-san said this'll probably be the last\nletter I deliver to you.",
+      "status": "translated",
+      "source_hash": 1500981903,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0020",
+      "source": "おじさん、じゃあね！",
+      "target": "See ya later, Mister!",
+      "status": "translated",
+      "source_hash": 573484752,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0021",
+      "source": "また来いよ、元気くん！",
+      "target": "Come visit again sometime, Genki!",
+      "status": "translated",
+      "source_hash": 1511612075,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0022",
+      "source": "うん！",
+      "target": "Yeah!",
+      "status": "translated",
+      "source_hash": 2208946859,
+      "speaker": "元気"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1213",
+      "key": "ConnectionNpc_1213_B_05_00_0023",
+      "source": "（ありがとう、川原さん……。\nそれに元気くんも）",
+      "target": "(Thank you, Kawahara-san…\nAnd thank you too, Genki.)",
+      "status": "translated",
+      "source_hash": 1335214739,
+      "speaker": "P"
+    }
+  ]
+}

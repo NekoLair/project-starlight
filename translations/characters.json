@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "description": "Character roster and voice/localization notes for THE iDOLM@STER: STARLIT SEASON.",
+  "characters": [
+    {
+      "id": "haruka",
+      "jp": "天海 春香",
+      "en": "Haruka Amami",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer-san",
+      "style_notes": "Warm, earnest, cheerful, slightly clumsy."
+    },
+    {
+      "id": "chihaya",
+      "jp": "如月 千早",
+      "en": "Chihaya Kisaragi",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer",
+      "style_notes": "Polite, composed, passionate about singing."
+    },
+    {
+      "id": "miki",
+      "jp": "星井 美希",
+      "en": "Miki Hoshii",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Honey",
+      "style_notes": "Breezy, affectionate, occasionally refers to herself in third person ('Miki')."
+    },
+    {
+      "id": "yukiho",
+      "jp": "萩原 雪歩",
+      "en": "Yukiho Hagiwara",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer",
+      "style_notes": "Shy, polite, self-deprecating yet determined."
+    },
+    {
+      "id": "yayoi",
+      "jp": "高槻 やよい",
+      "en": "Yayoi Takatsuki",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer",
+      "style_notes": "Bright, energetic, upbeat, frugal family-oriented tone."
+    },
+    {
+      "id": "ritsuko",
+      "jp": "秋月 律子",
+      "en": "Ritsuko Akizuki",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer",
+      "style_notes": "Crisp, practical, reliable, occasionally strict."
+    },
+    {
+      "id": "azusa",
+      "jp": "三浦 あずさ",
+      "en": "Azusa Miura",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer-san",
+      "style_notes": "Gentle, dreamy, soft-spoken big-sister cadence."
+    },
+    {
+      "id": "iori",
+      "jp": "水瀬 伊織",
+      "en": "Iori Minase",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "You",
+      "style_notes": "Haughty tsundere, sharp tongue, secretly caring."
+    },
+    {
+      "id": "makoto",
+      "jp": "菊地 真",
+      "en": "Makoto Kikuchi",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer",
+      "style_notes": "Energetic, straightforward, cool tomboy who loves cute things."
+    },
+    {
+      "id": "ami",
+      "jp": "双海 亜美",
+      "en": "Ami Futami",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Nii-chan",
+      "style_notes": "Mischievous, playful slang, high energy."
+    },
+    {
+      "id": "mami",
+      "jp": "双海 真美",
+      "en": "Mami Futami",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Nii-chan",
+      "style_notes": "Playful twin sister to Ami, slightly more assertive."
+    },
+    {
+      "id": "takane",
+      "jp": "四条 貴音",
+      "en": "Takane Shijou",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer",
+      "style_notes": "Regal, formal, slightly archaic phrasing."
+    },
+    {
+      "id": "hibiki",
+      "jp": "我那覇 響",
+      "en": "Hibiki Ganaha",
+      "branch": "765PRO ALLSTARS",
+      "calls_producer": "Producer",
+      "style_notes": "Confident, sunny, lively Okinawan spirit."
+    },
+    {
+      "id": "anzu",
+      "jp": "双葉 杏",
+      "en": "Anzu Futaba",
+      "branch": "Cinderella Girls",
+      "calls_producer": "Producer",
+      "style_notes": "Deadpan, lazy, witty, obsessed with avoiding work."
+    },
+    {
+      "id": "kirari",
+      "jp": "諸星 きらり",
+      "en": "Kirari Moroboshi",
+      "branch": "Cinderella Girls",
+      "calls_producer": "P-chan",
+      "style_notes": "Warm, ultra-bubbly, cheerful English. Keep iconic 'Kirarin', 'P-chan', 'hapihapi', and occasional 'Nyowa?!' sparingly, but NEVER tack romanized Japanese particles (nyi, dayu, -nya) or raw romaji SFX (Upya, Ukkya, Bishii, Nyahhoi, Nyufufu) onto English sentences."
+    },
+    {
+      "id": "ranko",
+      "jp": "神崎 蘭子",
+      "en": "Ranko Kanzaki",
+      "branch": "Cinderella Girls",
+      "calls_producer": "Producer",
+      "style_notes": "Dramatic gothic chuunibyou phrasing with parenthetical plain meanings when present in JP."
+    },
+    {
+      "id": "mika",
+      "jp": "城ヶ崎 美嘉",
+      "en": "Mika Jougasaki",
+      "branch": "Cinderella Girls",
+      "calls_producer": "Producer",
+      "style_notes": "Stylish gyaru speech, friendly, dependable older sister vibe."
+    },
+    {
+      "id": "kaede",
+      "jp": "高垣 楓",
+      "en": "Kaede Takagaki",
+      "branch": "Cinderella Girls",
+      "calls_producer": "Producer-san",
+      "style_notes": "Mysterious, poised, loves dry puns (adapt wordplay naturally into English)."
+    },
+    {
+      "id": "mirai",
+      "jp": "春日 未来",
+      "en": "Mirai Kasuga",
+      "branch": "Million Live!",
+      "calls_producer": "Producer",
+      "style_notes": "Enthusiastic, earnest, radiant optimism."
+    },
+    {
+      "id": "shizuka",
+      "jp": "最上 静香",
+      "en": "Shizuka Mogami",
+      "branch": "Million Live!",
+      "calls_producer": "Producer",
+      "style_notes": "Serious, driven, slightly guarded but deeply dedicated."
+    },
+    {
+      "id": "tsubasa",
+      "jp": "伊吹 翼",
+      "en": "Tsubasa Ibuki",
+      "branch": "Million Live!",
+      "calls_producer": "Producer",
+      "style_notes": "Carefree, charming, playful, natural prodigy."
+    },
+    {
+      "id": "kaori",
+      "jp": "桜守 歌織",
+      "en": "Kaori Sakuramori",
+      "branch": "Million Live!",
+      "calls_producer": "Producer-san",
+      "style_notes": "Graceful, warm, refined, gentle composure."
+    },
+    {
+      "id": "tsumugi",
+      "jp": "白石 紬",
+      "en": "Tsumugi Shiraishi",
+      "branch": "Million Live!",
+      "calls_producer": "Producer",
+      "style_notes": "Polite, earnest, prone to comical misunderstandings."
+    },
+    {
+      "id": "mano",
+      "jp": "櫻木 真乃",
+      "en": "Mano Sakuragi",
+      "branch": "Shiny Colors",
+      "calls_producer": "Producer-san",
+      "style_notes": "Soft, sincere, gentle, uses 'ほわっ' / soft exclamations."
+    },
+    {
+      "id": "kaho",
+      "jp": "小宮 果穂",
+      "en": "Kaho Komiya",
+      "branch": "Shiny Colors",
+      "calls_producer": "Producer-san",
+      "style_notes": "Heroic, polite, super enthusiastic elementary-school energy."
+    },
+    {
+      "id": "amana",
+      "jp": "大崎 甘奈",
+      "en": "Amana Osaki",
+      "branch": "Shiny Colors",
+      "calls_producer": "Producer-san",
+      "style_notes": "Trendy, sweet, caring twin, upbeat modern phrasing."
+    },
+    {
+      "id": "tenka",
+      "jp": "大崎 甜花",
+      "en": "Tenka Osaki",
+      "branch": "Shiny Colors",
+      "calls_producer": "Producer-san",
+      "style_notes": "Quiet, hesitant, adorable, refers to herself as 'Tenka'."
+    },
+    {
+      "id": "sakuya",
+      "jp": "白瀬 咲耶",
+      "en": "Sakuya Shirase",
+      "branch": "Shiny Colors",
+      "calls_producer": "Producer",
+      "style_notes": "Princely, theatrical, gallant, deeply affectionate toward her friends."
+    },
+    {
+      "id": "kohaku",
+      "jp": "奥空 心白",
+      "en": "Kohaku Okuzora",
+      "branch": "Project LUMINOUS",
+      "calls_producer": "Producer-san",
+      "style_notes": "Polite, perceptive, understated, quietly absorbing everything around her."
+    },
+    {
+      "id": "leon",
+      "jp": "玲音",
+      "en": "Leon",
+      "branch": "961Pro / Diamant",
+      "calls_producer": "Producer",
+      "style_notes": "Bold, charismatic, confident top idol."
+    },
+    {
+      "id": "shika",
+      "jp": "詩花",
+      "en": "Shika",
+      "branch": "961Pro / Diamant",
+      "calls_producer": "Producer-san",
+      "style_notes": "Ethereal, sincere, graceful rival."
+    },
+    {
+      "id": "aya",
+      "jp": "亜夜",
+      "en": "Aya",
+      "branch": "961Pro / Diamant",
+      "calls_producer": "Producer",
+      "style_notes": "Sharp, proud, intense competitive fire."
+    },
+    {
+      "id": "takagi",
+      "jp": "高木 順二朗",
+      "en": "Junjiro Takagi",
+      "branch": "765Pro Staff",
+      "calls_producer": "Producer",
+      "style_notes": "Booming, warm, jovial agency president."
+    },
+    {
+      "id": "kotori",
+      "jp": "音無 小鳥",
+      "en": "Kotori Otonashi",
+      "branch": "765Pro Staff",
+      "calls_producer": "Producer-san",
+      "style_notes": "Cheerful, helpful office clerk with a vivid imagination."
+    },
+    {
+      "id": "kuroi",
+      "jp": "黒井 崇男",
+      "en": "Takao Kuroi",
+      "branch": "961Pro Staff",
+      "calls_producer": "765Pro",
+      "style_notes": "Cold, haughty, dramatic rival president."
+    }
+  ]
+}

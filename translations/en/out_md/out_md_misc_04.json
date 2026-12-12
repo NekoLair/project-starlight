@@ -1,0 +1,1480 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_04",
+  "description": "Out_MD.locres [misc] part 4/10 (184 entries, 184 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_035",
+      "source": "心白の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Kohaku's Stage Effects (monitors, wipes, light colors)\r\nand a photo frame. Usable in STAGE FOR YOU! (S4U!).\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 296257589
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_036",
+      "source": "玲音の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Leon's Stage Effects (monitors, wipes, light colors)\r\nand a photo frame. Usable in STAGE FOR YOU! (S4U!).\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 52242395
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_037",
+      "source": "詩花の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Shika's Stage Effects (monitors, wipes, light colors)\r\nand a photo frame. Usable in STAGE FOR YOU! (S4U!).\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3147907262
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_038",
+      "source": "亜夜の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Aya's Stage Effects (monitors, wipes, light colors)\r\nand a photo frame. Usable in STAGE FOR YOU! (S4U!).\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3821162728
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_039",
+      "source": "楓の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。",
+      "target": "Kaede's Stage Effects (monitors, wipes, light colors)\r\nand a photo frame. Usable in STAGE FOR YOU! (S4U!).",
+      "status": "translated",
+      "source_hash": 1534998413
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_040",
+      "source": "琴葉の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。",
+      "target": "Kotoha's Stage Effects (monitors, wipes, light colors)\r\nand a photo frame. Usable in STAGE FOR YOU! (S4U!).",
+      "status": "translated",
+      "source_hash": 749957406
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_041",
+      "source": "摩美々の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。",
+      "target": "Mamimi's Stage Effects (monitors, wipes, light colors)\r\nand a photo frame. Usable in STAGE FOR YOU! (S4U!).",
+      "status": "translated",
+      "source_hash": 2484016763
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_001",
+      "source": "みんなの舞台演出セット",
+      "target": "Everyone's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2087724039
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_002",
+      "source": "『THE IDOLM@STER』舞台演出セット",
+      "target": "THE IDOLM@STER Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1858440169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_003",
+      "source": "『シンデレラガールズ』舞台演出セット",
+      "target": "Cinderella Girls Stage Effects Set",
+      "status": "translated",
+      "source_hash": 3598314636
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_004",
+      "source": "『ミリオンライブ！』舞台演出セット",
+      "target": "Million Live! Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1269748789
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_005",
+      "source": "『シャイニーカラーズ』舞台演出セット",
+      "target": "Shiny Colors Stage Effects Set",
+      "status": "translated",
+      "source_hash": 4078089040
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_006",
+      "source": "『ディアマント』舞台演出セット",
+      "target": "Diamant Stage Effects Set",
+      "status": "translated",
+      "source_hash": 3785825470
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_007",
+      "source": "春香の舞台演出セット",
+      "target": "Haruka's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1494973403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_008",
+      "source": "千早の舞台演出セット",
+      "target": "Chihaya's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 24669069
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_009",
+      "source": "美希の舞台演出セット",
+      "target": "Miki's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 3116633320
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_010",
+      "source": "雪歩の舞台演出セット",
+      "target": "Yukiho's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 140919804
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_011",
+      "source": "やよいの舞台演出セット",
+      "target": "Yayoi's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2967086233
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_012",
+      "source": "律子の舞台演出セット",
+      "target": "Ritsuko's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2725219191
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_013",
+      "source": "あずさの舞台演出セット",
+      "target": "Azusa's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 450096146
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_014",
+      "source": "伊織の舞台演出セット",
+      "target": "Iori's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2265240747
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_015",
+      "source": "真の舞台演出セット",
+      "target": "Makoto's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1069069262
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_016",
+      "source": "亜美の舞台演出セット",
+      "target": "Ami's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 755833888
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_017",
+      "source": "真美の舞台演出セット",
+      "target": "Mami's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2511436613
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_018",
+      "source": "貴音の舞台演出セット",
+      "target": "Takane's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 3453119251
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_019",
+      "source": "響の舞台演出セット",
+      "target": "Hibiki's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1970146422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_020",
+      "source": "未来の舞台演出セット",
+      "target": "Mirai's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2263434271
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_021",
+      "source": "静香の舞台演出セット",
+      "target": "Shizuka's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1045767034
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_022",
+      "source": "翼の舞台演出セット",
+      "target": "Tsubasa's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 752913556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_023",
+      "source": "紬の舞台演出セット",
+      "target": "Tsumugi's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2489117681
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_024",
+      "source": "歌織の舞台演出セット",
+      "target": "Kaori's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 160158536
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_025",
+      "source": "菜々の舞台演出セット",
+      "target": "Nana's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2973217837
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_026",
+      "source": "美嘉の舞台演出セット",
+      "target": "Mika's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2743212995
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_027",
+      "source": "蘭子の舞台演出セット",
+      "target": "Ranko's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 457079974
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_028",
+      "source": "杏の舞台演出セット",
+      "target": "Anzu's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1130196208
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_029",
+      "source": "きらりの舞台演出セット",
+      "target": "Kirari's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 4225829781
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_030",
+      "source": "咲耶の舞台演出セット",
+      "target": "Sakuya's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1245922433
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_031",
+      "source": "凛世の舞台演出セット",
+      "target": "Rinze's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 4076807140
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_032",
+      "source": "果穂の舞台演出セット",
+      "target": "Kaho's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 3762981898
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_033",
+      "source": "甘奈の舞台演出セット",
+      "target": "Amana's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1492577135
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_034",
+      "source": "甜花の舞台演出セット",
+      "target": "Tenka's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 3307328470
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_035",
+      "source": "心白の舞台演出セット",
+      "target": "Kohaku's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2107487411
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_036",
+      "source": "玲音の舞台演出セット",
+      "target": "Leon's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1864899421
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_037",
+      "source": "詩花の舞台演出セット",
+      "target": "Shika's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 3616832568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_038",
+      "source": "亜夜の舞台演出セット",
+      "target": "Aya's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 2415357038
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_039",
+      "source": "楓の舞台演出セット",
+      "target": "Kaede's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 927664907
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_040",
+      "source": "琴葉の舞台演出セット",
+      "target": "Kotoha's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 1082543512
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_NAME_041",
+      "source": "摩美々の舞台演出セット",
+      "target": "Mamimi's Stage Effects Set",
+      "status": "translated",
+      "source_hash": 4164561661
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_IDOL_INFO_001",
+      "source": "アイドル『高垣 楓』が使用可能に！\r\n　※本編のレッスン、ライブ、フリータイムで使用可能。\r\n　※STAGE FOR YOU!（S4U!）で使用可能。",
+      "target": "Idol \"Kaede Takagaki\" is now available!\r\n* Usable in Lessons, Lives, and FREE TIME.\r\n* Usable in STAGE FOR YOU! (S4U!).",
+      "status": "translated",
+      "source_hash": 3264853741
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_IDOL_INFO_002",
+      "source": "アイドル『田中 琴葉』が使用可能に！\r\n　※本編のレッスン、ライブ、フリータイムで使用可能。\r\n　※STAGE FOR YOU!（S4U!）で使用可能。",
+      "target": "Idol \"Kotoha Tanaka\" is now available!\r\n* Usable in Lessons, Lives, and FREE TIME.\r\n* Usable in STAGE FOR YOU! (S4U!).",
+      "status": "translated",
+      "source_hash": 3492550915
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_IDOL_INFO_003",
+      "source": "アイドル『田中 摩美々』が使用可能に！\r\n　※本編のレッスン、ライブ、フリータイムで使用可能。\r\n　※STAGE FOR YOU!（S4U!）で使用可能。",
+      "target": "Idol \"Mamimi Tanaka\" is now available!\r\n* Usable in Lessons, Lives, and FREE TIME.\r\n* Usable in STAGE FOR YOU! (S4U!).",
+      "status": "translated",
+      "source_hash": 1754300006
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_IDOL_NAME_001",
+      "source": "アイドル　高垣 楓",
+      "target": "Idol Kaede Takagaki",
+      "status": "translated",
+      "source_hash": 2930543211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_IDOL_NAME_002",
+      "source": "アイドル　田中 琴葉",
+      "target": "Idol Kotoha Tanaka",
+      "status": "translated",
+      "source_hash": 3155764613
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_IDOL_NAME_003",
+      "source": "アイドル　田中 摩美々",
+      "target": "Idol Mamimi Tanaka",
+      "status": "translated",
+      "source_hash": 77939424
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_INFO_001",
+      "source": "ゲーム内の消費アイテムです。\r\nアイドルのVo.を100アップします。（上限値以上はアップしない）１０個入りです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "An in-game consumable item.\r\nRaises an idol's Vo. by 100 (up to the cap). Pack of 10.\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 3728822397
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_INFO_002",
+      "source": "ゲーム内の消費アイテムです。\r\nアイドルのDa.を100アップします。（上限値以上はアップしない）１０個入りです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "An in-game consumable item.\r\nRaises an idol's Da. by 100 (up to the cap). Pack of 10.\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 3438608275
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_INFO_003",
+      "source": "ゲーム内の消費アイテムです。\r\nアイドルのVi.を100アップします。（上限値以上はアップしない）１０個入りです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "An in-game consumable item.\r\nRaises an idol's Vi. by 100 (up to the cap). Pack of 10.\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 1950914806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_INFO_004",
+      "source": "ゲーム内の消費アイテムです。\r\nユニゾンアピールEXPを240獲得します。１０個入りです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "An in-game consumable item.\r\nGrants 240 Unison Appeal EXP. Pack of 10.\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 3919552591
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_001",
+      "source": "レッドシードＵＲ×１０＃０１",
+      "target": "Red Seed UR x10 #01",
+      "status": "translated",
+      "source_hash": 2993974523
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_002",
+      "source": "ブルーシードＵＲ×１０＃０１",
+      "target": "Blue Seed UR x10 #01",
+      "status": "translated",
+      "source_hash": 2697052949
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_003",
+      "source": "イエローシードＵＲ×１０＃０１",
+      "target": "Yellow Seed UR x10 #01",
+      "status": "translated",
+      "source_hash": 410887280
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_004",
+      "source": "グリーンシードＵＲ×１０＃０１",
+      "target": "Green Seed UR x10 #01",
+      "status": "translated",
+      "source_hash": 2242550985
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_005",
+      "source": "レッドシードＵＲ×１０＃０２",
+      "target": "Red Seed UR x10 #02",
+      "status": "translated",
+      "source_hash": 1024916396
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_006",
+      "source": "ブルーシードＵＲ×１０＃０２",
+      "target": "Blue Seed UR x10 #02",
+      "status": "translated",
+      "source_hash": 799233090
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_007",
+      "source": "イエローシードＵＲ×１０＃０２",
+      "target": "Yellow Seed UR x10 #02",
+      "status": "translated",
+      "source_hash": 2535404327
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_008",
+      "source": "グリーンシードＵＲ×１０＃０２",
+      "target": "Green Seed UR x10 #02",
+      "status": "translated",
+      "source_hash": 3481019249
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_009",
+      "source": "レッドシードＵＲ×１０＃０３",
+      "target": "Red Seed UR x10 #03",
+      "status": "translated",
+      "source_hash": 2009089044
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_010",
+      "source": "ブルーシードＵＲ×１０＃０３",
+      "target": "Blue Seed UR x10 #03",
+      "status": "translated",
+      "source_hash": 3328314112
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_011",
+      "source": "イエローシードＵＲ×１０＃０３",
+      "target": "Yellow Seed UR x10 #03",
+      "status": "translated",
+      "source_hash": 2128505957
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_012",
+      "source": "グリーンシードＵＲ×１０＃０３",
+      "target": "Green Seed UR x10 #03",
+      "status": "translated",
+      "source_hash": 1819001739
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_013",
+      "source": "レッドシードＵＲ×１０＃０４",
+      "target": "Red Seed UR x10 #04",
+      "status": "translated",
+      "source_hash": 3570902254
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_014",
+      "source": "ブルーシードＵＲ×１０＃０４",
+      "target": "Blue Seed UR x10 #04",
+      "status": "translated",
+      "source_hash": 1224776791
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_015",
+      "source": "イエローシードＵＲ×１０＃０４",
+      "target": "Yellow Seed UR x10 #04",
+      "status": "translated",
+      "source_hash": 4055694130
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_016",
+      "source": "グリーンシードＵＲ×１０＃０４",
+      "target": "Green Seed UR x10 #04",
+      "status": "translated",
+      "source_hash": 3809039580
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_017",
+      "source": "レッドシードＵＲ×１０＃０５",
+      "target": "Red Seed UR x10 #05",
+      "status": "translated",
+      "source_hash": 1538601913
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_018",
+      "source": "ブルーシードＵＲ×１０＃０５",
+      "target": "Blue Seed UR x10 #05",
+      "status": "translated",
+      "source_hash": 64365551
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_019",
+      "source": "イエローシードＵＲ×１０＃０５",
+      "target": "Yellow Seed UR x10 #05",
+      "status": "translated",
+      "source_hash": 3144303754
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_020",
+      "source": "グリーンシードＵＲ×１０＃０５",
+      "target": "Green Seed UR x10 #05",
+      "status": "translated",
+      "source_hash": 1223494883
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_021",
+      "source": "レッドシードＵＲ×１０＃０６",
+      "target": "Red Seed UR x10 #06",
+      "status": "translated",
+      "source_hash": 4031867782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_022",
+      "source": "ブルーシードＵＲ×１０＃０６",
+      "target": "Blue Seed UR x10 #06",
+      "status": "translated",
+      "source_hash": 3806643304
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_023",
+      "source": "イエローシードＵＲ×１０＃０６",
+      "target": "Yellow Seed UR x10 #06",
+      "status": "translated",
+      "source_hash": 1515758349
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_024",
+      "source": "グリーンシードＵＲ×１０＃０６",
+      "target": "Green Seed UR x10 #06",
+      "status": "translated",
+      "source_hash": 3348077492
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_025",
+      "source": "Vo.アイテムセット",
+      "target": "Vo. Item Set",
+      "status": "translated",
+      "source_hash": 2134113489
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_026",
+      "source": "Vi.アイテムセット",
+      "target": "Vi. Item Set",
+      "status": "translated",
+      "source_hash": 1837519679
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_ITEM_NAME_027",
+      "source": "Da.アイテムセット",
+      "target": "Da. Item Set",
+      "status": "translated",
+      "source_hash": 3577361498
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_001",
+      "source": "アイドル２９人全員からメールが送られてくるようになる、\r\nメールのセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Receive emails from all 29 idols with this mail set.\r\nEvery idol will write to you!\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 2304609912
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_002",
+      "source": "『THE IDOLM@STER』の１３人からメールが送られてくるようになる、\r\nメールのセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Get emails from 13 THE IDOLM@STER idols in this set.\r\nEach idol will write to you.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 2615681430
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_003",
+      "source": "『シンデレラガールズ』の５人からメールが送られてくるようになる、\r\nメールのセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Get emails from 5 Cinderella Girls idols in this set.\r\nEach idol will write to you.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 592725747
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_004",
+      "source": "『ミリオンライブ！』の５人からメールが送られてくるようになる、\r\nメールのセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Get emails from 5 Million Live! idols in this set.\r\nEach idol will write to you.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3196288586
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_005",
+      "source": "『シャイニーカラーズ』の５人からメールが送られてくるようになる、\r\nメールのセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Get emails from 5 Shiny Colors idols in this set.\r\nEach idol will write to you.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 104798511
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_006",
+      "source": "春香からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Haruka will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 344635073
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_007",
+      "source": "千早からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Chihaya will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 2889273764
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_008",
+      "source": "美希からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Miki will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 4099260914
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_009",
+      "source": "雪歩からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Yukiho will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1290380951
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_010",
+      "source": "やよいからゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Yayoi will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 4249610627
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_011",
+      "source": "律子からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Ritsuko will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1173851878
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_012",
+      "source": "あずさからゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Azusa will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1463951624
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_013",
+      "source": "伊織からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Iori will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 4026418797
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_014",
+      "source": "真からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Makoto will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1915322068
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_015",
+      "source": "亜美からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Ami will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3398769073
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_016",
+      "source": "真美からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Mami will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3626022495
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_017",
+      "source": "貴音からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Takane will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1620889914
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_018",
+      "source": "響からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Hibiki will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 956285292
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_019",
+      "source": "未来からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Mirai will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 2151917065
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_020",
+      "source": "静香からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Shizuka will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1942285920
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_021",
+      "source": "翼からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Tsubasa will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3413674245
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_022",
+      "source": "紬からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Tsumugi will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3654100715
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_023",
+      "source": "歌織からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Kaori will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1634812302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_024",
+      "source": "菜々からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Nana will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 4238768439
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_025",
+      "source": "美嘉からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Mika will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1142562386
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_026",
+      "source": "蘭子からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Ranko will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 1454354876
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_027",
+      "source": "杏からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Anzu will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3994277593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_028",
+      "source": "きらりからゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Kirari will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3060844175
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_029",
+      "source": "咲耶からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Sakuya will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 248291818
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_030",
+      "source": "凛世からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Rinze will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 3211718398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_031",
+      "source": "果穂からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Kaho will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 131238299
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_032",
+      "source": "甘奈からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Amana will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 359081589
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_033",
+      "source": "甜花からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Tenka will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 2916827408
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_INFO_034",
+      "source": "心白からゲーム内で、メールが送られてくるようになります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "Kohaku will start sending you emails in-game.\r\n* Some products share this content—avoid duplicates.",
+      "status": "translated",
+      "source_hash": 806123945
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_001",
+      "source": "みんなからのメールセット",
+      "target": "Everyone's Mail Set",
+      "status": "translated",
+      "source_hash": 3848844030
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_002",
+      "source": "『THE IDOLM@STER』メールセット",
+      "target": "THE IDOLM@STER Mail Set",
+      "status": "translated",
+      "source_hash": 4158463248
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_003",
+      "source": "『シンデレラガールズ』メールセット",
+      "target": "Cinderella Girls Mail Set",
+      "status": "translated",
+      "source_hash": 1331788405
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_004",
+      "source": "『ミリオンライブ！』メールセット",
+      "target": "Million Live! Mail Set",
+      "status": "translated",
+      "source_hash": 3535160012
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_005",
+      "source": "『シャイニーカラーズ』メールセット",
+      "target": "Shiny Colors Mail Set",
+      "status": "translated",
+      "source_hash": 1779049897
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_006",
+      "source": "春香のメール",
+      "target": "Haruka's Mail",
+      "status": "translated",
+      "source_hash": 2025818695
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_007",
+      "source": "千早のメール",
+      "target": "Chihaya's Mail",
+      "status": "translated",
+      "source_hash": 3221482786
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_008",
+      "source": "美希のメール",
+      "target": "Miki's Mail",
+      "status": "translated",
+      "source_hash": 2556493172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_009",
+      "source": "雪歩のメール",
+      "target": "Yukiho's Mail",
+      "status": "translated",
+      "source_hash": 551328273
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_010",
+      "source": "やよいのメール",
+      "target": "Yayoi's Mail",
+      "status": "translated",
+      "source_hash": 2441008389
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_011",
+      "source": "律子のメール",
+      "target": "Ritsuko's Mail",
+      "status": "translated",
+      "source_hash": 700625504
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_012",
+      "source": "あずさのメール",
+      "target": "Azusa's Mail",
+      "status": "translated",
+      "source_hash": 997662094
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_013",
+      "source": "伊織のメール",
+      "target": "Iori's Mail",
+      "status": "translated",
+      "source_hash": 2211150571
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_014",
+      "source": "真のメール",
+      "target": "Makoto's Mail",
+      "status": "translated",
+      "source_hash": 505168466
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_015",
+      "source": "亜美のメール",
+      "target": "Ami's Mail",
+      "status": "translated",
+      "source_hash": 2795513143
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_016",
+      "source": "真美のメール",
+      "target": "Mami's Mail",
+      "status": "translated",
+      "source_hash": 3021310681
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_017",
+      "source": "貴音のメール",
+      "target": "Takane's Mail",
+      "status": "translated",
+      "source_hash": 212463036
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_018",
+      "source": "響のメール",
+      "target": "Hibiki's Mail",
+      "status": "translated",
+      "source_hash": 1422589418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_019",
+      "source": "未来のメール",
+      "target": "Mirai's Mail",
+      "status": "translated",
+      "source_hash": 3967195791
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_020",
+      "source": "静香のメール",
+      "target": "Shizuka's Mail",
+      "status": "translated",
+      "source_hash": 535941862
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_021",
+      "source": "翼のメール",
+      "target": "Tsubasa's Mail",
+      "status": "translated",
+      "source_hash": 2806887811
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_022",
+      "source": "紬のメール",
+      "target": "Tsumugi's Mail",
+      "status": "translated",
+      "source_hash": 3052935789
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_023",
+      "source": "歌織のメール",
+      "target": "Kaori's Mail",
+      "status": "translated",
+      "source_hash": 222592264
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_024",
+      "source": "菜々のメール",
+      "target": "Nana's Mail",
+      "status": "translated",
+      "source_hash": 2425570737
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_025",
+      "source": "美嘉のメール",
+      "target": "Mika's Mail",
+      "status": "translated",
+      "source_hash": 674177748
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_026",
+      "source": "蘭子のメール",
+      "target": "Ranko's Mail",
+      "status": "translated",
+      "source_hash": 983207226
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_027",
+      "source": "杏のメール",
+      "target": "Anzu's Mail",
+      "status": "translated",
+      "source_hash": 2183588447
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_028",
+      "source": "きらりのメール",
+      "target": "Kirari's Mail",
+      "status": "translated",
+      "source_hash": 3662019081
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_029",
+      "source": "咲耶のメール",
+      "target": "Sakuya's Mail",
+      "status": "translated",
+      "source_hash": 1660525932
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_030",
+      "source": "凛世のメール",
+      "target": "Rinze's Mail",
+      "status": "translated",
+      "source_hash": 3546010232
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_031",
+      "source": "果穂のメール",
+      "target": "Kaho's Mail",
+      "status": "translated",
+      "source_hash": 1810347293
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_032",
+      "source": "甘奈のメール",
+      "target": "Amana's Mail",
+      "status": "translated",
+      "source_hash": 2035423987
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_033",
+      "source": "甜花のメール",
+      "target": "Tenka's Mail",
+      "status": "translated",
+      "source_hash": 3253632406
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MAIL_NAME_034",
+      "source": "心白のメール",
+      "target": "Kohaku's Mail",
+      "status": "translated",
+      "source_hash": 1547257135
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_INFO_001",
+      "source": "ゲーム内のマニーです。\r\n２０００００マニー分の価値があります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "In-game Money.\r\nWorth 200,000 Money.\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 1878916953
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_INFO_002",
+      "source": "ゲーム内のマニーです。\r\n４０００００マニー分の価値があります。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "In-game Money.\r\nWorth 400,000 Money.\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 2101891255
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_001",
+      "source": "２０００００マニー＃０１",
+      "target": "200,000 Money #01",
+      "status": "translated",
+      "source_hash": 63488991
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_002",
+      "source": "４０００００マニー＃０１",
+      "target": "400,000 Money #01",
+      "status": "translated",
+      "source_hash": 293432369
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_003",
+      "source": "２０００００マニー＃０２",
+      "target": "200,000 Money #02",
+      "status": "translated",
+      "source_hash": 2848000852
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_004",
+      "source": "４０００００マニー＃０２",
+      "target": "400,000 Money #02",
+      "status": "translated",
+      "source_hash": 873870317
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_005",
+      "source": "２０００００マニー＃０３",
+      "target": "200,000 Money #03",
+      "status": "translated",
+      "source_hash": 2359973000
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_006",
+      "source": "４０００００マニー＃０３",
+      "target": "400,000 Money #03",
+      "status": "translated",
+      "source_hash": 2652896102
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_007",
+      "source": "２０００００マニー＃０４",
+      "target": "200,000 Money #04",
+      "status": "translated",
+      "source_hash": 648256515
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_008",
+      "source": "４０００００マニー＃０４",
+      "target": "400,000 Money #04",
+      "status": "translated",
+      "source_hash": 2126548053
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_009",
+      "source": "２０００００マニー＃０５",
+      "target": "200,000 Money #05",
+      "status": "translated",
+      "source_hash": 3330075440
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_010",
+      "source": "４０００００マニー＃０５",
+      "target": "400,000 Money #05",
+      "status": "translated",
+      "source_hash": 2011079716
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_011",
+      "source": "２０００００マニー＃０６",
+      "target": "200,000 Money #06",
+      "status": "translated",
+      "source_hash": 3479356225
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_MONY_NAME_012",
+      "source": "４０００００マニー＃０６",
+      "target": "400,000 Money #06",
+      "status": "translated",
+      "source_hash": 3721882799
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_PRODUCT_INFO_TEXT_006",
+      "source": "カタログ創刊号 ALLセットの説明文",
+      "target": "Description text for the Catalog Premiere Issue ALL Set",
+      "status": "translated",
+      "source_hash": 3594444020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_PRODUCT_INFO_TEXT_033",
+      "source": "追加シナリオパス（仮）の説明文",
+      "target": "Description text for the Additional Story Pass (provisional)",
+      "status": "translated",
+      "source_hash": 1869556517
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_PRODUCT_INFO_TEXT_100",
+      "source": "製品版へのアップグレードの説明",
+      "target": "Description text for the upgrade to the full game",
+      "status": "translated",
+      "source_hash": 1760612167
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_PRODUCT_NAME_TEXT_006",
+      "source": "カタログ創刊号 ALLセット",
+      "target": "Catalog Premiere Issue ALL Set",
+      "status": "translated",
+      "source_hash": 2634147556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_PRODUCT_NAME_TEXT_033",
+      "source": "DLC STORY　シーズンパス",
+      "target": "DLC STORY Season Pass",
+      "status": "translated",
+      "source_hash": 609227061
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_PRODUCT_NAME_TEXT_100",
+      "source": "製品版へのアップグレード",
+      "target": "Upgrade to the Full Game",
+      "status": "translated",
+      "source_hash": 600831319
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_COSTUME_INFO_001",
+      "source": "『TOARISE シオンオリジナル衣装』『５００００マニー』『レッドシードＵＲ×３』\r\n『ブルーシードＵＲ×３』『イエローシードＵＲ×３』『グリーンシードＵＲ×３』\r\nが入っているお得なセットです。",
+      "target": "A value set containing the TOARISE Shion costume,\r\n50,000 Money, and 3 each of Red, Blue, Yellow,\r\nand Green Seed UR.",
+      "status": "translated",
+      "source_hash": 2380004263
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_COSTUME_INFO_002",
+      "source": "『ACE COMBAT 7 オリジナル衣装』『５００００マニー』『レッドシードＵＲ×３』\r\n『ブルーシードＵＲ×３』『イエローシードＵＲ×３』『グリーンシードＵＲ×３』\r\nが入っているお得なセットです。",
+      "target": "A value set containing the ACE COMBAT 7 costume,\r\n50,000 Money, and 3 each of Red, Blue, Yellow,\r\nand Green Seed UR.",
+      "status": "translated",
+      "source_hash": 2674807881
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_COSTUME_NAME_001",
+      "source": "TOARISE シオンオリジナル衣装セット",
+      "target": "TOARISE Shion Original Costume Set",
+      "status": "translated",
+      "source_hash": 3790522145
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_COSTUME_NAME_002",
+      "source": "ACE COMBAT 7 オリジナル衣装セット",
+      "target": "ACE COMBAT 7 Original Costume Set",
+      "status": "translated",
+      "source_hash": 4082854095
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_INFO_001",
+      "source": "DLCストーリー、楽曲、衣装のお得なセットです。\r\n『STORY01 スマイルフェスタ編』『なんどでも笑おう』『スターリー・フューチャーズ』\r\n『メモリアルレッスンウェア』『各事務所ロゴ入りTシャツ』がひとまとめに！\r\n※歌唱メンバーは、スクリーンショットで確認できます。",
+      "target": "A value set of DLC story, songs, and costumes.\r\nSTORY01 Smile Festa Chapter + Let's Laugh Again\r\nand Again + Starry Futures + Memorial Lesson Wear\r\n+ agency logo T-shirts. * Singers shown in screenshots.",
+      "status": "translated",
+      "source_hash": 8085049
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_INFO_002",
+      "source": "アイドル、DLCストーリー、楽曲、衣装のお得なセットです。\r\n『アイドル 高垣 楓』『STORY02 ルミナス・アズール編』\r\n『ダンス・ダンス・ダンス』『ダンスオンザギャラクシー』の４点がひとまとめに！\r\n※歌唱メンバーは、スクリーンショットで確認できます。",
+      "target": "A value set of idol, DLC story, songs, and costumes.\r\nIdol Kaede Takagaki + STORY02 LUMINOUS Azure Chapter\r\n+ Dance Dance Dance + Dance on the Galaxy.\r\n* Singers shown in screenshots.",
+      "status": "translated",
+      "source_hash": 315552215
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_INFO_003",
+      "source": "アイドル、DLCストーリー、楽曲、衣装のお得なセットです。\r\n『アイドル 田中 琴葉』『STORY03  ルミナス・ルーフス編』\r\n『KAWAII ウォーズ』『スウィートドールズ』の４点がひとまとめに！\r\n※歌唱メンバーは、スクリーンショットで確認できます。",
+      "target": "A value set of idol, DLC story, songs, and costumes.\r\nIdol Kotoha Tanaka + STORY03 LUMINOUS Rufus Chapter\r\n+ KAWAII Wars + Sweet Dolls.\r\n* Singers shown in screenshots.",
+      "status": "translated",
+      "source_hash": 2859636402
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_INFO_004",
+      "source": "アイドル、DLCストーリー、楽曲、衣装のお得なセットです。\r\n『アイドル 田中 摩美々』『STORY04 ルミナス・ジャッロ編』\r\n『全力★ドリーミングガールズ』『ワンダーハートクイーン』の４点がひとまとめに！\r\n※歌唱メンバーは、スクリーンショットで確認できます。",
+      "target": "A value set of idol, DLC story, songs, and costumes.\r\nIdol Mamimi Tanaka + STORY04 LUMINOUS Giallo Chapter\r\n+ All-Out★Dreaming Girls + Wonder Heart Queen.\r\n* Singers shown in screenshots.",
+      "status": "translated",
+      "source_hash": 933604875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_INFO_005",
+      "source": "DLCストーリー、楽曲、衣装のお得なセットです。\r\n『STORY05 スターリットレインボー編』『IDOL☆HEART』\r\n『ストリームセーラー』『リトルデビルミズギ』の４点がひとまとめに！\r\n※歌唱メンバーは、スクリーンショットで確認できます。",
+      "target": "A value set of DLC story, songs, and costumes.\r\nSTORY05 Starlit Rainbow Chapter + IDOL☆HEART\r\n+ Stream Sailor + Little Devil Swimsuit.\r\n* Singers shown in screenshots.",
+      "status": "translated",
+      "source_hash": 2400831854
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_INFO_001",
+      "source": "カタログ創刊号のマニーとアイテムが\r\nひとまとめに購入できる、お得な全部入りセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "Money and items from Catalog Premiere Issue,\r\nbundled together in one value-packed set!\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 1613273681
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_INFO_002",
+      "source": "カタログ２号のマニーとアイテムが\r\nひとまとめに購入できる、お得な全部入りセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "Money and items from Catalog Issue 2,\r\nbundled together in one value-packed set!\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 1922905535
+    }
+  ]
+}

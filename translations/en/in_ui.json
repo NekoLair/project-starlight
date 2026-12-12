@@ -1,0 +1,1256 @@
+{
+  "schema_version": 1,
+  "category": "in_ui",
+  "description": "THE iDOLM@STER: STARLIT SEASON In-Stage / Live HUD UI (In_UI.locres / ST_In_UI).",
+  "locres_target": "In_UI",
+  "entries": [
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_001",
+      "source": "クリア条件1",
+      "target": "Clear Condition 1",
+      "status": "translated",
+      "source_hash": 1300322419
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_002",
+      "source": "クリア条件",
+      "target": "Clear Condition",
+      "status": "translated",
+      "source_hash": 1597306781
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_003",
+      "source": "クリア条件2",
+      "target": "Clear Condition 2",
+      "status": "translated",
+      "source_hash": 3884486904
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_004",
+      "source": "ハコユレ",
+      "target": "Venue Hype",
+      "status": "translated",
+      "source_hash": 2053089345
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_005",
+      "source": "DIRECTOR",
+      "target": "DIRECTOR",
+      "status": "translated",
+      "source_hash": 3269709604
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_006",
+      "source": "RANKING",
+      "target": "RANKING",
+      "status": "translated",
+      "source_hash": 3495321802
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_007",
+      "source": "PAUSE",
+      "target": "PAUSE",
+      "status": "translated",
+      "source_hash": 1760167855
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_008",
+      "source": "SCORE",
+      "target": "SCORE",
+      "status": "translated",
+      "source_hash": 814290937
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_009",
+      "source": "STAR",
+      "target": "STAR",
+      "status": "translated",
+      "source_hash": 2285203612
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_010",
+      "source": "SYNCHRO",
+      "target": "SYNCHRO",
+      "status": "translated",
+      "source_hash": 966213512
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_011",
+      "source": "UNISON",
+      "target": "UNISON",
+      "status": "translated",
+      "source_hash": 2167101677
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_001",
+      "source": "NORMAL MODE",
+      "target": "NORMAL MODE",
+      "status": "translated",
+      "source_hash": 1941785081
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_002",
+      "source": "CAM 1",
+      "target": "CAM 1",
+      "status": "translated",
+      "source_hash": 1627973143
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_003",
+      "source": "CAM 2",
+      "target": "CAM 2",
+      "status": "translated",
+      "source_hash": 3652485490
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_004",
+      "source": "CAM 3",
+      "target": "CAM 3",
+      "status": "translated",
+      "source_hash": 1147386315
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_005",
+      "source": "CAM 4",
+      "target": "CAM 4",
+      "status": "translated",
+      "source_hash": 4242529966
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_006",
+      "source": "FOLLOW MODE",
+      "target": "FOLLOW MODE",
+      "status": "translated",
+      "source_hash": 3999953216
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_007",
+      "source": "UP CAM",
+      "target": "UP CAM",
+      "status": "translated",
+      "source_hash": 1456870949
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_008",
+      "source": "MID CAM",
+      "target": "MID CAM",
+      "status": "translated",
+      "source_hash": 246744691
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_009",
+      "source": "AUTO CAM",
+      "target": "AUTO CAM",
+      "status": "translated",
+      "source_hash": 3054067990
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_010",
+      "source": "LONG CAM",
+      "target": "LONG CAM",
+      "status": "translated",
+      "source_hash": 128658946
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_ANGLE_001",
+      "source": "予約",
+      "target": "Reserve",
+      "status": "translated",
+      "source_hash": 3021701566
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_ANGLE_002",
+      "source": "予約解除",
+      "target": "Cancel Reservation",
+      "status": "translated",
+      "source_hash": 2796432976
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_ANGLE_003",
+      "source": "NEXT",
+      "target": "NEXT",
+      "status": "translated",
+      "source_hash": 504514869
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_CAMERA_ANGLE_004",
+      "source": "AUTO",
+      "target": "AUTO",
+      "status": "translated",
+      "source_hash": 2210754956
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_001",
+      "source": "マークライト",
+      "target": "Mark Light",
+      "status": "translated",
+      "source_hash": 2042524672
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_002",
+      "source": "モニター",
+      "target": "Monitor",
+      "status": "translated",
+      "source_hash": 1795939310
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_003",
+      "source": "エフェクト",
+      "target": "Effect",
+      "status": "translated",
+      "source_hash": 3552033931
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_004",
+      "source": "床ギミック",
+      "target": "Floor Gimmick",
+      "status": "translated",
+      "source_hash": 1314948146
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_005",
+      "source": "上部ギミック",
+      "target": "Overhead Gimmick",
+      "status": "translated",
+      "source_hash": 4141671255
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_006",
+      "source": "ワイプ",
+      "target": "Wipe",
+      "status": "translated",
+      "source_hash": 3832106169
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_007",
+      "source": "ライトカラー",
+      "target": "Light Color",
+      "status": "translated",
+      "source_hash": 1557474268
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_THUMB_001",
+      "source": "リセット",
+      "target": "Reset",
+      "status": "translated",
+      "source_hash": 283074686
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_THUMB_002",
+      "source": "指定なし",
+      "target": "Unspecified",
+      "status": "translated",
+      "source_hash": 40554384
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_EQUIP_THUMB_003",
+      "source": "未設定",
+      "target": "Not Set",
+      "status": "translated",
+      "source_hash": 3134630133
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_OPTION_001",
+      "source": "ガイドON/OFF",
+      "target": "Guide On/Off",
+      "status": "translated",
+      "source_hash": 2420880961
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_OPTION_002",
+      "source": "歌詞表示ON/OFF",
+      "target": "Lyrics On/Off",
+      "status": "translated",
+      "source_hash": 2197690799
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_OPTION_003",
+      "source": "フォトモード",
+      "target": "Photo Mode",
+      "status": "translated",
+      "source_hash": 977436362
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_OPTION_004",
+      "source": "カメラアングル",
+      "target": "Camera Angle",
+      "status": "translated",
+      "source_hash": 2811577971
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_001",
+      "source": "アピール",
+      "target": "Appeal",
+      "status": "translated",
+      "source_hash": 185097311
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_002",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 431879089
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_003",
+      "source": "ユニゾン始動アイドル",
+      "target": "Unison Lead Idol",
+      "status": "translated",
+      "source_hash": 2701235412
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_004",
+      "source": "ユニゾン",
+      "target": "Unison",
+      "status": "translated",
+      "source_hash": 1020701805
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_005",
+      "source": "クライマックス",
+      "target": "Climax",
+      "status": "translated",
+      "source_hash": 2221591304
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_006",
+      "source": "思い出",
+      "target": "Memory",
+      "status": "translated",
+      "source_hash": 2531222758
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_007",
+      "source": "舞台演出",
+      "target": "Stage Effects",
+      "status": "translated",
+      "source_hash": 778240899
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_008",
+      "source": "SETTING1",
+      "target": "SETTING1",
+      "status": "translated",
+      "source_hash": 1979716565
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_GUIDE_PRODUCE_009",
+      "source": "SETTING2",
+      "target": "SETTING2",
+      "status": "translated",
+      "source_hash": 3468457136
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_MUSIC_001",
+      "source": "PRODUCE",
+      "target": "PRODUCE",
+      "status": "translated",
+      "source_hash": 2916501065
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_MUSIC_002",
+      "source": "UNIT",
+      "target": "UNIT",
+      "status": "translated",
+      "source_hash": 3210996135
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_003",
+      "source": "ターゲット",
+      "target": "Target",
+      "status": "translated",
+      "source_hash": 3663639631
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_004",
+      "source": "リセット",
+      "target": "Reset",
+      "status": "translated",
+      "source_hash": 1200196854
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_006",
+      "source": "フォトモード終了",
+      "target": "Exit Photo Mode",
+      "status": "translated",
+      "source_hash": 3984606333
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_007",
+      "source": "高解像度モード",
+      "target": "High-Res Mode",
+      "status": "translated",
+      "source_hash": 1430004504
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_008",
+      "source": "効果・フレームON/OFF",
+      "target": "Effects/Frames On/Off",
+      "status": "translated",
+      "source_hash": 224342862
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_009",
+      "source": "設定メニュー呼び出し",
+      "target": "Open Settings Menu",
+      "status": "translated",
+      "source_hash": 3051574315
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_010",
+      "source": "ズームイン",
+      "target": "Zoom In",
+      "status": "translated",
+      "source_hash": 71375679
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_011",
+      "source": "ズームアウト",
+      "target": "Zoom Out",
+      "status": "translated",
+      "source_hash": 3170729050
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_012",
+      "source": "操作切り替え",
+      "target": "Switch Controls",
+      "status": "translated",
+      "source_hash": 2924008372
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_013",
+      "source": "ロール/ズームリセット",
+      "target": "Reset Roll/Zoom",
+      "status": "translated",
+      "source_hash": 385135825
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_014",
+      "source": "前後移動",
+      "target": "Move Forward/Back",
+      "status": "translated",
+      "source_hash": 2334362728
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_015",
+      "source": "左右ロール",
+      "target": "Roll Left/Right",
+      "status": "translated",
+      "source_hash": 866118413
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_016",
+      "source": "移動",
+      "target": "Move",
+      "status": "translated",
+      "source_hash": 556418275
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_017",
+      "source": "回り込み",
+      "target": "Orbit",
+      "status": "translated",
+      "source_hash": 2576753542
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_BUTTON_001",
+      "source": "LIVE CAM",
+      "target": "LIVE CAM",
+      "status": "translated",
+      "source_hash": 1595385933
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_CAMERA_BUTTON_002",
+      "source": "FREE CAM",
+      "target": "FREE CAM",
+      "status": "translated",
+      "source_hash": 1302464419
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0001",
+      "source": "彩度",
+      "target": "Saturation",
+      "status": "translated",
+      "source_hash": 2025596817
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0002",
+      "source": "コントラスト",
+      "target": "Contrast",
+      "status": "translated",
+      "source_hash": 1779009663
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0003",
+      "source": "影色",
+      "target": "Shadow Color",
+      "status": "translated",
+      "source_hash": 3535138586
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0004",
+      "source": "背景色",
+      "target": "Background Color",
+      "status": "translated",
+      "source_hash": 1331877795
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0005",
+      "source": "レンズフレアカラー",
+      "target": "Lens Flare Color",
+      "status": "translated",
+      "source_hash": 4158566598
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0006",
+      "source": "色",
+      "target": "Color",
+      "status": "translated",
+      "source_hash": 3849002792
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0007",
+      "source": "色温度",
+      "target": "Color Temperature",
+      "status": "translated",
+      "source_hash": 1574402125
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0008",
+      "source": "フレア - 色",
+      "target": "Flare - Color",
+      "status": "translated",
+      "source_hash": 95709211
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0009",
+      "source": "フレア - 強度",
+      "target": "Flare - Intensity",
+      "status": "translated",
+      "source_hash": 3171422078
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_001",
+      "source": "全般",
+      "target": "General",
+      "status": "translated",
+      "source_hash": 4048477800
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_0010",
+      "source": "フレア - 大きさ",
+      "target": "Flare - Size",
+      "status": "translated",
+      "source_hash": 212484202
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_002",
+      "source": "影 - 全体",
+      "target": "Shadow - Overall",
+      "status": "translated",
+      "source_hash": 3824906630
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_003",
+      "source": "ハイライト",
+      "target": "Highlight",
+      "status": "translated",
+      "source_hash": 1531385571
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_004",
+      "source": "アイドル",
+      "target": "Idol",
+      "status": "translated",
+      "source_hash": 3331337818
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_COLOR_005",
+      "source": "背景",
+      "target": "Background",
+      "status": "translated",
+      "source_hash": 2116831551
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0001",
+      "source": "絞り値",
+      "target": "Aperture",
+      "status": "translated",
+      "source_hash": 997003983
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0002",
+      "source": "焦点位置",
+      "target": "Focus Position",
+      "status": "translated",
+      "source_hash": 702070049
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0003",
+      "source": "ボケ量",
+      "target": "Blur Amount",
+      "status": "translated",
+      "source_hash": 2439305796
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0004",
+      "source": "ボケサイズ",
+      "target": "Blur Size",
+      "status": "translated",
+      "source_hash": 213115645
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0005",
+      "source": "焦点範囲",
+      "target": "Focus Range",
+      "status": "translated",
+      "source_hash": 3020916120
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0006",
+      "source": "強度",
+      "target": "Intensity",
+      "status": "translated",
+      "source_hash": 2797218422
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0007",
+      "source": "しきい値",
+      "target": "Threshold",
+      "status": "translated",
+      "source_hash": 503729427
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0008",
+      "source": "露出補正",
+      "target": "Exposure Comp.",
+      "status": "translated",
+      "source_hash": 1181048133
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0009",
+      "source": "拡散光 - 大きさ",
+      "target": "Diffuse Light - Size",
+      "status": "translated",
+      "source_hash": 4275649056
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_001",
+      "source": "被写界深度",
+      "target": "Depth of Field",
+      "status": "translated",
+      "source_hash": 1721197430
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0010",
+      "source": "ブルーム - 強度",
+      "target": "Bloom - Intensity",
+      "status": "translated",
+      "source_hash": 1333490996
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0011",
+      "source": "ブルーム - しきい値",
+      "target": "Bloom - Threshold",
+      "status": "translated",
+      "source_hash": 4157018705
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0012",
+      "source": "拡散光 - 強度 ",
+      "target": "Diffuse Light - Intensity",
+      "status": "translated",
+      "source_hash": 3849502143
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_0013",
+      "source": "大きさ",
+      "target": "Size",
+      "status": "translated",
+      "source_hash": 1573837530
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_004",
+      "source": "レンズフレア",
+      "target": "Lens Flare",
+      "status": "translated",
+      "source_hash": 1363776324
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_006",
+      "source": "色収差",
+      "target": "Chromatic Aberration",
+      "status": "translated",
+      "source_hash": 4215299023
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_007",
+      "source": "ノイズ",
+      "target": "Noise",
+      "status": "translated",
+      "source_hash": 1140604074
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_EFFECT_008",
+      "source": "ビネット",
+      "target": "Vignette",
+      "status": "translated",
+      "source_hash": 463416572
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0001",
+      "source": "ワイプ",
+      "target": "Wipe",
+      "status": "translated",
+      "source_hash": 367276253
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0002",
+      "source": "フレーム名",
+      "target": "Frame Name",
+      "status": "translated",
+      "source_hash": 122789683
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0003",
+      "source": "キャラレイヤー",
+      "target": "Character Layer",
+      "status": "translated",
+      "source_hash": 3220043862
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0004",
+      "source": "背景",
+      "target": "Background",
+      "status": "translated",
+      "source_hash": 574275823
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0005",
+      "source": "背景‐柄",
+      "target": "Background - Pattern",
+      "status": "translated",
+      "source_hash": 2592515978
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0006",
+      "source": "フレーム",
+      "target": "Frame",
+      "status": "translated",
+      "source_hash": 2285045860
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0007",
+      "source": "フレーム‐柄",
+      "target": "Frame - Pattern",
+      "status": "translated",
+      "source_hash": 814706433
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0008",
+      "source": "文字1‐影",
+      "target": "Text 1 - Shadow",
+      "status": "translated",
+      "source_hash": 1760329559
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0009",
+      "source": "カテゴリ",
+      "target": "Category",
+      "status": "translated",
+      "source_hash": 3494910002
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0010",
+      "source": "文字1‐アウトライン",
+      "target": "Text 1 - Outline",
+      "status": "translated",
+      "source_hash": 1643271974
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0011",
+      "source": "文字1",
+      "target": "Text 1",
+      "status": "translated",
+      "source_hash": 3645780035
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0012",
+      "source": "文字2‐影",
+      "target": "Text 2 - Shadow",
+      "status": "translated",
+      "source_hash": 3422265261
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0013",
+      "source": "文字2‐アウトライン",
+      "target": "Text 2 - Outline",
+      "status": "translated",
+      "source_hash": 1934096584
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0014",
+      "source": "文字2",
+      "target": "Text 2",
+      "status": "translated",
+      "source_hash": 4002463857
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0016",
+      "source": "ライン1",
+      "target": "Line 1",
+      "status": "translated",
+      "source_hash": 1150879994
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0017",
+      "source": "ライン2",
+      "target": "Line 2",
+      "status": "translated",
+      "source_hash": 4230311839
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0018",
+      "source": "ライン3",
+      "target": "Line 3",
+      "status": "translated",
+      "source_hash": 2756083657
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0019",
+      "source": "文字‐影",
+      "target": "Text - Shadow",
+      "status": "translated",
+      "source_hash": 486152364
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0020",
+      "source": "文字‐アウトライン",
+      "target": "Text - Outline",
+      "status": "translated",
+      "source_hash": 4017967301
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0021",
+      "source": "文字",
+      "target": "Text",
+      "status": "translated",
+      "source_hash": 1472280480
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0022",
+      "source": "柄1",
+      "target": "Pattern 1",
+      "status": "translated",
+      "source_hash": 1165269070
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0023",
+      "source": "柄2",
+      "target": "Pattern 2",
+      "status": "translated",
+      "source_hash": 4257808171
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_0024",
+      "source": "シルエット",
+      "target": "Silhouette",
+      "status": "translated",
+      "source_hash": 1612695442
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_CATEGORY_0001",
+      "source": "ベーシック",
+      "target": "Basic",
+      "status": "translated",
+      "source_hash": 2122571753
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_CATEGORY_0002",
+      "source": "スタンプ",
+      "target": "Stamp",
+      "status": "translated",
+      "source_hash": 1815506951
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_CATEGORY_0003",
+      "source": "アイドル1",
+      "target": "Idol 1",
+      "status": "translated",
+      "source_hash": 3565819746
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_CATEGORY_0004",
+      "source": "アイドル2",
+      "target": "Idol 2",
+      "status": "translated",
+      "source_hash": 1230843867
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_FRAME_CATEGORY_0005",
+      "source": "アイドル3",
+      "target": "Idol 3",
+      "status": "translated",
+      "source_hash": 4058073278
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_GUIDE_001",
+      "source": "全て初期値に戻す",
+      "target": "Reset All to Default",
+      "status": "translated",
+      "source_hash": 2204450846
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PALLET_0004",
+      "source": "透過",
+      "target": "Transparency",
+      "status": "translated",
+      "source_hash": 760505686
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PALLET_0005",
+      "source": "色相",
+      "target": "Hue",
+      "status": "translated",
+      "source_hash": 2515010099
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PALLET_0006",
+      "source": "彩度",
+      "target": "Saturation",
+      "status": "translated",
+      "source_hash": 2271063517
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PALLET_0007",
+      "source": "明度",
+      "target": "Brightness",
+      "status": "translated",
+      "source_hash": 1071762104
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_001",
+      "source": "プリセット",
+      "target": "Preset",
+      "status": "translated",
+      "source_hash": 1399131818
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_002",
+      "source": "ノワール",
+      "target": "Noir",
+      "status": "translated",
+      "source_hash": 1104191812
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_003",
+      "source": "セピア",
+      "target": "Sepia",
+      "status": "translated",
+      "source_hash": 4184655393
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_004",
+      "source": "ビビット",
+      "target": "Vivid",
+      "status": "translated",
+      "source_hash": 1690042008
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_005",
+      "source": "ルビー",
+      "target": "Ruby",
+      "status": "translated",
+      "source_hash": 3691485693
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_006",
+      "source": "サファイア",
+      "target": "Sapphire",
+      "status": "translated",
+      "source_hash": 3467785747
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_007",
+      "source": "アンバー",
+      "target": "Amber",
+      "status": "translated",
+      "source_hash": 1980649846
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_008",
+      "source": "エメラルド",
+      "target": "Emerald",
+      "status": "translated",
+      "source_hash": 778912032
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_009",
+      "source": "クリスタル",
+      "target": "Crystal",
+      "status": "translated",
+      "source_hash": 2530289221
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_010",
+      "source": "ルミナス",
+      "target": "Luminous",
+      "status": "translated",
+      "source_hash": 661875025
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_PRESET_011",
+      "source": "コミック",
+      "target": "Comic",
+      "status": "translated",
+      "source_hash": 2681146932
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TAB_0001",
+      "source": "PRESET",
+      "target": "PRESET",
+      "status": "translated",
+      "source_hash": 596131617
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TAB_0002",
+      "source": "FRAME",
+      "target": "FRAME",
+      "status": "translated",
+      "source_hash": 826118351
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TAB_0003",
+      "source": "COLOR",
+      "target": "COLOR",
+      "status": "translated",
+      "source_hash": 2306996138
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TAB_0004",
+      "source": "DOF",
+      "target": "DOF",
+      "status": "translated",
+      "source_hash": 341233427
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TAB_0005",
+      "source": "LIGHT",
+      "target": "LIGHT",
+      "status": "translated",
+      "source_hash": 2901059702
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TAB_0006",
+      "source": "LENS FLARE",
+      "target": "LENS FLARE",
+      "status": "translated",
+      "source_hash": 3193898904
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TAB_0007",
+      "source": "EFFECT",
+      "target": "EFFECT",
+      "status": "translated",
+      "source_hash": 115564797
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TARGET_001",
+      "source": "視点",
+      "target": "Viewpoint",
+      "status": "translated",
+      "source_hash": 3187739919
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TARGET_002",
+      "source": "距離",
+      "target": "Distance",
+      "status": "translated",
+      "source_hash": 2897519329
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_PHOTO_TARGET_003",
+      "source": "カメラ",
+      "target": "Camera",
+      "status": "translated",
+      "source_hash": 336119172
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_TEST00",
+      "source": "ＵＩ用テスト00",
+      "target": "UI Test 00",
+      "status": "translated",
+      "source_hash": 1834507417
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_TEST01",
+      "source": "ＵＩ用テスト01",
+      "target": "UI Test 01",
+      "status": "translated",
+      "source_hash": 3588504572
+    },
+    {
+      "namespace": "ST_In_UI",
+      "key": "TEXT_IN_UI_TEST02",
+      "source": "ＵＩ用テスト02",
+      "target": "UI Test 02",
+      "status": "translated",
+      "source_hash": 3344012306
+    }
+  ]
+}

@@ -1,0 +1,1560 @@
+{
+  "schema_version": 1,
+  "category": "out_md_stage_events_02",
+  "description": "Out_MD.locres [stage_events] part 2/4 (194 entries, 194 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1078",
+      "source": "三位一体のダンスステージ開催決定。\r\nキミたちのDanceでステージを沸かせろ！",
+      "target": "A trinity Dance stage begins!\r\nHeat up the stage with your Dance!",
+      "status": "translated",
+      "source_hash": 3168598893
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1079",
+      "source": "人は誰しも流儀＝スタイルを持っている。\r\nあなたのスタイル……アピールしてみて",
+      "target": "Everyone has their own way—their own style.\r\nShow us yours!",
+      "status": "translated",
+      "source_hash": 73440264
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1080",
+      "source": "アガる情報がもりだくさん！\r\nテンション爆アガりのゲストアイドル大募集",
+      "target": "Packed with hype-worthy news!\r\nGuest idols with sky-high energy wanted!",
+      "status": "translated",
+      "source_hash": 2689122606
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1081",
+      "source": "出演してくれるアイドルを大募集！\r\nアイドル業界に新しい楽園を築くのだ！",
+      "target": "Idols wanted for this show!\r\nLet's build a new paradise in the idol world!",
+      "status": "translated",
+      "source_hash": 418686539
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1082",
+      "source": "パフォーマーたちによる異種総合戦！\r\nDanceとVisualで相手を圧倒しろ！",
+      "target": "A cross-style battle of performers!\r\nOverwhelm them with Dance and Visual!",
+      "status": "translated",
+      "source_hash": 172034469
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1083",
+      "source": "夢は素敵なお姫様！\r\nそんなキミは、この指とーまれ！",
+      "target": "Dream of becoming a lovely princess!\r\nIf that's you, come join us!",
+      "status": "translated",
+      "source_hash": 3002953408
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1084",
+      "source": "ダンスの力で世界を１つに！\r\n一緒にダンスをする仲間を探しています！",
+      "target": "Unite the world through Dance!\r\nLooking for partners to dance with!",
+      "status": "translated",
+      "source_hash": 791303801
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1085",
+      "source": "４人組アイドルユニットの祭典。\r\nオーディションを勝ち上がるのは誰だ！？",
+      "target": "A festival for four-member idol units.\r\nWho'll make it through the Audition!?",
+      "status": "translated",
+      "source_hash": 2543202588
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1086",
+      "source": "乗車率１００％　話題のアーティスト勢ぞろい！\r\nこの番組に乗り遅れるな！",
+      "target": "100% capacity—all the hot artists are here!\r\nDon't miss this show!",
+      "status": "translated",
+      "source_hash": 2233704178
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1087",
+      "source": "今やアイドルは日本の代表者。\r\nグローバルな魅力を世界に見せつけろ",
+      "target": "Idols are Japan's representatives now.\r\nShow the world your global appeal!",
+      "status": "translated",
+      "source_hash": 1033894295
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1088",
+      "source": "当番組の出演者を絶賛募集します！\r\n輝くVisual★きらめきが決め手♪",
+      "target": "Now recruiting performers for this show!\r\nDazzling Visual★sparkle is the key♪",
+      "status": "translated",
+      "source_hash": 1711073729
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1089",
+      "source": "伝説のプレイリストを作成する。\r\nキミたちの楽曲を伝説に残そう！",
+      "target": "Let's create a legendary playlist.\r\nMake your songs into legends!",
+      "status": "translated",
+      "source_hash": 3711995556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1090",
+      "source": "ダンサブルなリズムイベント。\r\nイケてるDanceがチケット代わり",
+      "target": "A danceable rhythm event.\r\nYour cool Dance is your ticket!",
+      "status": "translated",
+      "source_hash": 1826800048
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1091",
+      "source": "混雑率１２０％　話題のアーティスト勢ぞろい！\r\nプレミアムチケットの争奪戦がはじまる",
+      "target": "120% capacity—all the hot artists are here!\r\nThe premium ticket rush begins!",
+      "status": "translated",
+      "source_hash": 3562972885
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1092",
+      "source": "歌手の歌手による歌手のための番組。\r\nキミたちは歌の力を信じているかい？",
+      "target": "A show by singers, for singers.\r\nDo you believe in the power of song?",
+      "status": "translated",
+      "source_hash": 3337292091
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1093",
+      "source": "当番組に出演してくれる、\r\n時代に流されないアイドルユニットを大募集",
+      "target": "We're recruiting idol units for this show\r\nwho won't get swept up in the times!",
+      "status": "translated",
+      "source_hash": 2119659102
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1094",
+      "source": "４人組アイドルユニットの祭典、再び。\r\n公開オーディションの参加者求ム！",
+      "target": "The four-member idol unit festival returns.\r\nParticipants wanted for the open Audition!",
+      "status": "translated",
+      "source_hash": 3816838887
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1095",
+      "source": "名前も仮、企画も仮、放送時間も仮。\r\nだからこそ、本物のアイドルが必要だ！！",
+      "target": "Name, plan, airtime—all provisional.\r\nThat's why we need real idols!!",
+      "status": "translated",
+      "source_hash": 1530671490
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1096",
+      "source": "３人いれば楽しさも喜びも3倍！\r\nじゃあ、パフォーマンスは何倍？",
+      "target": "Three makes fun and joy triple!\r\nSo how much better's the performance?",
+      "status": "translated",
+      "source_hash": 1233755756
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1097",
+      "source": "ごっちゃオーディションが開催決定。\r\nごっちゃメンバーから出場権をゲットしろ！",
+      "target": "A mash-up Audition is confirmed!\r\nGrab your spot from the motley crew!",
+      "status": "translated",
+      "source_hash": 4046846217
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1098",
+      "source": "それは個性が輝くカラフルな音楽祭。\r\nキミたちのカラーでステージを彩ってほしい",
+      "target": "A colorful music fest where personalities shine.\r\nPaint the stage with your own colors!",
+      "status": "translated",
+      "source_hash": 2841045343
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1099",
+      "source": "ポップさをとことん追求するライブイベント。\r\n弾ける魅力でアピールよろしく！",
+      "target": "A Live event all about pure pop energy!\r\nLet your bubbly charm shine through!",
+      "status": "translated",
+      "source_hash": 300584506
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1100",
+      "source": "天に輝くアイドルの１等星。\r\n向上心あふれるアイドルをお待ちしております",
+      "target": "The brightest star among heaven's idols.\r\nWe're waiting for idols with ambition!",
+      "status": "translated",
+      "source_hash": 3892877044
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1101",
+      "source": "まるで素敵な夢の中……。\r\n覚めない夢を一緒にいかが？",
+      "target": "It's like being in a lovely dream…\r\nHow about a dream that never ends?",
+      "status": "translated",
+      "source_hash": 1354035601
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1102",
+      "source": "今、世界はアイドルの歌を求めている。\r\nここは戦場。キミの歌声が武器となる",
+      "target": "The world is craving idol songs.\r\nThis is a battlefield—your voice is your weapon!",
+      "status": "translated",
+      "source_hash": 1107385983
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1103",
+      "source": "アイドルアワードがついに開幕。\r\nエントリーの後、オーディションを開催します",
+      "target": "The Idol Awards finally begin!\r\nAfter entry, an Audition will be held.",
+      "status": "translated",
+      "source_hash": 4206704922
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1104",
+      "source": "Visualを極めし者。その名はViの女神。\r\n参加者のVisualスペック、見せてもらうわ",
+      "target": "The master of Visual—the goddess of Vi.\r\nLet's see the contestants' Visual specs!",
+      "status": "translated",
+      "source_hash": 1735000483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1105",
+      "source": "アイドルの頂点を目指す……。\r\nその夢をキミたちの手で現実にしてみないか？",
+      "target": "Aim for the pinnacle of idols…\r\nWhy not make that dream come true yourselves?",
+      "status": "translated",
+      "source_hash": 3755370182
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1106",
+      "source": "真のダンスの価値、それは永久不変。\r\nキミたちのDanceにその資格はあるかな？",
+      "target": "True Dance value is eternal.\r\nDoes your Dance have what it takes?",
+      "status": "translated",
+      "source_hash": 3445868840
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1107",
+      "source": "甘い音楽に彩られたアイドルたちの社交場。\r\nそこのキミ、招待状は持っているかい？",
+      "target": "A social ball for idols, colored by sweet music.\r\nHey you—got your invitation?",
+      "status": "translated",
+      "source_hash": 1977593421
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1108",
+      "source": "美の女神たちによるファッションショー。\r\n海より生まれしVisualの化身、大募集！",
+      "target": "A fashion show by goddesses of beauty.\r\nBorn of the sea—Visual incarnate wanted!",
+      "status": "translated",
+      "source_hash": 767344155
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1109",
+      "source": "全国津々浦々からアイドルたちが大集合！\r\n参加希望者には厳正なオーディションあり",
+      "target": "Idols from every corner of the land unite!\r\nApplicants face a strict Audition!",
+      "status": "translated",
+      "source_hash": 2499860862
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1110",
+      "source": "天下一を決める伝統ある歌謡祭。\r\n全国のVocal自慢たちを募集します",
+      "target": "A historic song festival to crown the best.\r\nProud Vocalists from across the land wanted!",
+      "status": "translated",
+      "source_hash": 614635114
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1111",
+      "source": "シャッフルユニットによるスペシャルライブ。\r\n魅力あふれるアイドルたちをお待ちしています",
+      "target": "A special Live by shuffle units.\r\nWe're waiting for charming idols!",
+      "status": "translated",
+      "source_hash": 2619273487
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1112",
+      "source": "キャンディみたいにかわいい新番組。\r\n出演審査はキャンディみたいに甘くないぞ！",
+      "target": "A new show as sweet as candy.\r\nBut the Audition isn't as sweet as candy!",
+      "status": "translated",
+      "source_hash": 2393595617
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1113",
+      "source": "おもちゃ箱はいつだってドキドキワクワク……。\r\nそんな気持ちにさせてくれる出演者を募集中！",
+      "target": "A toy box is always full of thrills and chills…\r\nLooking for performers who bring that feeling!",
+      "status": "translated",
+      "source_hash": 907491716
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1114",
+      "source": "歌唱力と美を追求するアイドル番組。\r\nVocalとVisualの２つを重点的に審査します",
+      "target": "An idol show chasing singing and beauty.\r\nVocal and Visual are the main judging criteria.",
+      "status": "translated",
+      "source_hash": 2881487165
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1115",
+      "source": "疲れている現代人にエールを！\r\nキミたちの元気をわけてくれないか？",
+      "target": "Send cheers to tired modern folks!\r\nWon't you share your energy?",
+      "status": "translated",
+      "source_hash": 326919768
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1116",
+      "source": "光のシャワーを浴びて輝くカーニバル。\r\n踊れや踊れ！　ここはダンスの殿堂だ！",
+      "target": "A carnival aglow in a shower of light.\r\nDance, dance! This is the temple of Dance!",
+      "status": "translated",
+      "source_hash": 30001590
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1117",
+      "source": "そこはキラキラ輝く女子たちの聖地。\r\nキミのキラキラで世界をハッピーに！！",
+      "target": "A shrine for sparkling girls.\r\nMake the world happy with your sparkle!!",
+      "status": "translated",
+      "source_hash": 3111497427
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1118",
+      "source": "スターの頂点を目指す……。\r\nその夢をキミたちの手で現実にしてみないか？",
+      "target": "Aim for the pinnacle of stardom…\r\nWhy not make that dream come true yourselves?",
+      "status": "translated",
+      "source_hash": 3776364165
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1119",
+      "source": "ハートに火を灯せ！パレードには\r\n今を輝くアイドルが必要だ",
+      "target": "Ignite your heart! For this parade,\r\nwe need idols shining right now!",
+      "status": "translated",
+      "source_hash": 1504369120
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1120",
+      "source": "今日という１日はやがて伝説になる。\r\n当事者になるか傍観者になるかはキミの自由だ",
+      "target": "Today will become a legend.\r\nWhether you take part or watch is up to you.",
+      "status": "translated",
+      "source_hash": 2855113097
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1121",
+      "source": "メジャーアイドル向けのオーディションです。\r\nハイクラスなビジュアルが選考の決め手となります。",
+      "target": "An Audition for major idols.\r\nHigh-class Visuals decide the outcome.",
+      "status": "translated",
+      "source_hash": 311555820
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1122",
+      "source": "メジャーアイドル向けのオーディションです。\r\nハイクラスなビジュアルが選考の決め手となります。",
+      "target": "An Audition for major idols.\r\nHigh-class Visuals decide the outcome.",
+      "status": "translated",
+      "source_hash": 2382082
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1123",
+      "source": "メジャーアイドル向けの野外フェスです。歌の道を\r\n真っ直ぐ進む真摯さが勝敗を決めるとされています。",
+      "target": "An outdoor Fes for major idols. Sincerity in\r\npursuing the path of song decides the winner.",
+      "status": "translated",
+      "source_hash": 3096985191
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1124",
+      "source": "メジャーアイドル向けの野外フェスです。歌の道を\r\n真っ直ぐ進む真摯さが勝敗を決めるとされています。",
+      "target": "An outdoor Fes for major idols. Sincerity in\r\npursuing the path of song decides the winner.",
+      "status": "translated",
+      "source_hash": 625936094
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1125",
+      "source": "メジャーアイドル向けのフェスです。\r\nずば抜けたダンス技術、それが勝利へのパスポート。",
+      "target": "A Fes for major idols.\r\nOutstanding Dance skill is your passport to victory.",
+      "status": "translated",
+      "source_hash": 2649973179
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1126",
+      "source": "メジャーアイドル向けのフェスです。\r\nずば抜けたダンス技術、それが勝利へのパスポート。",
+      "target": "A Fes for major idols.\r\nOutstanding Dance skill is your passport to victory.",
+      "status": "translated",
+      "source_hash": 2403782229
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1127",
+      "source": "メジャーアイドル向けのフェスです。\r\n神の賜物とも言えるビジュアルを以て挑みましょう。",
+      "target": "A Fes for major idols.\r\nChallenge them with Visuals worthy of the gods!",
+      "status": "translated",
+      "source_hash": 939174192
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1128",
+      "source": "メジャーアイドル向けのフェスです。\r\n神の賜物とも言えるビジュアルを以て挑みましょう。",
+      "target": "A Fes for major idols.\r\nChallenge them with Visuals worthy of the gods!",
+      "status": "translated",
+      "source_hash": 1872345446
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1129",
+      "source": "ダミー\r\n平日ステージ",
+      "target": "Dummy\r\nWeekday Stage",
+      "status": "translated",
+      "source_hash": 3609583107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1130",
+      "source": "ダミー\r\n平日ステージ",
+      "target": "Dummy\r\nWeekday Stage",
+      "status": "translated",
+      "source_hash": 1720160535
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1131",
+      "source": "はじまりの祭典、開催！",
+      "target": "The festival of new beginnings kicks off!",
+      "status": "translated",
+      "source_hash": 3728471666
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1132",
+      "source": "アイドル同士の熾烈な戦いに刮目せよ！\r\n今回のバトルテーマはVocalだ！",
+      "target": "Behold the fierce battle between idols!\r\nThis battle's theme is Vocal!",
+      "status": "translated",
+      "source_hash": 3431881116
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1133",
+      "source": "HELLO！　聞こえていますか？\r\n本日はハロー☆マッチを開催します",
+      "target": "HELLO! Can you hear me?\r\nToday we're holding a Hello☆Match!",
+      "status": "translated",
+      "source_hash": 1949449977
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1134",
+      "source": "金色のステージで少女たちが舞ひ踊る。\r\n踊り手のDanceの力が問われる",
+      "target": "Girls dance upon a golden stage.\r\nTheir Dance is put to the test.",
+      "status": "translated",
+      "source_hash": 3924100672
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1135",
+      "source": "３人組のフェス、ここに開催！\r\nパフォーマンスでフロアを沸かせ！",
+      "target": "A three-member Fes starts here!\r\nBring the floor to life with your performance!",
+      "status": "translated",
+      "source_hash": 1364812069
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1136",
+      "source": "勝負はいつだって甘酸っぱい。\r\nVisualを磨いて勝利を目指せ！",
+      "target": "Every showdown is bittersweet.\r\nPolish your Visual and go for victory!",
+      "status": "translated",
+      "source_hash": 1139592907
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1137",
+      "source": "ドカーンと一発！　号砲が戦いの合図！",
+      "target": "BOOM! The starting gun signals the battle!",
+      "status": "translated",
+      "source_hash": 4216367534
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1138",
+      "source": "アイドルユニットは歌でぶつかり合う。\r\nこの戦いの鍵となるのはVocal力だ！",
+      "target": "Idol units clash through song.\r\nThe key to this battle is Vocal power!",
+      "status": "translated",
+      "source_hash": 2738076152
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1139",
+      "source": "魅力という武器で、\r\n可憐で過酷な闘技場を勝ち抜け！",
+      "target": "Armed with charm,\r\nfight your way through this lovely, brutal arena!",
+      "status": "translated",
+      "source_hash": 462413469
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1140",
+      "source": "いざ、輝かしい未来へ！\r\nVocalとVisualの力を信じて！",
+      "target": "Now, toward a brilliant future!\r\nTrust in the power of Vocal and Visual!",
+      "status": "translated",
+      "source_hash": 1816303630
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1141",
+      "source": "今年もやってきた太陽の祭典！\r\n太陽よりも熱く、ステージを盛り上げろ！",
+      "target": "The sun festival returns this year!\r\nHotter than the sun—heat up that stage!",
+      "status": "translated",
+      "source_hash": 3573481323
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1142",
+      "source": "４人組のフェスがやってきた！\r\n勝負の決め手となるのはDanceだ！",
+      "target": "The four-member Fes is here!\r\nDance decides the winner!",
+      "status": "translated",
+      "source_hash": 3326824581
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1143",
+      "source": "とっておきの笑顔が勝利条件。\r\n観客たちに笑顔をプレゼントしよう！",
+      "target": "Your best smile is the key to victory.\r\nGive the audience a gift of smiles!",
+      "status": "translated",
+      "source_hash": 2130130912
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1144",
+      "source": "勝利とは掴み取るもの！\r\nVocalとDanceが戦いの決め手だ！",
+      "target": "Victory is something you seize!\r\nVocal and Dance decide the fight!",
+      "status": "translated",
+      "source_hash": 3810529113
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1145",
+      "source": "歌と踊りで作り上げる魔法のキッス。\r\n観客たちはそのキッスの魔力でトリコになる",
+      "target": "A magical kiss made of song and dance.\r\nThe audience falls under its spell.",
+      "status": "translated",
+      "source_hash": 1536976956
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1146",
+      "source": "可愛いをテーマにしたフェスの幕開けだ。\r\nキミたちのVisualを見せつけろ！",
+      "target": "A Fes themed around cuteness begins!\r\nShow off your Visual!",
+      "status": "translated",
+      "source_hash": 1227474898
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1147",
+      "source": "キミたちの歌声は永遠に響き渡る。\r\nどこまでも続く、あの空のように……",
+      "target": "Your songs will echo for all eternity.\r\nLike that sky stretching on forever…",
+      "status": "translated",
+      "source_hash": 4053115063
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1148",
+      "source": "黄金の三角形、３人組のフェス開催！\r\n観客たちの熱狂よ、天まで届け！",
+      "target": "A golden triangle—a three-member Fes!\r\nLet the crowd's fever reach the heavens!",
+      "status": "translated",
+      "source_hash": 2851516641
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1149",
+      "source": "同じ夢をもつ者同士、戦いは避けられない。\r\n少女たちの青春は衝突する！！",
+      "target": "Those who share a dream cannot avoid battle.\r\nThe girls' youth collides!!",
+      "status": "translated",
+      "source_hash": 290117508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1150",
+      "source": "幾重にも重なる歌声で、観客を圧倒しろ！\r\nVocalの力が、勝利への道しるべだ",
+      "target": "Layer your voices to overwhelm the crowd!\r\nVocal power points the way to victory.",
+      "status": "translated",
+      "source_hash": 2699597968
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1151",
+      "source": "トップアイドルへの登竜門。\r\nこのフェスの勝者が次世代の昇り竜となる！",
+      "target": "The gateway to top-idol status.\r\nThe winner of this Fes becomes the next rising dragon!",
+      "status": "translated",
+      "source_hash": 408223733
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1152",
+      "source": "シナモン・ティーパーティーへようこそ。\r\n女子のお茶会は、いつだって戦場ですわよ？",
+      "target": "Welcome to the Cinnamon Tea Party.\r\nA girls' tea party is always a battlefield, isn't it?",
+      "status": "translated",
+      "source_hash": 182538267
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1153",
+      "source": "全国のフェスが一同に会するイベント。\r\n会場を一番沸かせるユニットはどこだ？",
+      "target": "An event where Fes from all over gather.\r\nWhich unit will bring the house down?",
+      "status": "translated",
+      "source_hash": 2992453502
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1154",
+      "source": "電子の妖精たちが舞い踊る。\r\n持ち前のVocalとVisualで戦い抜け！",
+      "target": "Electronic fairies dance and twirl.\r\nFight to the end with your Vocal and Visual!",
+      "status": "translated",
+      "source_hash": 797577159
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1155",
+      "source": "胸がときめく実行ファイル。\r\nワンクリックでバトルスタート！",
+      "target": "A heart-pounding executable file.\r\nOne click and the battle starts!",
+      "status": "translated",
+      "source_hash": 2536925346
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1156",
+      "source": "骨の髄からビリっとくるような、\r\n圧倒的なVisualで観客を酔わせろ！",
+      "target": "A shock that runs down to your bones—\r\nintoxicate the crowd with overwhelming Visual!",
+      "status": "translated",
+      "source_hash": 2240005964
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1157",
+      "source": "３つの個性をひとつに！３人組のフェス開催！\r\n戦いのステージの幕があがる！",
+      "target": "Three personalities as one! A three-member Fes!\r\nThe battle stage's curtain rises!",
+      "status": "translated",
+      "source_hash": 1027579945
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1158",
+      "source": "４人組のフェスがパワーアップ！\r\nVocalとDanceでしのぎを削れ！",
+      "target": "The four-member Fes powers up!\r\nClash blades with Vocal and Dance!",
+      "status": "translated",
+      "source_hash": 1700573311
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1159",
+      "source": "そのフェスには光の雨が降り注ぐ……。\r\n光の雨の中、２組のユニットは激突する！",
+      "target": "A rain of light pours over this Fes…\r\nWithin it, two units clash!",
+      "status": "translated",
+      "source_hash": 3722499866
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1160",
+      "source": "美しい歌声で、観客たちを盛り上げろ！\r\n今、キミたちのVocalの力が試される",
+      "target": "Fire up the crowd with a beautiful voice!\r\nNow your Vocal power is put to the test.",
+      "status": "translated",
+      "source_hash": 778542963
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1161",
+      "source": "そこはステージ？　いやいや違う。\r\n幸せがギュッと詰まった小旅行だ！",
+      "target": "Is that a stage? No, no, not at all.\r\nIt's a little trip packed with happiness!",
+      "status": "translated",
+      "source_hash": 2530998294
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1162",
+      "source": "その可愛さ、地球外！？\r\nVocalとVisualで人類をノックアウト！",
+      "target": "That cuteness is out of this world!?\r\nKnock out humanity with Vocal and Visual!",
+      "status": "translated",
+      "source_hash": 2221823992
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1163",
+      "source": "砲弾に魅力をつめこんで、\r\nアイドル同士がバズーカーをぶっ放す！",
+      "target": "Pack your charm into the shells—\r\nidols fire bazookas at each other!",
+      "status": "translated",
+      "source_hash": 1020407965
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1164",
+      "source": "ダンスバトルは新世代へ突入。\r\nイケてるDanceでハートに火をつけろ",
+      "target": "The Dance battle enters a new generation.\r\nSet hearts ablaze with your cool Dance!",
+      "status": "translated",
+      "source_hash": 2701461540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1165",
+      "source": "アイドルを縛るものは何もない。\r\nあらゆる手を使って、ライバルに打ち勝て！",
+      "target": "Nothing holds idols back.\r\nUse every trick to beat your rival!",
+      "status": "translated",
+      "source_hash": 431583041
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1166",
+      "source": "４人組のフェスの最終形態！\r\n勝負の決め手は、Visualだ！",
+      "target": "The ultimate four-member Fes!\r\nVisual decides the winner!",
+      "status": "translated",
+      "source_hash": 185385135
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1167",
+      "source": "シュワっと染み入るパフォーマンスで、\r\n観客たちの心を泡立てろ",
+      "target": "With a performance that tingles and fizzes,\r\nwhip the audience's hearts into a frenzy!",
+      "status": "translated",
+      "source_hash": 3014698954
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1168",
+      "source": "２組のアイドルが豊かな旋律で競い合う！\r\n勝負を左右するのはVocalの力だ",
+      "target": "Two idols compete with rich melodies!\r\nVocal power decides the match.",
+      "status": "translated",
+      "source_hash": 3956520860
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1169",
+      "source": "次世代の女王を決める戦いがここに！\r\nオーディエンスよ、どちらを選ぶ？",
+      "target": "The battle for the next-generation queen begins!\r\nAudience, which one do you choose?",
+      "status": "translated",
+      "source_hash": 1399836921
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1170",
+      "source": "アイドルのために鐘は鳴る？\r\nキミたちのVocalとDanceに期待する！",
+      "target": "Do the bells toll for idols?\r\nWe're counting on your Vocal and Dance!",
+      "status": "translated",
+      "source_hash": 3805126637
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1171",
+      "source": "２組のアイドルたちの決選投票がはじまる。\r\n投票率１０００％！　勝者はどっちだ！？",
+      "target": "The runoff vote between two idols begins.\r\nTurnout: 1000%! Who wins!?",
+      "status": "translated",
+      "source_hash": 1517418632
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1172",
+      "source": "アイドルユニットが美を巡って火花を散らす！\r\n磨きに磨いたVisualを見せつけろ！",
+      "target": "Idol units spark clashes over beauty!\r\nShow off your polished-to-perfection Visual!",
+      "status": "translated",
+      "source_hash": 1220826982
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1173",
+      "source": "熾烈な戦いを征して、\r\n勝利のファンファーレを響かせろ！",
+      "target": "Conquer the fierce battle,\r\nand let the victory fanfare ring out!",
+      "status": "translated",
+      "source_hash": 4034408451
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1174",
+      "source": "白ウサギに連れられて、やってきたのは音楽祭。\r\nVocalとVisualでライバルに差をつけろ！",
+      "target": "Led by a white rabbit, we arrive at a music fest.\r\nUse Vocal and Visual to outshine your rival!",
+      "status": "translated",
+      "source_hash": 1840187578
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1175",
+      "source": "純白の手袋は投げられた。今よりここは決闘場。\r\n武器となるのはオーディエンスの声援だ",
+      "target": "The white glove is thrown—this is a duel.\r\nYour weapon: the audience's cheers.",
+      "status": "translated",
+      "source_hash": 3574820831
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1176",
+      "source": "愛らしさ全開！　観客たちをノックアウト！\r\nキミのDanceテクで、ステージをアゲろ！",
+      "target": "Cuteness at full blast! Knock out the crowd!\r\nRaise the roof with your Dance skills!",
+      "status": "translated",
+      "source_hash": 3349594161
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1177",
+      "source": "３人組フェスの最高峰！\r\nかつてない熱狂の祭典がここに！",
+      "target": "The pinnacle of three-member Fes!\r\nAn unprecedented festival of hype is here!",
+      "status": "translated",
+      "source_hash": 2132453204
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1178",
+      "source": "光の海を泳ぐマーメイドたちの競演。\r\nDanceとVisualで観客たちを魅了しろ",
+      "target": "Mermaids swimming in a sea of light, together.\r\nCaptivate the crowd with Dance and Visual.",
+      "status": "translated",
+      "source_hash": 662288130
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1179",
+      "source": "少女たちには地球はもう狭い。\r\n宇宙を目指す第一歩を、ここに刻め！",
+      "target": "Earth's too small for these girls now.\r\nCarve the first step toward the cosmos here!",
+      "status": "translated",
+      "source_hash": 2680541287
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1180",
+      "source": "アイドルたちのダンスはここに極まる。\r\n生半可なDanceじゃ、生き残ることはできない",
+      "target": "Idol Dance reaches its peak here.\r\nHalf-hearted Dance won't survive.",
+      "status": "translated",
+      "source_hash": 1005423937
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1181",
+      "source": "ワンダーランドのお祭りがやってくる。\r\nメドレー楽曲でおもてなしだ",
+      "target": "Wonderland's festival is coming.\r\nWe'll entertain you with Medley songs!",
+      "status": "translated",
+      "source_hash": 2203183652
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1182",
+      "source": "デルタライトアリーナのメドレーライブ。\r\nその３曲は、あなたの心を奪い去る",
+      "target": "A Medley Live at the Delta Light Arena.\r\nThose three songs will steal your heart.",
+      "status": "translated",
+      "source_hash": 2447656394
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1183",
+      "source": "突然のメドレーライブ！\r\nそれはもっとも嬉しい不意打ちだった",
+      "target": "A surprise Medley Live!\r\nThe most welcome surprise of all.",
+      "status": "translated",
+      "source_hash": 693641903
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1184",
+      "source": "箱の中身はなんだろう？\r\n空けてビックリ！　メドレーライブ！",
+      "target": "What's inside the box?\r\nOpen it and surprise—a Medley Live!",
+      "status": "translated",
+      "source_hash": 3029277206
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1185",
+      "source": "メドレー楽曲でおもてなし♪\r\nうるとら高まるワンダーランドへようこそ！",
+      "target": "Entertainment with Medley songs♪\r\nWelcome to an ultra-hyped Wonderland!",
+      "status": "translated",
+      "source_hash": 204701043
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1186",
+      "source": "デルタライトアリーナのメドレーライブ。\r\nそこは情熱と感動に支配されたデルタ地帯",
+      "target": "A Medley Live at the Delta Light Arena.\r\nA delta zone ruled by passion and emotion.",
+      "status": "translated",
+      "source_hash": 512152221
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1187",
+      "source": "ゴールデンメンバーによるメドレーライブ。\r\nオーディション参加者を大募集！",
+      "target": "A Medley Live by the golden members.\r\nAudition participants wanted!",
+      "status": "translated",
+      "source_hash": 2788865528
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1188",
+      "source": "夢の一夜を彩るのはキミだ！　メドレーライブの\r\nオーディション参加者を大募集！",
+      "target": "You color the night of dreams! A Medley Live\r\nAudition is looking for participants!",
+      "status": "translated",
+      "source_hash": 4267287982
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1189",
+      "source": "七色の輝きを繋げるステージを開催！\r\nメドレーライブの参加者よ、ここに集まれ！",
+      "target": "A stage linking seven colors of shine!\r\nMedley Live participants, gather here!",
+      "status": "translated",
+      "source_hash": 1189462731
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1190",
+      "source": "ここは新世代のアイドルたちの宝の山。\r\nメドレーライブ、エントリー開始！",
+      "target": "This is a treasure trove of new-generation idols.\r\nMedley Live entries are open!",
+      "status": "translated",
+      "source_hash": 4148661727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1191",
+      "source": "トップアイドルによる革新のメドレーライブ！\r\nキミの応募が、ステージを変える！",
+      "target": "An innovative Medley Live by top idols!\r\nYour entry will change the stage!",
+      "status": "translated",
+      "source_hash": 1341909690
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1192",
+      "source": "究極のメドレーライブを目指して！\r\n歴史の１ページに、キミの名前を残さないか？",
+      "target": "Aim for the ultimate Medley Live!\r\nWhy not write your name in history?",
+      "status": "translated",
+      "source_hash": 1565410644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1193",
+      "source": "魔王はステージに降り立った。\r\n心して聞け、その名はミス・アンゴルモア！",
+      "target": "The Demon Lord has descended upon the stage.\r\nListen well—her name is Miss Angolmois!",
+      "status": "translated",
+      "source_hash": 3857850929
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1194",
+      "source": "魔王は大魔王となり、ステージへ\r\n新たなる力が立ちふさがる！",
+      "target": "The Demon Lord becomes the Great Demon Lord—\r\na new power blocks the stage!",
+      "status": "translated",
+      "source_hash": 2015697544
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1195",
+      "source": "秘められしミス・アンゴルモアの\r\n真なる力が覚醒する！",
+      "target": "The hidden, true power of\r\nMiss Angolmois awakens!",
+      "status": "translated",
+      "source_hash": 3231284717
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1196",
+      "source": "スケールアップ！ミス・アンゴルモア！！\r\nその歌声はソラをも突き抜ける！",
+      "target": "Scale up! Miss Angolmois!!\r\nHer voice pierces even the sky!",
+      "status": "translated",
+      "source_hash": 3526152707
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1197",
+      "source": "ミス・アンゴルモア本気だす！\r\nキミは何を目撃する！？",
+      "target": "Miss Angolmois goes all out!\r\nWhat will you witness!?",
+      "status": "translated",
+      "source_hash": 1787868518
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1198",
+      "source": "その戦いの光芒は、無限の色彩の輝き\r\nアイドルファンたちよ、その結末に刮目せよ！",
+      "target": "That battle's radiance, a glow of infinite colors—\r\nidol fans, witness the conclusion!",
+      "status": "translated",
+      "source_hash": 854828336
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1199",
+      "source": "玲音、新たなる挑戦のフェス！\r\n彼女の新たなる扉が開かれる！",
+      "target": "Leon's Fes of new challenges!\r\nA new door opens for her!",
+      "status": "translated",
+      "source_hash": 2320482901
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1200",
+      "source": "玲音、さらなる挑戦のソロライブ！\r\n彼女の新たなる可能性が開花する！",
+      "target": "Leon's Solo Live of further challenges!\r\nNew possibilities bloom for her!",
+      "status": "translated",
+      "source_hash": 2677425156
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1201",
+      "source": "玲音、自分への挑戦のソロライブ！\r\n彼女の中に眠る秘められた力が目覚める！",
+      "target": "Leon's Solo Live—a challenge to herself!\r\nThe hidden power within her awakens!",
+      "status": "translated",
+      "source_hash": 657072993
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1202",
+      "source": "玲音、終わりなき挑戦のフェス！\r\n自分らしさを探す旅、たどり着いた先は…",
+      "target": "Leon's Fes of endless challenges!\r\nHer journey to find herself leads to…",
+      "status": "translated",
+      "source_hash": 899648655
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1203",
+      "source": "旬のアイドルから、隠れている原石まで\r\n実力派女性シンガーを紹介する番組です",
+      "target": "From today's top idols to hidden gems,\r\nthis show introduces talented female singers.",
+      "status": "translated",
+      "source_hash": 2367941610
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1204",
+      "source": "アイドルとアイドルの真剣勝負！\r\nはたして生き残る者は…",
+      "target": "A dead-serious duel between idols!\r\nWho will survive…?",
+      "status": "translated",
+      "source_hash": 284480339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1205",
+      "source": "詩花、待望のソロライブ！\r\nスケールの大きなパフォーマンスに注目！",
+      "target": "Shika's long-awaited Solo Live!\r\nWatch for a performance on a grand scale!",
+      "status": "translated",
+      "source_hash": 2823337014
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1206",
+      "source": "アイドル・サバイバルの歴代王者が集結！\r\nはたして最後にステージに立っている者は…",
+      "target": "Idol Survival champions gather!\r\nWho stands on the stage last…?",
+      "status": "translated",
+      "source_hash": 3137149912
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1207",
+      "source": "亜夜、待望のソロライブ！\r\n期待の超新星、その輝きを見逃すな！",
+      "target": "Aya's long-awaited Solo Live!\r\nDon't miss the shine of this rising supernova!",
+      "status": "translated",
+      "source_hash": 37846205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1208",
+      "source": "旬のアイドルが日本全国を巡りながら熱唱！\r\n歌の力で旅先の良さを知る、新感覚の旅番組です",
+      "target": "Hot idols tour Japan, singing their hearts out!\r\nA travel show that finds a place's charm in song.",
+      "status": "translated",
+      "source_hash": 1512205547
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1209",
+      "source": "アイドル達が集う闘技場へようこそ\r\n勝っても負けても、残せツメアト！",
+      "target": "Welcome to the arena where idols gather.\r\nWin or lose, leave your mark!",
+      "status": "translated",
+      "source_hash": 3802008462
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1210",
+      "source": "ツメアト・コロシアムで、数多くのツメアトを\r\n残してきたアイドル達による頂上決戦、開幕！",
+      "target": "At the Tsumeato Coliseum, a final showdown\r\nbetween idols who've left countless marks begins!",
+      "status": "translated",
+      "source_hash": 1396458650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_1211",
+      "source": "季節は巡り、また春がやってきた！\r\nどこまでも走り続けるアイドル達から目を離すな！",
+      "target": "The seasons turn, and spring is here again!\r\nDon't take your eyes off the idols who keep running!",
+      "status": "translated",
+      "source_hash": 3951043583
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2001",
+      "source": "北東ブロック１で開催される\r\n青森ステージです",
+      "target": "Held in Northeast Block 1.\r\nThis is the Aomori Stage!",
+      "status": "translated",
+      "source_hash": 3805874444
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2002",
+      "source": "北東ブロック１で開催される\r\n秋田ステージです",
+      "target": "Held in Northeast Block 1.\r\nThis is the Akita Stage!",
+      "status": "translated",
+      "source_hash": 4033652450
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2003",
+      "source": "北東ブロック１で開催される\r\n山形ステージです",
+      "target": "Held in Northeast Block 1.\r\nThis is the Yamagata Stage!",
+      "status": "translated",
+      "source_hash": 1221640583
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2004",
+      "source": "北東ブロック１で開催される\r\n北海道ステージです",
+      "target": "Held in Northeast Block 1.\r\nThis is the Hokkaido Stage!",
+      "status": "translated",
+      "source_hash": 3574069566
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2005",
+      "source": "北東ブロック２で開催される\r\n岩手ステージです",
+      "target": "Held in Northeast Block 2.\r\nThis is the Iwate Stage!",
+      "status": "translated",
+      "source_hash": 1841012315
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2006",
+      "source": "北東ブロック２で開催される\r\n福島ステージです",
+      "target": "Held in Northeast Block 2.\r\nThis is the Fukushima Stage!",
+      "status": "translated",
+      "source_hash": 2131636661
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2007",
+      "source": "北東ブロック２で開催される\r\n茨城ステージです",
+      "target": "Held in Northeast Block 2.\r\nThis is the Ibaraki Stage!",
+      "status": "translated",
+      "source_hash": 3350353616
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2008",
+      "source": "北東ブロック２で開催される\r\n宮城ステージです",
+      "target": "Held in Northeast Block 2.\r\nThis is the Miyagi Stage!",
+      "status": "translated",
+      "source_hash": 2681292422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2009",
+      "source": "南ブロック１で開催される\r\n大分ステージです",
+      "target": "Held in South Block 1.\r\nThis is the Oita Stage!",
+      "status": "translated",
+      "source_hash": 661463523
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2010",
+      "source": "南ブロック１で開催される\r\n熊本ステージです",
+      "target": "Held in South Block 1.\r\nThis is the Kumamoto Stage!",
+      "status": "translated",
+      "source_hash": 2530176759
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2011",
+      "source": "南ブロック１で開催される\r\n宮崎ステージです",
+      "target": "Held in South Block 1.\r\nThis is the Miyazaki Stage!",
+      "status": "translated",
+      "source_hash": 779291026
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2012",
+      "source": "南ブロック１で開催される\r\n福岡ステージです",
+      "target": "Held in South Block 1.\r\nThis is the Fukuoka Stage!",
+      "status": "translated",
+      "source_hash": 1019651708
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2013",
+      "source": "南ブロック２で開催される\r\n佐賀ステージです",
+      "target": "Held in South Block 2.\r\nThis is the Saga Stage!",
+      "status": "translated",
+      "source_hash": 2222637337
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2014",
+      "source": "南ブロック２で開催される\r\n鹿児島ステージです",
+      "target": "Held in South Block 2.\r\nThis is the Kagoshima Stage!",
+      "status": "translated",
+      "source_hash": 430832032
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2015",
+      "source": "南ブロック２で開催される\r\n沖縄ステージです",
+      "target": "Held in South Block 2.\r\nThis is the Okinawa Stage!",
+      "status": "translated",
+      "source_hash": 2702286533
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2016",
+      "source": "南ブロック２で開催される\r\n長崎ステージです",
+      "target": "Held in South Block 2.\r\nThis is the Nagasaki Stage!",
+      "status": "translated",
+      "source_hash": 3013882155
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2017",
+      "source": "上方ブロック１で開催される\r\n奈良ステージです",
+      "target": "Held in Kamigata Block 1.\r\nThis is the Nara Stage!",
+      "status": "translated",
+      "source_hash": 186144334
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2018",
+      "source": "上方ブロック１で開催される\r\n和歌山ステージです",
+      "target": "Held in Kamigata Block 1.\r\nThis is the Wakayama Stage!",
+      "status": "translated",
+      "source_hash": 1400587800
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2019",
+      "source": "上方ブロック１で開催される\r\n三重ステージです",
+      "target": "Held in Kamigata Block 1.\r\nThis is the Mie Stage!",
+      "status": "translated",
+      "source_hash": 3955695997
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2020",
+      "source": "上方ブロック１で開催される\r\n大阪ステージです",
+      "target": "Held in Kamigata Block 1.\r\nThis is the Osaka Stage!",
+      "status": "translated",
+      "source_hash": 406874388
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2021",
+      "source": "上方ブロック２で開催される\r\n滋賀ステージです",
+      "target": "Held in Kamigata Block 2.\r\nThis is the Shiga Stage!",
+      "status": "translated",
+      "source_hash": 2700873329
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2022",
+      "source": "上方ブロック２で開催される\r\n兵庫ステージです",
+      "target": "Held in Kamigata Block 2.\r\nThis is the Hyogo Stage!",
+      "status": "translated",
+      "source_hash": 2991169951
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2023",
+      "source": "上方ブロック２で開催される\r\n岡山ステージです",
+      "target": "Held in Kamigata Block 2.\r\nThis is the Okayama Stage!",
+      "status": "translated",
+      "source_hash": 183879418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2024",
+      "source": "上方ブロック２で開催される\r\n京都ステージです",
+      "target": "Held in Kamigata Block 2.\r\nThis is the Kyoto Stage!",
+      "status": "translated",
+      "source_hash": 2535652931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2025",
+      "source": "西ブロック１で開催される\r\n鳥取ステージです",
+      "target": "Held in West Block 1.\r\nThis is the Tottori Stage!",
+      "status": "translated",
+      "source_hash": 798923046
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2026",
+      "source": "西ブロック１で開催される\r\n島根ステージです",
+      "target": "Held in West Block 1.\r\nThis is the Shimane Stage!",
+      "status": "translated",
+      "source_hash": 1026242248
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2027",
+      "source": "西ブロック１で開催される\r\n山口ステージです",
+      "target": "Held in West Block 1.\r\nThis is the Yamaguchi Stage!",
+      "status": "translated",
+      "source_hash": 2241286573
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2028",
+      "source": "西ブロック１で開催される\r\n広島ステージです",
+      "target": "Held in West Block 1.\r\nThis is the Hiroshima Stage!",
+      "status": "translated",
+      "source_hash": 3723772411
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2029",
+      "source": "西ブロック２で開催される\r\n高知ステージです",
+      "target": "Held in West Block 2.\r\nThis is the Kochi Stage!",
+      "status": "translated",
+      "source_hash": 1699227294
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2030",
+      "source": "西ブロック２で開催される\r\n徳島ステージです",
+      "target": "Held in West Block 2.\r\nThis is the Tokushima Stage!",
+      "status": "translated",
+      "source_hash": 3572132234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2031",
+      "source": "西ブロック２で開催される\r\n香川ステージです",
+      "target": "Held in West Block 2.\r\nThis is the Kagawa Stage!",
+      "status": "translated",
+      "source_hash": 1817579247
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2032",
+      "source": "西ブロック２で開催される\r\n愛媛ステージです",
+      "target": "Held in West Block 2.\r\nThis is the Ehime Stage!",
+      "status": "translated",
+      "source_hash": 2128847105
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2033",
+      "source": "中央ブロック１で開催される\r\n新潟ステージです",
+      "target": "Held in Central Block 1.\r\nThis is the Niigata Stage!",
+      "status": "translated",
+      "source_hash": 3328165476
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2034",
+      "source": "中央ブロック１で開催される\r\n長野ステージです",
+      "target": "Held in Central Block 1.\r\nThis is the Nagano Stage!",
+      "status": "translated",
+      "source_hash": 1535704797
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2035",
+      "source": "中央ブロック１で開催される\r\n静岡ステージです",
+      "target": "Held in Central Block 1.\r\nThis is the Shizuoka Stage!",
+      "status": "translated",
+      "source_hash": 3811875256
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2036",
+      "source": "中央ブロック１で開催される\r\n愛知ステージです",
+      "target": "Held in Central Block 1.\r\nThis is the Aichi Stage!",
+      "status": "translated",
+      "source_hash": 4051777110
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2037",
+      "source": "中央ブロック２で開催される\r\n岐阜ステージです",
+      "target": "Held in Central Block 2.\r\nThis is the Gifu Stage!",
+      "status": "translated",
+      "source_hash": 1228755251
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2038",
+      "source": "中央ブロック２で開催される\r\n福井ステージです",
+      "target": "Held in Central Block 2.\r\nThis is the Fukui Stage!",
+      "status": "translated",
+      "source_hash": 291389797
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2039",
+      "source": "中央ブロック２で開催される\r\n富山ステージです",
+      "target": "Held in Central Block 2.\r\nThis is the Toyama Stage!",
+      "status": "translated",
+      "source_hash": 2850170368
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2040",
+      "source": "中央ブロック２で開催される\r\n石川ステージです",
+      "target": "Held in Central Block 2.\r\nThis is the Ishikawa Stage!",
+      "status": "translated",
+      "source_hash": 3727646867
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2041",
+      "source": "首都ブロック１で開催される\r\n群馬ステージです",
+      "target": "Held in Capital Block 1.\r\nThis is the Gunma Stage!",
+      "status": "translated",
+      "source_hash": 1720911862
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2042",
+      "source": "首都ブロック１で開催される\r\n神奈川ステージです",
+      "target": "Held in Capital Block 1.\r\nThis is the Kanagawa Stage!",
+      "status": "translated",
+      "source_hash": 1948690456
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2043",
+      "source": "首都ブロック１で開催される\r\n山梨ステージです",
+      "target": "Held in Capital Block 1.\r\nThis is the Yamanashi Stage!",
+      "status": "translated",
+      "source_hash": 3432697725
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2044",
+      "source": "首都ブロック１で開催される\r\n東京Ａステージです",
+      "target": "Held in Capital Block 1.\r\nThis is the Tokyo A Stage!",
+      "status": "translated",
+      "source_hash": 1364064196
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2045",
+      "source": "首都ブロック２で開催される\r\n千葉ステージです",
+      "target": "Held in Capital Block 2.\r\nThis is the Chiba Stage!",
+      "status": "translated",
+      "source_hash": 3924922529
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2046",
+      "source": "首都ブロック２で開催される\r\n栃木ステージです",
+      "target": "Held in Capital Block 2.\r\nThis is the Tochigi Stage!",
+      "status": "translated",
+      "source_hash": 4215553871
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2047",
+      "source": "首都ブロック２で開催される\r\n埼玉ステージです",
+      "target": "Held in Capital Block 2.\r\nThis is the Saitama Stage!",
+      "status": "translated",
+      "source_hash": 1140348970
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2048",
+      "source": "首都ブロック２で開催される\r\n東京Ｂステージです",
+      "target": "Held in Capital Block 2.\r\nThis is the Tokyo B Stage!",
+      "status": "translated",
+      "source_hash": 463161468
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2049",
+      "source": "ダミーです。",
+      "target": "This is a dummy.",
+      "status": "translated",
+      "source_hash": 2737254169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2050",
+      "source": "ダミーです。",
+      "target": "This is a dummy.",
+      "status": "translated",
+      "source_hash": 310730765
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2051",
+      "source": "ダミーです。",
+      "target": "This is a dummy.",
+      "status": "translated",
+      "source_hash": 2855864168
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2052",
+      "source": "ダミーです。",
+      "target": "This is a dummy.",
+      "status": "translated",
+      "source_hash": 3096225926
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2053",
+      "source": "ダミーです。",
+      "target": "This is a dummy.",
+      "status": "translated",
+      "source_hash": 3198947
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_2054",
+      "source": "ダミーです。",
+      "target": "This is a dummy.",
+      "status": "translated",
+      "source_hash": 2649225050
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_3001",
+      "source": "M@STERS OF IDOL WORLD!!プレイベント\r\nスマイルフェスタの福岡公演です",
+      "target": "M@STERS OF IDOL WORLD!! pre-event:\r\nSmile Festa in Fukuoka.",
+      "status": "translated",
+      "source_hash": 1286707357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_3002",
+      "source": "M@STERS OF IDOL WORLD!!プレイベント\r\nスマイルフェスタの大阪公演です",
+      "target": "M@STERS OF IDOL WORLD!! pre-event:\r\nSmile Festa in Osaka.",
+      "status": "translated",
+      "source_hash": 1577334643
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_3003",
+      "source": "M@STERS OF IDOL WORLD!!プレイベント\r\nスマイルフェスタの名古屋公演です",
+      "target": "M@STERS OF IDOL WORLD!! pre-event:\r\nSmile Festa in Nagoya.",
+      "status": "translated",
+      "source_hash": 3870838806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_3004",
+      "source": "M@STERS OF IDOL WORLD!!プレイベント\r\nスマイルフェスタの札幌公演です",
+      "target": "M@STERS OF IDOL WORLD!! pre-event:\r\nSmile Festa in Sapporo.",
+      "status": "translated",
+      "source_hash": 2070898863
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_3005",
+      "source": "M@STERS OF IDOL WORLD!!プレイベント\r\nスマイルフェスタの東京公演です",
+      "target": "M@STERS OF IDOL WORLD!! pre-event:\r\nSmile Festa in Tokyo.",
+      "status": "translated",
+      "source_hash": 3285389258
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "StageEventDetail_3006",
+      "source": "ルミナス・アズールの力が試されるオーディション\r\nメンバーの力を合わせて合格を目指せ！",
+      "target": "An Audition testing LUMINOUS Azure's strength.\r\nCombine your members' power to pass!",
+      "status": "translated",
+      "source_hash": 3513163812
+    }
+  ]
+}

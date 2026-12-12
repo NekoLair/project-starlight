@@ -1,0 +1,4741 @@
+{
+  "schema_version": 1,
+  "category": "sns_idol_contact_chr_0103",
+  "description": "Extracted from UE4 SNS DataTable idol_contact_chr_0103 (526 rows).",
+  "entries": [
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_001",
+      "source": "よろしくお願いします",
+      "target": "Looking forward to this",
+      "status": "translated",
+      "source_hash": 3946481101,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0001",
+      "source": "お疲れさまです。千早です。\n無事このメッセージは届いているでしょうか",
+      "target": "Good work today. This is Chihaya.\nI hope this message reached you safely.",
+      "status": "translated",
+      "source_hash": 2958102308,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0002",
+      "source": "プロジェクトルミナスの一員になると\n決まり、身が引き締まる思いです",
+      "target": "Being chosen for Project LUMINOUS\nbrings a renewed sense of resolve.",
+      "status": "translated",
+      "source_hash": 1348071674,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0003",
+      "source": "今日、初めてルミナスのメンバーと\n一緒にレッスンをして、正直、驚きました",
+      "target": "Honestly, I was surprised during my\nfirst lesson with LUMINOUS today.",
+      "status": "translated",
+      "source_hash": 992258202,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0004",
+      "source": "マイペースな双葉さんや、独自の世界観を持つ\n諸星さん、芸道を嗜む杜野さんなど",
+      "target": "Futaba-san with her easygoing pace,\nMoroboshi-san's unique worldview,\nand Morino-san's traditional grace…",
+      "status": "translated",
+      "source_hash": 3018422531,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0005",
+      "source": "みんな、それぞれ異なる個性を持った\nメンバーが集まったかと",
+      "target": "It seems we have gathered members\nwith truly distinct personalities.",
+      "status": "translated",
+      "source_hash": 3874778077,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0006",
+      "source": "まだ、先のことは分かりませんが……",
+      "target": "I cannot yet see what lies ahead, but…",
+      "status": "translated",
+      "source_hash": 123065173,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0007",
+      "source": "ユニットとして一丸となれるよう\n頑張っていきます",
+      "target": "I will do my best so that we can\ncome together as one unit.",
+      "status": "translated",
+      "source_hash": 3191971929,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_001_0008",
+      "source": "最後になりましたが、改めて、\nこれからもよろしくお願いします",
+      "target": "Lastly, once again, I look forward\nto working with you from now on.",
+      "status": "translated",
+      "source_hash": 244659814,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_002",
+      "source": "満開の桜",
+      "target": "Blossoms in full bloom",
+      "status": "translated",
+      "source_hash": 201543830,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_002_0001",
+      "source": "今日のお花見パーティーは、\n賑やかな会になりましたね",
+      "target": "Today's cherry blossom viewing party\nturned out to be quite lively.",
+      "status": "translated",
+      "source_hash": 267615517,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_002_0002",
+      "source": "月末のライブに向けて、一致団結できる、\nいい機会になったのではないでしょうか",
+      "target": "It was a good opportunity to unite ahead\nof the month-end live, don't you think?",
+      "status": "translated",
+      "source_hash": 2622861420,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_002_0003",
+      "source": "これも、企画や準備をしてくれた、\n未来たちのおかげだと思います",
+      "target": "That is all thanks to Mirai and the\nothers who planned and prepared it.",
+      "status": "translated",
+      "source_hash": 2053461582,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_002_0004",
+      "source": "事務所に咲いていたのは、\n折り紙で作った桜とはいえ……",
+      "target": "Even though the blossoms in the office\nwere made of origami paper…",
+      "status": "translated",
+      "source_hash": 3312901549,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_002_0005",
+      "source": "本物の桜に負けないほどでした",
+      "target": "They were no less lovely than real ones.",
+      "status": "translated",
+      "source_hash": 2865187715,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_002_0006",
+      "source": "カメラを持ってきていれば、\n記念に撮っておけたのですが……",
+      "target": "Had I brought my camera, I could have\ntaken a photo to commemorate it…",
+      "status": "translated",
+      "source_hash": 3804758350,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_002_0007",
+      "source": "思い出としてだけ残しておく、というのも、\n本物の桜らしくて、いいかもしれません",
+      "target": "Still, keeping it solely as a memory\nsuits cherry blossoms well, perhaps.",
+      "status": "translated",
+      "source_hash": 4188655428,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_003",
+      "source": "カラオケで学ぶこと",
+      "target": "Lessons from karaoke",
+      "status": "translated",
+      "source_hash": 1264528539,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_003_0001",
+      "source": "お疲れさまです。今日のカラオケ\nパーティーは、勉強になりました",
+      "target": "Good work today. Today's karaoke\nparty was very educational.",
+      "status": "translated",
+      "source_hash": 3310349501,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_003_0002",
+      "source": "色んな人の曲の好みを、\n一度に知る機会でしたから",
+      "target": "It was a rare chance to learn so many\npeople's musical tastes all at once.",
+      "status": "translated",
+      "source_hash": 1021179676,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_003_0003",
+      "source": "みんなの選ぶ曲は個性豊かで、\nどれも興味深いものでした",
+      "target": "Everyone's song choices were full of\ncharacter and deeply intriguing.",
+      "status": "translated",
+      "source_hash": 4142593,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_003_0004",
+      "source": "普段聴かないジャンルの曲もあったので、\n今度、原曲を詳しく聴いてみます",
+      "target": "There were genres I rarely listen to,\nso I'll study the originals later.",
+      "status": "translated",
+      "source_hash": 629826752,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_003_0005",
+      "source": "色んな曲を聴いて、\n今後の糧にしていきたいと思います",
+      "target": "I want to listen to all kinds of\nsongs and draw on them going forward.",
+      "status": "translated",
+      "source_hash": 728420861,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_003_0006",
+      "source": "それと、新しい発見があっただけでなく\n……とても楽しかったです",
+      "target": "And beyond the new discoveries…\nI genuinely had a wonderful time.",
+      "status": "translated",
+      "source_hash": 2579529096,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_003_0007",
+      "source": "大人数でカラオケに行く、\nというのもいいものですね",
+      "target": "Going to karaoke with a large group\nis quite nice in its own way.",
+      "status": "translated",
+      "source_hash": 3886002805,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_004",
+      "source": "溶け込んだイメージ",
+      "target": "A blended image",
+      "status": "translated",
+      "source_hash": 1685817126,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_004_0001",
+      "source": "お疲れさまです。千早です。\n無事に楽曲が決まって安心しました",
+      "target": "Good work today. This is Chihaya.\nI'm relieved our song has been decided.",
+      "status": "translated",
+      "source_hash": 3830155478,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_004_0002",
+      "source": "今、２８３プロの楽曲を聴きこんでいます",
+      "target": "I am listening closely to 283Pro's\nsongs right now.",
+      "status": "translated",
+      "source_hash": 379543393,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_004_0003",
+      "source": "どの曲を聴いても、２８３プロのアイドルの\n個性が、曲に表れているのを感じます",
+      "target": "In every track, I can feel the\nindividuality of 283Pro's idols.",
+      "status": "translated",
+      "source_hash": 2925140647,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_004_0004",
+      "source": "そこに、私たちの歌声が加われば……\nきっと、違った聞こえ方になると思います",
+      "target": "If our voices are added to that…\nI'm sure it will sound quite different.",
+      "status": "translated",
+      "source_hash": 3036687612,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_004_0005",
+      "source": "どんな変化になるのか、\nイメージはしようとしているのですが……",
+      "target": "I am trying to picture what kind of\nchange it will bring, but…",
+      "status": "translated",
+      "source_hash": 3240781735,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_004_0006",
+      "source": "まだ具体的なイメージはできていません。\nきっと、まだ曲の理解が足りていないのかと",
+      "target": "I don't have a clear image yet.\nPerhaps I still don't understand it well.",
+      "status": "translated",
+      "source_hash": 3586849640,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_004_0007",
+      "source": "私なりの結論はステージで出すつもりです。\nプロデューサーも、見ていてください",
+      "target": "I intend to find my answer onstage.\nPlease watch closely, Producer.",
+      "status": "translated",
+      "source_hash": 2999955074,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_005",
+      "source": "リーダーの務め",
+      "target": "A leader's duty",
+      "status": "translated",
+      "source_hash": 152928436,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_005_0001",
+      "source": "プロデューサー、\n今日はありがとうございました",
+      "target": "Producer,\nthank you very much for today.",
+      "status": "translated",
+      "source_hash": 1600848856,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_005_0002",
+      "source": "グループレッスン、ハードな内容でしたが、\nみんなしっかり消化していました",
+      "target": "The group lesson was demanding, yet\neveryone handled it admirably.",
+      "status": "translated",
+      "source_hash": 4291932627,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_005_0003",
+      "source": "これも、各自のレッスンへの意欲が\n高いおかげかと",
+      "target": "That must be thanks to each member's\nhigh motivation for lessons.",
+      "status": "translated",
+      "source_hash": 3586064788,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_005_0004",
+      "source": "それに、みんなとのレッスンは\n私にとっても、張り合いがあります",
+      "target": "Moreover, having lessons with everyone\nis very rewarding for me as well.",
+      "status": "translated",
+      "source_hash": 865994857,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_005_0005",
+      "source": "今のみんななら難易度の高い楽曲を用いた\nレッスンでも、ついていける気がします",
+      "target": "As we are now, I feel everyone could\nkeep up with even harder lesson songs.",
+      "status": "translated",
+      "source_hash": 646560924,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_005_0006",
+      "source": "次のレッスンの前に、他のみんなとも、\n相談してみようと思います",
+      "target": "Before our next lesson, I'd like to\ndiscuss it with the others too.",
+      "status": "translated",
+      "source_hash": 1471087635,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_006",
+      "source": "仲間として",
+      "target": "As teammates",
+      "status": "translated",
+      "source_hash": 3653237092,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0001",
+      "source": "プロデューサー……。\n合宿お疲れ様でした",
+      "target": "Producer…\nGood work at the training camp.",
+      "status": "translated",
+      "source_hash": 64785335,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0002",
+      "source": "みんな、ディアマントや心白の件で\n焦る気持ちが強く……",
+      "target": "Everyone felt so pressured over\nDiamant and Kohaku's situation…",
+      "status": "translated",
+      "source_hash": 3126220725,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0003",
+      "source": "ただ、私にはどうしたらいいか\nわからなかったんです",
+      "target": "Yet I simply didn't know what\nI ought to do.",
+      "status": "translated",
+      "source_hash": 2779991606,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0004",
+      "source": "今思えば、私も気づかないうちに\n焦っていたのかもしれません",
+      "target": "Looking back, perhaps I was feeling\npressured myself without realizing it.",
+      "status": "translated",
+      "source_hash": 4099115156,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0005",
+      "source": "なので、プロデューサーには感謝しています",
+      "target": "That is why I am truly grateful\nto you, Producer.",
+      "status": "translated",
+      "source_hash": 1002505753,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0006",
+      "source": "心白のことを引き留めてくれて、\nみんなのやる気を取り戻してくれましたから",
+      "target": "You kept Kohaku with us and restored\neveryone's motivation.",
+      "status": "translated",
+      "source_hash": 4067713091,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0007",
+      "source": "改めて、ありがとうございました",
+      "target": "Once again, thank you so much.",
+      "status": "translated",
+      "source_hash": 187006155,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_006_0008",
+      "source": "それでは、そろそろ寝ます。\nおやすみなさい",
+      "target": "I will be heading to bed soon.\nGood night.",
+      "status": "translated",
+      "source_hash": 3051071686,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_007",
+      "source": "まだまだ知らないことばかりです",
+      "target": "So much I still don't know",
+      "status": "translated",
+      "source_hash": 2411385076,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_007_0001",
+      "source": "プロデューサーは\nお月見パーティ、楽しめましたか？",
+      "target": "Producer, did you enjoy the\nmoon-viewing party?",
+      "status": "translated",
+      "source_hash": 3147767858,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_007_0002",
+      "source": "私は律子たちと、\nアイドルしりとりをしていました",
+      "target": "I played idol shiritori with\nRitsuko and the others.",
+      "status": "translated",
+      "source_hash": 1667634933,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_007_0003",
+      "source": "双葉さんの言った『箱推し』や、\n安部さんの言った『尊い』など……",
+      "target": "Terms like Futaba-san's \"hako-oshi\"\nand Abe-san's \"toutoi\"…",
+      "status": "translated",
+      "source_hash": 3167055548,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_007_0004",
+      "source": "聞き馴染みのない言葉も多く、\n勉強になりました",
+      "target": "Many words were unfamiliar to me,\nso it was quite educational.",
+      "status": "translated",
+      "source_hash": 3281996280,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_007_0005",
+      "source": "ちなみに私が思いついたのは『レッスン』、\n『特訓』、『オーディション』……",
+      "target": "For the record, I came up with\n\"lesson,\" \"tokkun,\" and \"audition\"…",
+      "status": "translated",
+      "source_hash": 276983444,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_007_0006",
+      "source": "思いつく言葉にみんな『ん』が\nついていたので、苦戦してしまいました",
+      "target": "Every word I thought of ended in \"n,\"\nso I struggled quite a bit.",
+      "status": "translated",
+      "source_hash": 3015201815,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_007_0007",
+      "source": "思った以上に盛り上がって、\nいいリフレッシュになりました",
+      "target": "It got livelier than I expected,\nand was a nice change of pace.",
+      "status": "translated",
+      "source_hash": 1107104348,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_008",
+      "source": "一歩ずつ",
+      "target": "One step at a time",
+      "status": "translated",
+      "source_hash": 4053245984,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_008_0001",
+      "source": "単独ライブ、無事に終わりました。\nまだ心地いい充足感が残っています",
+      "target": "Our solo live wrapped up smoothly.\nA warm sense of fulfillment lingers.",
+      "status": "translated",
+      "source_hash": 73210085,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_008_0002",
+      "source": "今日は今の私たちだからできるステージを、\nファンの方に届けられたと思います",
+      "target": "I believe we gave the fans a stage\nthat only we could perform right now.",
+      "status": "translated",
+      "source_hash": 625519030,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_008_0003",
+      "source": "ステージに立つたび、私たちの結束力が\n強くなっていくのを感じています",
+      "target": "With each stage we stand on, I feel\nour bond as a unit growing stronger.",
+      "status": "translated",
+      "source_hash": 1472940805,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_008_0004",
+      "source": "ルミナスが結成してから半年、\n色々なことがありましたが……",
+      "target": "Half a year has passed since LUMINOUS\nformed, and much has happened, yet…",
+      "status": "translated",
+      "source_hash": 784965839,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_008_0005",
+      "source": "私たちの歩んできた道は\n正しかったと、確信しています",
+      "target": "I am certain the path we have walked\nwas the right one.",
+      "status": "translated",
+      "source_hash": 1284236665,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_008_0006",
+      "source": "今はこのまま、年末のライブに\n進んでいくだけです",
+      "target": "Now we simply press forward toward\nthe year-end live.",
+      "status": "translated",
+      "source_hash": 2250686380,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_008_0007",
+      "source": "しっかりとコンディションを整えて、\n万全の状態で臨みたいと思います",
+      "target": "I will keep myself in top condition\nand face it fully prepared.",
+      "status": "translated",
+      "source_hash": 3691554573,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_009",
+      "source": "人を惹きつける声",
+      "target": "A captivating voice",
+      "status": "translated",
+      "source_hash": 2515778933,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0001",
+      "source": "お疲れさまです。プロデューサー",
+      "target": "Good work today, Producer.",
+      "status": "translated",
+      "source_hash": 307253826,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0002",
+      "source": "今日はレッスンが\n中止になってしまい残念でした",
+      "target": "It was unfortunate that today's\nlesson had to be canceled.",
+      "status": "translated",
+      "source_hash": 144133530,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0003",
+      "source": "幽霊騒動があったので\n仕方がないとは思いますが……",
+      "target": "Given the ghost commotion, I suppose\nit couldn't be helped, but…",
+      "status": "translated",
+      "source_hash": 2947403229,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0004",
+      "source": "結局、あの歌声は何だったのでしょうか？",
+      "target": "What was that singing voice,\nin the end?",
+      "status": "translated",
+      "source_hash": 223658317,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0005",
+      "source": "本当の幽霊かどうかは別にしても……\nとても美しい歌声だったと思います",
+      "target": "Whether or not it was a real ghost…\nIt was a truly beautiful singing voice.",
+      "status": "translated",
+      "source_hash": 838710255,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0006",
+      "source": "私たちがあの楽曲を歌うと\nまた聞こえてくるのでしょうか",
+      "target": "If we sing that song again, I wonder\nif we will hear it once more.",
+      "status": "translated",
+      "source_hash": 4223200486,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0007",
+      "source": "今度は、もう少し長い時間、\n聞いてみたい気もします",
+      "target": "Next time, part of me would like to\nlisten to it a little longer.",
+      "status": "translated",
+      "source_hash": 261178536,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_009_0008",
+      "source": "もちろん、レッスンは中止せずにですが",
+      "target": "Without canceling lessons, of course.",
+      "status": "translated",
+      "source_hash": 1283920979,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_010",
+      "source": "成長した表現",
+      "target": "A matured expression",
+      "status": "translated",
+      "source_hash": 3090634672,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_010_0001",
+      "source": "今日の『ハロウィンオータム』での\nライブ、確かな手応えがありました",
+      "target": "Today's Halloween Autumn live gave\nme a real sense of accomplishment.",
+      "status": "translated",
+      "source_hash": 3623775780,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_010_0002",
+      "source": "新曲は、難易度の高い曲でしたが、\n最高の歌を披露できたのではないかと",
+      "target": "The new song was difficult, yet I\nbelieve we gave our finest performance.",
+      "status": "translated",
+      "source_hash": 1198521175,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_010_0003",
+      "source": "おそらく、最初の頃の私たちでは、\n歌いこなせなかったと思います",
+      "target": "We likely could not have mastered it\nback when we first started.",
+      "status": "translated",
+      "source_hash": 3485191018,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_010_0004",
+      "source": "私も、ルミナスのみんなも、\n着実に成長しているんですね",
+      "target": "Everyone in LUMINOUS—myself included—\nis steadily growing.",
+      "status": "translated",
+      "source_hash": 523722946,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_010_0005",
+      "source": "しかし、年末のライブに向けて、\nまだまだ気を抜くことはできません",
+      "target": "However, with the year-end live ahead,\nwe cannot afford to let our guard down.",
+      "status": "translated",
+      "source_hash": 3490806172,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_010_0006",
+      "source": "他のユニットに遅れを取らないように、\nこれからも精進していきたいと思います",
+      "target": "I will keep striving so we do not\nfall behind any other unit.",
+      "status": "translated",
+      "source_hash": 3507154601,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_011",
+      "source": "最終選考会、突破",
+      "target": "Final Selection cleared",
+      "status": "translated",
+      "source_hash": 1567926211,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_011_0001",
+      "source": "最終選考会を無事に突破できて、\n正直、ほっとしています",
+      "target": "Honestly, I am relieved we made it\nthrough the Final Selection Round.",
+      "status": "translated",
+      "source_hash": 160367650,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_011_0002",
+      "source": "あとは、年末のステージで、\nディアマントと競うだけ……ですね",
+      "target": "All that remains is to compete with\nDiamant on the year-end stage.",
+      "status": "translated",
+      "source_hash": 1669605223,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_011_0003",
+      "source": "でも今のルミナスなら、負けません。\nそれくらい、充実していますから",
+      "target": "As LUMINOUS is now, we will not lose.\nThat is how fulfilled we feel.",
+      "status": "translated",
+      "source_hash": 4171673458,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_011_0004",
+      "source": "ですが、慢心するつもりはありません",
+      "target": "Even so, I have no intention of\ngrowing complacent.",
+      "status": "translated",
+      "source_hash": 3140598621,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_011_0005",
+      "source": "対決の日まで残り少ないですが、\nさらにレッスンを重ねていくつもりです",
+      "target": "Little time remains until the match,\nso I plan to keep putting in lessons.",
+      "status": "translated",
+      "source_hash": 1072536773,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_011_0006",
+      "source": "ですから……プロデューサーには最後まで、\n私たちを支えてもらえればと",
+      "target": "Therefore… Producer, I hope you will\nsupport us all the way to the end.",
+      "status": "translated",
+      "source_hash": 4052856448,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_011_0007",
+      "source": "私も、プロデューサーの気持ちに\n応えられるように、精一杯歌います",
+      "target": "I too will sing with all my heart\nto answer your dedication, Producer.",
+      "status": "translated",
+      "source_hash": 3551112344,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_012",
+      "source": "祝福を",
+      "target": "A blessing",
+      "status": "translated",
+      "source_hash": 2628206538,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0001",
+      "source": "忙しい中、クリスマスパーティーの準備を\nしていただき、ありがとうございます",
+      "target": "Thank you for preparing the Christmas\nparty despite your busy schedule.",
+      "status": "translated",
+      "source_hash": 3985875700,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0002",
+      "source": "おかげでとても楽しい時間を\n過ごすことができました",
+      "target": "Thanks to you, I was able to have\na truly wonderful time.",
+      "status": "translated",
+      "source_hash": 1183525899,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0003",
+      "source": "他の事務所の方と活動することになって、\n最初は戸惑いも多かったのですが……",
+      "target": "At first, working with idols from\nother agencies left me bewildered…",
+      "status": "translated",
+      "source_hash": 4255368766,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0004",
+      "source": "ルミナスのみんなは、\n今の私にとって、大切な仲間です",
+      "target": "Now, everyone in LUMINOUS is a\nprecious teammate to me.",
+      "status": "translated",
+      "source_hash": 960051039,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0005",
+      "source": "だから、最後のライブでは持てる力の\n全てを出さなければ……そう思っていました",
+      "target": "So I thought I had to pour every ounce\nof my strength into the final live.",
+      "status": "translated",
+      "source_hash": 95063273,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0006",
+      "source": "でも、今考えてみると、\n肩に力が入りすぎていたような気がします",
+      "target": "Looking back now, though, perhaps\nI was tensing up too much.",
+      "status": "translated",
+      "source_hash": 4287388693,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0007",
+      "source": "大切なことは、みんなと楽しんで、\nステージを作り上げること……そうですよね",
+      "target": "What matters is enjoying ourselves and\ncreating the stage together… right?",
+      "status": "translated",
+      "source_hash": 2703605700,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_012_0008",
+      "source": "プロデューサー。年末のライブでは、\nみんなで最高のステージをお見せします",
+      "target": "Producer, at the year-end live, we\nwill give you our very best stage.",
+      "status": "translated",
+      "source_hash": 755088699,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_013",
+      "source": "最高の輝き",
+      "target": "The brightest radiance",
+      "status": "translated",
+      "source_hash": 2579893596,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_013_0001",
+      "source": "プロデューサー、お疲れさまです",
+      "target": "Good work today, Producer.",
+      "status": "translated",
+      "source_hash": 3153354260,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_013_0002",
+      "source": "今日のステージは、これまでの中で、\n最高のステージになりました",
+      "target": "Today's stage was the finest\nperformance we have ever given.",
+      "status": "translated",
+      "source_hash": 3219383958,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_013_0003",
+      "source": "最初の頃は、こんな大人数のユニットで\n私はちゃんと活動できるか不安でした",
+      "target": "At first, I worried whether I could\nfunction in such a large unit.",
+      "status": "translated",
+      "source_hash": 3316841583,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_013_0004",
+      "source": "だけど私は、ルミナスで\n最高のパフォーマンスができました",
+      "target": "Yet with LUMINOUS, I was able to\ndeliver my very best performance.",
+      "status": "translated",
+      "source_hash": 3376409510,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_013_0005",
+      "source": "ルミナスのメンバーは、私の手を取って、\n新しい世界へ連れて行ってくれた……",
+      "target": "The members of LUMINOUS took my hand\nand led me to a brand-new world…",
+      "status": "translated",
+      "source_hash": 1548929397,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_013_0006",
+      "source": "ルミナスが解散するのはさびしいですが、\nこれまでの経験は、私に残っています",
+      "target": "It saddens me that LUMINOUS is ending,\nyet all we experienced remains with me.",
+      "status": "translated",
+      "source_hash": 122106604,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_013_0007",
+      "source": "この経験を糧にして、私ももっと\n輝かなければ……そう、感じています",
+      "target": "I feel I must build on this experience\nand shine even brighter myself.",
+      "status": "translated",
+      "source_hash": 3297057408,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_014",
+      "source": "ふたつの輝き",
+      "target": "Two radiances",
+      "status": "translated",
+      "source_hash": 1868085560,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_014_0001",
+      "source": "まだ、心躍るような感覚が、\n収まらない……そんな気がしています",
+      "target": "This exhilarating feeling in my chest\nstill hasn't settled down…",
+      "status": "translated",
+      "source_hash": 4261820687,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_014_0002",
+      "source": "それだけ、今日のディアマントとの共演は\n刺激的でした",
+      "target": "That is how inspiring it was to\nperform alongside Diamant today.",
+      "status": "translated",
+      "source_hash": 849356561,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_014_0003",
+      "source": "ルミナスとディアマント、それぞれの魅力が\n溢れ、最高のステージだったかと",
+      "target": "Both LUMINOUS and Diamant overflowed\nwith charm—a truly magnificent stage.",
+      "status": "translated",
+      "source_hash": 1712159248,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_014_0004",
+      "source": "……今まで、ディアマントは\n超えるべき存在だと思っていました",
+      "target": "…Until now, I saw Diamant as\nrivals we simply had to surpass.",
+      "status": "translated",
+      "source_hash": 2137437179,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_014_0005",
+      "source": "でも、同じステージに立ってみて、共に\nファンを楽しませる存在だと痛感しました",
+      "target": "Standing onstage together, I realized\nwe both exist to bring fans joy.",
+      "status": "translated",
+      "source_hash": 3356196937,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_014_0006",
+      "source": "私がこう考えられるようになったのも、\nプロデューサーが頑張ってくれたおかげです",
+      "target": "I can think this way now thanks to\nall your hard work, Producer.",
+      "status": "translated",
+      "source_hash": 74791292,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_014_0007",
+      "source": "感謝してもしきれません……。\n本当にありがとうございます",
+      "target": "Words cannot express my gratitude…\nThank you so very much.",
+      "status": "translated",
+      "source_hash": 3735502967,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_015",
+      "source": "みんなとの交流",
+      "target": "Connecting with everyone",
+      "status": "translated",
+      "source_hash": 959502177,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0001",
+      "source": "お疲れさまです。プロデューサー",
+      "target": "Good work today, Producer.",
+      "status": "translated",
+      "source_hash": 307253826,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0002",
+      "source": "今日はゆっくりお話しすることができて、\nよかったです",
+      "target": "I'm glad we had the chance to\ntalk at length today.",
+      "status": "translated",
+      "source_hash": 2279723545,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0003",
+      "source": "プロデューサーがいない間に、\n春香たちと一緒に培ってきた経験を",
+      "target": "The experience Haruka and I built\nwhile you were away, Producer—",
+      "status": "translated",
+      "source_hash": 1780004370,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0004",
+      "source": "ルミナスにうまく活かせれば、\nと考えています",
+      "target": "I hope to put it to good use\nfor LUMINOUS.",
+      "status": "translated",
+      "source_hash": 1459961368,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0005",
+      "source": "そのために、まずはしっかりと交流を\nできればと",
+      "target": "To do that, I'd first like to build\nstrong connections with everyone.",
+      "status": "translated",
+      "source_hash": 3370566747,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0006",
+      "source": "そういえば、この前みんなでお笑いの\n動画を見ていたような……",
+      "target": "Come to think of it, everyone was\nwatching comedy videos recently…",
+      "status": "translated",
+      "source_hash": 3570634896,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0007",
+      "source": "話のきっかけになると思うので、\n私も動画を見ようと思っています",
+      "target": "It might be a good conversation\nstarter, so I'll watch some too.",
+      "status": "translated",
+      "source_hash": 3870265482,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_015_0008",
+      "source": "それでは、改めてよろしくお願いします",
+      "target": "Once again, I look forward to\nworking with you.",
+      "status": "translated",
+      "source_hash": 1942389436,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_016",
+      "source": "笑いの効果",
+      "target": "The effect of laughter",
+      "status": "translated",
+      "source_hash": 1079077113,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_016_0001",
+      "source": "お笑いの動画を見直していたら、\nこんな時間になっていました",
+      "target": "Rewatching comedy videos, I didn't\nnotice how late it had gotten.",
+      "status": "translated",
+      "source_hash": 1784491853,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_016_0002",
+      "source": "最初は勉強のために見始めたはずが、\n今では素直に楽しんで視聴しています",
+      "target": "I started watching to study them, yet\nnow I genuinely enjoy watching.",
+      "status": "translated",
+      "source_hash": 901990255,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_016_0003",
+      "source": "そういえば、お笑いを見るようになって、\n気づいたことがあります",
+      "target": "Speaking of which, watching comedy\nmade me realize something.",
+      "status": "translated",
+      "source_hash": 839660033,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_016_0004",
+      "source": "レッスン前に笑うことで肩の力が抜けて、\nよりレッスンに集中できるようになるんです",
+      "target": "Laughing before a lesson eases my\ntension and helps me focus better.",
+      "status": "translated",
+      "source_hash": 3630023947,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_016_0005",
+      "source": "なので、これからはお笑い動画を息抜きの\n方法として、活用していきたいと思います",
+      "target": "So from now on, I'll use comedy\nvideos as a way to unwind.",
+      "status": "translated",
+      "source_hash": 2697849998,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_016_0006",
+      "source": "そうだ。また面白い動画を見つけたので、\n今度会ったときに教えます",
+      "target": "Oh, I found another funny video.\nI'll share it next time we meet.",
+      "status": "translated",
+      "source_hash": 3316065172,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_017",
+      "source": "レッスンメニュー",
+      "target": "Lesson regimen",
+      "status": "translated",
+      "source_hash": 3086537165,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_017_0001",
+      "source": "今日はありがとうございました",
+      "target": "Thank you very much for today.",
+      "status": "translated",
+      "source_hash": 3612919107,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_017_0002",
+      "source": "あれから、みんなとのレッスンメニューに\nついて、考えてみました",
+      "target": "Afterward, I thought about a lesson\nregimen to do with everyone.",
+      "status": "translated",
+      "source_hash": 328419063,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_017_0003",
+      "source": "体力づくりは大切なので、走り込み中心の\nメニューはどうでしょうか？",
+      "target": "Stamina is vital, so how about a\nregimen focused on running?",
+      "status": "translated",
+      "source_hash": 1775853998,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_017_0004",
+      "source": "ライブでのパフォーマンスも、\n体力を消耗するので、いいアイディアかと",
+      "target": "Live performances take a lot of\nstamina, so it seems like a good idea.",
+      "status": "translated",
+      "source_hash": 2204694660,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_017_0005",
+      "source": "そういえば、未来と小宮さんが、\n私と一緒にレッスンをしたいと言ってました",
+      "target": "Oh, Mirai and Komiya-san said they\nwant to do lessons with me.",
+      "status": "translated",
+      "source_hash": 1949147809,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_017_0006",
+      "source": "二人向け、となるとまた別のメニューが\nいいかも……",
+      "target": "For those two, a different regimen\nmight be better suited…",
+      "status": "translated",
+      "source_hash": 4221169399,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_017_0007",
+      "source": "もう少し、考えてみます",
+      "target": "I'll think it over a bit more.",
+      "status": "translated",
+      "source_hash": 2319910748,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_018",
+      "source": "高め合う",
+      "target": "Pushing each other higher",
+      "status": "translated",
+      "source_hash": 730185627,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_018_0001",
+      "source": "未来と小宮さんとの自主レッスン、\n無事に終わりました",
+      "target": "My extra lesson with Mirai and\nKomiya-san wrapped up smoothly.",
+      "status": "translated",
+      "source_hash": 3028456813,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_018_0002",
+      "source": "走り込み中心の内容でしたが、\n二人とも一生懸命頑張っていました",
+      "target": "It focused heavily on running, yet\nboth of them gave it their all.",
+      "status": "translated",
+      "source_hash": 2101131699,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_018_0003",
+      "source": "それに、二人とも、とても真っ直ぐで……\n私自身、一緒にレッスンできてよかったです",
+      "target": "They are both so earnest… I'm glad\nI could do a lesson with them.",
+      "status": "translated",
+      "source_hash": 1201604644,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_018_0004",
+      "source": "躍動感や明るい表現といった部分は、\n二人の姿を見ていて参考になりました",
+      "target": "Watching their energy and bright\nexpressions taught me a lot too.",
+      "status": "translated",
+      "source_hash": 1097893060,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_018_0005",
+      "source": "また一緒にレッスンをやりたいと\n言ってくれたので",
+      "target": "They said they want to have another\nlesson together sometime,",
+      "status": "translated",
+      "source_hash": 3859312473,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_018_0006",
+      "source": "今度は違うメニューを用意しようと思います",
+      "target": "so I'll prepare a new regimen next.",
+      "status": "translated",
+      "source_hash": 3829025002,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_019",
+      "source": "巡り合わせ",
+      "target": "A serendipitous encounter",
+      "status": "translated",
+      "source_hash": 4156237473,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_019_0001",
+      "source": "千早です。あの後、ＣＤショップに行って、\n海外の音楽を色々と試聴してみました",
+      "target": "It's Chihaya. I visited a CD shop\nafterward and sampled foreign music.",
+      "status": "translated",
+      "source_hash": 3358985058,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_019_0002",
+      "source": "その中で、いくつか気に入った曲に\n出会えたんです",
+      "target": "Among them, I came across several\nsongs I really liked.",
+      "status": "translated",
+      "source_hash": 3408866183,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_019_0003",
+      "source": "歌詞は理解できなくても、旋律が\n胸に入ってくる。そんな曲です",
+      "target": "Even without knowing the lyrics, the\nmelody speaks straight to the heart.",
+      "status": "translated",
+      "source_hash": 677847087,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_019_0004",
+      "source": "エンターテインメントに国境は関係ない。\n当たり前のことですが、改めて実感しました",
+      "target": "Entertainment knows no borders.\nObvious, perhaps, yet it hit home.",
+      "status": "translated",
+      "source_hash": 1641451815,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_019_0005",
+      "source": "あ、この話題なら……ルミナスのみんなと\n一緒に話せるかもしれません",
+      "target": "Oh, this might be a topic I can\nshare with everyone in LUMINOUS.",
+      "status": "translated",
+      "source_hash": 209484337,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_019_0006",
+      "source": "次にみんなと話す時、\nこの話題を出してみようと思います",
+      "target": "I'll try bringing it up the next\ntime we all talk.",
+      "status": "translated",
+      "source_hash": 791931119,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_020",
+      "source": "ＣＤプレイヤーの件",
+      "target": "Regarding the CD player",
+      "status": "translated",
+      "source_hash": 3650819517,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_020_0001",
+      "source": "プロデューサーに助言いただいた通り、\nみんなと私の好きな曲を聴いてみました",
+      "target": "Following your advice, Producer, I\nshared my favorite songs with everyone.",
+      "status": "translated",
+      "source_hash": 2522257596,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_020_0002",
+      "source": "意外だったのですが、曲だけでなく、\nＣＤプレイヤーも話題になったんです",
+      "target": "Surprisingly, not only the songs, but\nmy CD player became a hot topic too.",
+      "status": "translated",
+      "source_hash": 3099861895,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_020_0003",
+      "source": "小宮さんや杜野さんは、\n珍しそうにＣＤプレイヤーを見ていました",
+      "target": "Komiya-san and Morino-san looked at\nthe CD player with great curiosity.",
+      "status": "translated",
+      "source_hash": 827380922,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_020_0004",
+      "source": "今回の会話をきっかけに、よりみんなとの\n仲が深まったような気がしています",
+      "target": "I feel like that conversation helped\nme grow closer to everyone.",
+      "status": "translated",
+      "source_hash": 3563305683,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_020_0005",
+      "source": "自分が好きなものを共有するのは、\n少し、恥ずかしいですけど……",
+      "target": "Sharing what I love is a little\nembarrassing, admittedly, yet…",
+      "status": "translated",
+      "source_hash": 2660934956,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_020_0006",
+      "source": "でも、興味を持ってもらえるのは、\n嬉しいものですね",
+      "target": "Having others take an interest\ntruly does make me happy.",
+      "status": "translated",
+      "source_hash": 199089823,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_020_0007",
+      "source": "誰かと仲を深めるには、\n自分のことを話すのが大切なんですね",
+      "target": "Opening up about yourself really is\nthe key to deepening friendships.",
+      "status": "translated",
+      "source_hash": 826239613,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_021",
+      "source": "自身を取り巻く環境",
+      "target": "My current environment",
+      "status": "translated",
+      "source_hash": 2741811564,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_021_0001",
+      "source": "改めて、今日はレッスンについての\nアドバイス、ありがとうございました",
+      "target": "Thank you again for your advice\non lessons today.",
+      "status": "translated",
+      "source_hash": 3241698769,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_021_0002",
+      "source": "最近、心身共に充実している気がします。\nこれもルミナスのおかげです",
+      "target": "Lately I feel fulfilled in mind and\nbody—all thanks to LUMINOUS.",
+      "status": "translated",
+      "source_hash": 304342387,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_021_0003",
+      "source": "自分にはない知識や、苦手な部分を\n教えてもらえる環境",
+      "target": "An environment where others teach me\nwhat I lack or struggle with,",
+      "status": "translated",
+      "source_hash": 303510495,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_021_0004",
+      "source": "また、自分の力が役に立てること。\nそのどれもが得難い経験となっています",
+      "target": "and where my own strengths can help.\nEvery bit of it is irreplaceable.",
+      "status": "translated",
+      "source_hash": 882043457,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_021_0005",
+      "source": "自分ももっと、みんなのためになれるよう\n改めて頑張りたいと思います",
+      "target": "I want to work even harder so I can\nbe of greater help to everyone.",
+      "status": "translated",
+      "source_hash": 3349631771,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_021_0006",
+      "source": "まずは、未来と小宮さんのレッスンですね。\n二人にとって有意義なものとなるよう",
+      "target": "First up is Mirai and Komiya-san's\nlesson—to make it meaningful for them,",
+      "status": "translated",
+      "source_hash": 1915761103,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_021_0007",
+      "source": "しっかりメニューを考えてみます",
+      "target": "I'll design their regimen carefully.",
+      "status": "translated",
+      "source_hash": 822788678,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_022",
+      "source": "新しい発見",
+      "target": "A new discovery",
+      "status": "translated",
+      "source_hash": 1334056998,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_022_0001",
+      "source": "今日はレッスンを見に来てくれて、\nありがとうございます",
+      "target": "Thank you for coming to watch\nour lesson today.",
+      "status": "translated",
+      "source_hash": 162205104,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_022_0002",
+      "source": "二人とも、\n本当に頑張っていたと思います",
+      "target": "I think both of them truly\ngave it their all.",
+      "status": "translated",
+      "source_hash": 3177098971,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_022_0003",
+      "source": "二人がレッスン中に\nどんどん成長していく姿を見て",
+      "target": "Watching the two of them grow\nsteadily right during the lesson,",
+      "status": "translated",
+      "source_hash": 2217407371,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_022_0004",
+      "source": "私ももっと頑張らないといけない……\nそう感じました",
+      "target": "I felt I must work even harder\nmyself…",
+      "status": "translated",
+      "source_hash": 585698700,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_022_0005",
+      "source": "引き続き、\nプロデュースよろしくお願いします",
+      "target": "Please continue to produce us\ngoing forward as well.",
+      "status": "translated",
+      "source_hash": 547684060,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_022_0006",
+      "source": "そういえば、未来から牛乳をもらいました。\nさっそく寝る前に、飲んでみます",
+      "target": "Oh, Mirai gave me some milk.\nI'll drink it right before bed.",
+      "status": "translated",
+      "source_hash": 47006744,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_023",
+      "source": "ゲームをして思ったこと",
+      "target": "Thoughts after gaming",
+      "status": "translated",
+      "source_hash": 1330334423,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_023_0001",
+      "source": "結局、かなりの時間、\nゲームで遊んでしまいましたね……",
+      "target": "We ended up playing games for\nquite a long time, didn't we…",
+      "status": "translated",
+      "source_hash": 4066343311,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_023_0002",
+      "source": "さすがに少し疲れましたが、みんなで\n遊ぶのは楽しくて、いい息抜きになりました",
+      "target": "I'm a bit tired, naturally, but playing\ntogether was a fun, refreshing break.",
+      "status": "translated",
+      "source_hash": 147837477,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_023_0003",
+      "source": "実は、プロデューサーが仕事に戻った後も、\n双葉さんと戦い、どれも勝ってしまって",
+      "target": "Actually, after you returned to work,\nProducer, I beat Futaba-san every match.",
+      "status": "translated",
+      "source_hash": 3688884755,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_023_0004",
+      "source": "私も不思議だったのですが、反射神経が\n鍵なのではないか、と思っています",
+      "target": "It puzzled me too, though I suspect\nreflexes may be the key.",
+      "status": "translated",
+      "source_hash": 710878513,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_023_0005",
+      "source": "だとすると、レッスンにゲームを\n取り入れてみるのもいいかもしれません",
+      "target": "If so, incorporating games into\nlessons might not be a bad idea.",
+      "status": "translated",
+      "source_hash": 2054808775,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_023_0006",
+      "source": "みんなで楽しめて、いいトレーニングにも\nなると思うのですが、どうでしょうか？",
+      "target": "Everyone could enjoy it while getting\ngood training—what do you think?",
+      "status": "translated",
+      "source_hash": 3127833776,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_023_0007",
+      "source": "ぜひ、考えていただけると嬉しいです。\nそれでは、失礼します",
+      "target": "I'd be glad if you considered it.\nExcuse me for now.",
+      "status": "translated",
+      "source_hash": 2163610509,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_024",
+      "source": "『ＳＯＮＧ　ＩＳ　ＯＮＥ』",
+      "target": "\"SONG IS ONE\"",
+      "status": "translated",
+      "source_hash": 1374434620,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_024_0001",
+      "source": "『ＳＯＮＧ　ＩＳ　ＯＮＥ』……\n実力あるアーティストが集まるイベントです",
+      "target": "\"SONG IS ONE\"…\nAn event gathering top-tier artists.",
+      "status": "translated",
+      "source_hash": 1591076108,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_024_0002",
+      "source": "私が尊敬する歌手の方も\n参加する、と聞いています",
+      "target": "I heard a singer whom I deeply\nrespect will be performing too.",
+      "status": "translated",
+      "source_hash": 2354726128,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_024_0003",
+      "source": "でも、ルミナスのことを思うと\nどうしても、参加に踏み切れなくて……",
+      "target": "Yet thinking of LUMINOUS, I still\ncannot bring myself to commit…",
+      "status": "translated",
+      "source_hash": 2264916142,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_024_0004",
+      "source": "即答できず、すみません",
+      "target": "I apologize for not answering at once.",
+      "status": "translated",
+      "source_hash": 1078156684,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_024_0005",
+      "source": "きちんと答えを出しますから、\nもう少しだけ、待ってください",
+      "target": "I will reach a proper decision, so\nplease wait just a little longer.",
+      "status": "translated",
+      "source_hash": 1571705484,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_024_0006",
+      "source": "よろしくお願いします",
+      "target": "Thank you for understanding.",
+      "status": "translated",
+      "source_hash": 3946481101,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_025",
+      "source": "やるからには全力",
+      "target": "All or nothing",
+      "status": "translated",
+      "source_hash": 188500679,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_025_0001",
+      "source": "プロデューサー、\n今日はありがとうございました",
+      "target": "Producer,\nthank you very much for today.",
+      "status": "translated",
+      "source_hash": 1600848856,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_025_0002",
+      "source": "決断できない私の背中を押してくれて、\n感謝しています",
+      "target": "I'm grateful you gave me the push\nI needed when I couldn't decide.",
+      "status": "translated",
+      "source_hash": 2405954349,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_025_0003",
+      "source": "自分がライブを成功させることが、\nルミナスにとってプラスとなる……",
+      "target": "Making my live a success will\nonly help LUMINOUS as well…",
+      "status": "translated",
+      "source_hash": 2997188273,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_025_0004",
+      "source": "プロデューサーの言葉を信じて\n全力を尽くします",
+      "target": "I trust your words, Producer,\nand will give it my absolute all.",
+      "status": "translated",
+      "source_hash": 2363224217,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_025_0005",
+      "source": "『ＳＯＮＧ　ＩＳ　ＯＮＥ』まで\nもうあまり時間がありませんが",
+      "target": "Little time remains until\n\"SONG IS ONE,\" so…",
+      "status": "translated",
+      "source_hash": 3462885786,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_025_0006",
+      "source": "最高の結果を残せるよう、\n引き続き、プロデュースお願いします",
+      "target": "Please continue to produce me\nso we achieve the best result.",
+      "status": "translated",
+      "source_hash": 534535972,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_026",
+      "source": "自分を信じること",
+      "target": "Believing in myself",
+      "status": "translated",
+      "source_hash": 1945762837,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0001",
+      "source": "プロデューサー、\nこれまでのこと、本当に感謝してます",
+      "target": "Producer, I am truly grateful\nfor everything up to now.",
+      "status": "translated",
+      "source_hash": 1673273902,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0002",
+      "source": "ルミナスは、多くの個性が\n紡がれて輝くユニット",
+      "target": "LUMINOUS is a unit where many unique\ntalents weave together and shine.",
+      "status": "translated",
+      "source_hash": 474474802,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0003",
+      "source": "その中で、お互いが成長していくことは、\n何よりも得難いことです",
+      "target": "Growing alongside one another within\nit is beyond anything I could ask for.",
+      "status": "translated",
+      "source_hash": 2348421234,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0004",
+      "source": "そして、みんなの成長がよりルミナスを\n大きくしていく……",
+      "target": "And everyone's growth makes LUMINOUS\ngrow even greater in turn…",
+      "status": "translated",
+      "source_hash": 415262368,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0005",
+      "source": "ルミナスとして、これからも\n全力で駆け抜けていきたいと思います",
+      "target": "As a member of LUMINOUS, I intend to\nrun at full speed to the very end.",
+      "status": "translated",
+      "source_hash": 1885986096,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0006",
+      "source": "それと……あの時、\nずっと一緒と言ってくれましたよね？",
+      "target": "Also… back then, you said you would\nstay with me forever, didn't you?",
+      "status": "translated",
+      "source_hash": 1069230779,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0007",
+      "source": "あの言葉、とても嬉しかったですし、\n心強く思いました",
+      "target": "Those words made me very happy,\nand gave me tremendous strength.",
+      "status": "translated",
+      "source_hash": 3787667506,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0008",
+      "source": "あ、あの……深い意味はありませんが、\nこれからも、頼りにさせてください",
+      "target": "U-Um… nothing deep meant by it, but\nplease let me keep relying on you.",
+      "status": "translated",
+      "source_hash": 3665061698,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_026_0009",
+      "source": "では、おやすみなさい",
+      "target": "Well then, good night.",
+      "status": "translated",
+      "source_hash": 2453641865,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_027",
+      "source": "今だからこそ",
+      "target": "Precisely because it's now",
+      "status": "translated",
+      "source_hash": 841589058,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_027_0001",
+      "source": "プロデューサー、歌のレッスンを\nもっと多く入れてもらえますか",
+      "target": "Producer, could you schedule more\nvocal lessons for me?",
+      "status": "translated",
+      "source_hash": 3585761342,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_027_0002",
+      "source": "ダンスやビジュアルのレッスンも、\n必要だということは、重々理解しています",
+      "target": "I fully understand that Dance and\nVisual lessons are necessary too.",
+      "status": "translated",
+      "source_hash": 953350580,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_027_0003",
+      "source": "でも、私はやはり、歌うことを\n大事にしていきたいと思っています",
+      "target": "Even so, singing is what I want to\ncherish above all else.",
+      "status": "translated",
+      "source_hash": 1524724521,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_027_0004",
+      "source": "ルミナスには綺麗な歌声の桜守さんや、\n歌で世界観を表現する神崎さん……",
+      "target": "LUMINOUS has Sakuramori-san's pure\nvoice, Kanzaki-san's expressive style…",
+      "status": "translated",
+      "source_hash": 2462319207,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_027_0005",
+      "source": "他にも、歌について、\n話をしてみたい人がたくさんいます",
+      "target": "There are so many others I want to\ntalk about singing with as well.",
+      "status": "translated",
+      "source_hash": 1808706760,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_027_0006",
+      "source": "レッスンを通じて、その思いを聞けたらと。\nよろしくお願いします",
+      "target": "I hope to hear their thoughts through\nlessons. Thank you in advance.",
+      "status": "translated",
+      "source_hash": 3672517018,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_028",
+      "source": "意味がわかりました",
+      "target": "Now I understand",
+      "status": "translated",
+      "source_hash": 1772900389,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_028_0001",
+      "source": "お疲れさまです。今日のレッスンは、\nかなり集中して挑めました",
+      "target": "Good work today. I was able to focus\nvery deeply during today's lesson.",
+      "status": "translated",
+      "source_hash": 3762677944,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_028_0002",
+      "source": "きっと、プロデューサーと\n休憩を取ったからだと思います",
+      "target": "It must be because I took a proper\nbreak with you, Producer.",
+      "status": "translated",
+      "source_hash": 1366995543,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_028_0003",
+      "source": "レッスン漬けでは効率も落ちますし、\n適度な息抜きも必要ですね",
+      "target": "Nonstop lessons hurt efficiency;\nproper breaks are necessary too.",
+      "status": "translated",
+      "source_hash": 4229296843,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_028_0004",
+      "source": "ふふ……オオカミも、狩りの前には\nしっかり身体を休める、と言いますから",
+      "target": "Hehe… Even a wolf rests its body\nwell before the hunt, as they say.",
+      "status": "translated",
+      "source_hash": 656801505,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_029",
+      "source": "美嘉さんの魅力",
+      "target": "Mika-san's charm",
+      "status": "translated",
+      "source_hash": 1286323187,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_029_0001",
+      "source": "今日プロデューサーと話した後、\n事務所で、美嘉さんと会いました",
+      "target": "After talking with you today, Producer,\nI ran into Mika-san at the office.",
+      "status": "translated",
+      "source_hash": 3239574163,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_029_0002",
+      "source": "やはり、話せば話すほど、\n彼女の前を向く姿勢に感心させられます",
+      "target": "Indeed, the more we talk, the more I\nadmire her forward-looking attitude.",
+      "status": "translated",
+      "source_hash": 978370578,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_029_0003",
+      "source": "流行に流されるのではなく、\n流行を切り拓く意思を持っていて……",
+      "target": "Rather than chasing trends, she has\nthe drive to set them herself…",
+      "status": "translated",
+      "source_hash": 247025594,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_029_0004",
+      "source": "美嘉さんの、自分の信じているものを\n貫くところは、共感することができ",
+      "target": "I really relate to how Mika-san stays\ntrue to what she believes in,",
+      "status": "translated",
+      "source_hash": 2249320526,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_029_0005",
+      "source": "とてもいい刺激になります",
+      "target": "and it inspires me greatly.",
+      "status": "translated",
+      "source_hash": 994774037,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_030",
+      "source": "きちんと休んでいます",
+      "target": "I am resting properly",
+      "status": "translated",
+      "source_hash": 3707966154,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_030_0001",
+      "source": "プロデューサー、\n私は心配をかけてしまっていますか？",
+      "target": "Producer,\nhave I been making you worry?",
+      "status": "translated",
+      "source_hash": 2255399216,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_030_0002",
+      "source": "しっかり体調管理をすることも、\nアイドルに必要なことだと理解しています",
+      "target": "I understand that managing my health\nis an essential part of being an idol.",
+      "status": "translated",
+      "source_hash": 683257473,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_030_0003",
+      "source": "無理せず、休むときには休みますから、\nあまり心配しないで大丈夫です",
+      "target": "I won't overdo it and will rest when\nneeded, so please don't worry.",
+      "status": "translated",
+      "source_hash": 1347981111,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_030_0004",
+      "source": "今度、オフの時に撮った\n写真を送りますので見てください",
+      "target": "Next time, I'll send you a photo I\ntake on my day off—please take a look.",
+      "status": "translated",
+      "source_hash": 4212263553,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_030_0005",
+      "source": "それでは、失礼します",
+      "target": "Excuse me for now.",
+      "status": "translated",
+      "source_hash": 550375557,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_031",
+      "source": "自分らしさ",
+      "target": "Being myself",
+      "status": "translated",
+      "source_hash": 3732190253,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_031_0001",
+      "source": "お疲れ様です。プロデューサー",
+      "target": "Good work today, Producer.",
+      "status": "translated",
+      "source_hash": 646064124,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_031_0002",
+      "source": "今日は気になっていたことを\n話せてよかったです",
+      "target": "I'm glad I could talk about what\nhad been on my mind today.",
+      "status": "translated",
+      "source_hash": 1915716846,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_031_0003",
+      "source": "プロデューサーのおかげで、自分に何が\n足りないのか、分かった気がします",
+      "target": "Thanks to you, Producer, I feel I\nunderstand what I was missing.",
+      "status": "translated",
+      "source_hash": 72960047,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_031_0004",
+      "source": "私がどんなアイドルになっても、\n受け止めてもらえるのであれば……",
+      "target": "If you will accept me no matter what\nkind of idol I become…",
+      "status": "translated",
+      "source_hash": 2557016136,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_031_0005",
+      "source": "これからは、足りないもの探しはやめて、\n自分らしさを大事にしていこうと思います",
+      "target": "I'll stop hunting for what I lack\nand start cherishing who I am.",
+      "status": "translated",
+      "source_hash": 1322365978,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_032",
+      "source": "求められる歌を",
+      "target": "The song that is asked for",
+      "status": "translated",
+      "source_hash": 4035669153,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_032_0001",
+      "source": "プロデューサーの選曲のおかげで、\n無事に収録を終えることができました",
+      "target": "Thanks to your song choice, Producer,\nthe recording went smoothly.",
+      "status": "translated",
+      "source_hash": 3051415047,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_032_0002",
+      "source": "歌う場をもらうと、何を歌いたいかを\n中心に考えてしまいがちですが……",
+      "target": "When given a chance to sing, I tend\nto focus only on what I want to sing,",
+      "status": "translated",
+      "source_hash": 493290493,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_032_0003",
+      "source": "何を求められているのか、プロデューサーの\nように考えなければいけませんね",
+      "target": "but I must also consider what is\nneeded, just like you do, Producer.",
+      "status": "translated",
+      "source_hash": 1908477602,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_032_0004",
+      "source": "もちろん、ステージでは、常に最高の歌を\n届けることが仕事です",
+      "target": "Of course, delivering my finest song\nonstage is always my duty.",
+      "status": "translated",
+      "source_hash": 246988569,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_032_0005",
+      "source": "そのためにも、求められている歌を\n歌わなければ、と思いました",
+      "target": "To do that, I realized I must sing\nthe song people are asking for.",
+      "status": "translated",
+      "source_hash": 3286786003,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_033",
+      "source": "客観的な視点",
+      "target": "An objective perspective",
+      "status": "translated",
+      "source_hash": 1204699218,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_033_0001",
+      "source": "お疲れさまです。千早です。\n今日はとても助かりました",
+      "target": "Good work today. This is Chihaya.\nYou really saved me today.",
+      "status": "translated",
+      "source_hash": 3550135494,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_033_0002",
+      "source": "想いを歌に乗せるならまだできるのですが、\n言葉で伝えるとなると、難しく……",
+      "target": "I can put my feelings into song, yet\nputting them into words is difficult…",
+      "status": "translated",
+      "source_hash": 943435603,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_033_0003",
+      "source": "それに、インタビューなら、\n求められている答えもあると思いますから",
+      "target": "In an interview, there are also\ncertain answers expected of us.",
+      "status": "translated",
+      "source_hash": 265639668,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_033_0004",
+      "source": "正しく想いを伝えられているのか、\n答えが合っているのか、不安になります",
+      "target": "I worry whether I'm conveying my\nfeelings accurately and properly.",
+      "status": "translated",
+      "source_hash": 4281212975,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_033_0005",
+      "source": "だからこそ、私を客観的に見てくれる\nプロデューサーには感謝しています",
+      "target": "That's why I'm grateful to you,\nProducer, for seeing me objectively.",
+      "status": "translated",
+      "source_hash": 4003051008,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_034",
+      "source": "歌う楽しさ",
+      "target": "The joy of singing",
+      "status": "translated",
+      "source_hash": 661410949,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_034_0001",
+      "source": "お疲れさまです",
+      "target": "Good work today.",
+      "status": "translated",
+      "source_hash": 2140113857,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_034_0002",
+      "source": "プロデューサーのおかげで、\n無事に収録を終えることができました",
+      "target": "Thanks to you, Producer, we finished\nthe recording without any trouble.",
+      "status": "translated",
+      "source_hash": 2852401449,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_034_0003",
+      "source": "歌は、大人も子どもも関係なく、\n楽しめるものです",
+      "target": "Singing is something adults and\nchildren alike can enjoy.",
+      "status": "translated",
+      "source_hash": 1722294880,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_034_0004",
+      "source": "しかし、いざ教えるとなると……\nうまく伝えるのが難しくて",
+      "target": "Yet when it comes to teaching it…\nconveying it well is quite hard.",
+      "status": "translated",
+      "source_hash": 4081771514,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_034_0005",
+      "source": "でも、今日一緒に歌った子どもたちに、\n何かひとつでも響くものがあったなら……",
+      "target": "Still, if even one thing resonated\nwith the children I sang with today…",
+      "status": "translated",
+      "source_hash": 3345907840,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_034_0006",
+      "source": "そして、歌をより好きになってくれたら、\n今日の仕事をしてよかったと思えます",
+      "target": "And if they come to love singing more,\nthen today's job was truly worthwhile.",
+      "status": "translated",
+      "source_hash": 264391197,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_035",
+      "source": "高みへと",
+      "target": "Toward greater heights",
+      "status": "translated",
+      "source_hash": 360555514,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_035_0001",
+      "source": "歌に集中させてもらい、\nありがとうございます",
+      "target": "Thank you for letting me\nconcentrate on my singing.",
+      "status": "translated",
+      "source_hash": 3180706659,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_035_0002",
+      "source": "声量や声の伸び、音程の広さ。\nどれを取っても、今までで一番の状態です",
+      "target": "Volume, sustain, vocal range—in every\nrespect, I am in my finest form yet.",
+      "status": "translated",
+      "source_hash": 2891197886,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_035_0003",
+      "source": "私ひとりでは至れなかった境地かと。\nこれも、プロデューサーのおかげです",
+      "target": "I couldn't have reached this height\nalone. It is all thanks to you, Producer.",
+      "status": "translated",
+      "source_hash": 1802608148,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_036",
+      "source": "無意識のうちに",
+      "target": "Without even thinking",
+      "status": "translated",
+      "source_hash": 3233553827,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_036_0001",
+      "source": "最近、振り付けを意識しなくても、\n自然と踊れるようになってきました",
+      "target": "Lately, I can dance naturally without\nconsciously thinking of the steps.",
+      "status": "translated",
+      "source_hash": 827662643,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_036_0002",
+      "source": "難しいダンスをしていても、\n歌のことだけを考えられています",
+      "target": "Even during a difficult dance,\nI can focus solely on my singing.",
+      "status": "translated",
+      "source_hash": 1877475270,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_036_0003",
+      "source": "ですから、全体のパフォーマンスも、\n良くなっているように感じています",
+      "target": "Because of that, I feel my overall\nperformance has improved as well.",
+      "status": "translated",
+      "source_hash": 850854330,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_037",
+      "source": "表現の形",
+      "target": "Forms of expression",
+      "status": "translated",
+      "source_hash": 1985359239,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_037_0001",
+      "source": "最近、撮影の仕事が\nうまくできるようになってきました",
+      "target": "Lately, I've been handling photo\nshoot jobs much better than before.",
+      "status": "translated",
+      "source_hash": 375703582,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_037_0002",
+      "source": "そのおかげか、新しいファンの方も\nライブで見かけるようになった気がします",
+      "target": "Perhaps because of that, I've noticed\nnew fans at our live shows too.",
+      "status": "translated",
+      "source_hash": 1546455779,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_037_0003",
+      "source": "どういった形で知った人でも、私の歌声が、\n色んな方に届くのは嬉しく感じます",
+      "target": "However they first discovered me, I'm\nglad my singing reaches more people.",
+      "status": "translated",
+      "source_hash": 427855008,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_038",
+      "source": "輝きを磨くために",
+      "target": "Polishing our shine",
+      "status": "translated",
+      "source_hash": 381156317,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_038_0001",
+      "source": "お疲れさまです。\n今日のレッスンは有意義でした",
+      "target": "Good work today.\nToday's lesson was very meaningful.",
+      "status": "translated",
+      "source_hash": 854497820,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_038_0002",
+      "source": "改めて、ルミナスの個性の強さを感じます",
+      "target": "Once again, I feel how strong\nLUMINOUS's individuality is.",
+      "status": "translated",
+      "source_hash": 1892419703,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_038_0003",
+      "source": "みんなの個性に負けないよう、\nこれからも努めます",
+      "target": "I will keep striving so I don't\nfall behind anyone's brilliance.",
+      "status": "translated",
+      "source_hash": 3543819396,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_039",
+      "source": "十人十色",
+      "target": "To each their own",
+      "status": "translated",
+      "source_hash": 1025750969,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_039_0001",
+      "source": "みんなとの営業は緊張しましたが、\nうまくいってよかったです",
+      "target": "Doing Work with everyone made me\nnervous, but I'm glad it went well.",
+      "status": "translated",
+      "source_hash": 30794051,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_039_0002",
+      "source": "他のメンバーと仕事をすると、\n違いも見えてきますね",
+      "target": "Working alongside other members\nhighlights our differences clearly.",
+      "status": "translated",
+      "source_hash": 2323865085,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_039_0003",
+      "source": "同じ仕事でも、アイドルによって、\n取り組み方が違うことが面白かったです",
+      "target": "Even on the same job, each idol has\na different approach—it's fascinating.",
+      "status": "translated",
+      "source_hash": 4273967790,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_040",
+      "source": "センターに立って",
+      "target": "Standing at center",
+      "status": "translated",
+      "source_hash": 1561582906,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_040_0001",
+      "source": "今日のライブ、\n今出せる力は、出し切れたと思います",
+      "target": "In today's live, I believe I gave\neverything I currently have.",
+      "status": "translated",
+      "source_hash": 1886727341,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_040_0002",
+      "source": "私自身、いい経験ができたと思っています",
+      "target": "It was a valuable experience\nfor me personally as well.",
+      "status": "translated",
+      "source_hash": 2605139755,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_040_0003",
+      "source": "今日のようなチャンスをいただき、\nありがとうございます",
+      "target": "Thank you for giving me an\nopportunity like today's.",
+      "status": "translated",
+      "source_hash": 1131357419,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_041",
+      "source": "次への自信に",
+      "target": "Confidence for what's next",
+      "status": "translated",
+      "source_hash": 1044549772,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_041_0001",
+      "source": "オーディション、\n無事に合格できて安心しました",
+      "target": "I'm relieved we made it through\nthe audition.",
+      "status": "translated",
+      "source_hash": 2863569774,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_041_0002",
+      "source": "たくさんのアイドルが参加している中、\n勝ち抜けたことは、自信にもなりました",
+      "target": "Winning out among so many idols\ngave me real confidence too.",
+      "status": "translated",
+      "source_hash": 1290370088,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_041_0003",
+      "source": "成果を生かして、ルミナスを\n引っ張っていくことができたらと思います",
+      "target": "I hope to use this result to help\nlead LUMINOUS forward.",
+      "status": "translated",
+      "source_hash": 3485973324,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_042",
+      "source": "一瞬の勝負",
+      "target": "A decisive moment",
+      "status": "translated",
+      "source_hash": 3254936956,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_042_0001",
+      "source": "今日のフェス、\nセンターで学ぶことがありました",
+      "target": "Standing at center in today's Fes\ntaught me something important.",
+      "status": "translated",
+      "source_hash": 1184963812,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_042_0002",
+      "source": "ステージで明確に勝敗が分かれるからこそ、\nパフォーマンスの真価が問われますね",
+      "target": "Because win or loss is decided clearly\nonstage, our true worth is tested.",
+      "status": "translated",
+      "source_hash": 3393229205,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_042_0003",
+      "source": "今日のような緊張感は、\n常に忘れないようにできればと",
+      "target": "I want to make sure I never forget\nthe tension I felt today.",
+      "status": "translated",
+      "source_hash": 3339106025,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_043",
+      "source": "オフの使い方",
+      "target": "Spending a day off",
+      "status": "translated",
+      "source_hash": 1431577988,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_043_0001",
+      "source": "みんなとＣＤショップに行って、\n音楽の話をしました",
+      "target": "I went to a CD shop with everyone\nand talked about music.",
+      "status": "translated",
+      "source_hash": 777306422,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_043_0002",
+      "source": "色々な考えを聞くこともできて、\n楽しい時間を過ごせました",
+      "target": "Hearing so many different perspectives\nmade for a very enjoyable time.",
+      "status": "translated",
+      "source_hash": 3363968010,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_043_0003",
+      "source": "みんなで出かけると、\nいい気分転換になりますね",
+      "target": "Going out with everyone really is\na refreshing change of pace.",
+      "status": "translated",
+      "source_hash": 1456650603,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_044",
+      "source": "万感の思い",
+      "target": "A flood of emotions",
+      "status": "translated",
+      "source_hash": 300988128,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_044_0001",
+      "source": "今、自分の力が一番引き出されている、\nそんな気がしています",
+      "target": "Right now, I feel my full potential\nis being drawn out more than ever.",
+      "status": "translated",
+      "source_hash": 1005784729,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_044_0002",
+      "source": "これまでにないほど成長できたのは、\nプロデューサーのおかげです",
+      "target": "Growing more than ever before is\nall thanks to you, Producer.",
+      "status": "translated",
+      "source_hash": 2152752615,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_044_0003",
+      "source": "今の私を覚えていてもらいたくて……\n春香が撮ってくれた写真を送ります",
+      "target": "I want you to remember me as I am now,\nso I'm sending a photo Haruka took.",
+      "status": "translated",
+      "source_hash": 2518926301,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_045",
+      "source": "送ります",
+      "target": "Sending this over",
+      "status": "translated",
+      "source_hash": 1769732837,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_045_0001",
+      "source": "プロデューサー、写真を送ります",
+      "target": "Producer, I'm sending you a photo.",
+      "status": "translated",
+      "source_hash": 110030093,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_045_0002",
+      "source": "実は、甘奈さんに、カメラで撮った画像を\n直接送る方法を教えてもらったんです",
+      "target": "Actually, Amana-san taught me how to\nsend camera photos directly.",
+      "status": "translated",
+      "source_hash": 3418567387,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_045_0003",
+      "source": "あの、ちゃんと届いていましたか？",
+      "target": "Um, did it arrive properly?",
+      "status": "translated",
+      "source_hash": 1488852981,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_046",
+      "source": "歌声を磨いて",
+      "target": "Honing my singing voice",
+      "status": "translated",
+      "source_hash": 2022349062,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_046_0001",
+      "source": "今日のボーカルレッスンも、\n集中して行うことができました",
+      "target": "I was able to stay focused during\ntoday's Vocal lesson as well.",
+      "status": "translated",
+      "source_hash": 1338345837,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_046_0002",
+      "source": "これからも、レッスンを重ねて、\n歌う技術を磨いていきたいと思います",
+      "target": "I'll keep putting in lessons to\nrefine my singing technique.",
+      "status": "translated",
+      "source_hash": 1044237477,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_046_0003",
+      "source": "それで、少しでも、\nルミナスの力になれれば幸いです",
+      "target": "If that helps LUMINOUS even a little,\nI couldn't ask for more.",
+      "status": "translated",
+      "source_hash": 486452785,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_047",
+      "source": "上達への道",
+      "target": "The road to improvement",
+      "status": "translated",
+      "source_hash": 3569195371,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_047_0001",
+      "source": "ボーカルレッスンを続けてきて、\n自分の殻をひとつ、破れた気がします",
+      "target": "Through continuing Vocal lessons, I\nfeel I've broken out of my shell.",
+      "status": "translated",
+      "source_hash": 2322735781,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_047_0002",
+      "source": "今まで歌えなかった曲も、\n歌いこなせるようになりましたから",
+      "target": "I can now sing songs I was never\nable to master before.",
+      "status": "translated",
+      "source_hash": 3485007561,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_047_0003",
+      "source": "これも、プロデューサーが\nレッスンを入れてくれたおかげです",
+      "target": "This too is thanks to you scheduling\nthese lessons, Producer.",
+      "status": "translated",
+      "source_hash": 3241752654,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_048",
+      "source": "バランスを見て",
+      "target": "Keeping the balance",
+      "status": "translated",
+      "source_hash": 137199691,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_048_0001",
+      "source": "最近はダンスレッスンが多く、\n自身の成長に繋がっていると感じています",
+      "target": "We've had many Dance lessons lately,\nand I can feel them helping me grow.",
+      "status": "translated",
+      "source_hash": 2585735401,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_048_0002",
+      "source": "私自身、普段から歌に多くの時間を\n使いがちなので……",
+      "target": "Left to myself, I tend to devote\nmost of my time to singing…",
+      "status": "translated",
+      "source_hash": 480762699,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_048_0003",
+      "source": "プロデューサーが私の足りない部分を\n補ってくれて、本当に助かっています",
+      "target": "So having you cover my weak spots,\nProducer, is a tremendous help.",
+      "status": "translated",
+      "source_hash": 3451738434,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_049",
+      "source": "感じ取る力",
+      "target": "The power of perception",
+      "status": "translated",
+      "source_hash": 2845386651,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_049_0001",
+      "source": "ビジュアルレッスンを重ねたことで、今まで\nになかった感性を磨けたように思います",
+      "target": "Through Visual lessons, I feel I've\nhoned a sensibility I lacked before.",
+      "status": "translated",
+      "source_hash": 3008792212,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_049_0002",
+      "source": "そのせいか、最近、表情が柔らかく\nなったと、音無さんに言われました",
+      "target": "Perhaps because of that, Otonashi-san\nsaid my expressions have softened.",
+      "status": "translated",
+      "source_hash": 1220968031,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_049_0003",
+      "source": "自分では意識していなかったのですが、\nプロデューサーはどう思いますか？",
+      "target": "I hadn't noticed it myself—what do\nyou think, Producer?",
+      "status": "translated",
+      "source_hash": 2762450247,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_050",
+      "source": "私たちも負けずに",
+      "target": "We won't lose either",
+      "status": "translated",
+      "source_hash": 3504027184,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_050_0001",
+      "source": "この間、未来と仕事を終えて帰っていたら、\n偶然、亜夜に会いました",
+      "target": "While heading home with Mirai after\nwork, we ran into Aya by chance.",
+      "status": "translated",
+      "source_hash": 1703221193,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_050_0002",
+      "source": "カフェで少しだけ話をしたのですが、\n亜夜は来たるべき戦いに燃えていました",
+      "target": "We spoke briefly at a cafe, and Aya\nwas fired up for our coming match.",
+      "status": "translated",
+      "source_hash": 3915172805,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_050_0003",
+      "source": "実力だけでなく気持ちも十分な相手。\n改めて侮れないと感じました",
+      "target": "An opponent with both skill and\npassion—never to be underestimated.",
+      "status": "translated",
+      "source_hash": 1627550796,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_051",
+      "source": "プロデューサーの評判",
+      "target": "Producer's reputation",
+      "status": "translated",
+      "source_hash": 1529776053,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_051_0001",
+      "source": "プロデューサーが頑張っていると\nいう話をよく聞きます",
+      "target": "I often hear people talking about\nhow hard you've been working, Producer.",
+      "status": "translated",
+      "source_hash": 4006802225,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_051_0002",
+      "source": "プロデューサーは私たちのため、\n常に一生懸命で……いつも感謝しています",
+      "target": "You're always giving your all for us,\nProducer… I'm always grateful.",
+      "status": "translated",
+      "source_hash": 2318186845,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_051_0003",
+      "source": "ありがとうございます。プロデューサー",
+      "target": "Thank you very much, Producer.",
+      "status": "translated",
+      "source_hash": 1340998425,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_052",
+      "source": "ゴールはまだ先",
+      "target": "The goal is still ahead",
+      "status": "translated",
+      "source_hash": 1466573134,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_052_0001",
+      "source": "ルミナスの知名度が上がり、\nいろいろな所で話題になっているようです",
+      "target": "LUMINOUS's name is spreading, and\npeople are talking about us everywhere.",
+      "status": "translated",
+      "source_hash": 2099179886,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_052_0002",
+      "source": "話題にしてもらえるのは嬉しいですが、\n喜んでばかりもいられません",
+      "target": "It makes me happy to be noticed, yet\nwe can't afford to just celebrate.",
+      "status": "translated",
+      "source_hash": 3657288871,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_052_0003",
+      "source": "さらにレッスンを重ね、\n目標に向かって進んでいきましょう",
+      "target": "Let's keep putting in the lessons\nand press forward toward our goal.",
+      "status": "translated",
+      "source_hash": 2271246799,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_053",
+      "source": "想像以上の声援",
+      "target": "Cheers beyond imagination",
+      "status": "translated",
+      "source_hash": 2863750406,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_053_0001",
+      "source": "ファンの間で、ルミナスの活躍を\n期待している声が増えていると聞きました",
+      "target": "I heard more and more fans are\ncheering for LUMINOUS's success.",
+      "status": "translated",
+      "source_hash": 4111464430,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_053_0002",
+      "source": "私たちの活動が認められているようで、\n嬉しい限りです",
+      "target": "Feeling that our efforts are being\nrecognized makes me truly happy.",
+      "status": "translated",
+      "source_hash": 2183581929,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_053_0003",
+      "source": "みんなの期待に応えられるよう、\nこれからも頑張りたいと思います",
+      "target": "I'll keep doing my best so we can\nlive up to everyone's expectations.",
+      "status": "translated",
+      "source_hash": 1348723877,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_054",
+      "source": "状況の報告について",
+      "target": "Regarding status reports",
+      "status": "translated",
+      "source_hash": 2501457601,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_054_0001",
+      "source": "お疲れ様です。千早です",
+      "target": "Good work today. This is Chihaya.",
+      "status": "translated",
+      "source_hash": 1715208178,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_054_0002",
+      "source": "プロデュースをしてもらう上で、私の\n具体的な状況を知っていただきたく",
+      "target": "To help you produce me effectively,\nI want you to know my exact progress.",
+      "status": "translated",
+      "source_hash": 4222073494,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_054_0003",
+      "source": "日々のレッスンやトレーニングの内容を、\nこの場を借りて報告しようと思います",
+      "target": "I'd like to use these messages to\nreport my daily lessons and training.",
+      "status": "translated",
+      "source_hash": 2681743227,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_054_0004",
+      "source": "レッスンを毎回、プロデューサーに\n見てもらうわけにはいきませんし",
+      "target": "You can't watch every single lesson\nin person, Producer, so…",
+      "status": "translated",
+      "source_hash": 4046130999,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_054_0005",
+      "source": "プロデューサーがいないときに起きた\nことや、問題も報告できればと",
+      "target": "I'll also report anything that comes\nup while you're away, Producer.",
+      "status": "translated",
+      "source_hash": 2310920154,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_054_0006",
+      "source": "よろしくお願いします",
+      "target": "Thank you in advance.",
+      "status": "translated",
+      "source_hash": 3946481101,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_055",
+      "source": "声の調整",
+      "target": "Tuning my voice",
+      "status": "translated",
+      "source_hash": 1321764528,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_055_0001",
+      "source": "お疲れさまです。\n今日行ったトレーニングの報告です",
+      "target": "Good work today.\nHere is my training report for today.",
+      "status": "translated",
+      "source_hash": 399110976,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_055_0002",
+      "source": "今日は唇を動かすトレーニングと、\n呼吸法のトレーニングを行いました",
+      "target": "Today I practiced lip-mobility drills\nand breathing exercises.",
+      "status": "translated",
+      "source_hash": 2026185277,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_055_0003",
+      "source": "運動前に体の柔軟が必要なように、\n唇や呼吸も定期的なトレーニングが必要です",
+      "target": "Just like stretching before exercise,\nlips and breath need regular training.",
+      "status": "translated",
+      "source_hash": 3928924283,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_055_0004",
+      "source": "口周りが固くなっていたり、呼吸が浅いと、\n歌声も伸びませんから",
+      "target": "If my mouth is stiff or my breath\nshallow, my voice won't carry well.",
+      "status": "translated",
+      "source_hash": 4076884788,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_055_0005",
+      "source": "それに呼吸を整えることで、\n体の内側から健康にもなれるんです",
+      "target": "Regulating your breathing also keeps\nyou healthy from the inside out.",
+      "status": "translated",
+      "source_hash": 1084198793,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_055_0006",
+      "source": "よろしければ、プロデューサーも\n一緒にやってみますか？",
+      "target": "If you'd like, Producer, would you\ncare to try it together sometime?",
+      "status": "translated",
+      "source_hash": 2336536454,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_056",
+      "source": "ひとりカラオケ",
+      "target": "Solo karaoke",
+      "status": "translated",
+      "source_hash": 319333964,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_056_0001",
+      "source": "今日はボーカルのレッスンを行いました。\nただ、少し歌い足りない気がして……",
+      "target": "I had a Vocal lesson today, though\nI felt I hadn't sung quite enough…",
+      "status": "translated",
+      "source_hash": 1173459625,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_056_0002",
+      "source": "先日、甘奈さんに教えてもらった、\n『ひとりカラオケ』に行ってみました",
+      "target": "So I tried \"solo karaoke,\" which\nAmana-san told me about recently.",
+      "status": "translated",
+      "source_hash": 1161043479,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_056_0003",
+      "source": "プロデューサーは、\n専門店があるのをご存知ですか？",
+      "target": "Producer, did you know there are\nshops dedicated specifically to it?",
+      "status": "translated",
+      "source_hash": 543128377,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_056_0004",
+      "source": "個室に入って驚いたのですが、\nとても設備が充実していました",
+      "target": "I was amazed when I entered the booth—\nthe room was so well-equipped.",
+      "status": "translated",
+      "source_hash": 1059310677,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_056_0005",
+      "source": "スタジオでも使うようなマイクや、\n音響設備まで整っていたんです",
+      "target": "They even had studio-grade mics and\nfull acoustic gear ready to use.",
+      "status": "translated",
+      "source_hash": 523240204,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_056_0006",
+      "source": "こんなに有用な施設があると知っていれば、\nもっと活用していたのですが……",
+      "target": "Had I known such a useful place\nexisted, I'd have used it sooner…",
+      "status": "translated",
+      "source_hash": 19274384,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_056_0007",
+      "source": "今度一緒に行きましょう。\n……あ、でも部屋は別々ですね。ふふっ",
+      "target": "Let's go together sometime.\n…In separate booths, though. Hehe.",
+      "status": "translated",
+      "source_hash": 656921580,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_057",
+      "source": "歌に通じるもの",
+      "target": "What connects to singing",
+      "status": "translated",
+      "source_hash": 3994611026,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_057_0001",
+      "source": "最近は歌のトレーニングが多かったので、\n今日はダンスレッスンをしました",
+      "target": "Since I've done lots of vocal work\nlately, I had a Dance lesson today.",
+      "status": "translated",
+      "source_hash": 916484414,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_057_0002",
+      "source": "トレーナーさんに見てもらったのですが、\nダンスが固いと言われました",
+      "target": "The trainer watched me and pointed\nout that my dancing was too stiff.",
+      "status": "translated",
+      "source_hash": 441567429,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_057_0003",
+      "source": "どこを改善すればいいのか、\n色々な要因を話したのですが……",
+      "target": "We discussed several possible causes\nto figure out how to improve, and…",
+      "status": "translated",
+      "source_hash": 292160210,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_057_0004",
+      "source": "曲への理解が浅いため、\n体が自由に動かせていないとわかりました",
+      "target": "I realized my shallow grasp of the\nsong kept my body from moving freely.",
+      "status": "translated",
+      "source_hash": 1530079119,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_057_0005",
+      "source": "歌うときと、ダンスとではアプローチが\n違うようで……私もまだまだです",
+      "target": "Singing and dancing take different\napproaches… I still have much to learn.",
+      "status": "translated",
+      "source_hash": 1716596849,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_057_0006",
+      "source": "次回はしっかり曲を理解したうえで、\nレッスンに臨みたいと思います",
+      "target": "Next time, I'll study the song\nthoroughly before the lesson.",
+      "status": "translated",
+      "source_hash": 591346699,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_058",
+      "source": "人に教える、ということ",
+      "target": "What it means to teach",
+      "status": "translated",
+      "source_hash": 3184059197,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_058_0001",
+      "source": "今日はスタジオが空いていたので、\n歌の自主レッスンをするつもりでしたが",
+      "target": "The studio was open today, so I\nplanned a solo vocal lesson, when…",
+      "status": "translated",
+      "source_hash": 200413313,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_058_0002",
+      "source": "スタジオに心白がいたので、\n一緒にレッスンをしました",
+      "target": "Kohaku was already there, so we\nended up having a lesson together.",
+      "status": "translated",
+      "source_hash": 3215727738,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_058_0003",
+      "source": "心白に歌い方について聞かれたので、\n出来る限り、教えたつもりです",
+      "target": "She asked me about vocal technique,\nso I taught her everything I could.",
+      "status": "translated",
+      "source_hash": 78798942,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_058_0004",
+      "source": "心白は教えたことをすぐに吸収して、\n自分のものにしていました",
+      "target": "Kohaku absorbed what I taught her\nright away and made it her own.",
+      "status": "translated",
+      "source_hash": 4170706303,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_058_0005",
+      "source": "私が勉強してきたことが、\n誰かの役に立つというのは嬉しいものですね",
+      "target": "It's a wonderful feeling when what\nI've studied helps someone else.",
+      "status": "translated",
+      "source_hash": 517577157,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_058_0006",
+      "source": "自主レッスンの時間は減りましたが、\nそれ以上に有意義な時間を過ごせました",
+      "target": "My solo lesson was shorter, yet\nthe time we spent was far more valuable.",
+      "status": "translated",
+      "source_hash": 3505430677,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_059",
+      "source": "歌への思いはひとつ",
+      "target": "One passion for song",
+      "status": "translated",
+      "source_hash": 1855038459,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_059_0001",
+      "source": "プロデューサー。私が心白とトレーニングを\nした話を、覚えていますか？",
+      "target": "Producer, do you remember when I\ntold you I trained with Kohaku?",
+      "status": "translated",
+      "source_hash": 2468386443,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_059_0002",
+      "source": "今日は、その話を聞いた白石さんと\n杜野さんからも、指導を頼まれました",
+      "target": "Today, Shiraishi-san and Morino-san\nheard about it and asked for coaching.",
+      "status": "translated",
+      "source_hash": 773702559,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_059_0003",
+      "source": "教えていて気がついたのですが、\n二人の歌に対する熱意は本物です",
+      "target": "While teaching them, I realized their\npassion for singing is the real deal.",
+      "status": "translated",
+      "source_hash": 2254964004,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_059_0004",
+      "source": "白石さんと杜野さんは、\n私とは違う個性を持っていますが……",
+      "target": "Shiraishi-san and Morino-san have\ndifferent personalities from mine, yet…",
+      "status": "translated",
+      "source_hash": 1327987493,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_059_0005",
+      "source": "歌に対して真摯に向き合う姿勢は\n自分と同じに思えました",
+      "target": "Their earnest dedication to song\nfelt just like my own.",
+      "status": "translated",
+      "source_hash": 2526834024,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_059_0006",
+      "source": "嬉しさとともに、私もより真剣に歌に向き\n合わなければ、と思いを新たにできました",
+      "target": "Alongside my joy, it renewed my\nresolve to face music even more deeply.",
+      "status": "translated",
+      "source_hash": 3823245082,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_060",
+      "source": "自分にはないもの",
+      "target": "What I still lack",
+      "status": "translated",
+      "source_hash": 939858200,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_060_0001",
+      "source": "トレーニングの方向性の報告です。最近は、\nボーカルレッスンを増やすようにしています",
+      "target": "A report on my training direction:\nI've been adding more Vocal lessons.",
+      "status": "translated",
+      "source_hash": 2182449778,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_060_0002",
+      "source": "その分、自主的なトレーニングの時間を、\nダンスとビジュアルに割いています",
+      "target": "In turn, I'm devoting my personal\ntraining time to Dance and Visual.",
+      "status": "translated",
+      "source_hash": 93702324,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_060_0003",
+      "source": "小宮さんの明るく元気なダンスや\n美嘉さんのポージングなど……",
+      "target": "Komiya-san's bright, lively dancing,\nMika-san's posing…",
+      "status": "translated",
+      "source_hash": 937796152,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_060_0004",
+      "source": "ルミナスのメンバーを見ていると、\n私にはまだまだ足りない物が多いと感じます",
+      "target": "Watching LUMINOUS's members reminds me\nhow much I still have to work on.",
+      "status": "translated",
+      "source_hash": 1454212109,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_060_0005",
+      "source": "ユニットをさらに結束するため、\n私も総合的な力を上げていければと思います",
+      "target": "To unite the unit even further, I\nwant to raise my all-around ability.",
+      "status": "translated",
+      "source_hash": 3144345298,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_061",
+      "source": "気遣い",
+      "target": "Thoughtfulness",
+      "status": "translated",
+      "source_hash": 3626646909,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_061_0001",
+      "source": "千早です。今回は、報告というより、\n気づいたことの共有になります",
+      "target": "It's Chihaya. Rather than a report,\nI'd like to share something I noticed.",
+      "status": "translated",
+      "source_hash": 26643823,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_061_0002",
+      "source": "ダンスの自主レッスン中、白瀬さんが\n一緒にやりたいと言ってくれました",
+      "target": "During my solo Dance lesson,\nShirase-san offered to join me.",
+      "status": "translated",
+      "source_hash": 3498791090,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_061_0003",
+      "source": "私の練習していたダンスは、白瀬さんが\nすでにマスターしているものだったんです",
+      "target": "The dance I was practicing was one\nShirase-san had already mastered.",
+      "status": "translated",
+      "source_hash": 2844373078,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_061_0004",
+      "source": "とはいえ、白瀬さんの時間を\n使うわけには、と断ったのですが……",
+      "target": "I declined at first, not wanting to\ntake up Shirase-san's time, but…",
+      "status": "translated",
+      "source_hash": 4226312257,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_061_0005",
+      "source": "白瀬さんは気にしないでと言ってくれて、\n一緒にレッスンをすることにしました",
+      "target": "She told me not to worry about it,\nso we did the lesson together.",
+      "status": "translated",
+      "source_hash": 634776551,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_061_0006",
+      "source": "こういう何気ない言葉が\n気遣い、というものなのでしょうか",
+      "target": "I wonder if casual words like that\nare what people call thoughtfulness.",
+      "status": "translated",
+      "source_hash": 3984305519,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_061_0007",
+      "source": "結果的に、白瀬さんと共にレッスンをした\nことで、色々なことが学べた気がします",
+      "target": "In the end, doing the lesson with\nShirase-san taught me a great deal.",
+      "status": "translated",
+      "source_hash": 1823577512,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_062",
+      "source": "新しいトレーニング",
+      "target": "A new kind of training",
+      "status": "translated",
+      "source_hash": 1626055953,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_062_0001",
+      "source": "事務所に置いてあった、\n次の仕事で使うＶＲゲームなのですが……",
+      "target": "About the VR game at the office for\nour upcoming job…",
+      "status": "translated",
+      "source_hash": 3761870263,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_062_0002",
+      "source": "自由に使ってもいいとのことだったので、\n私も使わせてもらいました",
+      "target": "Since we were told we could try it\nfreely, I gave it a shot myself.",
+      "status": "translated",
+      "source_hash": 2112914886,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_062_0003",
+      "source": "アイドルのライブを見られるゲームを\n体験したのですが、すごいですね",
+      "target": "I tried a game where you watch an\nidol live, and it was incredible.",
+      "status": "translated",
+      "source_hash": 1732231851,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_062_0004",
+      "source": "ゴーグルに映った景色が本物のようで、\nライブの熱気が伝わってきました",
+      "target": "The view in the goggles looked real,\nand I could feel the live's heat.",
+      "status": "translated",
+      "source_hash": 2427838763,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_062_0005",
+      "source": "本当のライブ会場にいるようで……\n思わず声もあげてしまいました",
+      "target": "It felt like standing in a real\nlive venue… I even let out a gasp.",
+      "status": "translated",
+      "source_hash": 2179555091,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_062_0006",
+      "source": "あの臨場感を、レッスンに\n用いることはできないでしょうか……？",
+      "target": "Could we perhaps use that sense of\npresence in our lessons…?",
+      "status": "translated",
+      "source_hash": 3929270748,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_063",
+      "source": "環境の変化",
+      "target": "A change in environment",
+      "status": "translated",
+      "source_hash": 1612588551,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_063_0001",
+      "source": "お疲れさまです。気が付けば、\n報告の連絡も今回で１０回目になります",
+      "target": "Good work today. Before I knew it,\nthis is already my 10th report.",
+      "status": "translated",
+      "source_hash": 1018789650,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_063_0002",
+      "source": "今日は、自主トレーニングで\n主に腹筋を鍛えました",
+      "target": "For today's solo training, I focused\nmainly on core exercises.",
+      "status": "translated",
+      "source_hash": 3121777123,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_063_0003",
+      "source": "ひとりでのトレーニングは久々なので、\nいい集中を保てたと思います",
+      "target": "It's been a while since I trained\nalone, so I kept strong focus.",
+      "status": "translated",
+      "source_hash": 43726632,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_063_0004",
+      "source": "あ、これは、ひとりでトレーニングを\nするほうがいいということではありません",
+      "target": "Oh, I don't mean that training alone\nis better, of course.",
+      "status": "translated",
+      "source_hash": 1565402417,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_063_0005",
+      "source": "みんなとトレーニングをする機会が増えて、\n自主レッスンにいい影響が出ているんです",
+      "target": "Having more chances to train with\neveryone has improved my solo lessons.",
+      "status": "translated",
+      "source_hash": 3379930061,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_063_0006",
+      "source": "……私がこんなことを言うなんて",
+      "target": "…To think I'd say something like that.",
+      "status": "translated",
+      "source_hash": 182350217,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_063_0007",
+      "source": "私自身も少しずつ、\n変わっているということなのでしょうか？",
+      "target": "Does this mean I'm slowly changing\nmyself as well?",
+      "status": "translated",
+      "source_hash": 1565353248,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_064",
+      "source": "すみません",
+      "target": "I apologize",
+      "status": "translated",
+      "source_hash": 1142603080,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0001",
+      "source": "今日の報告は、トレーニングと、\n関係はないのですが……ご相談があります",
+      "target": "Today's message isn't about training,\nbut… I have something to ask.",
+      "status": "translated",
+      "source_hash": 1802998459,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0002",
+      "source": "静香に連絡先を聞かれて教えたのですが、\nさっき、メッセージが届いたんです",
+      "target": "Shizuka asked for my contact info,\nand I just got a message from her.",
+      "status": "translated",
+      "source_hash": 2268313846,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0003",
+      "source": "『改めてよろしくお願いします』と……。\nあの、どう返信するのがいいでしょうか？",
+      "target": "She wrote, \"Looking forward to working\nwith you.\" How should I reply?",
+      "status": "translated",
+      "source_hash": 3228636301,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0004",
+      "source": "私もあいさつだけを返すと、\n素っ気なく見えてしまいそうですし……",
+      "target": "If I only send a greeting back,\nI might seem cold or curt…",
+      "status": "translated",
+      "source_hash": 640562600,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0005",
+      "source": "かといって、何かひとこと加えるのも、\n余計なような気がしていて……",
+      "target": "Yet adding an extra remark feels\nlike it might be unnecessary…",
+      "status": "translated",
+      "source_hash": 1878570844,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0006",
+      "source": "そういえば、こうしてプロデューサーと\n連絡をするときは、あまり考えていないです",
+      "target": "Come to think of it, when I message\nyou, Producer, I don't overthink it.",
+      "status": "translated",
+      "source_hash": 3065790527,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0007",
+      "source": "……それがいいのかも。静香には、\nいつもどおりに返信をしようと思います",
+      "target": "…Maybe that's best. I'll reply to\nShizuka just as I normally would.",
+      "status": "translated",
+      "source_hash": 2214999532,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_064_0008",
+      "source": "変な連絡をしてしまいすみません。\nそれでは、おやすみなさい",
+      "target": "Sorry for the odd message.\nGood night.",
+      "status": "translated",
+      "source_hash": 719479339,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_065",
+      "source": "内なる自分",
+      "target": "My inner self",
+      "status": "translated",
+      "source_hash": 2286827425,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_065_0001",
+      "source": "今日は、前から気になっていた、\n瞑想に挑戦してみました",
+      "target": "Today I tried meditation, which\nI've been curious about for a while.",
+      "status": "translated",
+      "source_hash": 2542838001,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_065_0002",
+      "source": "こういった静のトレーニングは、\n集中力の向上につながるそうです",
+      "target": "Quiet training like this is said to\nhelp improve concentration.",
+      "status": "translated",
+      "source_hash": 207142159,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_065_0003",
+      "source": "目を閉じて、自分の心にだけ集中する……",
+      "target": "Closing my eyes and focusing solely\non my own mind…",
+      "status": "translated",
+      "source_hash": 652674721,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_065_0004",
+      "source": "自分の中には、迷いや余計な考えが\nたくさんあるのだと、気づけました",
+      "target": "I realized how many doubts and stray\nthoughts I carry inside myself.",
+      "status": "translated",
+      "source_hash": 3317069534,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_065_0005",
+      "source": "心身ともにリラックスができたので、\n定期的に取り入れてみようかと思います",
+      "target": "It relaxed both my mind and body,\nso I'll make it a regular habit.",
+      "status": "translated",
+      "source_hash": 1737694650,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_065_0006",
+      "source": "もしよろしければ、プロデューサーも\n一緒にやってみませんか？",
+      "target": "If you'd like, Producer, would you\ncare to try it together sometime?",
+      "status": "translated",
+      "source_hash": 342053566,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_066",
+      "source": "存在感",
+      "target": "Stage presence",
+      "status": "translated",
+      "source_hash": 2545154297,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_066_0001",
+      "source": "表現力を鍛えるためには、歌以外の\nトレーニングも、必要な気がしています",
+      "target": "To hone my expressiveness, I feel I\nneed training beyond singing too.",
+      "status": "translated",
+      "source_hash": 2666423878,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_066_0002",
+      "source": "なので、今日はビジュアル関連の\nトレーニングを中心にやってみました",
+      "target": "So today I focused primarily on\nVisual-related training.",
+      "status": "translated",
+      "source_hash": 1514334253,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_066_0003",
+      "source": "ですが、やはり写真に撮られるのは\n苦手で……思うようにいきませんでした",
+      "target": "Still, being photographed isn't my\nstrong suit… It didn't go smoothly.",
+      "status": "translated",
+      "source_hash": 1366709608,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_066_0004",
+      "source": "美希や美嘉さんのポージングは\n見るだけで思わず見入ってしまうのに……",
+      "target": "Miki and Mika-san's poses draw your\neye the instant you see them, yet…",
+      "status": "translated",
+      "source_hash": 1846237274,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_066_0005",
+      "source": "いるだけで人を惹き付ける力がある\nというのは、本当にすごいことだと思います",
+      "target": "Having the power to captivate people\njust by standing there is amazing.",
+      "status": "translated",
+      "source_hash": 1176185770,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_066_0006",
+      "source": "二人のようになれたら、歌を聞いてくれる\n人も増えるのかもしれない、そう思いました",
+      "target": "If I could be like them, maybe even\nmore people would hear my singing.",
+      "status": "translated",
+      "source_hash": 3739109088,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_067",
+      "source": "原点",
+      "target": "Back to my roots",
+      "status": "translated",
+      "source_hash": 3040142174,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_067_0001",
+      "source": "今日は、春香と桜守さんに誘われて、\n一緒に歌のトレーニングをしました",
+      "target": "Today Haruka and Sakuramori-san\ninvited me to vocal training together.",
+      "status": "translated",
+      "source_hash": 4217445446,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_067_0002",
+      "source": "課題曲を決めて、\n３人で１０セット歌ってみたのですが……",
+      "target": "We picked a song and sang ten sets\ntogether as a trio, and…",
+      "status": "translated",
+      "source_hash": 3655824608,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_067_0003",
+      "source": "二人が自由で楽しそうに\n歌っていたのが印象的でした",
+      "target": "How freely and joyfully the two of\nthem sang left a deep impression.",
+      "status": "translated",
+      "source_hash": 3893720041,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_067_0004",
+      "source": "二人を見ていると、本当に\n歌うことが楽しそうで惹きつけられます",
+      "target": "Watching them truly enjoy singing\nwas completely captivating.",
+      "status": "translated",
+      "source_hash": 4112330167,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_067_0005",
+      "source": "そう考えると、私はテクニックに\n縛られすぎているのかもしれません",
+      "target": "Compared to that, perhaps I've been\ntoo bound by technique.",
+      "status": "translated",
+      "source_hash": 4127370172,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_067_0006",
+      "source": "歌を歌う時に、忘れてはいけない\n大事なことを思い出したような気がします",
+      "target": "I feel I remembered something vital\nwe must never forget when singing.",
+      "status": "translated",
+      "source_hash": 4032557261,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_068",
+      "source": "最後の報告",
+      "target": "My final report",
+      "status": "translated",
+      "source_hash": 551660901,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0001",
+      "source": "プロデューサーもルミナスも、\nいよいよ忙しくなると思うので……",
+      "target": "Both you and LUMINOUS are about to\nget very busy, Producer, so…",
+      "status": "translated",
+      "source_hash": 4232342638,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0002",
+      "source": "今日で私からの報告を\n終わりにしようと思います",
+      "target": "I'll make today's message my final\ntraining report.",
+      "status": "translated",
+      "source_hash": 3385427277,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0003",
+      "source": "……メッセージを見返してみると、\nプロデューサーへの相談ばかりですね",
+      "target": "…Looking back at my messages, they\nwere mostly asking your advice, Producer.",
+      "status": "translated",
+      "source_hash": 3922167438,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0004",
+      "source": "でも、こうして報告をすることで、\nトレーニングに張り合いが出たのも事実です",
+      "target": "Still, sending these reports truly\ngave my training extra motivation.",
+      "status": "translated",
+      "source_hash": 1555046514,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0005",
+      "source": "トレーニングを行う中で、ルミナスの仲間と\n向かい合うことができました",
+      "target": "Through training, I was able to truly\nconnect with my LUMINOUS teammates.",
+      "status": "translated",
+      "source_hash": 977797736,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0006",
+      "source": "私自身、少しは人間として\n成長することができたのではないかと",
+      "target": "I think I've managed to grow a bit\nas a person myself.",
+      "status": "translated",
+      "source_hash": 2154242967,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0007",
+      "source": "この成長の証は、アイドルとして、\nステージ上で見せたいと思います",
+      "target": "I'll show the proof of that growth\nonstage, as an idol.",
+      "status": "translated",
+      "source_hash": 2429676700,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_068_0008",
+      "source": "今まで、私の報告を聞いてもらい\nありがとうございました",
+      "target": "Thank you for reading all of my\nreports up until now.",
+      "status": "translated",
+      "source_hash": 4269939372,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_069",
+      "source": "桜の魅力",
+      "target": "The charm of blossoms",
+      "status": "translated",
+      "source_hash": 1857380259,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_069_0001",
+      "source": "今日の仕事帰りに、亜美と真美と、\n桜の木を見つけました",
+      "target": "On the way home from work with Ami\nand Mami, we found a cherry tree.",
+      "status": "translated",
+      "source_hash": 1366868552,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_069_0002",
+      "source": "その桜があまりにも美しくて……",
+      "target": "The blossoms were so breathtakingly\nbeautiful…",
+      "status": "translated",
+      "source_hash": 3087275183,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_069_0003",
+      "source": "桜が咲いているところを見ると、\n気分が高揚しますね",
+      "target": "Seeing cherry blossoms in bloom\nreally lifts the spirits.",
+      "status": "translated",
+      "source_hash": 171240549,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_069_0004",
+      "source": "桜の花はとても綺麗で、人を惹きつける、\n特別な魅力があるように感じます",
+      "target": "Their petals are so lovely—they have\na special charm that draws people in.",
+      "status": "translated",
+      "source_hash": 4227356300,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_069_0005",
+      "source": "桜をモチーフにした楽曲が、古今東西、\n数多く存在するのも頷けます",
+      "target": "No wonder so many songs across the\nages use cherry blossoms as a motif.",
+      "status": "translated",
+      "source_hash": 3562992313,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_069_0006",
+      "source": "プロデューサーは、どう思いますか？",
+      "target": "What do you think, Producer?",
+      "status": "translated",
+      "source_hash": 2146742547,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_070",
+      "source": "夏バテ注意",
+      "target": "Beware of summer fatigue",
+      "status": "translated",
+      "source_hash": 837204730,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_070_0001",
+      "source": "暑い日が続いていて、\n気になっていることがあります",
+      "target": "With the heat continuing day after\nday, something has me concerned.",
+      "status": "translated",
+      "source_hash": 1799362117,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_070_0002",
+      "source": "今日、事務所に行ってみたら\n亜美と真美、安部さんが夏バテ気味でした",
+      "target": "At the office today, Ami, Mami, and\nAbe-san looked worn out by the heat.",
+      "status": "translated",
+      "source_hash": 803120636,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_070_0003",
+      "source": "アイドルにとって、体調管理も\n大切な仕事の一つだとは思いますが",
+      "target": "Managing our health is part of an\nidol's job, of course, but…",
+      "status": "translated",
+      "source_hash": 2855089104,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_070_0004",
+      "source": "今日みたいに暑い日が続くと、\nさすがにみんなも疲れてしまいます",
+      "target": "With sweltering days like today,\nanyone is bound to get fatigued.",
+      "status": "translated",
+      "source_hash": 1224322353,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_070_0005",
+      "source": "プロデューサーも、みんなの様子に\n注意してあげてください",
+      "target": "Producer, please keep a close eye\non everyone's condition too.",
+      "status": "translated",
+      "source_hash": 3647026940,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_070_0006",
+      "source": "よろしくお願いします",
+      "target": "Thank you in advance.",
+      "status": "translated",
+      "source_hash": 3946481101,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_071",
+      "source": "紅葉狩り",
+      "target": "Autumn foliage viewing",
+      "status": "translated",
+      "source_hash": 1202043160,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_071_0001",
+      "source": "落ち葉が増えてきて、\n街もすっかり秋めいてきましたね",
+      "target": "With fallen leaves piling up, the\ncity feels thoroughly like autumn.",
+      "status": "translated",
+      "source_hash": 27541721,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_071_0002",
+      "source": "次のオフは、紅葉を撮りに\n出かけてみようと思っています",
+      "target": "On my next day off, I plan to go\nphotograph the autumn leaves.",
+      "status": "translated",
+      "source_hash": 3572532230,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_071_0003",
+      "source": "都合が合えば、プロデューサーも\n一緒に行きませんか？",
+      "target": "If your schedule allows, Producer,\nwould you care to come along?",
+      "status": "translated",
+      "source_hash": 782807323,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_071_0004",
+      "source": "年末のライブに向けて、\n息抜きを入れるのもよいのではないかと",
+      "target": "Taking a breather ahead of the\nyear-end live might do us good.",
+      "status": "translated",
+      "source_hash": 3893010146,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_071_0005",
+      "source": "あ、私と一緒にいるのが、プロデューサーの\n息抜きになれば、ですが……",
+      "target": "Ah, assuming spending time with me\nwould actually be relaxing, Producer…",
+      "status": "translated",
+      "source_hash": 2579124514,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_072",
+      "source": "厳しい冬",
+      "target": "A harsh winter",
+      "status": "translated",
+      "source_hash": 4169968155,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_072_0001",
+      "source": "最近は朝晩も冷え込んできましたね。\n冬の訪れを感じます",
+      "target": "Mornings and evenings have grown\nchilly—winter is truly arriving.",
+      "status": "translated",
+      "source_hash": 669850066,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_072_0002",
+      "source": "今年の冬は、大切な年末のライブが\n控えている時期でもあります",
+      "target": "This winter also brings our crucial\nyear-end live.",
+      "status": "translated",
+      "source_hash": 1470209492,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_072_0003",
+      "source": "その日を迎えるにあたり、日に日に\n緊張感が高まっていくのを感じます",
+      "target": "As the day draws nearer, I feel the\ntension rising day by day.",
+      "status": "translated",
+      "source_hash": 932373791,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_072_0004",
+      "source": "こうなると、私は自分のことを\n追い込んでしまいがちなので……",
+      "target": "At times like this, I tend to push\nmyself too hard, so…",
+      "status": "translated",
+      "source_hash": 2067545909,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_072_0005",
+      "source": "プロデューサーに、\n見ていてもらえると嬉しいです",
+      "target": "I'd be grateful if you would keep\nwatching over me, Producer.",
+      "status": "translated",
+      "source_hash": 1743668476,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_073",
+      "source": "家でできることでお願いします",
+      "target": "Something I can do at home",
+      "status": "translated",
+      "source_hash": 562616984,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_073_0001",
+      "source": "今日は早めに帰宅したので、習慣の腹筋を、\nいつもの倍の４００回にしました",
+      "target": "I got home early today, so I doubled\nmy usual sit-ups to 400.",
+      "status": "translated",
+      "source_hash": 3419552070,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_073_0002",
+      "source": "それで、家でのトレーニングの時間を\nもう少し増やそうと思っているんです",
+      "target": "Now I'm thinking of adding a bit\nmore home training time as well.",
+      "status": "translated",
+      "source_hash": 236439596,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_073_0003",
+      "source": "プロデューサーは、どんなトレーニングを\n増やしたほうがいいと思いますか？",
+      "target": "Producer, what kind of training do\nyou think I should add?",
+      "status": "translated",
+      "source_hash": 4206941510,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_073_0004",
+      "source": "ルミナスでベストを尽くすため、私も\nできることはやっておきたいと思っています",
+      "target": "To give my best in LUMINOUS, I want\nto do everything within my power.",
+      "status": "translated",
+      "source_hash": 605639463,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_073_0005",
+      "source": "ですから、私に足りていない\nメニューがあれば、教えて下さい",
+      "target": "So if there's any regimen I'm still\nlacking, please let me know.",
+      "status": "translated",
+      "source_hash": 554564712,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_073_0006",
+      "source": "よろしくお願いします",
+      "target": "Thank you in advance.",
+      "status": "translated",
+      "source_hash": 3946481101,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_074",
+      "source": "いつかの夢",
+      "target": "A dream for someday",
+      "status": "translated",
+      "source_hash": 220119230,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_074_0001",
+      "source": "先ほどＴＶのドキュメンタリーで、シンガー\nソングライターの特集をしていました",
+      "target": "I just watched a TV documentary\nfeaturing a singer-songwriter.",
+      "status": "translated",
+      "source_hash": 4223346370,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_074_0002",
+      "source": "その歌手は、ギター１本で地方を回り、\n全国各地に歌を届けているそうです",
+      "target": "They travel the country with just a\nguitar, bringing songs everywhere.",
+      "status": "translated",
+      "source_hash": 484185747,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_074_0003",
+      "source": "歌を誰かに届けることに捧げる生き方には、\n正直、憧れます",
+      "target": "Honestly, I admire a life devoted\nto delivering song to people.",
+      "status": "translated",
+      "source_hash": 446808367,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_074_0004",
+      "source": "私も自分の歌を届けるために、\n世界を回る旅をしてみたいと思いました",
+      "target": "It made me want to travel the world\nsomeday to share my own singing.",
+      "status": "translated",
+      "source_hash": 2669943836,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_074_0005",
+      "source": "もちろん、今はルミナスのことがあるので、\nいつかの話です",
+      "target": "Of course, LUMINOUS comes first right\nnow, so that's a dream for someday.",
+      "status": "translated",
+      "source_hash": 2201519745,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_074_0006",
+      "source": "ただ、プロデューサーには\n先にお伝えすべきかと……",
+      "target": "Still, I felt I ought to tell you\nfirst, Producer…",
+      "status": "translated",
+      "source_hash": 3156748035,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_074_0007",
+      "source": "その時が来たら、よろしくお願いします",
+      "target": "When that day comes, I'll be\ncounting on you.",
+      "status": "translated",
+      "source_hash": 129072733,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_075",
+      "source": "小さな喜び",
+      "target": "A small joy",
+      "status": "translated",
+      "source_hash": 222485107,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_075_0001",
+      "source": "この前のオフの日、天気がよかったので、\n散歩に行ってきました",
+      "target": "The weather was lovely on my last\nday off, so I went for a walk.",
+      "status": "translated",
+      "source_hash": 3274721334,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_075_0002",
+      "source": "最近は忙しく、落ち着いた気持ちで歩くのは\n久しぶりで、気持ちがよかったです",
+      "target": "It's been so busy lately; walking\nwith a calm mind felt wonderful.",
+      "status": "translated",
+      "source_hash": 3130438795,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_075_0003",
+      "source": "それで……気分がよかったのか、\nつい歌を口ずさんでしまっていたようです",
+      "target": "Perhaps because I felt so good, I\nstarted humming without realizing.",
+      "status": "translated",
+      "source_hash": 3329551788,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_075_0004",
+      "source": "それを近くにいた子が聞いていて、\n『お歌上手だね』とほめられました",
+      "target": "A child nearby heard me and said,\n\"You're really good at singing!\"",
+      "status": "translated",
+      "source_hash": 2144612577,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_075_0005",
+      "source": "その子も好きな歌を歌ってくれて、\nそのまま二人で一緒に歌っていました",
+      "target": "They sang their favorite song too,\nand we ended up singing together.",
+      "status": "translated",
+      "source_hash": 377057353,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_075_0006",
+      "source": "何気なく歌った歌が、あの子の心に届いたの\nだと思うと、なんだか嬉しいです",
+      "target": "Knowing a casual song reached that\nchild's heart made me oddly happy.",
+      "status": "translated",
+      "source_hash": 3945410430,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_076",
+      "source": "私のメニュー",
+      "target": "My usual regimen",
+      "status": "translated",
+      "source_hash": 1384892739,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_076_0001",
+      "source": "この前、静香と神崎さんと一緒に\n自主レッスンをしました",
+      "target": "The other day, I did an extra lesson\nwith Shizuka and Kanzaki-san.",
+      "status": "translated",
+      "source_hash": 2128423026,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_076_0002",
+      "source": "私が普段こなしているメニューを\nやってみたいと言われたので",
+      "target": "They said they wanted to try the\nregimen I usually do.",
+      "status": "translated",
+      "source_hash": 2563666356,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_076_0003",
+      "source": "いつも通りのメニューを一緒にこなしたら、\n二人とも倒れ込んでしまって……",
+      "target": "We went through my usual routine,\nand both of them collapsed…",
+      "status": "translated",
+      "source_hash": 3788924673,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_076_0004",
+      "source": "なんだか申し訳ないことをしてしまいました",
+      "target": "I felt rather guilty about it.",
+      "status": "translated",
+      "source_hash": 4018224144,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_076_0005",
+      "source": "……ランニング１０キロの後、\n腹筋２００回はハードだったかしら",
+      "target": "…Maybe 200 sit-ups after a 10 km\nrun was a bit too intense?",
+      "status": "translated",
+      "source_hash": 1149093843,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_076_0006",
+      "source": "帰りに、二人と一緒に\n糖分の補給を行いました",
+      "target": "On the way home, we all stopped\nto replenish our sugar together.",
+      "status": "translated",
+      "source_hash": 4193464948,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_077",
+      "source": "客観的に見た実力",
+      "target": "An objective assessment",
+      "status": "translated",
+      "source_hash": 3740981819,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_077_0001",
+      "source": "あの、プロデューサーから見て、\n今の私はどう見えますか？",
+      "target": "Um, Producer—how do I look right\nnow from your perspective?",
+      "status": "translated",
+      "source_hash": 247766735,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_077_0002",
+      "source": "私自身、アイドルとしての経験を積み、\nそれなりに成長したつもりです",
+      "target": "I've gained experience as an idol\nand feel I've grown to some degree.",
+      "status": "translated",
+      "source_hash": 4013234294,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_077_0003",
+      "source": "ただ、それは私がそう思っているだけで、\n他の人から見ると、違うかもしれません",
+      "target": "Still, that's only my own impression;\nothers might see things differently.",
+      "status": "translated",
+      "source_hash": 1314726281,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_077_0004",
+      "source": "なので、プロデューサーの目から見た、\n客観的な意見を知りたいんです",
+      "target": "So I'd like to hear your objective\nopinion, Producer.",
+      "status": "translated",
+      "source_hash": 71724338,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_077_0005",
+      "source": "プロデューサーが海外で得た経験や、\n海外での尺度から評価していただきたいです",
+      "target": "Please evaluate me by the standards\nyou learned overseas, Producer.",
+      "status": "translated",
+      "source_hash": 3270852950,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_077_0006",
+      "source": "次に会った時に、改めてお話を\n聞かせてもらえればと思います",
+      "target": "I'd appreciate hearing your thoughts\nthe next time we meet.",
+      "status": "translated",
+      "source_hash": 2396125942,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_078",
+      "source": "素質",
+      "target": "Hidden potential",
+      "status": "translated",
+      "source_hash": 1074155372,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_078_0001",
+      "source": "ルミナスはすごいユニットです。\nレッスンや仕事をしていて常々思います",
+      "target": "LUMINOUS is an amazing unit. I think\nso during every lesson and job.",
+      "status": "translated",
+      "source_hash": 1037654855,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_078_0002",
+      "source": "メンバーがそれぞれ、魅力を持っていて、\nアイドルとしての高い実力がある",
+      "target": "Every member has her own charm and\nremarkable ability as an idol.",
+      "status": "translated",
+      "source_hash": 1143706089,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_078_0003",
+      "source": "私はみんなと一緒に行動をすることで、\nやっとそれがわかってきましたが……",
+      "target": "I only came to see that after\nworking alongside everyone, yet…",
+      "status": "translated",
+      "source_hash": 1339366735,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_078_0004",
+      "source": "プロデューサーはみんなの素質を、\n会話と観察だけで見抜いていたんですよね",
+      "target": "Producer, you saw their potential\njust by talking and observing them.",
+      "status": "translated",
+      "source_hash": 2411832728,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_078_0005",
+      "source": "私にはとても信じられません……",
+      "target": "I can hardly believe it…",
+      "status": "translated",
+      "source_hash": 2533236308,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_078_0006",
+      "source": "改めて、私たちはすごいプロデューサーと\n共に歩んでいるんだな、と実感しました",
+      "target": "It reminded me once again what an\namazing Producer we walk beside.",
+      "status": "translated",
+      "source_hash": 3110686940,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_079",
+      "source": "体調管理は大切です",
+      "target": "Health management is vital",
+      "status": "translated",
+      "source_hash": 3120330150,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_079_0001",
+      "source": "プロデューサー、最近疲れていませんか？\n顔色がよくないような気がして……",
+      "target": "Producer, are you tired lately?\nYou look a little pale…",
+      "status": "translated",
+      "source_hash": 4018147547,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_079_0002",
+      "source": "ルミナスをまとめる、プロデューサーの\n仕事が忙しいのは、理解しています",
+      "target": "I know leading LUMINOUS keeps you\nvery busy, Producer.",
+      "status": "translated",
+      "source_hash": 1394524629,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_079_0003",
+      "source": "ですが、私たちが体調管理をするように、\nきちんと休息をとるべきだと思います",
+      "target": "However, just as we manage our own\nhealth, you must rest properly too.",
+      "status": "translated",
+      "source_hash": 1888708760,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_079_0004",
+      "source": "プロデューサーはいつも、私たちを優先\nするので、自分の体も大事にしてください",
+      "target": "You always put us first, Producer,\nso please take care of yourself.",
+      "status": "translated",
+      "source_hash": 2867775797,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_079_0005",
+      "source": "プロデューサーがいないと、私が……\nいえ、みんなが困りますから！",
+      "target": "Without you, Producer, I… no,\neveryone would be in trouble!",
+      "status": "translated",
+      "source_hash": 1084269997,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_TITLE_0103_080",
+      "source": "隣で見守ってください",
+      "target": "Please watch over me",
+      "status": "translated",
+      "source_hash": 2649073514,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_080_0001",
+      "source": "またプロデューサーに、見てもらえるように\nなって、飛躍的に実力が伸びた気がします",
+      "target": "Since you started guiding me again,\nProducer, I've grown by leaps and bounds.",
+      "status": "translated",
+      "source_hash": 3950171548,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_080_0002",
+      "source": "自分自身、歌やレッスンにはこだわりが強く\n難しい性格だと理解しています",
+      "target": "I know I'm picky about singing and\nlessons, and not easy to handle.",
+      "status": "translated",
+      "source_hash": 3764749691,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_080_0003",
+      "source": "そんな私に根気よく付き合ってくれて、\nありがとうございます",
+      "target": "Thank you for staying so patient\nwith someone like me.",
+      "status": "translated",
+      "source_hash": 1745434547,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_080_0004",
+      "source": "やはり、私にはプロデューサーがいないと\nまだまだダメなのだと実感します",
+      "target": "I truly realize I still can't do\nthis without you, Producer.",
+      "status": "translated",
+      "source_hash": 2284400217,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_080_0005",
+      "source": "あの、できれば……来年以降も、私の\nプロデュースをお願いできませんでしょうか",
+      "target": "Um, if possible… would you continue\nto produce me next year and beyond?",
+      "status": "translated",
+      "source_hash": 1829596189,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_080_0006",
+      "source": "私ももっと、大きく羽ばたきたい",
+      "target": "I want to spread my wings even wider.",
+      "status": "translated",
+      "source_hash": 1731397318,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "idol_contact_chr_0103",
+      "key": "SNS_0103_080_0007",
+      "source": "だから、よろしくお願いします！",
+      "target": "So please, I'm counting on you!",
+      "status": "translated",
+      "source_hash": 2162932860,
+      "speaker": "千早"
+    }
+  ]
+}

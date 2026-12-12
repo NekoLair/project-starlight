@@ -1,0 +1,5524 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idolchr_0303_a",
+  "description": "Extracted from UE4 Commu DataTable CML_idolchr_0303_A (613 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_001",
+      "source": "お疲れさまで～す、プロデューサーさん♪",
+      "target": "Good work today, Producer～♪",
+      "status": "translated",
+      "source_hash": 1561233282,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_002",
+      "source": "お疲れ様、翼。\nルミナスの活動はどうだ？",
+      "target": "Good work, Tsubasa.\nHow are things going with LUMINOUS?",
+      "status": "translated",
+      "source_hash": 2648590502,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_003",
+      "source": "えへへっ、サイコーにきまってるじゃないですか！",
+      "target": "Hehe, amazing, obviously!",
+      "status": "translated",
+      "source_hash": 760221367,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_004",
+      "source": "なんたって、憧れの美希先輩と\n同じユニットに入れたんですから！",
+      "target": "After all, I got into the same unit as\nMiki-senpai—my ultimate role model!",
+      "status": "translated",
+      "source_hash": 3719063096,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_005",
+      "source": "美希先輩をお手本にして、わたしも\nモテモテハッピーライフ目指して頑張りま～す♪",
+      "target": "I'm gonna follow Miki-senpai's lead and aim for\na super-popular, happy life too～♪",
+      "status": "translated",
+      "source_hash": 2251331636,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_006",
+      "source": "……モテモテハッピーライフ？\nまぁ、翼が美希に憧れているのはよく分かったよ",
+      "target": "…A super-popular, happy life?\nWell, I can tell how much you look up to Miki.",
+      "status": "translated",
+      "source_hash": 1324240192,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_007",
+      "source": "未来たち以外のメンバーの印象はどうかな？\n個性的な子がいて、良い刺激になると思うんだけど",
+      "target": "What do you think of the members besides Mirai\nand the others? They're a lively bunch, right?",
+      "status": "translated",
+      "source_hash": 4278350908,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_008",
+      "source": "はい！\nみんなイイ人なんで、一緒にいて楽しいですよ～",
+      "target": "Yep! Everyone's super nice, so it's a ton of fun\nhanging out with them～",
+      "status": "translated",
+      "source_hash": 311581045,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_009",
+      "source": "それは良かった。この調子で、\nスターリットシーズンも頑張ろうな",
+      "target": "Glad to hear it. Let's keep this momentum going\nfor Starlit Season too.",
+      "status": "translated",
+      "source_hash": 1739830347,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_010",
+      "source": "は～い！　……あ、プロデューサーさん、ユニットの\n活動って、１２月まで忙しいカンジですか？",
+      "target": "Okay～! …Oh, Producer, is unit work gonna stay\npretty busy all the way through December?",
+      "status": "translated",
+      "source_hash": 1583123554,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_011",
+      "source": "そうだな。ルミナスでのライブはもちろん、\nレッスンや色々な仕事をする必要があるから",
+      "target": "Yeah. Aside from LUMINOUS live shows, we've got\nlessons and all kinds of other jobs to tackle.",
+      "status": "translated",
+      "source_hash": 1933962408,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_012",
+      "source": "え～、何だか大変そう～。あんまり忙しいと、\nハッピーライフってカンジじゃないかも",
+      "target": "Aww, that sounds rough～. If I'm too busy, it\nmight not feel like much of a happy life.",
+      "status": "translated",
+      "source_hash": 1574509385,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_013",
+      "source": "それに、仕事でスケジュールがいっぱいだと、\nモテモテライフも遠のいちゃいそうですよね～",
+      "target": "Plus, if my schedule's packed with work, my\nsuper-popular life might slip right past me～",
+      "status": "translated",
+      "source_hash": 3913407421,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_014",
+      "source": "……なあ、翼。そのハッピーライフとか、\nモテモテライフっていったい何のことなんだ？",
+      "target": "…Hold on, Tsubasa. What exactly is this\n\"happy life\" and \"super-popular life\" anyway?",
+      "status": "translated",
+      "source_hash": 2147566693,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_015",
+      "source": "ハッピーライフっていうのは、かわいい服を着たり、\nおいしいスイーツを食べたりすることですよ♪",
+      "target": "Well, a happy life is wearing cute clothes and\neating delicious sweets♪",
+      "status": "translated",
+      "source_hash": 2437172426,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_016",
+      "source": "それで、モテモテライフは、男の子から\nちやほやされちゃうカンジですかね～♪",
+      "target": "And a super-popular life is having guys fawn\nover me left and right, you know～♪",
+      "status": "translated",
+      "source_hash": 1597030834,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_017",
+      "source": "なるほど……。翼はアイドルを頑張って、\nそのモテモテハッピーライフを目指してるってことか",
+      "target": "I see… So you're working hard as an idol to\nreach that super-popular, happy life, huh.",
+      "status": "translated",
+      "source_hash": 809312055,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_018",
+      "source": "そうですけど……。もしかしてプロデューサーさん、\nわたしがアイドルをやる動機が不純だと思ってます？",
+      "target": "Yup! …Wait, Producer, do you think my reason\nfor being an idol is kind of impure?",
+      "status": "translated",
+      "source_hash": 735084397,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_019",
+      "source": "そうだな……。モテモテハッピーライフが、\nアイドル活動の動機っていうのは……",
+      "target": "Let's see… Calling a super-popular, happy\nlife your motivation for idol work…",
+      "status": "translated",
+      "source_hash": 2449180533,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_020",
+      "source": "とてもいいと思う",
+      "target": "I think it's great",
+      "status": "translated",
+      "source_hash": 4292670567,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_021",
+      "source": "問題はないと思う",
+      "target": "I see no problem",
+      "status": "translated",
+      "source_hash": 883431456,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_022",
+      "source": "不純なような……",
+      "target": "Seems a bit impure…",
+      "status": "translated",
+      "source_hash": 2976913354,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_023",
+      "source": "とてもいいと思うぞ。\n俺も翼と同じ考えだからさ",
+      "target": "I think it's great.\nI actually feel the same way you do.",
+      "status": "translated",
+      "source_hash": 1161719140,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_024",
+      "source": "えっ、プロデューサーさんも\nモテモテハッピーライフを目指してるんですか！",
+      "target": "Whoa, you're aiming for a super-popular,\nhappy life too, Producer?!",
+      "status": "translated",
+      "source_hash": 4290712376,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_025",
+      "source": "少し違うな。俺はルミナスを、みんなが楽しく活動\nできて、ファンから愛されるユニットにしたいんだ",
+      "target": "Not quite. I want to make LUMINOUS a unit where\neveryone has fun and is loved by the fans.",
+      "status": "translated",
+      "source_hash": 4164816855,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_026",
+      "source": "なるほどー、確かにちょっと違うけど、似てますね！\nプロデューサーさんと目標が似てて、嬉しいで～す♪",
+      "target": "Aha! Okay, slightly different, but pretty close!\nI'm glad we share a similar goal, Producer～♪",
+      "status": "translated",
+      "source_hash": 3363805431,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_027",
+      "source": "問題はないと思うぞ。\n個人個人、いろんな目標があるからな",
+      "target": "I don't see a problem with it.\nEveryone's got their own personal goals.",
+      "status": "translated",
+      "source_hash": 3362114989,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_028",
+      "source": "ホントですか～。\nプロデューサーさんって理解があるんですね♪",
+      "target": "Really～? You're way more understanding than\nI thought, Producer♪",
+      "status": "translated",
+      "source_hash": 4076339424,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_029",
+      "source": "アイドルをやる理由は、それぞれみんな違うからな。\n自分の目的を持っているのは、いいことだと思うぞ",
+      "target": "Everyone has different reasons for being an\nidol. Having a goal of your own is a good thing.",
+      "status": "translated",
+      "source_hash": 1041803953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_030",
+      "source": "やっぱり、そうですよね。プロデューサーさん、\nわたしの目標が叶うように、手伝ってくださ～い♪",
+      "target": "Right? Then please help me out so my goal comes\ntrue too, Producer～♪",
+      "status": "translated",
+      "source_hash": 789273929,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_031",
+      "source": "うーん。\n率直に言うと、不純なような……",
+      "target": "Hmm…\nTo be blunt, it does seem a little impure…",
+      "status": "translated",
+      "source_hash": 3699639223,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_032",
+      "source": "え～、どこがですかー？\nわたし、純粋な気持ちで言ってるんですよ～",
+      "target": "Ehh, what part of it～?\nI'm being totally pure and honest about it～",
+      "status": "translated",
+      "source_hash": 549675109,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_033",
+      "source": "えっ、ああ、そうだったのか……\nモテモテって言葉が気になってな……",
+      "target": "Oh, uh, right… I guess the \"super-popular\"\npart just caught me off guard…",
+      "status": "translated",
+      "source_hash": 3850509252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_034",
+      "source": "わたしの目標だし、プロデューサーさんには、\n分からなくてもいいですよー",
+      "target": "It's my goal, so you don't even have to get it,\nProducer～",
+      "status": "translated",
+      "source_hash": 4250339572,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_035",
+      "source": "いや、翼、俺の返事が悪かったよ。\nちゃんと翼を手伝うぞ！",
+      "target": "No, Tsubasa, I phrased that badly.\nI'll definitely help you out!",
+      "status": "translated",
+      "source_hash": 1208156367,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_036",
+      "source": "それじゃあ、モテモテハッピーライフ目指して\n一緒に頑張りましょうね、プロデューサーさん♪",
+      "target": "Then let's aim for that super-popular, happy\nlife together, Producer♪",
+      "status": "translated",
+      "source_hash": 3245794743,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_037",
+      "source": "ああ、一緒に頑張っていこうな！",
+      "target": "Yeah, let's give it our best together!",
+      "status": "translated",
+      "source_hash": 3472921651,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_038",
+      "source": "（モテモテハッピーライフ、か。\n翼が目指しているものらしいけど……）",
+      "target": "(A super-popular, happy life, huh.\nSo that's what Tsubasa is aiming for…)",
+      "status": "translated",
+      "source_hash": 3310937151,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_039",
+      "source": "（彼女がアイドル活動をする上で、\nなにかしらの指針になるかもしれない）",
+      "target": "(Maybe it can serve as some kind of compass\nfor her idol activities.)",
+      "status": "translated",
+      "source_hash": 2791350823,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_01_00_040",
+      "source": "（具体的なことを考えるためにも、\n少し意識して、翼の様子を見ることにしよう）",
+      "target": "(To figure out something concrete, I should keep\na closer eye on Tsubasa for a bit.)",
+      "status": "translated",
+      "source_hash": 4278383723,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_001",
+      "source": "（レッスン中の翼に会いに行くことにした……）",
+      "target": "(I decided to check in on Tsubasa during her\nlesson…)",
+      "status": "translated",
+      "source_hash": 2453524119,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_002",
+      "source": "あ、プロデューサーさん。\nお疲れさまで～す♪",
+      "target": "Oh, hey, Producer.\nGood work today～♪",
+      "status": "translated",
+      "source_hash": 258284989,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_003",
+      "source": "あれ？　こんなところでどうしたんだ、翼。\nレッスン中じゃないのか？",
+      "target": "Huh? What are you doing out here, Tsubasa?\nAren't you in the middle of a lesson?",
+      "status": "translated",
+      "source_hash": 1325116882,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_004",
+      "source": "はい。課題のダンス、完璧に覚えちゃったんで\n先にあがりました♪",
+      "target": "Yep, but I already nailed the dance routine,\nso I wrapped up early♪",
+      "status": "translated",
+      "source_hash": 620328450,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_005",
+      "source": "あ、上がりましたって……。\nレッスンはまだ、終わっていないんだろ？",
+      "target": "W-Wrapped up early…?\nYour lesson isn't even over yet, is it?",
+      "status": "translated",
+      "source_hash": 2602183496,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_006",
+      "source": "そうですけど……トレーナーさんも\nわたしのダンス、完璧だって言ってくれたんですよ",
+      "target": "Well, yeah, but even the trainer said my\ndancing was already flawless.",
+      "status": "translated",
+      "source_hash": 2829849477,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_007",
+      "source": "それに、できることを何度も繰り返しやるのって\n意味ないですし、ぜんぜん楽しくないですよ～",
+      "target": "Besides, repeating stuff I can already do is\npointless, and it's zero fun～",
+      "status": "translated",
+      "source_hash": 4028903271,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_008",
+      "source": "楽しくなくても、\n勝手に途中で切り上げちゃダメだろ？",
+      "target": "Even if it's not fun, you can't just call it\nquits on your own halfway through, can you?",
+      "status": "translated",
+      "source_hash": 3943549704,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_009",
+      "source": "え～。なんでですかー！\nレッスンは完璧なのに……",
+      "target": "Ehh～? Why not?!\nMy lesson was already perfect…",
+      "status": "translated",
+      "source_hash": 1670445004,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_010",
+      "source": "プロデューサーさんは、ハッピーライフのために、\n協力してくれるって思ったのにな……",
+      "target": "And here I thought you were gonna help me out\nwith my happy life, Producer…",
+      "status": "translated",
+      "source_hash": 3854230111,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_011",
+      "source": "翼の言いたいことも分かるけど……。\n我慢の先に、幸せが待ってるんじゃないのか？",
+      "target": "I get where you're coming from, Tsubasa, but…\nDoesn't happiness come after pushing through?",
+      "status": "translated",
+      "source_hash": 3300159305,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_012",
+      "source": "そうなんですか～？\nわたしには、ちょっと分からないかも～……",
+      "target": "Is it～?\nI'm not sure I really get that～…",
+      "status": "translated",
+      "source_hash": 2438020419,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_013",
+      "source": "それって、楽しくないことでも、\nやり続けたら、楽しくなるってことですか？",
+      "target": "Wait, you mean if I keep doing stuff that isn't\nfun, it'll magically turn fun later?",
+      "status": "translated",
+      "source_hash": 2617117957,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_014",
+      "source": "そう言われると、難しい問題だな。\nそうだな、楽しくないことを続けていたら……",
+      "target": "Put like that, it's a tough question. Let's\nsee—if you keep at things that aren't fun…",
+      "status": "translated",
+      "source_hash": 1212773340,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_015",
+      "source": "必ず\n楽しくなる",
+      "target": "It'll definitely get fun",
+      "status": "translated",
+      "source_hash": 2179465986,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_016",
+      "source": "翼なら\n楽しくなる",
+      "target": "You'll make it fun!",
+      "status": "translated",
+      "source_hash": 2571132686,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_017",
+      "source": "我慢して続ければ\n楽しくなる",
+      "target": "Keep at it, it'll get fun",
+      "status": "translated",
+      "source_hash": 1212532917,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_018",
+      "source": "う～ん……",
+      "target": "Hmm…",
+      "status": "translated",
+      "source_hash": 31179690,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_019",
+      "source": "ああ、必ず楽しくなる時が来るぞ！",
+      "target": "Yeah, there'll definitely come a time\nwhen it gets fun!",
+      "status": "translated",
+      "source_hash": 4074427754,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_037",
+      "source": "え～、ホントかなぁ～",
+      "target": "Hmm～? Are you sure about that～?",
+      "status": "translated",
+      "source_hash": 2993356880,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_020",
+      "source": "でも、プロデューサーさんがそう言うなら、\nわたし、もうちょっと頑張ってもいいですよ～♪",
+      "target": "Well, if you say so, Producer, I guess I could\ntry a little bit harder～♪",
+      "status": "translated",
+      "source_hash": 1610895029,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_021",
+      "source": "翼なら、楽しくなると思うぞ",
+      "target": "If it's you, Tsubasa, I'm sure it'll get fun.",
+      "status": "translated",
+      "source_hash": 3435339458,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_022",
+      "source": "わたしのこと、信じてるってことですか？\nそれなら、ちょっとだけ頑張ろうかな～",
+      "target": "Does that mean you believe in me?\nIn that case, maybe I'll try just a little～",
+      "status": "translated",
+      "source_hash": 210493737,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_023",
+      "source": "我慢して活動を続けれけば、\n必ず楽しくなるぞ？",
+      "target": "If you stick with it and hang in there, it's\nbound to get fun eventually, right?",
+      "status": "translated",
+      "source_hash": 1491304325,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_024",
+      "source": "え～、楽しくないことをやり続けるんですか？\nずっと退屈なままだと思いますけど……",
+      "target": "Ehh～? Keep doing something boring?\nWon't it just stay boring the whole time…?",
+      "status": "translated",
+      "source_hash": 3214579067,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_025",
+      "source": "う～ん……。ふ～む……",
+      "target": "Hmm… Let's see…",
+      "status": "translated",
+      "source_hash": 2854327407,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_026",
+      "source": "あの～、プロデューサーさ～ん？\nうなってるだけじゃ、わからないですよ～？",
+      "target": "Uhh, Producer～?\nJust groaning won't tell me anything～",
+      "status": "translated",
+      "source_hash": 1618047211,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_027",
+      "source": "結局は翼次第ってことだ。目指す目標があるのなら、\n楽しくないことも、頑張らなくちゃいけないと思うぞ",
+      "target": "In the end, it's up to you. If you have a goal,\nyou still have to push through the unfun parts.",
+      "status": "translated",
+      "source_hash": 3327623313,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_028",
+      "source": "けど、レッスンが簡単で楽しくないなら、\n翼の能力に合わせて調整しないといけないな",
+      "target": "Still, if lessons are too easy and dull, we\nshould adjust them to match your ability.",
+      "status": "translated",
+      "source_hash": 300128847,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_029",
+      "source": "もしかして、それってレッスンを\n楽しくしてくれるってことですか～♪",
+      "target": "Wait, does that mean you're gonna make my\nlessons fun for me～♪",
+      "status": "translated",
+      "source_hash": 3308219290,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_030",
+      "source": "そうなるように、一緒に考えていこう。\nそれじゃあトレーナーに説明しにいくぞ",
+      "target": "Let's figure out how to make that happen.\nCome on, we're going to talk to the trainer.",
+      "status": "translated",
+      "source_hash": 1586090584,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_031",
+      "source": "えー！　それって今日からの話だったんですか～？\nショッピングに行こうと思ってたのに～……",
+      "target": "What?! You mean starting today～?\nAnd I was gonna go shopping～…",
+      "status": "translated",
+      "source_hash": 1314333007,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_032",
+      "source": "もちろん、今からだ。\n……ってこら、逃げるな！",
+      "target": "Starting right now, obviously.\n…Hey, don't run away!",
+      "status": "translated",
+      "source_hash": 2906162465,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_033",
+      "source": "う～、分かりました～……",
+      "target": "Ugh～, fine, I got it～…",
+      "status": "translated",
+      "source_hash": 979502076,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_034",
+      "source": "あ！　それじゃあ、レッスン頑張るから、\n終わったらスイーツをおごってほしいでーす♪",
+      "target": "Oh! Then if I work hard at my lesson, will you\ntreat me to sweets afterward～♪",
+      "status": "translated",
+      "source_hash": 3824899415,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_035",
+      "source": "はぁ……。スイーツはまた今度な。\n今はレッスンに励むこと！",
+      "target": "Sigh… Sweets will have to wait for next\ntime. Right now, focus on your lesson!",
+      "status": "translated",
+      "source_hash": 2412116974,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_02_00_036",
+      "source": "はーい、分かりましたー",
+      "target": "Oka～y, gotcha～",
+      "status": "translated",
+      "source_hash": 2088335225,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_001",
+      "source": "（次の仕事の打ち合わせをするため、\nこの辺りで翼と待ち合わせしたはずだけど……）",
+      "target": "(We were supposed to meet around here to go over\nthe next job, so where is Tsubasa…?)",
+      "status": "translated",
+      "source_hash": 1372650740,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_002",
+      "source": "ねぇ、暇ならどっか遊びにいこーよ♪",
+      "target": "Hey, if you're free, wanna go\nhang out somewhere with me♪",
+      "status": "translated",
+      "source_hash": 3934656261,
+      "speaker": "ナンパ男"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_003",
+      "source": "えー、わたし、これから大事な用事があるんで\nムリですよー。別の子を誘ったらどうですか？",
+      "target": "Uh, sorry, I've got something super important\ncoming up～. Why don't you ask someone else?",
+      "status": "translated",
+      "source_hash": 2154835131,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_004",
+      "source": "（って、ナンパされてるのか！？）",
+      "target": "(Wait—is she getting hit on?!)",
+      "status": "translated",
+      "source_hash": 1654294581,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_005",
+      "source": "おーい、翼！　お待たせ！",
+      "target": "Hey, Tsubasa! Sorry to keep you waiting!",
+      "status": "translated",
+      "source_hash": 3916180329,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_006",
+      "source": "あ、プロデューサーさんが来た♪\n待ち合わせの人が来たから、バイバーイ♪",
+      "target": "Oh, Producer's here♪\nThe guy I'm meeting's here, so bye-bye～♪",
+      "status": "translated",
+      "source_hash": 1918664629,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_007",
+      "source": "（俺が来たことで、男はすごすごと\n立ち去っていった……）",
+      "target": "(Once I walked up, the guy slunk away with his\ntail between his legs…)",
+      "status": "translated",
+      "source_hash": 3496777272,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_008",
+      "source": "もう、遅いですよ～、\nプロデューサーさん♪",
+      "target": "Geez, you're late, Producer～♪",
+      "status": "translated",
+      "source_hash": 2197370869,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_009",
+      "source": "翼、大丈夫だったか？　ナンパは相手にせず、\n怖くなったら、俺とかに連絡するんだぞ",
+      "target": "Are you okay, Tsubasa? Ignore guys like that,\nand call me if you ever feel unsafe.",
+      "status": "translated",
+      "source_hash": 1662194064,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_010",
+      "source": "は～い、分かってますって。\nでも、今のってナンパなんですか？",
+      "target": "Yeah, yeah, I know～.\nWait, was he seriously hitting on me?",
+      "status": "translated",
+      "source_hash": 3075068461,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_011",
+      "source": "なんか、一方的に話しかけてきただけですよー？",
+      "target": "It felt like he was just talking at me out of\nnowhere, you know～?",
+      "status": "translated",
+      "source_hash": 182004490,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_012",
+      "source": "つ、翼……それをナンパっていうんだよ……",
+      "target": "T-Tsubasa… That's literally\nwhat getting hit on is…",
+      "status": "translated",
+      "source_hash": 3679973724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_013",
+      "source": "プロデューサーさんってば、\nそんなに、あきれないでくださいよ～",
+      "target": "Come on, Producer,\ndon't look so exasperated with me～",
+      "status": "translated",
+      "source_hash": 894252929,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_014",
+      "source": "とにかく、わたしがナンパなんかに、\nついていくワケないじゃないですか！",
+      "target": "Anyway, as if I'd ever actually tag along with\nsome random guy like that!",
+      "status": "translated",
+      "source_hash": 3681617741,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_015",
+      "source": "さっきのは、ずーっと無視してたんですけど、\nあんまりしつこいから、少しだけ返事をしただけです",
+      "target": "I was ignoring him the whole time, and I only\nanswered a tiny bit 'cause he wouldn't quit.",
+      "status": "translated",
+      "source_hash": 3291675906,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_016",
+      "source": "そうだったのか。相手をすると、調子にのるヤツも\nいるから、大声とかで周りに助けを求めるんだぞ",
+      "target": "I see. Some guys get pushy if you engage at all,\nso shout for help if you need to.",
+      "status": "translated",
+      "source_hash": 3074105072,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_017",
+      "source": "分かりましたけど……。プロデューサーさん、\nわたしがナンパについていくと思ったんですかー？",
+      "target": "Okay, okay… Wait, Producer, did you actually\nthink I was gonna go off with that guy～?",
+      "status": "translated",
+      "source_hash": 434787132,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_018",
+      "source": "翼がナンパについていくと思ったか、か……",
+      "target": "Did I think Tsubasa would\ngo off with him, huh…",
+      "status": "translated",
+      "source_hash": 109349194,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_019",
+      "source": "いや、思わない",
+      "target": "No, I didn't",
+      "status": "translated",
+      "source_hash": 821239785,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_020",
+      "source": "そうじゃない",
+      "target": "That's not it",
+      "status": "translated",
+      "source_hash": 3596173642,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_021",
+      "source": "ああ、思った",
+      "target": "Yeah, I did",
+      "status": "translated",
+      "source_hash": 1961844686,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_022",
+      "source": "いや、思わないよ",
+      "target": "No, I didn't think that.",
+      "status": "translated",
+      "source_hash": 2290601077,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_023",
+      "source": "ですよね♪　プロデューサーさんなら\nそう言ってくれると思いました♪",
+      "target": "Thought so♪ I knew you'd say that, Producer♪",
+      "status": "translated",
+      "source_hash": 3214613366,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_024",
+      "source": "ただな、翼になにかあったら……とは思う。\n心配しているんだよ",
+      "target": "Still, I can't help worrying if something\nhappens to you. I just care, that's all.",
+      "status": "translated",
+      "source_hash": 298460407,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_025",
+      "source": "そういうことですか～。プロデューサーさんってば、\nわたしのこと、気にかけてくれてるんだー♪",
+      "target": "Aha, so that's it～.\nYou really look out for me, Producer～♪",
+      "status": "translated",
+      "source_hash": 2572919060,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_026",
+      "source": "そうじゃない。\nそういった意味で言ったんじゃないんだ",
+      "target": "That's not it.\nThat's not what I meant at all.",
+      "status": "translated",
+      "source_hash": 981223585,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_027",
+      "source": "そうじゃない……？\nそれって、どういう意味ですか？",
+      "target": "Not what you meant…?\nWhat DO you mean, then?",
+      "status": "translated",
+      "source_hash": 199467258,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_028",
+      "source": "話が通じない相手もいるから、なにか起こる前に\n対処する方法を伝えたかったんだ……",
+      "target": "Some people won't listen to reason, so I wanted\nto tell you how to handle trouble early…",
+      "status": "translated",
+      "source_hash": 3803545350,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_029",
+      "source": "ああ、思った。正直に言うとな",
+      "target": "Yeah, I did. To be totally honest.",
+      "status": "translated",
+      "source_hash": 75849108,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_030",
+      "source": "……わたしのことを、そんなふうに\n思ってたんですか？　かなりショックです……",
+      "target": "…Wait, you really thought that about me?\nThat actually hurts a lot…",
+      "status": "translated",
+      "source_hash": 138662586,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_031",
+      "source": "い、いや違うんだよ、\nちょっと心配しただけなんだ……",
+      "target": "N-No, that came out wrong!\nI was just a little worried about you…",
+      "status": "translated",
+      "source_hash": 1641893227,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_032",
+      "source": "まあ、俺も色々と言って、悪かったよ。\n一番は、翼に気をつけてほしかっただけなんだ",
+      "target": "Anyway, sorry for going off like that.\nI just wanted you to stay safe, Tsubasa.",
+      "status": "translated",
+      "source_hash": 2437487142,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_033",
+      "source": "はーい。分かりました。えへへ、\nプロデューサーさんって、心配性なんですねー",
+      "target": "Okay, got it. Hehe,\nyou're quite the worrywart, Producer～",
+      "status": "translated",
+      "source_hash": 532787207,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_034",
+      "source": "そんなにわたしのことが心配なら、\nずーっとそばにいてくれてもいいんですよ～♪",
+      "target": "If you're that worried about me, you can just\nstay right by my side forever～♪",
+      "status": "translated",
+      "source_hash": 4226654823,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_035",
+      "source": "……ほら、そんなくだらないこと言ってないで\n早く打ち合わせ先に向かうぞ",
+      "target": "…Quit talking nonsense and let's head to our\nmeeting already.",
+      "status": "translated",
+      "source_hash": 2770305539,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_03_00_036",
+      "source": "もう、くだらないことじゃないですよー！\nわたしはホンキで言ってるんですからね？",
+      "target": "Hey, it's not nonsense～!\nI'm totally serious, you know?",
+      "status": "translated",
+      "source_hash": 292119242,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_001",
+      "source": "お疲れ様です。\nただいま戻りましたー",
+      "target": "Good work today.\nI'm back～",
+      "status": "translated",
+      "source_hash": 1308034482,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_002",
+      "source": "あ、プロデューサーさん。\nお疲れさまで～す♪",
+      "target": "Oh, hey, Producer.\nWelcome back～♪",
+      "status": "translated",
+      "source_hash": 258284989,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_003",
+      "source": "あれ、なに持ってるんですか？\nもしかして、スイーツのお土産とか？",
+      "target": "Ooh, what've you got there?\nDon't tell me you brought back sweets?!",
+      "status": "translated",
+      "source_hash": 2912675247,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_004",
+      "source": "これは美希がプロデュースしたメイクセットだ。\n営業ついでに、サンプルをもらって来たんだよ",
+      "target": "It's a makeup set Miki helped produce.\nI got a sample while I was out on Work.",
+      "status": "translated",
+      "source_hash": 1009404642,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_005",
+      "source": "美希先輩のプロデュース！？\nしかも、メイクセットですかー！",
+      "target": "Produced by Miki-senpai?!\nAnd it's a makeup set～?!",
+      "status": "translated",
+      "source_hash": 3865949271,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_006",
+      "source": "ねぇねぇ、プロデューサーさん！\nどんなのですか！　見せてくださいよ～！",
+      "target": "Ooh, Producer, Producer!\nWhat's it look like?! Let me see～!",
+      "status": "translated",
+      "source_hash": 1390330669,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_007",
+      "source": "わ、分かったから、とりあえず落ち着くんだ翼。\n……ほら、これだよ",
+      "target": "A-Alright, calm down a second, Tsubasa.\n…Here, take a look.",
+      "status": "translated",
+      "source_hash": 2326905671,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_008",
+      "source": "わ～い、ありがとうございま～す♪",
+      "target": "Yay, thank you～♪",
+      "status": "translated",
+      "source_hash": 2573440614,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_009",
+      "source": "わ～♪　カワイイ～！\nさすが、美希先輩って感じですね！",
+      "target": "Whoa～♪ So cute～!\nTotal Miki-senpai vibes!",
+      "status": "translated",
+      "source_hash": 1641704270,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_010",
+      "source": "ほら、このマニキュア見てください！\nネイルボトルもオシャレ～♪",
+      "target": "Look at this nail polish!\nEven the bottle is super stylish～♪",
+      "status": "translated",
+      "source_hash": 2129078360,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_011",
+      "source": "プロデューサーさん！\nこのメイクセット、すっごく気に入っちゃいました！",
+      "target": "Producer!\nI am obsessed with this makeup set!",
+      "status": "translated",
+      "source_hash": 3432118307,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_012",
+      "source": "大切に使いますから、\nわたしがもらってもいいですか～？　ダメェ？",
+      "target": "I'll take really good care of it, so can I\nhave it～? Pretty please?",
+      "status": "translated",
+      "source_hash": 3841872954,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_013",
+      "source": "う～ん、そうだな……。サンプルだから、\n誰かが実際に使った方がいいかもしれないけど……",
+      "target": "Hmm, well… It's a sample, so I suppose someone\nought to actually try it out…",
+      "status": "translated",
+      "source_hash": 3950229004,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_014",
+      "source": "ホントですかー！\nありがとうございます、プロデューサーさん♪",
+      "target": "Really?!\nThank you so much, Producer♪",
+      "status": "translated",
+      "source_hash": 960065459,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_015",
+      "source": "……翼にあげるとは、まだ言っていないけど。\nまあ、いいか",
+      "target": "…I didn't actually say I was giving it to you\nyet. Oh well, I guess it's fine.",
+      "status": "translated",
+      "source_hash": 3285977788,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_016",
+      "source": "すごーい、ファンデとかチークとか一通り入ってる！\nわあ、ネイルもたくさんあるんですねー♪",
+      "target": "Whoa, it's got foundation, blush—the works!\nAnd look at all these nail colors～♪",
+      "status": "translated",
+      "source_hash": 914312276,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_017",
+      "source": "あっ♪　この『グラマラス・バーガンディー』って、\n色も名前も、大人っぽくてモテモテって感じ♪",
+      "target": "Ooh♪ This \"Glamorous Burgundy\"—both the color\nand the name scream mature and super popular♪",
+      "status": "translated",
+      "source_hash": 3714047950,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_018",
+      "source": "（大人っぽく振舞おうとする時もあるけど、\nこう見ると、翼も普通の中学生なんだよな……）",
+      "target": "(She tries to act all grown-up sometimes, but\nseeing her like this, she's a regular teen.)",
+      "status": "translated",
+      "source_hash": 1914770999,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_019",
+      "source": "プロデューサーさん！　これでメイクしたら、\nわたし、大人っぽくなっちゃうと思いませんか～？",
+      "target": "Producer! Don't you think if I wear this makeup,\nI'll look totally grown-up～?",
+      "status": "translated",
+      "source_hash": 1375360652,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_020",
+      "source": "え、ああ、そうだな。\n確かに色のラインナップが、少し大人っぽいしな",
+      "target": "Uh, yeah, totally.\nThe color lineup definitely has a mature vibe.",
+      "status": "translated",
+      "source_hash": 1599302514,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_021",
+      "source": "えへへっ♪　じゃあじゃあ、大人っぽいメイクをした\nわたしとデートをするなら、どこに行きますか～？",
+      "target": "Hehe♪ So, if you took grown-up me out\non a date, where would we go～?",
+      "status": "translated",
+      "source_hash": 3638829583,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_022",
+      "source": "で、デート！？　うーん、仕事を頑張ったご褒美で、\n翼を連れて行くとしたら……とかでいいなら……",
+      "target": "A-A date?! Well, if it's as a reward for working\nhard on a job, I guess I could take you…",
+      "status": "translated",
+      "source_hash": 331182565,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_023",
+      "source": "夜景の見える\nレストラン",
+      "target": "Night-view restaurant",
+      "status": "translated",
+      "source_hash": 285296396,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_024",
+      "source": "ライトアップされた\n夜の水族館",
+      "target": "A lit-up night aquarium",
+      "status": "translated",
+      "source_hash": 124517536,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_025",
+      "source": "おしゃれなカフェで\nランチ",
+      "target": "Lunch at a trendy cafe",
+      "status": "translated",
+      "source_hash": 1645646912,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_026",
+      "source": "レッスン室で\n特別なレッスン",
+      "target": "Special lesson in the room",
+      "status": "translated",
+      "source_hash": 1693065533,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_027",
+      "source": "夜景の見えるレストランとかどうだ？\n普段はあまり行くことがないし、大人っぽいだろ？",
+      "target": "How about a restaurant with a night view?\nWe don't go often, and it feels pretty mature.",
+      "status": "translated",
+      "source_hash": 1038008969,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_028",
+      "source": "わあ、夜景ですか！　それ、すっごくすっごく\n大人っぽいで～す♪　ドキドキしちゃいますね！",
+      "target": "Ooh, a night view! That sounds totally\ngrown-up～♪ My heart's already racing!",
+      "status": "translated",
+      "source_hash": 3143019459,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_029",
+      "source": "えへへっ♪　いつ行きますか～？\nあ、わたしは今日でもいいですよ♪",
+      "target": "Hehe♪ So when are we going～?\nOh, I'm totally free today too♪",
+      "status": "translated",
+      "source_hash": 2638143497,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_030",
+      "source": "仕事を頑張ったらとか、そういうたとえ話だぞ？\nでも頑張ったら、いつかな",
+      "target": "It's a hypothetical reward for hard work, okay?\nIf you do great, maybe someday.",
+      "status": "translated",
+      "source_hash": 1872113130,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_031",
+      "source": "ライトアップされた夜の水族館とかかな？\n昼と違って落ち着いた雰囲気だし、綺麗だぞ",
+      "target": "Maybe a lit-up aquarium at night? It's calmer\nand prettier than during the day.",
+      "status": "translated",
+      "source_hash": 1654721103,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_032",
+      "source": "夜の水族館……。たしかに、大人っぽいかも～♪\nデートコースにピッタリって、感じですよね！",
+      "target": "An aquarium at night… Yeah, that does sound\npretty grown-up～♪ Total classic date spot!",
+      "status": "translated",
+      "source_hash": 398309333,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_033",
+      "source": "プロデューサーさんと行ってみたいな～♪\nメイクをしたら、連れて行ってくれますか？",
+      "target": "I'd love to go with you, Producer～♪\nIf I put on this makeup, will you take me?",
+      "status": "translated",
+      "source_hash": 4006727316,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_034",
+      "source": "今すぐは無理だな。\n翼が頑張ったら、いつか連れて行くよ",
+      "target": "Not right now.\nIf you keep working hard, I'll take you someday.",
+      "status": "translated",
+      "source_hash": 2052654320,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_035",
+      "source": "ううーん、おしゃれなカフェでランチ……とか？\nどうだ？",
+      "target": "Hmm… How about lunch at a trendy cafe?",
+      "status": "translated",
+      "source_hash": 1985582836,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_036",
+      "source": "むぅ～。悪くはないですけど、ランチっていうのが\n少し大人っぽさが足りないかもです～",
+      "target": "Hmm～. Not bad, I guess, but \"lunch\" feels a\nlittle short on the grown-up factor～",
+      "status": "translated",
+      "source_hash": 3446320335,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_037",
+      "source": "もうちょっと頑張ってくれてもいいんですよ、\nプロデューサーさん♪",
+      "target": "You could put a little more effort into it,\nProducer♪",
+      "status": "translated",
+      "source_hash": 2340235380,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_038",
+      "source": "もっと大人っぽいのが良かったか。\n俺もあんまり詳しくないからな……考えておくよ",
+      "target": "Needed to be more mature, huh. I'm not great at\nthis stuff… I'll give it some thought.",
+      "status": "translated",
+      "source_hash": 522738808,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_039",
+      "source": "レッスン室で特別なレッスンとか、どうだ？",
+      "target": "How about a special lesson in the lesson room?",
+      "status": "translated",
+      "source_hash": 2881093528,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_040",
+      "source": "え～っ！？　全然デートじゃないじゃないですかー！\nもっとハッピーなのがいいです～！",
+      "target": "Whaat?! That's not a date at all～!\nPick something way happier～!",
+      "status": "translated",
+      "source_hash": 1159055420,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_041",
+      "source": "悪い悪い、別案をまた考えておくよ",
+      "target": "My bad, my bad. I'll come up with another idea.",
+      "status": "translated",
+      "source_hash": 471629864,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_042",
+      "source": "うーん、プロデューサーさんとのデートは\nお預けですけど、デートを想像したら……",
+      "target": "Hmm, looks like our date is on hold,\nProducer, though just picturing it…",
+      "status": "translated",
+      "source_hash": 2050550686,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_043",
+      "source": "美希先輩みたいな、モテモテハッピーメイクが\nできそうな気がしてきました～♪",
+      "target": "Makes me feel like I can pull off Miki-senpai's\nsuper-popular, happy makeup look～♪",
+      "status": "translated",
+      "source_hash": 158957118,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_044",
+      "source": "それはあくまでサンプルだから、持ち出しは\nしないようにな。事務所だけで使うようにしてくれよ",
+      "target": "Remember, it's still a sample, so don't take it\nhome. Only use it here at the office, alright?",
+      "status": "translated",
+      "source_hash": 987279049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_045",
+      "source": "は～い、分かってますって♪\nまずはネイル、どの色を塗ってみようかな～♪",
+      "target": "Oka～y, I got it♪\nFirst up, which nail polish should I try～♪",
+      "status": "translated",
+      "source_hash": 1227307394,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_046",
+      "source": "（ちゃんと、分かってるのかな……。\nまあ、翼がご機嫌だから良しとするか）",
+      "target": "(Did she actually hear me…? Well, she's in a\ngreat mood, so I'll let it slide.)",
+      "status": "translated",
+      "source_hash": 2223701499,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_04_00_047",
+      "source": "（また、モテモテハッピーか。\n今度、それとなく聞いてみることにしよう……）",
+      "target": "(There's that \"super-popular, happy\" thing.\nI'll ask her about it casually sometime…)",
+      "status": "translated",
+      "source_hash": 3561767331,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_001",
+      "source": "（翼との仕事帰り、\n少し寄り道をすることにした……）",
+      "target": "(On the way back from a job with Tsubasa, we\ndecided to make a quick detour…)",
+      "status": "translated",
+      "source_hash": 622902456,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_002",
+      "source": "う～ん……。\nどうすればいいのかなぁー",
+      "target": "Hmm～…\nWhat am I supposed to do～?",
+      "status": "translated",
+      "source_hash": 1704281505,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_003",
+      "source": "なにか悩みでもあるのか、翼。\nルミナスのことで心配事があるなら相談に乗るぞ？",
+      "target": "Something on your mind, Tsubasa? If you're\nworried about LUMINOUS, I'm here to listen.",
+      "status": "translated",
+      "source_hash": 2235505094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_004",
+      "source": "悩んでるっていうか、\nちょっと考えごとをしてただけなんですけど……",
+      "target": "It's not really a worry, just something I was\nthinking about…",
+      "status": "translated",
+      "source_hash": 3187566941,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_005",
+      "source": "モテモテで、ハッピーなライフをゲットするには\nなにが必要なのかなーって",
+      "target": "I was wondering what I need to get myself a\nsuper-popular, happy life～",
+      "status": "translated",
+      "source_hash": 3482271008,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_006",
+      "source": "最近、美希先輩のことを観察してるんですけど、\nなんだかよく分からなくって……",
+      "target": "I've been watching Miki-senpai lately, and I\nstill can't quite figure it out…",
+      "status": "translated",
+      "source_hash": 1921003451,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_007",
+      "source": "どうやったら、『モテモテハッピーライフ』を\nゲットできると思います？　",
+      "target": "How do you think I can get a \"super-popular,\nhappy life\"?",
+      "status": "translated",
+      "source_hash": 2611485458,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_008",
+      "source": "モテモテハッピーライフのゲットって……\nそもそも、どうなるとゲットしたって思うんだ？",
+      "target": "Get a super-popular, happy life… Wait, how\nwould you even know when you've got it?",
+      "status": "translated",
+      "source_hash": 2522381771,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_009",
+      "source": "え～、それはもちろん、美希先輩みたいに\nモテモテで毎日がハッピーなことですよ♪",
+      "target": "Well, duh! When I'm super popular like\nMiki-senpai and every day is pure happiness♪",
+      "status": "translated",
+      "source_hash": 1475596562,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_010",
+      "source": "うーん、翼は前も似たようなことを言っていたが、\n具体的に、どんな状況になればいいんだ……？",
+      "target": "Hmm, you've said that before, but what would\nthat actually look like in concrete terms…?",
+      "status": "translated",
+      "source_hash": 3130388824,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_011",
+      "source": "アイドルとして頑張れば、翼のファンが増えて\nモテモテになるんじゃないのか？",
+      "target": "If you work hard as an idol, won't you get tons\nof fans and become super popular that way?",
+      "status": "translated",
+      "source_hash": 613918449,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_012",
+      "source": "う～ん。なんていうか、\nそういうのとは違うんですよねー",
+      "target": "Hmm～. Somehow, that feels a bit different from\nwhat I mean～",
+      "status": "translated",
+      "source_hash": 1721539728,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_013",
+      "source": "それに、アイドル活動を頑張るってレッスンが\n増えるってことですよね。それはイヤだな～",
+      "target": "Besides, working harder as an idol just means\nmore lessons, right? No thanks～",
+      "status": "translated",
+      "source_hash": 1409001789,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_014",
+      "source": "そうなると、モテモテハッピーライフは\nもうちょっと先の話かもな",
+      "target": "Then your super-popular, happy life might still\nbe a ways off.",
+      "status": "translated",
+      "source_hash": 4283801700,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_015",
+      "source": "えー、そんなあ～！　わたしだって、\n毎日、ルミナスの活動を頑張ってるんですよー？",
+      "target": "Aww, come on～! I'm working hard on LUMINOUS\nstuff every day too, you know～?",
+      "status": "translated",
+      "source_hash": 3798822235,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_016",
+      "source": "あっ……！　でも最近、ハッピーライフには\n近づいてるなって感じます♪",
+      "target": "Oh…! Though lately, I do feel like I'm getting\ncloser to the happy life part♪",
+      "status": "translated",
+      "source_hash": 1456237116,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_017",
+      "source": "ハッピーライフ……。『モテモテハッピーライフ』は\n『モテモテ』と『ハッピー』で分かれているのか……",
+      "target": "Happy life… Wait, so \"super-popular, happy\nlife\" is split into \"super-popular\" and \"happy\"?",
+      "status": "translated",
+      "source_hash": 3503115199,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_018",
+      "source": "う～ん……よく分からないですけど、\n今はハッピーライフって感じですよー♪",
+      "target": "Hmm… I dunno how to explain it, but right now\nit definitely feels like a happy life～♪",
+      "status": "translated",
+      "source_hash": 377955440,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_019",
+      "source": "たとえば、お仕事でかわいい洋服を着れたり、\nプロデューサーさんからプレゼントをもらえたり♪",
+      "target": "Like getting to wear cute outfits for jobs, or\ngetting presents from you, Producer♪",
+      "status": "translated",
+      "source_hash": 4289782904,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_020",
+      "source": "充実したアイドル活動が出来て、なによりじゃないか",
+      "target": "I'm glad you're having such\na fulfilling time as an idol.",
+      "status": "translated",
+      "source_hash": 1568375673,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_021",
+      "source": "だけど、モテモテライフのほうは\n全然ダメなんですよね～",
+      "target": "Still, the super-popular life part isn't making\nany progress at all～",
+      "status": "translated",
+      "source_hash": 3165227626,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_022",
+      "source": "プロデューサーさん、\nモテモテになる方法って知ってますか？",
+      "target": "Producer, do you know any secrets for becoming\nsuper popular?",
+      "status": "translated",
+      "source_hash": 1205268237,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_023",
+      "source": "も、モテモテになる方法……だって？",
+      "target": "S-Secrets for becoming super popular…?",
+      "status": "translated",
+      "source_hash": 1068633225,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_024",
+      "source": "分からない",
+      "target": "I don't know",
+      "status": "translated",
+      "source_hash": 358319787,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_025",
+      "source": "誤魔化す",
+      "target": "Dodge the question",
+      "status": "translated",
+      "source_hash": 2769053099,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_026",
+      "source": "自然体だ！",
+      "target": "Just be yourself!",
+      "status": "translated",
+      "source_hash": 1007799677,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_027",
+      "source": "ごめん、俺には分からない",
+      "target": "Sorry, I really have no idea.",
+      "status": "translated",
+      "source_hash": 87056842,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_028",
+      "source": "そうなんですか……。プロデューサーさんにも、\n分からないことってあるんですね～",
+      "target": "Oh, really… Guess there are things even you\ndon't know, Producer～",
+      "status": "translated",
+      "source_hash": 2464440719,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_029",
+      "source": "でも、正直に答えてくれて嬉しかったです♪\nウソをつかれるのって、イヤですからね～",
+      "target": "I'm glad you told me straight up, though♪\nI hate it when people lie to me～",
+      "status": "translated",
+      "source_hash": 2060310952,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_030",
+      "source": "いつか、プロデューサーさんにも、モテモテに\nなる方法が分かる時が、来るといいですね！",
+      "target": "Hopefully you'll figure out how to get super\npopular someday too, Producer!",
+      "status": "translated",
+      "source_hash": 4237805597,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_031",
+      "source": "え、えっとだな……\nつまりそれは……。つまり……",
+      "target": "Uh, well, you see…\nI mean, it's like… Basically…",
+      "status": "translated",
+      "source_hash": 1195523207,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_032",
+      "source": "プロデューサーさん。\n目が泳いでますけど、どうしたんですか？",
+      "target": "Producer, your eyes are darting all over the\nplace. What's up with you?",
+      "status": "translated",
+      "source_hash": 3000760646,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_033",
+      "source": "すまない、それは俺には専門外の分野だから、\n他の子に相談してみてくれ……",
+      "target": "Sorry, that's way outside my area of expertise.\nTry asking one of the other girls…",
+      "status": "translated",
+      "source_hash": 3526052623,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_034",
+      "source": "え～そうなんですか～……。\nあ、でも、正直に言ってくれて良かったです♪",
+      "target": "Aww, really～…?\nWell, thanks for being honest about it♪",
+      "status": "translated",
+      "source_hash": 3400224082,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_035",
+      "source": "そう、自然体でいることだ！",
+      "target": "Right! The key is just being yourself!",
+      "status": "translated",
+      "source_hash": 2287423528,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_036",
+      "source": "自然体？　えっと……。\nつまりそれって、どういう意味なんですかー？",
+      "target": "Being myself? Uhh…\nWhat's that even supposed to mean～?",
+      "status": "translated",
+      "source_hash": 599322712,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_037",
+      "source": "つまりだな、自然体でいるということは……。\nあー、自分らしく……。いや、自分らしさを……",
+      "target": "Well, being yourself means…\nUh, staying true to… No, showing your own…",
+      "status": "translated",
+      "source_hash": 1024985377,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_038",
+      "source": "すまない、それは俺には専門外の分野だから、\n他の子に相談してみてくれ……",
+      "target": "Sorry, that's way outside my area of expertise.\nTry asking one of the other girls…",
+      "status": "translated",
+      "source_hash": 3526052623,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_039",
+      "source": "えー、もしかして、テキトーに言ってたんですか？\n知らないなら、最初から正直に言ってくださいよー",
+      "target": "Hey, were you just making stuff up?! If you\ndon't know, just say so from the start～!",
+      "status": "translated",
+      "source_hash": 243775305,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_040",
+      "source": "なあ、翼。そのモテモテハッピーライフなんだけど、\nもう少し、具体的に考えてみないか？",
+      "target": "Say, Tsubasa. About that super-popular, happy\nlife—why not think it through a bit more?",
+      "status": "translated",
+      "source_hash": 1072804744,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_041",
+      "source": "え～？　どうしてですか？",
+      "target": "Hmm～? Why?",
+      "status": "translated",
+      "source_hash": 1612083049,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_042",
+      "source": "なんとなくだけど、翼のアイドル活動にとって、\nプラスになりそうな気がするんだ……",
+      "target": "Just a hunch, but I feel like it could actually\nbe a big plus for your idol work…",
+      "status": "translated",
+      "source_hash": 1661500560,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_043",
+      "source": "アイドル活動に……プラス？\nわたし、よく分からないですよ～",
+      "target": "A plus for my idol work…?\nI don't really get it～",
+      "status": "translated",
+      "source_hash": 817314687,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_044",
+      "source": "ゴメン、実は俺もよく分かっていないんだ。\nだから、一緒に考えていこう",
+      "target": "Sorry, truth is I don't totally get it either.\nSo let's figure it out together.",
+      "status": "translated",
+      "source_hash": 1696839255,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_045",
+      "source": "あっ、プロデューサーさんが知らないなら、\n美希先輩とか、ほかの子にも聞いてみよっと♪",
+      "target": "Oh, if you don't know, Producer, I'll go ask\nMiki-senpai and the other girls too♪",
+      "status": "translated",
+      "source_hash": 3161173384,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_046",
+      "source": "プロデューサーさん、\nわたし、行ってきますね～",
+      "target": "I'm heading off now, Producer～",
+      "status": "translated",
+      "source_hash": 2966454453,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_047",
+      "source": "あ、お、おい、翼。\nって、行ってしまった……",
+      "target": "W-Wait, Tsubasa!\nAnd she's gone…",
+      "status": "translated",
+      "source_hash": 535133623,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_05_00_048",
+      "source": "（でも、モテモテハッピーライフについて\n考えることは、翼にとって必要なはずだ！）",
+      "target": "(Still, thinking about her super-popular, happy\nlife is definitely something she needs!)",
+      "status": "translated",
+      "source_hash": 1423679026,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_001",
+      "source": "なあ、翼。この前のモテモテハッピーライフ\nなんだけど、甘奈や美嘉に聞いてみるのはどうだ？",
+      "target": "Hey, Tsubasa. Why not ask Amana and Mika about\nthat super-popular, happy life you mentioned?",
+      "status": "translated",
+      "source_hash": 1527321836,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_002",
+      "source": "ほら、ふたりとも華の女子高生じゃないか。\nもしかしたら、参考になる話を聞けるかもしれないぞ",
+      "target": "They're both high school girls living the dream,\nright? They might have some good pointers.",
+      "status": "translated",
+      "source_hash": 3609684534,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_003",
+      "source": "確かに、そうかも～。\nプロデューサーさん、ありがとうございま～す♪",
+      "target": "Ooh, good point～!\nThanks a bunch, Producer～♪",
+      "status": "translated",
+      "source_hash": 1005527190,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_004",
+      "source": "ふたりとも、\n事務所の屋上で休憩しているって言ってたな",
+      "target": "They said they were taking a break up on the\noffice rooftop.",
+      "status": "translated",
+      "source_hash": 1833979806,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_005",
+      "source": "は～い！　早速、聞いてきちゃいますね",
+      "target": "Okay～! I'll go ask them right now!",
+      "status": "translated",
+      "source_hash": 2968906046,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_006",
+      "source": "あっ！　甘奈さん、美嘉さん♪　聞きたいことが\nあるんですけど、いま大丈夫ですかー？",
+      "target": "Oh! Amana-san, Mika-san♪ Got a sec? There's\nsomething I really wanna ask you～!",
+      "status": "translated",
+      "source_hash": 2988572954,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_007",
+      "source": "うん、大丈夫だよー☆\n甘奈でよければ、なんでも聞いて！",
+      "target": "Sure, anytime～☆\nAsk Amana anything you want!",
+      "status": "translated",
+      "source_hash": 722970544,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_008",
+      "source": "なになに～、聞きたいことって★\nアタシたちで答えられるカンジ？",
+      "target": "Ooh, what's up～?★\nThink it's something we can answer?",
+      "status": "translated",
+      "source_hash": 3766913460,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_009",
+      "source": "はい！　あのー、女子高生って\nどんな生活をしてるのかなーって、思って",
+      "target": "Yep! So, I was kinda wondering what life is\nlike as a high school girl～",
+      "status": "translated",
+      "source_hash": 2211051261,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_010",
+      "source": "やっぱり、放課後とかお休みの日に出かける\n場所って、中学生とは違うんですか？",
+      "target": "Do you hang out at totally different spots\nafter school or weekends than in middle school?",
+      "status": "translated",
+      "source_hash": 760042346,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_011",
+      "source": "勉強とか進路の話じゃなくて、\n遊びの話っていうのが、翼ちゃんっぽいねっ☆",
+      "target": "Not asking about studying or college plans, just\nhangout spots—totally classic Tsubasa-chan☆",
+      "status": "translated",
+      "source_hash": 2213290512,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_012",
+      "source": "うーん、そうだね。遊びの活動範囲？\nみたいなのは広がったかな",
+      "target": "Hmm, yeah, I guess our hangout radius\ngot a little wider?",
+      "status": "translated",
+      "source_hash": 2669883119,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_013",
+      "source": "うん！　けど、基本的には\n中学生の時とそんなに変わらないかな",
+      "target": "Yeah! Mostly though, it's not all that different\nfrom middle school.",
+      "status": "translated",
+      "source_hash": 194573260,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_014",
+      "source": "普通に勉強して、普通に遊んでって感じ！",
+      "target": "You just study like normal,\nhang out like normal!",
+      "status": "translated",
+      "source_hash": 585788108,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_015",
+      "source": "あ、でも、中学生の頃より、自由の範囲が広がった\nような感じはあるかな。バイトをしてる子もいるし",
+      "target": "Oh, you definitely get more freedom than in\nmiddle school. Some kids have part-time jobs.",
+      "status": "translated",
+      "source_hash": 3332341888,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_016",
+      "source": "友達も、中学の頃より遠くまで遊びに行ってる\nみたいだし。……なんと放課後デートで★",
+      "target": "My friends go way farther out to hang out now\ntoo. Like… even going on after-school dates★",
+      "status": "translated",
+      "source_hash": 2173772228,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_017",
+      "source": "デートですかー！？　いいなー、中学生だと\n行ける範囲も限られてるし、うらやましいです",
+      "target": "Dates?! No way, I'm so jealous! In middle school\nthere's barely anywhere we're allowed to go…",
+      "status": "translated",
+      "source_hash": 3056714389,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_018",
+      "source": "デートする相手がいる場合だけどね……！\nみんながみんな、そういうワケじゃないから",
+      "target": "Well, only if you actually have someone to date!\nNot everybody's doing that, you know.",
+      "status": "translated",
+      "source_hash": 692753025,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_019",
+      "source": "……うん、そういうことだ。ちなみにだが、\nそういう話はみんなには早いからな！",
+      "target": "…Yeah, what she said. For the record, that\nstuff's still way too early for you girls!",
+      "status": "translated",
+      "source_hash": 2087739710,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_020",
+      "source": "あ、プロデューサーさん！\nガールズトーク盗み聞きしてる～☆",
+      "target": "Whoa, Producer-san!\nWere you eavesdropping on our girls' talk～☆",
+      "status": "translated",
+      "source_hash": 31601619,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_021",
+      "source": "えー、なんでですかー。高校生になったら、\nモテモテハッピーライフに近づけるんですよー？",
+      "target": "Ehh, why～? Being in high school gets me way\ncloser to my super-popular, happy life～",
+      "status": "translated",
+      "source_hash": 2447683668,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_022",
+      "source": "モテモテハッピーライフ？\nあははっ、なにそれカワイイ★",
+      "target": "Super-popular, happy life?\nHahaha, oh man, that is adorable★",
+      "status": "translated",
+      "source_hash": 4048745955,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_023",
+      "source": "わたしの目標です！　美希先輩みたいに\nモテモテでハッピーな女の子を目指してるんで～す♪",
+      "target": "It's my goal! I wanna be a super-popular,\nhappy girl just like Miki-senpai～♪",
+      "status": "translated",
+      "source_hash": 1645248227,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_024",
+      "source": "うん☆　翼ちゃんっぽくていい感じの目標だね！\n甘奈も翼ちゃんのこと応援するよ！",
+      "target": "Aww☆ That goal fits you so well, Tsubasa-chan!\nAmana's totally rooting for you!",
+      "status": "translated",
+      "source_hash": 606102191,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_025",
+      "source": "ありがとうございます♪\nいいなー、わたしも早く高校生になりたいなー",
+      "target": "Thank you♪\nOoh, I wanna be a high schooler already～",
+      "status": "translated",
+      "source_hash": 1581616153,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_026",
+      "source": "ねえねえ、プロデューサーさん！\nどうやったら、すぐに高校生になれると思います？",
+      "target": "Hey, hey, Producer! How do you think I could\nbecome a high schooler right away?",
+      "status": "translated",
+      "source_hash": 191258490,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_027",
+      "source": "はぁ……。\nまた、突拍子もないことを……",
+      "target": "Sigh…\nWhere do you even come up with this stuff…",
+      "status": "translated",
+      "source_hash": 3859439026,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_028",
+      "source": "おとなしく待つんだ",
+      "target": "Just wait patiently",
+      "status": "translated",
+      "source_hash": 83134422,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_029",
+      "source": "飛び級試験だな",
+      "target": "Take a skip-grade test",
+      "status": "translated",
+      "source_hash": 786417554,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_030",
+      "source": "年齢は誤魔化せない",
+      "target": "You can't fake your age",
+      "status": "translated",
+      "source_hash": 1313734305,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_031",
+      "source": "それは、おとなしく待つしかないな",
+      "target": "You're just gonna have to wait patiently.",
+      "status": "translated",
+      "source_hash": 2402812162,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_032",
+      "source": "え～、そんなのムリですよ～。\nわたし、今すぐ高校生になりたいんですから～",
+      "target": "Ehh～, no way～. I wanna be a high schooler\nright now, not later～",
+      "status": "translated",
+      "source_hash": 3262482811,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_033",
+      "source": "そんなに焦らなくても、今だって\nモテモテハッピーライフは目指せるんじゃない？",
+      "target": "No need to rush—you can still aim for a\nsuper-popular, happy life right now, can't you?",
+      "status": "translated",
+      "source_hash": 3860460723,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_034",
+      "source": "うん！　\n翼ちゃんが気付いてないだけかもっ☆",
+      "target": "Yeah! Maybe you just haven't noticed yet,\nTsubasa-chan☆",
+      "status": "translated",
+      "source_hash": 2854070946,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_035",
+      "source": "え～っ！　ホントですか～♪",
+      "target": "Whaat?! Really～♪",
+      "status": "translated",
+      "source_hash": 2016386097,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_036",
+      "source": "飛び級試験をして、高校生になるしかないな",
+      "target": "Only way is to take a skip-grade test and jump\nstraight into high school.",
+      "status": "translated",
+      "source_hash": 1671885208,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_037",
+      "source": "試験……？\nそれを合格したら、高校生になれるんですか？",
+      "target": "A test…? If I pass that, I actually get to\nbe a high schooler?!",
+      "status": "translated",
+      "source_hash": 3885628166,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_038",
+      "source": "ていうか、高校の飛び級試験ってあるの？\nあんまり聞いたことないけど",
+      "target": "Wait, do high schools even have grade-skipping\ntests? Never really heard of that.",
+      "status": "translated",
+      "source_hash": 1716047415,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_039",
+      "source": "大学ではできるって聞いたことがあるかも……。\nでも、飛び級試験ってめっちゃ難しいんじゃない？",
+      "target": "I think colleges do… Even if they did,\nwouldn't a skip-grade test be crazy hard?",
+      "status": "translated",
+      "source_hash": 164836556,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_040",
+      "source": "え～、いっぱい勉強しなくちゃいけないなら、\n諦めて、普通に高校生になるのを待ちます……",
+      "target": "Ugh, if I have to study a ton, never mind—I'll\njust wait and become a high schooler normally…",
+      "status": "translated",
+      "source_hash": 1373622166,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_041",
+      "source": "年齢は誤魔化せないからな",
+      "target": "You can't fake your age, after all.",
+      "status": "translated",
+      "source_hash": 3277567809,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_042",
+      "source": "プロデューサーさん、年齢をウソついたって、\nべつに高校生にはなれなくないですか？",
+      "target": "Producer, lying about my age wouldn't magically\nmake me a high schooler anyway, right?",
+      "status": "translated",
+      "source_hash": 2006597473,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_043",
+      "source": "フツーに考えてそうだよね。プロデューサー、\nもうちょっと真面目に答えてあげた方がいいよ？",
+      "target": "Obviously not. Producer, how about giving her\na serious answer next time?",
+      "status": "translated",
+      "source_hash": 3060588347,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_044",
+      "source": "えへへ、プロデューサーさん、\n冗談で言ったんだよね",
+      "target": "Hehe, Producer-san was\njust joking around, right?",
+      "status": "translated",
+      "source_hash": 1859939382,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_045",
+      "source": "も～、プロデューサーさん！\nわたしは真剣に悩んでるんですよ～？",
+      "target": "Geez, Producer! I'm seriously stressing out\nabout this over here～!",
+      "status": "translated",
+      "source_hash": 3230888427,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_046",
+      "source": "ご、ゴメン。そうだな、\nもう少し、真剣に答えるべきだったな……でも",
+      "target": "S-Sorry. You're right, I should've answered\nmore seriously… Still…",
+      "status": "translated",
+      "source_hash": 2088676621,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_047",
+      "source": "翼もその時がくれば、高校生になるから、\n今は中学生として頑張ろうな",
+      "target": "You'll be in high school soon enough, so do your\nbest as a middle schooler for now.",
+      "status": "translated",
+      "source_hash": 2487046862,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_048",
+      "source": "はーい。あーあ、わたしの\nモテモテハッピーライフはまだ遠いな～",
+      "target": "Oka～y. Aww, my super-popular, happy life is\nstill so far away～",
+      "status": "translated",
+      "source_hash": 2713772424,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_049",
+      "source": "でも、参考になったかも。\nふたりとも、ありがとうございまーす！",
+      "target": "Still, that actually helped a lot!\nThank you both so much～!",
+      "status": "translated",
+      "source_hash": 919756666,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_06_00_050",
+      "source": "（年上のふたりと話をして、なにかに気づけたか？\nこれで翼が成長……してくれたらいいんだけど）",
+      "target": "(Did talking to the older girls spark something?\nI'd love it if this helped Tsubasa grow a bit.)",
+      "status": "translated",
+      "source_hash": 3344282094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_001",
+      "source": "（翼と一緒に、繁華街へと買い出しに来た……）",
+      "target": "(I came downtown with Tsubasa to pick up some\nsupplies…)",
+      "status": "translated",
+      "source_hash": 473563920,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_002",
+      "source": "さてと、次は音無さんに頼まれた買い物だけど……。\n翼、疲れてないか？　どこかで休んでもいいぞ",
+      "target": "Alright, next is the shopping Otonashi-san asked\nfor… Tired, Tsubasa? We can take a break.",
+      "status": "translated",
+      "source_hash": 1969893211,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_003",
+      "source": "……えっ？",
+      "target": "…Huh?",
+      "status": "translated",
+      "source_hash": 621148028,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_004",
+      "source": "ごめんなさい、プロデューサーさん。\nちょっと、聞いてなかったです……",
+      "target": "Sorry, Producer.\nI kinda zoned out for a sec…",
+      "status": "translated",
+      "source_hash": 1858503291,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_005",
+      "source": "いや、買い物に疲れたのなら、\nどこかで休もうかって聞いただけだよ",
+      "target": "No worries, I just asked if you were tired from\nshopping and wanted to rest somewhere.",
+      "status": "translated",
+      "source_hash": 1530518964,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_006",
+      "source": "あ、それならアイスショップでテイクアウトして、\nどこかのベンチで一緒に食べませんか～？",
+      "target": "Oh, in that case, wanna grab ice cream to go and\neat it on a bench together～?",
+      "status": "translated",
+      "source_hash": 4236797900,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_007",
+      "source": "ああ、いいよ。え～と……、この近くだと、\nアイス屋さんはどこにあったかな……",
+      "target": "Sure, sounds good. Let's see… Where's\nthe nearest ice cream shop around here…",
+      "status": "translated",
+      "source_hash": 913344323,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_008",
+      "source": "ホントですか！　ありがとうございまーす♪\nえへへ、どのフレーバーにしようかな～♪",
+      "target": "Really?! Yay, thank you～♪\nHehe, which flavor should I get～♪",
+      "status": "translated",
+      "source_hash": 4108522747,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_009",
+      "source": "まあ、ついてから好きなのを選べばいいよ。\n……で、さっきはなにか考え事でもしてたのか？",
+      "target": "Pick whatever you want once we get there.\n…So, were you deep in thought earlier?",
+      "status": "translated",
+      "source_hash": 889935521,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_010",
+      "source": "え？　そうですね……、\n考えごとっていうほどじゃないですけど……",
+      "target": "Huh? Well, yeah…\nNot really deep in thought, just…",
+      "status": "translated",
+      "source_hash": 26068416,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_011",
+      "source": "美希先輩、それに甘奈さんや美嘉さんみたいな\nアイドルになるためには、どうすればいいのかなって",
+      "target": "Wondering what I need to do to become an idol\nlike Miki-senpai, Amana-san, or Mika-san.",
+      "status": "translated",
+      "source_hash": 1954455128,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_012",
+      "source": "プロデューサーさんって、いろんなアイドルを\n見たり研究したりしてきたんですよね？",
+      "target": "You've watched and studied all kinds of idols\nover the years, right, Producer?",
+      "status": "translated",
+      "source_hash": 3080904719,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_013",
+      "source": "まあな。それが俺の仕事だから",
+      "target": "I mean, yeah. That's my job.",
+      "status": "translated",
+      "source_hash": 2916252921,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_014",
+      "source": "プロデューサーさん。わたしって\n美希先輩たちみたいなアイドルになれますか？",
+      "target": "Producer… Do you think I can become an idol\nlike Miki-senpai and the others?",
+      "status": "translated",
+      "source_hash": 2351825138,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_015",
+      "source": "そうだな……。翼はアイドルとして、\n美希たちみたいになりたいってことか？",
+      "target": "Let's see… You mean you want to be like Miki\nand them as an idol?",
+      "status": "translated",
+      "source_hash": 985688767,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_016",
+      "source": "はい！　だって、キラキラしてて\nモテモテでハッピーってカンジじゃないですか～！",
+      "target": "Yup! 'Cause they're all sparkly, super popular,\nand totally happy～!",
+      "status": "translated",
+      "source_hash": 1266417985,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_017",
+      "source": "……それなら、今だってキラキラしてて、\n十分ファンにモテモテじゃないのか？",
+      "target": "…Wait, aren't you already sparkling and plenty\npopular with your fans right now?",
+      "status": "translated",
+      "source_hash": 3568571835,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_018",
+      "source": "う～ん……そういうのは、\nちょっとだけちがう気がするんですよね～……",
+      "target": "Hmm～… That kinda feels a little bit\ndifferent to me～…",
+      "status": "translated",
+      "source_hash": 1425463380,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_019",
+      "source": "美希先輩たちみたいな魅力……って、いうんですか？\nわたしにも、そういうのがあればな～って",
+      "target": "What's the word… charisma, like Miki-senpai\nand them? I wish I had something like that～",
+      "status": "translated",
+      "source_hash": 4069694895,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_020",
+      "source": "なるほど、魅力か……。\n欲しくても、簡単に手に入るものじゃないからなあ",
+      "target": "I see, charm and charisma… That's not\nsomething you just pick up overnight, you know.",
+      "status": "translated",
+      "source_hash": 1710257228,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_021",
+      "source": "ねえ、プロデューサーさん。\nわたしにも魅力ってあると思います？",
+      "target": "Hey, Producer.\nDo you think I have any charm of my own?",
+      "status": "translated",
+      "source_hash": 2208764103,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_022",
+      "source": "ああ、もちろんだ。翼の魅力は……",
+      "target": "Of course you do. Your charm is…",
+      "status": "translated",
+      "source_hash": 2394862340,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_023",
+      "source": "無邪気なところ",
+      "target": "Your innocent side",
+      "status": "translated",
+      "source_hash": 3997413646,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_024",
+      "source": "元気なところ",
+      "target": "Your energy",
+      "status": "translated",
+      "source_hash": 2281469545,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_025",
+      "source": "大人っぽいところ",
+      "target": "Your maturity",
+      "status": "translated",
+      "source_hash": 2443831524,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_026",
+      "source": "翼の魅力は無邪気なところだな",
+      "target": "Your charm is your innocent side.",
+      "status": "translated",
+      "source_hash": 3545480926,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_027",
+      "source": "無邪気……ですか？\nそれって、わたしが子どもっぽいってことですか！？",
+      "target": "Innocent…?\nAre you saying I act like a little kid?!",
+      "status": "translated",
+      "source_hash": 1032904119,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_028",
+      "source": "確かに、子どもっぽい部分もあるけれど、\n天真爛漫な無邪気さが翼の魅力だと思うぞ",
+      "target": "Sure, you have a childish side, but your\nguileless innocence is what makes you charming.",
+      "status": "translated",
+      "source_hash": 1808520875,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_029",
+      "source": "てんしんらんまん？",
+      "target": "Guileless…?",
+      "status": "translated",
+      "source_hash": 3562874138,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_030",
+      "source": "ああ、いつも明るくて純粋で、\n自分の気持ちに素直な女の子……って、感じかな",
+      "target": "Yeah—always bright, pure, and completely honest\nwith your own feelings, you know?",
+      "status": "translated",
+      "source_hash": 1284362595,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_031",
+      "source": "へ～、そういう意味なんですか～♪　あ、もしかして\nプロデューサーさんの好きなタイプですか～？",
+      "target": "Ooh, so that's what it means～♪ Wait, could it\nbe that's your type, Producer～?",
+      "status": "translated",
+      "source_hash": 993908729,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_032",
+      "source": "それなら、わたし、てんしんらんまんな女の子で\nいいですよ♪　えへへ～",
+      "target": "If so, I don't mind being a guileless girl\nat all♪ Hehe～",
+      "status": "translated",
+      "source_hash": 608569516,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_033",
+      "source": "元気なところかな",
+      "target": "Probably your energy.",
+      "status": "translated",
+      "source_hash": 3905731862,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_034",
+      "source": "それって、なんか未来っぽくないですか？\nべつに、否定してるんじゃないですけど……",
+      "target": "Wait, doesn't that sound more like Mirai?\nNot that I'm saying it's bad or anything…",
+      "status": "translated",
+      "source_hash": 812135092,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_035",
+      "source": "確かに、未来は元気いっぱいだけど、\n翼には翼にしかない元気さがあるからな",
+      "target": "Sure, Mirai's bursting with energy, but you've\ngot a spark that's uniquely yours, Tsubasa.",
+      "status": "translated",
+      "source_hash": 163748545,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_036",
+      "source": "わたしだけの元気さ……？　もしかして、\n大人っぽくて、モテモテってカンジですか！？",
+      "target": "My very own spark…? Wait, does it feel mature\nand super popular?!",
+      "status": "translated",
+      "source_hash": 1815283947,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_037",
+      "source": "大人っぽいかは別だが……。翼の元気に\nパワーを分けてもらっているファンも多いと思うぞ",
+      "target": "Mature might not be the word… Still, plenty\nof fans draw strength from your bright energy.",
+      "status": "translated",
+      "source_hash": 160393927,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_038",
+      "source": "そうなんだ～！　私だけの元気……。うん、これも\nわたしの大事な魅力ってことにしますね",
+      "target": "Really～! My very own energy… Okay, I'll count\nthat as my special charm too!",
+      "status": "translated",
+      "source_hash": 2129499979,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_039",
+      "source": "大人っぽいところかな",
+      "target": "Maybe your maturity.",
+      "status": "translated",
+      "source_hash": 753326874,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_040",
+      "source": "わたしが大人っぽい……ですか？　もしかして、\nプロデューサーさん。気を使ってませんか？",
+      "target": "Me, mature…? Wait,\nare you just trying to humor me, Producer?",
+      "status": "translated",
+      "source_hash": 1778147406,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_041",
+      "source": "そ、そんなことないぞ。ルミナスプロジェクトに\n参加してから、少し大人っぽくなった気が……",
+      "target": "N-Not at all! Since joining Project LUMINOUS,\nI feel like you've grown a bit more mature…",
+      "status": "translated",
+      "source_hash": 830730943,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_042",
+      "source": "それって、ほんの数ヶ月の話じゃないですか。\nたしかに、少しずつ大人に成長してますけど……",
+      "target": "That was literally just a few months ago…\nI mean, I guess I am growing up bit by bit…",
+      "status": "translated",
+      "source_hash": 986317260,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_043",
+      "source": "むぅ～、プロデューサーさん、ごまかしてませんか？\nそれが一番子ども扱いですよー",
+      "target": "Hmm～, are you trying to brush me off, Producer?\nTreating me like a kid is the worst～",
+      "status": "translated",
+      "source_hash": 4006078761,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_044",
+      "source": "まあ、モテモテハッピーライフを目指すのも\n大事だけど、活動やレッスンにも集中するようにな",
+      "target": "Well, chasing that super-popular, happy life\nis fine, just stay focused on lessons and work.",
+      "status": "translated",
+      "source_hash": 2397473599,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_045",
+      "source": "心配しなくても大丈夫ですよ～。\n今のレッスン、簡単ですし",
+      "target": "No need to worry about that～\nThe lessons right now are super easy anyway.",
+      "status": "translated",
+      "source_hash": 4289896769,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_046",
+      "source": "……レッスンが簡単かどうかって話じゃなくて、\nしっかり取り組むようにって、意味で言ったんだぞ",
+      "target": "…I don't mean whether the lesson is easy.\nI mean giving it your full effort.",
+      "status": "translated",
+      "source_hash": 2523563867,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_047",
+      "source": "それに、レッスンを頑張るのは、翼のモテモテ\nハッピーライフのために、必要になる気がするんだ",
+      "target": "Besides, I have a feeling putting effort into\nlessons will help your super-popular life.",
+      "status": "translated",
+      "source_hash": 22206047,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_048",
+      "source": "え～、ホントですか～？\nあんまり関係ない気がするんですけど……",
+      "target": "Ehh～, really～?\nDoesn't seem like they're connected at all…",
+      "status": "translated",
+      "source_hash": 3840214391,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_049",
+      "source": "うまく説明できなくて悪いが、俺も翼の目標について\n考えているから……少し待っていてくれ",
+      "target": "Sorry I can't explain well, but I'm thinking\nabout your goal too, Tsubasa… Give me time.",
+      "status": "translated",
+      "source_hash": 3841073593,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_050",
+      "source": "プロデューサーさんがそこまで言うならいいですよ。\nわたし、待ってますね♪",
+      "target": "If you say so, Producer, then okay.\nI'll be waiting♪",
+      "status": "translated",
+      "source_hash": 3819952476,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_07_00_051",
+      "source": "（翼はレッスン嫌いだが、才能があるのは事実だ。\n彼女の能力に見合ったレッスンをしてみるか……）",
+      "target": "(Tsubasa hates lessons, yet she's talented.\nMaybe I'll try lessons that match her skill…)",
+      "status": "translated",
+      "source_hash": 1209150479,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_001",
+      "source": "（新しいレッスンを受けられるようになってから、\n翼の様子が変わってきた……）",
+      "target": "(Ever since she started taking the new lessons,\nTsubasa's attitude has begun to change…)",
+      "status": "translated",
+      "source_hash": 2793147870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_002",
+      "source": "ワン・ツー・スリー・フォー……♪\nワン・ツー・スリー・フォー……♪",
+      "target": "One, two, three, four…♪\nOne, two, three, four…♪",
+      "status": "translated",
+      "source_hash": 4111180718,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_003",
+      "source": "（翼、イキイキしているな。表情も明るくて、\n今までより、キラキラ輝いている気がする）",
+      "target": "(Tsubasa looks so lively. Her face is bright,\nand she's shining even brighter than before.)",
+      "status": "translated",
+      "source_hash": 4221735168,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_004",
+      "source": "ワン・ツー……。あっ、プロデューサーさんだ～！\nいつの間に来てたんですか～？",
+      "target": "One, two… Oh, it's Producer～!\nWhen did you get here～?",
+      "status": "translated",
+      "source_hash": 1192388365,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_005",
+      "source": "そうだ！　さっき、トレーナーさんに\nダンスが上手だって褒められたんですよ～♪",
+      "target": "Oh, right! The trainer just complimented me\non how good my dancing is～♪",
+      "status": "translated",
+      "source_hash": 3556481446,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_006",
+      "source": "ちょっ、ちょっと待った、翼！\n今はレッスンの途中だろ？",
+      "target": "H-Hold on a second, Tsubasa!\nAren't you in the middle of a lesson right now?",
+      "status": "translated",
+      "source_hash": 3548557293,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_007",
+      "source": "そうですけど……。\nそれがどうしたんですか？",
+      "target": "Well, yeah…\nWhat about it?",
+      "status": "translated",
+      "source_hash": 2001993537,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_008",
+      "source": "だったら、レッスンに集中しないと。\nほら、レッスンに戻るんだ",
+      "target": "Then you need to focus on your lesson.\nCome on, get back to your lesson.",
+      "status": "translated",
+      "source_hash": 1631597313,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_009",
+      "source": "え～、上手に踊れてるって、\nトレーナーさんも言ってたんですよ～？",
+      "target": "Aww～, even the trainer said I was\ndancing really well, you know～?",
+      "status": "translated",
+      "source_hash": 3669541752,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_010",
+      "source": "振り付けは完璧で、体でも覚えたし、\n他にレッスンしておくことってありますか～？",
+      "target": "I've got the steps down by heart already.\nIs there even anything left for this lesson～?",
+      "status": "translated",
+      "source_hash": 1354135413,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_011",
+      "source": "でも、さっきはちゃんと\nダンスレッスンをやってたじゃないか",
+      "target": "Still, you were doing your dance lesson\nproperly just a moment ago, weren't you?",
+      "status": "translated",
+      "source_hash": 3707958778,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_012",
+      "source": "さっきのは、トレーナーさんに教えてもらった、\n新しいダンスレッスンの振り付けですよ～",
+      "target": "That was the choreography for the new dance\nlesson the trainer just taught me～",
+      "status": "translated",
+      "source_hash": 1689154835,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_013",
+      "source": "だいたい、覚えちゃったんですけど、何度も踊って\n体に覚えこませるのが大切なんですって～",
+      "target": "I've pretty much memorized it, though they say\nit's important to drill it into muscle memory～",
+      "status": "translated",
+      "source_hash": 1384141776,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_014",
+      "source": "（新しいダンスレッスンも、\nすでに習得したっていうのか……）",
+      "target": "(She's already mastered the new dance lesson,\njust like that…?)",
+      "status": "translated",
+      "source_hash": 2293978616,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_015",
+      "source": "それでも、レッスン途中なんだから、\n俺とのおしゃべりはいいから、レッスンに戻るんだ",
+      "target": "Even so, you're still mid-lesson. Forget\nchatting with me and get back to your lesson.",
+      "status": "translated",
+      "source_hash": 410983919,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_016",
+      "source": "分かってますよー。でも、新しい振り付けを、\n完璧に覚えたってすごいですよね？",
+      "target": "I know, I know～. Still, learning a brand-new\nroutine that fast is pretty amazing, right?",
+      "status": "translated",
+      "source_hash": 3886128558,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_017",
+      "source": "新しい振り付けをすぐに覚えた、か。\nそうだな……",
+      "target": "Picking up new choreography that fast, huh.\nLet's see…",
+      "status": "translated",
+      "source_hash": 2659786931,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_018",
+      "source": "すごいことだ",
+      "target": "It's amazing",
+      "status": "translated",
+      "source_hash": 3852199186,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_019",
+      "source": "当然だ",
+      "target": "It's expected",
+      "status": "translated",
+      "source_hash": 3448173703,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_020",
+      "source": "それは、すごいことだと思うぞ",
+      "target": "I think that's really impressive.",
+      "status": "translated",
+      "source_hash": 2836843126,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_021",
+      "source": "翼がレッスンを感覚的にこなせるのは、\n間違いなく才能だ",
+      "target": "The way you pick up lessons by instinct\nis without a doubt pure talent.",
+      "status": "translated",
+      "source_hash": 3558903716,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_022",
+      "source": "やったー♪　プロデューサーさんに\nほめられちゃった♪",
+      "target": "Yay～♪ Producer just complimented me♪",
+      "status": "translated",
+      "source_hash": 2405413243,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_023",
+      "source": "この才能があったら、\n美希先輩みたいに、モテモテになれますか～？",
+      "target": "With talent like this, can I get super popular\njust like Miki-senpai～?",
+      "status": "translated",
+      "source_hash": 1251035347,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_024",
+      "source": "いや、それとこれとは別の話だけど……",
+      "target": "Well, that's kind of a separate matter…",
+      "status": "translated",
+      "source_hash": 973944975,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_025",
+      "source": "アイドルとして、当然のことだな",
+      "target": "As an idol, that's only to be expected.",
+      "status": "translated",
+      "source_hash": 3847012823,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_026",
+      "source": "当然なんですか？　それじゃ、他のみんなも、\nすぐに新しい振り付けを覚えられるんですか？",
+      "target": "Expected? Wait, so everyone else can memorize\nnew choreography just as fast too?",
+      "status": "translated",
+      "source_hash": 2112752099,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_027",
+      "source": "……みんながみんな、そういう訳でもないけど、\n翼くらいのレベルのアイドルなら当然だってことだ",
+      "target": "…Well, not everyone, necessarily, but for an\nidol at your level, Tsubasa, it's standard.",
+      "status": "translated",
+      "source_hash": 3291788440,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_028",
+      "source": "そうなんですか……。でも、頑張ってるのに当然って\n言われると、なんかガッカリしちゃうな～……",
+      "target": "Oh, okay… Still, being told it's just expected\nwhen I'm trying hard kinda bums me out～…",
+      "status": "translated",
+      "source_hash": 1044306927,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_029",
+      "source": "（翼のやる気を引き出そうとしたが、\nどうやら逆効果だったみたいだな……）",
+      "target": "(I tried to motivate Tsubasa, but it looks like\nthat had the exact opposite effect…)",
+      "status": "translated",
+      "source_hash": 3335721752,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_030",
+      "source": "とにかく、翼の言いたいことは分かったから、\n今はレッスンに戻るんだ",
+      "target": "Anyway, I get what you're saying, so for now,\nhead back to your lesson.",
+      "status": "translated",
+      "source_hash": 2505705891,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_031",
+      "source": "は～い、分かりました……",
+      "target": "Okay～, got it…",
+      "status": "translated",
+      "source_hash": 2647244198,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_032",
+      "source": "でも、最近何だかレッスンが楽しくて、\nちょっとだけワクワクしてるんですよ～",
+      "target": "Still, lessons have been kinda fun lately,\nand it's got me a tiny bit excited～",
+      "status": "translated",
+      "source_hash": 457538722,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_033",
+      "source": "だから表情が明るかったのか……。\nうん、いい傾向だと思うぞ。続きもしっかりな",
+      "target": "So that's why you looked so bright… Yeah,\nthat's a great sign. Keep up the good work.",
+      "status": "translated",
+      "source_hash": 1702095782,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_034",
+      "source": "は～い！　それじゃあ、プロデューサーさん。\n最後まで、わたしのレッスンを見ててくださいね♪",
+      "target": "Okay～! Well then, Producer, be sure to watch\nmy lesson all the way to the end♪",
+      "status": "translated",
+      "source_hash": 2425501086,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_035",
+      "source": "それで、レッスンが終わったら\nアイスを食べて帰りませんか～？",
+      "target": "And once the lesson's over, wanna grab some\nice cream on the way home～?",
+      "status": "translated",
+      "source_hash": 1343909088,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_036",
+      "source": "うーん、今日はアイスは無理だな。\n寄り道をして帰るほど、時間に余裕がないんだよ",
+      "target": "Hmm, ice cream's a no-go today.\nI don't really have time to make a detour.",
+      "status": "translated",
+      "source_hash": 1713990030,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_037",
+      "source": "え～、ゴホウビないんですか～",
+      "target": "Aww～, no reward for me～?",
+      "status": "translated",
+      "source_hash": 552263024,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_038",
+      "source": "……でも、プロデューサーさんが見ててくれるなら、\nもう少しだけ、頑張ってみようかな～♪",
+      "target": "…Still, if you're watching me, Producer, maybe\nI'll try just a little bit harder～♪",
+      "status": "translated",
+      "source_hash": 2436824961,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_039",
+      "source": "ああ、最後まで見ているよ。\nだから、レッスン頑張っておいで",
+      "target": "Yeah, I'll watch right to the end.\nSo go give this lesson your best.",
+      "status": "translated",
+      "source_hash": 3193093385,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_043",
+      "source": "……そうだな。翼がちゃんとレッスンをしたら、\n別の日にご褒美を用意するぞ",
+      "target": "…Alright. If you do your lesson properly,\nI'll get you a reward another day.",
+      "status": "translated",
+      "source_hash": 1285602685,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_040",
+      "source": "えへへ、やったぁ～♪\nわたし、レッスン頑張ってきますね！",
+      "target": "Hehe, yay～♪\nI'll go give my lesson everything I've got!",
+      "status": "translated",
+      "source_hash": 3657983124,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_041",
+      "source": "（約束通りレッスンを見学していると、翼は時折、\n俺にキラキラとまぶしい笑顔を向けてきた）",
+      "target": "(As I watched her lesson as promised, Tsubasa\nkept flashing me bright, dazzling smiles.)",
+      "status": "translated",
+      "source_hash": 2165962563,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_08_00_042",
+      "source": "（……もしかすると、翼が輝くのは彼女自身が\n楽しんでいたり、頑張っている時なのかもしれない）",
+      "target": "(…Maybe Tsubasa shines brightest when she's\nreally enjoying herself and working hard.)",
+      "status": "translated",
+      "source_hash": 1185246039,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_001",
+      "source": "（この前のレッスンのご褒美にと、\n仕事の合間に、翼とカフェにやって来た）",
+      "target": "(Between jobs, I brought Tsubasa to a cafe as\nher reward for the other day's lesson.)",
+      "status": "translated",
+      "source_hash": 1291418712,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_002",
+      "source": "えっと～、なににしようかな～♪\nあっ、好きな物を頼んでもいいんですよね？",
+      "target": "Hmm～, what should I get～♪\nOh, I can order whatever I want, right?",
+      "status": "translated",
+      "source_hash": 2530285775,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_003",
+      "source": "もちろん、構わないよ",
+      "target": "Of course, go right ahead.",
+      "status": "translated",
+      "source_hash": 2051914413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_004",
+      "source": "やったぁ！　それじゃ、ご飯はさっき食べたから、\n飲み物とスイーツにしよう、っと♪",
+      "target": "Yay! Well, I already ate lunch earlier, so\nI'll go with a drink and dessert♪",
+      "status": "translated",
+      "source_hash": 1584264613,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_005",
+      "source": "ええっと、ドリンクは……。\nうん、アイスのカフェラテにしようかな♪",
+      "target": "Let's see, for my drink…\nYeah, I think I'll get an iced cafe latte♪",
+      "status": "translated",
+      "source_hash": 3443574066,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_006",
+      "source": "あっ、プロデューサーさんは、\nコーヒーでいいですよね？",
+      "target": "Oh, Producer, just a regular coffee\nfor you, right?",
+      "status": "translated",
+      "source_hash": 282692146,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_007",
+      "source": "ああ、ホットで頼む",
+      "target": "Yeah, make it hot, please.",
+      "status": "translated",
+      "source_hash": 414792244,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_008",
+      "source": "分かりましたー。そういえば、\nプロデューサーさんって、いつもコーヒーですよね？",
+      "target": "Gotcha～. Come to think of it,\nyou always get coffee, don't you, Producer?",
+      "status": "translated",
+      "source_hash": 4291135333,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_009",
+      "source": "なんというか、無難な飲み物だからな",
+      "target": "Well, it's a safe, dependable choice.",
+      "status": "translated",
+      "source_hash": 966392535,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_010",
+      "source": "へー、そうなんですね……。あっ！\n期間限定のパフェだって！　頼んでもいいですか？",
+      "target": "Huh, I see… Oh!\nA limited-time parfait! Can I order it?",
+      "status": "translated",
+      "source_hash": 3270181446,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_011",
+      "source": "ああ、いいよ",
+      "target": "Sure, go for it.",
+      "status": "translated",
+      "source_hash": 3853715480,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_012",
+      "source": "ホントですか～！　ありがとうございま～す♪\nあっ、すみませ～ん。注文、いいですかー？",
+      "target": "Really～?! Thank you so much～♪\nOh, excuse me～! Could we order, please～?",
+      "status": "translated",
+      "source_hash": 1757083460,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_013",
+      "source": "えっと、アイスカフェラテとホットコーヒー。\nそれと、この期間限定のパフェをお願いしま～す♪",
+      "target": "Let's see, one iced cafe latte, one hot coffee,\nand this limited-time parfait, please～♪",
+      "status": "translated",
+      "source_hash": 2376648257,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_014",
+      "source": "えへへ、期間限定パフェ、楽しみだなあ～♪\n４種類のアイスに、たっぷり生クリームですって！",
+      "target": "Hehe, I can't wait for that limited parfait～♪\nFour ice cream flavors and tons of cream!",
+      "status": "translated",
+      "source_hash": 1949945493,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_015",
+      "source": "プロデューサーさんも少し食べますか？",
+      "target": "Do you want a bite too, Producer?",
+      "status": "translated",
+      "source_hash": 2915334829,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_016",
+      "source": "いや、翼ひとりで食べていいぞ",
+      "target": "No, go ahead and enjoy it all yourself.",
+      "status": "translated",
+      "source_hash": 1839427109,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_017",
+      "source": "分かりました。あっ、でも実際に見て、食べたく\nなったらエンリョなく言ってくださいね～♪",
+      "target": "Okay! Oh, but once it arrives, if it looks too\ngood to resist, don't hold back and tell me～♪",
+      "status": "translated",
+      "source_hash": 3612957779,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_018",
+      "source": "ああ、ありがとう。\n……なんだか今日は、やけに元気だな？",
+      "target": "Haha, thanks.\n…You seem unusually upbeat today, huh?",
+      "status": "translated",
+      "source_hash": 1095638405,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_019",
+      "source": "えっ、そうですか？\n自分ではそんな感じはしませんけど……",
+      "target": "Huh, really?\nI don't really feel any different myself…",
+      "status": "translated",
+      "source_hash": 3547118629,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_020",
+      "source": "でも、最近の活動が何だか楽しくて、\nハッピーライフって感じがします♪",
+      "target": "Still, idol work has been super fun lately.\nIt really feels like living the happy life♪",
+      "status": "translated",
+      "source_hash": 1318337385,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_021",
+      "source": "こうして、プロデューサーさんとふたりで\nカフェでお茶できるのも、楽しいですからね～♪",
+      "target": "Plus, hanging out at a cafe with just the two\nof us is really fun too, Producer～♪",
+      "status": "translated",
+      "source_hash": 2442992774,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_022",
+      "source": "そうか。それならよかった。\n最近の翼、キラキラしてるもんな",
+      "target": "Yeah? I'm glad to hear that.\nYou really have been sparkling lately, Tsubasa.",
+      "status": "translated",
+      "source_hash": 2426033113,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_023",
+      "source": "ホントですか！？　プロデューサーさん！",
+      "target": "Really?! You mean it, Producer?!",
+      "status": "translated",
+      "source_hash": 3483029127,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_024",
+      "source": "キラキラしてるってことは、\nわたしがかわいくなったってことですよね♪",
+      "target": "If I'm sparkling, that means I've gotten\neven cuter, right～♪",
+      "status": "translated",
+      "source_hash": 522217185,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_025",
+      "source": "いや、かわいくなっているとは思うけど……。\n俺が言いたいことは、そういう意味じゃなくて……",
+      "target": "Well, I do think you're getting cuter, but…\nThat's not quite what I meant…",
+      "status": "translated",
+      "source_hash": 2269598520,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_026",
+      "source": "ねえねえ、プロデューサーさん♪　わたしの\nどこがかわいくなったのか、教えてくださいよ～！",
+      "target": "Hey, hey, Producer♪ Tell me what part of me\ngot cuter, come on～!",
+      "status": "translated",
+      "source_hash": 267781229,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_027",
+      "source": "……そうだな。\nしいて挙げるとするなら、ここかな……",
+      "target": "…Let's see.\nIf I had to pick, maybe right here…",
+      "status": "translated",
+      "source_hash": 397173572,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_028",
+      "source": "顔",
+      "target": "Face",
+      "status": "translated",
+      "source_hash": 2519445153,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_029",
+      "source": "頭",
+      "target": "Head",
+      "status": "translated",
+      "source_hash": 2149335479,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_030",
+      "source": "その他（顔・頭以外）",
+      "target": "Other (Not Face/Head)",
+      "status": "translated",
+      "source_hash": 3844900057,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_031",
+      "source": "時間切れ",
+      "target": "Time's up",
+      "status": "translated",
+      "source_hash": 2882214323,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_032",
+      "source": "えへへっ♪\nわたしの顔がかわいくなったんですか～♪",
+      "target": "Hehe♪\nSo my face is what got cuter～♪",
+      "status": "translated",
+      "source_hash": 1521815974,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_033",
+      "source": "あんまり実感はないんですけど、プロデューサーさん\nが言うなら、そうなんだって思います♪",
+      "target": "I don't really notice it myself, but if you\nsay so, Producer, then it must be true♪",
+      "status": "translated",
+      "source_hash": 4095066480,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_034",
+      "source": "最近は、翼もイキイキしているからな。\nそれが表情にも出ているんだろうな",
+      "target": "You've been full of life lately, Tsubasa.\nI guess it shows right on your face.",
+      "status": "translated",
+      "source_hash": 378532464,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_035",
+      "source": "イキイキ？",
+      "target": "Full of life?",
+      "status": "translated",
+      "source_hash": 4153391292,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_036",
+      "source": "えへへ、頭を撫でられるの、嬉しいな♪　……って、\nあれ？　もしかしてこれって、子ども扱い？",
+      "target": "Hehe, getting my head patted feels nice♪\n…Wait a sec. Are you treating me like a kid?",
+      "status": "translated",
+      "source_hash": 1388644407,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_037",
+      "source": "子ども扱いじゃないぞ。\n最近の翼がいい感じなんで、ほめたくなったんだ",
+      "target": "I'm not treating you like a kid. You've been\ndoing so well, I just wanted to praise you.",
+      "status": "translated",
+      "source_hash": 2664491709,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_038",
+      "source": "いい感じって言われても、\n分からないですよ～",
+      "target": "Even if you say I'm doing well,\nI don't really get what you mean～",
+      "status": "translated",
+      "source_hash": 4195101966,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_039",
+      "source": "わたしのここがカワイイ？　プロデューサーさん、\n目のつけどころが、ちょっと変わってますね……",
+      "target": "This part of me is cute? You've got kind of\nan unusual eye for detail, Producer…",
+      "status": "translated",
+      "source_hash": 3358138399,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_040",
+      "source": "あっ！　もしかして、最近のレッスンでウェストが\n少し締まったんですけど、そういうことですか？",
+      "target": "Oh! Wait, my waist did slim down a bit from\nlessons lately—is that what you mean?",
+      "status": "translated",
+      "source_hash": 1818805713,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_041",
+      "source": "い、いや、限定パフェを頼んだ時の翼がかわいく\n見えたから、空腹がそうさせているのかなと……",
+      "target": "N-No, you looked so cute ordering that parfait,\nI wondered if you were starving…",
+      "status": "translated",
+      "source_hash": 1214266582,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_042",
+      "source": "どうしたんですか、プロデューサーさん？　早く、\n私のどこがかわいくなったか、教えてくださいよ～",
+      "target": "What's wrong, Producer? Hurry up and tell me\nwhat part of me got cuter～",
+      "status": "translated",
+      "source_hash": 3232102011,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_043",
+      "source": "翼はかわいいからな、すぐに答えられなかった。\nもちろん、アイドルとしてかわいいってことだよ",
+      "target": "You're cute all around, so I couldn't pick fast.\nI mean as an idol, of course!",
+      "status": "translated",
+      "source_hash": 2918083962,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_044",
+      "source": "もう、プロデューサーさん。\nそういう意味じゃダメなんですよー！",
+      "target": "Geez, Producer.\nNot in that kind of way～!",
+      "status": "translated",
+      "source_hash": 2049970093,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_045",
+      "source": "そういうのを抜きにしてかわいくならなくちゃ、\nモテモテライフって言えなくないですかー？",
+      "target": "If I don't get cute outside of work too,\nI can't call it a super-popular life, can I～?",
+      "status": "translated",
+      "source_hash": 1118743544,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_046",
+      "source": "いや、そんなことないと思うぞ。翼のモテモテ\nハッピーライフについて、考えてみたんだけどな",
+      "target": "No, I don't think that's true. I've been\nthinking about your super-popular, happy life.",
+      "status": "translated",
+      "source_hash": 1844479762,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_047",
+      "source": "翼がより一層輝くのは、アイドルとしての活動を\n楽しんでいたり、頑張っている時だと思うんだ",
+      "target": "I think you shine brightest when you're having\nfun as an idol and giving it your all.",
+      "status": "translated",
+      "source_hash": 341850504,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_048",
+      "source": "わたしが楽しんだり、頑張ってる時……？",
+      "target": "When I'm having fun and giving it my all…?",
+      "status": "translated",
+      "source_hash": 3953908710,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_049",
+      "source": "ああ。この前のレッスンの翼の表情や笑顔、\nすごく輝いていた",
+      "target": "Yeah. Your expressions and smiles during\nthat lesson the other day were dazzling.",
+      "status": "translated",
+      "source_hash": 3303673252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_050",
+      "source": "それに翼のイキイキとしている姿は、\n思わず目で追ってしまうほど魅力的だった……",
+      "target": "And seeing you so lively was so captivating\nI couldn't help watching you…",
+      "status": "translated",
+      "source_hash": 1654470767,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_051",
+      "source": "プロデューサーさんも、わたしのこと\nもっと見ていたいって思っちゃうくらい？",
+      "target": "Even you wanted to keep watching me more,\nProducer?",
+      "status": "translated",
+      "source_hash": 2918444798,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_052",
+      "source": "そうだな。俺がファンの立場だったら、\nずっと釘付けだと思うぞ",
+      "target": "Yeah. If I were a fan, I don't think I'd be\nable to take my eyes off you.",
+      "status": "translated",
+      "source_hash": 2057422413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_053",
+      "source": "ふぅん……そっか",
+      "target": "Hmm… I see.",
+      "status": "translated",
+      "source_hash": 2735371819,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_054",
+      "source": "翼は、ファンにモテるのは少し違うって言うけど、\nまずはアイドルとして、輝いてみるのはどうだ？",
+      "target": "You said fan popularity feels different, but how\nabout trying to shine as an idol first?",
+      "status": "translated",
+      "source_hash": 3476187116,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_055",
+      "source": "俺にはそれが、モテモテハッピーライフへの\n近道に思えるんだ",
+      "target": "To me, that seems like the shortcut to your\nsuper-popular, happy life.",
+      "status": "translated",
+      "source_hash": 1488078596,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_056",
+      "source": "……プロデューサーさんが、そこまで言うなら、\nわたし、もう少し頑張ってみてもいいですよ♪",
+      "target": "…If you're going to go that far, Producer,\nI guess I can try a little bit harder♪",
+      "status": "translated",
+      "source_hash": 237658302,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_057",
+      "source": "ああ！　一緒に頑張ろうな！",
+      "target": "Yeah! Let's give it our best together!",
+      "status": "translated",
+      "source_hash": 2592742344,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_058",
+      "source": "は～い！　えへへ♪",
+      "target": "Okay～! Hehe♪",
+      "status": "translated",
+      "source_hash": 3153933092,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_09_00_059",
+      "source": "（その後、翼は上機嫌でパフェを食べていた。\nよし、俺も翼のために、いい仕事をとってくるぞ！）",
+      "target": "(After that, Tsubasa ate her parfait happily.\nAlright, I'll land her some great jobs too!)",
+      "status": "translated",
+      "source_hash": 3749195290,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_001",
+      "source": "（翼の参考になればと思い、\n他のアイドルのライブを見に行くことにした…‥）",
+      "target": "(Thinking it might give Tsubasa inspiration,\nI took her to watch another idol's live show…)",
+      "status": "translated",
+      "source_hash": 3892341725,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_002",
+      "source": "さっきのライブ、よかったですね～！",
+      "target": "That live show just now was awesome～!",
+      "status": "translated",
+      "source_hash": 1905177305,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_003",
+      "source": "ファンのみんなとの一体感も、すごかったですし、\n歌とダンスもいい感じでしたよね♪",
+      "target": "The unity with all the fans was amazing,\nand the singing and dancing were super good too♪",
+      "status": "translated",
+      "source_hash": 2825679626,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_004",
+      "source": "ああ、いいライブだったな。\n特に、どういったところが翼は良いと思ったんだ？",
+      "target": "Yeah, it was a great live show. What parts\nstood out to you in particular, Tsubasa?",
+      "status": "translated",
+      "source_hash": 1050920304,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_005",
+      "source": "特に良かったところ……ですか～？",
+      "target": "What stood out in particular…?",
+      "status": "translated",
+      "source_hash": 3759132527,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_006",
+      "source": "うーん……そう言われたら困っちゃいますね。\n全体的に良かったですよ～！",
+      "target": "Hmm… Putting me on the spot like that's tough.\nThe whole thing was great～!",
+      "status": "translated",
+      "source_hash": 2611738365,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_007",
+      "source": "もっと、具体的な感想はないかな？\n会場の雰囲気とか、アイドルの一挙手一投足……",
+      "target": "Don't you have more specific thoughts? Like\nthe venue's vibe, or the idols' every move…",
+      "status": "translated",
+      "source_hash": 1842599732,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_008",
+      "source": "研究のために見に行ったんだから。\n……まあ、息抜きって意味もなくはないけど",
+      "target": "We came here to study, after all. …Though,\nwell, taking a breather wasn't bad either.",
+      "status": "translated",
+      "source_hash": 2175134238,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_009",
+      "source": "えっ……。そうだったんですか？",
+      "target": "Huh… Wait, is that why we came?",
+      "status": "translated",
+      "source_hash": 330407588,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_010",
+      "source": "わたしをライブに誘ってくれたのって、\nアイドルの勉強のためだったんですね……",
+      "target": "So inviting me to this live show was actually\nfor studying how idols perform…",
+      "status": "translated",
+      "source_hash": 294806806,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_011",
+      "source": "あ、ちゃんと話してなかったか……。\n悪い、始まる前に言っておけば良かったな",
+      "target": "Oh, I didn't explain properly?\nMy bad, I should've told you before it started.",
+      "status": "translated",
+      "source_hash": 2897040128,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_012",
+      "source": "えへへっ！　そんな気にしないで大丈夫ですよ～",
+      "target": "Hehe! Don't worry about it at all～",
+      "status": "translated",
+      "source_hash": 2603917453,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_013",
+      "source": "そういうことなら、\n今日のライブの感想、ちゃんと言わないとですね～！",
+      "target": "In that case, I'd better share my proper\nthoughts on today's live show～!",
+      "status": "translated",
+      "source_hash": 633236881,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_014",
+      "source": "そうですねー、今日のライブの感想～。\nう～ん、どこが良かったかっていうよりも……",
+      "target": "Let's see, my thoughts on today's live show…\nHmm～, more than any one specific thing…",
+      "status": "translated",
+      "source_hash": 3469912478,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_015",
+      "source": "わたしも、あんなステージに\n立てたらいいなーって感じました！",
+      "target": "It made me feel like it'd be amazing if I could\nstand on a stage like that too!",
+      "status": "translated",
+      "source_hash": 422012396,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_016",
+      "source": "翼のステージか……。うん、今の翼の実力を\n考えると、挑戦してみるのも悪くないな",
+      "target": "Your own stage, huh… Yeah, given how skilled\nyou are now, it's worth taking a shot at it.",
+      "status": "translated",
+      "source_hash": 3678353023,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_017",
+      "source": "えっ、ホントですかー！？",
+      "target": "Whoa, really～?!",
+      "status": "translated",
+      "source_hash": 3736848290,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_018",
+      "source": "カフェで話したこと、覚えているよな。\n頑張っている時の翼は輝いていたって",
+      "target": "You remember what we talked about at the cafe,\nright? That you shine when you're working hard.",
+      "status": "translated",
+      "source_hash": 2366590123,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_019",
+      "source": "もちろん、覚えてますよ～。\nすっごく嬉しかったもん♪",
+      "target": "Of course I remember～!\nIt made me super happy♪",
+      "status": "translated",
+      "source_hash": 2060958325,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_020",
+      "source": "だから、よりアイドルらしい活動……\n例えばライブとか大きな舞台に挑戦することで",
+      "target": "So by taking on bigger idol activities—like a\nlive show or a major stage—maybe…",
+      "status": "translated",
+      "source_hash": 2904141329,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_021",
+      "source": "その先に、モテモテハッピーライフがなにか、\n答えが見えるかもしれない",
+      "target": "…beyond that, you'll find the answer to what\nthat super-popular, happy life really means.",
+      "status": "translated",
+      "source_hash": 3911163804,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_022",
+      "source": "より翼の才能を活かすなら……\n他のアイドルと競い合うような形式がいいかな？",
+      "target": "To make the most of your talent, maybe a format\nwhere you compete against other idols?",
+      "status": "translated",
+      "source_hash": 986186974,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_023",
+      "source": "他のアイドルと競い合う……フェスですか？\nやりたいです、ぜったいにやりたいですっ！",
+      "target": "Competing with other idols… like a Fes?\nI wanna do it! I definitely wanna do it!",
+      "status": "translated",
+      "source_hash": 1871833121,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_024",
+      "source": "よしっ。その意気込みを信じて、翼がメインの\nライブ……フェスを企画してみるか！",
+      "target": "Alright! With that enthusiasm, let's plan a live\nshow… a Fes with you in the lead!",
+      "status": "translated",
+      "source_hash": 1283974168,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_025",
+      "source": "メンバーは翼を中心に……翼が憧れている……\n美希や甘奈、美嘉あたりに声をかけてみよう！",
+      "target": "We'll build the lineup around you—maybe ask\nidols you admire, like Miki, Amana, and Mika!",
+      "status": "translated",
+      "source_hash": 539898029,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_026",
+      "source": "わあ、いいんですか！？　\nすっごく嬉しい♪",
+      "target": "Whoa, seriously?!\nThat makes me so happy♪",
+      "status": "translated",
+      "source_hash": 2237633657,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_027",
+      "source": "わたし、プロデューサーさんのためにも、\nぜったいに成功させてみせますね！",
+      "target": "I'll definitely make it a huge success,\nfor your sake too, Producer!",
+      "status": "translated",
+      "source_hash": 1232999778,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_028",
+      "source": "そうだな、一緒に頑張っていこう……ん？",
+      "target": "Yeah, let's give it our all together… Hmm?",
+      "status": "translated",
+      "source_hash": 960764467,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_029",
+      "source": "どうしたんですか、プロデューサーさん？",
+      "target": "What's wrong, Producer?",
+      "status": "translated",
+      "source_hash": 3363585870,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_030",
+      "source": "いや、俺のためにも成功させるって言ったけど、\nなんか違うんじゃないか？",
+      "target": "Wait, you said you'd make it succeed for\nmy sake, but isn't that a little off?",
+      "status": "translated",
+      "source_hash": 2517234808,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_031",
+      "source": "えっ、どこかおかしかったですか？",
+      "target": "Huh? Did I say something weird?",
+      "status": "translated",
+      "source_hash": 4109515425,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_032",
+      "source": "翼が頑張る理由は……",
+      "target": "Your reason for working hard is…",
+      "status": "translated",
+      "source_hash": 423000929,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_033",
+      "source": "自分のため",
+      "target": "For yourself",
+      "status": "translated",
+      "source_hash": 2561305393,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_034",
+      "source": "ファンのため",
+      "target": "For your fans",
+      "status": "translated",
+      "source_hash": 2814468643,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_035",
+      "source": "世界のため",
+      "target": "For the world",
+      "status": "translated",
+      "source_hash": 2988479018,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_036",
+      "source": "自分の目標のために、じゃないのか？",
+      "target": "Isn't it for your own goals?",
+      "status": "translated",
+      "source_hash": 2925701636,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_037",
+      "source": "あっ、たしかに……。\nモテモテハッピーライフのためでしたね",
+      "target": "Oh, right…\nIt was for my super-popular, happy life.",
+      "status": "translated",
+      "source_hash": 2317149933,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_038",
+      "source": "さすがプロデューサーさん♪　わたしの目標のこと、\nわたしよりも考えてくれてるんですね！",
+      "target": "Just like you, Producer♪ You think about my\ngoals even more than I do!",
+      "status": "translated",
+      "source_hash": 2251186827,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_039",
+      "source": "ファンのために、じゃないのか？",
+      "target": "Isn't it for your fans?",
+      "status": "translated",
+      "source_hash": 2111359656,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_040",
+      "source": "もちろんファンのためもありますけど、わたしは\nモテモテハッピーライフも目指してるんですよー！",
+      "target": "Of course it's for the fans too, but I'm also\naiming for a super-popular, happy life!",
+      "status": "translated",
+      "source_hash": 1487160317,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_041",
+      "source": "プロデューサーさんだって、わたしの目標のためにも\nライブをしようって言ってくれたじゃないですか～",
+      "target": "Even you said we'd do this live show for my\ngoal too, didn't you, Producer～?",
+      "status": "translated",
+      "source_hash": 1275544119,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_042",
+      "source": "世界のために、じゃないのか？",
+      "target": "Isn't it for the world?",
+      "status": "translated",
+      "source_hash": 2245739280,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_043",
+      "source": "世界のため……？　わたし、そんな\n大きな目標、言ったことありましたっけ～？",
+      "target": "For the world…? Did I ever mention\na goal that huge～?",
+      "status": "translated",
+      "source_hash": 2689900549,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_044",
+      "source": "さっきプロデューサーさんが言ってくれたとおり、\nモテモテハッピーライフのためですよ～？",
+      "target": "Just like you said earlier, Producer, it's for\nmy super-popular, happy life～?",
+      "status": "translated",
+      "source_hash": 818689313,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_045",
+      "source": "でも、なんでプロデューサーさんのため、なんて\n言っちゃったんだろう？",
+      "target": "Still, why did I end up saying \"for your sake,\"\nProducer? Weird～",
+      "status": "translated",
+      "source_hash": 2439627239,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_046",
+      "source": "いや、俺に聞かれても……",
+      "target": "Uh, don't ask me…",
+      "status": "translated",
+      "source_hash": 3001697284,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_047",
+      "source": "とにかく、フェスに向けて頑張りますから、\nわたしのことを応援してくださいね♪",
+      "target": "Anyway, I'm gonna work hard for this Fes,\nso make sure you cheer me on♪",
+      "status": "translated",
+      "source_hash": 1466794521,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_048",
+      "source": "いいですか、約束ですよ！\nわたしのこと、ちゃ～んと見ててくださいね♪",
+      "target": "Okay? It's a promise!\nMake sure you keep your eyes right on me♪",
+      "status": "translated",
+      "source_hash": 1026296237,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_049",
+      "source": "ああ、もちろん。約束するよ！",
+      "target": "Yeah, of course. I promise!",
+      "status": "translated",
+      "source_hash": 3514551762,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_050",
+      "source": "（翼の新しい目標が決まった。\nその中で翼自身、なにかが掴めるといいけど……）",
+      "target": "(Tsubasa's new goal is set. I hope she finds\nsomething meaningful for herself on the way…)",
+      "status": "translated",
+      "source_hash": 3542197496,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_10_00_051",
+      "source": "（よし、俺も全力でサポートしていくぞ！）",
+      "target": "(Alright, I'll give her my full support too!)",
+      "status": "translated",
+      "source_hash": 532927765,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_001",
+      "source": "ええと、ステップを８回繰り返してから、\nくるっとターンして……最後に決めっと♪",
+      "target": "Let's see, repeat the step eight times, spin\naround into a turn… and hit the final pose♪",
+      "status": "translated",
+      "source_hash": 3985037637,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_002",
+      "source": "ふぅ……。どうでしたか～？",
+      "target": "Whew… How was that～?",
+      "status": "translated",
+      "source_hash": 2984917618,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_003",
+      "source": "うん、しっかり流れを覚えているし、\nダンスのキレも文句なし、最高って感じね！",
+      "target": "Yeah, you've got the whole flow locked in, and\nyour dancing is razor-sharp—top-notch!",
+      "status": "translated",
+      "source_hash": 423444246,
+      "speaker": "トレーナー"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_004",
+      "source": "ホントですか～？\nありがとうございま～す♪",
+      "target": "Really～?\nThank you so much～♪",
+      "status": "translated",
+      "source_hash": 2843354602,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_005",
+      "source": "それじゃあ、もう一度、最初から通しでやるんで、\n変なところがないか見てもらえますか？",
+      "target": "Alright then, I'll run it from the top again.\nCould you check if anything looks off?",
+      "status": "translated",
+      "source_hash": 2044476994,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_006",
+      "source": "えっ……。ええっ、いいわよ",
+      "target": "Huh…? O-Oh, sure thing.",
+      "status": "translated",
+      "source_hash": 196966822,
+      "speaker": "トレーナー"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_007",
+      "source": "お疲れさまでーす♪",
+      "target": "Good work today～♪",
+      "status": "translated",
+      "source_hash": 2808042585,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_008",
+      "source": "お疲れ様、翼。\n今日もレッスンをしてたのか？",
+      "target": "Good work, Tsubasa.\nWere you doing lessons today too?",
+      "status": "translated",
+      "source_hash": 1589873370,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_009",
+      "source": "はい！　プロデューサーさんと\n約束したフェスに向けて、ぜっさん準備中で～す♪",
+      "target": "Yep! I'm hard at work getting ready for the Fes\nwe promised, Producer～♪",
+      "status": "translated",
+      "source_hash": 910537811,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_010",
+      "source": "そうか、熱心にレッスンに励んでいるみたいだな",
+      "target": "I see. Looks like you're pouring\na lot of effort into your lessons.",
+      "status": "translated",
+      "source_hash": 1343649601,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_011",
+      "source": "ええ、最近の翼ちゃんは、とくに頑張っているって、\nトレーナーさんも褒めていましたよ",
+      "target": "Yes! Even the trainer praised how hard\nTsubasa-chan's been working lately.",
+      "status": "translated",
+      "source_hash": 2809514685,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_012",
+      "source": "えへへっ、ホントですか～♪",
+      "target": "Hehe, really～♪",
+      "status": "translated",
+      "source_hash": 2677451685,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_013",
+      "source": "だって、わたしをずっと見てくれる人がいるから、\nサボれないんですよね～♪",
+      "target": "Well, I've got someone watching me the whole\ntime, so I can't exactly slack off～♪",
+      "status": "translated",
+      "source_hash": 1925340842,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_014",
+      "source": "翼ちゃんをずっと見てくれる人……？",
+      "target": "Someone watching Tsubasa-chan the whole time…?",
+      "status": "translated",
+      "source_hash": 2225394435,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_015",
+      "source": "あっ、そ、それは……。\n熱心なファンのため、ってことだよな、翼？",
+      "target": "Oh, th-that's…\nYou mean your dedicated fans, right, Tsubasa?",
+      "status": "translated",
+      "source_hash": 2870317534,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_016",
+      "source": "さ～て、どうでしたっけ？",
+      "target": "Hmm～, I wonder who it could be?",
+      "status": "translated",
+      "source_hash": 1065786891,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_017",
+      "source": "なんだか、怪しい雰囲気……。もしかして……？\nあっ、翼ちゃん。なにか飲み物を持ってこようか？",
+      "target": "Ooh, something's suspicious… Could it be…?\nOh, Tsubasa-chan! Shall I bring you a drink?",
+      "status": "translated",
+      "source_hash": 3785827600,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_018",
+      "source": "はい、お願いしま～す！",
+      "target": "Yes, please～!",
+      "status": "translated",
+      "source_hash": 4208502034,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_019",
+      "source": "そうだ、プロデューサーさん。\n次のフェスのことなんですけど……",
+      "target": "Oh yeah, Producer.\nAbout the upcoming Fes…",
+      "status": "translated",
+      "source_hash": 2270112387,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_020",
+      "source": "ん、なんだ？",
+      "target": "Hmm, what's up?",
+      "status": "translated",
+      "source_hash": 1714417300,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_021",
+      "source": "えっと～、フェスに勝ったら、\nどんなご褒美をくれるんですか～♪",
+      "target": "So～, if I win the Fes,\nwhat kind of reward are you gonna give me～♪",
+      "status": "translated",
+      "source_hash": 1696000822,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_022",
+      "source": "……ご褒美だって？",
+      "target": "…A reward?",
+      "status": "translated",
+      "source_hash": 913962042,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_023",
+      "source": "はいっ♪　もしかして、お願いならなんでも\n聞いてくれるってやつですか！？",
+      "target": "Yup♪ Wait, is this one of those \"I'll grant\nany wish you ask for\" deals?!",
+      "status": "translated",
+      "source_hash": 382335546,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_024",
+      "source": "ま、待った！　ご褒美なんて約束していないぞ！\nましてや、お願いならなんでもなんて……",
+      "target": "H-Hold on! I never promised a reward!\nLet alone granting any wish you want…",
+      "status": "translated",
+      "source_hash": 2096032137,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_025",
+      "source": "え～、ご褒美ないんですか～。\n自主レッスン、頑張ってるのに……",
+      "target": "Aww～, no reward～? Even though I'm\nworking so hard on solo lessons…",
+      "status": "translated",
+      "source_hash": 3779061165,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_026",
+      "source": "（……ここで断ったりしたら、\n翼のやる気を削いでしまうかもな）",
+      "target": "(…If I shoot her down right now, it might\ntake the wind right out of her sails.)",
+      "status": "translated",
+      "source_hash": 3377891929,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_027",
+      "source": "ちなみにだけど、\n翼はどんなお願いをするつもりだったんだ？",
+      "target": "Just out of curiosity, what kind of request\nwere you planning to make, Tsubasa?",
+      "status": "translated",
+      "source_hash": 75947011,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_028",
+      "source": "デートです！\nプロデューサーさんとデートがしたいです♪",
+      "target": "A date!\nI wanna go on a date with you, Producer♪",
+      "status": "translated",
+      "source_hash": 3124714123,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_029",
+      "source": "俺とデートだって……？\nそうだな、そのお願いは……",
+      "target": "A date with me…?\nLet's see, as for that request…",
+      "status": "translated",
+      "source_hash": 1363967863,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_030",
+      "source": "いい",
+      "target": "Sure",
+      "status": "translated",
+      "source_hash": 1351326934,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_031",
+      "source": "ダメ",
+      "target": "No way",
+      "status": "translated",
+      "source_hash": 4249878209,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_032",
+      "source": "デート、というか普通にご飯を食べたり、\n買い物に行くだけでよければ、いいぞ",
+      "target": "Well, if you just mean grabbing a meal or going\nshopping together like normal, sure.",
+      "status": "translated",
+      "source_hash": 3748072593,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_033",
+      "source": "えっ……。ほ、ホントですか～！\nホントにいいんですか～！？",
+      "target": "Huh… R-Really～?!\nYou really mean it～?!",
+      "status": "translated",
+      "source_hash": 3673369601,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_034",
+      "source": "今から、やっぱりダメっていうのはナシですよ！",
+      "target": "No taking it back later, okay?!",
+      "status": "translated",
+      "source_hash": 1431204503,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_035",
+      "source": "ああ。言わないから、安心してくれ",
+      "target": "Yeah. I won't, so don't worry.",
+      "status": "translated",
+      "source_hash": 3066263488,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_036",
+      "source": "は～い♪　えへへ、嬉しいな～！\nプロデューサーさんとお出かけ、楽しみ～♪",
+      "target": "Okay～♪ Hehe, I'm so happy～!\nI can't wait for our outing, Producer～♪",
+      "status": "translated",
+      "source_hash": 3296533893,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_037",
+      "source": "ぜったい、約束ですからね！",
+      "target": "It's a promise—no backing out!",
+      "status": "translated",
+      "source_hash": 3819879491,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_038",
+      "source": "ダメだ！　絶対にダメ！",
+      "target": "No! Absolutely not!",
+      "status": "translated",
+      "source_hash": 1064128649,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_039",
+      "source": "え～、そんな否定しなくてもいいいのに……。\nわたしとデートするの……イヤなんですか？",
+      "target": "Aww～, you don't have to shut me down so fast…\nDo you hate the idea of a date with me…?",
+      "status": "translated",
+      "source_hash": 4020929832,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_040",
+      "source": "そうじゃない！　ただ、アイドルとプロデューサーが\n食事をしたり買い物をしてデートをするなんて……！",
+      "target": "It's not that! It's just, an idol and her\nProducer eating out and shopping on a date…!",
+      "status": "translated",
+      "source_hash": 3009558316,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_041",
+      "source": "……プロデューサーさん。\nそういうのって、いつもやっていませんか？",
+      "target": "…Producer.\nDon't we already do that stuff all the time?",
+      "status": "translated",
+      "source_hash": 2928233803,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_042",
+      "source": "……うっ。ま、まあ……。\n食事や買い物に出かけるくらいなら……いいか",
+      "target": "…Urk. W-Well…\nI guess going out to eat or shop is… fine.",
+      "status": "translated",
+      "source_hash": 766804174,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_043",
+      "source": "それじゃ、全然問題ナシ！　じゃないですか～。\nご褒美はお出かけで決まりですね♪",
+      "target": "Then there's zero problem at all～!\nOur outing's officially set as my reward♪",
+      "status": "translated",
+      "source_hash": 1159670902,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_044",
+      "source": "分かった……。約束もしたし、次のフェスは今まで\n以上に頑張ろうな！　翼の目標のためにも！",
+      "target": "Alright… Since we made a deal, let's give the\nnext Fes everything we've got, for your goal!",
+      "status": "translated",
+      "source_hash": 2581045510,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_045",
+      "source": "は～い、分かってますって♪\nモテモテハッピーライフのためにも、頑張りまーす！",
+      "target": "Okay～, I got it♪ I'll give it my all for my\nsuper-popular, happy life too!",
+      "status": "translated",
+      "source_hash": 2905619848,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_046",
+      "source": "……でも、プロデューサーさんとお出かけか～。\nえへへっ、なにを着ていこうか迷っちゃうな～♪",
+      "target": "…Still, an outing with Producer～.\nHehe, I don't even know what I'm gonna wear～♪",
+      "status": "translated",
+      "source_hash": 3387983314,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_047",
+      "source": "（すでに翼は浮かれ気分だけど……今までより、\nレッスンにも力を入れて、頑張っているのも事実だ）",
+      "target": "(She's already getting carried away, though\nshe really is putting more effort into lessons.)",
+      "status": "translated",
+      "source_hash": 3605789112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_00_048",
+      "source": "（今の翼なら、本当にモテモテハッピーライフが\n実現できそうな気がしてきたぞ……！）",
+      "target": "(The way she is now, I feel she might really\npull off that super-popular, happy life…!)",
+      "status": "translated",
+      "source_hash": 415120017,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_001",
+      "source": "（翼が中心となったステージは、観客の熱い声援に\n包まれ、大盛況のうちに終了した！）",
+      "target": "(With Tsubasa at center stage, the crowd roared\nwith cheers as the show ended in huge success!)",
+      "status": "translated",
+      "source_hash": 2118477488,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_002",
+      "source": "プロデューサーさん！\nわたしのステージ、どうでしたか！？",
+      "target": "Producer!\nHow was my stage?!",
+      "status": "translated",
+      "source_hash": 1747717719,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_003",
+      "source": "文句のつけようがない、最高のステージだったぞ！\nよく頑張ったな、翼！！",
+      "target": "It was flawless—the absolute best show!\nYou crushed it out there, Tsubasa!!",
+      "status": "translated",
+      "source_hash": 2514025288,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_004",
+      "source": "ありがとうございま～す！　これでわたしも、\n美希先輩たちに近づくことができたかな？",
+      "target": "Thank you so mu～ch! Do you think I got a little\ncloser to Miki-senpai and the others now?",
+      "status": "translated",
+      "source_hash": 3584804073,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_005",
+      "source": "ああ、翼が望んでいる美希たちに近づけたと思う",
+      "target": "Yeah, I think you got closer to Miki and the\nothers, just like you wanted.",
+      "status": "translated",
+      "source_hash": 87323684,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_006",
+      "source": "わ～い♪　すっごくハッピーな気分かも♪",
+      "target": "Yay～♪ I think I'm feeling super happy right now♪",
+      "status": "translated",
+      "source_hash": 2575820207,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_007",
+      "source": "いや、それ以上かもしれない。ステージ上の翼は、\n他の誰にも真似できない、すごいアイドルだったぞ",
+      "target": "Maybe even more than that. Up on stage, you were\nan incredible idol nobody else could imitate.",
+      "status": "translated",
+      "source_hash": 1559557292,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_008",
+      "source": "それって、わたしがキラキラに\n輝いてるように聞こえちゃいますね",
+      "target": "Careful, that makes it sound like I was\nactually sparkling up there.",
+      "status": "translated",
+      "source_hash": 3596713145,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_009",
+      "source": "聞こえるもなにも、実際にキラキラに輝いていたぞ！\n目が離せないくらいだった！",
+      "target": "Not just sound like it—you really were\nsparkling! I couldn't take my eyes off you!",
+      "status": "translated",
+      "source_hash": 1702162468,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_010",
+      "source": "プロデューサーさん……",
+      "target": "Producer…",
+      "status": "translated",
+      "source_hash": 898934837,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_011",
+      "source": "……えへへ、なんだか\nモテモテライフにすっごく近づいた気がします",
+      "target": "…Hehe, somehow it feels like I just got\na whole lot closer to my super-popular life.",
+      "status": "translated",
+      "source_hash": 3552435211,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_012",
+      "source": "あれ？　これって……",
+      "target": "Wait? Could this be…",
+      "status": "translated",
+      "source_hash": 1345526355,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_013",
+      "source": "ん？　どうかしたのか？",
+      "target": "Hmm? Something wrong?",
+      "status": "translated",
+      "source_hash": 325728923,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_014",
+      "source": "……なんでもないですよ～♪　あ、そうだ！\n約束したご褒美、忘れてませんよね！？",
+      "target": "…Oh, it's nothing～♪ Oh, right!\nYou didn't forget my promised reward, did you?!",
+      "status": "translated",
+      "source_hash": 1375218599,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_015",
+      "source": "ああ、もちろんだ。\n翼の行きたいところに出かけよう",
+      "target": "Yeah, of course not.\nLet's head out wherever you want to go.",
+      "status": "translated",
+      "source_hash": 1037315094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_016",
+      "source": "やったーっ！　どこに行こうかな～♪\nえへへっ、今から悩んじゃいますねーっ！",
+      "target": "Yay! Where should we go～♪\nHehe, I'm already having trouble choosing!",
+      "status": "translated",
+      "source_hash": 4161010821,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_017",
+      "source": "無理のない範囲で頼むぞ。……ん？\n翼、美希たちが呼んでるみたいだぞ",
+      "target": "Keep it within reason, okay? …Hm? Tsubasa,\nsounds like Miki and them are calling you.",
+      "status": "translated",
+      "source_hash": 4264358563,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_018",
+      "source": "あ、ホントだ～。プロデューサーさん！\nわたし、みんなのところに行ってきますねっ",
+      "target": "Oh, you're right～. Producer!\nI'm gonna go catch up with everyone!",
+      "status": "translated",
+      "source_hash": 3109800077,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_019",
+      "source": "（そう言って立ち去る翼の表情は、\nいつも以上に晴れやかで、魅力的だった……）",
+      "target": "(As Tsubasa ran off, her expression was brighter\nand more captivating than ever…)",
+      "status": "translated",
+      "source_hash": 2680074597,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_11_01_020",
+      "source": "（今回は翼の実力を存分に発揮できたフェスだった。\nそれに、翼が幸せそうにしているのがなによりだ！）",
+      "target": "(That Fes let Tsubasa show off all her talent.\nBest of all, seeing her happy beats anything!)",
+      "status": "translated",
+      "source_hash": 712008049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_001",
+      "source": "（フェスで大成功をおさめた翼と\n約束どおり、出かけることになった……）",
+      "target": "(After her huge success at the Fes, I kept my\npromise and took Tsubasa out for the day…)",
+      "status": "translated",
+      "source_hash": 1890733148,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_002",
+      "source": "……何でここなんだ？　もっとオシャレなところに\n行きたい、って言うと思ったのに",
+      "target": "…Why here, of all places? I figured you'd pick\nsomewhere way trendier to visit.",
+      "status": "translated",
+      "source_hash": 3529242052,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_003",
+      "source": "何でって言われても、なんかお腹いっぱい\n食べたいな～って思っただけですよ？",
+      "target": "Why? 'Cause I just felt like eating\nuntil I'm totally stuffed～!",
+      "status": "translated",
+      "source_hash": 2449301750,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_004",
+      "source": "そうなのか。\nまあ、翼がいいって言うのなら、いいか",
+      "target": "Is that right.\nWell, as long as you're happy with it.",
+      "status": "translated",
+      "source_hash": 2819842302,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_005",
+      "source": "それじゃ、たくさん食べ歩きしましょう♪\nあっ、べつに高級店に入ってもいいですよ？",
+      "target": "Let's hit up a ton of street food spots then♪\nOh, or we could go somewhere super fancy too?",
+      "status": "translated",
+      "source_hash": 3514821414,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_006",
+      "source": "こ、高級店……？\nあー……そのへんは、翼の判断に任せるよ",
+      "target": "S-Super fancy…?\nUh… I'll leave that call up to you, Tsubasa.",
+      "status": "translated",
+      "source_hash": 3829150094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_007",
+      "source": "えへへっ、冗談ですよ、冗談♪\nプロデューサーさんのお財布事情は知ってますから",
+      "target": "Hehe, just kidding, just kidding♪ I know\nall about your wallet situation, Producer.",
+      "status": "translated",
+      "source_hash": 3414027424,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_008",
+      "source": "プロデューサーさん、\nなにか食べたいものってありますか？",
+      "target": "Producer, is there anything in particular\nyou feel like eating?",
+      "status": "translated",
+      "source_hash": 1316030877,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_009",
+      "source": "翼が食べたいものでいいけど、\nあえて言うなら、まずは中華まんから食べたいな",
+      "target": "Whatever you want is fine, though if I had to\npick, maybe a steamed pork bun to start.",
+      "status": "translated",
+      "source_hash": 2337072584,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_010",
+      "source": "いいですね、中華まん！　食べ歩きしながら、\n面白そうなお店があったら、入ってみましょう♪",
+      "target": "Ooh, steamed buns sound great! Let's wander and\npop into any cool-looking shops we spot♪",
+      "status": "translated",
+      "source_hash": 3973523266,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_011",
+      "source": "えへへっ。好きな物をいっぱい食べれるなんて\nハッピーライフってカンジ♪",
+      "target": "Hehe. Getting to eat tons of my favorite foods\nreally feels like the happy life♪",
+      "status": "translated",
+      "source_hash": 409325002,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_012",
+      "source": "ハッピーライフか……。それは良かったな",
+      "target": "The happy life, huh… Well, I'm glad.",
+      "status": "translated",
+      "source_hash": 1770689661,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_013",
+      "source": "プロデューサーさんはどうですか？\n感じてます？",
+      "target": "What about you, Producer?\nAre you feeling it?",
+      "status": "translated",
+      "source_hash": 3870339306,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_014",
+      "source": "……えっ？",
+      "target": "…Huh?",
+      "status": "translated",
+      "source_hash": 621148028,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_015",
+      "source": "ハッピーライフですよ、ハッピーライフ！\n毎日が楽しくて、幸せなカンジです♪",
+      "target": "The happy life, duh! Like every single day is\nfun and bursting with happiness♪",
+      "status": "translated",
+      "source_hash": 1408878695,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_016",
+      "source": "毎日が楽しくて幸せかどうかか……",
+      "target": "Whether every day is fun and happy, huh…",
+      "status": "translated",
+      "source_hash": 2787238548,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_017",
+      "source": "すごく幸せだ！",
+      "target": "Super happy!",
+      "status": "translated",
+      "source_hash": 2212509239,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_018",
+      "source": "翼ほどじゃないかな",
+      "target": "Not as much as you",
+      "status": "translated",
+      "source_hash": 2566611155,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_019",
+      "source": "翼より幸せだ！",
+      "target": "Even happier than you!",
+      "status": "translated",
+      "source_hash": 11651905,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_020",
+      "source": "すごく幸せだ！　ルミナス全体もだが、前の翼たちの\nフェスは、プロデューサー冥利に尽きるものだった！",
+      "target": "I'm super happy! LUMINOUS as a whole—and your\nFes—made it all worth being a Producer!",
+      "status": "translated",
+      "source_hash": 1959083561,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_021",
+      "source": "えっ、それ、ホントですか～？\n……えへへ、すっごく嬉しいです～♪",
+      "target": "Whoa, do you really mean that～?\n…Hehe, that makes me super happy～♪",
+      "status": "translated",
+      "source_hash": 1692396384,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_022",
+      "source": "もしかしてわたしも、プロデューサーさんに\nハッピーライフをお届けしてるのかな～",
+      "target": "Does that mean I'm delivering a happy life\nto you too, Producer～?",
+      "status": "translated",
+      "source_hash": 2348368773,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_023",
+      "source": "翼ほどじゃないけど、幸せかな",
+      "target": "Maybe not quite as much as you, but I'm happy.",
+      "status": "translated",
+      "source_hash": 3212503979,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_024",
+      "source": "えへへ、今のわたしのハッピーライフっぷりは\nすっごいですからね～♪",
+      "target": "Hehe, my happy life levels are off the charts\nright now, after all～♪",
+      "status": "translated",
+      "source_hash": 3691066292,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_025",
+      "source": "だから、プロデューサーさんにも、ハッピーの\nおすそ分けをしちゃいますね～",
+      "target": "So I'll share some of my happiness with you\ntoo, Producer～",
+      "status": "translated",
+      "source_hash": 3156551356,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_026",
+      "source": "俺は、翼より幸せだぞ！　……って思ってないと、\nやってられないことが多いんだ……大人は……",
+      "target": "I'm even happier than you! …Or well, adults\nkinda have to tell themselves that to get by…",
+      "status": "translated",
+      "source_hash": 2048048502,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_027",
+      "source": "プロデューサーさんがハッピーならいいんですけど、\nその言い方だと、ちょっと心配になりますね～",
+      "target": "I'm glad if you're happy, Producer, though\nsaying it like that makes me worry a little～",
+      "status": "translated",
+      "source_hash": 732108586,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_028",
+      "source": "あ、それならわたしがプロデューサーさんに\nハッピーをお届けしますね",
+      "target": "Oh, then I'll just deliver some happiness\nstraight to you, Producer!",
+      "status": "translated",
+      "source_hash": 3326021037,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_029",
+      "source": "翼のハッピーが俺に……か。\n確かに、今の翼からはハッピーがあふれ出てるもんな",
+      "target": "Your happiness, to me… huh. True, you\npractically radiate happiness right now.",
+      "status": "translated",
+      "source_hash": 471849970,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_030",
+      "source": "えへへ♪　それじゃ、プロデューサーさんにも\nモテモテライフがやってくると思いますよ！",
+      "target": "Hehe♪ In that case, a super-popular life\nmight be headed your way too, Producer!",
+      "status": "translated",
+      "source_hash": 952787260,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_031",
+      "source": "俺にモテモテライフ……。どういうことだ？",
+      "target": "A super-popular life for me… What do you mean?",
+      "status": "translated",
+      "source_hash": 468017485,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_032",
+      "source": "う～ん、なんていうんだろう。\nなんとなく気づいたんですけど……",
+      "target": "Hmm～, how do I put it…\nI kinda realized something, you know…",
+      "status": "translated",
+      "source_hash": 2083812771,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_033",
+      "source": "ハッピーライフがモテモテライフを、\n運んできてくれるような気がするんですよね♪",
+      "target": "I feel like living a happy life is what brings\na super-popular life right to you♪",
+      "status": "translated",
+      "source_hash": 2240339039,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_034",
+      "source": "それで、モテモテライフがハッピーライフを、\nもっとキラキラにしてくれるんです",
+      "target": "And then that super-popular life makes your\nhappy life shine even brighter!",
+      "status": "translated",
+      "source_hash": 1960087544,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_035",
+      "source": "そういえば、フェスが終わった後、\nそんなことを言っていたような気が……",
+      "target": "Come to think of it, after the Fes ended,\nyou did start saying something like that…",
+      "status": "translated",
+      "source_hash": 2389382499,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_036",
+      "source": "でもこれって、\nプロデューサーさんのおかげなんですよ？",
+      "target": "Still, all of this is thanks to you,\nyou know, Producer?",
+      "status": "translated",
+      "source_hash": 2037336303,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_037",
+      "source": "俺の？",
+      "target": "Thanks to me?",
+      "status": "translated",
+      "source_hash": 1262438860,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_038",
+      "source": "わたしがアイドル活動を頑張ってる姿を\nイキイキしてるって褒めてくれましたよね？",
+      "target": "You praised me for looking so full of life\nwhile working hard as an idol, right?",
+      "status": "translated",
+      "source_hash": 682687440,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_039",
+      "source": "それに、フェスの時も\nキラキラしてて、すごいアイドルだったって",
+      "target": "And after the Fes, you said I was sparkling\nand an amazing idol too.",
+      "status": "translated",
+      "source_hash": 2945376376,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_040",
+      "source": "だから、気づいたんです",
+      "target": "So that's when it clicked for me.",
+      "status": "translated",
+      "source_hash": 3295909398,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_041",
+      "source": "美希先輩のモテモテハッピーなカンジとは\n違うかもしれないですけど……",
+      "target": "It might be a bit different from Miki-senpai's\nsuper-popular, happy vibe, though…",
+      "status": "translated",
+      "source_hash": 2159394053,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_042",
+      "source": "わたしのモテモテハッピーライフって、\nモテモテとハッピーがぐるぐる回ってるんです",
+      "target": "For me, a super-popular, happy life is where\npopularity and happiness keep spinning together.",
+      "status": "translated",
+      "source_hash": 2743562453,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_043",
+      "source": "ハッピーがモテモテを連れて来てくれて、\nモテモテがハッピーをキラキラにしてくれる……",
+      "target": "Happiness brings popularity my way, and\npopularity makes that happiness sparkle more…",
+      "status": "translated",
+      "source_hash": 3548139507,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_044",
+      "source": "それが、モテモテハッピーライフ……。\nじゃないかな～って♪",
+      "target": "That's what a super-popular, happy life is…\nAt least, I think so～♪",
+      "status": "translated",
+      "source_hash": 2170228629,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_045",
+      "source": "そうか……。\n翼らしい答えだな",
+      "target": "I see…\nThat's a very \"you\" answer, Tsubasa.",
+      "status": "translated",
+      "source_hash": 3324421155,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_046",
+      "source": "プロデューサーさんが言ってた通り、アイドルを\n頑張ると、ハッピーライフになることが多いから",
+      "target": "Just like you said, Producer, working hard as\nan idol really does lead to a happy life a lot.",
+      "status": "translated",
+      "source_hash": 3386198887,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_047",
+      "source": "もうちょっとだけアイドルを頑張って、もっと\nモテモテハッピーライフになろうって思ったんです♪",
+      "target": "So I thought I'd try a bit harder as an idol\nto make my super-popular life even better♪",
+      "status": "translated",
+      "source_hash": 1223678608,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_048",
+      "source": "つ、翼……！！\n積極的に頑張ってくれる気持ちになったんだな……！",
+      "target": "T-Tsubasa…!! You actually want\nto push forward and try harder…!",
+      "status": "translated",
+      "source_hash": 1722392897,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_049",
+      "source": "でも、しんどいのがイヤなのは、\n変わらないんですけどね～",
+      "target": "Still, hating tough, exhausting stuff hasn't\nchanged one bit, though～",
+      "status": "translated",
+      "source_hash": 2861412948,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_050",
+      "source": "そこは変わらないのか……！",
+      "target": "That part hasn't changed at all, huh…!",
+      "status": "translated",
+      "source_hash": 1023329077,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_051",
+      "source": "えへへっ……。\nあ、それでですね……",
+      "target": "Hehe…\nOh, and one more thing…",
+      "status": "translated",
+      "source_hash": 216191670,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_052",
+      "source": "わたしのモテモテハッピーライフの真ん中には、\nいつも、プロデューサーさんがいるんですよ～♪",
+      "target": "Right at the center of my super-popular, happy\nlife, it's always you, Producer～♪",
+      "status": "translated",
+      "source_hash": 1154142857,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_053",
+      "source": "えっ、俺？\nそれって、どういう意味……",
+      "target": "Huh, me?\nWhat do you mean by that…",
+      "status": "translated",
+      "source_hash": 836255799,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_054",
+      "source": "……あっ！　すっごくおいしそうな匂いが\nしますよ～♪　ほら、はやく食べにいきましょう！",
+      "target": "…Oh! Something smells super delicious～♪\nCome on, let's hurry up and grab some!",
+      "status": "translated",
+      "source_hash": 3070363871,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_055",
+      "source": "こ、こら。翼。腕を引っ張るな……！",
+      "target": "H-Hey, Tsubasa. Quit pulling on my arm…!",
+      "status": "translated",
+      "source_hash": 4033241168,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_A_12_00_056",
+      "source": "えへへっ♪　プロデューサーさん、これからも一緒に\nモテモテハッピーライフ、楽しんじゃいましょうね♪",
+      "target": "Hehe♪ Producer, let's keep enjoying our\nsuper-popular, happy life together from now on♪",
+      "status": "translated",
+      "source_hash": 2167471922,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_001",
+      "source": "みんな～、今日も最後までありがとー！\nそれじゃ、最後にいつもの……やっちゃいますか～♪",
+      "target": "Everyone～, thanks for staying till the end!\nAlright, ready to do our usual finale～♪",
+      "status": "translated",
+      "source_hash": 2831691144,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_002",
+      "source": "ワー！！！",
+      "target": "WHOOOA!!!",
+      "status": "translated",
+      "source_hash": 859962516,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_003",
+      "source": "みんな～、ハッピーですか～？",
+      "target": "Everyone～, are you happy～?",
+      "status": "translated",
+      "source_hash": 152294571,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_004",
+      "source": "モテモテでーす！！！",
+      "target": "SUPER POPULAR!!!",
+      "status": "translated",
+      "source_hash": 1685756782,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_005",
+      "source": "みんな～、モテモテですか～？",
+      "target": "Everyone～, are you super popular～?",
+      "status": "translated",
+      "source_hash": 4024908086,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_006",
+      "source": "ハッピーで～す！！",
+      "target": "HAPPY!!",
+      "status": "translated",
+      "source_hash": 3105717823,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_007",
+      "source": "イエ～イ、ありがと～！　みんなも、みんなだけの\nモテモテハッピーライフ、楽しんじゃってね～！",
+      "target": "Yay～, thank you～! Go out there and enjoy your\nown super-popular, happy lives too, everyone～!",
+      "status": "translated",
+      "source_hash": 2028549283,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_008",
+      "source": "お疲れ様、翼。\n今日のイベントは、モテモテ寄りだったな",
+      "target": "Good work, Tsubasa.\nToday's event leaned more toward super-popular.",
+      "status": "translated",
+      "source_hash": 1851957870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_009",
+      "source": "お疲れさまです、プロデューサーさん。\nそうですね、今日はモテモテなカンジでしたね♪",
+      "target": "Good work today, Producer.\nYeah, today definitely had a super-popular vibe♪",
+      "status": "translated",
+      "source_hash": 1689948563,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_010",
+      "source": "昨日のライブはハッピーライブだったし……。\nうん、ライブの空気を自在に操っているな、翼！",
+      "target": "And yesterday's concert was a happy live…\nYou command the whole crowd at will, Tsubasa!",
+      "status": "translated",
+      "source_hash": 619378519,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_011",
+      "source": "えへへっ、今日のイベントも楽しかったな～♪\nモテモテ感がファンから伝わってくるってカンジで！",
+      "target": "Hehe, today's event was a blast too～♪\nI could totally feel the love from the fans!",
+      "status": "translated",
+      "source_hash": 4287244718,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_012",
+      "source": "あっ、プロデューサーさん。そういえば、\n今週のスケジュールって、分かりますか？",
+      "target": "Oh, Producer. By the way, do you know\nwhat my schedule looks like this week?",
+      "status": "translated",
+      "source_hash": 1959597854,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_013",
+      "source": "えっと、明日はファッション誌のモデル撮影……。\nそれと、明後日は新作アイスのプロモーションだな",
+      "target": "Let's see, tomorrow's a fashion model shoot…\nAnd the day after is a new ice cream promo.",
+      "status": "translated",
+      "source_hash": 428999836,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_014",
+      "source": "ファッションモデルにアイスのプロモーション……！\nえへへっ、ハッピーなお仕事でいっぱいですね♪",
+      "target": "Fashion modeling and an ice cream promo…!\nHehe, my schedule's packed with happy jobs♪",
+      "status": "translated",
+      "source_hash": 2765094390,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_015",
+      "source": "なんだか、モテモテハッピーライフを\nバクシンチュウってカンジです♪",
+      "target": "Feels like I'm charging full speed ahead on my\nsuper-popular, happy life♪",
+      "status": "translated",
+      "source_hash": 1259145740,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_016",
+      "source": "モテモテハッピーライフ……か",
+      "target": "A super-popular, happy life… huh.",
+      "status": "translated",
+      "source_hash": 2398709466,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_017",
+      "source": "（この翼のバイタリティとポテンシャル……もしや、\nモテモテハッピーライフはアイドルの本質を……）",
+      "target": "(This vitality and potential of hers… Could a\nsuper-popular, happy life be an idol's essence?)",
+      "status": "translated",
+      "source_hash": 2976539803,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_018",
+      "source": "プロデューサーさん？\nなにを考えているんですか？",
+      "target": "Producer?\nWhat are you thinking about?",
+      "status": "translated",
+      "source_hash": 1402862690,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_019",
+      "source": "あっ、いや……。\n翼の将来について、少しな……",
+      "target": "Oh, nothing… Just thinking\na bit about your future, Tsubasa…",
+      "status": "translated",
+      "source_hash": 1999403804,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_020",
+      "source": "わたしの将来……？",
+      "target": "My future…?",
+      "status": "translated",
+      "source_hash": 2506124737,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_021",
+      "source": "えへへっ。\nそんなのひとつしかないじゃないですか～♪",
+      "target": "Hehe.\nThere's only one future for me, isn't there～♪",
+      "status": "translated",
+      "source_hash": 1277621815,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_022",
+      "source": "……どうしたんだ、翼！\n急に、手なんか握って……！？",
+      "target": "…What's gotten into you, Tsubasa?!\nGrabbing my hand all of a sudden…?!",
+      "status": "translated",
+      "source_hash": 190712800,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_023",
+      "source": "わたしの将来は……ねっ、わかってますよね？\nプロデューサーさん……ダメェ？",
+      "target": "My future is… Hey, you already know, right?\nProducer… Please～?",
+      "status": "translated",
+      "source_hash": 2228244794,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_024",
+      "source": "な、なにを……だ？",
+      "target": "Wh-What do you… mean?",
+      "status": "translated",
+      "source_hash": 3893221443,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_025",
+      "source": "そんなこと、わざわざ言わなくたって、\nプロデューサーさんにはわかります……よね♪",
+      "target": "I don't even have to spell it out for you.\nYou already know… right, Producer♪",
+      "status": "translated",
+      "source_hash": 3870599426,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_026",
+      "source": "わたしとプロデューサーさんが、もっともーっと\nモテモテハッピーライフになれるように……",
+      "target": "So that you and I can live an even more\nsuper-popular, happy life, Producer…",
+      "status": "translated",
+      "source_hash": 788736580,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0303_A",
+      "key": "Idolchr_0303_Z_01_00_027",
+      "source": "これからも、\nプロデュースよろしくお願いしま～す♪",
+      "target": "Keep on doing your best to produce me\nfrom here on out, okay～♪",
+      "status": "translated",
+      "source_hash": 3385013579,
+      "speaker": "翼"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "category": "commu_gameover_task_cml_gameover_01_0000_00",
+  "description": "Extracted from UE4 Commu DataTable CML_GameOver_01_0000_00 (4 rows).",
+  "entries": [
+    {
+      "namespace": "CML_GameOver_01_0000_00",
+      "key": "CM_GameOver_01_0000_00_001",
+      "source": "プロデューサータスクは、\nうまくいかなかったようだね……",
+      "target": "It seems the Producer Tasks\ndidn't quite work out…",
+      "status": "translated",
+      "source_hash": 323618448,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_01_0000_00",
+      "key": "CM_GameOver_01_0000_00_002",
+      "source": "君の実力を買っていたのだが、\n今回のプロジェクトは難易度が高かったか……",
+      "target": "I had high hopes for your abilities, yet perhaps\nthis project proved too difficult…",
+      "status": "translated",
+      "source_hash": 1889983357,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_01_0000_00",
+      "key": "CM_GameOver_01_0000_00_003",
+      "source": "残念だが、現時点をもって、\nこのプロジェクトは凍結するしかあるまい……",
+      "target": "I regret to say it, but effective today,\nwe have no choice but to freeze this project…",
+      "status": "translated",
+      "source_hash": 4229153058,
+      "speaker": "高木"
+    },
+    {
+      "namespace": "CML_GameOver_01_0000_00",
+      "key": "CM_GameOver_01_0000_00_004",
+      "source": "アイドルや関係者には私から謝罪しておこう。\n……ひどい顔をしている。君もしっかり休むといい",
+      "target": "I'll apologize to the idols and staff myself.\n…You look awful. Go get some proper rest.",
+      "status": "translated",
+      "source_hash": 2328152025,
+      "speaker": "高木"
+    }
+  ]
+}

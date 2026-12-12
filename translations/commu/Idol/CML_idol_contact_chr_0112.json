@@ -1,0 +1,2797 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0112",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0112 (310 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_001",
+      "source": "（あずささんにトーク番組の仕事をとってきた。\n今日はいよいよ収録日だ！）",
+      "target": "(I landed Azusa-san a spot on a talk show.\nToday's finally recording day!)",
+      "status": "translated",
+      "source_hash": 3071556553,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_002",
+      "source": "もうすぐ本番ですが、調子はどうですか？",
+      "target": "We're going live soon. How are you feeling?",
+      "status": "translated",
+      "source_hash": 4052470252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_003",
+      "source": "司会の方とは、一緒にお仕事をしたことがあるので、\nあまり緊張せずに済みそうです",
+      "target": "I've worked with the host before, so\nI don't think I'll be too nervous.",
+      "status": "translated",
+      "source_hash": 2494191423,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_004",
+      "source": "それはよかったです。\nあずささん、台本確認は出来ていますか？",
+      "target": "That's a relief. Have you had a chance\nto check the script, Azusa-san?",
+      "status": "translated",
+      "source_hash": 1950516311,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_005",
+      "source": "はい、台本に変更があるとスタッフさんが\nおっしゃっていたので、今、確認をしようかと……",
+      "target": "Yes, the staff mentioned there were some\nchanges, so I was just about to look it over…",
+      "status": "translated",
+      "source_hash": 649128635,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_006",
+      "source": "大幅な変更はないみたいですが……あら？\n恋愛話のトークが追加になっていますね",
+      "target": "Nothing major seems different, though… oh my?\nThey added a segment on romance.",
+      "status": "translated",
+      "source_hash": 1044998361,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_007",
+      "source": "私の恋愛観ですか～。\nいったい何を話せばいいんでしょうか？",
+      "target": "My views on love, huh～…\nWhat on earth should I talk about?",
+      "status": "translated",
+      "source_hash": 3142498184,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_008",
+      "source": "（ここは慎重に行きたいところだが……）",
+      "target": "(We ought to tread carefully here, though…)",
+      "status": "translated",
+      "source_hash": 620070078,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_009",
+      "source": "運命の人について",
+      "target": "Your destined one",
+      "status": "translated",
+      "source_hash": 1417260863,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_010",
+      "source": "初恋の人について",
+      "target": "Your first love",
+      "status": "translated",
+      "source_hash": 3530366765,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_011",
+      "source": "運命の人について話してみたらどうですか？",
+      "target": "How about talking about your destined one?",
+      "status": "translated",
+      "source_hash": 3833742738,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_012",
+      "source": "運命の人、ですか？\n……みんなの前で話していいのかしら",
+      "target": "My destined one…? …Do you think\nit's alright to talk about that on air?",
+      "status": "translated",
+      "source_hash": 2938585488,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_013",
+      "source": "私はまだ、迷ってばかりだし\n上手く伝えられるかどうか……",
+      "target": "I'm still so uncertain myself, and I don't\nknow if I can put it into words well…",
+      "status": "translated",
+      "source_hash": 2155772689,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_014",
+      "source": "無理をして上手く伝える必要はありません。\nあずささんの思うままに話せばいいんです",
+      "target": "You don't need to force a polished speech.\nJust speak from your heart, Azusa-san.",
+      "status": "translated",
+      "source_hash": 1072050778,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_015",
+      "source": "あずささんの素直な心に触れれば、見ている人も\nきっと、何かを感じ取ってくれるはずですから",
+      "target": "If people feel your genuine heart,\nthey're sure to take something away from it.",
+      "status": "translated",
+      "source_hash": 3319342213,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_016",
+      "source": "……わかりました。\n私なりの言葉で伝えたいと思います",
+      "target": "…Alright.\nI'll try to express it in my own words.",
+      "status": "translated",
+      "source_hash": 1682460270,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_017",
+      "source": "だから……プロデューサーさん、\n最後まで見ていてくれますか？",
+      "target": "So… Producer-san,\nwill you watch over me until the end?",
+      "status": "translated",
+      "source_hash": 3361741468,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_018",
+      "source": "もちろんです。\n収録が終わるまで、ちゃんと見ていますよ",
+      "target": "Of course. I'll be watching\nclosely until recording wraps up.",
+      "status": "translated",
+      "source_hash": 233615863,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_019",
+      "source": "初恋の人については、どうですか？",
+      "target": "What about your first love?",
+      "status": "translated",
+      "source_hash": 3748130880,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_020",
+      "source": "え……は、初恋、ですか？\nそれはちょっと……",
+      "target": "Huh…? M-My first love…?\nThat's a little…",
+      "status": "translated",
+      "source_hash": 3343537659,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_021",
+      "source": "初恋は誰しも経験があるものですし、\n何より初恋トークは盛り上がりますから！",
+      "target": "Everyone's had a first love, and besides,\nfirst-love stories always liven up the show!",
+      "status": "translated",
+      "source_hash": 3953541298,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_022",
+      "source": "うーん……初恋、初恋……。難しいテーマですけど\nみなさんが楽しんでくれるのでしたら……",
+      "target": "Hmm… my first love, huh… It's a tough topic,\nbut if it'll make everyone smile…",
+      "status": "translated",
+      "source_hash": 48175621,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_023",
+      "source": "なんとか頑張ってみますね",
+      "target": "I'll do my best to manage somehow.",
+      "status": "translated",
+      "source_hash": 2017878938,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_024",
+      "source": "（運命の人を探すというあずささんの恋愛観は、\n多くの人の共感を呼んだ。この仕事は成功だ！）",
+      "target": "(Azusa-san's wish for her destined one moved\nviewers. This job was a success!)",
+      "status": "translated",
+      "source_hash": 3444355684,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "spworkchr_0112_A_01_00_025",
+      "source": "（あずささんが照れすぎて、上手くトークできずに\n終わってしまった。……俺のチョイスミスだ）",
+      "target": "(Azusa-san got too shy to speak smoothly,\nand the show fell flat. …Bad call by me.)",
+      "status": "translated",
+      "source_hash": 1922989742,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_001",
+      "source": "（事務所に行くと、どこか困っている様子で、\nため息をついているあずささんがいた）",
+      "target": "(When I reached the office, Azusa-san looked\ntroubled about something and let out a sigh.)",
+      "status": "translated",
+      "source_hash": 10354235,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_002",
+      "source": "あずささん、どうかしたんですか？",
+      "target": "Is something the matter, Azusa-san?",
+      "status": "translated",
+      "source_hash": 518527335,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_003",
+      "source": "それが……恥ずかしながら、\n新しい事務所にまだ慣れてなくて……",
+      "target": "Well… embarrassing as it is,\nI still haven't gotten used to the new office…",
+      "status": "translated",
+      "source_hash": 702651656,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_004",
+      "source": "来る途中で、また迷子になってしまいました～。\nプロデューサーさん、どうしたらいいでしょう？",
+      "target": "I got lost again on my way over～.\nProducer-san, whatever should I do?",
+      "status": "translated",
+      "source_hash": 387383734,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_005",
+      "source": "それなら……",
+      "target": "In that case…",
+      "status": "translated",
+      "source_hash": 3610205755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_006",
+      "source": "一緒に行きますよ",
+      "target": "I'll go with you",
+      "status": "translated",
+      "source_hash": 2705797781,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_007",
+      "source": "電話してください",
+      "target": "Give me a call",
+      "status": "translated",
+      "source_hash": 2176228703,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_008",
+      "source": "自力で頑張って",
+      "target": "Try on your own",
+      "status": "translated",
+      "source_hash": 1939285882,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_009",
+      "source": "迷子になりそうな時は、俺が一緒に行きますよ",
+      "target": "Whenever you might get lost, I'll go with you.",
+      "status": "translated",
+      "source_hash": 2585778228,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_010",
+      "source": "ふふ、ありがとうございます♪\nプロデューサーさんは、優しいですね～",
+      "target": "Hehe, thank you♪\nYou're so kind, Producer-san～",
+      "status": "translated",
+      "source_hash": 1358070724,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_011",
+      "source": "困ったことがあれば、俺に電話してください。\nすぐに駆け付けますから",
+      "target": "If you ever run into trouble, just call me.\nI'll rush right over to help.",
+      "status": "translated",
+      "source_hash": 614955631,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_012",
+      "source": "それなら安心して迷子になれますね～。\n……ふふ、なんて冗談です♪",
+      "target": "Then I can get lost with total peace of mind～.\n…Hehe, just kidding♪",
+      "status": "translated",
+      "source_hash": 3896842676,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_013",
+      "source": "あずささんなら、きっと大丈夫です。\n自力で頑張ってください！",
+      "target": "You'll be fine, Azusa-san.\nGive it your best shot on your own!",
+      "status": "translated",
+      "source_hash": 182729407,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_014",
+      "source": "それができないから困っていたのですが……。\nできればプロデューサーさんに頼りたいですけど……",
+      "target": "I'm only worried because I can't manage…\nI'd love to rely on you, Producer-san…",
+      "status": "translated",
+      "source_hash": 2468740504,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_015",
+      "source": "でも、プロデューサーさんに\nあまり迷惑もかけられませんし……",
+      "target": "Still, I shouldn't cause you\ntoo much trouble, Producer-san…",
+      "status": "translated",
+      "source_hash": 3603224318,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_016",
+      "source": "いえ、俺の負担が増えるのは問題ないので、\n無理をせず、どんどん頼ってください",
+      "target": "No, it's no extra burden on me at all. Don't\npush yourself—feel free to lean on me anytime.",
+      "status": "translated",
+      "source_hash": 1788702209,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_01_017",
+      "source": "ありがとうございます～。\nその時は、よろしくお願いしますね",
+      "target": "Thank you so much～.\nWhen the time comes, I'll be counting on you.",
+      "status": "translated",
+      "source_hash": 3271828929,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_001",
+      "source": "（事務所であずささんとテレビを見ていたら、\n教育番組が始まった）",
+      "target": "(While Azusa-san and I were watching TV at the\noffice, an educational kids' show came on.)",
+      "status": "translated",
+      "source_hash": 634110063,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_002",
+      "source": "ふふ、みんな笑顔で楽しそう。\nこういう子どもたちと触れ合う仕事もいいですよね",
+      "target": "Hehe, everyone's smiling and having fun.\nWorking with children seems lovely too.",
+      "status": "translated",
+      "source_hash": 2295149211,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_003",
+      "source": "もし私がアイドルをやっていなかったら、\n保育士さんになっていたかもしれません～",
+      "target": "If I hadn't become an idol,\nI might've become a preschool teacher～",
+      "status": "translated",
+      "source_hash": 699018495,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_004",
+      "source": "あずささんが保育士さん、ですか。\nそれは……",
+      "target": "You as a preschool teacher, Azusa-san…\nHmm…",
+      "status": "translated",
+      "source_hash": 1108106668,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_005",
+      "source": "確かにいいと思う",
+      "target": "I think it'd suit you",
+      "status": "translated",
+      "source_hash": 3340816160,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_006",
+      "source": "アイドルの方がいい",
+      "target": "Idol suits you better",
+      "status": "translated",
+      "source_hash": 311668613,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_007",
+      "source": "すでに保育士である",
+      "target": "You already are one",
+      "status": "translated",
+      "source_hash": 1855166101,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_008",
+      "source": "あずささんは面倒見もいいですし、\n確かにあっていると思います",
+      "target": "You're great at looking after others, Azusa-san,\nso I definitely think it'd suit you.",
+      "status": "translated",
+      "source_hash": 1653611585,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_009",
+      "source": "そうですか～、ありがとうございます。\nうふふっ",
+      "target": "You think so～? Thank you.\nHehehe.",
+      "status": "translated",
+      "source_hash": 3090901153,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_010",
+      "source": "保育士さんもあっていると思いますが、\nあずささんはアイドルの方がふさわしいですよ",
+      "target": "Preschool teacher suits you, sure, but being\nan idol fits you even better, Azusa-san.",
+      "status": "translated",
+      "source_hash": 882176683,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_011",
+      "source": "そ、そうでしょうか？　プロデューサーさんが\nそうおっしゃるなら、そうかもしれませんね～",
+      "target": "Y-You really think so? Well, if you say so,\nProducer-san, maybe you're right～",
+      "status": "translated",
+      "source_hash": 463628176,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_012",
+      "source": "うちの事務所は若い子も多いし、あずささんの\n立場としては、今とそう変わらないんじゃ……",
+      "target": "Our office has lots of young girls, so your role\nisn't all that different from one already…",
+      "status": "translated",
+      "source_hash": 3636936936,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_013",
+      "source": "え？　そうですか……。\nそう言われれば、確かに……",
+      "target": "Huh? Is that right…?\nCome to think of it, maybe so…",
+      "status": "translated",
+      "source_hash": 220152668,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_014",
+      "source": "いずれにしても、その優しさと思いやりがあれば、\nみんなから好かれるのは間違いないでしょうね",
+      "target": "Either way, with how kind and caring you are,\neveryone is bound to adore you.",
+      "status": "translated",
+      "source_hash": 4239583063,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_015",
+      "source": "あらあら～、ふふっ、\nそんなことを言われると照れちゃいます",
+      "target": "My, my～, hehe…\nSaying things like that makes me blush.",
+      "status": "translated",
+      "source_hash": 1355930938,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_016",
+      "source": "でも、あずささんも気になっているみたいですし。\n今度、子ども向けの番組の仕事を取ってきますね",
+      "target": "Still, since you seem interested in it, I'll\ntry booking a kids' show gig for you next time.",
+      "status": "translated",
+      "source_hash": 3999194251,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_02_017",
+      "source": "はい、お願いします。\n楽しみにしていますね～",
+      "target": "Yes, please do.\nI'll be looking forward to it～",
+      "status": "translated",
+      "source_hash": 3266037957,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_001",
+      "source": "（次の仕事まで余裕があるので、\nあずささんと一緒にカフェにやって来た）",
+      "target": "(With some time to spare before the next job,\nAzusa-san and I stopped by a cafe together.)",
+      "status": "translated",
+      "source_hash": 470543347,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_002",
+      "source": "そういえばあずささんは、\nカフェ巡りが好きだって言っていましたっけ",
+      "target": "Come to think of it, didn't you say you love\ncafe-hopping, Azusa-san?",
+      "status": "translated",
+      "source_hash": 1791080596,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_003",
+      "source": "はい、今でもよくカフェ巡りをしているんですよ～",
+      "target": "Yes, I still go cafe-hopping pretty often～",
+      "status": "translated",
+      "source_hash": 1848459611,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_004",
+      "source": "ただ、迷子になってしまって、\n気に入ったカフェに、なかなかたどり着けなくて……",
+      "target": "Only, I keep getting lost, so I have a hard time\nactually reaching the cafes I have my eye on…",
+      "status": "translated",
+      "source_hash": 2566041648,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_005",
+      "source": "それなら、いい方法がありますよ",
+      "target": "I have a good idea for that.",
+      "status": "translated",
+      "source_hash": 1549116346,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_006",
+      "source": "誰かと行く",
+      "target": "Go with someone",
+      "status": "translated",
+      "source_hash": 3858436123,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_007",
+      "source": "お店に電話する",
+      "target": "Call the cafe",
+      "status": "translated",
+      "source_hash": 3827309884,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_008",
+      "source": "メモをする",
+      "target": "Write down notes",
+      "status": "translated",
+      "source_hash": 1636661167,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_009",
+      "source": "誰かと一緒に行けば、迷わずに行けるはずです！",
+      "target": "If you go with someone, you should make it there\nwithout getting lost!",
+      "status": "translated",
+      "source_hash": 1683002885,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_010",
+      "source": "まあ、それは名案ですね！\nそれにおしゃべりも楽しめますし、一石二鳥です♪",
+      "target": "Oh, what a brilliant idea! Plus we can\nenjoy chatting—two birds with one stone♪",
+      "status": "translated",
+      "source_hash": 3974492483,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_011",
+      "source": "迷った時は、お店に電話をかけるといいですよ",
+      "target": "Whenever you lose your way, try giving the cafe\na quick call.",
+      "status": "translated",
+      "source_hash": 2536185721,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_012",
+      "source": "アイディアはいいと思いますが、\nお店の方の迷惑になってしまわないでしょうか？",
+      "target": "It's a nice thought, though wouldn't that end up\nbothering the staff there?",
+      "status": "translated",
+      "source_hash": 334879390,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_013",
+      "source": "場所をメモすれば、大丈夫です！",
+      "target": "If you jot down the location, you'll be fine!",
+      "status": "translated",
+      "source_hash": 1347330871,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_014",
+      "source": "それが不思議なことに、メモをしても\n歩いているうちに迷ってしまうんです～",
+      "target": "Funnily enough, even when I write it down,\nI somehow still end up lost while walking～",
+      "status": "translated",
+      "source_hash": 1256973801,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_015",
+      "source": "まあ、本当に行きたいお店なら、\n言ってくれれば一緒に行きますから",
+      "target": "Well, if there's a place you really want to\nvisit, just say the word and I'll go with you.",
+      "status": "translated",
+      "source_hash": 936392652,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_03_016",
+      "source": "ふふ、ありがとうございます。\nでは、遠慮なく声をかけさせてもらいますね♪",
+      "target": "Hehe, thank you.\nThen I won't hesitate to take you up on that♪",
+      "status": "translated",
+      "source_hash": 2583698982,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_001",
+      "source": "（打ち合わせが終わったし、事務所に戻るか……。\nん？　あの後ろ姿は……）",
+      "target": "(Finished with my meeting, time to head back…\nHm? Wait, isn't that…)",
+      "status": "translated",
+      "source_hash": 792144532,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_002",
+      "source": "あずささんじゃないですか。\nこんなところで奇遇ですね",
+      "target": "Azusa-san! Fancy running into you out here.",
+      "status": "translated",
+      "source_hash": 1211399813,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_003",
+      "source": "あら、プロデューサーさん？　お疲れ様です～。\n先程まで歌織ちゃんと一緒に食事をしていたんですよ",
+      "target": "Oh, Producer-san? Good work today～.\nI was just having a meal with Kaori-chan.",
+      "status": "translated",
+      "source_hash": 3854164204,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_004",
+      "source": "歌織さんと……。\nどんな話をしていたんですか？",
+      "target": "With Kaori-san…\nWhat sort of things were you two talking about?",
+      "status": "translated",
+      "source_hash": 1972153519,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_005",
+      "source": "うふふ、女の子の秘密です♪\nなーんて、どんなことを話していたと思いますか？",
+      "target": "Hehehe, that's a girls' secret♪\nJust kidding—what do you think we talked about?",
+      "status": "translated",
+      "source_hash": 1640121448,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_006",
+      "source": "そうですね……。\nあずささんと歌織さんだから……",
+      "target": "Let's see…\nIf it's you and Kaori-san, then maybe…",
+      "status": "translated",
+      "source_hash": 3865449223,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_007",
+      "source": "アイドルのこと",
+      "target": "Being idols",
+      "status": "translated",
+      "source_hash": 1957721945,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_008",
+      "source": "将来のこと",
+      "target": "The future",
+      "status": "translated",
+      "source_hash": 4016587892,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_009",
+      "source": "お酒のこと",
+      "target": "Drinks",
+      "status": "translated",
+      "source_hash": 3827503265,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_010",
+      "source": "アイドルのことじゃないですか？",
+      "target": "Was it about being idols?",
+      "status": "translated",
+      "source_hash": 1361800418,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_011",
+      "source": "正解です♪　歌織ちゃんと話すのは楽しくて、\nあっという間に時間が過ぎちゃいました～",
+      "target": "Bullseye♪ Talking with Kaori-chan is so much fun\nthat the time just flew right by～",
+      "status": "translated",
+      "source_hash": 1991083012,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_012",
+      "source": "うーん、将来のこととか？",
+      "target": "Hmm, maybe about the future?",
+      "status": "translated",
+      "source_hash": 3559265683,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_013",
+      "source": "いえ、アイドルのことを話してて……。あ、でも\nアイドルとしての将来の話は、少ししました～",
+      "target": "Actually, we talked about being idols… Oh,\nwe did touch on our futures a little～",
+      "status": "translated",
+      "source_hash": 1565386828,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_014",
+      "source": "ふたりとも成人しているし、お酒のことですか？",
+      "target": "You're both adults, so maybe about drinks?",
+      "status": "translated",
+      "source_hash": 1972770186,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_015",
+      "source": "お酒の席でしたら、お酒の話もするんですけど。\nさっき話していたのは、アイドルについてで……",
+      "target": "We talk about that over drinks too, yes.\nJust now, though, we talked about idols…",
+      "status": "translated",
+      "source_hash": 2486263878,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_016",
+      "source": "ルミナスを頑張ろうって、\n改めて話していたんですよ～",
+      "target": "We were saying all over again how we\nwant to give LUMINOUS our very best～",
+      "status": "translated",
+      "source_hash": 2463305184,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_017",
+      "source": "そうでしたか。ふたりはみんなのことを\nよく見てくれていますし、俺も助かってます",
+      "target": "Is that so? You two always look out for\neveryone, and it really helps me out too.",
+      "status": "translated",
+      "source_hash": 1687062920,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_018",
+      "source": "いつもありがとうございます",
+      "target": "Thank you, as always.",
+      "status": "translated",
+      "source_hash": 1995766780,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_019",
+      "source": "あらあら～♪　こちらこそ、\nいつもプロデュースありがとうございます",
+      "target": "My, my～♪ No, thank you for all your hard work\nto produce us as well.",
+      "status": "translated",
+      "source_hash": 735988985,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_04_020",
+      "source": "これからも、よろしくお願いしますね",
+      "target": "Let's keep doing our best\ntogether from here on out.",
+      "status": "translated",
+      "source_hash": 4066387782,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_001",
+      "source": "（あずささんの仕事が終わり、\n公園で一息つくことになった）",
+      "target": "(After Azusa-san's job wrapped up,\nwe stopped by a park to catch our breath.)",
+      "status": "translated",
+      "source_hash": 3534183677,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_002",
+      "source": "今度はママが鬼だよ！\nボクが逃げるから、１０数えてね！",
+      "target": "Mommy, you're \"it\" this time!\nI'm gonna run, so count to ten!",
+      "status": "translated",
+      "source_hash": 3260737581,
+      "speaker": "子ども"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_003",
+      "source": "ふふ、とても仲のいい家族ですね。\nああいう幸せもあるんですよね……",
+      "target": "Hehe, what a close family.\nThat's another kind of happiness, isn't it…",
+      "status": "translated",
+      "source_hash": 336783043,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_004",
+      "source": "（あずささんの夢の先には、\nあの家族のような光景があるのかもしれない）",
+      "target": "(Maybe at the end of Azusa-san's dreams\nlies a warm scene just like that family's.)",
+      "status": "translated",
+      "source_hash": 2685385825,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_005",
+      "source": "プロジェクトルミナスが終わったら、\nあずささんはどうするんですか？",
+      "target": "Once Project LUMINOUS is over,\nwhat do you plan to do, Azusa-san?",
+      "status": "translated",
+      "source_hash": 249360986,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_006",
+      "source": "それが、まだ何も考えていなくて……。\nプロデューサーさんはどうしたらいいと思いますか？",
+      "target": "Well, I haven't really thought about it yet…\nWhat do you think I should do, Producer-san?",
+      "status": "translated",
+      "source_hash": 1946360779,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_007",
+      "source": "そうですね……",
+      "target": "Let's see…",
+      "status": "translated",
+      "source_hash": 2052219256,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_008",
+      "source": "運命の人を探す",
+      "target": "Find your destined one",
+      "status": "translated",
+      "source_hash": 2930075002,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_009",
+      "source": "とりあえず休憩する",
+      "target": "Take a break for now",
+      "status": "translated",
+      "source_hash": 2865165463,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_010",
+      "source": "新ユニットを結成",
+      "target": "Form a new unit",
+      "status": "translated",
+      "source_hash": 255127481,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_011",
+      "source": "あずささんの夢でもありますし、\n運命の人を探す、とか？",
+      "target": "It's your dream too, after all—how about looking\nfor your destined one?",
+      "status": "translated",
+      "source_hash": 80068659,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_012",
+      "source": "ふふ、それは大事ですね。\n見つけられるように頑張ります～",
+      "target": "Hehe, that certainly is important.\nI'll do my best to find him～",
+      "status": "translated",
+      "source_hash": 333211136,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_013",
+      "source": "とりあえず、休憩するのはどうでしょうか？",
+      "target": "How about taking a break for a little while?",
+      "status": "translated",
+      "source_hash": 2969986770,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_014",
+      "source": "身体を休めるのは大事ですからね。\nでも、休憩している間に置いていかれないかしら……",
+      "target": "Resting my body is important, of course. Though\nif I rest too long, I might get left behind…",
+      "status": "translated",
+      "source_hash": 4173292268,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_015",
+      "source": "新しいユニットを結成しますか？",
+      "target": "Maybe form a brand-new unit?",
+      "status": "translated",
+      "source_hash": 3827177916,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_016",
+      "source": "え？　もうそんな話があるんですか？\nさすがに気が早いように思いますけど……",
+      "target": "Huh? Is there talk of that already? Isn't\nthat getting a bit ahead of ourselves…?",
+      "status": "translated",
+      "source_hash": 3671493206,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_017",
+      "source": "でも……俺はこれからもずっと、\nあずささんの活躍を見ていたいです",
+      "target": "Still… I want to keep watching you shine\nfor a long, long time to come, Azusa-san.",
+      "status": "translated",
+      "source_hash": 1699900985,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_018",
+      "source": "あらあら～。\nそ、それはちょっと照れちゃいますね……",
+      "target": "Oh my～.\nS-Saying that makes me a bit shy…",
+      "status": "translated",
+      "source_hash": 2030074024,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_05_019",
+      "source": "なので、これからも一緒に頑張っていきましょう！",
+      "target": "So let's keep giving it our all together!",
+      "status": "translated",
+      "source_hash": 579754026,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_001",
+      "source": "（レッスンが終わって事務所に戻る途中、\n息抜きも兼ねて、公園に寄ることになった）",
+      "target": "(On the way back to the office after a Lesson,\nwe stopped by a park for a breather.)",
+      "status": "translated",
+      "source_hash": 3815552777,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_002",
+      "source": "今日のレッスンはいつもよりハードで、\n少し疲れました～",
+      "target": "Today's Lesson was tougher than usual,\nso I'm feeling a little worn out～",
+      "status": "translated",
+      "source_hash": 350833939,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_003",
+      "source": "事務所までまだ歩きますし、少し休憩しましょうか。\n飲み物を買ってくるので、待っていてくださいね",
+      "target": "It's still a walk to the office, so rest\nhere. I'll grab us drinks—sit tight, okay?",
+      "status": "translated",
+      "source_hash": 3423436270,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_004",
+      "source": "（さて、何にしようかな）",
+      "target": "(Now then, what should I get?)",
+      "status": "translated",
+      "source_hash": 1821832319,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_005",
+      "source": "カフェラテ",
+      "target": "Cafe latte",
+      "status": "translated",
+      "source_hash": 1015274818,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_006",
+      "source": "フルーツジュース",
+      "target": "Fruit juice",
+      "status": "translated",
+      "source_hash": 1196427363,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_007",
+      "source": "コーンスープ",
+      "target": "Corn soup",
+      "status": "translated",
+      "source_hash": 1310283088,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_008",
+      "source": "お待たせしました。\nはい、どうぞ",
+      "target": "Sorry for the wait.\nHere you go.",
+      "status": "translated",
+      "source_hash": 375491069,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_009",
+      "source": "まあ！　ちょうどカフェラテが飲みたかったんです！\nふふ、さすがプロデューサーさんですね♪",
+      "target": "Oh, my! A cafe latte was just what I craved!\nHehe, you know me so well, Producer-san♪",
+      "status": "translated",
+      "source_hash": 501508292,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_010",
+      "source": "（よかった、喜んでもらえたみたいだ……！）",
+      "target": "(Awesome, looks like she's thrilled with it…!)",
+      "status": "translated",
+      "source_hash": 2209602426,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_011",
+      "source": "お待たせしました。\nはい、どうぞ",
+      "target": "Sorry for the wait.\nHere you go.",
+      "status": "translated",
+      "source_hash": 375491069,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_012",
+      "source": "おいしそうなフルーツジュースですね。\nありがとうございます",
+      "target": "What a tasty-looking fruit juice.\nThank you very much.",
+      "status": "translated",
+      "source_hash": 1266579126,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_013",
+      "source": "（おいしそうに飲んでいる。よかった）",
+      "target": "(She looks like she's enjoying\nit. Glad I picked it.)",
+      "status": "translated",
+      "source_hash": 2119420199,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_014",
+      "source": "お待たせしました。\nはい、どうぞ",
+      "target": "Sorry for the wait.\nHere you go.",
+      "status": "translated",
+      "source_hash": 375491069,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_015",
+      "source": "コーンスープ、ですか？\nすみません、レッスンの後に飲むのはちょっと……",
+      "target": "Corn soup…? Sorry,\nright after a Lesson that's a little heavy…",
+      "status": "translated",
+      "source_hash": 179241407,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_06_016",
+      "source": "（うっ……どうやら、\nチョイスミスをしてしまったみたいだ）",
+      "target": "(Ugh… Looks like I completely\nmissed the mark with that choice.)",
+      "status": "translated",
+      "source_hash": 3728890668,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_001",
+      "source": "（仕事の帰り際、あずささんの希望で\nゲームセンターにやって来た）",
+      "target": "(On the way back from work, we stopped\nby an arcade at Azusa-san's request.)",
+      "status": "translated",
+      "source_hash": 1993521772,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_002",
+      "source": "……そうですか、亜美や真美たちを見て、\nゲームセンターに興味を持ったんですね",
+      "target": "…I see, so seeing Ami and Mami\nmade you curious about arcades.",
+      "status": "translated",
+      "source_hash": 1099830626,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_003",
+      "source": "ええ、私も来てみたくて……でも、どのゲームも\n難しそうですね。雰囲気だけでも楽しめるかしら……",
+      "target": "Yes, I wanted to visit once… Every game\nlooks tough, though. Can I enjoy the vibe…?",
+      "status": "translated",
+      "source_hash": 440265973,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_004",
+      "source": "（そうだな、あずささんができそうなものは……）",
+      "target": "(Right, something Azusa-san\ncould play would be…)",
+      "status": "translated",
+      "source_hash": 3933811557,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_005",
+      "source": "カプセルトイ",
+      "target": "Capsule toys",
+      "status": "translated",
+      "source_hash": 1053893235,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_006",
+      "source": "クレーンゲーム",
+      "target": "Claw machine",
+      "status": "translated",
+      "source_hash": 3424569770,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_007",
+      "source": "格闘ゲーム",
+      "target": "Fighting game",
+      "status": "translated",
+      "source_hash": 3626843593,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_008",
+      "source": "カプセルトイはどうですか？",
+      "target": "How about capsule toys?",
+      "status": "translated",
+      "source_hash": 2163979050,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_009",
+      "source": "あら、動物の小さいお人形さんもあるんですね。\nふふ、可愛い♪",
+      "target": "Oh my, they even have tiny animal figurines.\nHehe, how adorable♪",
+      "status": "translated",
+      "source_hash": 394516430,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_010",
+      "source": "（気に入ってもらえたみたいだな）",
+      "target": "(Looks like she really took a liking to those.)",
+      "status": "translated",
+      "source_hash": 3923697988,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_011",
+      "source": "クレーンゲームはどうですか？",
+      "target": "How about a claw machine?",
+      "status": "translated",
+      "source_hash": 2767778889,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_012",
+      "source": "これを操作して、中の景品を取るんですよね？\n難しそうだけど……やってみます！",
+      "target": "You steer this to grab the prizes inside, right?\nLooks tricky, but… I'll give it a try!",
+      "status": "translated",
+      "source_hash": 1793986584,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_013",
+      "source": "（あずささんは楽しそうにゲームをしていたが、\n結局、景品をとることはできなかった）",
+      "target": "(Azusa-san had fun playing the machine,\nthough she couldn't win a prize in the end.)",
+      "status": "translated",
+      "source_hash": 2481427201,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_014",
+      "source": "格闘ゲームはどうですか？",
+      "target": "How about a fighting game?",
+      "status": "translated",
+      "source_hash": 919933422,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_015",
+      "source": "格闘ゲーム……。すみません、\nこういった人が戦うものはあまり得意ではなくて",
+      "target": "A fighting game… I'm sorry, I'm not very good\nwith games where people fight each other.",
+      "status": "translated",
+      "source_hash": 595854785,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_07_016",
+      "source": "（そうか、こういうゲームは苦手なんだな……）",
+      "target": "(Right, this kind of game\nisn't really her thing…)",
+      "status": "translated",
+      "source_hash": 1165126027,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_001",
+      "source": "あずささん、さっきから雑誌を熱心に見ていますね。\n……お出かけ特集、ですか",
+      "target": "You've been absorbed in that magazine for\na while. …Oh, an outing spots feature?",
+      "status": "translated",
+      "source_hash": 981460285,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_002",
+      "source": "どこか行ってみたいところでもあるんですか？",
+      "target": "Is there somewhere you'd like to visit?",
+      "status": "translated",
+      "source_hash": 1511611018,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_003",
+      "source": "そうですね、行きたいところはあるんですけど、\nひとりだと迷ってしまうので……",
+      "target": "Well, there are places I'd love to go, yes,\nbut I always get lost on my own…",
+      "status": "translated",
+      "source_hash": 3684006796,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_004",
+      "source": "それなら、俺が一緒に行きますよ。\nあずささんの行きたいところって……",
+      "target": "Then I'll go with you.\nThe place you want to go is…",
+      "status": "translated",
+      "source_hash": 3332090690,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_005",
+      "source": "カフェ",
+      "target": "A cafe",
+      "status": "translated",
+      "source_hash": 1217561699,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_006",
+      "source": "水族館",
+      "target": "An aquarium",
+      "status": "translated",
+      "source_hash": 3682139548,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_007",
+      "source": "プール",
+      "target": "A pool",
+      "status": "translated",
+      "source_hash": 1579800302,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_008",
+      "source": "カフェですか？",
+      "target": "Is it a cafe?",
+      "status": "translated",
+      "source_hash": 809059698,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_009",
+      "source": "はい！　もっと色々なカフェに行ってみたくて。\nぜひ、今度一緒に行きましょう～",
+      "target": "Yes! I'd love to explore lots more cafes.\nLet's definitely go together sometime soon～",
+      "status": "translated",
+      "source_hash": 4034149419,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_010",
+      "source": "（カフェ巡り、本当に好きなんだな。\n一緒に行く時が楽しみだ！）",
+      "target": "(She really does love cafe-hopping.\nI'm looking forward to going together!)",
+      "status": "translated",
+      "source_hash": 990217270,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_011",
+      "source": "水族館ですか？",
+      "target": "Is it an aquarium?",
+      "status": "translated",
+      "source_hash": 962126901,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_012",
+      "source": "水族館もいいですね。\nお魚さんを見ると、癒やされそうです～",
+      "target": "An aquarium sounds lovely too.\nWatching the fish seems so soothing～",
+      "status": "translated",
+      "source_hash": 2038889068,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_013",
+      "source": "（どうやら行きたかった場所は、違うみたいだな）",
+      "target": "(Guess that wasn't the spot she had in mind.)",
+      "status": "translated",
+      "source_hash": 953784687,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_014",
+      "source": "プールですか？",
+      "target": "Is it a pool?",
+      "status": "translated",
+      "source_hash": 820926144,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_015",
+      "source": "プールですか？　ごめんなさい……\n私、泳ぐことができないんです",
+      "target": "A pool? I'm sorry…\nI don't actually know how to swim.",
+      "status": "translated",
+      "source_hash": 2424105478,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_B_20_08_016",
+      "source": "（しまった……！\n空気が悪くなってしまった……）",
+      "target": "(Oops…!\nNow things feel awkward…)",
+      "status": "translated",
+      "source_hash": 1104651939,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_C_30_01_001",
+      "source": "（あずささんの仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Azusa-san's work wrapped up, we went out\ntogether for a change of pace…)",
+      "status": "translated",
+      "source_hash": 3717944019,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_C_30_01_002",
+      "source": "（もうこんな時間か……。\nあずささんも楽しんでくれたようだな）",
+      "target": "(Look how late it's gotten…\nSeems like Azusa-san had a great time, too.)",
+      "status": "translated",
+      "source_hash": 873808490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_C_30_01_003",
+      "source": "今日はありがとうございました。\n気分転換ができて、頑張れそうです～",
+      "target": "Thank you so much for today. That was such\na nice breather—I'm ready to work hard～",
+      "status": "translated",
+      "source_hash": 1977451511,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "Idolchr_0112_C_30_01_004",
+      "source": "プロデューサーさん、今日は楽しかったですね。\nうふふ、また今度、ご一緒しましょう～",
+      "target": "Today was so much fun, Producer-san.\nHehe, let's go out again sometime soon～",
+      "status": "translated",
+      "source_hash": 1986549495,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_001",
+      "source": "……あら？\nプロデューサーさん、おはようございます",
+      "target": "…Oh my?\nGood morning, Producer-san.",
+      "status": "translated",
+      "source_hash": 3337095412,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_002",
+      "source": "おはようございます、あずささん。\n事務所への道、覚えられたんですね！",
+      "target": "Good morning, Azusa-san. Looks like\nyou've memorized the way to the office!",
+      "status": "translated",
+      "source_hash": 2715045345,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_003",
+      "source": "いえ、それが……ちょっと迷ってしまって……。\n親切な方に、ここまで送っていただきました～",
+      "target": "Well, actually… I got a little lost again…\nA kind stranger walked me all the way here～",
+      "status": "translated",
+      "source_hash": 2846363248,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_004",
+      "source": "そ、そうですか……。\nじゃあ、このまま一緒に行きましょう",
+      "target": "I-I see…\nWell then, let's head inside together.",
+      "status": "translated",
+      "source_hash": 1920681924,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_005",
+      "source": "そういえば……あずささん、ルミナスはどうですか？",
+      "target": "By the way… how's LUMINOUS\ntreating you, Azusa-san?",
+      "status": "translated",
+      "source_hash": 3430165863,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_006",
+      "source": "うふふっ、みんな明るくて元気で、\n賑やかで楽しいです",
+      "target": "Hehehe, everyone is so bright, energetic,\nand lively—it's wonderful.",
+      "status": "translated",
+      "source_hash": 926404621,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_007",
+      "source": "それにとっても仲良しで。この間もレッスン帰りに、\nみんなでカフェに行ったんですよ～",
+      "target": "And they all get along so well. Why, just\nrecently we all went to a cafe after a Lesson～",
+      "status": "translated",
+      "source_hash": 778429533,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_A_01_00_008",
+      "source": "それならよかったです。\nこの調子で頑張っていきましょうね",
+      "target": "I'm glad to hear that.\nLet's keep up the momentum and give it our all!",
+      "status": "translated",
+      "source_hash": 2855651714,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_001",
+      "source": "ん？　あそこでキョロキョロしているのは……。\nおーい、あずささーん！",
+      "target": "Hm? Who's that looking around lost\nover there…? Hey, Azusa-saaan!",
+      "status": "translated",
+      "source_hash": 2676783203,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_002",
+      "source": "あら、プロデューサーさん。おはようございます。\nいいところで会えました～",
+      "target": "Oh, Producer-san. Good morning.\nWhat wonderful timing running into you～",
+      "status": "translated",
+      "source_hash": 2534385573,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_003",
+      "source": "もしかして、また迷子になっていたんですか？",
+      "target": "Don't tell me… did you get lost again?",
+      "status": "translated",
+      "source_hash": 1081267439,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_004",
+      "source": "はい。事務所に行こうと思ったら迷っちゃって……",
+      "target": "Yes. I tried heading to the\noffice and lost my way…",
+      "status": "translated",
+      "source_hash": 2977103745,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_005",
+      "source": "でも……朝からプロデューサーさんに会えるのなら、\n迷子になるのも悪くないかな……なんて。うふふ",
+      "target": "Still… if getting lost lets me see you in\nthe morning, Producer-san, it's okay… Hehe.",
+      "status": "translated",
+      "source_hash": 3244433626,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_006",
+      "source": "え？　今、何か言いましたか？",
+      "target": "Huh? Did you say something just now?",
+      "status": "translated",
+      "source_hash": 728872029,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_007",
+      "source": "うふふ……\nなんでもありませんよ～",
+      "target": "Hehehe…\nOh, nothing at all～",
+      "status": "translated",
+      "source_hash": 605610359,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_B_02_00_008",
+      "source": "……そうですか？\nでは、一緒に事務所に行きましょうか",
+      "target": "…Is that so?\nWell, shall we head to the office together?",
+      "status": "translated",
+      "source_hash": 804104674,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_001",
+      "source": "ふう、やっと仕事が一段落した……。\nちょっと休憩してから、最後に確認をするか",
+      "target": "Phew, things finally settled down…\nI'll take a quick break, then do one last check.",
+      "status": "translated",
+      "source_hash": 1437261141,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_002",
+      "source": "プロデューサーさん、お疲れさまです～",
+      "target": "Good work today, Producer-san～",
+      "status": "translated",
+      "source_hash": 2724154092,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_003",
+      "source": "あずささん……？\nこんな時間にどうしました？",
+      "target": "Azusa-san…?\nWhat brings you here at this hour?",
+      "status": "translated",
+      "source_hash": 1180979103,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_004",
+      "source": "一言伝えたくて。いつもプロデュースしてくれて、\nありがとうございます",
+      "target": "I just wanted to tell you—thank you so much\nfor always being there to produce me.",
+      "status": "translated",
+      "source_hash": 1569203743,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_005",
+      "source": "どういたしまして。\nけど……急にどうしたんですか？",
+      "target": "You're very welcome.\nWait… what brought this on all of a sudden?",
+      "status": "translated",
+      "source_hash": 2064748647,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_006",
+      "source": "プロデューサーさんにはいつもお世話に\nなっているので、お礼を伝えたくて……",
+      "target": "You're always taking such good care of me,\nProducer-san, so I wanted to say thank you…",
+      "status": "translated",
+      "source_hash": 2388414323,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_007",
+      "source": "至らないところもあるかと思いますが、\nこれからも一緒に頑張っていきましょう♪",
+      "target": "I know I still have my shortcomings, but let's\nkeep doing our very best together♪",
+      "status": "translated",
+      "source_hash": 833621083,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_C_03_00_008",
+      "source": "そうですね、どんどん前に進んで行きましょう！\nこれからもよろしくお願いします",
+      "target": "Definitely—let's keep moving forward!\nI'm counting on you too.",
+      "status": "translated",
+      "source_hash": 1888472641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_D_01_00_001",
+      "source": "まぁ、プロデューサーさん。\nおはようございます～",
+      "target": "Oh my, Producer-san.\nGood morning～",
+      "status": "translated",
+      "source_hash": 3385977990,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_D_01_01_001",
+      "source": "おはようございます、プロデューサーさん。\n今日もみんなで頑張りましょうね～♪",
+      "target": "Good morning, Producer-san.\nLet's all do our best today too～♪",
+      "status": "translated",
+      "source_hash": 3834485654,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_E_02_00_001",
+      "source": "プロデューサーさん、お疲れ様でした～。\n明日も一緒に頑張りましょう",
+      "target": "Good work today, Producer-san～.\nLet's do our best together tomorrow too.",
+      "status": "translated",
+      "source_hash": 2932881884,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "runintochr_0112_E_02_01_001",
+      "source": "あらあら、もうこんな時間……。\nプロデューサーさん、一緒に帰りませんか～",
+      "target": "My, look how late it's gotten… Producer-san,\nwould you like to walk home together～?",
+      "status": "translated",
+      "source_hash": 3386171616,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_001",
+      "source": "今日の仕事はアミューズメント施設にある、\n『占いストリート』の取材番組です",
+      "target": "Today's job is a TV feature on \"Fortune Street\"\ninside this amusement complex.",
+      "status": "translated",
+      "source_hash": 2164109879,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_002",
+      "source": "占いストリートのとある一角に、\nとても有名な占い師の方が、いらっしゃるんですよね",
+      "target": "There's a very famous fortune teller tucked away\nin a corner of Fortune Street, right?",
+      "status": "translated",
+      "source_hash": 1352113487,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_003",
+      "source": "私、一度その方にお会いしたいと思っていたんです！",
+      "target": "I've been hoping to meet them at least once!",
+      "status": "translated",
+      "source_hash": 3338189975,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_004",
+      "source": "プロデューサーさん、\n素敵なお仕事をありがとうございます♪",
+      "target": "Thank you so much for landing me\nsuch a wonderful job, Producer-san♪",
+      "status": "translated",
+      "source_hash": 268303022,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_005",
+      "source": "喜んでいただけて、何よりです。\nじゃあ、占い師のところへ向かいましょうか",
+      "target": "I'm glad you're happy with it. Shall we\nhead over to the fortune teller's booth?",
+      "status": "translated",
+      "source_hash": 1136058522,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_006",
+      "source": "今日はよろしくお願いします。\nまずは三浦さんのことを、占わせてもらいますね",
+      "target": "Pleasure working with you today.\nFirst, let's read your fortune, Miura-san.",
+      "status": "translated",
+      "source_hash": 4265595238,
+      "speaker": "占い師"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_007",
+      "source": "はい、よろしくお願いします。\nええっと……何を占ってもらおうかしら……",
+      "target": "Yes, I'm looking forward to it.\nLet's see… what should I have read…?",
+      "status": "translated",
+      "source_hash": 1558565267,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_008",
+      "source": "あずささんが占いたいことで、いいですよ",
+      "target": "Whatever you'd like to know\nmost is fine, Azusa-san.",
+      "status": "translated",
+      "source_hash": 1651536619,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_009",
+      "source": "そうですね……、取材で来てますし、\nお仕事に関することでしょうか？",
+      "target": "Hmm… Since this is for a TV feature,\nmaybe something about work?",
+      "status": "translated",
+      "source_hash": 269855647,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_010",
+      "source": "でも、私が一番興味あるのは恋愛運ですし……。\n定番どころの金運や、健康運も気になります～",
+      "target": "My love fortune interests me most… Though\nwealth or health are tempting too～",
+      "status": "translated",
+      "source_hash": 3797090554,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_011",
+      "source": "うう……プロデューサーさん、\nどんなことを占ってもらえばいいでしょうか～？",
+      "target": "Ooh… Producer-san,\nwhat kind of fortune should I ask for～?",
+      "status": "translated",
+      "source_hash": 2958192842,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_012",
+      "source": "あずささんが占ってもらう内容は……",
+      "target": "What Azusa-san should ask about is…",
+      "status": "translated",
+      "source_hash": 1049705451,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_013",
+      "source": "仕事運",
+      "target": "Work fortune",
+      "status": "translated",
+      "source_hash": 2425832990,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_014",
+      "source": "金運",
+      "target": "Wealth fortune",
+      "status": "translated",
+      "source_hash": 1462547375,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_015",
+      "source": "健康運",
+      "target": "Health fortune",
+      "status": "translated",
+      "source_hash": 2906991307,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_016",
+      "source": "恋愛運",
+      "target": "Love fortune",
+      "status": "translated",
+      "source_hash": 3622194761,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_017",
+      "source": "仕事運でしょうか。今後のアイドル活動について、\n占ってもらうのはどうですか？",
+      "target": "How about your work fortune? Asking about your\nfuture as an idol could be great.",
+      "status": "translated",
+      "source_hash": 3218438745,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_018",
+      "source": "プロデューサーさんがそうおっしゃるなら、\n仕事運にしてみますね",
+      "target": "If you say so, Producer-san,\nthen I'll go with my work fortune.",
+      "status": "translated",
+      "source_hash": 2579163180,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_019",
+      "source": "三浦さんの仕事運は、絶好調です。\nアイドルも向いていると出ていますよ",
+      "target": "Your work fortune is peaking, Miura-san.\nThe signs say being an idol suits you well.",
+      "status": "translated",
+      "source_hash": 1842817700,
+      "speaker": "占い師"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_020",
+      "source": "まあ、本当ですか！？　それじゃあ、\nこの調子でお仕事を頑張らないと、ですね。うふふ♪",
+      "target": "Oh, really?! Well then, I'll have to keep up\nthis momentum and work even harder. Hehehe♪",
+      "status": "translated",
+      "source_hash": 1570010806,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_021",
+      "source": "（番組映えする結果が出たぞ！\nあずささんも、すごく嬉しそうだ）",
+      "target": "(That's a super TV-friendly result!\nAzusa-san looks overjoyed, too.)",
+      "status": "translated",
+      "source_hash": 3555178599,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_022",
+      "source": "（取材はかなりいい雰囲気で進み、占いも話題に\nなって、視聴率も好記録を叩き出したぞ！）",
+      "target": "(The shoot went smoothly, the reading got\nbuzz, and the show hit stellar ratings!)",
+      "status": "translated",
+      "source_hash": 415770085,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_023",
+      "source": "ここは定番の金運でいきましょう！",
+      "target": "Let's go with a classic—wealth fortune!",
+      "status": "translated",
+      "source_hash": 1046436328,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_024",
+      "source": "わかりました～。\nそれでは、金運でお願いしますね",
+      "target": "Alright～.\nThen please read my wealth fortune.",
+      "status": "translated",
+      "source_hash": 2584779942,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_025",
+      "source": "……結果が出ました。\n三浦さんはこの先、巨万の富を得るでしょう",
+      "target": "…The reading is in. Miura-san, you\nare destined to gain immense wealth.",
+      "status": "translated",
+      "source_hash": 3107797489,
+      "speaker": "占い師"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_026",
+      "source": "ええっ、巨万の富ですか！？\nど、どうしましょう……！",
+      "target": "Ehh?! Immense wealth?!\nWh-What should I do…?!",
+      "status": "translated",
+      "source_hash": 295784646,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_027",
+      "source": "（う、羨ましい……じゃなくて、\n番組的に盛り上がる結果が出たぞ！）",
+      "target": "(I-I'm jealous… wait, no, that's a\ngreat result to liven up the show!)",
+      "status": "translated",
+      "source_hash": 2023159988,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_028",
+      "source": "（撮れ高はバッチリ！　話題性もあって、\n番組はなかなかの視聴率をマークした）",
+      "target": "(Plenty of great footage! The buzz carried the\nsegment to pretty solid TV ratings too.)",
+      "status": "translated",
+      "source_hash": 181459289,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_029",
+      "source": "そうですね……健康運にしましょうか！",
+      "target": "Let's see… how about your health fortune!",
+      "status": "translated",
+      "source_hash": 370808850,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_030",
+      "source": "三浦さんの健康運は……可もなく不可もなく、\nと言ったところでしょうか",
+      "target": "Your health fortune, Miura-san… is neither\nremarkably good nor bad, I would say.",
+      "status": "translated",
+      "source_hash": 3281229452,
+      "speaker": "占い師"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_031",
+      "source": "そ、そうですか。\nでも、何もないのが一番ですよね～",
+      "target": "I-I see. Still,\nhaving no troubles at all is the best thing～",
+      "status": "translated",
+      "source_hash": 415977404,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_032",
+      "source": "（あずささんはほっとしているようだが、\n特に盛り上がることなく無難に終わってしまった）",
+      "target": "(Azusa-san seemed relieved, at least, though the\nsegment ended safely without much excitement.)",
+      "status": "translated",
+      "source_hash": 4084549237,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_033",
+      "source": "（健康運同様、\n視聴率も可もなく不可もなくだった……）",
+      "target": "(Just like her health fortune,\nthe ratings were neither good nor bad…)",
+      "status": "translated",
+      "source_hash": 2678760978,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_034",
+      "source": "気になっているみたいですし、\n恋愛運にしましょう",
+      "target": "You seem curious about it,\nso let's go with your love fortune.",
+      "status": "translated",
+      "source_hash": 2452717057,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_035",
+      "source": "（恋愛運を占ってもらった結果、\n『待ち人は来ず』と出てしまった）",
+      "target": "(The love fortune reading came back with\n\"The one you await will not come.\")",
+      "status": "translated",
+      "source_hash": 1675443451,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_036",
+      "source": "（あずささんは落ち込んでしまい、視聴率は\n番組のコーナーの中で最下位になってしまった……）",
+      "target": "(Azusa-san got downcast, and our segment got\nthe lowest ratings on the entire show…)",
+      "status": "translated",
+      "source_hash": 3949337048,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_037",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_A_01_00_038",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_001",
+      "source": "あずささん、今回のお仕事、\n『ザ・アイドル温泉旅館！』ですが……",
+      "target": "Azusa-san, about today's gig,\n\"The Idol Hot Spring Inn!\"…",
+      "status": "translated",
+      "source_hash": 2151543469,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_002",
+      "source": "うふふ、いいお湯でした♪\nすごく楽しかったです～",
+      "target": "Hehehe, that bath felt wonderful♪\nI had so much fun～",
+      "status": "translated",
+      "source_hash": 1023956677,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_003",
+      "source": "あずささんも、前からとても楽しみにしていましたね",
+      "target": "You'd been looking forward to this for a while,\ntoo, Azusa-san.",
+      "status": "translated",
+      "source_hash": 983224592,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_004",
+      "source": "またオフの時にでもみんなで来ましょうか。\nそれで、この後、インタビューがあるんですが……",
+      "target": "Let's all come back on a day off sometime.\nNow, you have an interview coming up next…",
+      "status": "translated",
+      "source_hash": 1771932138,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_005",
+      "source": "はい♪　ええっと、私なりの観点で旅館について、\nお話をすればいいんですよね？",
+      "target": "Yes♪ Um, I just need to share my thoughts on the\ninn from my own perspective, right?",
+      "status": "translated",
+      "source_hash": 1512872907,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_006",
+      "source": "はい。特にいいと思ったところを、\n話してください",
+      "target": "Right. Focus on whatever stood out to you most.",
+      "status": "translated",
+      "source_hash": 2969110320,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_007",
+      "source": "うーん、たくさんあるのですけど～、\n温泉ももちろん良かったですし……",
+      "target": "Hmm, there's so much to choose from～…\nOf course, the hot springs were lovely…",
+      "status": "translated",
+      "source_hash": 337822827,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_008",
+      "source": "お料理も評判通りすっごく美味しくて、お料理に\n合わせたお酒も選んでいただき、幸せでした～♪",
+      "target": "The food was just as delicious as rumored, and\nthey paired sake to match each dish—pure bliss～♪",
+      "status": "translated",
+      "source_hash": 2922497082,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_009",
+      "source": "それにサービスが行き届いていますよね～。\n女将さんの人柄が感じられて、とっても良かったです",
+      "target": "And the hospitality is so attentive～. You\ncould feel the innkeeper's warmth everywhere.",
+      "status": "translated",
+      "source_hash": 4019473934,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_010",
+      "source": "どれも良くて、迷ってしまいます……。\nプロデューサーさんは、何がいいと思いますか？",
+      "target": "Everything's so wonderful, I can't choose…\nWhat do you think would be best, Producer-san?",
+      "status": "translated",
+      "source_hash": 543860877,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_011",
+      "source": "そうですね、あずささんが言った中からだったら……",
+      "target": "Let's see, out of the things you mentioned…",
+      "status": "translated",
+      "source_hash": 3053705593,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_012",
+      "source": "サービス",
+      "target": "Hospitality",
+      "status": "translated",
+      "source_hash": 4205659937,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_013",
+      "source": "料理",
+      "target": "Cuisine",
+      "status": "translated",
+      "source_hash": 4210068641,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_014",
+      "source": "温泉",
+      "target": "Hot springs",
+      "status": "translated",
+      "source_hash": 303694436,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_015",
+      "source": "お酒",
+      "target": "Sake",
+      "status": "translated",
+      "source_hash": 3905532400,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_016",
+      "source": "サービスについてはどうですか？\n他と差別化もされていて、話題になると思います",
+      "target": "How about the hospitality? It sets this inn\napart, so I think it'll get people talking.",
+      "status": "translated",
+      "source_hash": 1115689953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_017",
+      "source": "そうですね、女将さんもとてもいい方なので、\nサービスにしようと思います♪",
+      "target": "True, the innkeeper was such a lovely person,\nso I'll focus on the hospitality♪",
+      "status": "translated",
+      "source_hash": 3805586974,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_018",
+      "source": "私が迷子にならないように、女将さんが\n目的の場所まで案内してくださったんですよ",
+      "target": "She even guided me straight to where I needed\nto go so I wouldn't get lost.",
+      "status": "translated",
+      "source_hash": 492265213,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_019",
+      "source": "他にも館内では女将さんやスタッフさんの気遣いが\n溢れていて、至れり尽くせりなんですよ～♪",
+      "target": "Around the inn, the staff and innkeeper's\ncare shines—they truly think of everything～♪",
+      "status": "translated",
+      "source_hash": 4122985202,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_020",
+      "source": "（あずささんのレポートで、旅館の丁寧なサービスが\n知れ渡り、更に人気旅館になった！）",
+      "target": "(Azusa-san's report spread word of the inn's\nwarm hospitality, making it even more popular!)",
+      "status": "translated",
+      "source_hash": 3197284643,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_021",
+      "source": "（そしてレポートが分かりやすかったこともあり、\n視聴率は大幅にアップしたぞ！）",
+      "target": "(And because her report was so clear and\nengaging, the show's ratings shot way up!)",
+      "status": "translated",
+      "source_hash": 1466115436,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_022",
+      "source": "今回は料理について話しませんか？\n美味しかったし、画面も映えると思うんです",
+      "target": "Why not talk about the food this time? It was\ndelicious, and it'll look great on camera too.",
+      "status": "translated",
+      "source_hash": 3466949212,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_023",
+      "source": "私もここのお料理が気に入ったので、\nぜひそうしましょう～",
+      "target": "I loved the food here myself,\nso let's definitely go with that～",
+      "status": "translated",
+      "source_hash": 3980206542,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_024",
+      "source": "お料理のお魚は新鮮で、とっても美味しいわ～！\nふふっ、いくらでも食べられちゃいそう♪",
+      "target": "The fish is so fresh and absolutely delicious～!\nHehehe, I feel like I could eat forever♪",
+      "status": "translated",
+      "source_hash": 3977344602,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_025",
+      "source": "（あずささんが料理を褒めたおかげで、\n旅館の知名度が更にアップしたぞ！）",
+      "target": "(Thanks to Azusa-san's praise of the food,\nthe inn's name recognition jumped higher!)",
+      "status": "translated",
+      "source_hash": 775371681,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_026",
+      "source": "（視聴率もそれなりに良かったが、あずささんは、\n食べ過ぎてしまったと後悔していた）",
+      "target": "(Ratings were pretty good too, though Azusa-san\nregretted eating a bit too much afterward.)",
+      "status": "translated",
+      "source_hash": 1338204759,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_027",
+      "source": "旅館といえば温泉！\nということで、温泉にしましょう",
+      "target": "Can't beat hot springs at a hot spring inn!\nLet's go with the baths.",
+      "status": "translated",
+      "source_hash": 809646871,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_028",
+      "source": "はぁ……とっても気持ち良かったわ♪\nここの温泉の効能は、いろいろあるみたいで……",
+      "target": "Ahh… it felt so soothing♪ The spring\nwater here has all kinds of benefits…",
+      "status": "translated",
+      "source_hash": 2402788230,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_029",
+      "source": "（旅館の人に尋ねながら、\nあずささんは温泉について細かくレポートした）",
+      "target": "(Asking the inn staff along the way, Azusa-san\ngave a detailed report on the hot springs.)",
+      "status": "translated",
+      "source_hash": 2094697929,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_030",
+      "source": "（だが、温泉と周辺の話が盛り上がりすぎて\n旅館の印象が薄くなってしまった……）",
+      "target": "(However, talk of the springs and area ran\nlong, so the inn itself barely stood out…)",
+      "status": "translated",
+      "source_hash": 944626303,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_031",
+      "source": "ここは定番どころを外して、\nお酒にしてみましょうか",
+      "target": "Let's skip the usual picks and go with\nthe sake this time.",
+      "status": "translated",
+      "source_hash": 2871648591,
+      "speaker": "P "
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_032",
+      "source": "（周辺には様々な地酒があり、お酒好きには\nたまらないレポートになりそうだったが……）",
+      "target": "(With all the local brews nearby, it looked set\nto be a dream report for sake fans, except…)",
+      "status": "translated",
+      "source_hash": 1293713488,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_033",
+      "source": "（お酒の話ばかりでは旅館のアピールには繋がらない\nということで、出番は大幅カットされてしまった）",
+      "target": "(Talking only about sake didn't highlight the\ninn, so most of her segment got cut.)",
+      "status": "translated",
+      "source_hash": 4119737481,
+      "speaker": "P "
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_034",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_B_01_00_035",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_001",
+      "source": "（あずささんが『魅惑のアイドル特集』という、\n雑誌のグラビアコーナーに参加することになった）",
+      "target": "(Azusa-san is featured in a magazine gravure\nspread called the \"Alluring Idol Special.\")",
+      "status": "translated",
+      "source_hash": 2659932094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_002",
+      "source": "あの……こんな感じでいいでしょうか？",
+      "target": "Um… does something like this look okay?",
+      "status": "translated",
+      "source_hash": 2004113250,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_003",
+      "source": "はい！　そのポーズのまま、\n視線だけ外してもらっていいですか？",
+      "target": "Yes! Hold that pose right there,\nand just glance away from the camera, please.",
+      "status": "translated",
+      "source_hash": 3933477297,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_004",
+      "source": "は～い。\nええっと、視線を外して……",
+      "target": "Okay～.\nLet's see, looking away…",
+      "status": "translated",
+      "source_hash": 4158794389,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_005",
+      "source": "（カメラマンと相性がいいのか、\n撮影は順調に進んでいるみたいだな）",
+      "target": "(Maybe she clicks well with the photographer,\nbecause the shoot is going really smoothly.)",
+      "status": "translated",
+      "source_hash": 1213251913,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_006",
+      "source": "お疲れさまです、あずささん。\nどの写真も素敵に撮れていますよ",
+      "target": "Great work, Azusa-san.\nEvery single shot came out looking gorgeous.",
+      "status": "translated",
+      "source_hash": 1110802484,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_007",
+      "source": "プロデューサーさんに褒めていただけるなんて、\n頑張ったかいがありました～。うふふ♪",
+      "target": "Hearing praise from you, Producer-san,\nmakes all the effort worth it～. Hehehe♪",
+      "status": "translated",
+      "source_hash": 1354683196,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_008",
+      "source": "今回、三浦さんの魅力を余すことなく、\n撮影することができました！",
+      "target": "We managed to capture every bit of Miura-san's\ncharm in this shoot!",
+      "status": "translated",
+      "source_hash": 3269329485,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_009",
+      "source": "色々な一面が撮れたと思いますが、おふたりは\nどんな魅力の写真を、プッシュしたいですか？",
+      "target": "We got lots of sides of her, so which charm\npoint would you two like to spotlight most?",
+      "status": "translated",
+      "source_hash": 1802726927,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_010",
+      "source": "う～ん、そうですね……。\nあずささんは、どう思いますか？",
+      "target": "Hmm, let's see…\nWhat do you think, Azusa-san?",
+      "status": "translated",
+      "source_hash": 1348390411,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_011",
+      "source": "個人的には、表情をいつもより\n大人っぽくなるように意識してみました",
+      "target": "Personally, I tried to give my expressions\na slightly more mature feel than usual.",
+      "status": "translated",
+      "source_hash": 3297768605,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_012",
+      "source": "あ、でも……ポーズも咲耶ちゃんに\n相談したりして、研究したんですよ～",
+      "target": "Oh, but… I also asked Sakuya-chan for advice\nand practiced my poses too～",
+      "status": "translated",
+      "source_hash": 2480478206,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_013",
+      "source": "どれがいいか、迷っちゃいますね……。\nプロデューサーさんにお願いしてもいいですか？",
+      "target": "It's so hard to pick which one's best…\nCould I leave it up to you, Producer-san?",
+      "status": "translated",
+      "source_hash": 3106223254,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_014",
+      "source": "それじゃあ、俺が選ばせてもらいますね",
+      "target": "Alright, then leave the choice to me.",
+      "status": "translated",
+      "source_hash": 1377258128,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_015",
+      "source": "表情",
+      "target": "Expression",
+      "status": "translated",
+      "source_hash": 3566278118,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_016",
+      "source": "ポーズ",
+      "target": "Pose",
+      "status": "translated",
+      "source_hash": 3350156872,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_017",
+      "source": "脚",
+      "target": "Legs",
+      "status": "translated",
+      "source_hash": 4262926672,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_018",
+      "source": "胸",
+      "target": "Chest",
+      "status": "translated",
+      "source_hash": 2208561876,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_019",
+      "source": "俺がプッシュしたいのは、表情です。\n特にこの写真なんてどうですか？",
+      "target": "What I'd love to spotlight is her expression.\nLike this shot right here—how about it?",
+      "status": "translated",
+      "source_hash": 2300272251,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_020",
+      "source": "まあ！　自分で言うのもなんですが、\nとても色っぽいですね、ふふっ♪",
+      "target": "Oh, my! If I do say so myself,\nthat does look quite alluring, hehe♪",
+      "status": "translated",
+      "source_hash": 1826558412,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_021",
+      "source": "はい。それでいて優しく微笑んでいる表情が、\n見る人の目を奪うと思うんです",
+      "target": "Yes. Yet there's a gentle smile in it too—\nit's sure to captivate anyone who sees it.",
+      "status": "translated",
+      "source_hash": 2313404042,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_022",
+      "source": "そ、そんな、プロデューサーさんったら。\n褒めすぎですよ……",
+      "target": "G-Goodness, Producer-san…\nYou're flattering me way too much…",
+      "status": "translated",
+      "source_hash": 525208224,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_023",
+      "source": "私もこの写真が三浦さんの魅力を、\n一番引き出していると思います！",
+      "target": "I agree—this photo brings out Miura-san's appeal\nbetter than any other!",
+      "status": "translated",
+      "source_hash": 2651676974,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_024",
+      "source": "（カメラマンからも太鼓判を押され、\n表情が魅力的な写真に決まった）",
+      "target": "(With the photographer's approval too, we\npicked the shot highlighting her expression.)",
+      "status": "translated",
+      "source_hash": 1404082654,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_025",
+      "source": "（あずささんのグラビア特集のおかげで\n雑誌はあっという間に完売した）",
+      "target": "(Thanks to Azusa-san's gravure feature,\nthe magazine sold out in no time.)",
+      "status": "translated",
+      "source_hash": 1554229157,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_026",
+      "source": "ポーズが魅力的な写真がいいと思います。\nこの写真とか……",
+      "target": "I think a shot with a striking pose is best.\nLike this one right here…",
+      "status": "translated",
+      "source_hash": 357569466,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_027",
+      "source": "あ……私が考えたポーズですね。\nカメラマンさん、どうでしょうか？",
+      "target": "Oh… that's the pose I came up with.\nWhat do you think?",
+      "status": "translated",
+      "source_hash": 1651507995,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_028",
+      "source": "セクシーで、とてもいいと思います！",
+      "target": "It's sultry and looks fantastic!",
+      "status": "translated",
+      "source_hash": 2112088746,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_029",
+      "source": "うふふ、ありがとうございます♪\nそれじゃあ、これでお願いしますね",
+      "target": "Hehehe, thank you♪\nLet's go with this one, then.",
+      "status": "translated",
+      "source_hash": 3183658053,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_030",
+      "source": "（セクシーなあずささんのグラビアに、\n雑誌の売り上げは好調！）",
+      "target": "(With Azusa-san's alluring gravure spread,\nmagazine sales took off!)",
+      "status": "translated",
+      "source_hash": 2559234474,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_031",
+      "source": "（あずささんのファンから、\nたくさんのファンレターが届いたぞ）",
+      "target": "(A huge stack of fan letters even arrived\nfor Azusa-san.)",
+      "status": "translated",
+      "source_hash": 1151799803,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_032",
+      "source": "あずささんは脚のラインが綺麗ですよね。\nほら、この写真とか、特にいいと思います",
+      "target": "Azusa-san, you have such lovely legs.\nLook, this shot in particular looks great.",
+      "status": "translated",
+      "source_hash": 868628784,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_033",
+      "source": "そ、そうでしょうか……？　でも、この写真だと\nカメラが脚に寄りすぎてるかもしれません……",
+      "target": "Y-You think so…? Though in this shot,\nthe camera might be zoomed in a bit too close…",
+      "status": "translated",
+      "source_hash": 2408631469,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_034",
+      "source": "そうですね……。でも今回はこのセクシーさを\n押し出したいんですが……",
+      "target": "True… Still, I really want to play up\nthis sultry vibe this time…",
+      "status": "translated",
+      "source_hash": 1875040841,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_035",
+      "source": "うーん、結構きわどい感じの写真に見えますね。\nすみません。こっちで修整して、ごまかしてみます",
+      "target": "Hmm, it does look a bit too daring. Sorry,\nI'll touch it up on our end to tone it down.",
+      "status": "translated",
+      "source_hash": 3285189450,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_036",
+      "source": "（ギリギリセクシーを目指したが、修整された写真は\n可もなく不可もなく、評価はいまいちだった……）",
+      "target": "(I pushed for borderline sexy, so the edited\nphoto looked bland and got lukewarm reviews…)",
+      "status": "translated",
+      "source_hash": 4212562095,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_037",
+      "source": "やっぱりこの写真一択でしょう！\n胸が強調されていて、写真写りもすごくいいですよ",
+      "target": "This shot's the clear winner! It accentuates\nher chest and photographs so well.",
+      "status": "translated",
+      "source_hash": 419946436,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_038",
+      "source": "えっ！？\nこ、この写真は、ちょっと……",
+      "target": "Eek?!\nTh-That photo is a little too…",
+      "status": "translated",
+      "source_hash": 826042399,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_039",
+      "source": "はい……これはセクシーすぎてボツにしようかと。\n雑誌としても、ギリギリアウトなんで……",
+      "target": "Yeah… this one's too racy, so I'll have to nix\nit. It crosses the line even for our magazine…",
+      "status": "translated",
+      "source_hash": 3618583117,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_040",
+      "source": "そ、そうですか……",
+      "target": "I-I see…",
+      "status": "translated",
+      "source_hash": 2694338776,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_041",
+      "source": "（雑誌社からのＮＧもあったが、俺が危険な写真を\n選んだことで、あずささんも傷つけてしまった……）",
+      "target": "(The magazine vetoed it, and picking that\nrisky shot hurt Azusa-san's feelings too…)",
+      "status": "translated",
+      "source_hash": 526104804,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_042",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0112",
+      "key": "workchr_0112_C_01_00_043",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    }
+  ]
+}

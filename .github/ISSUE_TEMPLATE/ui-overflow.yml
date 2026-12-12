@@ -1,0 +1,35 @@
+name: UI Text Overflow / Clipping / Raw Tag
+description: Report text that overflows a box, overlaps a badge, gets cut off, or shows raw <tag> markup.
+title: "[UI Overflow] "
+labels: ["ui-overflow"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Screenshots help us fix UI box budgets in seconds! Drag & drop one below.
+  - type: input
+    id: screen
+    attributes:
+      label: Which screen / menu / dialog?
+      placeholder: e.g. "Starlit Order — Selection Method 1" or "Skill Board detail box"
+    validations:
+      required: true
+  - type: input
+    id: text
+    attributes:
+      label: Text that overflowed or showed raw tags
+      placeholder: e.g. "Selection -> clipped as 'Selectio'"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (strongly recommended — drag & drop here)
+      placeholder: Drag and drop your screenshot here!
+    validations:
+      required: true
+  - type: input
+    id: resolution
+    attributes:
+      label: Game resolution & font
+      placeholder: e.g. "1920x1080, default Nekolair Maru font"

@@ -1,0 +1,1512 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_02",
+  "description": "Out_MD.locres [misc] part 2/10 (188 entries, 184 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1209_003",
+      "source": "頑張ってるのかしら……",
+      "target": "I wonder if they're giving it their all…",
+      "status": "translated",
+      "source_hash": 1879158271
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1209_004",
+      "source": "ルミナス、まあまあじゃない",
+      "target": "LUMINOUS isn't bad, I suppose.",
+      "status": "translated",
+      "source_hash": 3990263110
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1209_005",
+      "source": "ルミナス……",
+      "target": "LUMINOUS…",
+      "status": "translated",
+      "source_hash": 1433072163
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1210_001",
+      "source": "ルミナスの活躍、聞いてますよ！",
+      "target": "I've been hearing all about LUMINOUS's success!",
+      "status": "translated",
+      "source_hash": 2744249767
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1210_002",
+      "source": "報告、待ってますよ！",
+      "target": "I'll be waiting for your report!",
+      "status": "translated",
+      "source_hash": 2971943497
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1210_003",
+      "source": "ルミナスの皆さん\r\n調子はどうですか？",
+      "target": "Everyone in LUMINOUS,\r\nhow are you doing?",
+      "status": "translated",
+      "source_hash": 160965932
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1210_004",
+      "source": "その後の調子は、どうですか？",
+      "target": "How have things been since then?",
+      "status": "translated",
+      "source_hash": 2488212885
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1210_005",
+      "source": "先日の課題を\r\n見せてもらってもいいですか？",
+      "target": "Could you show me\r\nthe task from the other day?",
+      "status": "translated",
+      "source_hash": 754154224
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1211_001",
+      "source": "けっこう人気あるやんか！",
+      "target": "You're pretty popular, aren't ya!",
+      "status": "translated",
+      "source_hash": 3338065633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1211_002",
+      "source": "兄ちゃん！こっちや、こっち！",
+      "target": "Bro! Over here, over here!",
+      "status": "translated",
+      "source_hash": 3561191695
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1211_003",
+      "source": "ルミナスの活躍、ＴＶで観てんで！",
+      "target": "I've been watchin' LUMINOUS on TV!",
+      "status": "translated",
+      "source_hash": 1828658794
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1211_004",
+      "source": "ええ面構えになってきたやんか",
+      "target": "You're lookin' the part more and more, huh!",
+      "status": "translated",
+      "source_hash": 4045940435
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1211_005",
+      "source": "流石や！プロデューサーさん！",
+      "target": "That's the way! Producer-san!",
+      "status": "translated",
+      "source_hash": 1234452918
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1213_001",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 205037677
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1213_002",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 512561027
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1213_003",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 2788255974
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1213_004",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 1004949599
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_END_C1213_005",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 2203727674
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1208_001",
+      "source": "会いたいんだけど～",
+      "target": "I kinda wanna meet you～",
+      "status": "translated",
+      "source_hash": 3359695809
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1208_002",
+      "source": "いいタレントいないかなぁ～",
+      "target": "I wonder if there's a good talent out there～",
+      "status": "translated",
+      "source_hash": 3673508911
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1208_003",
+      "source": "そろそろ特番の準備しないとな～",
+      "target": "It's about time to get ready for the special show～",
+      "status": "translated",
+      "source_hash": 1648962378
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1208_004",
+      "source": "いいじゃん、ルミナス！",
+      "target": "LUMINOUS is looking pretty good!",
+      "status": "translated",
+      "source_hash": 4288549875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1208_005",
+      "source": "Ｐちゃんに、連絡してみるかな",
+      "target": "Maybe I'll give P-chan a call.",
+      "status": "translated",
+      "source_hash": 1193440406
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1209_001",
+      "source": "今日の興行も、頑張らないと",
+      "target": "I've got to give today's show my all, too.",
+      "status": "translated",
+      "source_hash": 2905069703
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1209_002",
+      "source": "今日の興行も、まずまずね",
+      "target": "Today's show is going fairly well, too.",
+      "status": "translated",
+      "source_hash": 3214047081
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1209_003",
+      "source": "ちょっと話があるんだけど",
+      "target": "I have something to talk to you about.",
+      "status": "translated",
+      "source_hash": 120459276
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1209_004",
+      "source": "ちょっと、いい？",
+      "target": "Do you have a moment?",
+      "status": "translated",
+      "source_hash": 2600020149
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1209_005",
+      "source": "ちょっと、見に来なさいよ",
+      "target": "Come see it for yourself, why don't you?",
+      "status": "translated",
+      "source_hash": 574967760
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1210_001",
+      "source": "高木社長から頼まれたんですが",
+      "target": "President Takagi asked me to…",
+      "status": "translated",
+      "source_hash": 3569242196
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1210_002",
+      "source": "相談、いつでも乗りますよ！",
+      "target": "I'm always happy to hear you out!",
+      "status": "translated",
+      "source_hash": 3322675130
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1210_003",
+      "source": "ルミナス、活躍してますね！",
+      "target": "LUMINOUS is doing so great!",
+      "status": "translated",
+      "source_hash": 2125961439
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1210_004",
+      "source": "ＴＶでの活躍、見ましたよ！",
+      "target": "I saw how great you were on TV!",
+      "status": "translated",
+      "source_hash": 3814760550
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1210_005",
+      "source": "レッスンの調子はどうですか？",
+      "target": "How are your Lessons going?",
+      "status": "translated",
+      "source_hash": 1541195523
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1211_001",
+      "source": "今日も、ええサウナ日和や～",
+      "target": "Another nice sauna day today～",
+      "status": "translated",
+      "source_hash": 2983815954
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1211_002",
+      "source": "兄ちゃん、儲かってまっか？ ",
+      "target": "Bro, rakin' it in?",
+      "status": "translated",
+      "source_hash": 2741814524
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1211_003",
+      "source": "仕事の調子はどないや？",
+      "target": "How's work goin' for ya?",
+      "status": "translated",
+      "source_hash": 466658201
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1211_004",
+      "source": "仕事が回れば金も回るんやで～",
+      "target": "When work's rollin', money rolls in too～",
+      "status": "translated",
+      "source_hash": 2248645408
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1211_005",
+      "source": "プロデューサーさん！\r\nちょっと、話があるんや！",
+      "target": "Producer-san!\r\nI've got somethin' to tell ya!",
+      "status": "translated",
+      "source_hash": 1052507205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1213_001",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 2065112478
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1213_002",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 1772270192
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1213_003",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 3508458773
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1213_004",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 1288301996
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MAP_START_C1213_005",
+      "source": "川原で会おう",
+      "target": "Let's meet at the riverbank.",
+      "status": "translated",
+      "source_hash": 4101343945
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1208_001",
+      "source": "まぁ、期待してるよ～",
+      "target": "Well, I'm lookin' forward to it～",
+      "status": "translated",
+      "source_hash": 2918507771
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1208_002",
+      "source": "頑張ってね～",
+      "target": "Do your best～",
+      "status": "translated",
+      "source_hash": 3208727317
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1208_003",
+      "source": "ちょっと応援しちゃおうかな",
+      "target": "Maybe I'll cheer you on a bit.",
+      "status": "translated",
+      "source_hash": 134032496
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1208_004",
+      "source": "ルミナス、プッシュしてるから！",
+      "target": "I'm rooting for LUMINOUS, so go for it!",
+      "status": "translated",
+      "source_hash": 2586449097
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1208_005",
+      "source": "『スターリットシーズン』応援してるよ！",
+      "target": "I'm cheering for Starlit Season!",
+      "status": "translated",
+      "source_hash": 580285356
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1209_001",
+      "source": "もっともっと、考えなさい",
+      "target": "Think it through, again and again.",
+      "status": "translated",
+      "source_hash": 3365134269
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1209_002",
+      "source": "アイドルを束ねるのは、アンタなのよ",
+      "target": "You're the one bringing these idols together, aren't you?",
+      "status": "translated",
+      "source_hash": 3659952211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1209_003",
+      "source": "まぁ、悪くないわよ、ルミナス",
+      "target": "Well, you're not half bad, LUMINOUS.",
+      "status": "translated",
+      "source_hash": 1654265654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1209_004",
+      "source": "私に、観に来て欲しいなら結果出しなさいよ",
+      "target": "If you want me to come see you, then show me results.",
+      "status": "translated",
+      "source_hash": 4283248527
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1209_005",
+      "source": "応援してるから、頑張りなさいよ！",
+      "target": "I'm rooting for you, so give it your all!",
+      "status": "translated",
+      "source_hash": 1206995178
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1210_001",
+      "source": "この調子で、頑張ってください！",
+      "target": "Keep it up, and keep giving it your all!",
+      "status": "translated",
+      "source_hash": 2970244974
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1210_002",
+      "source": "体力も上がってきたみたいですね！",
+      "target": "It looks like your stamina is improving, too!",
+      "status": "translated",
+      "source_hash": 2747267200
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1210_003",
+      "source": "無理だけは、させないで下さいね",
+      "target": "Just please don't push the girls too hard, okay?",
+      "status": "translated",
+      "source_hash": 453222373
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1210_004",
+      "source": "ちゃんと効果、出てますね！",
+      "target": "The results are really showing!",
+      "status": "translated",
+      "source_hash": 2262083420
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1210_005",
+      "source": "あなたの指導は、最高ですよ！",
+      "target": "Your guidance is the best!",
+      "status": "translated",
+      "source_hash": 1047052345
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1211_001",
+      "source": "自信を持ちぃ！ワシが言うてんねんで！",
+      "target": "Have some confidence! I'm tellin' ya!",
+      "status": "translated",
+      "source_hash": 3563940904
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1211_002",
+      "source": "兄ちゃんには金儲けのセンスがあるで！",
+      "target": "Bro, you've got a knack for makin' money!",
+      "status": "translated",
+      "source_hash": 3336094662
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1211_003",
+      "source": "この調子やで！",
+      "target": "Keep it up!",
+      "status": "translated",
+      "source_hash": 2120524963
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1211_004",
+      "source": "期待しとるで！",
+      "target": "I'm expectin' great things!",
+      "status": "translated",
+      "source_hash": 3820198938
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1211_005",
+      "source": "プロデューサーさんの腕は確かや！",
+      "target": "Producer-san, you sure know your stuff!",
+      "status": "translated",
+      "source_hash": 1527774079
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1213_001",
+      "source": "キミは、もっと深みにいける",
+      "target": "You can go deeper still.",
+      "status": "translated",
+      "source_hash": 514005668
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1213_002",
+      "source": "キミは、さらに潜ればいい",
+      "target": "You need only dive deeper.",
+      "status": "translated",
+      "source_hash": 202814794
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1213_003",
+      "source": "キミは、さらに潜ればいい",
+      "target": "You need only dive deeper.",
+      "status": "translated",
+      "source_hash": 3031093807
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1213_004",
+      "source": "キミは、さらに潜ればいい",
+      "target": "You need only dive deeper.",
+      "status": "translated",
+      "source_hash": 696117910
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MESSAGE_C1213_005",
+      "source": "目指すべき輝きは上にある",
+      "target": "The brilliance you seek lies higher up.",
+      "status": "translated",
+      "source_hash": 2445381107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1208_001",
+      "source": "<mis_def>営業でClear以上の結果を</><mis_sys>{0}</><mis_def>回行う</>",
+      "target": "<mis_def>Clear Work </><mis_sys>{0}</><mis_def> times</>",
+      "status": "translated",
+      "source_hash": 1678713086
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1209_001",
+      "source": "<mis_def>アイドルユニットグレードを</><mis_sys>{0}</><mis_def>にする</>\r\n（累計ファン人数20000人以上）",
+      "target": "<mis_def>Reach Unit Grade </><mis_sys>{0}</><mis_def> or higher</>\r\n(Total fans: 20,000+)",
+      "status": "translated",
+      "source_hash": 23600056
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1209_002",
+      "source": "<mis_def>アイドルユニットグレードを</><mis_sys>{0}</><mis_def>にする</>\r\n（累計ファン人数200000人以上）",
+      "target": "<mis_def>Reach Unit Grade </><mis_sys>{0}</><mis_def> or higher</>\r\n(Total fans: 200,000+)",
+      "status": "translated",
+      "source_hash": 333296726
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1209_003",
+      "source": "<mis_def>アイドルユニットグレードを</><mis_sys>{0}</><mis_def>にする</>\r\n（累計ファン人数500000人以上）",
+      "target": "<mis_def>Reach Unit Grade </><mis_sys>{0}</><mis_def> or higher</>\r\n(Total fans: 500,000+)",
+      "status": "translated",
+      "source_hash": 2875314995
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1209_004",
+      "source": "<mis_def>アイドルユニットグレードを</><mis_sys>{0}</><mis_def>にする</>\r\n（累計ファン人数800000人以上）",
+      "target": "<mis_def>Reach Unit Grade </><mis_sys>{0}</><mis_def> or higher</>\r\n(Total fans: 800,000+)",
+      "status": "translated",
+      "source_hash": 917957514
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1209_005",
+      "source": "<mis_def>アイドルユニットグレードを</><mis_sys>{0}</><mis_def>にする</>\r\n（累計ファン人数1400000人以上）",
+      "target": "<mis_def>Reach Unit Grade </><mis_sys>{0}</><mis_def> or higher</>\r\n(Total fans: 1,400,000+)",
+      "status": "translated",
+      "source_hash": 2383056111
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1210_001",
+      "source": "<mis_def>{1}人の</><mis_Vo>Vo.</><mis_def>を</><mis_sys>{0}</><mis_def>以上にする</>",
+      "target": "<mis_def>Raise {1} idol(s)' </><mis_Vo>Vo.</><mis_def> to </><mis_sys>{0}</><mis_def>+</>",
+      "status": "translated",
+      "source_hash": 2029097835
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1210_002",
+      "source": "<mis_def>{1}人の</><mis_Da>Da.</><mis_def>を</><mis_sys>{0}</><mis_def>以上にする</>",
+      "target": "<mis_def>Raise {1} idol(s)' </><mis_Da>Da.</><mis_def> to </><mis_sys>{0}</><mis_def>+</>",
+      "status": "translated",
+      "source_hash": 1782856837
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1210_003",
+      "source": "<mis_def>{1}人の</><mis_Vi>Vi.</><mis_def>を</><mis_sys>{0}</><mis_def>以上にする</>",
+      "target": "<mis_def>Raise {1} idol(s)' </><mis_Vi>Vi.</><mis_def> to </><mis_sys>{0}</><mis_def>+</>",
+      "status": "translated",
+      "source_hash": 3539491808
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1210_004",
+      "source": "<mis_def>{1}人の</><mis_Vo>Vo.</><mis_Da>Da.</><mis_Vi>Vi.</><mis_def>を</><mis_sys>{0}</><mis_def>以上にする</>",
+      "target": "<mis_def>{1} idol(s): </><mis_Vo>Vo.</><mis_Da>/Da.</><mis_Vi>/Vi.</><mis_def> to </><mis_sys>{0}</><mis_def>+</>",
+      "status": "translated",
+      "source_hash": 1328505689
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1211_001",
+      "source": "<mis_def>PLvをLv</><mis_sys>{0}</><mis_def>にする</>",
+      "target": "<mis_def>Reach PLv </><mis_sys>{0}</><mis_def> or higher</>",
+      "status": "translated",
+      "source_hash": 496412717
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_C1213_001",
+      "source": "<mis_def>絆Lvの合計を</><mis_sys>{0}</><mis_def>以上にする</>",
+      "target": "<mis_def>Reach total Kizuna Lv </><mis_sys>{0}</><mis_def>+</>",
+      "status": "translated",
+      "source_hash": 3612925601
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1208_001",
+      "source": "仕事の経験、積んできてね～",
+      "target": "Build up your work experience～",
+      "status": "translated",
+      "source_hash": 1216235770
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1208_002",
+      "source": "いっぱい仕事して名前売ってきてね～",
+      "target": "Take lots of jobs & get known～",
+      "status": "translated",
+      "source_hash": 1523312404
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1208_003",
+      "source": "仕事で個性出すのも重要だよ～",
+      "target": "Show your personality at work too～",
+      "status": "translated",
+      "source_hash": 3799482481
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1208_004",
+      "source": "気を抜かず仕事、頑張ってね～",
+      "target": "Stay sharp and keep workin' hard～",
+      "status": "translated",
+      "source_hash": 2141239496
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1208_005",
+      "source": "日々の活動が、仕事に繋がるからね！",
+      "target": "Daily work brings more jobs!",
+      "status": "translated",
+      "source_hash": 3340558253
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1209_001",
+      "source": "もっと人気を上げなさいよ",
+      "target": "Raise your popularity even more.",
+      "status": "translated",
+      "source_hash": 756642748
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1209_002",
+      "source": "チケットを売る為に、人気は必要！",
+      "target": "Popularity sells tickets!",
+      "status": "translated",
+      "source_hash": 1068293202
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1209_003",
+      "source": "しっかり盛り上げなさいよ！",
+      "target": "Make sure to hype things up!",
+      "status": "translated",
+      "source_hash": 2266020663
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1209_004",
+      "source": "ちゃんと目標達成しなさいよ！",
+      "target": "Make sure you achieve your goal!",
+      "status": "translated",
+      "source_hash": 449282958
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1209_005",
+      "source": "ルミナス、しっかり輝かせなさいよ！",
+      "target": "Make LUMINOUS shine brightly!",
+      "status": "translated",
+      "source_hash": 2726028523
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1210_001",
+      "source": "まずは基礎を固めてくださいね！",
+      "target": "First, build a solid foundation!",
+      "status": "translated",
+      "source_hash": 1417739119
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1210_002",
+      "source": "体力の底上げ、お願いします！",
+      "target": "Please build up your base stamina!",
+      "status": "translated",
+      "source_hash": 1177900161
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1210_003",
+      "source": "レッスン効果を意識して、行ってくださいね",
+      "target": "Keep Lesson effects in mind.",
+      "status": "translated",
+      "source_hash": 4270404580
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1210_004",
+      "source": "大切なのは日々の反復ですよ！",
+      "target": "What matters is daily repetition!",
+      "status": "translated",
+      "source_hash": 1667107677
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1210_005",
+      "source": "次回の報告、楽しみにしていますね！",
+      "target": "Looking forward to your report!",
+      "status": "translated",
+      "source_hash": 3689049144
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1211_001",
+      "source": "兄ちゃん、頑張ってや！",
+      "target": "You got this, bro!",
+      "status": "translated",
+      "source_hash": 837271593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1211_002",
+      "source": "兄ちゃん、一皮剥けて来てみぃ！",
+      "target": "Come back once you've leveled up!",
+      "status": "translated",
+      "source_hash": 592605127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1211_003",
+      "source": "色々、やってみるこっちゃな",
+      "target": "Gotta try all sorts of things!",
+      "status": "translated",
+      "source_hash": 2616068258
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1211_004",
+      "source": "金は、使う時には使えっちゅう事や！",
+      "target": "When it's time to spend, spend!",
+      "status": "translated",
+      "source_hash": 104411163
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1211_005",
+      "source": "プロデューサーさん、頼んだで！",
+      "target": "I'm countin' on you, Producer-san!",
+      "status": "translated",
+      "source_hash": 3196409726
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1213_001",
+      "source": "向かい合う事で、見える風景がある",
+      "target": "Face them, and new views appear.",
+      "status": "translated",
+      "source_hash": 4213814949
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1213_002",
+      "source": "多く話すことが、磨くことになる",
+      "target": "Speaking often polishes the soul.",
+      "status": "translated",
+      "source_hash": 3919321419
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1213_003",
+      "source": "見えないからこそ、見たくなるのだ",
+      "target": "We yearn most for what is unseen.",
+      "status": "translated",
+      "source_hash": 1361083950
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1213_004",
+      "source": "繋がりを確かなものとし、華を開かせなさい",
+      "target": "Forge true ties, and bloom.",
+      "status": "translated",
+      "source_hash": 3438757527
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_MISSION_MES_C1213_005",
+      "source": "キミへの最後の課題だ……",
+      "target": "This is your final task…",
+      "status": "translated",
+      "source_hash": 1951080946
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1210_001",
+      "source": "一般的なつくりのレッスン場。\r\nシンプルさにこだわった仕上がり。",
+      "target": "A standard Lesson room.\r\nSimple and tasteful in design.",
+      "status": "translated",
+      "source_hash": 1067557087
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1210_002",
+      "source": "かわいらしい空と雲をモチーフにした模様替え。\r\nリラックスできそうな雰囲気を感じさせる仕上がり。",
+      "target": "A redecoration themed around a cute sky and clouds.\r\nThe design gives off a relaxing atmosphere.",
+      "status": "translated",
+      "source_hash": 756289329
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1210_003",
+      "source": "ボタニカルとヘリンボーン柄の模様替え。\r\n癒しの雰囲気を感じさせる仕上がり。",
+      "target": "A redecoration with botanical and herringbone patterns.\r\nThe design exudes a soothing atmosphere.",
+      "status": "translated",
+      "source_hash": 2510841940
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1210_004",
+      "source": "ダマスク模様を壁全体にあしらった模様替え。\r\n高級感と上品さを感じさせる仕上がり。",
+      "target": "A redecoration with damask patterns adorning the walls.\r\nThe design feels luxurious and elegant.",
+      "status": "translated",
+      "source_hash": 142561517
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1210_005",
+      "source": "宇宙船の室内を感じさせる模様替え。\r\n斬新な雰囲気を感じさせる仕上がり。",
+      "target": "A redecoration reminiscent of a spaceship interior.\r\nThe design feels fresh and innovative.",
+      "status": "translated",
+      "source_hash": 2965583752
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1210_006",
+      "source": "甘くとろけるアイスクリームのような模様替え。\r\nドリーミィーな雰囲気を感じさせる仕上がり。 ",
+      "target": "A redecoration like sweet, melting ice cream.\r\nThe design feels utterly dreamlike.",
+      "status": "translated",
+      "source_hash": 2725681254
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1211_001",
+      "source": "一般的なＴシャツ。\r\nワンポイントでロゴが小さく入っている。",
+      "target": "A standard T-shirt.\r\nWith a small logo as a subtle accent.",
+      "status": "translated",
+      "source_hash": 1522965401
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1211_002",
+      "source": "速乾性に優れたトレーニング用Tシャツ。\r\n女性向けのデザインを選ぶ心配りを感じる。",
+      "target": "A quick-drying training T-shirt.\r\nThoughtfully designed with women in mind.",
+      "status": "translated",
+      "source_hash": 1215509623
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1211_003",
+      "source": "有名な製菓店のロゴをあしらった人気のデザイン。\r\nもちろん事務所にお菓子の差し入れも届いたとか。",
+      "target": "A popular design featuring the logo of a famous confectionery shop.\r\nRumor has it they even sent sweets to the office.",
+      "status": "translated",
+      "source_hash": 4040119058
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1211_004",
+      "source": "知り合いのデザイナーに楽しくレッスンできるような\r\nデザインで発注された楽しげなゴーストのTシャツ。",
+      "target": "A cheerful ghost T-shirt, commissioned from an acquaintance\r\nwith a design meant to make Lessons more fun.",
+      "status": "translated",
+      "source_hash": 1830316971
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1211_005",
+      "source": "温泉巡りでインスパイアされ、作られたTシャツ。\r\nとても通気性がよいため、レッスン着に適している。",
+      "target": "A T-shirt inspired by a hot spring tour.\r\nHighly breathable, making it perfect for Lessons.",
+      "status": "translated",
+      "source_hash": 3584298190
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_C1211_006",
+      "source": "頑張るアイドル達のために用意されたＴシャツ。\r\nルミナスのロゴが華やかにデザインされている。",
+      "target": "A T-shirt made for the hardworking idols,\r\nfeaturing a dazzling LUMINOUS logo.",
+      "status": "translated",
+      "source_hash": 3339821856
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_DLC_DLC_CatalogSet_001",
+      "source": "夢に向かって、みんな夢中でレッスンをしたね。\r\nたくさんの思い出がつまったレッスンウェア。",
+      "target": "We all threw ourselves into Lessons, chasing our dreams.\r\nLesson wear packed with countless memories.",
+      "status": "translated",
+      "source_hash": 946558666
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_DLC_DLC_SeasonPass_001",
+      "source": "運動に適したレッスンウェア。\r\n『THE IDOLM@STER』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nTHE IDOLM@STER version!",
+      "status": "translated",
+      "source_hash": 1541947200
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_DLC_DLC_SeasonPass_002",
+      "source": "運動に適したレッスンウェア。\r\n『シンデレラガールズ』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nCinderella Girls version!",
+      "status": "translated",
+      "source_hash": 1230868654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_DLC_DLC_SeasonPass_003",
+      "source": "運動に適したレッスンウェア。\r\n『ミリオンライブ！』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nMillion Live! version!",
+      "status": "translated",
+      "source_hash": 4058118091
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_DLC_DLC_SeasonPass_004",
+      "source": "運動に適したレッスンウェア。\r\n『シャイニーカラーズ』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nShiny Colors version!",
+      "status": "translated",
+      "source_hash": 1815531378
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARDDESRIPTION_DLC_LimitStory_001",
+      "source": "みんなの気持ちが込められたサイン入りTシャツ。\r\n素敵な思い出は、いつだってあなたのそばに。",
+      "target": "A signed T-shirt filled with everyone's feelings.\r\nWonderful memories are always by your side.",
+      "status": "translated",
+      "source_hash": 4171102323
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1208_001",
+      "source": "なし",
+      "target": "None",
+      "status": "translated",
+      "source_hash": 1955617571
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1208_002",
+      "source": "THE IDOLM@STER",
+      "target": "THE IDOLM@STER",
+      "status": "translated",
+      "source_hash": 1713763533
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1208_003",
+      "source": "シンデレラガールズ",
+      "target": "Cinderella Girls",
+      "status": "translated",
+      "source_hash": 3734606760
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1208_004",
+      "source": "ミリオンライブ！",
+      "target": "Million Live!",
+      "status": "translated",
+      "source_hash": 1129229073
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1208_005",
+      "source": "SideM",
+      "target": "SideM",
+      "status": "translated",
+      "source_hash": 4226993268
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1208_006",
+      "source": "シャイニーカラーズ",
+      "target": "Shiny Colors",
+      "status": "translated",
+      "source_hash": 3913769882
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1209_001",
+      "source": "ノーマルなレッスン場",
+      "target": "Standard Lesson Room",
+      "status": "translated",
+      "source_hash": 301424741
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1209_002",
+      "source": "スカイモチーフ",
+      "target": "Sky Motif",
+      "status": "translated",
+      "source_hash": 54710155
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1209_003",
+      "source": "ボタニカルモチーフ",
+      "target": "Botanical Motif",
+      "status": "translated",
+      "source_hash": 3154028782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1209_004",
+      "source": "ダマスクモチーフ",
+      "target": "Damask Motif",
+      "status": "translated",
+      "source_hash": 640258135
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1209_005",
+      "source": "スペースモチーフ",
+      "target": "Space Motif",
+      "status": "translated",
+      "source_hash": 2660628274
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1209_006",
+      "source": "メルティモチーフ",
+      "target": "Melty Motif",
+      "status": "translated",
+      "source_hash": 2350930140
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_001",
+      "source": "ノーマルアピール音",
+      "target": "Normal Appeal Sound",
+      "status": "translated",
+      "source_hash": 1752098998
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_002",
+      "source": "奥空 心白",
+      "target": "Kohaku Okuzora",
+      "status": "translated",
+      "source_hash": 2061191000
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_003",
+      "source": "THE IDOLM@STER",
+      "target": "THE IDOLM@STER",
+      "status": "translated",
+      "source_hash": 3261538365
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_004",
+      "source": "シンデレラガールズ",
+      "target": "Cinderella Girls",
+      "status": "translated",
+      "source_hash": 1605376132
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_005",
+      "source": "ミリオンライブ！",
+      "target": "Million Live!",
+      "status": "translated",
+      "source_hash": 3876356065
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_006",
+      "source": "シャイニーカラーズ",
+      "target": "Shiny Colors",
+      "status": "translated",
+      "source_hash": 4122595343
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_007",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 1292220266
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1210_008",
+      "source": "社長・事務員",
+      "target": "President & Office Clerk",
+      "status": "translated",
+      "source_hash": 359049020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1211_001",
+      "source": "ノーマルＴシャツスタイル",
+      "target": "Normal T-Shirt Style",
+      "status": "translated",
+      "source_hash": 218747888
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1211_002",
+      "source": "クラウンTシャツスタイル",
+      "target": "Crown T-Shirt Style",
+      "status": "translated",
+      "source_hash": 532446238
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1211_003",
+      "source": "スイーツTシャツスタイル",
+      "target": "Sweets T-Shirt Style",
+      "status": "translated",
+      "source_hash": 2801802107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1211_004",
+      "source": "ゴーストTシャツスタイル",
+      "target": "Ghost T-Shirt Style",
+      "status": "translated",
+      "source_hash": 987177922
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1211_005",
+      "source": "オンセンTシャツスタイル",
+      "target": "Onsen T-Shirt Style",
+      "status": "translated",
+      "source_hash": 2188068007
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1211_006",
+      "source": "ルミナスTシャツスタイル",
+      "target": "LUMINOUS T-Shirt Style",
+      "status": "translated",
+      "source_hash": 2430528329
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1213_001",
+      "source": "ノーマルな会話ウィンドウ",
+      "target": "Standard Conversation Window",
+      "status": "translated",
+      "source_hash": 3351750012
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1213_002",
+      "source": "プロジェクトルミナス",
+      "target": "Project LUMINOUS",
+      "status": "translated",
+      "source_hash": 3581020818
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1213_003",
+      "source": "THE IDOLM@STER",
+      "target": "THE IDOLM@STER",
+      "status": "translated",
+      "source_hash": 1842245111
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1213_004",
+      "source": "シンデレラガールズ",
+      "target": "Cinderella Girls",
+      "status": "translated",
+      "source_hash": 4028192078
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1213_005",
+      "source": "ミリオンライブ！",
+      "target": "Million Live!",
+      "status": "translated",
+      "source_hash": 1218785835
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_C1213_006",
+      "source": "シャイニーカラーズ",
+      "target": "Shiny Colors",
+      "status": "translated",
+      "source_hash": 1511038405
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_DLC_CatalogSet_001",
+      "source": "メモリアルレッスンウェア",
+      "target": "Memorial Lesson Wear",
+      "status": "translated",
+      "source_hash": 1841694325
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_DLC_LimitStory_001",
+      "source": "サイン入りTシャツスタイル",
+      "target": "Signed T-Shirt Style",
+      "status": "translated",
+      "source_hash": 4054387244
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_GETTEXT_C1208_001",
+      "source": "ポスター 『<pop_G>{0}</>』を\r\n手に入れた。",
+      "target": "You obtained the poster\r\n'<pop_G>{0}</>'.",
+      "status": "translated",
+      "source_hash": 1577310179
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_GETTEXT_C1209_001",
+      "source": "レッスン場模様替え『<pop_G>{0}</>』を\r\n手に入れた。",
+      "target": "You obtained the Lesson Room redecoration\r\n'<pop_G>{0}</>'.",
+      "status": "translated",
+      "source_hash": 996469925
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_GETTEXT_C1210_001",
+      "source": "アピール音『<pop_G>{0}</>』を\r\n手に入れた！",
+      "target": "You obtained the Appeal Sound\r\n'<pop_G>{0}</>'!",
+      "status": "translated",
+      "source_hash": 1123902582
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_GETTEXT_C1211_001",
+      "source": "『<pop_G>{0}</>』を\r\n貰えることになった！",
+      "target": "You'll be receiving\r\n'<pop_G>{0}</>'!",
+      "status": "translated",
+      "source_hash": 664428336
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_GETTEXT_C1211_002",
+      "source": "※１日の終了時に\r\n　ヴィーナスヒロインから届きます",
+      "target": "*Delivered by Venus Heroine\r\nat the end of the day.",
+      "status": "translated",
+      "source_hash": 892334302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_REWARD_GETTEXT_C1213_001",
+      "source": "会話ウィンドウ『<pop_G>{0}</>』を\r\n手に入れた！",
+      "target": "You obtained the Conversation Window\r\n'<pop_G>{0}</>'!",
+      "status": "translated",
+      "source_hash": 3981715900
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILLDESRIPTION_C1208_001",
+      "source": "マニー　+{0}%",
+      "target": "Money +{0}%",
+      "status": "translated",
+      "source_hash": 4085436889
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILLDESRIPTION_C1209_001",
+      "source": "レッスン成長　+{0}%",
+      "target": "Lesson Growth +{0}%",
+      "status": "translated",
+      "source_hash": 2531650207
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILLDESRIPTION_C1210_001",
+      "source": "ファン人数　+{0}%",
+      "target": "Fan Count +{0}%",
+      "status": "translated",
+      "source_hash": 4017906252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILLDESRIPTION_C1211_001",
+      "source": "プロデューサーEXP　+{0}%",
+      "target": "Producer EXP +{0}%",
+      "status": "translated",
+      "source_hash": 2317048074
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILLDESRIPTION_C1213_001",
+      "source": "団結ポイント　+{0}%",
+      "target": "Unity Points +{0}%",
+      "status": "translated",
+      "source_hash": 1087713158
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILL_C1208_001",
+      "source": "マニー　+{0}%",
+      "target": "Money +{0}%",
+      "status": "translated",
+      "source_hash": 606539728
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILL_C1209_001",
+      "source": "レッスン成長　+{0}%",
+      "target": "Lesson Growth +{0}%",
+      "status": "translated",
+      "source_hash": 1094726806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILL_C1210_001",
+      "source": "ファン人数　+{0}%",
+      "target": "Fan Count +{0}%",
+      "status": "translated",
+      "source_hash": 953793605
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILL_C1211_001",
+      "source": "プロデューサーEXP　+{0}%",
+      "target": "Producer EXP +{0}%",
+      "status": "translated",
+      "source_hash": 1572767491
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CONNECTION_SKILL_C1213_001",
+      "source": "団結ポイント　+{0}%",
+      "target": "Unity Points +{0}%",
+      "status": "translated",
+      "source_hash": 2540761487
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CUSTOM_OPEN_INFO_00",
+      "source": "メニュー『<pop_G>CUSTOM</>』が開放されました！",
+      "target": "The <pop_G>CUSTOM</> menu has been unlocked!",
+      "status": "translated",
+      "source_hash": 1533644196
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_001",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 2252258364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_002",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 2492142546
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_003",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 741831863
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_004",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 2984266766
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_005",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\nルミナスプロジェクト　プロデューサー",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\nProject LUMINOUS Producer",
+      "status": "translated",
+      "source_hash": 157035371
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_006",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 468288645
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_007",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 2740315104
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_008",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 4214682550
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuClosingText_009",
+      "source": "期限までに必ずファンを獲得し、ステージを成功させること\r\n７６５プロダクション代表取締役　高木順二朗",
+      "target": "Be sure to gain fans before the deadline and make the stage a success.\r\n765 Production President & CEO, Junjiro Takagi",
+      "status": "translated",
+      "source_hash": 1133155539
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_001",
+      "source": "プロジェクトルミナスの４月の目標に関して",
+      "target": "Regarding Project LUMINOUS's April Goal",
+      "status": "translated",
+      "source_hash": 3099562881
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_002",
+      "source": "プロジェクトルミナスの５月の目標に関して",
+      "target": "Regarding Project LUMINOUS's May Goal",
+      "status": "translated",
+      "source_hash": 2852797551
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_003",
+      "source": "プロジェクトルミナスの６月の目標に関して",
+      "target": "Regarding Project LUMINOUS's June Goal",
+      "status": "translated",
+      "source_hash": 313940746
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_004",
+      "source": "プロジェクトルミナスの７月の目標に関して",
+      "target": "Regarding Project LUMINOUS's July Goal",
+      "status": "translated",
+      "source_hash": 2405524403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_005",
+      "source": "プロジェクトルミナスの８月の目標に関して",
+      "target": "Regarding Project LUMINOUS's August Goal",
+      "status": "translated",
+      "source_hash": 937231574
+    }
+  ]
+}

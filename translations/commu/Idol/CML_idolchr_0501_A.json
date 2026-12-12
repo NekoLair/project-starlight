@@ -1,0 +1,5254 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idolchr_0501_a",
+  "description": "Extracted from UE4 Commu DataTable CML_idolchr_0501_A (583 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_001",
+      "source": "よし、イベントは終わったし、\n今から帰って……って、玲音じゃないか",
+      "target": "All right, the event's over. Time to head\nhome… Wait, isn't that Leon?",
+      "status": "translated",
+      "source_hash": 2240267208,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_002",
+      "source": "やぁ、奇遇だね。\n今日はひとりなの？",
+      "target": "Hey there, what a coincidence.\nAre you by yourself today?",
+      "status": "translated",
+      "source_hash": 4047225545,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_003",
+      "source": "ああ。\n玲音もひとりなのか？",
+      "target": "Yeah.\nAre you on your own too, Leon?",
+      "status": "translated",
+      "source_hash": 4208639549,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_004",
+      "source": "そうだよ。ちょうどよかった。\nキミに聞きたいことがあったんだ",
+      "target": "Sure am. Good timing, actually.\nThere's something I wanted to ask you.",
+      "status": "translated",
+      "source_hash": 248342916,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_005",
+      "source": "アタシの個性って、なんだと思う？",
+      "target": "What do you think makes me unique?",
+      "status": "translated",
+      "source_hash": 1939555040,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_006",
+      "source": "突然だな……。\nいったいどうしたんだ？",
+      "target": "That's pretty sudden…\nWhat's brought this on?",
+      "status": "translated",
+      "source_hash": 3531255036,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_007",
+      "source": "キミが海外研修に行っている間、\nアタシも、いろいろ挑戦していたんだ",
+      "target": "While you were away on your overseas training,\nI was trying out a bunch of new things too.",
+      "status": "translated",
+      "source_hash": 376100778,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_008",
+      "source": "今よりもっと、成長できるようにと\n個性について研究しようと思っていてね",
+      "target": "I want to study what makes an idol stand out,\nso I can grow even further from where I am now.",
+      "status": "translated",
+      "source_hash": 2871039708,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_009",
+      "source": "それで、キミの考えも参考にさせて\nもらいたいんだけど、いいかな？",
+      "target": "So I'd love to hear your perspective too,\nif you don't mind.",
+      "status": "translated",
+      "source_hash": 2223007500,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_010",
+      "source": "なるほど、そういうことか。\nそうだな、玲音の個性っていうと……",
+      "target": "I see, that makes sense.\nHmm, what makes you unique, Leon…",
+      "status": "translated",
+      "source_hash": 2470290031,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_011",
+      "source": "格好良さ",
+      "target": "Your coolness",
+      "status": "translated",
+      "source_hash": 1088054381,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_012",
+      "source": "ミステリアスさ",
+      "target": "Your mystique",
+      "status": "translated",
+      "source_hash": 3970922215,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_013",
+      "source": "派手さ",
+      "target": "Your flashiness",
+      "status": "translated",
+      "source_hash": 2917884221,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_014",
+      "source": "堂々とした立ち振る舞いや、\nステージ上での格好良さだと思うぞ！",
+      "target": "Your commanding poise and how cool you look\nup on stage, definitely!",
+      "status": "translated",
+      "source_hash": 670921946,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_015",
+      "source": "なるほど……格好良さか。\n自分ではあまり実感がないけど……",
+      "target": "I see… My coolness, huh. I don't really\nthink of myself that way, though…",
+      "status": "translated",
+      "source_hash": 886344404,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_016",
+      "source": "うん、ありがとう。\n第三者の意見を聞いてみたかったんだ",
+      "target": "Yeah, thanks.\nI really wanted to hear an outside opinion.",
+      "status": "translated",
+      "source_hash": 3038247415,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_017",
+      "source": "ミステリアスな雰囲気が、\n玲音の個性なんじゃないか？",
+      "target": "Wouldn't it be that mysterious aura you have?",
+      "status": "translated",
+      "source_hash": 2983578033,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_018",
+      "source": "ミステリアス？\nへぇ……面白い見方もあるんだね",
+      "target": "Mysterious?\nHuh… That's an interesting way to look at it.",
+      "status": "translated",
+      "source_hash": 3630234536,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_019",
+      "source": "考えたことはなかったけど、\nそれならアタシの強みにもなるかもしれないね",
+      "target": "I'd never thought about it before,\nbut maybe that could be one of my strengths.",
+      "status": "translated",
+      "source_hash": 1725871135,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_020",
+      "source": "派手なところかな。\n服とかそういうのじゃなく、雰囲気も含めて",
+      "target": "Your flashiness, maybe? Not just your outfits,\nbut your whole larger-than-life presence.",
+      "status": "translated",
+      "source_hash": 1265149211,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_021",
+      "source": "派手なところ……？\nうーん、それは褒められているのかな？",
+      "target": "My flashiness…?\nHmm, should I take that as a compliment?",
+      "status": "translated",
+      "source_hash": 2877497319,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_022",
+      "source": "あまり自分では派手なつもりはないんだけどね、\nキミとアタシでは感覚が、少し違っているのかな",
+      "target": "I never really saw myself as flashy, so maybe\nwe just see things a little differently.",
+      "status": "translated",
+      "source_hash": 3907191460,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_023",
+      "source": "……フフッ。こうしてキミと話していると、\n新しい発見があって、とても楽しいよ",
+      "target": "…Hehe. Talking with you like this always\nbrings fresh discoveries. It's really fun.",
+      "status": "translated",
+      "source_hash": 447320491,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_024",
+      "source": "これも、海外研修で培ってきた\nキミのスキルなのかな？",
+      "target": "Is this another skill you picked up\nduring your overseas training?",
+      "status": "translated",
+      "source_hash": 2145494801,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_025",
+      "source": "うーん……どうだろう。\n海外研修は関係あるのか、分からないな",
+      "target": "Hmm… I wonder. Not sure my overseas training\nhad anything to do with it.",
+      "status": "translated",
+      "source_hash": 2246949786,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_026",
+      "source": "自覚はしていないんだね。でも、アタシには分かる。\nキミは、確かに成長している！",
+      "target": "You don't even realize it yourself, huh? Well,\nI can tell—you've definitely grown!",
+      "status": "translated",
+      "source_hash": 2647906980,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_027",
+      "source": "……そうだ！　近々フェスに参加するんだけど、\nそこでキミの力を試してみない？",
+      "target": "…Oh, I know! I've got a Fes coming up soon.\nWhy don't you test your skills there?",
+      "status": "translated",
+      "source_hash": 3598047059,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_028",
+      "source": "海外研修でパワーアップした実力で、\nアタシをサポートしてみて欲しいな",
+      "target": "I want to see what you can do now that you've\nleveled up overseas—come support me for it!",
+      "status": "translated",
+      "source_hash": 3229047731,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_029",
+      "source": "力を試すって……。\n事務所も違うのに、そんなことをして大丈夫なのか？",
+      "target": "Test my skills…? We're from\ndifferent agencies. Is that even okay?",
+      "status": "translated",
+      "source_hash": 1429145426,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_030",
+      "source": "アドバイザー、っていう名目なら\n問題ないんじゃない？",
+      "target": "If we call you an advisor,\nthere shouldn't be any issue, right?",
+      "status": "translated",
+      "source_hash": 2053855550,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_031",
+      "source": "その意見を取り入れるかどうかは、\nアタシの判断次第、ということだからね",
+      "target": "After all, whether I take your advice or not\nis completely up to my own judgment.",
+      "status": "translated",
+      "source_hash": 4173652324,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_032",
+      "source": "……そこまで言うなら、参加させてもらうよ。\nだけど、ルミナスのこともあるし、今回だけだぞ",
+      "target": "…If you're that sure, I'll take you up on it.\nJust this once—I still have LUMINOUS to run.",
+      "status": "translated",
+      "source_hash": 484843027,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_033",
+      "source": "フフッ、そう言ってくれると思っていたよ！\nありがとう！",
+      "target": "Hehe, I knew you'd say yes!\nThank you!",
+      "status": "translated",
+      "source_hash": 3451886052,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_01_00_034",
+      "source": "スケジュールが決まり次第、連絡させてもらうね。\nキミの活躍、期待しているよ！",
+      "target": "I'll reach out once the schedule is set.\nI'm expecting great things from you!",
+      "status": "translated",
+      "source_hash": 809969971,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_001",
+      "source": "（玲音のフェスは、大成功のうちに終わった）",
+      "target": "(Leon's Fes ended in a resounding success.)",
+      "status": "translated",
+      "source_hash": 3423158092,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_002",
+      "source": "フェスでの件、感謝するよ。\nおかげで、素晴らしいステージになった",
+      "target": "I really appreciate your help at the Fes.\nThanks to you, it was an incredible show.",
+      "status": "translated",
+      "source_hash": 677591616,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_003",
+      "source": "俺は少し、サポートしただけだよ。\n玲音の実力があったからこそ、成功したんだ",
+      "target": "I barely did anything—just a bit of support.\nIt succeeded because of your own talent, Leon.",
+      "status": "translated",
+      "source_hash": 110961125,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_004",
+      "source": "フフッ、謙遜しなくてもいいよ。\nキミは、もっと自信を持つべきだ",
+      "target": "Hehe, there's no need to be so modest.\nYou ought to have a little more confidence.",
+      "status": "translated",
+      "source_hash": 2069867079,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_005",
+      "source": "しかし、残念だね。\nキミのサポートが、一度きりのことだなんて……",
+      "target": "Still, it really is a shame\nthat your support was only a one-time deal…",
+      "status": "translated",
+      "source_hash": 530021978,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_006",
+      "source": "……そうだ！　ねえキミ、これからもアタシを\nサポートしてくれないかな？",
+      "target": "…Hey! What do you say to continuing\nto support me from now on?",
+      "status": "translated",
+      "source_hash": 3276811953,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_007",
+      "source": "えっ、これからもか！？\n俺が、玲音を？",
+      "target": "Huh, from now on?!\nMe, supporting you?",
+      "status": "translated",
+      "source_hash": 528878731,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_008",
+      "source": "ああ！　キミが一緒にいてくれれば、\nアタシは、もっと輝けると思うんだ！",
+      "target": "Yeah! With you by my side,\nI feel like I can shine even brighter!",
+      "status": "translated",
+      "source_hash": 2854419837,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_009",
+      "source": "キミのメリットは……なんだろう。\nちょっと考えるよ",
+      "target": "As for what you get out of it… hmm.\nLet me think for a second.",
+      "status": "translated",
+      "source_hash": 702015126,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_010",
+      "source": "メリットはあるよ。玲音のトップとしての仕事ぶりを\n間近で見て、ルミナスに活かすことができる",
+      "target": "There's plenty in it for me. Watching a top idol\nlike you work up close will help LUMINOUS too.",
+      "status": "translated",
+      "source_hash": 2974276643,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_011",
+      "source": "それで良ければ、力になるよ",
+      "target": "If that works for you, I'd be glad to help.",
+      "status": "translated",
+      "source_hash": 2351383257,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_012",
+      "source": "ありがとう！　フフッ、お互いに切磋琢磨して、\nさらなる高みを、目指そう！",
+      "target": "Thank you! Hehe, let's push each other forward\nand aim for even greater heights!",
+      "status": "translated",
+      "source_hash": 577141222,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_013",
+      "source": "ああ、よろしく頼む！",
+      "target": "Yeah, looking forward to working with you!",
+      "status": "translated",
+      "source_hash": 4096291957,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_014",
+      "source": "……じゃあ、早速だけど、フェスでの\nアドバイスについて、聞いてもいい？",
+      "target": "…So, right off the bat, can I ask about\nthe advice you gave me at the Fes?",
+      "status": "translated",
+      "source_hash": 1940702490,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_015",
+      "source": "ああ、あのアドバイスで、\nなにか気になるところがあったのか？",
+      "target": "Sure. Was there something about that advice\nthat caught your attention?",
+      "status": "translated",
+      "source_hash": 1811265085,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_016",
+      "source": "うん。\nあれは……アタシでは、思いつかないものだった",
+      "target": "Yeah. It was something…\nI never would've thought of myself.",
+      "status": "translated",
+      "source_hash": 2223381073,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_017",
+      "source": "恐らく、普段からアタシと違った視点で、\nアイドルのことを、研究しているんだろう",
+      "target": "You probably study idols from a completely\ndifferent angle than I do on a daily basis.",
+      "status": "translated",
+      "source_hash": 2034930336,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_018",
+      "source": "そこで、自分でも研究してみたいんだけど、\nどうやって研究したらいいかな？",
+      "target": "So I want to try studying them myself too.\nHow should I go about doing my research?",
+      "status": "translated",
+      "source_hash": 665618126,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_019",
+      "source": "玲音がアイドルについて研究するなら、か……。\nそうだな……",
+      "target": "How Leon should research idols, huh…\nLet's see…",
+      "status": "translated",
+      "source_hash": 718517193,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_020",
+      "source": "ＳＮＳでリサーチ",
+      "target": "Research on social media",
+      "status": "translated",
+      "source_hash": 2315363867,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_021",
+      "source": "ＴＶ番組の視聴",
+      "target": "Watch TV shows",
+      "status": "translated",
+      "source_hash": 152660511,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_022",
+      "source": "ひたすら妄想だ！",
+      "target": "Just daydream nonstop!",
+      "status": "translated",
+      "source_hash": 3311905042,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_023",
+      "source": "ＳＮＳでリサーチだな。\nリアルタイムで更新される情報は、興味深いぞ",
+      "target": "Researching on social media. Getting real-time\nupdates like that can be pretty eye-opening.",
+      "status": "translated",
+      "source_hash": 2864765830,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_024",
+      "source": "……なるほど、ＳＮＳか。\nキミはそうやって、情報を集めたりするんだね",
+      "target": "…I see, social media.\nSo that's how you gather information.",
+      "status": "translated",
+      "source_hash": 1390694625,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_025",
+      "source": "ああ。着飾らない、生の本音が溢れてるから、\n今、求められているアイドル像も、見えてくる！",
+      "target": "Yeah. It's full of raw, unfiltered opinions, so\nyou can see what people want from an idol now!",
+      "status": "translated",
+      "source_hash": 1735650175,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_026",
+      "source": "うん……面白そうだ。\nアタシも、アカウントを作ってみるよ",
+      "target": "Yeah… That sounds interesting.\nMaybe I'll make an account and try it myself.",
+      "status": "translated",
+      "source_hash": 3213343743,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_027",
+      "source": "キミに聞いて正解だった。\nアタシはこれでまた、更に高みに行ける！",
+      "target": "I'm glad I asked you.\nThis'll help me climb even higher!",
+      "status": "translated",
+      "source_hash": 1010905817,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_028",
+      "source": "ＴＶ番組を視聴することだな。ジャンルを問わず\n見ていると、求められている人物像が見えてくる",
+      "target": "Watching TV shows. Checking out all genres\nshows you what kind of image audiences want.",
+      "status": "translated",
+      "source_hash": 2415766249,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_029",
+      "source": "そうか……様々なジャンルの番組を見て、\n出演しているアイドルを研究しているんだね",
+      "target": "Got it… So you watch all sorts of programs\nand study the idols who appear on them.",
+      "status": "translated",
+      "source_hash": 1115635132,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_030",
+      "source": "ライブやフェスばかり気にしていたけど……。\n今まで以上に、ＴＶ番組も注意しておこう！",
+      "target": "I've been so focused on live shows and Fes…\nI should pay closer attention to TV from now on!",
+      "status": "translated",
+      "source_hash": 3936672588,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_031",
+      "source": "理想のアイドル像を、ひたすら妄想するんだ！\nそして、それをどうすれば現実にできるか考える！",
+      "target": "Just daydream about your ideal idol nonstop!\nThen figure out how to make that vision real!",
+      "status": "translated",
+      "source_hash": 931798008,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_032",
+      "source": "……妄想、だって？\nそれは、思いつきもしなかったな……",
+      "target": "…Daydreaming, huh?\nThat's one idea that never crossed my mind…",
+      "status": "translated",
+      "source_hash": 2422312801,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_033",
+      "source": "でもアタシは妄想より、未来の自分がどうなって\nいたいかを思い描いて、努力するほうがいい",
+      "target": "Still, rather than daydreaming, I prefer\npicturing my future self and working for it.",
+      "status": "translated",
+      "source_hash": 2309175594,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_034",
+      "source": "（そのまましばらく、玲音とアイドル研究について\n話し合った）",
+      "target": "(Leon and I spent a while talking together\nabout researching idols.)",
+      "status": "translated",
+      "source_hash": 1705769919,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_035",
+      "source": "いろいろと参考になったよ。\nやっぱり、キミの話を聞くのは面白いね",
+      "target": "That gave me a lot to think about.\nListening to you is always so interesting.",
+      "status": "translated",
+      "source_hash": 3048151035,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_036",
+      "source": "少しでも玲音の参考になったなら、良かったよ",
+      "target": "I'm glad if it helped you out even a little.",
+      "status": "translated",
+      "source_hash": 176506061,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_037",
+      "source": "フフッ、謙虚だね。\nそんな姿勢も含めて、キミの強み、ということかな",
+      "target": "Hehe, always so humble. Maybe that\nattitude is one of your strengths too.",
+      "status": "translated",
+      "source_hash": 2762136904,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_038",
+      "source": "……でも、これで確信が持てた。\nキミがいてくれれば、アタシは成長できる",
+      "target": "…Now I'm certain of it, though.\nWith you around, I know I can keep growing.",
+      "status": "translated",
+      "source_hash": 984860130,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_039",
+      "source": "協力関係を受け入れてくれて、ありがとう。\nキミのおかげで、目指すべき方向も見えてきた",
+      "target": "Thanks for agreeing to team up with me. You've\nhelped me see the direction I should aim for.",
+      "status": "translated",
+      "source_hash": 921470283,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_040",
+      "source": "感謝するよ。\nありがとう、これからもよろしく！",
+      "target": "I really appreciate it.\nThanks—and I'm counting on you from now on!",
+      "status": "translated",
+      "source_hash": 1562268559,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_041",
+      "source": "ああ、よろしく！",
+      "target": "Yeah, looking forward to it!",
+      "status": "translated",
+      "source_hash": 3622622947,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_02_00_042",
+      "source": "（玲音とお互いにサポートし合う、協力関係か……。\nこちらもいい刺激がもらえて、勉強になりそうだ！）",
+      "target": "(A partnership where we support each other…\nGreat inspiration, and I'll learn a lot too!)",
+      "status": "translated",
+      "source_hash": 1077548122,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_001",
+      "source": "（ようやく仕事が終わった……）",
+      "target": "(Work is finally wrapped up for the day…)",
+      "status": "translated",
+      "source_hash": 1972429533,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_002",
+      "source": "やあ、また会ったね、\nキミも仕事終わりかい？",
+      "target": "Hey, fancy meeting you again.\nJust getting off work too?",
+      "status": "translated",
+      "source_hash": 4098024677,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_003",
+      "source": "ああ、玲音か。\n俺はちょうど、打ち合わせが終わったところだよ",
+      "target": "Oh, hey, Leon.\nYeah, I just finished up a meeting.",
+      "status": "translated",
+      "source_hash": 497005911,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_004",
+      "source": "なるほどね。\nそれなら、少し時間はあるかな？",
+      "target": "I see.\nThen do you have a little time to spare?",
+      "status": "translated",
+      "source_hash": 3717621390,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_005",
+      "source": "ああ、少しくらいなら。\nどうかしたのか？",
+      "target": "Sure, I've got a bit of time.\nIs something up?",
+      "status": "translated",
+      "source_hash": 2749685986,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_006",
+      "source": "ありがとう。この間、キミと話していた\n個性について、自分なりに研究をしてみたんだ",
+      "target": "Thanks. I did some research of my own on\nindividuality after what we talked about.",
+      "status": "translated",
+      "source_hash": 310336891,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_007",
+      "source": "そうなのか。\n何か分かったことがあったのか？",
+      "target": "Oh yeah?\nDid you figure anything out?",
+      "status": "translated",
+      "source_hash": 1826729677,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_008",
+      "source": "当たり前だけど、ＴＶやアイドル業界には、\nやっぱり個性的な人物が多いと思ってね",
+      "target": "It's obvious when you think about it, but TV\nand the idol world are full of unique people.",
+      "status": "translated",
+      "source_hash": 1237863961,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_009",
+      "source": "最近、カップラーメンのＣＭで話題になっている、\nアイドルのことを調べてみたんだけど",
+      "target": "Lately I've been looking into an idol who's\nmaking waves in a cup ramen commercial…",
+      "status": "translated",
+      "source_hash": 31168239,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_010",
+      "source": "調べてみたら、かわいさだけじゃなく、\n天然でお茶目なところも人気のようだね",
+      "target": "Turns out she isn't just cute—people love her\nfor being a bit spacey and delightfully quirky.",
+      "status": "translated",
+      "source_hash": 2908458765,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_011",
+      "source": "彼女のように、特徴的な性格や変わった特技を\n持っている人が、多く活躍している……",
+      "target": "Like her, so many successful stars have\na signature personality or an unusual talent…",
+      "status": "translated",
+      "source_hash": 4105828304,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_012",
+      "source": "アタシには、そういった部分が足りていない！\nと、考えたんだ",
+      "target": "And that's what hit me—\nthat kind of spark is what I'm missing!",
+      "status": "translated",
+      "source_hash": 1224263179,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_013",
+      "source": "……なるほど。\n特徴的な人物か",
+      "target": "…I see.\nA distinctive personality, huh.",
+      "status": "translated",
+      "source_hash": 2850765743,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_014",
+      "source": "特徴的な人は、変わった特技や趣味を持つ事が多い。\nアタシも、見習おうと思ってね",
+      "target": "Unique people often have unusual skills or\nhobbies. I figured I'd take a page from them.",
+      "status": "translated",
+      "source_hash": 1303976754,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_015",
+      "source": "だから、スポーツやお笑い、エンターテイナー。\nいろんなジャンルの研究を始めているんだけど……",
+      "target": "I've started looking into sports, comedy,\nentertainment—all sorts of fields, actually…",
+      "status": "translated",
+      "source_hash": 2341683439,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_016",
+      "source": "キミのオススメも教えてくれない？\nどんなジャンルを研究したら、いいかな？",
+      "target": "Any recommendations from you?\nWhat kind of field do you think I should study?",
+      "status": "translated",
+      "source_hash": 1484645143,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_017",
+      "source": "玲音のためになりそうなものか……。\nそれなら……",
+      "target": "Something that would be useful for Leon…\nHmm, how about…",
+      "status": "translated",
+      "source_hash": 2650168104,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_018",
+      "source": "格闘技",
+      "target": "Martial arts",
+      "status": "translated",
+      "source_hash": 1323522000,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_019",
+      "source": "パントマイム",
+      "target": "Pantomime",
+      "status": "translated",
+      "source_hash": 796995075,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_020",
+      "source": "ＤＩＹ",
+      "target": "DIY",
+      "status": "translated",
+      "source_hash": 1030555081,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_021",
+      "source": "格闘技とかどうだ？　体の使い方はダンスの参考に\nなるし、試合もライブの参考になりそうだぞ！",
+      "target": "How about martial arts? Body control helps with\ndancing, and matches could inspire live shows!",
+      "status": "translated",
+      "source_hash": 216064317,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_022",
+      "source": "格闘技か……！　なるほど、面白いね。\n確かに格好いい動きがありそうだ",
+      "target": "Martial arts…! Oh, that's an intriguing idea.\nThey definitely have some super cool moves.",
+      "status": "translated",
+      "source_hash": 1480510685,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_023",
+      "source": "入場パフォーマンスが凝ってる選手もいるし、\n玲音も興味を持って研究できるんじゃないかな？",
+      "target": "Some fighters even go all-out on entrance shows.\nI bet you'd have fun studying that, Leon.",
+      "status": "translated",
+      "source_hash": 1126141298,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_024",
+      "source": "ありがとう。キミのアドバイスは、\nアタシに新しい世界を教えてくれる！",
+      "target": "Thank you. Your advice always opens up\na whole new world for me!",
+      "status": "translated",
+      "source_hash": 3155696334,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_025",
+      "source": "パントマイムとかどうだ？　\n表現力は、アイドルの仕事にも活かせると思うぞ",
+      "target": "What about pantomime? That expressiveness\nwould definitely help with idol work.",
+      "status": "translated",
+      "source_hash": 2568479021,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_026",
+      "source": "パントマイムか……。\nじゃあ、……こんな感じかな？",
+      "target": "Pantomime, huh…\nSo… something like this, maybe?",
+      "status": "translated",
+      "source_hash": 2817207518,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_027",
+      "source": "う、上手いな！　掘り下げると奥が深そうだけど、\nできているなら、別のものがいいかな？",
+      "target": "W-Whoa, you're good! It's a deep art, sure,\nbut since you're already great, something else?",
+      "status": "translated",
+      "source_hash": 47369512,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_028",
+      "source": "フフ、パントマイムも興味深いけれど、\nもし他にもオススメがあれば、教えてほしいな",
+      "target": "Hehe, pantomime is fun too, though if you have\nother recommendations, I'd love to hear them.",
+      "status": "translated",
+      "source_hash": 1623069377,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_029",
+      "source": "ＤＩＹとかどうだ？",
+      "target": "How about DIY?",
+      "status": "translated",
+      "source_hash": 3998926622,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_030",
+      "source": "ＤＩＹといえば、日曜大工のことだね。\nアイドルの研究とどうつながるの？",
+      "target": "DIY—you mean building things yourself, right?\nHow does that tie into studying idols?",
+      "status": "translated",
+      "source_hash": 1986769390,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_031",
+      "source": "そ、それは………………。\nこれから考えるよ……",
+      "target": "W-Well, about that…………\nI'll figure out a connection later…",
+      "status": "translated",
+      "source_hash": 3026549365,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_032",
+      "source": "なるほど……。ＤＩＹ自体は面白そうだけど、\nアイドルとつなげるのは難しそうだね",
+      "target": "I see… DIY sounds fun in its own right,\nbut connecting it to idols might be tough.",
+      "status": "translated",
+      "source_hash": 323742232,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_033",
+      "source": "そうやって、色々と興味を持てるのは\n玲音のひとつの才能だな",
+      "target": "Being curious about so many different things\nis a real talent of yours, Leon.",
+      "status": "translated",
+      "source_hash": 465750522,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_034",
+      "source": "そんな大げさなものじゃないさ。\nアタシはただ、知りたいだけだよ",
+      "target": "It's nothing that grand.\nI just want to know more, that's all.",
+      "status": "translated",
+      "source_hash": 4149900250,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_035",
+      "source": "何も知らないまま、知っているふりをするのも、\n妥協するのも……イヤなだけさ",
+      "target": "I hate pretending to understand things I don't,\nand I hate settling for less even more.",
+      "status": "translated",
+      "source_hash": 1158918707,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_036",
+      "source": "ストイックだな……。\n玲音のそういうところは、俺も見習わないとな",
+      "target": "You're seriously driven…\nI should learn from your example, Leon.",
+      "status": "translated",
+      "source_hash": 1448976773,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_037",
+      "source": "フフッ、協力者のキミにそこまで言われると、\n少しむず痒いね",
+      "target": "Hehe, hearing praise like that from my partner\nmakes me feel a little bashful.",
+      "status": "translated",
+      "source_hash": 1908184321,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_038",
+      "source": "さて、もう少し個性について、研究してみるよ。\n何か気付いたことがあったら、連絡する",
+      "target": "Well, I'll keep studying individuality more.\nI'll let you know if I discover anything new.",
+      "status": "translated",
+      "source_hash": 4265567254,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_039",
+      "source": "ああ、分かった。俺に手伝えることがあったら、\n遠慮なく言ってほしい",
+      "target": "Got it. If there's ever anything I\ncan help with, don't hesitate to ask.",
+      "status": "translated",
+      "source_hash": 2619130233,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_03_00_040",
+      "source": "ありがとう。\nキミのことは、頼りにさせてもらうよ",
+      "target": "Thank you.\nI'll be counting on you!",
+      "status": "translated",
+      "source_hash": 2876699776,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_001",
+      "source": "（仕事終わり、玲音に呼び出された……）",
+      "target": "(After work, Leon called me out to meet her…)",
+      "status": "translated",
+      "source_hash": 121505287,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_002",
+      "source": "やあ、突然呼び出して、すまなかったね",
+      "target": "Hey, sorry for calling you out all of a sudden.",
+      "status": "translated",
+      "source_hash": 2638084833,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_003",
+      "source": "仕事は終わっていたし、構わないけど……。\nいったいどうしたんだ？",
+      "target": "I was done with work anyway, so it's fine…\nWhat's going on?",
+      "status": "translated",
+      "source_hash": 2482582111,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_004",
+      "source": "実は、個性の研究がやっと形になってきてね。\nキミには、その成果を見てもらいたいんだ！",
+      "target": "Actually, my individuality research is finally\ntaking shape! I want you to see the results!",
+      "status": "translated",
+      "source_hash": 1224204541,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_005",
+      "source": "まず、臨機応変に対応できる柔軟なキャラ……。\nという個性を、研究してみたんだ",
+      "target": "First up, I've been working on a flexible\npersona—someone who can think on her feet.",
+      "status": "translated",
+      "source_hash": 1335022589,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_006",
+      "source": "なるほど、柔軟さか。\nバラエティやライブのＭＣとかでも、役に立ちそうだ",
+      "target": "I see—adaptability, huh. That'd definitely come\nin handy on variety shows and during live MCs.",
+      "status": "translated",
+      "source_hash": 3638832640,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_007",
+      "source": "ああ。今のアタシなら、キミがどんな行動をしても、\nそれに合わせた反応ができると思う",
+      "target": "Yep. As I am now, I bet I can react to\nwhatever move you throw at me.",
+      "status": "translated",
+      "source_hash": 2713629049,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_008",
+      "source": "というわけで、アタシになにかアクションを\n起こしてほしい！　さぁ、かかってきて！",
+      "target": "So I want you to do something—anything!\nCome on, hit me with your best shot!",
+      "status": "translated",
+      "source_hash": 1886588165,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_009",
+      "source": "（かかってこいって言われても……それじゃあ、\nとりあえず、どこかに触って……）",
+      "target": "(Easy for her to say… All right, for starters,\nI guess I'll try touching somewhere…)",
+      "status": "translated",
+      "source_hash": 3616407812,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_010",
+      "source": "頭を撫でる",
+      "target": "Pat her head",
+      "status": "translated",
+      "source_hash": 1463831002,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_011",
+      "source": "腕を掴む",
+      "target": "Grab her arm",
+      "status": "translated",
+      "source_hash": 546963301,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_012",
+      "source": "その他（タッチ）",
+      "target": "Other (Touch)",
+      "status": "translated",
+      "source_hash": 131612836,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_013",
+      "source": "何もしない・時間切れ",
+      "target": "Do nothing / Time out",
+      "status": "translated",
+      "source_hash": 2186704892,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_014",
+      "source": "玲音は、いつも頑張ってるな。\n本当にすごいよ",
+      "target": "You're always working so hard, Leon.\nIt's honestly amazing.",
+      "status": "translated",
+      "source_hash": 3290604437,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_015",
+      "source": "えへへ♪\nありがとう、プロデューサーさん！",
+      "target": "Ehehe♪\nThank you so much, Producer-san!",
+      "status": "translated",
+      "source_hash": 1143953239,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_016",
+      "source": "アタシ……これから、もっともっと頑張るね♪\nだから、これからも応援よろしく！",
+      "target": "I'm gonna do my very best from now on too♪\nSo please keep cheering for me!",
+      "status": "translated",
+      "source_hash": 1742224295,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_017",
+      "source": "…………ッ！？",
+      "target": "…………?!",
+      "status": "translated",
+      "source_hash": 3498754980,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_018",
+      "source": "……あれ、少し変だったかな？\n元気で明るい人物になりきってみたんだけど",
+      "target": "…Huh, was that a little weird?\nI tried acting like a bright, cheerful idol.",
+      "status": "translated",
+      "source_hash": 3147969135,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_019",
+      "source": "……はっ！　すまん。\n普段の玲音と違いすぎて、混乱してた",
+      "target": "…Ah! Sorry.\nIt was just so unlike you that my brain froze.",
+      "status": "translated",
+      "source_hash": 162854590,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_020",
+      "source": "フフッ、驚いてくれてありがとう。\nアタシも演技した甲斐があるよ",
+      "target": "Hehe, thanks for looking so surprised.\nMakes all that acting worth it!",
+      "status": "translated",
+      "source_hash": 389477915,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_021",
+      "source": "（……とりあえず、玲音の腕を掴んでみるか）",
+      "target": "(…For now, let's try grabbing Leon's arm.)",
+      "status": "translated",
+      "source_hash": 1229598825,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_022",
+      "source": "……せいっ！",
+      "target": "…Hiyah!",
+      "status": "translated",
+      "source_hash": 3801941313,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_023",
+      "source": "アイタタタッ！？",
+      "target": "Ow-ow-ow-ow?!",
+      "status": "translated",
+      "source_hash": 3973915263,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_024",
+      "source": "どうかな？　少し護身術を覚えてみたんだ。\n手加減はしたつもりだけど、腕は痛む？",
+      "target": "How was that? I picked up some self-defense.\nI tried to hold back, so does your arm hurt?",
+      "status": "translated",
+      "source_hash": 3896773861,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_025",
+      "source": "お、驚いたな。一瞬、何をされたのか\nわからなかった……。あ、今は痛みはないぞ",
+      "target": "Th-That startled me. For a second I didn't know\nwhat happened… Oh, it doesn't hurt now.",
+      "status": "translated",
+      "source_hash": 1880847767,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_026",
+      "source": "フフッ、良かった。腕を掴まれた瞬間に、\n手首を捻って、関節技を決めたんだ",
+      "target": "Hehe, good. The instant you grabbed my arm,\nI twisted your wrist into a joint lock.",
+      "status": "translated",
+      "source_hash": 3643550365,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_027",
+      "source": "これなら咄嗟のアクションにも、対応できそうだと\n思ってね！　どうだった？",
+      "target": "I figured this way I could handle anything\nsudden on the fly! What did you think?",
+      "status": "translated",
+      "source_hash": 2349828305,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_028",
+      "source": "そうだな、玲音らしくて格好良かったし、\n見栄えのするリアクションだと思う",
+      "target": "Yeah, it was super cool and totally your style.\nA really impressive reaction, honestly.",
+      "status": "translated",
+      "source_hash": 270633341,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_029",
+      "source": "……覚悟しろ、玲音！\nおりゃぁっ！",
+      "target": "…Brace yourself, Leon!\nHere goes nothing!",
+      "status": "translated",
+      "source_hash": 1895505359,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_030",
+      "source": "きゃぁっ！？　な、何をするんですか！\nいきなり、触るなんて……",
+      "target": "Eek?! Wh-What do you think you're doing?!\nTouching someone out of nowhere like that…",
+      "status": "translated",
+      "source_hash": 1515674218,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_031",
+      "source": "そ、それ以上近づかないでください！\n……大きな声を出しますよ！",
+      "target": "D-Don't come any closer!\n…I'll scream!",
+      "status": "translated",
+      "source_hash": 1593125953,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_032",
+      "source": "わ、悪い。急に触ったりして……。\nどうしたら正解だったんだ……？",
+      "target": "S-Sorry! I shouldn't have touched you…\nWhat was I even supposed to do there…?",
+      "status": "translated",
+      "source_hash": 1789237183,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_033",
+      "source": "……っと、か弱い人物を演じてみたんだけど、\nどうだったかな？",
+      "target": "…And scene! I tried playing a delicate,\ndamsel-in-distress type. How did I do?",
+      "status": "translated",
+      "source_hash": 118217668,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_034",
+      "source": "え、演技だったのか……！？",
+      "target": "W-Wait, that was an act…?!",
+      "status": "translated",
+      "source_hash": 2743274409,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_035",
+      "source": "うん。でも、急に触るのは驚くよ。\nそれから触る場所も考えたほうがいいね",
+      "target": "Yep. Still, touching someone abruptly startles\nthem. And watch where you put your hands too.",
+      "status": "translated",
+      "source_hash": 1358369577,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_036",
+      "source": "まったくもってそのとおりです。\nごめんなさい……",
+      "target": "You are completely right.\nI'm really sorry…",
+      "status": "translated",
+      "source_hash": 3418950225,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_037",
+      "source": "…………えっと……",
+      "target": "………Uh…",
+      "status": "translated",
+      "source_hash": 2561381511,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_038",
+      "source": "おや、どうやらキミがアドリブに弱かったみたいだ。\n急に話を振って悪かったね",
+      "target": "Oh? Looks like you're the one who's weak at\nimprov. Sorry for putting you on the spot.",
+      "status": "translated",
+      "source_hash": 1848334714,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_039",
+      "source": "でも、黙り込んでしまうのは良くないよ。\nこのままじゃキミとの信頼関係に悪影響かな",
+      "target": "Going completely silent isn't great, though.\nKeep that up and it might hurt our trust.",
+      "status": "translated",
+      "source_hash": 1446095574,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_040",
+      "source": "すまん、考えすぎて止まってしまった……。\n俺も玲音を見習って、柔軟な対応を研究しようと思う",
+      "target": "Sorry, I overthought it and froze… I'll\nfollow your lead and study adaptability too.",
+      "status": "translated",
+      "source_hash": 820990517,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_041",
+      "source": "これは……予想外の展開だ。キミまで研究すると\n言い出すなんてね",
+      "target": "Now that's an unexpected twist—hearing that\nyou want to study it too.",
+      "status": "translated",
+      "source_hash": 3514452736,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_042",
+      "source": "その向上心に免じて、今回の対応は水に流すよ。\n信頼関係はこのまま維持だね",
+      "target": "Out of respect for that drive, I'll let this\nslip slide. Our trust stays right where it is.",
+      "status": "translated",
+      "source_hash": 1711228962,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_043",
+      "source": "それにしても……玲音は、本当にいろいろと\n試行錯誤をしているんだな",
+      "target": "Still… you really are putting yourself through\na lot of trial and error, Leon.",
+      "status": "translated",
+      "source_hash": 1802841444,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_044",
+      "source": "フフッ、なんてことはないよ。\nアタシは、やれることをやっているだけなんだ",
+      "target": "Hehe, it's nothing special.\nI'm just doing whatever I can.",
+      "status": "translated",
+      "source_hash": 2548715410,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_045",
+      "source": "また、面白い個性を研究したら、\nその成果を、キミにも見せてあげるね",
+      "target": "Once I research another fun persona,\nI'll show you the results of that one too.",
+      "status": "translated",
+      "source_hash": 382220879,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_046",
+      "source": "それは、楽しみだな。\n期待してるよ",
+      "target": "That sounds great.\nI'll be looking forward to it.",
+      "status": "translated",
+      "source_hash": 3498962067,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_04_00_047",
+      "source": "うん、期待していてくれ！",
+      "target": "Yeah, look forward to it!",
+      "status": "translated",
+      "source_hash": 1671657453,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_001",
+      "source": "（偶然、玲音も海の近くで撮影していたらしく\n会おうということになった……）",
+      "target": "(Turns out Leon happened to be shooting near the\nbeach too, so we decided to meet up…)",
+      "status": "translated",
+      "source_hash": 733773321,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_002",
+      "source": "やあ……待たせてしまったかな、子猫ちゃん？",
+      "target": "Hey there… Did I keep you waiting, kitten?",
+      "status": "translated",
+      "source_hash": 1860010687,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_003",
+      "source": "……今日は、一段と雰囲気を変えてきたな",
+      "target": "…You've really switched up your vibe today.",
+      "status": "translated",
+      "source_hash": 399269613,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_004",
+      "source": "フフッ、よくわかったね。\n新しいキャラ付けを試してみたんだ",
+      "target": "Hehe, good eye.\nI'm trying out a new persona.",
+      "status": "translated",
+      "source_hash": 2710596145,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_005",
+      "source": "キミが思ったより、驚いてはくれなかったけど……。\nアタシには似合わなかった？",
+      "target": "You didn't look as surprised as I expected…\nDoes it not suit me?",
+      "status": "translated",
+      "source_hash": 8502332,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_006",
+      "source": "そんなことはないぞ。\nただ……子猫ちゃんなんて、初めて言われたな",
+      "target": "No, that's not it. It's just…\nnobody's ever called me \"kitten\" before.",
+      "status": "translated",
+      "source_hash": 1360726272,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_007",
+      "source": "確かにキミは子猫ちゃん、という感じではないか。\nもう少し使い方を考えたほうがいいね",
+      "target": "True, you don't really strike me as a \"kitten.\"\nI probably need to rethink how I use that line.",
+      "status": "translated",
+      "source_hash": 42270371,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_008",
+      "source": "ちなみに……さっきのような状況なら、\nどんな言葉がいい？",
+      "target": "By the way… in a moment like just now,\nwhat should I call you instead?",
+      "status": "translated",
+      "source_hash": 1153681704,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_009",
+      "source": "子猫ちゃんに代わる、適切な言葉か。\nそうだな、あえて言うなら……",
+      "target": "A fitting replacement for \"kitten,\" huh.\nWell, if I had to pick one…",
+      "status": "translated",
+      "source_hash": 1363068892,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_010",
+      "source": "セニョール",
+      "target": "Señor",
+      "status": "translated",
+      "source_hash": 1283473678,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_011",
+      "source": "王子様",
+      "target": "My Prince",
+      "status": "translated",
+      "source_hash": 3713144353,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_012",
+      "source": "ダーリン",
+      "target": "Darling",
+      "status": "translated",
+      "source_hash": 834263329,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_013",
+      "source": "セニョール、なんてどうだ？\nスペイン語だし、雰囲気がある",
+      "target": "How about \"Señor\"?\nIt's Spanish, so it's got a lot of flair.",
+      "status": "translated",
+      "source_hash": 2889072146,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_014",
+      "source": "セニョール、か。\n……セニョール、キミのために歌を届けに来たよ",
+      "target": "Señor, huh.\n…Señor, I've come to bring you a song.",
+      "status": "translated",
+      "source_hash": 3691092338,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_015",
+      "source": "さすが玲音だな。その挨拶がキザじゃなく、\nむしろサマになるなんて……！",
+      "target": "Leave it to you, Leon. Somehow you pull off\na line like that without sounding cheesy…!",
+      "status": "translated",
+      "source_hash": 2622216799,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_016",
+      "source": "フフ、そうかな？　でも……うん、いいね！\nこっちのほうが、アタシらしい挨拶な気がするよ",
+      "target": "Hehe, you think so? Yeah… I like it!\nThis feels much more like my kind of greeting.",
+      "status": "translated",
+      "source_hash": 1486780720,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_017",
+      "source": "せっかくだから、これからも時々使っていこうかな？",
+      "target": "Since you suggested it, maybe I'll drop it\ninto conversation every now and then?",
+      "status": "translated",
+      "source_hash": 4236792662,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_018",
+      "source": "王子様、とかかな？",
+      "target": "Maybe something like \"my prince\"?",
+      "status": "translated",
+      "source_hash": 3550249875,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_019",
+      "source": "王子様か……。\n少し試してみようか！",
+      "target": "My prince, huh…\nLet's give it a shot!",
+      "status": "translated",
+      "source_hash": 1754975947,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_020",
+      "source": "アタシの王子様、今日はキミだけに会いに来た。\n……こんな感じかな？",
+      "target": "My prince, today I came solely to see you.\n…Something like that?",
+      "status": "translated",
+      "source_hash": 1924573701,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_021",
+      "source": "わ、悪い、玲音がかっこよすぎて、\n少し恥ずかしくなった……！",
+      "target": "S-Sorry, you looked way too cool saying that,\nit actually made me blush…!",
+      "status": "translated",
+      "source_hash": 3286371156,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_022",
+      "source": "あれ、恥ずかしがらせるのは本意じゃないし……。\n別の言葉にしてみようかな",
+      "target": "Oh, making you embarrassed wasn't the goal…\nLet's try a different phrase instead.",
+      "status": "translated",
+      "source_hash": 1178334470,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_023",
+      "source": "……ダーリンって、どうだ？\n玲音にダーリンって呼ばれるのは、新鮮な気がする",
+      "target": "…How about \"darling\"? Hearing you call me\ndarling feels pretty fresh.",
+      "status": "translated",
+      "source_hash": 2707979102,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_024",
+      "source": "どうしたんだい、ダーリン。\nそんなにアタシの声が、聞きたくなったのかな？",
+      "target": "What's the matter, darling?\nDid you miss the sound of my voice that badly?",
+      "status": "translated",
+      "source_hash": 1542910727,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_025",
+      "source": "……これは、あんまりしっくりこないかな。\nどちらかというと……恋人同士の会話みたいだ",
+      "target": "…Hmm, this one doesn't quite click for me.\nIt sounds more like… two lovers talking.",
+      "status": "translated",
+      "source_hash": 3283104593,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_026",
+      "source": "そ、そうだな。\nすまん、忘れてくれ……！",
+      "target": "Y-You're right.\nForget I said anything…!",
+      "status": "translated",
+      "source_hash": 3836842660,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_027",
+      "source": "うーん。……自分でも答えておいてなんだけど、\n玲音の言う個性って、この方向でいいのか……？",
+      "target": "Hmm… I know I'm the one who answered, but is\nthis really the right path for your identity?",
+      "status": "translated",
+      "source_hash": 691496958,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_028",
+      "source": "キミから見ても、そう感じるかい？\n実はアタシも、あんまりしっくりきていなかったんだ",
+      "target": "You feel that way too?\nHonestly, none of it has felt quite right to me.",
+      "status": "translated",
+      "source_hash": 3492434983,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_029",
+      "source": "プロデューサーとして見ても、玲音は元から十分\n魅力的だし、変に個性を盛る必要はないと思うぞ",
+      "target": "Even as a Producer, I think you're already\nmagnetic as is—you don't need forced gimmicks.",
+      "status": "translated",
+      "source_hash": 1818418581,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_030",
+      "source": "ありがとう。けれど、それでは現状から\n何も変わらないことになってしまう……",
+      "target": "Thank you. Still, if I just leave things as they\nare, nothing changes from where I stand now…",
+      "status": "translated",
+      "source_hash": 3226461634,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_031",
+      "source": "今のままでは、アタシの目指す高みには、\n辿り着けないんだ。どうしたものかな……",
+      "target": "As I am right now, I can't reach the heights\nI'm aiming for. What should I do…?",
+      "status": "translated",
+      "source_hash": 586537104,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_032",
+      "source": "……新しい個性を付け加えるんじゃなくて、もう少し\n日常の中でヒントを探したほうがいいんじゃないか？",
+      "target": "…Instead of tacking on a brand-new persona,\nwhy not look for hints in your everyday life?",
+      "status": "translated",
+      "source_hash": 390541919,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_033",
+      "source": "日常の中でヒントを見つける、か……。\n新鮮味が足りなくはないかな？",
+      "target": "Find hints in everyday life, huh…\nWouldn't that lack a fresh spark?",
+      "status": "translated",
+      "source_hash": 2395082905,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_034",
+      "source": "玲音にとっては当たり前のことでも、\n他の人にとっては新鮮なものはありそうだけどな",
+      "target": "Things that feel completely ordinary to you\nmight look brand new to everyone else.",
+      "status": "translated",
+      "source_hash": 147859975,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_035",
+      "source": "例えば、普段の行動や趣味とか。それなら、\nプライベートにヒントがあるかもしれないぞ",
+      "target": "Like your daily habits or hobbies. There might\nbe great clues hidden in your private life.",
+      "status": "translated",
+      "source_hash": 2784652741,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_036",
+      "source": "なるほど……。アタシのプライベートか……。\nうん、その方面から考えるのもアリだね",
+      "target": "I see… My private life, huh…\nYeah, looking from that angle might work.",
+      "status": "translated",
+      "source_hash": 1569475736,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_037",
+      "source": "ありがとう！\nまた、新しい発見があったよ",
+      "target": "Thank you!\nYou've given me another fresh insight.",
+      "status": "translated",
+      "source_hash": 3467199507,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_038",
+      "source": "そうと決まれば、キミにもサポートのために、\nアタシのプライベートを知ってもらうべきだね",
+      "target": "Then it's settled—if you're going to support me,\nyou ought to get to know my private side too.",
+      "status": "translated",
+      "source_hash": 1937370060,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_039",
+      "source": "玲音のプライベートか……わかった。\n俺でよければ付き合うよ",
+      "target": "Your private life… Got it.\nIf you don't mind having me along, I'm in.",
+      "status": "translated",
+      "source_hash": 2807211132,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_040",
+      "source": "フフッ、じゃあ、こちらから連絡するよ。\n都合をつけて、向かおうじゃないか！",
+      "target": "Hehe, then I'll contact you soon.\nLet's clear our schedules and head out!",
+      "status": "translated",
+      "source_hash": 2210611795,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_05_00_041",
+      "source": "（玲音のプライベートって一体……？）",
+      "target": "(Just what is Leon's private life like…?)",
+      "status": "translated",
+      "source_hash": 2582683078,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_001",
+      "source": "（玲音のプライベートに付き合って、\nお寺に来たが……）",
+      "target": "(I tagged along on Leon's day off,\nand we ended up at a temple…)",
+      "status": "translated",
+      "source_hash": 673963704,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_002",
+      "source": "立派なお寺だな。\nここには、よく来るのか？",
+      "target": "What an impressive temple.\nDo you come here often?",
+      "status": "translated",
+      "source_hash": 739121187,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_003",
+      "source": "たまにね。美しい境内や庭園を眺めながら、\n座禅をすることがあるんだ",
+      "target": "Now and then. I like taking in the grounds and\ngarden while doing zazen meditation.",
+      "status": "translated",
+      "source_hash": 3206972854,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_004",
+      "source": "今日はキミにも、\n座禅を体験してもらおうと思ってね",
+      "target": "Today, I thought I'd have you experience\nzazen for yourself too.",
+      "status": "translated",
+      "source_hash": 2441817568,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_005",
+      "source": "へえ。玲音が座禅に興味があったなんて、\n全然知らなかったよ",
+      "target": "Huh. I had no idea you were into\nzazen meditation, Leon.",
+      "status": "translated",
+      "source_hash": 418958177,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_006",
+      "source": "あまり言っていないからね。でも、静かな場所で\n無我の境地に至り、自分の思考や行動を客観視する",
+      "target": "I don't talk about it much. In a quiet place,\nclear your mind and look at yourself calmly.",
+      "status": "translated",
+      "source_hash": 2105859212,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_007",
+      "source": "そうすることで、今自分に何が必要なのか……。\n再認識することができるんだ",
+      "target": "Doing that helps me rediscover\nwhat I truly need right now…",
+      "status": "translated",
+      "source_hash": 2764613381,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_008",
+      "source": "なるほど……。玲音にとって大切な時間なんだな。\nよし、さっそくやってみるか！",
+      "target": "I see… So this is really precious time\nfor you. All right, let's give it a try!",
+      "status": "translated",
+      "source_hash": 1998139387,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_009",
+      "source": "……ふう、おしまいかな。\n静かでとても充実した時間を過ごせたよ",
+      "target": "…Phew, I think that's good for today.\nThat was quiet and deeply fulfilling.",
+      "status": "translated",
+      "source_hash": 574743481,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_010",
+      "source": "すごい集中力だったな。\n今の玲音に必要なものは見えたのか？",
+      "target": "Your focus was incredible.\nDid you figure out what you need right now?",
+      "status": "translated",
+      "source_hash": 1221203335,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_011",
+      "source": "うん、そうだね……見えたよ。\nさて、私に必要なものはなんだと思う？",
+      "target": "Yeah, I did… I see it clearly.\nNow, what do you think it is that I need?",
+      "status": "translated",
+      "source_hash": 1232202792,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_012",
+      "source": "今の玲音に必要なものは……",
+      "target": "What Leon needs right now is…",
+      "status": "translated",
+      "source_hash": 4257441355,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_013",
+      "source": "研究の時間",
+      "target": "Time for research",
+      "status": "translated",
+      "source_hash": 63923729,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_014",
+      "source": "美味しいご飯",
+      "target": "A delicious meal",
+      "status": "translated",
+      "source_hash": 3444007905,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_015",
+      "source": "逞しい筋肉",
+      "target": "Rock-solid muscles",
+      "status": "translated",
+      "source_hash": 1984722589,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_016",
+      "source": "個性の研究をする時間、が一番必要なんじゃないか？",
+      "target": "Time to research your individuality—\nisn't that what you need most?",
+      "status": "translated",
+      "source_hash": 2095654428,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_017",
+      "source": "フフ、その通りだよ。でも、こうしてキミと\n研究のために座禅する時間ができて嬉しいな",
+      "target": "Hehe, spot on. Still, having this time to do\nzazen together for our research makes me happy.",
+      "status": "translated",
+      "source_hash": 896535219,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_018",
+      "source": "そう言ってもらえると、俺も来た甲斐があるよ",
+      "target": "Hearing you say that makes coming here worth it.",
+      "status": "translated",
+      "source_hash": 1428113927,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_019",
+      "source": "これからもアタシのサポートをお願いするよ！\nもちろん、研究もね",
+      "target": "Keep supporting me from here on out too!\nAnd of course, with my research as well.",
+      "status": "translated",
+      "source_hash": 4073254711,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_020",
+      "source": "美味しいご飯……だな。そろそろお昼ごはんを、\n食べたいんじゃないか？　俺は食べたい！",
+      "target": "A delicious meal… right? Aren't you\nabout ready for lunch? Because I sure am!",
+      "status": "translated",
+      "source_hash": 3706747474,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_021",
+      "source": "あははっ、確かにお腹が空いたね。\nそれに、美味しい食事はいつだって必要だ",
+      "target": "Ahaha, I really did work up an appetite.\nBesides, good food is always essential.",
+      "status": "translated",
+      "source_hash": 3082760988,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_022",
+      "source": "うん、それならキミの期待を裏切らないぐらい、\n美味しいお店に食べに行こう！",
+      "target": "Right, then let's go somewhere so delicious\nI guarantee it won't disappoint!",
+      "status": "translated",
+      "source_hash": 3248456537,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_023",
+      "source": "逞しい筋肉だな！\nどんな苦境も乗り越える、屈強な体が必要だ！",
+      "target": "Rock-solid muscles! You need a tough physique\nthat can power through any hardship!",
+      "status": "translated",
+      "source_hash": 3255661419,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_024",
+      "source": "筋肉は確かに必要だけど……逞しさや屈強さより、\nしなやかな筋肉の方が必要かな？",
+      "target": "Muscle is important, sure… though for me,\nsupple muscle matters more than sheer bulk.",
+      "status": "translated",
+      "source_hash": 4141127763,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_025",
+      "source": "た、確かにアイドルならしなやかな筋肉の方が\nちょうどいいよな……！",
+      "target": "T-True, for an idol, lean and supple muscle\nis definitely a much better fit…!",
+      "status": "translated",
+      "source_hash": 2951810345,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_026",
+      "source": "それにしても、今日は素晴らしい体験ができたよ。\n玲音、誘ってくれてありがとう",
+      "target": "Even so, today was an amazing experience.\nThanks for inviting me, Leon.",
+      "status": "translated",
+      "source_hash": 2336885539,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_027",
+      "source": "キミも気に入ってもらえたようだね。\n安心したよ",
+      "target": "Looks like you enjoyed it too.\nI'm glad to hear it.",
+      "status": "translated",
+      "source_hash": 3990154585,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_028",
+      "source": "ああ、とてもリラックスできた。\n座禅が、こんなにも効果があるなんてな",
+      "target": "Yeah, it was super relaxing.\nI had no idea zazen could feel this refreshing.",
+      "status": "translated",
+      "source_hash": 3691456241,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_029",
+      "source": "実際に体験してみると、よくわかるだろう？\nたまには家でも、やってみるといいよ",
+      "target": "It makes total sense once you try it, right?\nYou should give it a try at home sometimes too.",
+      "status": "translated",
+      "source_hash": 3956297367,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_030",
+      "source": "……そうだ、今日付き合ってくれたお礼を、\nまだ言っていなかったね",
+      "target": "…Oh, I haven't even thanked you yet\nfor coming along with me today.",
+      "status": "translated",
+      "source_hash": 1685299909,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_031",
+      "source": "ありがとう。キミが付き合ってくれたおかげで、\nいつもより充実したオフを、過ごすことができた！",
+      "target": "Thank you. Having you join me made this day off\neven more fulfilling than usual!",
+      "status": "translated",
+      "source_hash": 872930204,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_032",
+      "source": "キミさえよければ、またオフに会える？\n座禅でも、そうでなくても",
+      "target": "If you're up for it, can we hang out on\na day off again? Zazen or anything else.",
+      "status": "translated",
+      "source_hash": 1190366703,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_033",
+      "source": "ああ、もちろんだ。\n今日のお礼に、今度は俺からも誘うよ",
+      "target": "Yeah, of course.\nTo return the favor, I'll invite you next time.",
+      "status": "translated",
+      "source_hash": 283745380,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_06_00_034",
+      "source": "フフッ、それは楽しみだね。\n連絡……待っているよ！",
+      "target": "Hehe, I'll look forward to that.\nI'll be waiting to hear from you!",
+      "status": "translated",
+      "source_hash": 2857930816,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_001",
+      "source": "（約束通り、今度は俺が玲音を誘って、\nゲームセンターにやってきた）",
+      "target": "(Keeping my promise, I invited Leon out\nthis time, and brought her to an arcade.)",
+      "status": "translated",
+      "source_hash": 2655383646,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_002",
+      "source": "へぇ……意外だね。\nキミは、ゲームが好きなのかい？",
+      "target": "Whoa… I didn't expect this.\nAre you into video games?",
+      "status": "translated",
+      "source_hash": 3324210020,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_003",
+      "source": "玲音はあまり来なさそうだから、誘ってみたんだ",
+      "target": "I figured you rarely visit places like this,\nso I thought I'd invite you.",
+      "status": "translated",
+      "source_hash": 3633746582,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_004",
+      "source": "なるほど。色々知りたいと言っていた\nアタシのために、場所を考えてくれたんだね",
+      "target": "Ah. You picked this spot for me because I said\nI wanted to learn about all kinds of new things.",
+      "status": "translated",
+      "source_hash": 1673787227,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_005",
+      "source": "……言われてみると、ゲームセンターには、\nあまり縁がなかったかもしれない",
+      "target": "…Now that you mention it, I haven't had much\nreason to visit an arcade before.",
+      "status": "translated",
+      "source_hash": 2367369566,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_006",
+      "source": "見識を広げるいいチャンスだね！\n個性についても、なにか参考になるかもしれないし",
+      "target": "This is a great chance to broaden my horizons!\nMight even give me ideas for my individuality.",
+      "status": "translated",
+      "source_hash": 2996640914,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_007",
+      "source": "それなら良かった。\n早速ゲームで遊んでみるのはどうだ？",
+      "target": "I'm glad to hear that.\nHow about we jump right in and play a game?",
+      "status": "translated",
+      "source_hash": 2720663716,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_008",
+      "source": "フフ、そうだね、早く遊ぼうじゃないか！\nまずは、キミのオススメを教えてほしい",
+      "target": "Hehe, yes, let's play!\nFirst, tell me what you recommend.",
+      "status": "translated",
+      "source_hash": 348465051,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_009",
+      "source": "玲音におすすめのゲームか。\nそうだな……",
+      "target": "A game to recommend to Leon, huh.\nLet's see…",
+      "status": "translated",
+      "source_hash": 3243133272,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_010",
+      "source": "写真シール機",
+      "target": "Photo sticker booth",
+      "status": "translated",
+      "source_hash": 2801289570,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_011",
+      "source": "シューティング\nゲーム",
+      "target": "Shooting game",
+      "status": "translated",
+      "source_hash": 643986368,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_012",
+      "source": "プライズゲーム",
+      "target": "Prize game",
+      "status": "translated",
+      "source_hash": 3538799279,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_013",
+      "source": "リズムゲーム",
+      "target": "Rhythm game",
+      "status": "translated",
+      "source_hash": 651975416,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_014",
+      "source": "ゲームではないけど……せっかくだから、\n写真シールを作るのはどうだ？",
+      "target": "It's not quite a game, but since we're here,\nhow about taking photo stickers?",
+      "status": "translated",
+      "source_hash": 2212980496,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_015",
+      "source": "それはいい考えだね！\nアタシも一度やってみたかったんだ",
+      "target": "What a great idea!\nI've always wanted to try one of these.",
+      "status": "translated",
+      "source_hash": 61074008,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_016",
+      "source": "玲音、撮ったことがなかったのか。\nそれなら一緒に挑戦してみよう",
+      "target": "You've never taken them before, Leon?\nThen let's give it a shot together.",
+      "status": "translated",
+      "source_hash": 722625140,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_017",
+      "source": "フフッ、すごく面白そう！\n今日はキミとゲームセンターに来た記念日だね",
+      "target": "Hehe, this looks like a blast!\nIt'll be a great keepsake of our arcade trip.",
+      "status": "translated",
+      "source_hash": 3838399733,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_018",
+      "source": "きっと素敵な思い出が残せるだろう！",
+      "target": "I'm sure we'll make some wonderful memories!",
+      "status": "translated",
+      "source_hash": 2360383740,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_019",
+      "source": "（その後、玲音と一緒に何枚も写真を撮った。\n気に入ってくれたみたいで良かった……！）",
+      "target": "(After that, Leon and I took tons of photos.\nI'm glad she seemed to love it…!)",
+      "status": "translated",
+      "source_hash": 3291850072,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_020",
+      "source": "シューティングゲームにしよう！",
+      "target": "Let's go with the shooting game!",
+      "status": "translated",
+      "source_hash": 1047201640,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_021",
+      "source": "なるほど、この銃でゾンビを倒せばいいんだね。\nなんだか血が騒ぐよ！",
+      "target": "Got it—I just blast the zombies with this gun,\nright? Somehow my blood's already pumping!",
+      "status": "translated",
+      "source_hash": 2085822759,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_022",
+      "source": "協力して、このゲームをクリアしよう。\nサポートはキミに任せた！",
+      "target": "Let's team up and clear this game.\nI'm counting on your backup!",
+      "status": "translated",
+      "source_hash": 3400079029,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_023",
+      "source": "ああ、任せてくれ！",
+      "target": "Yeah, leave it to me!",
+      "status": "translated",
+      "source_hash": 57990628,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_024",
+      "source": "（その後、シューティングゲームは予想以上に\n盛り上がり、玲音はとても楽しそうだった……！）",
+      "target": "(The shooting game got way more intense than I\nexpected, and Leon looked like she had a blast!)",
+      "status": "translated",
+      "source_hash": 2207734279,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_025",
+      "source": "やっぱりプライズゲームかな。\nお菓子を狙ってみないか？",
+      "target": "Gotta be a prize game.\nWant to try winning some snacks?",
+      "status": "translated",
+      "source_hash": 2747553462,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_026",
+      "source": "なるほど、景品を取るゲームだね。\n……なかなか難しそうだけど、面白そうだ！",
+      "target": "I see—a game where you win prizes.\n…Looks pretty tricky, and super fun!",
+      "status": "translated",
+      "source_hash": 3701872288,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_027",
+      "source": "あのクッキーを狙ってみよう。\nアタシは絶対に、クッキーを手に入れてみせる！",
+      "target": "Let's aim for those cookies.\nI am getting those cookies no matter what!",
+      "status": "translated",
+      "source_hash": 3555529939,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_028",
+      "source": "おかしいな、もう少しでクッキーがとれそうなのに\nなかなか取れない……もう１回やろう！",
+      "target": "Weird, I'm so close to grabbing them, yet they\nkeep slipping… One more try!",
+      "status": "translated",
+      "source_hash": 2292599620,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_029",
+      "source": "（お金を投入するのは３回目だ。玲音が時間とお金を\nつぎ込み過ぎないよう、俺が止めよう……！）",
+      "target": "(That's her third try already. I'd better stop\nher before she sinks too much time and money!)",
+      "status": "translated",
+      "source_hash": 3452514772,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_030",
+      "source": "そうだな。玲音なら、\nリズムゲームが得意なんじゃないか？",
+      "target": "Let's see. You'd probably be a natural\nat the rhythm game, right, Leon?",
+      "status": "translated",
+      "source_hash": 722940912,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_031",
+      "source": "リズムゲームか……。\nうん、やってみよう！",
+      "target": "A rhythm game, huh…\nSure, let's give it a go!",
+      "status": "translated",
+      "source_hash": 3931740483,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_032",
+      "source": "（さ、さすが世界のトップアイドル！\n玲音が上手すぎて……人が集まってきてしまったぞ）",
+      "target": "(A world-class top idol, no kidding!\nShe's so good… a crowd's starting to gather!)",
+      "status": "translated",
+      "source_hash": 3445983880,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_033",
+      "source": "ねえ、あのリズムゲームがすっごく上手な人って、\nもしかして……玲音じゃない？",
+      "target": "Hey, that girl who's crazy good at the rhythm\ngame… Wait, isn't that Leon?",
+      "status": "translated",
+      "source_hash": 424751521,
+      "speaker": "お客さん"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_034",
+      "source": "あれ、気づかれてしまったみたいだね",
+      "target": "Uh-oh, looks like they spotted me.",
+      "status": "translated",
+      "source_hash": 499974749,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_035",
+      "source": "（その後、慌ててプレイを中断し、玲音と一緒に\n一旦その場を離れることになった……）",
+      "target": "(We hurriedly cut the game short and slipped\naway from the crowd together…)",
+      "status": "translated",
+      "source_hash": 4070686546,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_036",
+      "source": "……玲音、どうだった？\nゲームセンターは気に入ったか？",
+      "target": "…So, Leon, what did you think?\nDid you like the arcade?",
+      "status": "translated",
+      "source_hash": 1244508170,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_037",
+      "source": "ああ、もちろん！\nこんなに楽しい場所だとは思わなかったよ",
+      "target": "Yes, of course!\nI had no idea a place could be this much fun.",
+      "status": "translated",
+      "source_hash": 2799544530,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_038",
+      "source": "これからも遊びに来たくなったな。\nまたキミに、付き合ってほしいくらいには！",
+      "target": "I already want to come back again.\nEnough that I'd love to bring you next time too!",
+      "status": "translated",
+      "source_hash": 3185639017,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_039",
+      "source": "ははっ、喜んでもらえて、よかったよ",
+      "target": "Haha, I'm really glad you enjoyed it.",
+      "status": "translated",
+      "source_hash": 3633824270,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_040",
+      "source": "ああ、大満足だよ。……そうだ、\n次はあのコインゲームを、やってみない？",
+      "target": "Yeah, I'm thrilled. …Hey, want to try that\ncoin game over there next?",
+      "status": "translated",
+      "source_hash": 1134341825,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_041",
+      "source": "構わないけど、少し休憩した方がいいんじゃないか？\nさっきから、ずっと遊びっぱなしだろ？",
+      "target": "I don't mind, though shouldn't we take a\nbreather first? You've been playing nonstop.",
+      "status": "translated",
+      "source_hash": 3686323480,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_042",
+      "source": "ありがとう。でも、大丈夫。\nこう見えても、体力には自信がある方なんだ",
+      "target": "Thanks, but I'm fine. Believe it or not,\nmy stamina's one of my strong points.",
+      "status": "translated",
+      "source_hash": 2059592019,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_043",
+      "source": "せっかくのキミと楽しむ時間だし、\n今日は思う存分遊びたいんだ",
+      "target": "We finally got a day to have fun together,\nso I want to play to my heart's content.",
+      "status": "translated",
+      "source_hash": 3649503051,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_044",
+      "source": "……わかった。\nそういうことなら、とことん遊ぼう！",
+      "target": "…All right, got it.\nIf you say so, let's play till we drop!",
+      "status": "translated",
+      "source_hash": 758136755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_045",
+      "source": "フフッ、ありがとう。キミなら、\nそう言ってくれると信じていたよ",
+      "target": "Hehe, thank you.\nI knew I could count on you to say that.",
+      "status": "translated",
+      "source_hash": 3387749646,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_07_00_046",
+      "source": "今日は時間を忘れて、一緒に\nゲームセンターで遊びつくそう！",
+      "target": "Let's forget the clock today and play our\nhearts out at the arcade together!",
+      "status": "translated",
+      "source_hash": 2293354562,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_001",
+      "source": "（玲音から呼び出されてカフェに来てみたが……）",
+      "target": "(Leon called me out to a cafe, but…)",
+      "status": "translated",
+      "source_hash": 2496016893,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_002",
+      "source": "あっ、キミ、こっちだにゃん。\nやっと来たにゃん！",
+      "target": "Oh, over here, meow.\nYou finally made it, meow!",
+      "status": "translated",
+      "source_hash": 1828552079,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_003",
+      "source": "あ、プロデューサーさん、\nグリュース・ゴットだにゃん♪",
+      "target": "Oh, Producer-san,\nGrüß Gott, meow♪",
+      "status": "translated",
+      "source_hash": 2913503269,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_004",
+      "source": "ちょっと、遅いわよ！\n……お、遅い……にゃん……",
+      "target": "Hey, you're late!\n…Y-You're late… meow…",
+      "status": "translated",
+      "source_hash": 941521406,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_005",
+      "source": "……ま、待たせた……にゃん？",
+      "target": "…S-Sorry for the wait… meow?",
+      "status": "translated",
+      "source_hash": 2085807671,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_006",
+      "source": "亜夜、恥ずかしがっては、ダメだにゃん。\nもっと自信を持って、胸を張るのにゃん",
+      "target": "Aya, you mustn't get shy, meow.\nBe more confident and hold your head high, meow.",
+      "status": "translated",
+      "source_hash": 930680516,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_007",
+      "source": "で、でも……やっぱり、恥ずかしい……。\nにゃ、にゃん……",
+      "target": "B-But… it's still so embarrassing…\nM-Meow…",
+      "status": "translated",
+      "source_hash": 1942100564,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_008",
+      "source": "ちょ、ちょっと待ってくれ！\n……どういう状況なんだ？",
+      "target": "H-Hold on a second!\n…What is going on here?",
+      "status": "translated",
+      "source_hash": 423238389,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_009",
+      "source": "実は、個性の研究をする中で、特徴的な語尾を\nつけるのはどうか、と詩花が言ってくれたにゃん",
+      "target": "Actually, while researching individuality, Shika\nsuggested trying a signature catchphrase, meow.",
+      "status": "translated",
+      "source_hash": 4128193963,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_010",
+      "source": "キミがくれたアドバイスとは違うけど、試してみよう\nと思ったんだにゃん。まずは猫の語尾からにゃん",
+      "target": "It's not what you advised, but I had to try it,\nmeow. Starting with a cat catchphrase, meow.",
+      "status": "translated",
+      "source_hash": 3776613176,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_011",
+      "source": "はい！　せっかくなので、みんなで語尾を\n変えてみよう、という話になったんですにゃん",
+      "target": "Yes! Since we were at it, we decided we'd all\ntry changing how we end our sentences, meow!",
+      "status": "translated",
+      "source_hash": 2376619315,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_012",
+      "source": "あ、あたしは断ったのよ！\nちょっと恥ずかしいし……！",
+      "target": "I-I said no at first!\nIt's way too embarrassing…!",
+      "status": "translated",
+      "source_hash": 1336020197,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_013",
+      "source": "だ、だけど……玲音さんと詩花さんがやるのに、\nあたしだけやらないなんて……できない、にゃん……",
+      "target": "B-But… with Leon-san and Shika-san doing it,\nI couldn't be the only one not to… meow…",
+      "status": "translated",
+      "source_hash": 101287440,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_014",
+      "source": "ふふふっ、大丈夫！\nちゃーんと、可愛いよ、にゃん♪",
+      "target": "Hehehe, don't worry!\nYou sound super cute, meow♪",
+      "status": "translated",
+      "source_hash": 3167709153,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_015",
+      "source": "なるほど……そういうことだったのか。\n突然のことで焦ったよ……",
+      "target": "I see… So that's what this is.\nIt was so sudden I panicked a little…",
+      "status": "translated",
+      "source_hash": 48258234,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_016",
+      "source": "みんな、とてもいい感じだと思うにゃん。\nキミもそう思うにゃん？",
+      "target": "I think everyone sounds great, meow.\nDon't you think so too, meow?",
+      "status": "translated",
+      "source_hash": 1982262680,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_017",
+      "source": "そ、そうだな。\nみんな似合っていると思うぞ",
+      "target": "Y-Yeah, I guess.\nIt actually suits all of you.",
+      "status": "translated",
+      "source_hash": 3177513544,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_018",
+      "source": "ちょっと！　本当にそう思ってるの？\n顔がにやけてるわよ！",
+      "target": "Hey! Do you really mean that?\nYou've got a huge grin on your face!",
+      "status": "translated",
+      "source_hash": 1292074150,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_019",
+      "source": "ダメだよ、亜夜にゃん。\nちゃんと語尾には気をつけないと、にゃん",
+      "target": "Uh-uh, Aya-mew.\nYou can't forget your catchphrase, meow.",
+      "status": "translated",
+      "source_hash": 1372757068,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_020",
+      "source": "亜夜にゃん！？\nな、なんですかその呼び方！",
+      "target": "Aya-mew?!\nWh-What kind of nickname is that?!",
+      "status": "translated",
+      "source_hash": 158149941,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_021",
+      "source": "あれ？　ダメだったにゃん？\nかわいいと思うんだけど……にゃん",
+      "target": "Huh? You don't like it, meow?\nI think it's adorable, though… meow.",
+      "status": "translated",
+      "source_hash": 3743844883,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_022",
+      "source": "え？　い、イヤというわけではないですけど……\nこれを続けるのは、ちょっと……にゃん……",
+      "target": "Eh? I-It's not that I hate it, but…\nkeeping this up is a little… meow…",
+      "status": "translated",
+      "source_hash": 3403714783,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_023",
+      "source": "……や、やっぱりダメです……！\nあたしには恥ずかしすぎます……！",
+      "target": "…N-Nope, I can't do it after all…!\nThis is way too embarrassing for me…!",
+      "status": "translated",
+      "source_hash": 744237561,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_024",
+      "source": "難しいにゃん？\n……いいアイディアだと思ったんだけどにゃあ",
+      "target": "Too tough, meow?\n…I thought it was a good idea, though, meow.",
+      "status": "translated",
+      "source_hash": 3041284908,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_025",
+      "source": "あの、玲音さん、提案したのは私なんですけど……。\n少し、話しにくいですね",
+      "target": "Um, Leon-san, I know I'm the one who suggested\nit… but it is a little hard to talk like this.",
+      "status": "translated",
+      "source_hash": 2404736820,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_026",
+      "source": "それに……にゃんと言うのは、\nあまり、斬新ではないと思います",
+      "target": "Besides… ending sentences with \"meow\"\nisn't really all that original, I think.",
+      "status": "translated",
+      "source_hash": 2324531274,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_027",
+      "source": "あ、確かに、猫や犬は鉄板だよね。\nそういう衣装も、よく見かけるし……",
+      "target": "Ah, true—cats and dogs are pretty classic.\nYou see outfits like that all the time, too…",
+      "status": "translated",
+      "source_hash": 3904398213,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_028",
+      "source": "それもそうだね。\nねえキミ、他に語尾で個性を出す案はないかな？",
+      "target": "Fair point. Hey, do you have any other ideas\nfor standing out through speech quirks?",
+      "status": "translated",
+      "source_hash": 584380305,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_029",
+      "source": "語尾で個性を出す方法、か……。\nうーん、そうだな……",
+      "target": "Standing out through speech quirks, huh…\nHmm, let's see…",
+      "status": "translated",
+      "source_hash": 3662983903,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_030",
+      "source": "侍の喋り方",
+      "target": "Speak like a samurai",
+      "status": "translated",
+      "source_hash": 1438970628,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_031",
+      "source": "魚っぽく喋る",
+      "target": "Talk like a fish",
+      "status": "translated",
+      "source_hash": 688404957,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_032",
+      "source": "業界用語を使う",
+      "target": "Use showbiz slang",
+      "status": "translated",
+      "source_hash": 3834049296,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_033",
+      "source": "侍っぽい喋り方とかどうだろう？\n海外でも人気があるし、いいんじゃないかな？",
+      "target": "How about speaking like a samurai?\nThey're popular overseas too, so it might work!",
+      "status": "translated",
+      "source_hash": 3407138862,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_034",
+      "source": "侍……確かに、これなら特徴的でござる。\nアタシたちの活躍を、世界に発信するでござる！",
+      "target": "A samurai… Verily, this doth stand out!\nWe shall herald our deeds worldwide, forsooth!",
+      "status": "translated",
+      "source_hash": 3917899343,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_035",
+      "source": "って……感じでどうかな？",
+      "target": "…Something like that, maybe?",
+      "status": "translated",
+      "source_hash": 1866638497,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_036",
+      "source": "玲音だからカッコいいけど、アイドルには少し\n独特すぎたな……。あまり役に立たなくて、すまない",
+      "target": "You make it sound cool, Leon, but it's a bit too\nquirky for an idol… Sorry I wasn't much help.",
+      "status": "translated",
+      "source_hash": 2886487110,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_037",
+      "source": "いや、そんなことはないよ。キミの提案は、\nいつもユニークで、アタシを楽しませてくれる！",
+      "target": "No, not at all. Your suggestions are\nalways unique and keep things fun for me!",
+      "status": "translated",
+      "source_hash": 2235116091,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_038",
+      "source": "他にも色々アイディアはある？\nあるなら、聞かせてほしいな！",
+      "target": "Got any other ideas?\nIf you do, I'd love to hear them!",
+      "status": "translated",
+      "source_hash": 3523687759,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_039",
+      "source": "そうだな、他には……",
+      "target": "Let's see, what else…",
+      "status": "translated",
+      "source_hash": 3817293367,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_040",
+      "source": "魚っぽい語尾とか……？\n魚アイドルを目指してみるぞー！　みたいな",
+      "target": "How about a fish catchphrase…?\nLike, \"I'm gonna be the top fish idol, blub!\"",
+      "status": "translated",
+      "source_hash": 74707036,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_041",
+      "source": "……魚？　うーん、こんな感じかギョ？\nギョギョギョ……使いこなすのが難しいギョ",
+      "target": "…A fish? Hmm, like this, blub? Blub-blub…\nThat's pretty tough to pull off, blub.",
+      "status": "translated",
+      "source_hash": 46205353,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_042",
+      "source": "ふふふ、玲音さんったら。\nお魚は少し、難しそうですね",
+      "target": "Hehehe, oh, Leon-san.\nTalking like a fish seems a bit too tricky.",
+      "status": "translated",
+      "source_hash": 3430630452,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_043",
+      "source": "フフッ、そうだね。でも詩花がこんなに楽しそうに\n笑ってくれたなら、やってみた甲斐もあったよ",
+      "target": "Heh, yeah. Still, if it got Shika laughing\nthat happily, it was worth trying.",
+      "status": "translated",
+      "source_hash": 4157815576,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_044",
+      "source": "魚は残念ながら難しそうだね。\n他にもアイディアはあるかな？",
+      "target": "Looks like fish is out, unfortunately.\nDo you have any other ideas?",
+      "status": "translated",
+      "source_hash": 1555041698,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_045",
+      "source": "他にも試してみるのか？\nそうだな、それなら……",
+      "target": "You want to try another one?\nAll right, how about…",
+      "status": "translated",
+      "source_hash": 4096643845,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_046",
+      "source": "語尾とは少し違うけれど、業界用語を使うアイドル。\n……とかはどうだ？",
+      "target": "It's not quite a sentence-ender, but what about\nan idol who talks in showbiz slang?",
+      "status": "translated",
+      "source_hash": 1715776600,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_047",
+      "source": "業界用語というと、単語の中の文字を入れ替えて\n話す、アレのことだね……",
+      "target": "Showbiz slang—you mean swapping the syllables\nin words around when you speak, right…",
+      "status": "translated",
+      "source_hash": 3488464591,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_048",
+      "source": "今夜アタシとザギンでシースーを食べないかい？　\n……これで合っているかな？",
+      "target": "Care to hit up Za-gin for some shi-su tonight?\n…Did I say that right?",
+      "status": "translated",
+      "source_hash": 1113479645,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_049",
+      "source": "……意外とさまになってるな。\nこれも、玲音の圧倒的なオーラが為せる技か？",
+      "target": "…It actually looks surprisingly natural.\nIs that the power of your aura, Leon?",
+      "status": "translated",
+      "source_hash": 3284263227,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_050",
+      "source": "本当？\nそれじゃあ時々、この口調で喋ってみようかな",
+      "target": "Really? Then maybe I'll talk like this\nevery now and then.",
+      "status": "translated",
+      "source_hash": 3811090220,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_051",
+      "source": "ちょ、ちょっと玲音さん！？　あなた、玲音さんに\n適当なこと、吹き込まないでくれる？",
+      "target": "H-Hold on, Leon-san?! And you—could you please\nstop putting weird ideas in her head?!",
+      "status": "translated",
+      "source_hash": 2338245593,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_052",
+      "source": "わ、悪い。ちょっと似合っていたから、つい……。\nそれじゃあ、他の案を考えてみるよ……",
+      "target": "S-Sorry. It suited her so well, I got carried\naway… Let me think of some other ideas…",
+      "status": "translated",
+      "source_hash": 2935298734,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_053",
+      "source": "（その後も玲音は色々出てきた提案を拾って、\n語尾や話し方を試していった……）",
+      "target": "(After that, Leon took various suggestions and\nkept trying different quirks and speech styles.)",
+      "status": "translated",
+      "source_hash": 3854007753,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_054",
+      "source": "あの、玲音さん……いろいろ試してみましたけど、\n語尾を変えるのは、やめたほうがいいかもしれません",
+      "target": "Um, Leon-san… We tried out quite a few things,\nbut maybe it's best not to change how you talk.",
+      "status": "translated",
+      "source_hash": 4106913310,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_055",
+      "source": "そうだね。\n意外性はあるけど、ちょっと奇抜過ぎかも",
+      "target": "Yeah. It's got surprise value, sure,\nbut it might be a little too eccentric.",
+      "status": "translated",
+      "source_hash": 3444188725,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_056",
+      "source": "そうですよ。それに、急に口調が変わったら、\nみんな困惑すると思います！",
+      "target": "Right. Plus, if your whole tone suddenly\nchanged, everyone would just get confused!",
+      "status": "translated",
+      "source_hash": 2278912851,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_057",
+      "source": "仕方ない、別の方法を探すよ。キミ、一緒に考えて\nくれてありがとう、おかげで新しい課題が見えたよ",
+      "target": "Guess I'll look for another way. Thanks for\nbrainstorming with me—it showed me a new angle.",
+      "status": "translated",
+      "source_hash": 1723489077,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_058",
+      "source": "少しでも役に立ったなら良かったよ。あと、俺も\n口調を変えるのは……やめたほうがいいと思う",
+      "target": "I'm glad if it helped a little. Also, yeah…\nI agree you shouldn't change your normal voice.",
+      "status": "translated",
+      "source_hash": 2152157207,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_059",
+      "source": "フフ、そうだね。\n詩花と亜夜も、付き合ってくれてありがとう",
+      "target": "Heh, fair enough.\nShika and Aya, thanks for playing along too.",
+      "status": "translated",
+      "source_hash": 1358406790,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_060",
+      "source": "ふふふっ、こちらこそありがとうございます♪\n今日はいつもと違ったお話ができて、楽しかったです",
+      "target": "Hehehe, no, thank you for inviting us♪ Chatting\nlike this was a fun change of pace.",
+      "status": "translated",
+      "source_hash": 1165638759,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_061",
+      "source": "またいつでも相談してくださいね！\nあたしたちも、玲音さんの力になります",
+      "target": "Please come to us anytime for advice! We'll\ndo whatever we can to support you, Leon-san.",
+      "status": "translated",
+      "source_hash": 635101001,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_062",
+      "source": "それは頼もしいね。今日は……亜夜が照れている\nかわいい姿も見れたことだし、収穫はあったよ",
+      "target": "I appreciate that. And hey, seeing Aya get all\nflustered and cute today made it worth it.",
+      "status": "translated",
+      "source_hash": 3514785709,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_063",
+      "source": "そうですね。\nとってもかわいい亜夜にゃんちゃんでした♪",
+      "target": "It sure did.\nYou made a super cute little Aya-mew♪",
+      "status": "translated",
+      "source_hash": 234477533,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_064",
+      "source": "ちょ、ちょっと玲音さん、詩花さん！？\nもしかして、にゃんってわざと……！？",
+      "target": "H-Hey, Leon-san, Shika-san?!\nDid you pick that \"meow\" thing on purpose…?!",
+      "status": "translated",
+      "source_hash": 2943268863,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_065",
+      "source": "それは誤解だよ。アタシは真剣だった。\nでも、思わぬ副産物……というところかな？",
+      "target": "You've got the wrong idea. I was dead serious.\nCall it an unexpected bonus… maybe?",
+      "status": "translated",
+      "source_hash": 1570207583,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_066",
+      "source": "もぅ、玲音さん！　次は相談にのりませんよ？",
+      "target": "Ugh, Leon-san!\nI won't help you next time, okay?",
+      "status": "translated",
+      "source_hash": 2725775794,
+      "speaker": "亜夜"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_067",
+      "source": "フフッ、ごめんよ、すこしからかいが過ぎたね。\nそんなこと言わず、また相談に乗って欲しいな",
+      "target": "Heh, sorry, I teased you a bit too much. Don't\nsay that—I'll still want your help next time.",
+      "status": "translated",
+      "source_hash": 4163072726,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_068",
+      "source": "（３人とも仲が良くて微笑ましいな……。でも、\n玲音が個性について悩んでいるのは、変わりない）",
+      "target": "(It's sweet seeing the three get along…\nYet Leon's still struggling to find her angle.)",
+      "status": "translated",
+      "source_hash": 1215677169,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_08_00_069",
+      "source": "（詩花の提案でやってみたと話していたけど……。\n少し停滞しているように感じるな……）",
+      "target": "(She said she tried it on Shika's advice, but…\nit feels like she's hit a bit of a plateau…)",
+      "status": "translated",
+      "source_hash": 3659619214,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_001",
+      "source": "（玲音の様子が気になって、\nつい……アポを取ってしまった）",
+      "target": "(Worried about how Leon was doing,\nI ended up… setting up a meeting with her.)",
+      "status": "translated",
+      "source_hash": 3696958459,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_002",
+      "source": "すまない、仕事が少し押してしまってね。\n待たせてしまったかな？",
+      "target": "Sorry, work ran a little late.\nDid I keep you waiting?",
+      "status": "translated",
+      "source_hash": 2852416129,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_003",
+      "source": "いや、大丈夫だ。\n急に呼び出して悪いな",
+      "target": "No, you're fine.\nSorry for calling you out on short notice.",
+      "status": "translated",
+      "source_hash": 734638186,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_004",
+      "source": "キミからの誘いなら大歓迎さ。\nそれで、話というのは？",
+      "target": "An invitation from you is always welcome.\nSo, what did you want to talk about?",
+      "status": "translated",
+      "source_hash": 2758455804,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_005",
+      "source": "最近の玲音の様子が気になってな。以前、\n日常の中から探すって、話していただろ？",
+      "target": "I've been worried about you lately. Remember\nyou said you'd find individuality in daily life?",
+      "status": "translated",
+      "source_hash": 1441922330,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_006",
+      "source": "そうだね、だからキミに、アタシの趣味の座禅に\n付き合ってもらったりしていたね",
+      "target": "Right, which is why I even had you join me\nfor zazen meditation and all.",
+      "status": "translated",
+      "source_hash": 3372281874,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_007",
+      "source": "ああ。でも今、停滞しているのかと思って。\nだから、語尾の提案も試していたのかな、と……",
+      "target": "Yeah. So I wondered if you'd hit a wall, and\nthat's why you were trying speech quirks too…",
+      "status": "translated",
+      "source_hash": 98487876,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_008",
+      "source": "なるほど……。\nキミに心配をかけてしまったようだね。",
+      "target": "I see…\nLooks like I made you worry about me.",
+      "status": "translated",
+      "source_hash": 512712121,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_009",
+      "source": "あれから、日常から探すことも試しているけれど……\nいまいちピンとくるものがなくてね",
+      "target": "I've kept looking in my day-to-day life since\nthen, but nothing has really clicked for me yet.",
+      "status": "translated",
+      "source_hash": 1594400669,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_010",
+      "source": "だから、前回の語尾のように、\n色々と試していたんだ",
+      "target": "That's why I've been trying all sorts of things,\nlike those speech quirks the other day.",
+      "status": "translated",
+      "source_hash": 2302509083,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_011",
+      "source": "そうだったのか",
+      "target": "So that's what it was.",
+      "status": "translated",
+      "source_hash": 778262919,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_012",
+      "source": "試したことが刺激になって、見つけられるように\nなればいいと思っていたんだけど……",
+      "target": "I figured experimenting might spark something\nand help me find what I'm looking for, but…",
+      "status": "translated",
+      "source_hash": 288613669,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_013",
+      "source": "でも……ついつい、張り切り過ぎて、\nキミが心配する事態を、招いてしまったようだね",
+      "target": "I guess I got a little too carried away\nand ended up making you worry about me.",
+      "status": "translated",
+      "source_hash": 3222422600,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_014",
+      "source": "たまにならいいと思うけどな。\n玲音たちの仲の良さそうな様子も見れたし",
+      "target": "Once in a while is fine, though.\nI got to see how close you all are, too.",
+      "status": "translated",
+      "source_hash": 2166731392,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_015",
+      "source": "フフ、アタシと詩花と亜夜は、３人ともタイプが\n違うし、お互いいい刺激になっているよ",
+      "target": "Heh, Shika, Aya, and I are all totally different\ntypes, so we're a great influence on each other.",
+      "status": "translated",
+      "source_hash": 3839297218,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_016",
+      "source": "いいメンバーだな。それに玲音の個性研究の流れで、\n玲音の新しい一面が見れたのも良かった",
+      "target": "You've got a great group. Plus, seeing a new\nside of you during your research was nice, too.",
+      "status": "translated",
+      "source_hash": 402856618,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_017",
+      "source": "……アタシの新しい一面？\nいったい、なんのことだい？",
+      "target": "…A new side of me?\nWhat on earth do you mean?",
+      "status": "translated",
+      "source_hash": 284059464,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_018",
+      "source": "そうだな……。\n玲音の新しい一面って言うのは……",
+      "target": "Let's see…\nThe new side of Leon I saw was…",
+      "status": "translated",
+      "source_hash": 1140840444,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_019",
+      "source": "好奇心旺盛なところ",
+      "target": "How curious she is",
+      "status": "translated",
+      "source_hash": 2247746625,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_020",
+      "source": "ノリがいいこと",
+      "target": "How she plays along",
+      "status": "translated",
+      "source_hash": 397494631,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_021",
+      "source": "天然なところ",
+      "target": "Her airheaded side",
+      "status": "translated",
+      "source_hash": 260768073,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_022",
+      "source": "好奇心旺盛なところだな。\n思っていた以上で、びっくりしたよ",
+      "target": "How curious you are.\nIt caught me off guard—way more than I expected.",
+      "status": "translated",
+      "source_hash": 3010451780,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_023",
+      "source": "びっくりさせてしまったかな？\n何も知らないものを否定したくもないからね",
+      "target": "Did I surprise you?\nI don't like writing off things I haven't tried.",
+      "status": "translated",
+      "source_hash": 24372166,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_024",
+      "source": "キミはびっくりしたかもしれないけど、アタシの\n好奇心を笑わず、向き合ってくれて嬉しかったよ！",
+      "target": "Even if it surprised you, I'm glad you didn't\nlaugh at my curiosity and took me seriously!",
+      "status": "translated",
+      "source_hash": 2236207726,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_025",
+      "source": "笑わないよ。最前線を走る人が、さらに先へ進み\n続けているんだ。すごいなって、感心するばかりだ",
+      "target": "Of course not. Someone at the very front of the\npack is still pushing ahead. I'm just in awe.",
+      "status": "translated",
+      "source_hash": 509219115,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_026",
+      "source": "フフ、キミに面と向かって褒められるなんて、\n嬉しいな。……ありがとう",
+      "target": "Heh, getting praised straight to my face by you\nmakes me happy. …Thank you.",
+      "status": "translated",
+      "source_hash": 1574628670,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_027",
+      "source": "すごくノリがいいことかな。\n俺の冗談にも付き合ってくれるし",
+      "target": "How well you play along, I guess.\nYou even went along with my jokes.",
+      "status": "translated",
+      "source_hash": 3035322846,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_028",
+      "source": "キミとの会話は楽しいからね。\n自然と反応してしまうんだ",
+      "target": "Talking with you is fun, after all.\nI just can't help playing along.",
+      "status": "translated",
+      "source_hash": 2178393166,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_029",
+      "source": "それに、冗談を言い合える仲なんて最高じゃないか。\nこれからもこの協力関係を続けていこう",
+      "target": "Besides, being able to trade jokes is the best.\nLet's keep this partnership going.",
+      "status": "translated",
+      "source_hash": 2107353780,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_030",
+      "source": "話していて気づいたんだけど、\n玲音って、天然なところがあるよな",
+      "target": "Talking with you, I noticed…\nyou've got a bit of an airheaded side, Leon.",
+      "status": "translated",
+      "source_hash": 1383014576,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_031",
+      "source": "……天然？\nそんなことを言われたのは初めてだよ",
+      "target": "…Airheaded?\nThat's the first time anyone's called me that.",
+      "status": "translated",
+      "source_hash": 2284678862,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_032",
+      "source": "いや、でも……キミが言うのだから、\nアタシにはそういう一面も、あるのかもしれないね",
+      "target": "Well, if you're the one saying it, maybe there\nreally is a side like that to me.",
+      "status": "translated",
+      "source_hash": 2321833638,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_033",
+      "source": "それじゃあ、キミが見つけてくれた新しい一面を\nより強化して、個性にしてみようかな？",
+      "target": "Then should I lean into this new side you found\nand make it my signature trait?",
+      "status": "translated",
+      "source_hash": 3002860790,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_034",
+      "source": "玲音、そのことだけどな……。\n玲音は今でも十分個性的で、魅力的だ",
+      "target": "Leon, about that… You're already\nplenty unique and charming as you are.",
+      "status": "translated",
+      "source_hash": 2072826150,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_035",
+      "source": "無理に何かを付け足す必要は、ないんじゃないか？",
+      "target": "Do you really need to force\nanything extra onto it?",
+      "status": "translated",
+      "source_hash": 572226237,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_036",
+      "source": "新しい個性を付け加えるんじゃなく、日常の中で\n探す……キミは前もそんなことを言ってくれたね",
+      "target": "Not adding something new, but looking within my\ndaily life… You said that before, too.",
+      "status": "translated",
+      "source_hash": 2222428097,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_037",
+      "source": "アタシが伸ばすものは、既にアタシ自身の中にある。\n……ってことかな？",
+      "target": "You mean what I need to cultivate\nis already inside me?",
+      "status": "translated",
+      "source_hash": 1233637148,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_038",
+      "source": "ああ、俺は無理やり追加したものじゃなく、\n玲音の中に、伸ばすべきものがあると信じている",
+      "target": "Yeah. Instead of tacking things on, I believe\nwhat you need to grow is already inside you.",
+      "status": "translated",
+      "source_hash": 3042539007,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_039",
+      "source": "フフッ、そうか……。アタシが伸ばすべきものは、\n自分の中にあると、キミが信じてくれている……",
+      "target": "Heh, I see… So you believe what I need to grow\nis already inside me…",
+      "status": "translated",
+      "source_hash": 1693048745,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_040",
+      "source": "わかった。アタシは、自分の持っているもので\n勝負する。今の自分を更に磨き、上を目指す！",
+      "target": "Got it. I'll compete with what I already have.\nI'll polish who I am now and aim even higher!",
+      "status": "translated",
+      "source_hash": 3874327978,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_041",
+      "source": "ああ、その意気だ！",
+      "target": "Yeah, that's the spirit!",
+      "status": "translated",
+      "source_hash": 1967973009,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_042",
+      "source": "気づかせてくれて、ありがとう。\nキミのおかげで、スッキリしたよ",
+      "target": "Thanks for helping me see it.\nYou really cleared my head.",
+      "status": "translated",
+      "source_hash": 500546994,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_043",
+      "source": "キミは頼りになるね。キミへのお礼は……より一層\n高みに登ったアタシ自身を見せるのが、一番かな？",
+      "target": "I can always count on you. The best way to thank\nyou is by reaching even greater heights, right?",
+      "status": "translated",
+      "source_hash": 3280376853,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_044",
+      "source": "よく分かっているな。\n俺にトップアイドル、玲音の姿を見せてくれ！",
+      "target": "You know it.\nShow me what top idol Leon can really do!",
+      "status": "translated",
+      "source_hash": 681223261,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_09_00_045",
+      "source": "フフ、任せてほしい！\n近いうち、キミをその場に招待するよ！",
+      "target": "Heh, leave it to me!\nI'll invite you to see it very soon!",
+      "status": "translated",
+      "source_hash": 948739769,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_001",
+      "source": "（玲音からゲームセンター以外のオススメの場所を\n聞かれて、案内することになった……）",
+      "target": "(Leon asked me to recommend places besides the\narcade, so I ended up showing her around…)",
+      "status": "translated",
+      "source_hash": 2255273381,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_002",
+      "source": "水族館にしたけど、大丈夫だったか？",
+      "target": "I picked the aquarium—was that all right?",
+      "status": "translated",
+      "source_hash": 15638703,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_003",
+      "source": "うん、問題ないよ。\n水族館に来たのは、随分と久しぶりだな",
+      "target": "Yeah, no problem at all.\nIt's been ages since I last visited one.",
+      "status": "translated",
+      "source_hash": 4158191992,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_004",
+      "source": "よかった。仕事で先週来た、なんて言われたら、\n今から別の場所を考えるところだったよ",
+      "target": "Good. If you'd told me you came here for work\nlast week, I'd be scrambling for a backup spot.",
+      "status": "translated",
+      "source_hash": 2579281638,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_005",
+      "source": "フフッ、その場合でも、アタシは構わないよ。\n仕事とプライベートは別だからね、問題ないさ",
+      "target": "Hehe, even if I had, I wouldn't mind. Work and\nprivate time are separate, so it's all good.",
+      "status": "translated",
+      "source_hash": 2719671327,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_006",
+      "source": "ところで、キミが水族館をオススメする理由って？",
+      "target": "By the way, why did you recommend the aquarium?",
+      "status": "translated",
+      "source_hash": 3860971981,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_007",
+      "source": "……水族館はみんな、水槽に夢中だろ？\n玲音が周りの人に気付かれにくいと思って",
+      "target": "…At an aquarium, everyone's glued to the\ntanks, right? Nobody's likely to notice you.",
+      "status": "translated",
+      "source_hash": 3508333772,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_008",
+      "source": "確かに……あまり人目が気にならないね。\n今日は存分に楽しもう。もちろん、キミも一緒にね",
+      "target": "True… I don't feel eyes on me as much. Let's\nenjoy today to the fullest. You too, of course.",
+      "status": "translated",
+      "source_hash": 1489461452,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_009",
+      "source": "ああ。さて、どこから回ろうか。大水槽に、\nイルカショー、アシカやペンギンもいるぞ",
+      "target": "Yeah. Where to start? There's the main tank,\nthe dolphin show, plus sea lions and penguins.",
+      "status": "translated",
+      "source_hash": 2441949759,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_010",
+      "source": "どれも楽しみだね。じゃあ、キミに案内して\nもらおうかな。どこから見るのがオススメなの？",
+      "target": "They all sound fun. Then I'll let you be\nmy guide. Where do you recommend starting?",
+      "status": "translated",
+      "source_hash": 4289056034,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_011",
+      "source": "（玲音が楽しめそうで、\n人に見つかりにくそうなのは……）",
+      "target": "(Somewhere Leon would enjoy,\nand where she's unlikely to be spotted…)",
+      "status": "translated",
+      "source_hash": 2684275194,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_012",
+      "source": "イルカショー",
+      "target": "Dolphin show",
+      "status": "translated",
+      "source_hash": 91328987,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_013",
+      "source": "順路通り",
+      "target": "Follow the main route",
+      "status": "translated",
+      "source_hash": 1477348819,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_014",
+      "source": "大水槽",
+      "target": "The main tank",
+      "status": "translated",
+      "source_hash": 1779716730,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_015",
+      "source": "食事",
+      "target": "Get something to eat",
+      "status": "translated",
+      "source_hash": 644092530,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_016",
+      "source": "イルカショーからだな！　遅い時間になると混むし、\nショーの間、みんなイルカに夢中だ",
+      "target": "The dolphin show! It gets crowded later, and\nduring the show everyone watches the dolphins.",
+      "status": "translated",
+      "source_hash": 2662658360,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_017",
+      "source": "つまり、誰もアタシに気付かなそうってことだね。\nいいね、行こう！",
+      "target": "Meaning nobody's likely to notice me.\nSounds good—let's go!",
+      "status": "translated",
+      "source_hash": 2965870256,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_018",
+      "source": "イルカショー、すごい迫力だったね！\nあんなに高くジャンプするなんて、思わなかったよ！",
+      "target": "The dolphin show was breathtaking!\nI had no idea they could jump that high!",
+      "status": "translated",
+      "source_hash": 3481773442,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_019",
+      "source": "イルカショーを見ている時、\n玲音は本当に楽しそうだったな",
+      "target": "You looked like you were having a blast\nduring the dolphin show, Leon.",
+      "status": "translated",
+      "source_hash": 512144291,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_020",
+      "source": "フフ、もしかして……キミはイルカショーよりも\nアタシのことを見ていたのかな？　なんてね！",
+      "target": "Heh, wait… were you watching me instead of\nthe dolphin show? Just kidding!",
+      "status": "translated",
+      "source_hash": 345470373,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_021",
+      "source": "え、いや、そんなことは、ないと思うが……。\nつ、次に行こう！",
+      "target": "Wh-What? No, I don't think I was…\nA-Anyway, let's keep moving!",
+      "status": "translated",
+      "source_hash": 82936953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_022",
+      "source": "もちろん、他も見て回ろう！\n楽しみだな",
+      "target": "Of course, let's check out the rest too!\nI can't wait.",
+      "status": "translated",
+      "source_hash": 1760191234,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_023",
+      "source": "順路通りに行こうか。その方が人の流れにも\n逆らわないから、きっとゆっくり見られるぞ",
+      "target": "Let's follow the main route. Going with the flow\nof the crowd will let us take our time.",
+      "status": "translated",
+      "source_hash": 408626379,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_024",
+      "source": "そうだね、それに、楽しめるように順路は\n組まれているだろうし、それが良さそうだ！",
+      "target": "Good point. Plus, the route's probably designed\nfor maximum enjoyment, so that sounds great!",
+      "status": "translated",
+      "source_hash": 1206181556,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_025",
+      "source": "どの水槽もとても見ごたえがあったね！\n大きな魚はやっぱり圧巻だったよ！",
+      "target": "Every tank was so impressive!\nThose huge fish really blew me away!",
+      "status": "translated",
+      "source_hash": 3320101385,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_026",
+      "source": "ああ、大きな魚といえば……サメの水槽も\nすごかったな！",
+      "target": "Yeah, speaking of big fish…\nThe shark tank was pretty awesome too!",
+      "status": "translated",
+      "source_hash": 2700870011,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_027",
+      "source": "うん、大迫力だったよ！　ああ楽しいな！\nさあ次は？　どんどん進もう！",
+      "target": "Totally, what a rush! Oh, this is so much fun!\nWhat's next? Let's keep going!",
+      "status": "translated",
+      "source_hash": 355533761,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_028",
+      "source": "（玲音が楽しそうだ。周りの人にもバレなくて\n良かった。次見に行くエリアは……っと）",
+      "target": "(Leon's having a great time, and nobody spotted\nher. Now, which area should we check next…)",
+      "status": "translated",
+      "source_hash": 1409317516,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_029",
+      "source": "大水槽かな。大きくて圧倒されるぞ",
+      "target": "The main tank, maybe.\nIt's massive—totally breathtaking.",
+      "status": "translated",
+      "source_hash": 2797930609,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_030",
+      "source": "入り口のすぐのエリアにあるんだよね。\n行ってみよう",
+      "target": "That's right near the entrance, isn't it?\nLet's go check it out.",
+      "status": "translated",
+      "source_hash": 35642660,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_031",
+      "source": "すごい人だったね。ゆっくり見るのは難しかったけど\nおかげでアタシがいるって、バレずに済んだよ",
+      "target": "What a crowd. Hard to take our time looking,\nbut at least nobody realized I was there.",
+      "status": "translated",
+      "source_hash": 2833221418,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_032",
+      "source": "ああ、大体水族館は、入り口近くに大水槽があって、\n混雑しているんだ。失念していたよ……悪かったな",
+      "target": "Yeah, aquariums put the main tank near the\nentrance, so it bottlenecks. My bad, I forgot…",
+      "status": "translated",
+      "source_hash": 2643543865,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_033",
+      "source": "びっくりしたけど、いい経験にはなったかな。\nさ、次もキミが案内してくれる？",
+      "target": "That caught me off guard, though it was still a\ngood experience. Ready to show me the next spot?",
+      "status": "translated",
+      "source_hash": 4277204014,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_034",
+      "source": "ああ。次はそうだな……",
+      "target": "Yeah. Next, let's see…",
+      "status": "translated",
+      "source_hash": 1276587099,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_035",
+      "source": "まずは腹ごしらえ、食事から！\nなんていうのはどうだ？",
+      "target": "First, let's grab some food to fuel up!\nHow does that sound?",
+      "status": "translated",
+      "source_hash": 1550171566,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_036",
+      "source": "食事から？　せっかく水族館に来たんだから、\nまずは水槽を眺めるところから始めたいな",
+      "target": "Eat first? We came all the way to the aquarium,\nso I'd like to start by looking at the tanks.",
+      "status": "translated",
+      "source_hash": 1816301424,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_037",
+      "source": "そ、そうだよな、悪かった。\nそれじゃあ……最初に回るのは……",
+      "target": "R-Right, sorry about that.\nThen… let's start by heading to…",
+      "status": "translated",
+      "source_hash": 1138874210,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_038",
+      "source": "ここの水族館はとても充実しているね！",
+      "target": "This aquarium really has a lot to see!",
+      "status": "translated",
+      "source_hash": 107917080,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_039",
+      "source": "イルカやジンベエザメももちろん、\nどの水槽もみんな魅力的で、楽しかったよ！",
+      "target": "The dolphins and whale shark were great, and\nevery tank was fascinating. I had a blast!",
+      "status": "translated",
+      "source_hash": 2801614942,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_040",
+      "source": "ああ、そうだな。\n俺はさっきの青色の魚が、すごく綺麗だと思ったよ",
+      "target": "Yeah, it really was. That bright blue fish\nwe saw earlier was gorgeous.",
+      "status": "translated",
+      "source_hash": 929703964,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_041",
+      "source": "あのナンヨウハギのことかな？\n映画キャラクターのモデルにもなった魚だね",
+      "target": "You mean the regal tang? That's the fish\na movie character was modeled after.",
+      "status": "translated",
+      "source_hash": 2719557893,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_042",
+      "source": "ああ～、だからなんとなく知っていたのか！\n初めて見たけど、想像以上に鮮やかな魚だったな",
+      "target": "Ahh, so that's why it looked familiar! First\ntime seeing one in person—its color was vivid.",
+      "status": "translated",
+      "source_hash": 3651393953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_043",
+      "source": "とても綺麗だったね。さっきは青色だったけど、\n夜になると、白みがかった紫に見えるらしいよ",
+      "target": "It was gorgeous. It looked bright blue earlier,\nbut at night it apparently turns a pale violet.",
+      "status": "translated",
+      "source_hash": 1180053857,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_044",
+      "source": "どんな色なんだろうね？\n夜の姿も見てみたいな",
+      "target": "I wonder what shade that looks like?\nI'd love to see it at night too.",
+      "status": "translated",
+      "source_hash": 1061391910,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_045",
+      "source": "随分詳しいんだな。\nもしかして、飼ってたことでもあるのか？",
+      "target": "You sure know a lot about them.\nDid you ever keep one as a pet or something?",
+      "status": "translated",
+      "source_hash": 3981758051,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_046",
+      "source": "いや、さっき水槽の近くに書かれていた説明を\n覚えただけだよ",
+      "target": "Nope, I just memorized the info plaque\nposted next to the tank earlier.",
+      "status": "translated",
+      "source_hash": 9351409,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_047",
+      "source": "……全然気づかなかった。玲音はよく周りを\n見ているし、記憶力がすごいんだな",
+      "target": "…I didn't even notice that. You really watch\nyour surroundings—and your memory is amazing.",
+      "status": "translated",
+      "source_hash": 2947125121,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_048",
+      "source": "細かいところまで、気にしてしまうだけだよ。\nねえ、キミが言っていたとおりだったね",
+      "target": "I just tend to notice the little details.\nHey, it really was just like you said.",
+      "status": "translated",
+      "source_hash": 1600761050,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_049",
+      "source": "俺が言っていたとおり？",
+      "target": "Just like I said?",
+      "status": "translated",
+      "source_hash": 2705053210,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_050",
+      "source": "本当にみんな、水槽の魚に夢中だったね。\nおかげで、アタシも気にせず楽しめたよ！",
+      "target": "Everyone really was glued to the fish in there.\nThanks to that, I got to relax and enjoy myself!",
+      "status": "translated",
+      "source_hash": 43543319,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_051",
+      "source": "普段、こういった人の多い施設は、\nどうしても……敬遠してしまっていたから",
+      "target": "Normally, I can't help… steering clear\nof crowded places like this.",
+      "status": "translated",
+      "source_hash": 3621957348,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_052",
+      "source": "玲音ならそうだよな……。\n今日は楽しめたならなによりだ",
+      "target": "With your fame, I bet…\nI'm just glad you could enjoy yourself today.",
+      "status": "translated",
+      "source_hash": 182484427,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_053",
+      "source": "うん、ありがとう。\n今日は、キミと一緒に水族館へ来れて良かった",
+      "target": "Yeah, thank you. I'm glad I got to\ncome to the aquarium with you today.",
+      "status": "translated",
+      "source_hash": 2829912960,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_054",
+      "source": "次は約束通り、キミに……。\nトップアイドルの玲音を見せるよ！",
+      "target": "Next time, just as promised…\nI'll show you top idol Leon in action!",
+      "status": "translated",
+      "source_hash": 3172857368,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_055",
+      "source": "……っと、あそこに、お土産屋さんがあるね。\nキミとふたりで楽しんだ思い出に、何か買おうかな",
+      "target": "…Oh, there's a gift shop right over there.\nMaybe I'll buy a souvenir to remember our day.",
+      "status": "translated",
+      "source_hash": 468586759,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_056",
+      "source": "せっかくだから、キミが選んでくれる？",
+      "target": "Since we're here, want to pick one out for me?",
+      "status": "translated",
+      "source_hash": 3870933994,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_057",
+      "source": "ああ、それなら俺にプレゼントさせてくれ。\n今日の記念ってことで",
+      "target": "Sure—in that case, let me buy it as a gift.\nTo commemorate today.",
+      "status": "translated",
+      "source_hash": 1670842428,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_10_00_058",
+      "source": "本当？　ありがとう、大切にするよ！",
+      "target": "Really? Thanks, I'll treasure it!",
+      "status": "translated",
+      "source_hash": 2157939053,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_001",
+      "source": "（玲音から、喫茶店に来るように連絡があった。\nどうしたんだろう……？）",
+      "target": "(Leon texted me to meet her at a cafe.\nI wonder what's going on…?)",
+      "status": "translated",
+      "source_hash": 3494395376,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_002",
+      "source": "玲音、急な話のようだが、\nいったい何があったんだ？",
+      "target": "Leon, you sounded pretty urgent.\nWhat happened?",
+      "status": "translated",
+      "source_hash": 2687548786,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_003",
+      "source": "突然だけど、仕事で地方へ行くんだ。\nキミにも付いてきてほしい！",
+      "target": "I know it's sudden, but I have a job out\nof town. I want you to come with me!",
+      "status": "translated",
+      "source_hash": 1884576791,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_004",
+      "source": "え、仕事で地方だって？\n急にそんなことを言われても……",
+      "target": "Huh, a job out of town?\nDon't just spring that on me out of nowhere…",
+      "status": "translated",
+      "source_hash": 3021977129,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_005",
+      "source": "もうすぐ搭乗時間だ。\nさあ、早く行こう！",
+      "target": "Boarding time is almost here.\nCome on, hurry up!",
+      "status": "translated",
+      "source_hash": 2215463698,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_006",
+      "source": "（もしかするとこれは、俺のアドリブ力を試す\nドッキリ？　それなら……）",
+      "target": "(Wait—is this a prank to test my improv skills?\nIn that case…)",
+      "status": "translated",
+      "source_hash": 3939602556,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_007",
+      "source": "（行ってみよう）",
+      "target": "(Go along with it)",
+      "status": "translated",
+      "source_hash": 756452614,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_008",
+      "source": "（断ってみよう）",
+      "target": "(Turn her down)",
+      "status": "translated",
+      "source_hash": 3769504033,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_009",
+      "source": "わ、わかった！玲音のためなら、\n地方だろうが、海外へだって付いていってみせる！",
+      "target": "A-All right! For you, Leon, I'll follow you\nanywhere—out of town or even overseas!",
+      "status": "translated",
+      "source_hash": 1154346555,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_010",
+      "source": "フフッ、少しは悩むかと思ったけど……。\nキミのことを甘く見ていたようだね",
+      "target": "Hehe, I thought you'd hesitate a little…\nLooks like I underestimated you.",
+      "status": "translated",
+      "source_hash": 842289120,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_011",
+      "source": "付いてきてくれるなら、問題ない！",
+      "target": "If you're coming with me, then we're all set!",
+      "status": "translated",
+      "source_hash": 2290778659,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_012",
+      "source": "……断る！\n飛行機に乗るのは怖い！",
+      "target": "…I refuse!\nI'm terrified of flying on planes!",
+      "status": "translated",
+      "source_hash": 3155562578,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_013",
+      "source": "そんな！？　まさか、断られるなんて……！\nしかもそんな理由、予想もしていなかったよ",
+      "target": "What?! I never expected you to say no…!\nAnd for that reason, of all things!",
+      "status": "translated",
+      "source_hash": 3203113666,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_014",
+      "source": "海外研修のときはどうしていたんだ？\nもしかして、船を使ったのかい？",
+      "target": "What did you do for your overseas training?\nWait—did you take a ship?!",
+      "status": "translated",
+      "source_hash": 1111292924,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_015",
+      "source": "それなら船で行こうか？",
+      "target": "Then should we go by boat?",
+      "status": "translated",
+      "source_hash": 4163197509,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_036",
+      "source": "（そこまで俺を……。本当は飛行機は大丈夫だけど、\n玲音を試すようなドッキリ返事をしてしまった）",
+      "target": "(She'd go that far for me… I'm fine with\nplanes—I only joked around to test her back.)",
+      "status": "translated",
+      "source_hash": 2894099203,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_016",
+      "source": "ちょ、ちょっと待ってくれ。冗談じゃないのか？\n本当はどうして呼び出したんだ？",
+      "target": "H-Hold on a second. You weren't joking?\nWhy did you actually call me out here?",
+      "status": "translated",
+      "source_hash": 887175026,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_017",
+      "source": "ん？　冗談だと思ってたの？\n本気だよ",
+      "target": "Hm? You thought I was joking?\nI'm dead serious.",
+      "status": "translated",
+      "source_hash": 3698019017,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_018",
+      "source": "ほら、ここにキミの分のチケットもある。\n冗談じゃないって、わかった？",
+      "target": "Look, I've got your ticket right here too.\nBelieve me now?",
+      "status": "translated",
+      "source_hash": 3197863646,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_019",
+      "source": "これは新幹線の搭乗引換券。\n本気だったのか……",
+      "target": "That's a bullet train ticket voucher.\nYou really weren't joking…",
+      "status": "translated",
+      "source_hash": 649554072,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_037",
+      "source": "スケジュールは\n調整させてもらう必要があるけど……",
+      "target": "I'd still need to adjust my schedule\nfor it, though…",
+      "status": "translated",
+      "source_hash": 2484738568,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_020",
+      "source": "うん。それにキミの予定は、\n既にリサーチ済みさ！",
+      "target": "Yep! And I've already looked into\nyour schedule for you!",
+      "status": "translated",
+      "source_hash": 671976771,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_021",
+      "source": "さて、本気と分かったところで、もう一度聞こう。\nアタシの仕事に付いてきてくれる？",
+      "target": "Now that you know I'm serious, let me ask again.\nWill you come with me on my job?",
+      "status": "translated",
+      "source_hash": 2876882172,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_022",
+      "source": "……どうして俺なんだ？\n協力しているとはいえ、事務所も違うだろ？",
+      "target": "…Why me, though? We may be cooperating,\nbut we're from different agencies.",
+      "status": "translated",
+      "source_hash": 1784796483,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_023",
+      "source": "この前、キミが言ってくれただろう？\n無理に個性を作る必要はないって",
+      "target": "Remember what you told me before?\nThat I don't need to force a new persona.",
+      "status": "translated",
+      "source_hash": 791859801,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_024",
+      "source": "だから、この仕事で間違いじゃないって確認したい。\nこの仕事で、キミのアドバイスがほしい！",
+      "target": "So I want to prove on this job that we're right.\nI want your advice on this one!",
+      "status": "translated",
+      "source_hash": 2951737628,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_025",
+      "source": "そしてキミのアドバイスで、アタシは更に上を\n目指せるか、見極めたいんだ！",
+      "target": "And I want to see for myself if your advice\ncan take me even higher!",
+      "status": "translated",
+      "source_hash": 3011093514,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_026",
+      "source": "それに、キミにトップアイドルとしての姿を\n見せるって、約束もしていたしね！　どうかな？",
+      "target": "Besides, I promised I'd show you what I'm like\nas a top idol! So, what do you say?",
+      "status": "translated",
+      "source_hash": 3115827612,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_027",
+      "source": "……わかった、そこまで言われたらな。\n俺は、玲音に付いていくよ",
+      "target": "…All right, if you put it like that.\nI'm coming with you, Leon.",
+      "status": "translated",
+      "source_hash": 593085591,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_028",
+      "source": "フフッ、ありがとう。\nキミなら来てくれると信じていたよ！",
+      "target": "Hehe, thank you.\nI knew I could count on you to come!",
+      "status": "translated",
+      "source_hash": 3374046767,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_029",
+      "source": "あっ、そうだ……伝え忘れていたけど、\n日帰りだから、帰りは心配しなくても大丈夫だ",
+      "target": "Oh, right… I forgot to mention, it's a day\ntrip, so don't worry about getting back.",
+      "status": "translated",
+      "source_hash": 2242082165,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_030",
+      "source": "もしキミが一泊したいというなら、\n宿を取っておくけど……",
+      "target": "Though if you want to stay the night,\nI can book a room for us…",
+      "status": "translated",
+      "source_hash": 2139254087,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_031",
+      "source": "いや、俺も仕事があるしな。\n終わり次第、すぐに帰らないと",
+      "target": "No, I have work too, you know.\nI'll need to head straight back once we're done.",
+      "status": "translated",
+      "source_hash": 3879838460,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_032",
+      "source": "それは残念だね。仕事終わりに、\nゆっくり観光も悪くはなかったんだけど……",
+      "target": "That's a shame. Doing some sightseeing\nafter work wouldn't have been half bad…",
+      "status": "translated",
+      "source_hash": 468024081,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_033",
+      "source": "観光か……確かにそれも悪くないけど……って、\nそういえば、なんの仕事なんだ？",
+      "target": "Sightseeing, huh… That doesn't sound bad,\neither… Wait—what actually IS this job?",
+      "status": "translated",
+      "source_hash": 1610642874,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_034",
+      "source": "フフ、着いてからのお楽しみ、と言いたいところ\nだけど……言っておかないとフェアじゃないね",
+      "target": "Heh, I'd love to keep it a surprise till we\narrive… but it's only fair to tell you.",
+      "status": "translated",
+      "source_hash": 3257353419,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_00_035",
+      "source": "トップアイドル、玲音のシークレットライブへ、\n招待するよ！",
+      "target": "I'm inviting you to top idol Leon's\nsecret live show!",
+      "status": "translated",
+      "source_hash": 3556904011,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_001",
+      "source": "ありがとう！　キミのおかげで、\nシークレットライブは大成功だったよ",
+      "target": "Thank you! Thanks to you,\nthe secret live show was a huge success!",
+      "status": "translated",
+      "source_hash": 1133088941,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_002",
+      "source": "玲音の力があってこそだよ。\n俺は、ちょっとしたアドバイスをしただけさ",
+      "target": "That was all your own skill.\nI just gave a little advice.",
+      "status": "translated",
+      "source_hash": 1535232743,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_003",
+      "source": "謙遜しないでいいよ。ファンの盛り上がりはいつも\n以上だった！　キミには不思議な力があるね",
+      "target": "No need to be modest. The crowd was wilder\nthan ever! You've got some kind of magic touch.",
+      "status": "translated",
+      "source_hash": 4235545952,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_004",
+      "source": "そこまで言ってもらえると、俺も嬉しいよ",
+      "target": "Hearing praise like that makes me happy too.",
+      "status": "translated",
+      "source_hash": 3358818802,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_005",
+      "source": "そうだ、今日のお礼をしたいんだけど、\nまだ時間はあるかい？　一緒にご飯でもどうかな？",
+      "target": "Oh, I want to thank you properly for today.\nGot some time left? How about grabbing a meal?",
+      "status": "translated",
+      "source_hash": 1319078076,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_006",
+      "source": "近くに、美味しい寿司屋があると聞いたんだ。\nアタシにご馳走させてほしい！",
+      "target": "I heard there's a great sushi place nearby.\nLet me treat you!",
+      "status": "translated",
+      "source_hash": 2363423512,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_007",
+      "source": "ご飯を食べるのは構わないけど……。\n玲音に払わせるのは悪いな",
+      "target": "I don't mind grabbing a bite, but…\nI'd feel bad making you pay, Leon.",
+      "status": "translated",
+      "source_hash": 222723136,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_008",
+      "source": "どうして？\n今日のお礼なのに！",
+      "target": "Why?\nI'm trying to thank you for today!",
+      "status": "translated",
+      "source_hash": 3494757784,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_009",
+      "source": "俺は、玲音からたくさん学ばせてもらったんだ。\nだからむしろ、俺が玲音にご馳走するよ",
+      "target": "I learned a lot from watching you today.\nIf anything, I should be the one treating you.",
+      "status": "translated",
+      "source_hash": 824290296,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_010",
+      "source": "なるほど、そう来たか……。\nしかし、ここは譲れないね",
+      "target": "Oh, playing that card, are we…\nSorry, I'm not backing down on this one.",
+      "status": "translated",
+      "source_hash": 169917615,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_011",
+      "source": "キミには、地方にまで来てもらった借りがある。\nそれに……今日の成功は、キミのおかげだ",
+      "target": "I owe you for dragging you all the way out here.\nAnd today's success… was all thanks to you.",
+      "status": "translated",
+      "source_hash": 1300414627,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_012",
+      "source": "だからここは、アタシのお願いを聞いてほしいな。\nアタシの成功を祝ってくれるのならね！",
+      "target": "So indulge my request this time.\nIf you're celebrating my success, that is!",
+      "status": "translated",
+      "source_hash": 2782818357,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_013",
+      "source": "そう言われてしまうと……。わかった、じゃあ、\n次の機会があったら、俺にご馳走させてくれ",
+      "target": "When you put it like that… Fine, then next\ntime we get the chance, let me treat you.",
+      "status": "translated",
+      "source_hash": 2122119747,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_014",
+      "source": "フフッ、わかったよ。とてもキミらしい答えだ。\nさて……話も済んだし、早くお店へ向かおうか",
+      "target": "Hehe, deal. That's just like you.\nNow… since that's settled, let's head over.",
+      "status": "translated",
+      "source_hash": 955839072,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_015",
+      "source": "モタモタしていると、\n帰りが遅くなってしまうからね！",
+      "target": "If we dawdle too long,\nwe'll get home super late!",
+      "status": "translated",
+      "source_hash": 2978256066,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_016",
+      "source": "あ、ああ。急ごうか",
+      "target": "R-Right. Let's hurry.",
+      "status": "translated",
+      "source_hash": 4172716608,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_11_01_017",
+      "source": "（現状に満足せず、模索し続ける玲音の姿勢は\nすごいな……玲音から学ぶことは本当に多い）",
+      "target": "(Never settling, always searching—Leon's drive\nis amazing… I really learn a lot from her.)",
+      "status": "translated",
+      "source_hash": 590267560,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_001",
+      "source": "（玲音に誘われて、喫茶店に来た）",
+      "target": "(Leon invited me out, so we met up at a cafe.)",
+      "status": "translated",
+      "source_hash": 1676379575,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_002",
+      "source": "この前のシークレットライブは、キミの\nサポートのおかげで、とても盛り上がったよ",
+      "target": "That secret live show really brought\nthe house down thanks to your support.",
+      "status": "translated",
+      "source_hash": 3416248289,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_003",
+      "source": "仕事中、どんなことを意識するといいと思う？\n今後の参考にしようと思うんだ",
+      "target": "What kind of things do you keep in mind on the\njob? I'd love to use it for future reference.",
+      "status": "translated",
+      "source_hash": 2797311930,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_004",
+      "source": "仕事中に意識していることか。\nそうだな……",
+      "target": "Things I keep in mind on the job, huh.\nLet's see…",
+      "status": "translated",
+      "source_hash": 1442718608,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_005",
+      "source": "期待を裏切る",
+      "target": "Defy expectations",
+      "status": "translated",
+      "source_hash": 2918449987,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_006",
+      "source": "ファンとの距離感",
+      "target": "Closeness with fans",
+      "status": "translated",
+      "source_hash": 1828619245,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_007",
+      "source": "俺は、いい意味でファンの期待を裏切れるように\n意識して、サポートしたつもりだ",
+      "target": "I try to support idols in a way that defies\nfans' expectations in the best possible way.",
+      "status": "translated",
+      "source_hash": 1396303665,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_008",
+      "source": "たとえば今回は、ファンの玲音への期待を思い、\nそれを上回るパフォーマンスを見せられるようにした",
+      "target": "For example, I thought about what fans expected\nand aimed for a performance that went beyond it.",
+      "status": "translated",
+      "source_hash": 264926056,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_009",
+      "source": "なるほど……。\n期待を上回ることで、期待を裏切ったんだね",
+      "target": "I see…\nDefying expectations by surpassing them.",
+      "status": "translated",
+      "source_hash": 359722618,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_010",
+      "source": "ああ。玲音は元々抜群のリズム感を持っていたし、\n元から圧倒的にかっこいいオーラがあった",
+      "target": "Right. You already had incredible rhythm\nand an overwhelmingly cool aura from the start.",
+      "status": "translated",
+      "source_hash": 3756506519,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_011",
+      "source": "玲音の持ち味を活かして、かつファンの期待を\n裏切るのが、あの時は、ラップだっただけなんだ",
+      "target": "Rap just happened to be the best way that day\nto play to your strengths and surprise everyone.",
+      "status": "translated",
+      "source_hash": 2285603497,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_012",
+      "source": "なるほど。その瞬間、瞬間に合わせて、\nアタシの中にあった輝きを更に伸ばして……",
+      "target": "Got it. Tailored to each moment, drawing out\nthe shine I already had even further…",
+      "status": "translated",
+      "source_hash": 1953686920,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_013",
+      "source": "ファンの期待を超えさせてくれたってことだね！",
+      "target": "—letting me blow right past\neveryone's expectations!",
+      "status": "translated",
+      "source_hash": 3652741506,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_014",
+      "source": "フフッ、とても興味深い。\nやっぱりキミは、いい目をしているね！",
+      "target": "Heh, fascinating.\nYou really do have a sharp eye!",
+      "status": "translated",
+      "source_hash": 1138117321,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_015",
+      "source": "キミを選んだアタシも、\n見る目があったってことかな？",
+      "target": "Guess that means I have a good eye too,\nfor picking you!",
+      "status": "translated",
+      "source_hash": 1284749379,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_016",
+      "source": "そう思ってもらえるなら、嬉しいよ",
+      "target": "If you think so, I'm honored.",
+      "status": "translated",
+      "source_hash": 3289825733,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_017",
+      "source": "ファンが、もっと玲音を身近に感じられるように\n意識していたよ",
+      "target": "I kept in mind how to make fans\nfeel closer to you.",
+      "status": "translated",
+      "source_hash": 1388385368,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_018",
+      "source": "なるほど、ファンとの距離感か……。\n確かにアタシは親しみやすさはあまりなさそうだ",
+      "target": "Ah, closeness with the fans, huh… I probably\ndon't come across as very approachable.",
+      "status": "translated",
+      "source_hash": 221614805,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_019",
+      "source": "詩花や亜夜のほうが、ファンとの距離感は\n近く感じそうだね",
+      "target": "Shika and Aya definitely seem easier\nfor fans to feel close to.",
+      "status": "translated",
+      "source_hash": 3736987074,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_020",
+      "source": "今後はその辺りも意識して、パフォーマンスを\nしてみることにするよ！　ありがとう！",
+      "target": "I'll keep that in mind for my performances\nfrom now on! Thank you!",
+      "status": "translated",
+      "source_hash": 1962363790,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_021",
+      "source": "でもファンとの距離感も、玲音の良さだ。\nだから、時々、一瞬近くなるくらいで丁度いいと思う",
+      "target": "Still, your distance is part of your charm.\nClosing it briefly now and then works best.",
+      "status": "translated",
+      "source_hash": 3430826545,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_022",
+      "source": "フフッ、奥が深いね。近すぎず遠すぎず、時々、\n手を伸ばせば届きそうな気がする、ってところかな",
+      "target": "Heh, that's deep. Not too close, not too far—\njust feeling within reach for a second, huh.",
+      "status": "translated",
+      "source_hash": 3314894399,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_023",
+      "source": "トップアイドルらしい、いい立ち位置だと思うぞ！",
+      "target": "Yeah—a great stance befitting a top idol!",
+      "status": "translated",
+      "source_hash": 3953535535,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_024",
+      "source": "……いろいろ試してみたけど、これで玲音は\n今のままで十分だって、分かってもらえたか？",
+      "target": "…After trying all that, do you finally see\nthat you're already great just as you are?",
+      "status": "translated",
+      "source_hash": 3264481147,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_025",
+      "source": "そうだね。今回のことで、アタシも、\nキミのアドバイスが正しいって思ったよ",
+      "target": "Yeah. This whole experience proved to me\nthat your advice was right on the money.",
+      "status": "translated",
+      "source_hash": 2124234028,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_026",
+      "source": "アタシに新たな個性は必要ない。\n今持っている武器を、より磨いていく！",
+      "target": "I don't need some new gimmick.\nI'll sharpen the weapons I already have!",
+      "status": "translated",
+      "source_hash": 3195213376,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_027",
+      "source": "そうすることで、もっとアタシは、\nアイドルとして高みを目指すことができる！",
+      "target": "That's how I'll reach\neven greater heights as an idol!",
+      "status": "translated",
+      "source_hash": 4256960823,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_028",
+      "source": "ああ、俺もそう思うよ",
+      "target": "Yeah, I think so too.",
+      "status": "translated",
+      "source_hash": 2284957554,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_029",
+      "source": "今回、いろいろと試行錯誤する中で、\nその取っ掛かりを掴めた気がするよ",
+      "target": "Through all that trial and error,\nI feel like I've caught the first thread of it.",
+      "status": "translated",
+      "source_hash": 2108657961,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_030",
+      "source": "ありがとう。キミのおかげで、\nアタシはまたひとつ成長することができた",
+      "target": "Thank you. Thanks to you,\nI've been able to grow one step further.",
+      "status": "translated",
+      "source_hash": 3613494773,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_031",
+      "source": "いや、こちらこそだ。\n俺もいろいろ勉強させてもらったよ、ありがとう",
+      "target": "No, I'm the one who should be thanking you.\nI learned a whole lot myself.",
+      "status": "translated",
+      "source_hash": 1217165327,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_032",
+      "source": "フフッ、キミにそう言ってもらると……嬉しいよ！",
+      "target": "Heh, hearing you say that…\nit really makes me happy!",
+      "status": "translated",
+      "source_hash": 377162157,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_033",
+      "source": "それで、これからどうするんだ？\n個性についての研究は、もう終わりか？",
+      "target": "So, what's next?\nAre you wrapping up your individuality research?",
+      "status": "translated",
+      "source_hash": 1528869796,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_034",
+      "source": "いや……もう少し続けようと思う。\nアタシは、アタシのことをよく知る必要がある",
+      "target": "No… I think I'll keep at it a bit longer.\nI still need to understand myself better.",
+      "status": "translated",
+      "source_hash": 4130265607,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_035",
+      "source": "今やめてしまうのは……もったいないからね！",
+      "target": "Stopping now… would be such a waste!",
+      "status": "translated",
+      "source_hash": 1456484823,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_036",
+      "source": "確かにそうだな",
+      "target": "You've got a point there.",
+      "status": "translated",
+      "source_hash": 2382782425,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_037",
+      "source": "そういうわけだから、これからもキミはアタシの\nサポートをよろしく頼むよ！",
+      "target": "So with that said, I'm counting on your support\nfor a good while longer!",
+      "status": "translated",
+      "source_hash": 3384558621,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_038",
+      "source": "もちろんだ。\nこちらこそ、よろしくな玲音！",
+      "target": "Of course.\nLooking forward to it, Leon!",
+      "status": "translated",
+      "source_hash": 2622270157,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_039",
+      "source": "……それに実は、キミ自身にも興味が出てきたんだ。\nこんなに優秀なプロデューサーは、そういないからね",
+      "target": "…Plus, I've gotten curious about you, too.\nThere aren't many Producers as capable as you.",
+      "status": "translated",
+      "source_hash": 522317566,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_040",
+      "source": "普段から何を考え、どう勉強しているのか……。\nキミの全てを見極めてみたいな",
+      "target": "What you think about, how you study every day…\nI want to see everything that makes you tick.",
+      "status": "translated",
+      "source_hash": 1273508835,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_041",
+      "source": "そ、それは……。\n……お、お手柔らかに頼むぞ？",
+      "target": "W-Well, uh…\n…G-Go easy on me, okay?",
+      "status": "translated",
+      "source_hash": 735038979,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_A_12_00_042",
+      "source": "あははっ、さて、どうかな？\n楽しみにしていて欲しいな！",
+      "target": "Hahaha, well, who knows?\nLook forward to finding out!",
+      "status": "translated",
+      "source_hash": 1123203712,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_001",
+      "source": "（個性についての研究が続いているからか、\n玲音は俺のもとを頻繁に訪れるようになった）",
+      "target": "(Maybe because her individuality research goes\non, Leon started dropping by all the time.)",
+      "status": "translated",
+      "source_hash": 3879393625,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_002",
+      "source": "やあ、今日もいい天気だね。\n調子はどうだい？",
+      "target": "Hey, lovely weather today too, huh.\nHow are you holding up?",
+      "status": "translated",
+      "source_hash": 2060664092,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_003",
+      "source": "好調だよ。玲音こそ、やけにテンションが高いな。\n何かいいことでもあったのか？",
+      "target": "Doing great. You're in unusually high spirits\nyourself, Leon. Did something good happen?",
+      "status": "translated",
+      "source_hash": 1827788187,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_004",
+      "source": "最近、すごく調子がいいんだ。\nこれもキミのおかげさ！",
+      "target": "I've been on a real roll lately.\nAnd it's all thanks to you!",
+      "status": "translated",
+      "source_hash": 2600041317,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_005",
+      "source": "噂には聞いてるよ。\nまた、ファンが増えたみたいだな",
+      "target": "I've heard the rumors.\nSounds like you've picked up even more fans.",
+      "status": "translated",
+      "source_hash": 839962280,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_006",
+      "source": "アイドルとして、どんどん進化しているんだな。\n……俺も負けてられないよ",
+      "target": "You're constantly evolving as an idol.\n…I can't afford to fall behind either.",
+      "status": "translated",
+      "source_hash": 892507487,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_007",
+      "source": "フフ、キミの噂も聞いているよ。\nどんどん成果をあげているそうじゃないか",
+      "target": "Heh, I've heard rumors about you too. Seems\nyou've been racking up results left and right.",
+      "status": "translated",
+      "source_hash": 120411730,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_008",
+      "source": "キミの最近の活躍を見ていると、\nアタシも感心することが多いんだ",
+      "target": "Watching how well you've been doing lately\nleaves me pretty impressed myself.",
+      "status": "translated",
+      "source_hash": 945112773,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_009",
+      "source": "本当か？\n玲音にそう言ってもらえると、嬉しいな",
+      "target": "Really?\nHearing that from you makes me pretty happy.",
+      "status": "translated",
+      "source_hash": 1338869545,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_010",
+      "source": "当たり前さ！　そうだ、アタシにできることが\nあるなら、いつでも頼ってほしい",
+      "target": "Naturally! Hey, if there's ever anything\nI can do, don't hesitate to lean on me.",
+      "status": "translated",
+      "source_hash": 1004889213,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_011",
+      "source": "キミがアタシに協力してくれたように、\nアタシもキミの力になるよ！",
+      "target": "Just like you helped me out,\nI've got your back too!",
+      "status": "translated",
+      "source_hash": 3732670575,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_012",
+      "source": "ありがとう。\n困ったことがあれば、相談させてもらうよ",
+      "target": "Thanks.\nIf I run into trouble, I'll definitely ask.",
+      "status": "translated",
+      "source_hash": 605786229,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_013",
+      "source": "フフッ、いつでも頼ってもらえるように、\n実力を磨いておくよ",
+      "target": "Heh, I'll keep honing my skills so I'm ready\nwhenever you need me.",
+      "status": "translated",
+      "source_hash": 4060779983,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_014",
+      "source": "ああ、そうだ……相談といえば……。\nキミに聞いてほしいことがあるんだ！",
+      "target": "Oh, right… speaking of asking for advice…\nThere's something I wanted to run by you!",
+      "status": "translated",
+      "source_hash": 1150944870,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_015",
+      "source": "今度、ライブがあるんだけど、\nそのときのＭＣに漫才を取り入れようと思う",
+      "target": "I've got a live show coming up, and I thought\nof working a comedy routine into the MC segment.",
+      "status": "translated",
+      "source_hash": 2754751594,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_016",
+      "source": "漫才！？",
+      "target": "A comedy routine?!",
+      "status": "translated",
+      "source_hash": 4192419206,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_017",
+      "source": "ああ、ファンのみんなに、笑いを提供できれば、\n特別なライブになると思わないかい？",
+      "target": "Yeah. If we can give the fans a good laugh,\nwon't it make for a special live show?",
+      "status": "translated",
+      "source_hash": 31789107,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_018",
+      "source": "あ、相方はどうするんだ？",
+      "target": "W-Who's going to be your partner?",
+      "status": "translated",
+      "source_hash": 3360595407,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_019",
+      "source": "あっ！　……言われてみれば、必要だね。\n相方か……キミに手伝ってもらおうかな？",
+      "target": "Oh! …Now that you mention it, I'd need one.\nA partner, huh… Maybe I'll ask you to help?",
+      "status": "translated",
+      "source_hash": 3259155930,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_020",
+      "source": "お、俺なのか！？\nいや、さすがにそれは、厳しいぞ……！？",
+      "target": "M-Me?!\nNo, come on—that's asking way too much…!",
+      "status": "translated",
+      "source_hash": 104124960,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_021",
+      "source": "フフッ、ちょっとした冗談だよ。\nちょっとだけ、本気だったけどね",
+      "target": "Heh, I'm only joking.\nWell… only a tiny bit serious, though.",
+      "status": "translated",
+      "source_hash": 2886855220,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_022",
+      "source": "さて、キミが相方に立候補してくれないのなら、\n誰がいいかな……？",
+      "target": "Well then, if you aren't volunteering\nas my partner, who would be good…?",
+      "status": "translated",
+      "source_hash": 1647436621,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_023",
+      "source": "やっぱり詩花かな？　亜夜にも頼んでみたいけど、\n難しいかな？　キミはどう思う？",
+      "target": "Shika, maybe? I'd love to ask Aya too,\nbut would that be tough? What do you think?",
+      "status": "translated",
+      "source_hash": 3209229334,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_024",
+      "source": "うーん……ふたりを巻き込むのは、\nやめておいたほうが、いいんじゃないか……？",
+      "target": "Hmm… Might be best not to drag\nthose two into this one, don't you think…?",
+      "status": "translated",
+      "source_hash": 2122966209,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_025",
+      "source": "キミがそういうのなら……わかった。\nふたりに話を持ちかけるのは、やめておこう",
+      "target": "If you say so… all right.\nI'll hold off on pitching it to them.",
+      "status": "translated",
+      "source_hash": 437054468,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_026",
+      "source": "それはそうと玲音、アイドルのライブで漫才を\nするには、準備が足りてないと思うぞ",
+      "target": "Besides, Leon, doing a comedy routine at an idol\nlive takes way more prep than you think.",
+      "status": "translated",
+      "source_hash": 461523267,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_027",
+      "source": "もっと他の方法がいいんじゃないか？\n玲音らしくて、玲音らしくないような……",
+      "target": "Wouldn't another approach be better?\nSomething unmistakably you, yet unexpected…",
+      "status": "translated",
+      "source_hash": 1720421391,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_028",
+      "source": "なるほど、それなら別案を考えないといけないね！\n一緒に考えてくれるかな？",
+      "target": "I see—then we'll need to come up with Plan B!\nWill you brainstorm with me?",
+      "status": "translated",
+      "source_hash": 3720958986,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_029",
+      "source": "わ、わかった。玲音のライブが成功できるよう、\n盛り上がる企画を考えよう！",
+      "target": "S-Sure. Let's think of an exciting idea\nto make your live show a huge hit!",
+      "status": "translated",
+      "source_hash": 3380075870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_030",
+      "source": "ありがとう！　さすがアタシが見込んだ\nアドバイザーだ！　とても心強いよ",
+      "target": "Thanks! Just what I'd expect from my handpicked\nadvisor! That's really reassuring.",
+      "status": "translated",
+      "source_hash": 1141133443,
+      "speaker": "玲音"
+    },
+    {
+      "namespace": "CML_idolchr_0501_A",
+      "key": "Idolchr_0501_Z_01_00_031",
+      "source": "……キミとなら、たくさんの可能性が見えてくるね。\nフフッ、これからもよろしく頼むよ",
+      "target": "…With you, I can see so many possibilities.\nHeh, let's keep working together.",
+      "status": "translated",
+      "source_hash": 3334550596,
+      "speaker": "玲音"
+    }
+  ]
+}

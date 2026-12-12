@@ -1,0 +1,2617 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0111",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0111 (290 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_001",
+      "source": "兄ちゃーん、そろそろラジオのお仕事が始まるから、\nキンチョーしてる亜美に、ナニか一言！",
+      "target": "Onii-chaaan, my radio gig's starting soon!\nGive nervous little Ami a quick pep talk!",
+      "status": "translated",
+      "source_hash": 963185282,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_002",
+      "source": "全然緊張しているように見えないぞ",
+      "target": "You don't look nervous at all.",
+      "status": "translated",
+      "source_hash": 3134539268,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_003",
+      "source": "何言ってんの兄ちゃん！　亜美、緊張しすぎて\n控室でお菓子５袋しか食べられなかったんだよ！？",
+      "target": "Whaddaya mean, Nii-chan?! I was so nervous\nI only ate five bags of snacks backstage!",
+      "status": "translated",
+      "source_hash": 3556457346,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_004",
+      "source": "かわいそうな亜美ちゃん……！\nきっと痩せ過ぎで兄ちゃんが悪く言われちゃう！",
+      "target": "Poor little Ami-chan…! I'll waste away\nto skin and bones, and you'll get blamed!",
+      "status": "translated",
+      "source_hash": 2490160704,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_005",
+      "source": "でもでも～。ここで亜美のテンションを上げるような\n一言があればダイジョーブだよ。ほらほら～♪",
+      "target": "Buuut～ one hype-up pep talk from you right now\nwill fix me right up! C'mon, c'mon～♪",
+      "status": "translated",
+      "source_hash": 3351830597,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_006",
+      "source": "なんだその流れは。というか５袋なら十分食べている\nと思うけどな……。で、どんな一言が欲しいんだ？",
+      "target": "What logic is that? Five bags is plenty…\nAnyway, what sort of pep talk do you want?",
+      "status": "translated",
+      "source_hash": 3280932925,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_007",
+      "source": "お菓子を買ってやろうとか、楽しんでこいとか、\nイタズラを頑張れ！　とか？",
+      "target": "Like \"I'll buy you snacks,\" or \"Go have fun,\"\nor \"Give your pranks 100%!\"… maybe?",
+      "status": "translated",
+      "source_hash": 3215224139,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_008",
+      "source": "イタズラを選択肢にいれるな。\nそうだなあ……",
+      "target": "Don't slip pranks into the options.\nLet's see…",
+      "status": "translated",
+      "source_hash": 3567907432,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_009",
+      "source": "いつもの亜美らしく",
+      "target": "Be your usual self",
+      "status": "translated",
+      "source_hash": 2386748889,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_010",
+      "source": "せくしーに頑張れ！",
+      "target": "Go be sexy!",
+      "status": "translated",
+      "source_hash": 288638285,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_011",
+      "source": "いつもの亜美らしく、楽しんでやればいいと思うぞ",
+      "target": "Just be your usual Ami self and go have fun.",
+      "status": "translated",
+      "source_hash": 2827218153,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_012",
+      "source": "いつもの亜美らしく？　ってことは～、リスナーの\nみんなが楽しく明るくなっちゃうような感じ？",
+      "target": "My usual self? Like making all the listeners\nhappy and super bright and cheerful?",
+      "status": "translated",
+      "source_hash": 1213400139,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_013",
+      "source": "それともそれとも、お笑いカイドーまっしぐらで\nワハハって笑っちゃうような感じかなー？",
+      "target": "Or do you mean going full comedy-train mode\nuntil everyone's laughing their heads off?!",
+      "status": "translated",
+      "source_hash": 1474199817,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_014",
+      "source": "そうそう、そういう方向だ。\n亜美のそのパワーがみんなを明るくさせるんだ",
+      "target": "Yeah, right on the mark.\nThat energy of yours brightens everyone up.",
+      "status": "translated",
+      "source_hash": 1962602365,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_015",
+      "source": "みんなそんな亜美を楽しみにしていると思うぞ。\nだからいつもの亜美で楽しんでこい！",
+      "target": "That's the Ami everyone's looking forward to.\nSo go out there, be yourself, and have a blast!",
+      "status": "translated",
+      "source_hash": 3585078421,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_016",
+      "source": "うん！　亜美、それならチョー得意だよ！\nさっすが兄ちゃん、ナイスアドバイスだね♪",
+      "target": "Yeah! That's totally Ami's specialty!\nNice advice, Nii-chan! You're the best♪",
+      "status": "translated",
+      "source_hash": 3773942554,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_017",
+      "source": "兄ちゃん、亜美のこと、見ててね！\nんっふっふ～♪　頑張るぞー！",
+      "target": "Watch Ami go, Nii-chan!\nHehe～♪ Time to crush it!",
+      "status": "translated",
+      "source_hash": 3118169929,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_018",
+      "source": "今日はちょっとせくしーに行こう！",
+      "target": "Let's go a little sexy today!",
+      "status": "translated",
+      "source_hash": 3875819369,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_019",
+      "source": "やっぱり亜美はせくしーが一番だよねー！\nよーし、亜美せくしーでアダルティーに頑張る！",
+      "target": "Knew it, sexy really is Ami's best angle～!\nAlright, Ami's going super sexy and adulty!",
+      "status": "translated",
+      "source_hash": 3915858740,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_020",
+      "source": "……ん？　でもこの前おにぎりの話であんまり\nご飯だけ頑張っても～、みたいになったような……？",
+      "target": "…Hm? Wait, when we talked about rice balls,\ndidn't you say plain rice isn't enough…?",
+      "status": "translated",
+      "source_hash": 736883046,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_021",
+      "source": "ま、いっか☆　亜美がせくしーなのはかわりなーい！\n見ててね、兄ちゃん！",
+      "target": "Eh, whatever☆ Nothing changes how sexy Ami is!\nWatch me, Nii-chan!",
+      "status": "translated",
+      "source_hash": 3198206328,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_022",
+      "source": "（アドバイスを間違えたような気がするぞ……）",
+      "target": "(I get the feeling I gave\nher the wrong advice…)",
+      "status": "translated",
+      "source_hash": 717298599,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_023",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "spworkchr_0111_A_01_00_024",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_A_01_00_001",
+      "source": "ん？　あの後ろ姿は亜美か？\nおーい！",
+      "target": "Hm? Is that Ami up ahead?\nHey!",
+      "status": "translated",
+      "source_hash": 1850988746,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_A_01_00_002",
+      "source": "あっ！　兄ちゃん、おっはぴょーん！",
+      "target": "Oh! Hoppy morning, Nii-chan!",
+      "status": "translated",
+      "source_hash": 284116557,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_A_01_00_003",
+      "source": "ああ、おはよう。\nルミナスでも亜美らしさは変わらないな！",
+      "target": "Yeah, morning.\nEven in LUMINOUS, you're still the same old Ami!",
+      "status": "translated",
+      "source_hash": 3943125190,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_A_01_00_004",
+      "source": "モチだよ。新しいトモダチが増えたみたいでワクワク\nするよね！　まさにツワモノ勢ぞろいって感じだし♪",
+      "target": "'Course! Making new friends gets me so hyped!\nA real all-star squad of heavy hitters, right?♪",
+      "status": "translated",
+      "source_hash": 2942597543,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_A_01_00_005",
+      "source": "それは良かった、ルミナスを頼むぞ",
+      "target": "Glad to hear it. I'm counting\non you for LUMINOUS.",
+      "status": "translated",
+      "source_hash": 2601517716,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_A_01_00_006",
+      "source": "んっふっふ～、亜美にドババーンとおまかせ！\nガンバっちゃうよ～ん♪",
+      "target": "Hehe～, leave it to Ami in a big ol' bang!\nI'll give it everything I've got～♪",
+      "status": "translated",
+      "source_hash": 3406693115,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_A_01_00_007",
+      "source": "よし、その意気だ。\n今日も元気にいこうか",
+      "target": "That's the spirit.\nLet's have a great day today.",
+      "status": "translated",
+      "source_hash": 467025871,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_001",
+      "source": "デデーン！　プロデューサーが、あらわれた。\n亜美は『こうげき』する！　レベルマ～ックス～！",
+      "target": "Dun-dun! A wild Producer appeared!\nAmi uses \"Attack\"! At maaaax level～!",
+      "status": "translated",
+      "source_hash": 1159307728,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_002",
+      "source": "おっと！？　おはよう、亜美。朝から元気だな。\nでも、いきなり飛びついたりしたら危ないぞ？",
+      "target": "Whoa?! Morning, Ami. Full of energy already.\nDon't pounce out of nowhere—it's unsafe.",
+      "status": "translated",
+      "source_hash": 1345726317,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_003",
+      "source": "もう兄ちゃん、ノリが悪いよ～！　ここは、\n『ぐわ～』か『効かぬわ！』のどっちかっしょ？",
+      "target": "Aw, Nii-chan, play along～! Your line here is\neither \"Gwah～!\" or \"It has no effect!\" right?",
+      "status": "translated",
+      "source_hash": 564355152,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_004",
+      "source": "なるほどな。それだけ元気なら……反撃で、\n亜美の今朝のレッスンメニューを追加するか",
+      "target": "I see. With that much energy… I'll counter\nby adding to Ami's morning lesson menu.",
+      "status": "translated",
+      "source_hash": 2650492417,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_005",
+      "source": "うあうあ～！　しかし、亜美は『逃げ出した』！\n兄ちゃん、事務所までどっちが早いか勝負だよ～☆",
+      "target": "Whoa-whoa～! But Ami \"fled the battle\"!\nRace you back to the office, Nii-chan～☆",
+      "status": "translated",
+      "source_hash": 2541915982,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_006",
+      "source": "あ、コラ！　急に走り出したら危ないだろう。\nしかも言ったそばから、走り出すのはずるくないか？",
+      "target": "Hey, hold it! Don't bolt off—it's unsafe.\nBesides, running off mid-sentence isn't fair!",
+      "status": "translated",
+      "source_hash": 1586531623,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_007",
+      "source": "この亜美に追いつこうなどショーユセンベイ♪\n兄ちゃんが負けたら、レアオヤツちょうだい！",
+      "target": "Thinking you can catch Ami is preposter-toast♪\nIf you lose, Nii-chan, you owe me a rare snack!",
+      "status": "translated",
+      "source_hash": 1755279195,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_B_02_00_008",
+      "source": "それを言うなら笑止千万だろ。まったく……\nしょうがないな、コンビニに寄っていくぞ",
+      "target": "You mean \"preposterous.\" Good grief…\nFine, fine, we'll stop by the convenience store.",
+      "status": "translated",
+      "source_hash": 3681931373,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_C_03_00_001",
+      "source": "兄ちゃん、本日もプロデュース、\nマコトにタイギである！　あっぱれ～！",
+      "target": "Nii-chan, thy work to produce today was\ntruly a grand endeavor! Well done, bravo～!",
+      "status": "translated",
+      "source_hash": 605460318,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_C_03_00_002",
+      "source": "まだ帰ってなかったのか。\nああ、またルミナスのメンバーと遊んでたんだな？",
+      "target": "You hadn't gone home yet?\nAh, hanging out with the LUMINOUS girls again?",
+      "status": "translated",
+      "source_hash": 2275799959,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_C_03_00_003",
+      "source": "それもあるけど、ん～と……ありがとね、兄ちゃん！\nこーんな楽しいプロジェクトに亜美を入れてくれて！",
+      "target": "That too, but um… thank you, Nii-chan!\nFor putting Ami in such a super fun project!",
+      "status": "translated",
+      "source_hash": 148046297,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_C_03_00_004",
+      "source": "えっ？　急にどうしたんだ？",
+      "target": "Huh? What's got into you all of a sudden?",
+      "status": "translated",
+      "source_hash": 146974148,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_C_03_00_005",
+      "source": "べっつにー。亜美が楽しいのは、兄ちゃんの\nおかげだし、今日はトクベツにほめてしんぜよう！",
+      "target": "Nothiiing. Ami's having fun thanks to you,\nso today I shall bestow special praise!",
+      "status": "translated",
+      "source_hash": 2624385570,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_C_03_00_006",
+      "source": "……ありがとう。\n亜美が楽しめてるならなによりだよ",
+      "target": "…Thank you.\nAs long as you're enjoying yourself, I'm happy.",
+      "status": "translated",
+      "source_hash": 1628663120,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_C_03_00_007",
+      "source": "亜美は兄ちゃんと一緒なら、なんでもできるかんね！\nというわけで、これからもヨロヨロ～♪",
+      "target": "With Nii-chan around, Ami can do anything!\nSo let's keep rocking it together～♪",
+      "status": "translated",
+      "source_hash": 217505927,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_D_01_00_001",
+      "source": "兄ちゃん。オハオハロー♪\n今日もイケイケでいくかんね～",
+      "target": "Nii-chan! Morni-mornin'～♪\nWe're going full throttle again today～",
+      "status": "translated",
+      "source_hash": 1868085984,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_D_01_01_001",
+      "source": "兄ちゃん、も、もしかして、事務所に行くのではっ！\n亜美も一緒に行く～！",
+      "target": "Nii-chan, c-could you be heading to\nthe office?! Ami's coming with you～!",
+      "status": "translated",
+      "source_hash": 2831930624,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_E_02_00_001",
+      "source": "兄ちゃん、お疲れちゃん～！　なんかコンビニで\nアイスを買い食いして帰りたい気分だね！　ちらっ",
+      "target": "Good work, Nii-chan～! Kinda in the mood to grab\nice cream at the store on the way home! *glance*",
+      "status": "translated",
+      "source_hash": 4202976585,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "runintochr_0111_E_02_01_001",
+      "source": "兄ちゃん、オツオツ～♪　亜美は真美とふたりで、\nミワクのディナーにいってくるよ～ん！",
+      "target": "Catch ya later, Nii-chan～♪ Ami and Mami are\noff to enjoy a thrillingly glamorous dinner～!",
+      "status": "translated",
+      "source_hash": 2353496128,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_001",
+      "source": "亜美、今日の収録は、\nファン参加型番組の『びっくり世界新記録』だ",
+      "target": "Ami, today's shoot is the fan-participation\nshow \"Shocking World Records.\"",
+      "status": "translated",
+      "source_hash": 3316600214,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_002",
+      "source": "ファンのみんなと協力して、\nなんかの世界新記録を出せばいいんだよね？",
+      "target": "So I team up with the fans to set\nsome kind of new world record, right?",
+      "status": "translated",
+      "source_hash": 510963328,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_003",
+      "source": "ああ、新記録が出せなくても、\nファンとの交流ができる、悪くない仕事だな",
+      "target": "Yeah. Even if we don't break a record, it's\na solid gig for mingling with the fans.",
+      "status": "translated",
+      "source_hash": 3759561058,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_004",
+      "source": "亜美にかかればオニャノコさいさい！\nズバっと決めて世界でびゅーを狙っちゃうよーん☆",
+      "target": "For Ami, it'll be a total piece of kitty-cake!\nI'll nail it fast and aim for my world debut☆",
+      "status": "translated",
+      "source_hash": 1020276324,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_005",
+      "source": "お茶の子さいさい、な。簡単に言うけど、\n挑戦する競技は直前までわからないのがな……",
+      "target": "It's \"piece of cake.\" You make it sound easy,\nbut we won't know the challenge till then…",
+      "status": "translated",
+      "source_hash": 2334556630,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_006",
+      "source": "兄ちゃん、心配しすぎっしょ♪\nまあ、ドロ船にでも乗ったつもりで見ていたまえ！",
+      "target": "Nii-chan, you worry way too much♪ Just sit\nback like you're riding a sturdy mud boat!",
+      "status": "translated",
+      "source_hash": 3219562349,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_007",
+      "source": "さあ、亜美ちゃんがファンと一緒に挑戦するのは、\n『キズナでつなげ！　早口言葉リレー！』だっ！",
+      "target": "Now! Ami-chan and the fans will take on:\n\"Bond Together! Tongue-Twister Relay!\"",
+      "status": "translated",
+      "source_hash": 2085261761,
+      "speaker": "司会者"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_008",
+      "source": "ええええ！？　早口言葉リレー！？　亜美、早口は\n得意だけど、間違える方がもっと得意なんだよー！",
+      "target": "Whaaaat?! A tongue-twister relay?! I'm good at\ntalking fast, but I'm way better at flubbing!",
+      "status": "translated",
+      "source_hash": 3653515629,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_009",
+      "source": "どうしよう、兄ちゃん！\n練習する時間って、ちょっとぐらいあんのかな！？",
+      "target": "What do I do, Nii-chan?! Think we've got\neven a tiny bit of time to practice?!",
+      "status": "translated",
+      "source_hash": 3252726087,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_010",
+      "source": "このままじゃ亜美の恥ずかしいあーんなシーンや\nこーんなシーンが、お茶の間に……っ！",
+      "target": "At this rate, all kinds of embarrassing Ami\nscenes are gonna air in living rooms…!",
+      "status": "translated",
+      "source_hash": 3795307259,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_011",
+      "source": "どんなシーンだ！　とにかく落ち着くんだ、亜美！\nひとまず、ここは……",
+      "target": "What scenes?! Anyway, calm down, Ami!\nFirst things first, let's…",
+      "status": "translated",
+      "source_hash": 3354062994,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_012",
+      "source": "言葉を分けよう",
+      "target": "Break up the words",
+      "status": "translated",
+      "source_hash": 1129095098,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_013",
+      "source": "暗記しよう",
+      "target": "Memorize it",
+      "status": "translated",
+      "source_hash": 4251601559,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_014",
+      "source": "間違えないように",
+      "target": "Focus on accuracy",
+      "status": "translated",
+      "source_hash": 515142803,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_015",
+      "source": "勢いにまかせよう",
+      "target": "Rely on momentum",
+      "status": "translated",
+      "source_hash": 739587381,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_016",
+      "source": "いいか亜美、言葉を続けて言おうとしないで、\n単語ごとに区切って、しっかり発音するんだ！",
+      "target": "Listen, Ami—don't slur it together. Break it\ninto chunks and pronounce each word clearly!",
+      "status": "translated",
+      "source_hash": 3769108337,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_017",
+      "source": "たんご・ごとに・くぎって・いえば・いいかな！？\nアイアイサー！　亜美、ガンバってみる！",
+      "target": "Break-it-up-word-by-word, gotcha?!\nAye-aye, sir! Ami's gonna give it a shot!",
+      "status": "translated",
+      "source_hash": 2498239317,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_018",
+      "source": "かえる・ぴょこぴょこ・みぴょこぴょこ、\nあわせて・ぴょこぴょこ・むぴょこぴょこ！",
+      "target": "Five-frantic-frogs-hopped-three-hops,\nadding-up-to-six-quick-frog-hops!",
+      "status": "translated",
+      "source_hash": 1159182293,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_019",
+      "source": "……よし、しっかり言えてるぞ！\nそのまま最後まで頑張るんだ、亜美！",
+      "target": "…Nice, you're saying it cleanly!\nKeep that pace all the way to the finish, Ami!",
+      "status": "translated",
+      "source_hash": 1692914594,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_020",
+      "source": "（結果、順調に進み、世界新記録更新！　\n調子に乗った亜美が、自己流の早口言葉を披露した）",
+      "target": "(Everything went smoothly—world record!\nFired up, Ami showed off her own twisters.)",
+      "status": "translated",
+      "source_hash": 2118150025,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_021",
+      "source": "（番組を大いに盛り上げ、制作側も大満足。\n評判になって、一時期早口言葉がブームになった！）",
+      "target": "(The show was a blast, staff were thrilled,\nand tongue twisters briefly trended!)",
+      "status": "translated",
+      "source_hash": 2766427987,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_022",
+      "source": "とにかく、お題の早口言葉を暗記しておこう！\n歌詞を覚えるのと同じだと思って、やってみるんだ！",
+      "target": "Just memorize the prompt tongue twister! Treat\nit like learning song lyrics and give it a try!",
+      "status": "translated",
+      "source_hash": 245013750,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_023",
+      "source": "アンキ？　アンキってどのアンキ？　あ、暗記！？\n亜美、覚えてみるよ！　そのかわりゴホービよろ！",
+      "target": "Memo-rise? Like morning memos? Oh, memorize?!\nAmi'll learn it! Just owe me a reward later!",
+      "status": "translated",
+      "source_hash": 4163062469,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_024",
+      "source": "かえるぴょこぴょこぴょこみぴょこ！\nあせってぴょこぴょこぴょこむぴょこーっ！！",
+      "target": "Five-froggy-fops-hop-three-fop-hops,\nfumbles-frogs-hop-six-flop-hops!!",
+      "status": "translated",
+      "source_hash": 3632892118,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_025",
+      "source": "（少し間違えていたが、審査員も笑っていたし、\n番組的には、おいしい展開になったようだ！）",
+      "target": "(She stumbled a bit, but the judges cracked up,\nand it made for great TV!)",
+      "status": "translated",
+      "source_hash": 4149767067,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_026",
+      "source": "（仕事終わりにちゃっかりご褒美としてパフェを\nご馳走させられたが……頑張ったし、まあいいか）",
+      "target": "(She smoothly talked me into buying a parfait\nafterward… She worked hard, so fine.)",
+      "status": "translated",
+      "source_hash": 60117033,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_027",
+      "source": "とにかく焦らず、間違えないことを目指そう。\nゆっくりなら亜美も言えるだろ？",
+      "target": "Don't rush—just aim for zero mistakes.\nYou can say it fine if you take it slow, right?",
+      "status": "translated",
+      "source_hash": 1803822494,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_028",
+      "source": "かえる……ぴょこ、ぴょこ……。\nみ～ぴょこ、ぴょこ……！",
+      "target": "Five… frantic… frogs…\nhopped… three… quick… hops…!",
+      "status": "translated",
+      "source_hash": 956524657,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_029",
+      "source": "（亜美は間違えずに最後まで言うことができた。\nだが、結果は時間切れでチャレンジは失敗）",
+      "target": "(Ami made it to the end without a slip.\nSadly, time ran out and the challenge failed.)",
+      "status": "translated",
+      "source_hash": 1796849025,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_030",
+      "source": "（亜美本来の魅力を出すこともできず、\n出演シーンは大幅に減らされてしまった……）",
+      "target": "(She didn't get to show off her usual charm,\nand most of her airtime got cut…)",
+      "status": "translated",
+      "source_hash": 1714697838,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_031",
+      "source": "今からじゃなにをやっても遅いだろう。\n後は……亜美の勢いで乗り切るしかない！",
+      "target": "It's too late to try anything fancy now.\nAll we can do is ride Ami's sheer momentum!",
+      "status": "translated",
+      "source_hash": 2195238924,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_032",
+      "source": "うあうあ！　もう亜美の番！？\nかえるが鳴くから、もうかえる……なんちゃって！",
+      "target": "Whoa-whoa! My turn already?! The frogs are\ncroaking, so I'm hopping home… just kidding!",
+      "status": "translated",
+      "source_hash": 3820089030,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_033",
+      "source": "（結局本番でも亜美はまともに早口ができない\nままで、番組は大いに盛り下がってしまった……）",
+      "target": "(She couldn't pull off the tongue twister\non air, and the whole segment fell flat…)",
+      "status": "translated",
+      "source_hash": 2001692120,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_034",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_A_01_00_035",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_001",
+      "source": "兄ちゃん、今日は握手会だよね！？\nファンの人、いっぱい来てくれてるといいなー♪",
+      "target": "Nii-chan, today's the handshake event, right?!\nHope tons of fans came out to see me～♪",
+      "status": "translated",
+      "source_hash": 4035082422,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_002",
+      "source": "ルミナスの活動の一環だが、\n今日は亜美のみの握手会だ、頑張ろうな",
+      "target": "It's part of LUMINOUS's work, though today\nis your solo handshake event. Let's do great.",
+      "status": "translated",
+      "source_hash": 1211781938,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_003",
+      "source": "ふんふん！　よーし！\n亜美が、真美たちの分までガンバんないとね！",
+      "target": "Mm-hm! Alrighty! Ami's gotta work\nextra hard for Mami and everyone too!",
+      "status": "translated",
+      "source_hash": 1234301238,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_004",
+      "source": "ああ。今までのファンを大事にするだけでなく、\n新しいファンも獲得できるように、頑張ろう！",
+      "target": "Yeah. Let's treasure the fans we already have,\nand win over plenty of new ones too!",
+      "status": "translated",
+      "source_hash": 3381783331,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_005",
+      "source": "アイアイサー！　亜美様にマッカセ～ナサ～イ☆\n獲得ファン数、バイバイプッシュしちゃうよ～ん♪",
+      "target": "Aye-aye, sir! Leave it to Lady Ami☆ I'll\ndouble-double push our fan count sky-high～♪",
+      "status": "translated",
+      "source_hash": 3034937032,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_006",
+      "source": "わぁ～！　兄ちゃん、見て見て！\n亜美のファンがあんなに！",
+      "target": "Whoa～! Look, Nii-chan, look!\nSo many of Ami's fans are here!",
+      "status": "translated",
+      "source_hash": 2547777505,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_007",
+      "source": "兄ちゃん！　ファンのために\n亜美、なにかしてあげらんないかな！？",
+      "target": "Nii-chan! Isn't there something special\nAmi can do for all the fans?!",
+      "status": "translated",
+      "source_hash": 3671132225,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_008",
+      "source": "みんな亜美に会いに来てくれたんだし、\nいーっぱい喜んでもらいたいよっ！",
+      "target": "Everyone came all this way to meet me,\nso I wanna make 'em suuuper happy!",
+      "status": "translated",
+      "source_hash": 1563846696,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_009",
+      "source": "そうだな、特に何も準備はしてなかったが\nみんなに喜んでもらうためには……",
+      "target": "True, we didn't prep anything extra beforehand,\nso to make everyone happy…",
+      "status": "translated",
+      "source_hash": 2044087373,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_010",
+      "source": "また会う約束をする",
+      "target": "Promise to meet again",
+      "status": "translated",
+      "source_hash": 3941094439,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_011",
+      "source": "元気な笑顔を見せる",
+      "target": "Show a bright smile",
+      "status": "translated",
+      "source_hash": 3363461885,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_012",
+      "source": "恋バナをする",
+      "target": "Chat about crushes",
+      "status": "translated",
+      "source_hash": 2634578131,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_013",
+      "source": "天気の話をする",
+      "target": "Talk about the weather",
+      "status": "translated",
+      "source_hash": 2898142379,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_014",
+      "source": "握手する時に『また会いに来てね』って、\nファンと約束するのはどうだ？",
+      "target": "While shaking hands, how about promising fans,\n\"Come see me again soon\"?",
+      "status": "translated",
+      "source_hash": 1037619415,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_015",
+      "source": "おおー、それいいね♪　ベストアンサー！\n亜美も、またファンのみんなと会いたいし！",
+      "target": "Ooh, I love that♪ Best answer!\nAmi wants to see everyone again too!",
+      "status": "translated",
+      "source_hash": 1835396911,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_016",
+      "source": "今日は来てくれて、サンキューベリベリマッチョ！\n亜美ガンバるから、次もまた会いに来てね～♪",
+      "target": "Thank you very-very macho for coming! Ami'll\nkeep working hard, so come again next time～♪",
+      "status": "translated",
+      "source_hash": 3162288455,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_017",
+      "source": "は、はい！　また次も必ず来ますね！",
+      "target": "Y-Yes! I'll definitely be back next time!",
+      "status": "translated",
+      "source_hash": 1859599730,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_018",
+      "source": "（思ったとおり亜美の声掛けは大好評だった。\nファンたちの笑顔が、それを証明している）",
+      "target": "(Just as hoped, Ami's warm send-off was a hit.\nThe smiles on the fans' faces said it all.)",
+      "status": "translated",
+      "source_hash": 2203765504,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_019",
+      "source": "（この様子なら次の握手会も、\nきっと大いに盛り上がるだろう！）",
+      "target": "(At this rate, our next handshake event\nis sure to be an even bigger success!)",
+      "status": "translated",
+      "source_hash": 1014794257,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_020",
+      "source": "ここにいるファンは、みんな亜美に会いに来たんだ。\nその気持ちに応える『最高の笑顔』を贈ってやれ！",
+      "target": "Every fan here came to see you. Answer\nthat feeling with your absolute best smile!",
+      "status": "translated",
+      "source_hash": 1921135821,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_021",
+      "source": "んっふっふ～♪　イチバン得意なやつだね！\n亜美のミリキでみんなをイチコロにしてくるよ～ん！",
+      "target": "Hehe～♪ Now that's my #1 specialty!\nI'll knock 'em all out with Ami's charmy-ness～!",
+      "status": "translated",
+      "source_hash": 2544156568,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_022",
+      "source": "今日は来てくれたみんなに、サイコーな亜美の笑顔を\nプレゼントだ～っ！　どうだー効果はバツグンだっ！",
+      "target": "To everyone here today, Ami presents her\nultimate smile! Take that—it's super effective!",
+      "status": "translated",
+      "source_hash": 3688601236,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_023",
+      "source": "わああああっ！　亜美ちゃん、かわいいーーー！",
+      "target": "Whoa!! Ami-chan is so cuuute!!",
+      "status": "translated",
+      "source_hash": 1204721462,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_024",
+      "source": "（亜美の笑顔は効果抜群だった！\nファンも笑顔で、良い雰囲気の握手会になったぞ）",
+      "target": "(Ami's smile worked like magic!\nThe fans beamed back, making for a great event.)",
+      "status": "translated",
+      "source_hash": 1365461781,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_025",
+      "source": "恋バナとかどうだろう？\n普段はしない話を聞けたら喜ぶかもしれないぞ",
+      "target": "How about talking about crushes or romance? They\nmight enjoy hearing something rare like that.",
+      "status": "translated",
+      "source_hash": 3195483093,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_026",
+      "source": "今日は来てくれてサンキューベリマッチョ♪\nねえねえ、好きな人っているの？　亜美はさあ……",
+      "target": "Thank you very macho for coming today♪\nHey, hey, do you have a crush? For Ami, well…",
+      "status": "translated",
+      "source_hash": 2445556071,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_027",
+      "source": "（急に恋バナをふられたファンたちは照れて困惑し、\nその後、会場の雰囲気が微妙になってしまった……）",
+      "target": "(Blindsided by romance talk, the fans grew\nawkward, and the venue mood turned sour…)",
+      "status": "translated",
+      "source_hash": 1890942062,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_028",
+      "source": "急に言われても、こっちも準備ができていないし、\nとりあえず天気のこととか話してみたらどうだ？",
+      "target": "It's too sudden to prep anything big, so why not\njust chat about the weather for now?",
+      "status": "translated",
+      "source_hash": 3098168144,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_029",
+      "source": "今日はピッカンカイセーで良かったね！\n雨の日は亜美もキブンがドンヨリなんだ～……",
+      "target": "Sure is bright and sunny-side up today!\nRainy days always make Ami feel all gloomy～…",
+      "status": "translated",
+      "source_hash": 1855120223,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_030",
+      "source": "（天気の話題のほかに会話が続かず、特に握手会も\n盛り上がることなく終わってしまった……）",
+      "target": "(Conversation stalled right after the weather,\nand the handshake event ended on a dull note…)",
+      "status": "translated",
+      "source_hash": 1492226819,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_031",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_B_01_00_032",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_001",
+      "source": "うわ～、遊園地だよ！　兄ちゃん！\n収録で遊園地に来れるなんてラッキーですな～",
+      "target": "Whoa～, an amusement park, Nii-chan!\nGetting to come here for a shoot is so lucky～!",
+      "status": "translated",
+      "source_hash": 1576656666,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_002",
+      "source": "あ、亜美！\n仕事で来てるんだぞ、そう走り回るな！",
+      "target": "H-Hey, Ami!\nWe're here for work—don't go running wild!",
+      "status": "translated",
+      "source_hash": 155218072,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_003",
+      "source": "わ～かってるって～。バラエティ番組の収録っしょ？\n亜美がアトラクションに乗るだけでいいの～？",
+      "target": "I knooow～. It's a variety show shoot, right?\nAll Ami has to do is ride the attractions?",
+      "status": "translated",
+      "source_hash": 356886082,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_004",
+      "source": "アトラクションにチャレンジしつつ、\n亜美のリアクションを撮るのがメインかな",
+      "target": "Pretty much. They want to film your reactions\nwhile you take on the rides.",
+      "status": "translated",
+      "source_hash": 3934753203,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_005",
+      "source": "んっふっふ～♪　亜美の得意分野だね！\n激しい系のアトラクションでよろよろ～！",
+      "target": "Hehe～♪ That's Ami's turf!\nHit me with the wildest, craziest rides～!",
+      "status": "translated",
+      "source_hash": 2683672500,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_006",
+      "source": "わかったよ。それじゃ、\nその方向で番組ディレクターと打ち合わせしようか",
+      "target": "Got it. Let's talk things over with the\nprogram director with that in mind.",
+      "status": "translated",
+      "source_hash": 1266804266,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_007",
+      "source": "亜美ちゃんのオススメや希望があるなら、\nそれで撮影を進めさせてもらいますよ",
+      "target": "If Ami-chan has any recommendations or requests,\nwe're happy to build the shoot around them.",
+      "status": "translated",
+      "source_hash": 3133196551,
+      "speaker": "ディレクター"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_008",
+      "source": "えっ、亜美の好きなやつでいいの！？　ホントに！？\nそれなら……ヤッパここは絶叫系っしょ！",
+      "target": "Wait, I get to pick my favorites?! For real?!\nThen… it's gotta be the thrill rides, right?!",
+      "status": "translated",
+      "source_hash": 1406067812,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_009",
+      "source": "こうズバーッ！　ビュ～ン！　ドーン☆　ってさ！\nなんたってリアクションしやすいもんね！",
+      "target": "All *whoosh!* *zoom!* *kaboom!*☆\nThose make it super easy to give big reactions!",
+      "status": "translated",
+      "source_hash": 1146089915,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_010",
+      "source": "あ、普通のアトラクションでも、\n亜美ならチョー面白いことができるよ、兄ちゃん！",
+      "target": "Oh, even on normal rides, Ami can still make\nthings crazy funny for you, Nii-chan!",
+      "status": "translated",
+      "source_hash": 2564255099,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_011",
+      "source": "なるほど、亜美の希望はわかったよ。\nそうだな、じゃあ……",
+      "target": "Alright, I get what you're hoping for.\nLet's see… how about…",
+      "status": "translated",
+      "source_hash": 1911220124,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_012",
+      "source": "ジェットコースター",
+      "target": "Roller coaster",
+      "status": "translated",
+      "source_hash": 1421825321,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_013",
+      "source": "コーヒーカップ",
+      "target": "Teacups",
+      "status": "translated",
+      "source_hash": 2384220457,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_014",
+      "source": "お化け屋敷",
+      "target": "Haunted house",
+      "status": "translated",
+      "source_hash": 3580796515,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_015",
+      "source": "ウォーターライド",
+      "target": "Water ride",
+      "status": "translated",
+      "source_hash": 1574750826,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_016",
+      "source": "ここはジェットコースターがいいんじゃないか？\n遊園地といえば定番だしな",
+      "target": "How about the roller coaster?\nYou can't go wrong with a park classic.",
+      "status": "translated",
+      "source_hash": 2117043162,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_017",
+      "source": "やったー♪　兄ちゃんは話のわかる男だ！　そんじゃ\n『ジェットコースター１０連続チャレンジ』開始～！",
+      "target": "Woohoo♪ You really get me, Nii-chan! Alright,\n\"10 Straight Roller Coaster Rides\" starts now～!",
+      "status": "translated",
+      "source_hash": 2440812639,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_018",
+      "source": "ヤッホー！　兄ちゃん！\nんじゃ、１２周目行ってくるぴょ～ん！！",
+      "target": "Yahoo! Nii-chan!\nWell then, off I go for lap twelve!!",
+      "status": "translated",
+      "source_hash": 2763336228,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_019",
+      "source": "いい笑顔だよ、亜美ちゃん！\nその調子でどんどんいってみようか！",
+      "target": "Great smile, Ami-chan!\nKeep that energy going!",
+      "status": "translated",
+      "source_hash": 1928943824,
+      "speaker": "ディレクター"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_020",
+      "source": "（その後、亜美のチャレンジは２０周まで続き、\nリアクションも上々、撮れ高はばっちりだった）",
+      "target": "(Ami ended up riding 20 laps straight. Her\nreactions were gold—plenty of great footage.)",
+      "status": "translated",
+      "source_hash": 3950860035,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_021",
+      "source": "（ディレクターも満足してくれたらしく、\nまた番組に亜美を起用したいと言ってくれた）",
+      "target": "(The director was thrilled too, and said\nhe wants to book Ami for the show again.)",
+      "status": "translated",
+      "source_hash": 2280231583,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_022",
+      "source": "ここは、あえて王道アトラクションを外して\nコーヒーカップに挑戦してみるか？",
+      "target": "Let's skip the obvious picks and challenge\nthe spinning teacups instead?",
+      "status": "translated",
+      "source_hash": 2772504505,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_023",
+      "source": "亜美の『絶叫！　コーヒーカップ超回転』だね！\nんっふっふ～♪　スタッフさんは耐えられるかな～",
+      "target": "Ami's \"Screaming Hyper-Spinning Teacups\"!\nHehe～♪ Think the camera crew can handle it～?",
+      "status": "translated",
+      "source_hash": 2724581625,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_024",
+      "source": "まだまだ回すよ～！　それそれそれー☆\n時速１００キロ突破、目指しちゃうかんね～！",
+      "target": "Spinning even faster～! Faster, faster, faster☆\nWe're breaking 100 km/h, baby～!",
+      "status": "translated",
+      "source_hash": 3969559036,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_025",
+      "source": "（結果、亜美より先に撮影スタッフがダウンしたが、\nそれが番組的な面白さに繋がり、大好評だった）",
+      "target": "(The camera crew tapped out before Ami did,\nwhich made hilarious TV and won rave reviews.)",
+      "status": "translated",
+      "source_hash": 3402165287,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_026",
+      "source": "女の子のリアクションといえば……。\nやはり、お化け屋敷しかないだろ",
+      "target": "When it comes to a girl's best reactions…\nIt's gotta be the haunted house.",
+      "status": "translated",
+      "source_hash": 1344821521,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_027",
+      "source": "亜美の『お化け屋敷最速攻略』スタートだよ！\nさっそく『ヌケミチ』を発見！　とっつげーき☆",
+      "target": "Ami's \"Haunted House Speedrun\" starts now!\nSecret shortcut spotted already! Chaaarge☆",
+      "status": "translated",
+      "source_hash": 1319687275,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_028",
+      "source": "（勢い余った亜美は、一気にバックヤードを駆け抜け\n……撮影班が置き去りだ。撮り直しだな……）",
+      "target": "(Ami bolted straight through backstage and\nleft the crew behind. Now we need a reshoot…)",
+      "status": "translated",
+      "source_hash": 707603089,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_029",
+      "source": "ここはウォーターライドにしよう。\n水飛沫も派手だし、リアクションもしやすいだろう",
+      "target": "Let's go with the water ride.\nBig splashes mean plenty of great reactions.",
+      "status": "translated",
+      "source_hash": 3032638155,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_030",
+      "source": "亜美の『濡れてはイケナイ・ウォーターライド！』\nスタート♪　それ！　ジャバッ……うあうあ！？",
+      "target": "Ami's \"No-Splash Water Ride Challenge\" starts\nnow♪ Here goes! *SPLASH*… Whoa-whoa?!",
+      "status": "translated",
+      "source_hash": 921291852,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_031",
+      "source": "（開始早々ずぶ濡れになった亜美。しかも、\n替えの衣装を用意しておらず、撮影は中止に……）",
+      "target": "(Ami got drenched right away, and with no\nspare outfit, we had to cancel the shoot…)",
+      "status": "translated",
+      "source_hash": 4228761332,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_032",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "workchr_0111_C_01_00_033",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job was a bust. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_001",
+      "source": "（あそこにいるのは……亜美か？\nおもちゃ屋の前で、なにをしているんだ？）",
+      "target": "(Over there… isn't that Ami?\nWhat's she doing in front of a toy store?)",
+      "status": "translated",
+      "source_hash": 1624533855,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_002",
+      "source": "う～ん、これもおもしろそうだけど、\nもっとみんなでワイワイ楽しめるのがいいかなー",
+      "target": "Hmm, this looks fun too, but I want something\nwhere the whole gang can get rowdy together～",
+      "status": "translated",
+      "source_hash": 623176277,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_003",
+      "source": "どうした、亜美？\nそんなに悩んで、なにを買うつもりなんだ？",
+      "target": "What's up, Ami? You look deep in\nthought. Planning to buy something?",
+      "status": "translated",
+      "source_hash": 1181816807,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_004",
+      "source": "兄ちゃん、ナイスでグッドなタイミングだよ！\nこれだー！　ってなるグッズがなくて困ってたんだー",
+      "target": "Nii-chan, nice-and-good timing! I couldn't\nfind anything that screams \"THIS ONE!\"",
+      "status": "translated",
+      "source_hash": 890107828,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_005",
+      "source": "グッズを探してたのか。\nもしかして……",
+      "target": "Looking for party supplies?\nWait… is it…",
+      "status": "translated",
+      "source_hash": 700650858,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_006",
+      "source": "パーティー用か",
+      "target": "For a party?",
+      "status": "translated",
+      "source_hash": 1238576807,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_007",
+      "source": "イタズラ用か",
+      "target": "For a prank?",
+      "status": "translated",
+      "source_hash": 917974730,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_008",
+      "source": "俺用か",
+      "target": "For me?",
+      "status": "translated",
+      "source_hash": 1818399216,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_009",
+      "source": "さっきみんなで楽しめるものがいいとか\n聞こえたけど、パーティー用でも探しているのか？",
+      "target": "I heard you say \"something everyone can enjoy.\"\nShopping for party stuff?",
+      "status": "translated",
+      "source_hash": 808460508,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_010",
+      "source": "うん！　亜美はルミナスのアゲアゲ担当だし！\n事務所でサプライズパーティーするんだよーん☆",
+      "target": "Yup! Ami's LUMINOUS's hype captain! We're\nthrowing a surprise party at the office☆",
+      "status": "translated",
+      "source_hash": 3452129650,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_011",
+      "source": "新しいイタズラでも思いついたのか？",
+      "target": "Think up some new prank?",
+      "status": "translated",
+      "source_hash": 2141718913,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_012",
+      "source": "おお！　ビックリドッキリ系もありかも！？　でも、\n今日はみんなで楽しめるパーティー系グッズかなー",
+      "target": "Ooh, shock-and-awe gags could be fun too! Though\ntoday I'm hunting party goods for everyone～",
+      "status": "translated",
+      "source_hash": 4139349030,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_013",
+      "source": "まったく……そんなに俺と遊びたかったのか。\n気づいてやれなくてすまなかったな！",
+      "target": "Man… didn't realize you wanted to play with me\nthat badly. Sorry for not noticing sooner!",
+      "status": "translated",
+      "source_hash": 1656617407,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_014",
+      "source": "うん、亜美は兄ちゃんと……って、ちっがーう！\n兄ちゃんじゃなくて、ルミナスのみんなとだよー",
+      "target": "Yeah, Ami wants to play with… wait, nooo!\nNot you, Nii-chan—with everyone in LUMINOUS!",
+      "status": "translated",
+      "source_hash": 4287888958,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_015",
+      "source": "ルミナスのみんなと遊ぶグッズを探しているって……\nああ、親睦を深めるために一緒に遊ぼうとしてるのか",
+      "target": "Toys to play with LUMINOUS…\nAh, you want everyone to hang out and bond, huh?",
+      "status": "translated",
+      "source_hash": 1820261741,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_016",
+      "source": "んっふっふ～♪　仲良くなるには、\n一緒に楽しく遊ぶのがイチバンだかんね～♪",
+      "target": "Hehe～♪ Having a blast playing together\nis the #1 way to get close～♪",
+      "status": "translated",
+      "source_hash": 2349052668,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_017",
+      "source": "亜美らしい方法だな。\nじゃあ、みんなが喜びそうなものを買っていくか！",
+      "target": "That's a very Ami way of doing it.\nAlright, let's grab stuff everyone will love!",
+      "status": "translated",
+      "source_hash": 2094999136,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_018",
+      "source": "さっすが兄ちゃん！　それじゃ、グッズ選びは亜美に\nお任せだよ！　絶対に喜ぶものを用意するかんね♪",
+      "target": "That's my Nii-chan! Leave the goodies to\nme—I'll grab stuff they're sure to love♪",
+      "status": "translated",
+      "source_hash": 2385286181,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_01_019",
+      "source": "（亜美なりにルミナスのことを考えているんだな。\nうん、いい傾向だ）",
+      "target": "(Ami's looking out for LUMINOUS in her own way.\nYeah, that's a great sign.)",
+      "status": "translated",
+      "source_hash": 2518238712,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_001",
+      "source": "（亜美が宿題をすると言って、事務所に宿題を\n広げたが……さっきからなにも進んでなさそうだな）",
+      "target": "(Ami spread her homework out at the office, but\nshe hasn't made any progress for a while now.)",
+      "status": "translated",
+      "source_hash": 2400121492,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_002",
+      "source": "亜美、数学の宿題をやるんじゃなかったのか？\n『今日は宿題をやる』と決めたのは、亜美だろ？",
+      "target": "Weren't you going to do your math homework, Ami?\nYou're the one who declared \"homework day.\"",
+      "status": "translated",
+      "source_hash": 567075670,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_003",
+      "source": "今ちょっとやる気ゲージ回復中～☆\nでも兄ちゃん。宿題って何でやらなきゃダメなの？",
+      "target": "My motivation gauge is still recharging～☆\nHey, Nii-chan. Why do we even need homework?",
+      "status": "translated",
+      "source_hash": 3470301902,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_004",
+      "source": "何で宿題をやらなきゃダメかって……。\nう～ん、そうだな……",
+      "target": "Why do you have to do homework, huh…\nHmm, let's see…",
+      "status": "translated",
+      "source_hash": 3670577648,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_005",
+      "source": "将来のため",
+      "target": "For your future",
+      "status": "translated",
+      "source_hash": 330325897,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_006",
+      "source": "自分のため",
+      "target": "For yourself",
+      "status": "translated",
+      "source_hash": 2561305393,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_007",
+      "source": "成績のため",
+      "target": "For your grades",
+      "status": "translated",
+      "source_hash": 1987860744,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_008",
+      "source": "将来のためだな。今やっておけば、\n亜美が大人になった時に、必ず役に立つぞ",
+      "target": "For your future. Doing it now will definitely\ncome in handy once you're an adult.",
+      "status": "translated",
+      "source_hash": 4154122089,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_009",
+      "source": "なるへそ～。兄ちゃんが言うと、説得力あるよね♪\nつまり未来の亜美へのセンセーコーゲキってこと！？",
+      "target": "Ooh, gotcha～. Sounds convincing when you say it♪\nSo it's an upfront invasion into future Ami?!",
+      "status": "translated",
+      "source_hash": 4172541626,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_010",
+      "source": "センセイ……って、もしかして先行投資のことか？\nそれなら、あってるよ",
+      "target": "Invasion… Wait, do you mean \"investment\"?\nIf so, then yes, you nailed it.",
+      "status": "translated",
+      "source_hash": 19535900,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_011",
+      "source": "自分のためかな。宿題で授業を復習すれば、\nより内容が身につくだろ？",
+      "target": "For yourself. Reviewing classwork with homework\nhelps the material actually stick, right?",
+      "status": "translated",
+      "source_hash": 763860252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_012",
+      "source": "そっか。亜美もダンスや歌のトレーニングは\n覚えられるまでガンバって反復練習してるもんねー",
+      "target": "True. In dance and vocal training, Ami drills\nroutines over and over till they stick～",
+      "status": "translated",
+      "source_hash": 3440583694,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_013",
+      "source": "やっぱり成績のためじゃないか？\n苦手科目の成績が上がれば、亜美も嬉しいだろう？",
+      "target": "For your grades, right? You'd feel pretty good\nif your scores in your weak subjects went up.",
+      "status": "translated",
+      "source_hash": 227670958,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_014",
+      "source": "え～？　亜美は今のままでも、ジューブンかな？\nその分レッスンしたり、イタズラしたりしたいし",
+      "target": "Huh～? Ami's fine just the way I am, though? I'd\nrather spend that time at lessons or pranking!",
+      "status": "translated",
+      "source_hash": 48149807,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_015",
+      "source": "宿題もレッスンと同じだな。内容よりも\n亜美がその課題に、どう取り組むかが重要なんだよ",
+      "target": "Homework's just like a lesson. What matters most\nis how you tackle the challenge in front of you.",
+      "status": "translated",
+      "source_hash": 2286154764,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_016",
+      "source": "でも今の亜美は、やる気ゲージが０なんだよね～。\nあっ、兄ちゃんが手伝ってくれたら回復するかも！",
+      "target": "Right now Ami's motivation gauge is at zero～.\nOh, maybe helping me would recharge it!",
+      "status": "translated",
+      "source_hash": 3420891601,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_017",
+      "source": "そうだな……、宿題が終わったら、さっき買ってきた\nコンビニの期間限定プリンをあげてもいいぞ",
+      "target": "Let's see… Once you finish, I could share that\nlimited-edition store pudding I just bought.",
+      "status": "translated",
+      "source_hash": 3999822421,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_02_018",
+      "source": "プリン！？　勇者アミのやる気ゲージが回復した！\n宿題なんて、ババーンっとやっつけちゃうよーん☆",
+      "target": "Pudding?! Hero Ami's motivation gauge is full!\nI'll blast this homework to smithereens☆",
+      "status": "translated",
+      "source_hash": 3378784519,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_001",
+      "source": "ササッ！　サササッ！　スチャ！　ジー……。\n……ふむふむ、買い食いはしない派っぽいのかな",
+      "target": "*dash* *scurry* *strike a pose* *stare*…\n…Hmm, guess she doesn't snack while walking.",
+      "status": "translated",
+      "source_hash": 1572365255,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_002",
+      "source": "なにやってるんだ亜美？\n街中でコソコソとして……周りの人が見てるぞ",
+      "target": "What are you doing, Ami? Sneaking around\ntown like that… people are staring.",
+      "status": "translated",
+      "source_hash": 3689043410,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_003",
+      "source": "しっ！　静かにしてくれたまえ、ワトソンくん。\n亜美は今、ウサミン星人をチョーサ中なのだよ",
+      "target": "Shh! Keep it down, my dear Watson.\nAmi is currently investigating the Usaminian.",
+      "status": "translated",
+      "source_hash": 3188987726,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_004",
+      "source": "ウサミン星人……菜々を追っているのか？\nしかし、調査って……",
+      "target": "The Usaminian… you're tailing Nana?\nWait, what are you investigating?",
+      "status": "translated",
+      "source_hash": 3606692207,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_005",
+      "source": "ウサミン星人の好物",
+      "target": "Her favorite foods",
+      "status": "translated",
+      "source_hash": 854571739,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_006",
+      "source": "ウサミン星の場所",
+      "target": "Planet Usamin's location",
+      "status": "translated",
+      "source_hash": 2433030843,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_007",
+      "source": "ウサミン星人の弱点",
+      "target": "Her secret weakness",
+      "status": "translated",
+      "source_hash": 182269364,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_008",
+      "source": "菜々の好きなものでも知りたいのか？\n食べ物ならおつまみ系が好きらしいって聞いたぞ",
+      "target": "Want to know what Nana likes? I heard she's\npretty big on savory pub-style snacks.",
+      "status": "translated",
+      "source_hash": 3895608875,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_009",
+      "source": "え！　兄ちゃん、ウサミン星人にくわしいの！？\nよーし、ワトソンくん、君も調査係にニンメーする！",
+      "target": "Whoa! You know all about Usaminians, Nii-chan?!\nAlright, Watson, you're now on the case too!",
+      "status": "translated",
+      "source_hash": 2065762540,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_010",
+      "source": "……まさか、ウサミン星を探すつもりか！？\nダメだ！　そこに踏み入るのは危険だ！",
+      "target": "…Don't tell me you're hunting Planet\nUsamin?! No! Stepping there is way too risky!",
+      "status": "translated",
+      "source_hash": 2076424693,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_011",
+      "source": "うあうあ！　国家的インボーのニオイ！？　って、\n亜美はウサミン星人のことが知りたいだけだし！",
+      "target": "Whoa! Smells like a national conspiracy?! Hey,\nAmi just wants to get to know the Usaminian!",
+      "status": "translated",
+      "source_hash": 2718933581,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_012",
+      "source": "もしかしてイタズラでもするつもりか？\nちなみにウサミン星人の弱点なら『徹夜』だぞ",
+      "target": "Planning a prank? By the way, an Usaminian's\nweakness is \"pulling all-nighters.\"",
+      "status": "translated",
+      "source_hash": 2054804373,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_013",
+      "source": "兄ちゃん、それはみんな知ってるっしょ。\n亜美が知りたいのは、ウサミン星人の好きなもの！",
+      "target": "Everyone knows that already, Nii-chan!\nWhat Ami wants to find out is what she likes!",
+      "status": "translated",
+      "source_hash": 226881621,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_014",
+      "source": "というか……本人に直接聞けばいいんじゃないか？\nおんなじメンバーなんだし、教えてくれると思うぞ",
+      "target": "Wait… why not just ask her directly?\nYou're teammates now—I'm sure she'd tell you.",
+      "status": "translated",
+      "source_hash": 4020424580,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_015",
+      "source": "もう～兄ちゃんはオトメゴコロがわかってないな～。\nジリジリ～って近づいて、ワッってなりたいじゃん！",
+      "target": "Aw, Nii-chan doesn't get a maiden's heart～.\nSneaking closer for a surprise is better!",
+      "status": "translated",
+      "source_hash": 3088031396,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_016",
+      "source": "よく分からないが……亜美。お菓子を買って事務所に\n帰るか？　ウサミン星人は、甘いものも好きなはずだ",
+      "target": "I don't follow, but… wanna buy sweets and\nhead back? Usaminians love sweets, right?",
+      "status": "translated",
+      "source_hash": 2720361670,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_017",
+      "source": "それで菜々が帰ってきたら、\n一緒に食べようって誘ってみたらどうだ？",
+      "target": "Then when Nana gets back to the office,\nhow about inviting her to eat them together?",
+      "status": "translated",
+      "source_hash": 2308841472,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_03_018",
+      "source": "ナイスなアイディアだよ、兄ちゃん！\nやったー♪　じゃあ、お菓子は亜美に選ばせてね！",
+      "target": "Genius idea, Nii-chan!\nYay♪ Let Ami pick out the snacks, okay?!",
+      "status": "translated",
+      "source_hash": 853262805,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_001",
+      "source": "さてと、次のミニライブは、\nこんな感じの流れでいくけどいいかな？",
+      "target": "Alright, for the next mini-live,\ndoes this set flow look good to you?",
+      "status": "translated",
+      "source_hash": 4066259728,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_002",
+      "source": "うーん、あのさ、兄ちゃん！　これって亜美が\nメインなんだよね？　それならさぁ……",
+      "target": "Hmm, hey, Nii-chan! Ami's the main star\nfor this one, right? In that case…",
+      "status": "translated",
+      "source_hash": 488671380,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_003",
+      "source": "おっ、亜美からもなにか意見があるのか？\n実現できるかは別として、まずは言ってみてくれ",
+      "target": "Oh, got some ideas of your own?\nNo promises yet, but let's hear 'em!",
+      "status": "translated",
+      "source_hash": 686229505,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_004",
+      "source": "じゃあ、もっとドッバーンでバッキューン☆　って\nみんながびっくらポンな、ど派手な演出にしたい！",
+      "target": "I want a super flashy, jaw-dropping show\nthat goes *KA-BOOM* and *BA-BAM*☆!",
+      "status": "translated",
+      "source_hash": 3620282237,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_005",
+      "source": "な、なるほど。\nど派手な演出、か……",
+      "target": "I-I see.\nSuper flashy staging, huh…",
+      "status": "translated",
+      "source_hash": 994552917,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_006",
+      "source": "スモークが出るとか",
+      "target": "Smoke machines",
+      "status": "translated",
+      "source_hash": 4248388236,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_007",
+      "source": "スネークが出るとか",
+      "target": "Releasing snakes",
+      "status": "translated",
+      "source_hash": 2617948575,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_008",
+      "source": "俺が出るとか！",
+      "target": "Me going onstage!",
+      "status": "translated",
+      "source_hash": 1424672081,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_009",
+      "source": "それなら、盛り上がるタイミングにあわせて、\n派手にスモークを噴射させようか",
+      "target": "In that case, how about blasting stage smoke\nright when the song hits its climax?",
+      "status": "translated",
+      "source_hash": 951109158,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_010",
+      "source": "それいいね！　カラフルにレインボーカラーがいい！\nあとあと、紙吹雪もブワーって降らせようよ！",
+      "target": "Ooh, yes! Make it colorful rainbow smoke!\nOh, and dump a ton of confetti from above too!",
+      "status": "translated",
+      "source_hash": 3174772707,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_011",
+      "source": "観客がアッと驚くような……。\n……ヘビと一緒にパフォーマンスとかどうだ？",
+      "target": "Something that'll shock the crowd…\n…How about performing alongside snakes?",
+      "status": "translated",
+      "source_hash": 3306140255,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_012",
+      "source": "アナコンダ乱入！　叫び声だって飲み込んじゃう！\n……って、ルミナスのみんながビックリだよ！？",
+      "target": "Anaconda ambush! Swallowing every scream whole!\n…Wait, that'd freak out everyone in LUMINOUS?!",
+      "status": "translated",
+      "source_hash": 2726429683,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_013",
+      "source": "それなら、俺もステージに上がって、\nひそかに特訓を積んでおいたアレをだな……",
+      "target": "Then maybe I'll step onstage myself and pull out\nthat secret move I've been practicing…",
+      "status": "translated",
+      "source_hash": 2277589824,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_014",
+      "source": "えええ……兄ちゃんが出てどうすんの？\nビックリはするかもだけど、派手さが足りないよ～！",
+      "target": "Huhhh… What's Nii-chan going onstage gonna\ndo? Surprising maybe, but not flashy enough～!",
+      "status": "translated",
+      "source_hash": 3080665942,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_015",
+      "source": "亜美、みんなをアッと言わせるような、すっごい\nライブがやりたいの！　兄ちゃん、モチ協力してね！",
+      "target": "Ami wants an awesome live show to wow\neveryone! You're totally helping, Nii-chan!",
+      "status": "translated",
+      "source_hash": 500307969,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_016",
+      "source": "やる気だな。よし！　それなら、一緒に企画書を、\n頭から見直して、アイディアを追加するか！",
+      "target": "Loving the drive. Alright! Let's review the plan\nfrom scratch and pack in fresh ideas!",
+      "status": "translated",
+      "source_hash": 293919008,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_04_017",
+      "source": "さっすが兄ちゃん！　頼りになる～☆\nまずは～……レーザー光線はかかせないっしょ！？",
+      "target": "That's my Nii-chan! So reliable～☆\nFirst off… laser beams are a must, right?!",
+      "status": "translated",
+      "source_hash": 3027182220,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_001",
+      "source": "兄ちゃん！　このゲーセンだよ！\n新しいのからレトルトゲームまで揃ってるんだ！",
+      "target": "Nii-chan! This is the arcade! They've\ngot everything from new to risotto games!",
+      "status": "translated",
+      "source_hash": 3243507517,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_002",
+      "source": "それを言うならレトロゲームだ。しかし、\nゲームセンターか。亜美はゲームが好きなんだな",
+      "target": "You mean \"retro\" games. An arcade,\nhuh? You must really love video games.",
+      "status": "translated",
+      "source_hash": 4172957270,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_003",
+      "source": "クックックッ、このゲームの王様と呼ばれた亜美が、\n兄ちゃんと勝負をしてやろうではないかー！",
+      "target": "Heh-heh-heh! Ami, the reigning King of Games,\nshall grace Nii-chan with a challenge!",
+      "status": "translated",
+      "source_hash": 3058564460,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_004",
+      "source": "ささ、対戦するゲームを選ぶがよい！",
+      "target": "Come now, choose the game of battle!",
+      "status": "translated",
+      "source_hash": 2296898536,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_005",
+      "source": "亜美と対戦するゲームか。\nそれじゃあ……",
+      "target": "A game to play against Ami, huh.\nAlright, how about…",
+      "status": "translated",
+      "source_hash": 14004634,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_006",
+      "source": "リズムゲーム",
+      "target": "Rhythm game",
+      "status": "translated",
+      "source_hash": 651975416,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_007",
+      "source": "格闘ゲーム",
+      "target": "Fighting game",
+      "status": "translated",
+      "source_hash": 3626843593,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_008",
+      "source": "クイズゲーム",
+      "target": "Quiz game",
+      "status": "translated",
+      "source_hash": 771213631,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_009",
+      "source": "ここはあえて……リズムゲームだ！\n『ダンスの達人』でゲームの王様と対戦だな",
+      "target": "Let's go with… a rhythm game!\nI'll face the King of Games in \"Dance Master.\"",
+      "status": "translated",
+      "source_hash": 3159852837,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_010",
+      "source": "兄ちゃんと亜美でダンス対決！？　んっふっふ～♪\nアイドル亜美の本気を見せてあげるよ！",
+      "target": "A dance battle with Nii-chan?! Hehe～♪\nI'll show you what Idol Ami can really do!",
+      "status": "translated",
+      "source_hash": 1386452471,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_011",
+      "source": "うーん……この『鉄腕１５』とかどうだ？\n格闘ゲームかな？",
+      "target": "Hmm… how about \"Iron Fist 15\"?\nLooks like a fighting game.",
+      "status": "translated",
+      "source_hash": 3687427389,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_012",
+      "source": "いいよ！　兄ちゃんなら、ビギナーズナッツも\nあるかもしれないけど、亜美が勝っちゃうよーん☆",
+      "target": "You're on! You might have beginner's nuts\non your side, Nii-chan, but Ami's gonna win～☆",
+      "status": "translated",
+      "source_hash": 572098184,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_013",
+      "source": "この『クイズ・スマイルエンジェル』で勝負しよう。\nこれなら亜美の学力チェックもできるぞ！",
+      "target": "Let's settle this in \"Quiz: Smile Angel.\"\nGood chance to test your school smarts too!",
+      "status": "translated",
+      "source_hash": 2643127723,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_014",
+      "source": "ええっ！　亜美が不利っしょ！？　他のにしよーよ！\n兄ちゃん、大人げない！　鬼！　アクマ！！",
+      "target": "Whaat?! That's unfair to Ami! Pick another!\nNii-chan's a bully! A fiend! A DEVIL!!",
+      "status": "translated",
+      "source_hash": 4032021277,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_015",
+      "source": "悪魔って……そんな言葉、大声で言うんじゃない！\n今選び直すから……",
+      "target": "A devil…? Don't yell stuff like that in\npublic! Okay, okay, I'll pick a different one…",
+      "status": "translated",
+      "source_hash": 2554041702,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_016",
+      "source": "まあ、せっかくの息抜きなんだし、\n勝敗にこだわらないで楽しもうか",
+      "target": "Well, we're here to unwind anyway,\nso let's not sweat who wins or loses.",
+      "status": "translated",
+      "source_hash": 80264999,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_05_017",
+      "source": "そうだね！　でも勝負に勝って、ホーシューをゲット\nしたいから～……次のゲームは、亜美に選ばせてね！",
+      "target": "True! Still, I wanna win and score the prize\nloot, so～… Ami gets to pick the next game!",
+      "status": "translated",
+      "source_hash": 3328129324,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_001",
+      "source": "今日の営業は移動が多くて大変だったな。\n亜美は疲れてないか？",
+      "target": "Today's Work involved a ton of running around.\nAre you tired, Ami?",
+      "status": "translated",
+      "source_hash": 1924477925,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_002",
+      "source": "兄ちゃん、亜美の元気はカラッポ……。\nもうスッカリスッカラカンガルーだよー",
+      "target": "Nii-chan, Ami's energy bar is empty…\nI'm totally, utterly tapped-out-aroo～",
+      "status": "translated",
+      "source_hash": 2405923312,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_003",
+      "source": "お疲れか。時間もないし、歩きながら食べられそうな\nものを、そこのコンビニで買ってくるよ",
+      "target": "Worn out? We're tight on time, so I'll grab\nsomething from that store to eat on the go.",
+      "status": "translated",
+      "source_hash": 1905895954,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_004",
+      "source": "（さて、なにか亜美が喜びそうなものは……）",
+      "target": "(Now, what would make Ami happy…)",
+      "status": "translated",
+      "source_hash": 1774664504,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_005",
+      "source": "あんまん",
+      "target": "Red bean bun",
+      "status": "translated",
+      "source_hash": 550416327,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_006",
+      "source": "食玩",
+      "target": "Candy toy",
+      "status": "translated",
+      "source_hash": 15467268,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_007",
+      "source": "ポテトチップス",
+      "target": "Potato chips",
+      "status": "translated",
+      "source_hash": 361990959,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_008",
+      "source": "亜美、あんまんを買ってきたぞ",
+      "target": "Ami, I bought you a red bean bun.",
+      "status": "translated",
+      "source_hash": 49079413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_009",
+      "source": "やったー！　兄ちゃん、ありがとう！\nあまいもの食べると元気が出るよね☆",
+      "target": "Yay! Thanks, Nii-chan!\nSweet stuff really perks you right back up☆",
+      "status": "translated",
+      "source_hash": 2903084926,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Nice! She looks thrilled with it…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_011",
+      "source": "ほら、亜美の好きな食玩だぞ",
+      "target": "Here, it's that candy toy you like.",
+      "status": "translated",
+      "source_hash": 2877675506,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_012",
+      "source": "サンキュー兄ちゃん！\nこれ、コンプ目指して集めてたんだよねー",
+      "target": "Thanks, Nii-chan!\nI've been trying to collect the whole set～",
+      "status": "translated",
+      "source_hash": 2340044400,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_013",
+      "source": "（ふう、どうやら喜んでくれたみたいだ）",
+      "target": "(Phew, looks like she's happy with that.)",
+      "status": "translated",
+      "source_hash": 3649559163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_014",
+      "source": "亜美がよく食べてるポテトチップスだぞ",
+      "target": "Got the potato chips you're always eating.",
+      "status": "translated",
+      "source_hash": 939714002,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_015",
+      "source": "兄ちゃん、ポテトチップスは好きだけど、\n食べ歩きには向いてないよ～",
+      "target": "Nii-chan, I love potato chips, but\nthey're kinda hard to eat while walking～",
+      "status": "translated",
+      "source_hash": 993989034,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_06_016",
+      "source": "（うーん、あまり喜んでくれなかったみたいだ……）",
+      "target": "(Hmm, guess that didn't hit the spot…)",
+      "status": "translated",
+      "source_hash": 1346126490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_001",
+      "source": "（俺のところに亜美がやってきた。事務所内で\nメンバー同士のモノマネが、流行しているらしい）",
+      "target": "(Ami came over. Apparently doing impressions\nof each other is trending at the office.)",
+      "status": "translated",
+      "source_hash": 557141480,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_002",
+      "source": "んっふっふ～♪　兄ちゃんにはこの動きが\n誰のモノマネか、見破れますかなぁ？　せーの！",
+      "target": "Hehe～♪ Can Nii-chan guess whose moves\nAmi's impersonating right now? Ready, go!",
+      "status": "translated",
+      "source_hash": 1820930844,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_003",
+      "source": "なるほど。その動きは……",
+      "target": "I see. Those moves belong to…",
+      "status": "translated",
+      "source_hash": 1359337250,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_004",
+      "source": "美嘉",
+      "target": "Mika",
+      "status": "translated",
+      "source_hash": 747304395,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_005",
+      "source": "咲耶",
+      "target": "Sakuya",
+      "status": "translated",
+      "source_hash": 303988714,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_006",
+      "source": "紬",
+      "target": "Tsumugi",
+      "status": "translated",
+      "source_hash": 2542351513,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_007",
+      "source": "美嘉だな？",
+      "target": "That's Mika, right?",
+      "status": "translated",
+      "source_hash": 1745343537,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_008",
+      "source": "んっふっふ～♪　せいか～い☆　これで亜美も、\nせくしー路線のクリスマスなギャルっしょ！？",
+      "target": "Hehe～♪ Bullseye☆ Now Ami's a totally sexy,\nChristmas-matic gyaru too, right?!",
+      "status": "translated",
+      "source_hash": 1725859893,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_009",
+      "source": "クリスマスじゃなくて、カリスマな。\nでも、なかなか特徴を捉えていて、いい感じだったぞ",
+      "target": "It's \"charismatic,\" not \"Christmas.\" You\nactually captured her vibe pretty well, though.",
+      "status": "translated",
+      "source_hash": 1838633749,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_010",
+      "source": "もしかして……咲耶か？",
+      "target": "Could it be… Sakuya?",
+      "status": "translated",
+      "source_hash": 1292214171,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_011",
+      "source": "はぁ～……このせくしーが分からないなんて、\n兄ちゃんの見る目も、まだまだなようですな～？",
+      "target": "*Sigh*～… To miss this sexy aura—looks like\nNii-chan's eyes still need some training～?",
+      "status": "translated",
+      "source_hash": 590137162,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_012",
+      "source": "（間違えたみたいだ……。\n誰のモノマネだったんだろう）",
+      "target": "(Guess I got it wrong…\nWho was she impersonating?)",
+      "status": "translated",
+      "source_hash": 4174414438,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_013",
+      "source": "もしかして紬か？",
+      "target": "Could it be Tsumugi?",
+      "status": "translated",
+      "source_hash": 4163561222,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_014",
+      "source": "あれ？　このせくしーが伝わらないなんて\n亜美、どっか間違えちゃったかな～？",
+      "target": "Huh? You couldn't feel the sexiness?\nDid Ami mess up part of it～?",
+      "status": "translated",
+      "source_hash": 38851077,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_07_015",
+      "source": "（間違えたか。一体誰のモノマネだったんだろう）",
+      "target": "(Wrong guess, huh. Wonder who that was.)",
+      "status": "translated",
+      "source_hash": 3689368089,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_001",
+      "source": "兄ちゃん兄ちゃん！　亜美の新作声マネだよーん♪\n誰のマネなのか兄ちゃんに見破れますかなぁ？",
+      "target": "Nii-chan, Nii-chan! Ami's got a new voice\nimpression♪ Can you figure out who it is?!",
+      "status": "translated",
+      "source_hash": 3997673839,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_002",
+      "source": "声マネ？　ボイストレーニングの一種か。\n面白そうじゃないか、聞かせてくれ",
+      "target": "A voice impression? Like vocal training?\nSounds fun—let's hear it.",
+      "status": "translated",
+      "source_hash": 3791576869,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_003",
+      "source": "『みんなの声援受けとめて、\n魔法少女にメルヘンチェーンジ♪　キャハッ☆』",
+      "target": "\"Catching everyone's cheers, time for a\nMagical Girl Fairytale Change♪ Teehee☆\"",
+      "status": "translated",
+      "source_hash": 3620949216,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_004",
+      "source": "う～ん、その声は……",
+      "target": "Hmm, that voice is…",
+      "status": "translated",
+      "source_hash": 2748949513,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_005",
+      "source": "菜々",
+      "target": "Nana",
+      "status": "translated",
+      "source_hash": 2665175543,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_006",
+      "source": "果穂",
+      "target": "Kaho",
+      "status": "translated",
+      "source_hash": 996635020,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_007",
+      "source": "翼",
+      "target": "Tsubasa",
+      "status": "translated",
+      "source_hash": 2992200046,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_008",
+      "source": "間違いなく菜々のモノマネだな。\nうん、なかなか上手だぞ",
+      "target": "That's definitely an impression of Nana.\nYeah, that was pretty spot-on.",
+      "status": "translated",
+      "source_hash": 3645984901,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_009",
+      "source": "んっふっふ～♪　これで亜美もウサミン星で\n大ブレイクまちがいナッシングだぴょーん☆",
+      "target": "Hehe～♪ Now Ami's guaranteed to be a smash hit\non Planet Usamin, no ifs, ands, or nothings☆",
+      "status": "translated",
+      "source_hash": 3048026788,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_010",
+      "source": "（当たってよかった。亜美も喜んでいるぞ）",
+      "target": "(Glad I nailed it. Ami looks thrilled.)",
+      "status": "translated",
+      "source_hash": 3510777560,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_011",
+      "source": "もしかして果穂のモノマネか？",
+      "target": "Is that an impression of Kaho?",
+      "status": "translated",
+      "source_hash": 3288422186,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_012",
+      "source": "兄ちゃん、分かってないねー。\n果穂ちんが変身するのはヒーローだよ？",
+      "target": "Come on, Nii-chan, get with it～.\nKaho-chin transforms into a hero, okay?",
+      "status": "translated",
+      "source_hash": 2646000219,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_013",
+      "source": "（間違えたか。次は当てよう……）",
+      "target": "(Got it wrong. I'll nail it next time…)",
+      "status": "translated",
+      "source_hash": 584183724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_014",
+      "source": "うーん……翼のモノマネか？",
+      "target": "Hmm… an impression of Tsubasa?",
+      "status": "translated",
+      "source_hash": 2868233856,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_015",
+      "source": "う～ん……亜美の特訓不足？\nそれとも兄ちゃんの耳がダメダメなだけ？",
+      "target": "Hmm～… Did Ami not practice enough?\nOr are Nii-chan's ears just total duds?",
+      "status": "translated",
+      "source_hash": 1744472321,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_B_20_08_016",
+      "source": "（う、辛辣な評価だな……。\n次は間違えないようにしよう）",
+      "target": "(Ouch, harsh critique…\nI'll make sure not to miss next time.)",
+      "status": "translated",
+      "source_hash": 1857673819,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_C_30_01_001",
+      "source": "（亜美の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Ami finished work, we decided to head out\nfor a change of pace…)",
+      "status": "translated",
+      "source_hash": 4114885995,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_C_30_01_002",
+      "source": "（もうこんな時間か……。\n亜美も楽しんでくれたようだな）",
+      "target": "(Look at the time already…\nSeems like Ami had a great time too.)",
+      "status": "translated",
+      "source_hash": 135775710,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_C_30_01_003",
+      "source": "兄ちゃん！　今日はと～っても楽しかったね。\n次はもっと亜美をたのしませるがよい！",
+      "target": "Nii-chan! Today was suuuper fun!\nNext time, thou shalt entertain Ami even more!",
+      "status": "translated",
+      "source_hash": 2573618856,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0111",
+      "key": "Idolchr_0111_C_30_01_004",
+      "source": "んっふっふ～。　兄ちゃんは亜美を喜ばせた！\n兄ちゃん経験値を１手に入れたー！",
+      "target": "Hehe～. Nii-chan made Ami happy!\nNii-chan gained 1 EXP!",
+      "status": "translated",
+      "source_hash": 2111245621,
+      "speaker": "亜美"
+    }
+  ]
+}

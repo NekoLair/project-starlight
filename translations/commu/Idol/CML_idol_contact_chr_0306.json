@@ -1,0 +1,1519 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0306",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0306 (168 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_001",
+      "source": "（えっと、この件は先方に連絡を入れて、\nその後に、スケジュールの確認を……）",
+      "target": "(Okay, I'll contact the client about this first,\nand then double-check the schedule…)",
+      "status": "translated",
+      "source_hash": 2600835053,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_002",
+      "source": "お疲れさまです、プロデューサー。\nお仕事中にすみません",
+      "target": "Good work today, Producer.\nSorry to bother you while you're working.",
+      "status": "translated",
+      "source_hash": 1016428399,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_003",
+      "source": "ニュース番組を見たいので、\nＴＶを点けてもいいですか？",
+      "target": "There's a news program I'd like to watch.\nWould it be all right if I turned on the TV?",
+      "status": "translated",
+      "source_hash": 203791269,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_004",
+      "source": "ニュース番組か……。\nもしかして、琴葉が見たいのは……",
+      "target": "A news program, huh…\nWait, could what you want to watch be…",
+      "status": "translated",
+      "source_hash": 524290589,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_005",
+      "source": "スポーツコーナー？",
+      "target": "The sports segment?",
+      "status": "translated",
+      "source_hash": 2099434217,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_006",
+      "source": "芸能のコーナー？",
+      "target": "The entertainment segment?",
+      "status": "translated",
+      "source_hash": 1156633663,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_007",
+      "source": "経済のコーナー？",
+      "target": "The economy segment?",
+      "status": "translated",
+      "source_hash": 1237917962,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_008",
+      "source": "もしかして、スポーツコーナーか？",
+      "target": "Is it the sports segment, by any chance?",
+      "status": "translated",
+      "source_hash": 2379114059,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_009",
+      "source": "どうして分かるんですか！？\nはい、そうなんです！　実は……",
+      "target": "How did you know?!\nYes, that's right! Actually…",
+      "status": "translated",
+      "source_hash": 309415183,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_010",
+      "source": "もしかして、芸能のコーナーか？\nいつもこれくらいの時間にやっているんだよな",
+      "target": "Is it the entertainment segment?\nIt usually airs around this time, doesn't it?",
+      "status": "translated",
+      "source_hash": 3537489016,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_011",
+      "source": "芸能のコーナーもチェックしないとですけど……。\n私が見たいのは、スポーツコーナーなんです",
+      "target": "I need to check entertainment news too, but…\nWhat I want to watch is the sports segment.",
+      "status": "translated",
+      "source_hash": 1436491772,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_012",
+      "source": "もしかして、経済のコーナーか？\nそろそろ、株式市場速報の時間だけど……",
+      "target": "Is it the economy segment? It's almost time\nfor the stock market report, though…",
+      "status": "translated",
+      "source_hash": 351809898,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_013",
+      "source": "株……経済も大事な情報だとは思うのですが、\n今はスポーツコーナーが見たくて……",
+      "target": "Stocks… Economic news is important too, but\nright now I really want to watch sports…",
+      "status": "translated",
+      "source_hash": 3340397648,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_014",
+      "source": "この前開催された、フェンシング大会の\nダイジェスト映像が流れるんですよ",
+      "target": "They're airing highlight footage from the\nfencing tournament that was held the other day.",
+      "status": "translated",
+      "source_hash": 550453373,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_015",
+      "source": "琴葉は本当にフェンシングが好きなんだな",
+      "target": "You really love fencing, don't you, Kotoha.",
+      "status": "translated",
+      "source_hash": 3920566289,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_016",
+      "source": "はい！　そうなんです。あっ、始まりました！\nまだ結果を知らないので、ドキドキします♪",
+      "target": "Yes, I really do! Oh, it's starting! I don't\nknow the results yet, so my heart's racing♪",
+      "status": "translated",
+      "source_hash": 2484829711,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_01_017",
+      "source": "（琴葉は終始楽しそうにＴＶを見ていた）",
+      "target": "(Kotoha watched the TV happily\nfrom start to finish.)",
+      "status": "translated",
+      "source_hash": 1139733326,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_001",
+      "source": "（仕事の帰り道、琴葉の希望で\nアクセサリーショップに立ち寄ることになった）",
+      "target": "(On the way back from work, at Kotoha's request,\nwe stopped by an accessory shop.)",
+      "status": "translated",
+      "source_hash": 3579598119,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_017",
+      "source": "今日はすみません。\n友達にプレゼントするアクセサリーを探したくて……",
+      "target": "I'm sorry for the detour today. I wanted to\nfind an accessory as a gift for a friend…",
+      "status": "translated",
+      "source_hash": 1513213297,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_018",
+      "source": "いや、構わないぞ。\nそれに、いいのが見つかってよかったな",
+      "target": "No, I don't mind at all.\nBesides, I'm glad you found something nice.",
+      "status": "translated",
+      "source_hash": 3847475281,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_019",
+      "source": "そういえば、琴葉のは買わないのか？\nせっかく来たんだし、探してみるといいんじゃないか",
+      "target": "By the way, aren't you getting one for\nyourself? Since we're here, why not look around?",
+      "status": "translated",
+      "source_hash": 207132333,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_020",
+      "source": "本当ですか？\nでは、お言葉に甘えて少しだけ……",
+      "target": "Really? Well then, I'll take you up on\nthat offer for just a little while…",
+      "status": "translated",
+      "source_hash": 2789947670,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_002",
+      "source": "あっ、この髪飾り可愛い！　こっちのネックレスも、\n好きなデザインかも。でも……うーん……",
+      "target": "Oh, this hair accessory is so cute! And I really\nlike this necklace's design too. But… hmm…",
+      "status": "translated",
+      "source_hash": 3074205577,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_003",
+      "source": "プロデューサー。もしよかったら、私に似合いそうな\nアクセサリーを選んでもらえませんか？",
+      "target": "Producer, if you don't mind, could you pick out\nan accessory that you think would suit me?",
+      "status": "translated",
+      "source_hash": 3569370197,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_004",
+      "source": "自分で選ぶと、つい同じようなデザインばかりに\nなってしまうので……",
+      "target": "Whenever I choose on my own, I end up\ngravitating toward the exact same designs…",
+      "status": "translated",
+      "source_hash": 206522361,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_005",
+      "source": "そうだな、琴葉に似合いそうなのは……",
+      "target": "Let's see, something that\nwould suit you, Kotoha…",
+      "status": "translated",
+      "source_hash": 3769394818,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_006",
+      "source": "花柄のカチューシャ",
+      "target": "A floral headband",
+      "status": "translated",
+      "source_hash": 1407409159,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_007",
+      "source": "タオル地のシュシュ",
+      "target": "A terry-cloth scrunchie",
+      "status": "translated",
+      "source_hash": 2728832292,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_008",
+      "source": "トゲトゲの\nブレスレット",
+      "target": "A spiky bracelet",
+      "status": "translated",
+      "source_hash": 220457220,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_009",
+      "source": "琴葉があまり選ばなそうな色合いだけど……。\nこの花柄のカチューシャはどうだ？",
+      "target": "It's a color palette you don't usually go for,\nbut… How about this floral-patterned headband?",
+      "status": "translated",
+      "source_hash": 1653123791,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_010",
+      "source": "わあ！　カラフルなお花の柄が\nとってもかわいいです！",
+      "target": "Whoa! The colorful flower pattern\nis so adorable!",
+      "status": "translated",
+      "source_hash": 92051452,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_011",
+      "source": "このタオル地のシュシュはどうだ？\nなかなか便利そうだぞ",
+      "target": "How about this terry-cloth scrunchie?\nLooks pretty practical, too.",
+      "status": "translated",
+      "source_hash": 916868227,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_012",
+      "source": "このシュシュ、お風呂のあとに使えるんだ……。\nそれにかわいくて、使い勝手がよさそうです！",
+      "target": "Oh, you can use this scrunchie after a bath…\nIt's cute and seems really handy too!",
+      "status": "translated",
+      "source_hash": 2169806689,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_013",
+      "source": "イメージチェンジで、\nこういうトゲトゲのブレスレットはどうだ？",
+      "target": "For a change of image,\nhow about a spiky bracelet like this?",
+      "status": "translated",
+      "source_hash": 3124095582,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_014",
+      "source": "あ、あの……確かに自分では選びませんが、\nこういう方向性も考えるべきなのでしょうか……？",
+      "target": "U-Um… I certainly wouldn't pick this myself,\nbut is this a direction I ought to consider…?",
+      "status": "translated",
+      "source_hash": 1329550711,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_015",
+      "source": "ありがとうございます。\nプロデューサーの意見、とても参考になりました",
+      "target": "Thank you so much.\nYour opinion was really helpful, Producer.",
+      "status": "translated",
+      "source_hash": 1609744727,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_02_016",
+      "source": "ああ、少しでも力になれたならよかったよ",
+      "target": "Sure, I'm glad I could help even a little.",
+      "status": "translated",
+      "source_hash": 3979256401,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_001",
+      "source": "（仕事が終わって、事務所に戻ってきた。\nキッチンから、なにやらいい匂いがしてくるぞ）",
+      "target": "(After work, I returned to the office.\nSomething smells delicious from the kitchen.)",
+      "status": "translated",
+      "source_hash": 3772256267,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_002",
+      "source": "お疲れさまです、プロデューサー！\nキッチンをお借りしていました",
+      "target": "Welcome back, Producer!\nI borrowed the kitchen for a bit.",
+      "status": "translated",
+      "source_hash": 3256737373,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_003",
+      "source": "それは別に構わないけど……。\nなにを作っているんだ？",
+      "target": "That's totally fine, though…\nWhat are you making?",
+      "status": "translated",
+      "source_hash": 4256989838,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_004",
+      "source": "しじみ汁です。みなさんに飲んでもらいたいと\n思って。プロデューサーもよかったら、どうですか？",
+      "target": "Shijimi clam soup. I wanted to make some for\neveryone. Would you like a bowl too, Producer?",
+      "status": "translated",
+      "source_hash": 3065459320,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_005",
+      "source": "体にとってもいいんですよ！",
+      "target": "It's really good for your health!",
+      "status": "translated",
+      "source_hash": 3228284117,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_006",
+      "source": "（なんだか、いつもより積極的だな。\nさて、なんて答えようか……）",
+      "target": "(She seems even more eager than usual.\nNow, how should I respond…)",
+      "status": "translated",
+      "source_hash": 1014973528,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_007",
+      "source": "もちろん、\nいただくよ！",
+      "target": "I'd love some!",
+      "status": "translated",
+      "source_hash": 769001223,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_008",
+      "source": "体にいいなら、\n飲んでみるか",
+      "target": "If it's healthy, sure",
+      "status": "translated",
+      "source_hash": 1621930978,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_009",
+      "source": "チョイスが渋いな",
+      "target": "Pretty old-school choice",
+      "status": "translated",
+      "source_hash": 1072065348,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_010",
+      "source": "ありがとう、琴葉。\nもちろん、いただくよ！",
+      "target": "Thanks, Kotoha.\nOf course I'll have some!",
+      "status": "translated",
+      "source_hash": 899880182,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_011",
+      "source": "……プロデューサーにも飲んでもらいたかったので、\nよかったです。熱いので気をつけてくださいね♪",
+      "target": "…I really wanted you to try it too, Producer,\nso I'm glad. It's hot, so please be careful♪",
+      "status": "translated",
+      "source_hash": 3539000719,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_012",
+      "source": "そうか、体にいいなら飲んでみようかな",
+      "target": "I see. Well, if it's good\nfor me, I'll give it a try.",
+      "status": "translated",
+      "source_hash": 1723993061,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_013",
+      "source": "はい！　しじみには『オルニチン』という成分が、\nたくさん入っているんですよ",
+      "target": "Yes! Freshwater clams are packed with\na nutrient called \"ornithine,\" you know.",
+      "status": "translated",
+      "source_hash": 2495528887,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_014",
+      "source": "ふーん、しじみ汁か……。\nチョイスが渋いな",
+      "target": "Huh, shijimi clam soup…\nThat's a pretty old-school choice.",
+      "status": "translated",
+      "source_hash": 3303781973,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_015",
+      "source": "確かにちょっと渋いかもですが……。\n味は保証します！",
+      "target": "I admit it might be a bit old-fashioned, but…\nI guarantee the taste!",
+      "status": "translated",
+      "source_hash": 406807006,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_016",
+      "source": "それじゃあ、いただきます。\n……ん、うまい！　それに体も温まるよ",
+      "target": "Alright, don't mind if I do. …Mm,\ndelicious! And it really warms me right up.",
+      "status": "translated",
+      "source_hash": 1228337309,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_017",
+      "source": "ふふっ、喜んでいただけてよかったです。\nプロデューサーも、お疲れだと思ったので……",
+      "target": "Hehe, I'm so glad you like it.\nI figured you must be tired too, Producer, so…",
+      "status": "translated",
+      "source_hash": 1863159058,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_03_018",
+      "source": "気遣ってくれたのか……。\nありがとう。琴葉の気持ちがなによりも嬉しいよ",
+      "target": "You were looking out for me, huh… Thank\nyou. Your thoughtfulness means a lot to me.",
+      "status": "translated",
+      "source_hash": 3137479747,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_001",
+      "source": "（事務所に戻ると、台本を持ちながら、\nうとうとしている琴葉がいた）",
+      "target": "(When I returned to the office, I found Kotoha\ndozing off with a script in her hands.)",
+      "status": "translated",
+      "source_hash": 3974758333,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_002",
+      "source": "琴葉、こんな所で寝てると風邪ひくぞ",
+      "target": "Kotoha, you'll catch a cold sleeping like that.",
+      "status": "translated",
+      "source_hash": 4072022162,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_003",
+      "source": "あっ……ぷ、プロデューサー、戻ってたんですね。\nすみません、ついうたた寝をしちゃって。ふわぁ……",
+      "target": "Oh… P-Producer, you're back already.\nI'm sorry, I accidentally nodded off. Yawn…",
+      "status": "translated",
+      "source_hash": 2647405327,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_004",
+      "source": "そんなに眠そうにしているなんて……",
+      "target": "For you to be looking so sleepy…",
+      "status": "translated",
+      "source_hash": 3851329541,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_005",
+      "source": "仕事熱心なんだな",
+      "target": "You're so dedicated",
+      "status": "translated",
+      "source_hash": 1246845729,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_006",
+      "source": "昼寝をしたほうがいい",
+      "target": "You should take a nap",
+      "status": "translated",
+      "source_hash": 2350605666,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_007",
+      "source": "気合いが足りないぞ",
+      "target": "You need more grit",
+      "status": "translated",
+      "source_hash": 3621737386,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_008",
+      "source": "それだけ熱心に、仕事に取り組んで\nいるんだな。えらいぞ、琴葉",
+      "target": "That just shows how earnestly you're throwing\nyourself into your work. Good on you, Kotoha.",
+      "status": "translated",
+      "source_hash": 2173760820,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_009",
+      "source": "あ、ありがとうございます！\nでも、あまり無理をするのはよくないですよね……",
+      "target": "Th-Thank you! Still, pushing myself\ntoo hard isn't good either…",
+      "status": "translated",
+      "source_hash": 4171143297,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_010",
+      "source": "昼寝をしたらどうだ？　適度に\n睡眠を取った方が、効率的にセリフを覚えられるぞ",
+      "target": "Why not take a short nap? Proper rest\nwill help you memorize your lines faster.",
+      "status": "translated",
+      "source_hash": 1665393216,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_011",
+      "source": "あ……そ、そうですよね。\nでは、あと少し休ませてもらいます",
+      "target": "Oh… Y-You're right. Then I'll take a\nlittle longer to rest, if that's okay.",
+      "status": "translated",
+      "source_hash": 733448424,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_012",
+      "source": "うたた寝とは、気合いが足りないぞ",
+      "target": "Dozing off on the job? You\nneed more grit than that.",
+      "status": "translated",
+      "source_hash": 3032549914,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_013",
+      "source": "は、はい……プロデューサーの言う通りです。\n次からは気をつけます……",
+      "target": "Y-Yes… You're completely right, Producer.\nI'll be more careful from now on…",
+      "status": "translated",
+      "source_hash": 913386137,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_014",
+      "source": "その……実はここ最近、\n遅くまで台本読みをしていたんです",
+      "target": "Um… Actually, lately I've been staying up\nlate reading through the script.",
+      "status": "translated",
+      "source_hash": 2772635418,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_015",
+      "source": "次の仕事が楽しみで、\n早くセリフを覚えて役作りに集中したかったので……",
+      "target": "I'm so excited for my next job that I wanted\nto learn my lines early and build the role…",
+      "status": "translated",
+      "source_hash": 1028865909,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_016",
+      "source": "そういうことだったのか。\nそれならセリフの読み合わせを手伝うよ",
+      "target": "So that's what it was. In that case,\nI'll help you run through your lines.",
+      "status": "translated",
+      "source_hash": 30424019,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_04_017",
+      "source": "いいんですか？\nありがとうございます、プロデューサー！",
+      "target": "You would really do that?\nThank you so much, Producer!",
+      "status": "translated",
+      "source_hash": 4092614028,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_001",
+      "source": "（仕事が終わって街を歩いていると、\n琴葉が雑貨屋の前で足を止めた）",
+      "target": "(Walking through town after work, Kotoha\nstopped in front of a variety shop.)",
+      "status": "translated",
+      "source_hash": 1310903049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_002",
+      "source": "ここの雑貨屋さん、いろんなお風呂グッズが\n置いてありますよ！　どれもかわいいなぁ",
+      "target": "This shop has all kinds of bath goods!\nEvery single one is so cute!",
+      "status": "translated",
+      "source_hash": 3493507844,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_003",
+      "source": "へえ、たくさん種類があるのか。どれどれ……。\n使い方が分からないものも多いな……",
+      "target": "Huh, huge variety here. Let's see… There's\na lot I wouldn't even know how to use…",
+      "status": "translated",
+      "source_hash": 191042285,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_004",
+      "source": "プロデューサーは、\n何か気になるものはありますか？",
+      "target": "Does anything catch your eye, Producer?",
+      "status": "translated",
+      "source_hash": 258464995,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_005",
+      "source": "うーん、そうだな……",
+      "target": "Hmm, let's see…",
+      "status": "translated",
+      "source_hash": 994679440,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_006",
+      "source": "バスソルト",
+      "target": "Bath salts",
+      "status": "translated",
+      "source_hash": 461715102,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_007",
+      "source": "お風呂用洗剤",
+      "target": "Bath cleaner",
+      "status": "translated",
+      "source_hash": 2592668760,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_008",
+      "source": "お風呂用スイーツ",
+      "target": "Bath sweets",
+      "status": "translated",
+      "source_hash": 3041064912,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_009",
+      "source": "見た目も綺麗だし、このバスソルトが気になるかな",
+      "target": "They look pretty too, so maybe these bath salts.",
+      "status": "translated",
+      "source_hash": 3808604627,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_010",
+      "source": "バスソルト、いいですよね！　湯船に溶かして使う\n入浴剤なので、手軽に使えます！",
+      "target": "Bath salts are great! You dissolve them\nin the tub, so they're super easy to use!",
+      "status": "translated",
+      "source_hash": 407664402,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_011",
+      "source": "このオシャレなボトルが気になるな。\n……ん？　洗剤って書いてあるな",
+      "target": "This stylish bottle catches my eye.\n…Wait? The label says it's cleaner.",
+      "status": "translated",
+      "source_hash": 3343473789,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_012",
+      "source": "それはお風呂を掃除する洗剤です。\n素敵なデザインで、一見そうは見えませんよね",
+      "target": "That's detergent for cleaning the tub. With\nsuch a chic design, you'd never guess at first.",
+      "status": "translated",
+      "source_hash": 1683994867,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_013",
+      "source": "なんだろう、このお菓子……\nお風呂用スイーツって書いてあるけど……",
+      "target": "What are these little treats…?\nIt says \"bath sweets\" on the package, though…",
+      "status": "translated",
+      "source_hash": 3462577979,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_014",
+      "source": "お風呂の中でスイーツですか……？\n想像できませんが、そういうものもあるんですね",
+      "target": "Sweets to eat in the bath…? It's hard to\npicture, though I guess those exist too.",
+      "status": "translated",
+      "source_hash": 597183091,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_015",
+      "source": "バスタイムは日頃の疲れを癒やしてくれます。\nよかったら、プロデューサーも試してみてください♪",
+      "target": "Bath time really melts away everyday fatigue. If\nyou'd like, you should try it too, Producer♪",
+      "status": "translated",
+      "source_hash": 3686317337,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_05_016",
+      "source": "ああ、それじゃあ入浴剤を買ってみるか。\n今日家に帰ったら、さっそく使ってみるよ",
+      "target": "Yeah, maybe I'll pick up some bath salts then.\nI'll try them out as soon as I get home tonight.",
+      "status": "translated",
+      "source_hash": 965696147,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_001",
+      "source": "（仕事が終わり、コンビニの近くを通りかかった）",
+      "target": "(After finishing work, we\npassed a convenience store.)",
+      "status": "translated",
+      "source_hash": 1856905340,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_002",
+      "source": "今日は朝から頑張っていたからな。\nご褒美になにか買ってきてあげるよ",
+      "target": "You've been working hard since this morning.\nLet me buy you a little reward.",
+      "status": "translated",
+      "source_hash": 2483100835,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_003",
+      "source": "そ、そんなご褒美なんて……。でも、嬉しいです。\nプロデューサー、ありがとうございます！",
+      "target": "A r-reward? You don't have to… Still,\nI'm happy. Thank you so much, Producer!",
+      "status": "translated",
+      "source_hash": 2470974211,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_004",
+      "source": "どういたしまして。\nじゃあ、ちょっとここで待っていてくれ",
+      "target": "You're welcome.\nAlright, wait right here for a second.",
+      "status": "translated",
+      "source_hash": 3284263214,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_005",
+      "source": "（さて、なににしよう？\n琴葉が喜びそうなものは……）",
+      "target": "(Now then, what should I get?\nWhat's something Kotoha would enjoy…)",
+      "status": "translated",
+      "source_hash": 1082789163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_006",
+      "source": "アイス",
+      "target": "Ice cream",
+      "status": "translated",
+      "source_hash": 84348752,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_007",
+      "source": "駄菓子",
+      "target": "Penny candy",
+      "status": "translated",
+      "source_hash": 279291314,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_008",
+      "source": "食玩",
+      "target": "Toy candy",
+      "status": "translated",
+      "source_hash": 15467268,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_009",
+      "source": "はい、琴葉。\n今日はお疲れ様",
+      "target": "Here you go, Kotoha.\nGreat job today.",
+      "status": "translated",
+      "source_hash": 51851281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_010",
+      "source": "わあ！　私、アイスが大好きなんです！\nしかもこれ、新作で前から気になってたんですよ♪",
+      "target": "Whoa! I love ice cream!\nAnd it's that new flavor I've been dying to try♪",
+      "status": "translated",
+      "source_hash": 1843941630,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_011",
+      "source": "（琴葉は嬉しそうにアイスを食べ始めた。\n喜んでもらえたみたいで、よかった）",
+      "target": "(Kotoha started eating the ice cream\nwith a smile. I'm glad she liked it.)",
+      "status": "translated",
+      "source_hash": 3832070861,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_012",
+      "source": "はい、琴葉。\n今日はお疲れ様",
+      "target": "Here you go, Kotoha.\nGreat job today.",
+      "status": "translated",
+      "source_hash": 51851281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_013",
+      "source": "あ、駄菓子だ。久しぶりに食べます。\n駄菓子って、なんだか懐かしい感じがしますよね",
+      "target": "Oh, penny candy! It's been ages since I've\nhad this. Old-school snacks feel so nostalgic.",
+      "status": "translated",
+      "source_hash": 2298683777,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_014",
+      "source": "（琴葉は美味しそうに駄菓子を食べていた。\n気に入ってもらえたみたいだな）",
+      "target": "(Kotoha happily munched on the candy.\nLooks like she's enjoying it.)",
+      "status": "translated",
+      "source_hash": 2860804851,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_015",
+      "source": "はい、琴葉。\n今日はお疲れ様",
+      "target": "Here you go, Kotoha.\nGreat job today.",
+      "status": "translated",
+      "source_hash": 51851281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_016",
+      "source": "食玩……。あの、プロデューサー。\n私、そんな子どもじゃないんですけど……",
+      "target": "A candy-and-toy pack… Um, Producer.\nI'm not a little kid anymore, you know…",
+      "status": "translated",
+      "source_hash": 2250889979,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_06_017",
+      "source": "（あまり喜んでもらえなかった……）",
+      "target": "(She didn't seem all that thrilled with it…)",
+      "status": "translated",
+      "source_hash": 2082478260,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_001",
+      "source": "（屋上で休憩をしていたら、琴葉に声をかけられた。\nなにやら聞きたいことがあるみたいだ）",
+      "target": "(While resting on the roof, Kotoha called out to\nme. Seems there's something she wants to ask.)",
+      "status": "translated",
+      "source_hash": 1650548844,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_002",
+      "source": "次のお休みに、みんなで遊びに行くんですが、\nプロデューサーなら、どこがいいと思いますか？",
+      "target": "Everyone's hanging out on our next day off.\nWhere do you think is a good spot, Producer?",
+      "status": "translated",
+      "source_hash": 2096097095,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_003",
+      "source": "せっかく遊びに行くなら、\nリフレッシュできるところがいいんじゃないか？",
+      "target": "If you're going out together, somewhere you can\nall unwind and refresh sounds like a good idea.",
+      "status": "translated",
+      "source_hash": 3129407362,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_004",
+      "source": "例えば、そうだな……",
+      "target": "For example, let's see…",
+      "status": "translated",
+      "source_hash": 3947301849,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_005",
+      "source": "カフェ",
+      "target": "A cafe",
+      "status": "translated",
+      "source_hash": 1217561699,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_006",
+      "source": "ショッピングモール",
+      "target": "A shopping mall",
+      "status": "translated",
+      "source_hash": 1379627032,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_007",
+      "source": "水族館",
+      "target": "An aquarium",
+      "status": "translated",
+      "source_hash": 3682139548,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_008",
+      "source": "ゆっくりできそうだし、カフェなんてどうだ？",
+      "target": "Somewhere relaxing—how about a nice cafe?",
+      "status": "translated",
+      "source_hash": 69505282,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_009",
+      "source": "ああ、いいですね！　新作のアイスが出たって\n言っていましたし、みんなに話してみます！",
+      "target": "Oh, lovely! Someone mentioned a new ice\ncream flavor too, so I'll suggest it!",
+      "status": "translated",
+      "source_hash": 2838636947,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_010",
+      "source": "（よし、いい提案ができたみたいだぞ！）",
+      "target": "(Nice, looks like that was a great suggestion!)",
+      "status": "translated",
+      "source_hash": 840363195,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_011",
+      "source": "ショッピングモールはどうだ？\nいい気分転換になると思うぞ",
+      "target": "How about a shopping mall?\nI think that'd make for a great change of pace.",
+      "status": "translated",
+      "source_hash": 1231908171,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_012",
+      "source": "そうですね！　みんなでお買い物をするの、\nとっても楽しそうだと思います",
+      "target": "Good point! Going shopping together\nwith everyone sounds like a ton of fun.",
+      "status": "translated",
+      "source_hash": 3563784364,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_013",
+      "source": "（それなりにいい提案ができたみたいだ）",
+      "target": "(Seems like that was a\npretty decent suggestion.)",
+      "status": "translated",
+      "source_hash": 1033690814,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_014",
+      "source": "水族館はどうだ？　海の生き物と触れ合える\nコーナーもあるし、楽しいと思うぞ",
+      "target": "What about an aquarium? There's even a touch\npool for sea creatures, so I bet it'd be fun.",
+      "status": "translated",
+      "source_hash": 3681346534,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_015",
+      "source": "うーん、水族館だと鑑賞に集中してしまって、\nあまりみんなとお話しできないかもしれません",
+      "target": "Hmm, at an aquarium we'd get absorbed\nin exhibits and might not chat much.",
+      "status": "translated",
+      "source_hash": 1122392440,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_07_016",
+      "source": "（た、確かにそうだな……。\nアドバイスにはならなかったようだ）",
+      "target": "(S-She has a point there…\nLooks like my advice wasn't much help.)",
+      "status": "translated",
+      "source_hash": 2911686047,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_001",
+      "source": "（次の仕事まで時間が空いたから、\n琴葉とゲームセンターにやって来た）",
+      "target": "(Since we had time before our next job,\nKotoha and I dropped by an arcade.)",
+      "status": "translated",
+      "source_hash": 2782966502,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_002",
+      "source": "せっかくだし、なにかやっていくか。\n琴葉は気になるゲームはあるか？",
+      "target": "While we're here, want to play something?\nDo any of these games catch your eye, Kotoha?",
+      "status": "translated",
+      "source_hash": 2887062458,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_003",
+      "source": "うーん、ゲームはたまにするんですけど、\nゲームセンターにあまり来たことがなくて……",
+      "target": "Hmm, I play games occasionally, though\nI haven't been to an arcade very often…",
+      "status": "translated",
+      "source_hash": 4137119117,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_004",
+      "source": "そうなのか。\nじゃあ、このゲームなんてどうだ？",
+      "target": "Oh, really?\nWell then, how about trying this one?",
+      "status": "translated",
+      "source_hash": 3014889334,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_005",
+      "source": "音楽ゲーム",
+      "target": "A rhythm game",
+      "status": "translated",
+      "source_hash": 1733200406,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_006",
+      "source": "写真を撮るゲーム",
+      "target": "A photo booth",
+      "status": "translated",
+      "source_hash": 421990884,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_007",
+      "source": "ビデオゲーム",
+      "target": "A video game",
+      "status": "translated",
+      "source_hash": 1461162853,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_008",
+      "source": "琴葉は歌もダンスも上手だし、\n音楽ゲームならできるんじゃないか？",
+      "target": "You're great at singing and dancing, so you'd\nprobably do well at a rhythm game, right?",
+      "status": "translated",
+      "source_hash": 3655015728,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_009",
+      "source": "わぁ、音楽ゲームっていろんな種類があるんだ！\nこれなら私にもできるかもしれません",
+      "target": "Whoa, there are so many kinds of rhythm games!\nI think I might actually be able to play this!",
+      "status": "translated",
+      "source_hash": 407517693,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_010",
+      "source": "（それから琴葉は時間ギリギリになるまで、\n楽しそうにゲームをしていた）",
+      "target": "(After that, Kotoha happily played the game\nright up until we ran out of time.)",
+      "status": "translated",
+      "source_hash": 2772513570,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_011",
+      "source": "ゲームセンターに馴染みがなくても、\n写真を撮るゲームならできるんじゃないか？",
+      "target": "Even if you're not used to arcades, a photo\nbooth should be easy enough to try, right?",
+      "status": "translated",
+      "source_hash": 2423916897,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_012",
+      "source": "いいですね。でも、ひとりだと寂しいですし……。\nあの、もしよかったら一緒に撮りませんか？",
+      "target": "Sounds fun! Doing it alone is lonely,\nthough. Um, would you take one with me?",
+      "status": "translated",
+      "source_hash": 2526647257,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_013",
+      "source": "（それから琴葉と一緒に写真を撮ったが、うっかり\n半目になってしまい、笑われてしまった……）",
+      "target": "(We took photos together, but I blinked halfway\nthrough and ended up making her laugh…)",
+      "status": "translated",
+      "source_hash": 3189911898,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_014",
+      "source": "ここはあえて、\nビデオゲームにチャレンジしてみよう！",
+      "target": "Let's take the plunge\nand try out a classic video game!",
+      "status": "translated",
+      "source_hash": 1193763100,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_015",
+      "source": "え、えっと……操作とか全然分からなくて……。\nせっかく選んでくれたのに、すみません……",
+      "target": "U-Um… I have no idea how the controls\nwork… Sorry—and after you picked it for me…",
+      "status": "translated",
+      "source_hash": 1403440494,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_B_20_08_016",
+      "source": "（謝らせてしまった……。\n馴染みがないせいか、琴葉には難しかったみたいだ）",
+      "target": "(I made her apologize…\nNot being used to it made it too hard for her.)",
+      "status": "translated",
+      "source_hash": 1902180405,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_C_30_01_001",
+      "source": "（琴葉の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Kotoha finished work, we decided to\nhead out for a little change of pace…)",
+      "status": "translated",
+      "source_hash": 3402206271,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_C_30_01_002",
+      "source": "（もうこんな時間か……。\n琴葉も楽しんでくれたようだな）",
+      "target": "(Look at the time already…\nSeems like Kotoha enjoyed herself too.)",
+      "status": "translated",
+      "source_hash": 2417693457,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_C_30_01_003",
+      "source": "今日はありがとうございました、プロデューサー。\n……あの、また一緒に行きませんか？",
+      "target": "Thank you so much for today, Producer.\n…Um, would you like to go out again sometime?",
+      "status": "translated",
+      "source_hash": 2397685165,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "Idolchr_0306_C_30_01_004",
+      "source": "すごく楽しかったです、プロデューサー。\nプロデューサーのおかげです！　ふふっ♪",
+      "target": "I had so much fun today, Producer.\nIt's all thanks to you! Hehe♪",
+      "status": "translated",
+      "source_hash": 3168536430,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_001",
+      "source": "あ、プロデューサー！\nおはようございます",
+      "target": "Oh, Producer!\nGood morning.",
+      "status": "translated",
+      "source_hash": 3181934136,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_002",
+      "source": "おはよう、琴葉。\n今日はずいぶん早いな",
+      "target": "Morning, Kotoha.\nYou're in awfully early today.",
+      "status": "translated",
+      "source_hash": 576841980,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_003",
+      "source": "はい、レッスンの復習をしようと思って。\nレッスンスタジオ、使って大丈夫ですか？",
+      "target": "Yes, I wanted to review our lessons. Would\nit be all right if I used the lesson studio?",
+      "status": "translated",
+      "source_hash": 2425442501,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_004",
+      "source": "ああ。この時間は空いているはずだから、\n好きに使ってくれ",
+      "target": "Sure. It should be open at this hour,\nso feel free to use it.",
+      "status": "translated",
+      "source_hash": 2983300746,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_005",
+      "source": "ところで、ルミナスの調子はどうだ？\n琴葉から見たみんなの印象を聞かせてくれ",
+      "target": "By the way, how's LUMINOUS doing?\nTell me what you think of everyone so far.",
+      "status": "translated",
+      "source_hash": 2322002811,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_006",
+      "source": "みなさん個性的で、魅力溢れるアイドルが集まった、\n素敵なユニットだと思います",
+      "target": "Everyone has so much personality and charm.\nI think we're a really wonderful unit.",
+      "status": "translated",
+      "source_hash": 1797066946,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_007",
+      "source": "私はまだまだ未熟ですが、\n少しでもみなさんの力になれるよう……頑張ります！",
+      "target": "I still have a long way to go, but I'll do my\nbest to support everyone in any way I can!",
+      "status": "translated",
+      "source_hash": 689930092,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_A_01_00_008",
+      "source": "そうか。ルミナスは琴葉の成長にも繋がるはずだ。\n一緒に頑張っていこう！",
+      "target": "I see. LUMINOUS will help you grow too, Kotoha.\nLet's keep giving it our all together!",
+      "status": "translated",
+      "source_hash": 1991373375,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_B_02_00_001",
+      "source": "ん？　あそこにいるのは……。\nおーい、琴葉！",
+      "target": "Hm? Over there, isn't that…\nHey, Kotoha!",
+      "status": "translated",
+      "source_hash": 1903091042,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_B_02_00_002",
+      "source": "あ、プロデューサー。おはようございます。\nこんなところで奇遇ですね",
+      "target": "Oh, Producer. Good morning.\nWhat a coincidence running into you here.",
+      "status": "translated",
+      "source_hash": 2049336427,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_B_02_00_003",
+      "source": "ああ、おはよう。\n琴葉は、相変わらず早いんだな？",
+      "target": "Yeah, good morning.\nYou're here bright and early as always, huh?",
+      "status": "translated",
+      "source_hash": 3938288673,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_B_02_00_004",
+      "source": "はい！　みなさんとても忙しいので、\n私もなにかお手伝いできればと思って",
+      "target": "Yes! Everyone is so busy, so I thought\nI'd see if I could help out somehow.",
+      "status": "translated",
+      "source_hash": 2016016252,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_B_02_00_005",
+      "source": "だから早く来たんですけど……。\nふふっ、朝からプロデューサーに会えちゃいました",
+      "target": "That's why I came in early, and… Hehe, I\nran right into you first thing, Producer.",
+      "status": "translated",
+      "source_hash": 765372106,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_B_02_00_006",
+      "source": "早起きは三文の徳って、本当だったんですね……♪\n今日も一緒に活動を頑張りましょう！",
+      "target": "I guess the early bird really does catch the\nworm♪ Let's do our best together today too!",
+      "status": "translated",
+      "source_hash": 1998374292,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_B_02_00_007",
+      "source": "そうだな。\nお互い充実した１日になるといいな",
+      "target": "You bet.\nLet's make it a fulfilling day for both of us.",
+      "status": "translated",
+      "source_hash": 1781043254,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_001",
+      "source": "あれ？　プロデューサー……。\nまだお仕事をしていたんですか？",
+      "target": "Huh? Producer…\nAre you still working this late?",
+      "status": "translated",
+      "source_hash": 236792672,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_002",
+      "source": "お疲れ様。急ぎの用件があってね。\n琴葉は自主レッスン終わりか？",
+      "target": "Good work today. Just wrapping up an urgent\ntask. Did you just finish your solo lesson?",
+      "status": "translated",
+      "source_hash": 671918695,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_003",
+      "source": "あ、はい。あの……プロデューサーって、\nいつも遅くまで仕事をしていますよね",
+      "target": "Ah, yes. Um… Producer,\nyou're always working so late, aren't you?",
+      "status": "translated",
+      "source_hash": 3605097820,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_004",
+      "source": "それは……そうだな。\nただ、好きでやっていることでもあるしな",
+      "target": "Well… I guess so.\nThen again, I'm doing it because I love the job.",
+      "status": "translated",
+      "source_hash": 3784747036,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_005",
+      "source": "でも、無理は禁物ですよ？　プロデューサーが\nいるから、私たちはステージで輝けるんですから",
+      "target": "Still, don't overdo it, okay? We can only shine\non stage because you're here for us, Producer.",
+      "status": "translated",
+      "source_hash": 1439563951,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_006",
+      "source": "琴葉……。心配してくれて、ありがとう。\nこれからはなるべく気をつけるよ",
+      "target": "Kotoha… Thanks for worrying about me. I'll\ntry to take better care of myself from now on.",
+      "status": "translated",
+      "source_hash": 1201839761,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_007",
+      "source": "はい。プロデューサーのこと頼りにしていますから。\nこれからも、よろしくお願いします！",
+      "target": "Please do. We're all counting on you, Producer.\nLet's keep doing our best together!",
+      "status": "translated",
+      "source_hash": 402162604,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_C_03_00_008",
+      "source": "ああ、琴葉たちがもっと輝けるように、\nプロデュースしていくからな！",
+      "target": "Count on it! I'll keep working to produce you\ngirls so you can shine brighter than ever!",
+      "status": "translated",
+      "source_hash": 3578081996,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_D_01_00_001",
+      "source": "おはようございます、プロデューサー！\n今日も１日、よろしくお願いします！",
+      "target": "Good morning, Producer!\nLet's have a great day today!",
+      "status": "translated",
+      "source_hash": 2503146993,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_D_01_01_001",
+      "source": "わっ、プロデューサー！　いつからそこに……。\nあっ、おはようございます！　が、先でしたね！",
+      "target": "Whoa, Producer! How long have you been there…?\nOh, good morning! I should've said that first!",
+      "status": "translated",
+      "source_hash": 3276888633,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_E_02_00_001",
+      "source": "お疲れさまです、プロデューサー！\n明日もみなさんと一緒に頑張りましょうね！",
+      "target": "Good work today, Producer! Let's give it\nour all with everyone again tomorrow!",
+      "status": "translated",
+      "source_hash": 2709718076,
+      "speaker": "琴葉"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0306",
+      "key": "runintochr_0306_E_02_01_001",
+      "source": "遅くまでお疲れさまです。プロデューサー。\n夜更かしをしないで、早く休んでくださいね？",
+      "target": "Thanks for working so late, Producer.\nPlease don't stay up late—get some rest, okay?",
+      "status": "translated",
+      "source_hash": 2598598611,
+      "speaker": "琴葉"
+    }
+  ]
+}

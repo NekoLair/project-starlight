@@ -1,0 +1,1384 @@
+{
+  "schema_version": 1,
+  "category": "in_md_03",
+  "description": "In_MD.locres part 3/8 (TEXT_01_2961 .. TEXT_01_7308, 172 JP).",
+  "locres_target": "In_MD",
+  "entries": [
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2961",
+      "source": "キミ、楽しんでいるね。注目させてもらおう",
+      "target": "You're enjoying this, aren't you? I'll watch closely.",
+      "status": "translated",
+      "source_hash": 1332522477
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2962",
+      "source": "魅力的な歌声だ。評価に値する",
+      "target": "A captivating singing voice, worthy of praise.",
+      "status": "translated",
+      "source_hash": 1574502915
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2963",
+      "source": "活発的なダンスだ。目を見張るものがある",
+      "target": "A lively dance, truly a sight to behold.",
+      "status": "translated",
+      "source_hash": 3848627558
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2964",
+      "source": "圧倒的なビジュアルだ。惹きつけられる",
+      "target": "An overwhelming Visual presence. Captivating.",
+      "status": "translated",
+      "source_hash": 2024955359
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2965",
+      "source": "センターはユニットの華だ。期待しよう",
+      "target": "The center is the flower of the unit. I have high hopes.",
+      "status": "translated",
+      "source_hash": 3222158010
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2966",
+      "source": "キミ、アピールが足りてないようだが？",
+      "target": "You're holding back on your appeal, aren't you?",
+      "status": "translated",
+      "source_hash": 3535508820
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2967",
+      "source": "２番のキミ、出番だ。実力を見せてもらおう",
+      "target": "Number two, you're up. Show us what you can do.",
+      "status": "translated",
+      "source_hash": 1778905649
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2968",
+      "source": "３番のキミ、出番だ。実力を見せてもらおう",
+      "target": "Number three, you're up. Show us what you can do.",
+      "status": "translated",
+      "source_hash": 845472359
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2969",
+      "source": "４番のキミ、出番だ。実力を見せてもらおう",
+      "target": "Number four, you're up. Show us what you can do.",
+      "status": "translated",
+      "source_hash": 2329445634
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2970",
+      "source": "５番のキミ、出番だ。実力を見せてもらおう",
+      "target": "Number five, you're up. Show us what you can do.",
+      "status": "translated",
+      "source_hash": 997902870
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3001",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3133280106
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3002",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2826412164
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3003",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 281790433
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3004",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2367487832
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3005",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVo.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vo.</>",
+      "status": "translated",
+      "source_hash": 899717181
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3006",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 655701971
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3007",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをDa.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Da.</>",
+      "status": "translated",
+      "source_hash": 2678673590
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3008",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3351920864
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3009",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2138449797
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3010",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3470026897
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3011",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1986531316
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3012",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1692246042
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3013",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3697395583
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3014",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 1102512070
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3015",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 4178221219
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3016",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3955177293
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3017",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1392726056
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3018",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 190857342
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3019",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVi.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vi.</>",
+      "status": "translated",
+      "source_hash": 3017549595
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3020",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1079734130
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3021",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 4175890455
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3022",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3931285497
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3023",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1391378588
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3024",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3476682789
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3025",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 2005245760
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3026",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 1697657006
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3027",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3716962251
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3028",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 2247051165
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3029",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVo.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vo.</>",
+      "status": "translated",
+      "source_hash": 1028858104
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3030",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 2364633068
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3031",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをDa.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Da.</>",
+      "status": "translated",
+      "source_hash": 877463689
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3032",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 653829991
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3033",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2655305730
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3034",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 60029115
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3035",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3140460510
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3036",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2845454384
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3037",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 287725397
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3038",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1229276931
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3039",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 4059635814
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3040",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2251581173
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3041",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1049100688
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3042",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 742239870
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3043",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVi.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vi.</>",
+      "status": "translated",
+      "source_hash": 2491533595
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3044",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 156692898
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3045",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2984941255
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3046",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2740926761
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3047",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 467885644
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3048",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1132482074
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3049",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 4215023999
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3050",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 1251894891
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3051",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 4062314766
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3052",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3768037088
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3053",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVo.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vo.</>",
+      "status": "translated",
+      "source_hash": 1479264645
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3054",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3321688380
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3055",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2101384793
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3056",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1878342071
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3057",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをDa.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Da.</>",
+      "status": "translated",
+      "source_hash": 3611909842
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3058",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 2401914500
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3059",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVi.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vi.</>",
+      "status": "translated",
+      "source_hash": 932588001
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3060",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3289473416
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3061",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 2091714285
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3062",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1847109891
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3063",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3601124966
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3064",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1265891039
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3065",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 4090466746
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3066",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3782884948
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3067",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 1506171185
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3068",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 27609447
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3069",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3105435138
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_3070",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 146497814
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4001",
+      "source": "バタフライエフェクト",
+      "target": "Butterfly Effect",
+      "status": "translated",
+      "source_hash": 1195112223
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4002",
+      "source": "バタフライエフェクトＥＸ",
+      "target": "Butterfly Effect EX",
+      "status": "translated",
+      "source_hash": 1435392241
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4003",
+      "source": "オーバー・ザ・トップ",
+      "target": "Over the Top",
+      "status": "translated",
+      "source_hash": 3979493268
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4004",
+      "source": "オーバー・ザ・トップＥＸ",
+      "target": "Over the Top EX",
+      "status": "translated",
+      "source_hash": 1894057773
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4005",
+      "source": "コズミック・ライナー",
+      "target": "Cosmic Liner",
+      "status": "translated",
+      "source_hash": 3361300552
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4006",
+      "source": "コズミック・ライナーＥＸ",
+      "target": "Cosmic Liner EX",
+      "status": "translated",
+      "source_hash": 3672952742
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4007",
+      "source": "オープン・ユニバース",
+      "target": "Open Universe",
+      "status": "translated",
+      "source_hash": 1649453251
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4008",
+      "source": "オープン・ユニバースＥＸ",
+      "target": "Open Universe EX",
+      "status": "translated",
+      "source_hash": 976468117
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4009",
+      "source": "フェアリー・テイル",
+      "target": "Fairy Tale",
+      "status": "translated",
+      "source_hash": 2190467056
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4010",
+      "source": "フェアリー・テイルＥＸ",
+      "target": "Fairy Tale EX",
+      "status": "translated",
+      "source_hash": 858624228
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4011",
+      "source": "イノセント・スカイ",
+      "target": "Innocent Sky",
+      "status": "translated",
+      "source_hash": 2341599105
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4012",
+      "source": "イノセント・スカイＥＸ",
+      "target": "Innocent Sky EX",
+      "status": "translated",
+      "source_hash": 2569295983
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4013",
+      "source": "ブリリアントスターズ",
+      "target": "Brilliant Stars",
+      "status": "translated",
+      "source_hash": 563625738
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4014",
+      "source": "ブリリアントスターズＥＸ",
+      "target": "Brilliant Stars EX",
+      "status": "translated",
+      "source_hash": 3159295923
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4015",
+      "source": "ゴールド・ブラッサム",
+      "target": "Gold Blossom",
+      "status": "translated",
+      "source_hash": 83058902
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4016",
+      "source": "ゴールド・ブラッサムＥＸ",
+      "target": "Gold Blossom EX",
+      "status": "translated",
+      "source_hash": 373739320
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4017",
+      "source": "シュバルツ・グロー",
+      "target": "Schwarz Glow",
+      "status": "translated",
+      "source_hash": 2935662685
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4018",
+      "source": "シュバルツ・グローＥＸ",
+      "target": "Schwarz Glow EX",
+      "status": "translated",
+      "source_hash": 4137269259
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4101",
+      "source": "<appeal_def>Vo.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>After Vo. Climax Appeal:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3701390192
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4102",
+      "source": "<appeal_def>Vo.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>After Vo. Climax Appeal:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3458929822
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4103",
+      "source": "<appeal_def>Vi.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Vi. Climax Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1989637115
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4104",
+      "source": "<appeal_def>Vi.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Vi. Climax Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3946859330
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4105",
+      "source": "<appeal_def>Da.クライマックスアピール終了時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Da. Climax Appeal:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1409035303
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4106",
+      "source": "<appeal_def>Da.クライマックスアピール終了時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Da. Climax Appeal:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1095336905
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4107",
+      "source": "<appeal_def>Da.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Da. Climax Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 4193641644
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4108",
+      "source": "<appeal_def>Da.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Da. Climax Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2711024890
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4109",
+      "source": "<appeal_def>Vo.クライマックスアピール終了時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Vo. Climax Appeal:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 422220703
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4110",
+      "source": "<appeal_def>Vo.クライマックスアピール終了時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Vo. Climax Appeal:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2827541643
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4111",
+      "source": "<appeal_def>Vi.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>After Vi. Climax Appeal:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 271891438
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4112",
+      "source": "<appeal_def>Vi.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>After Vi. Climax Appeal:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 42013696
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4113",
+      "source": "<appeal_def>Da.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>After Da. Climax Appeal:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3124589413
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4114",
+      "source": "<appeal_def>Da.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>After Da. Climax Appeal:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 669666268
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4115",
+      "source": "<appeal_def>Vi.クライマックスアピール終了時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Vi. Climax Appeal:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2673224889
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4116",
+      "source": "<appeal_def>Vi.クライマックスアピール終了時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Vi. Climax Appeal:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2380497751
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4117",
+      "source": "<appeal_def>Vo.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Vo. Climax Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 895476786
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_4118",
+      "source": "<appeal_def>Vo.クライマックスアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Vo. Climax Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1832711268
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6301",
+      "source": "ヒートアップサウンド",
+      "target": "Heat Up Sound",
+      "status": "translated",
+      "source_hash": 3070558348
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6302",
+      "source": "ヒートワイドサウンド",
+      "target": "Heat Wide Sound",
+      "status": "translated",
+      "source_hash": 2779819874
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6303",
+      "source": "シンセシスブースター",
+      "target": "Synthesis Booster",
+      "status": "translated",
+      "source_hash": 487376903
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6304",
+      "source": "ボーカルアッパー",
+      "target": "Vocal Upper",
+      "status": "translated",
+      "source_hash": 2161897662
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6305",
+      "source": "ダンスアッパー",
+      "target": "Dance Upper",
+      "status": "translated",
+      "source_hash": 946313179
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6306",
+      "source": "ビジュアルアッパー",
+      "target": "Visual Upper",
+      "status": "translated",
+      "source_hash": 718420021
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6307",
+      "source": "ヒートアップユニチャ",
+      "target": "Heat Up Unison Charge",
+      "status": "translated",
+      "source_hash": 2456706896
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6308",
+      "source": "ヒートワイドユニチャ",
+      "target": "Heat Wide Unison Charge",
+      "status": "translated",
+      "source_hash": 3389869830
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6309",
+      "source": "シンセシスユニチャ",
+      "target": "Synthesis Unison Charge",
+      "status": "translated",
+      "source_hash": 1924212835
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6310",
+      "source": "アシッドウェーブ",
+      "target": "Acid Wave",
+      "status": "translated",
+      "source_hash": 3272828791
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6311",
+      "source": "バステッドイマジン",
+      "target": "Busted Imagine",
+      "status": "translated",
+      "source_hash": 2075066386
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6312",
+      "source": "ボーカルユニチャ",
+      "target": "Vocal Unison Charge",
+      "status": "translated",
+      "source_hash": 1763356668
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6313",
+      "source": "ダンスユニチャ",
+      "target": "Dance Unison Charge",
+      "status": "translated",
+      "source_hash": 3517368473
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6314",
+      "source": "ビジュアルユニチャ",
+      "target": "Visual Unison Charge",
+      "status": "translated",
+      "source_hash": 1282535456
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6315",
+      "source": "ヒートアップコンプ",
+      "target": "Heat Up Complete",
+      "status": "translated",
+      "source_hash": 4107114309
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6316",
+      "source": "ヒートワイドコンプ",
+      "target": "Heat Wide Complete",
+      "status": "translated",
+      "source_hash": 3866638507
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6317",
+      "source": "シンセシスコンプ",
+      "target": "Synthesis Complete",
+      "status": "translated",
+      "source_hash": 1589927886
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6318",
+      "source": "アシッドユニチャ",
+      "target": "Acid Unison Charge",
+      "status": "translated",
+      "source_hash": 111628184
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6319",
+      "source": "バステッドユニチャ",
+      "target": "Busted Unison Charge",
+      "status": "translated",
+      "source_hash": 3189451005
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6320",
+      "source": "スパークルユニチャ",
+      "target": "Sparkle Unison Charge",
+      "status": "translated",
+      "source_hash": 1302093972
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6321",
+      "source": "ボーカルコンプ",
+      "target": "Vocal Complete",
+      "status": "translated",
+      "source_hash": 4112517105
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6322",
+      "source": "ダンスコンプ",
+      "target": "Dance Complete",
+      "status": "translated",
+      "source_hash": 3885344799
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6323",
+      "source": "ビジュアルコンプ",
+      "target": "Visual Complete",
+      "status": "translated",
+      "source_hash": 1596575610
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6324",
+      "source": "スパークルコンプ",
+      "target": "Sparkle Complete",
+      "status": "translated",
+      "source_hash": 3271489475
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6325",
+      "source": "ボーカルカウンター",
+      "target": "Vocal Counter",
+      "status": "translated",
+      "source_hash": 2051182758
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6326",
+      "source": "ダンスカウンター",
+      "target": "Dance Counter",
+      "status": "translated",
+      "source_hash": 1761034056
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6327",
+      "source": "ビジュアルカウンター",
+      "target": "Visual Counter",
+      "status": "translated",
+      "source_hash": 3494598701
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6328",
+      "source": "バステッドカウンター",
+      "target": "Busted Counter",
+      "status": "translated",
+      "source_hash": 2284341371
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6329",
+      "source": "アシッドカウンター",
+      "target": "Acid Counter",
+      "status": "translated",
+      "source_hash": 815017758
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6330",
+      "source": "スパークルカウンター",
+      "target": "Sparkle Counter",
+      "status": "translated",
+      "source_hash": 2167824394
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6401",
+      "source": "ボーカルリクエスト",
+      "target": "Vocal Request",
+      "status": "translated",
+      "source_hash": 3281905923
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6402",
+      "source": "ダンスリクエスト",
+      "target": "Dance Request",
+      "status": "translated",
+      "source_hash": 3509077741
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6403",
+      "source": "ビジュアルリクエスト",
+      "target": "Visual Request",
+      "status": "translated",
+      "source_hash": 1771315592
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6404",
+      "source": "ボーカルセルフ",
+      "target": "Vocal Self",
+      "status": "translated",
+      "source_hash": 4098038065
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6405",
+      "source": "ダンスセルフ",
+      "target": "Dance Self",
+      "status": "translated",
+      "source_hash": 1291812436
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6406",
+      "source": "ビジュアルセルフ",
+      "target": "Visual Self",
+      "status": "translated",
+      "source_hash": 1581961658
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6407",
+      "source": "ヒートアップターム",
+      "target": "Heat Up Term",
+      "status": "translated",
+      "source_hash": 3874928351
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6408",
+      "source": "メモリアップコンプ",
+      "target": "Memory Up Complete",
+      "status": "translated",
+      "source_hash": 3197478537
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6409",
+      "source": "オールアッパーセルフ",
+      "target": "All Upper Self",
+      "status": "translated",
+      "source_hash": 103399916
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6410",
+      "source": "ヒートワイドパーフェ",
+      "target": "Heat Wide Perfect",
+      "status": "translated",
+      "source_hash": 3079376632
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6411",
+      "source": "オールカウンター",
+      "target": "All Counter",
+      "status": "translated",
+      "source_hash": 255322525
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6412",
+      "source": "バステッドパーフェ",
+      "target": "Busted Perfect",
+      "status": "translated",
+      "source_hash": 495076979
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6501",
+      "source": "北東エリアの思い出",
+      "target": "Northeast Area Memory",
+      "status": "translated",
+      "source_hash": 1480107372
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6502",
+      "source": "中央エリアの思い出",
+      "target": "Central Area Memory",
+      "status": "translated",
+      "source_hash": 1250757250
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6503",
+      "source": "南エリアの思い出",
+      "target": "South Area Memory",
+      "status": "translated",
+      "source_hash": 4063325671
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6504",
+      "source": "西エリアの思い出",
+      "target": "West Area Memory",
+      "status": "translated",
+      "source_hash": 1877366110
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6505",
+      "source": "上方エリアの思い出",
+      "target": "Kamigata Area Memory",
+      "status": "translated",
+      "source_hash": 3613012539
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_6506",
+      "source": "首都エリアの思い出",
+      "target": "Capital Area Memory",
+      "status": "translated",
+      "source_hash": 3320815061
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7301",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 426610973
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7302",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 198721267
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7303",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3009698198
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7304",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 783507759
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7305",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 2517567050
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7306",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 2226825636
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7307",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1007079105
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7308",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1684397719
+    }
+  ]
+}

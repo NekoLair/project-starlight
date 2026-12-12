@@ -1,0 +1,41 @@
+name: Project STARLIGHT QA & Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Run unit tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate all 5 translation catalog pipelines (strict + glossary)
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m imas_ss_tl validate --strict --check-glossary
+          python -m imas_ss_tl validate --strict --check-glossary --translations-dir translations/commu
+          python -m imas_ss_tl validate --strict --check-glossary --translations-dir translations/sns
+          python -m imas_ss_tl validate --strict --check-glossary --translations-dir translations/lyrics
+          python -m imas_ss_tl validate --strict --check-glossary --translations-dir translations/misc_md
+
+      - name: Check translation progress & test staging build
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m imas_ss_tl stats
+          python -m imas_ss_tl build --output-dir build/ci-test

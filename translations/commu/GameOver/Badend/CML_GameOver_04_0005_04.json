@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "category": "commu_gameover_badend_cml_gameover_04_0005_04",
+  "description": "Extracted from UE4 Commu DataTable CML_GameOver_04_0005_04 (8 rows).",
+  "entries": [
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_001",
+      "source": "俺は判断を間違えたのか……しっかりプロデュース\nしていれば、違う結果になったのだろうか……",
+      "target": "Did I make the wrong call…? If I'd produced\nthem properly, would it have ended differently?",
+      "status": "translated",
+      "source_hash": 124967234,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_002",
+      "source": "（もし、あのときに戻れるなら……）",
+      "target": "(If only I could go back to that time…)",
+      "status": "translated",
+      "source_hash": 1975247590,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_003",
+      "source": "「５/１」",
+      "target": "\"5/1\"",
+      "status": "translated",
+      "source_hash": 4153140027
+    },
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_004",
+      "source": "「５/８」",
+      "target": "\"5/8\"",
+      "status": "translated",
+      "source_hash": 3905222672
+    },
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_005",
+      "source": "「５/１５」",
+      "target": "\"5/15\"",
+      "status": "translated",
+      "source_hash": 359534795
+    },
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_006",
+      "source": "「５/２２」",
+      "target": "\"5/22\"",
+      "status": "translated",
+      "source_hash": 1748355874
+    },
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_007",
+      "source": "なんてな……って、あれ？",
+      "target": "Yeah, right… Wait, huh?",
+      "status": "translated",
+      "source_hash": 1985707518,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_GameOver_04_0005_04",
+      "key": "CM_GameOver_04_0005_04_008",
+      "source": "い、意識が……遠のいて……いく……",
+      "target": "M-My consciousness is… fading… away…",
+      "status": "translated",
+      "source_hash": 211985673,
+      "speaker": "P"
+    }
+  ]
+}

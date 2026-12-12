@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "category": "in_md_07",
+  "description": "In_MD.locres part 7/8 (TEXT_01_UAP_DETAIL_0811 .. TEXT_01_UAP_NAME_MF01_1, 172 JP).",
+  "locres_target": "In_MD",
+  "entries": [
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0811",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2082590901
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0815",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 4081272802
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0818_1",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 4179467149
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0818_2",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 3953669219
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0818_3",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 1393840902
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_0904",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 485518454
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_AF01",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 218013769
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_AF02",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 508235687
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CF01",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2338227498
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CF02",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>相手のアピールスコアを{0}に固定する</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Sets Rival Appeal Score to {0}</>",
+      "status": "translated",
+      "source_hash": 2582325956
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CMF21_1",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 1872733966
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CMF21_2",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 2099906784
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CMF21_3",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 3314970501
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CSF11",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1224293127
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CSF12",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1514968297
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_CSF21",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 3329637604
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_DF01",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1990688095
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_DF02",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>相手のアピールスコアを{0}に固定する</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Sets Rival Appeal Score to {0}</>",
+      "status": "translated",
+      "source_hash": 1678955185
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_DF03",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3702437332
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_DF04",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1098485101
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_DF05",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 4190497288
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_DF06",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 3950003686
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_KSF11",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>相手のアピールスコアを{0}に固定する</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Sets Rival Appeal Score to {0}</>",
+      "status": "translated",
+      "source_hash": 3575836085
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_KSF21",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1538124374
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_KSF22",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1226327480
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_LF01",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 95740432
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_LF02",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 385961470
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF01_1",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 2175376614
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF01_2",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 2468098824
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF01_3",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 731927661
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF02_1",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 4130819606
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF02_2",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 3833782776
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF02_3",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 1547601565
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF03_1",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 1838285433
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF03_2",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 2133306775
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF03_3",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 3348876018
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF04_1",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 420146166
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF04_2",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 197084184
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF04_3",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 3003327357
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF05_1",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 2192549785
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF05_2",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 2417625207
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF05_3",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 681996050
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF06_1",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 4113659241
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF06_2",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 3884243591
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MF06_3",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 1597554146
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MSF11",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 1359048800
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MSF12",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 1135927182
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MSF21",
+      "source": "<appeal_def>ユニゾンアピール終了から{0}秒間</>\r\n<appeal_def>能力リクエストをVi.に変える</>",
+      "target": "<appeal_def>After Unison Appeal ({0}s):</>\r\n<appeal_def>Ability Requests become Vi.</>",
+      "status": "translated",
+      "source_hash": 3750655875
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_MSF22",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3443251309
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_NSF11",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 4272438698
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_NSF21",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 1881619017
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_QSF01",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 2925258288
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_QSF02",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3169733086
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_QSF03",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 72494779
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF11",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2715007786
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF12",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3009811652
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF13",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 198865825
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF14",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 2517453592
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF15",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 783363197
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF16",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 1006928787
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF17",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2226709750
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF18",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3705402528
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF19",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1684509637
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF20",
+      "source": "<appeal_def>ユニゾンアピール終了から{0}秒間</>\r\n<appeal_def>能力リクエストをVi.に変える</>",
+      "target": "<appeal_def>After Unison Appeal ({0}s):</>\r\n<appeal_def>Ability Requests become Vi.</>",
+      "status": "translated",
+      "source_hash": 2548095916
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF21",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 794606793
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF22",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1038684967
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF23",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 2236970050
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF24",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 411192571
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF25",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 2688428958
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF26",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2995487856
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF27",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 171434773
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF28",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>相手のアピールスコアを{0}に固定する</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Sets Rival Appeal Score to {0}</>",
+      "status": "translated",
+      "source_hash": 1381299011
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF29",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 3941110822
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF30",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1531632434
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF31",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3824598103
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF32",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 4047705017
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF33",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 1241478364
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF34",
+      "source": "<appeal_def>ユニゾンアピール終了から{0}秒間</>\r\n<appeal_def>能力リクエストをVo.に変える</>",
+      "target": "<appeal_def>After Unison Appeal ({0}s):</>\r\n<appeal_def>Ability Requests become Vo.</>",
+      "status": "translated",
+      "source_hash": 3559410789
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF35",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 1821649664
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF36",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 2116125934
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF37",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3332236171
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF38",
+      "source": "<appeal_def>ユニゾンアピール終了から{0}秒間</>\r\n<appeal_def>能力リクエストをDa.に変える</>",
+      "target": "<appeal_def>After Unison Appeal ({0}s):</>\r\n<appeal_def>Ability Requests become Da.</>",
+      "status": "translated",
+      "source_hash": 2667508701
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF39",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>相手のアピールスコアを{0}に固定する</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Sets Rival Appeal Score to {0}</>",
+      "status": "translated",
+      "source_hash": 641897656
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF40",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1368379947
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF41",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3912480078
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF42",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 4219869856
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF43",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1127906757
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF44",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3740091772
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF45",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1716593177
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF46",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 1961135607
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF47",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3428379282
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF48",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 2486958788
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF49",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 747085217
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF50",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 2636501685
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF51",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 630830544
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF52",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 925637182
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF53",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 2408611163
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF54",
+      "source": "<appeal_def>ユニゾンアピール終了から{0}秒間</>\r\n<appeal_def>能力リクエストをVi.に変える</>",
+      "target": "<appeal_def>After Unison Appeal ({0}s):</>\r\n<appeal_def>Ability Requests become Vi.</>",
+      "status": "translated",
+      "source_hash": 306660834
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF55",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2868585095
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF56",
+      "source": "<appeal_def>ユニゾンアピール中アピール1回ごとに</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>Per Unison Appeal:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 3092155753
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF57",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分の思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 15919628
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF58",
+      "source": "<appeal_def>ユニゾンアピール終了から{0}秒間</>\r\n<appeal_def>能力リクエストをDa.に変える</>",
+      "target": "<appeal_def>After Unison Appeal ({0}s):</>\r\n<appeal_def>Ability Requests become Da.</>",
+      "status": "translated",
+      "source_hash": 1485961818
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF59",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>相手のアピールスコアを{0}に固定する</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Sets Rival Appeal Score to {0}</>",
+      "status": "translated",
+      "source_hash": 3761085759
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SF60",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の全スキルブーストを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>All Rival Skill Boosts -{0}%</>",
+      "status": "translated",
+      "source_hash": 329962838
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SMF11_1",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1560855084
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SMF11_2",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1337814466
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SMF11_3",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 4144040615
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_SSF21",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 649107393
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_WSF11",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3872553851
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_WSF12",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 4100445333
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_DETAIL_WSF21",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>相手のテンションを乱す</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Disrupts Rival Tension</>",
+      "status": "translated",
+      "source_hash": 1750957208
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0094",
+      "source": "ウルトラオレンジ",
+      "target": "Ultra Orange",
+      "status": "translated",
+      "source_hash": 3852786805
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0334",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 66720333
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0335",
+      "source": "さよならポップス",
+      "target": "Goodbye Pops",
+      "status": "translated",
+      "source_hash": 3141956904
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0336",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 2851330758
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0353",
+      "source": "さよならポップス",
+      "target": "Goodbye Pops",
+      "status": "translated",
+      "source_hash": 1480729459
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0355",
+      "source": "ココロブレーキング",
+      "target": "Heart Breaking",
+      "status": "translated",
+      "source_hash": 2099870895
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0357",
+      "source": "カタクナ／ロリータ",
+      "target": "Stubborn / Lolita",
+      "status": "translated",
+      "source_hash": 3609244708
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0360",
+      "source": "ＭａｋｅＰＯＳＥ",
+      "target": "ＭａｋｅＰＯＳＥ",
+      "status": "translated",
+      "source_hash": 3296234366
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0373_1",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 2959744699
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0373_2",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 2732568917
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0373_3",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 442750512
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0374_1",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 3304257332
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0374_2",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 3595000026
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0374_3",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 1861959615
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0377_1",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 3010209220
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0377_2",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 2715388458
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0377_3",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 426110287
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0394",
+      "source": "漆黒を舞う熱き想念",
+      "target": "Fiery Passion in Shadow",
+      "status": "translated",
+      "source_hash": 2453278341
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0504",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 1648930894
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0507",
+      "source": "魔王の微笑み",
+      "target": "The Demon Lord's Smile",
+      "status": "translated",
+      "source_hash": 1895636896
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0509_1",
+      "source": "ドライ・シャイネンL",
+      "target": "Drei Scheinen L",
+      "status": "translated",
+      "source_hash": 596087674
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0509_2",
+      "source": "ドライ・シャイネンS",
+      "target": "Drei Scheinen S",
+      "status": "translated",
+      "source_hash": 825375892
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0509_3",
+      "source": "ドライ・シャイネンA",
+      "target": "Drei Scheinen A",
+      "status": "translated",
+      "source_hash": 2307808241
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0512_1",
+      "source": "ドライ・シャイネンL",
+      "target": "Drei Scheinen L",
+      "status": "translated",
+      "source_hash": 4236093157
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0512_2",
+      "source": "ドライ・シャイネンS",
+      "target": "Drei Scheinen S",
+      "status": "translated",
+      "source_hash": 4006086923
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0512_3",
+      "source": "ドライ・シャイネンA",
+      "target": "Drei Scheinen A",
+      "status": "translated",
+      "source_hash": 1450471022
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0601",
+      "source": "伝えたい気持ち",
+      "target": "Feelings I Want to Convey",
+      "status": "translated",
+      "source_hash": 570987148
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0609",
+      "source": "うつろう季節のように",
+      "target": "Like the Changing Seasons",
+      "status": "translated",
+      "source_hash": 3887905379
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0616",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 1937091243
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0628",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 489020027
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0702",
+      "source": "とつげき豆タンク",
+      "target": "Charging Bean Tank",
+      "status": "translated",
+      "source_hash": 2870505741
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0704",
+      "source": "虹色の夢",
+      "target": "Rainbow-Colored Dream",
+      "status": "translated",
+      "source_hash": 2389913297
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0706",
+      "source": "希望の旗",
+      "target": "Flag of Hope",
+      "status": "translated",
+      "source_hash": 612034138
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0708",
+      "source": "壮大華麗！",
+      "target": "Grand and Gorgeous!",
+      "status": "translated",
+      "source_hash": 3299185001
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0710",
+      "source": "豪華絢爛！",
+      "target": "Lavish and Resplendent!",
+      "status": "translated",
+      "source_hash": 3451631896
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0712",
+      "source": "天真爛漫！",
+      "target": "Innocent and Carefree!",
+      "status": "translated",
+      "source_hash": 1739747731
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0801",
+      "source": "きらめく個性！",
+      "target": "Sparkling Individuality!",
+      "status": "translated",
+      "source_hash": 3409527186
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0802",
+      "source": "きらめく個性！",
+      "target": "Sparkling Individuality!",
+      "status": "translated",
+      "source_hash": 3649891964
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0803",
+      "source": "きらめく個性！",
+      "target": "Sparkling Individuality!",
+      "status": "translated",
+      "source_hash": 1630570777
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0805",
+      "source": "リターンオブステージ",
+      "target": "Return of the Stage",
+      "status": "translated",
+      "source_hash": 1146869445
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0806",
+      "source": "リターンオブステージ",
+      "target": "Return of the Stage",
+      "status": "translated",
+      "source_hash": 1458469163
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0807",
+      "source": "リターンオブステージ",
+      "target": "Return of the Stage",
+      "status": "translated",
+      "source_hash": 3998359118
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0809",
+      "source": "ディアリースターズ",
+      "target": "Dearly Stars",
+      "status": "translated",
+      "source_hash": 244148605
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0810",
+      "source": "ディアリースターズ",
+      "target": "Dearly Stars",
+      "status": "translated",
+      "source_hash": 3207538281
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0811",
+      "source": "ディアリースターズ",
+      "target": "Dearly Stars",
+      "status": "translated",
+      "source_hash": 127090956
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0815",
+      "source": "サイバーフェアリー",
+      "target": "Cyber Fairy",
+      "status": "translated",
+      "source_hash": 2297550427
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0818_1",
+      "source": "ゆめゆめ油断厳禁☆",
+      "target": "Never Let Your Guard Down☆",
+      "status": "translated",
+      "source_hash": 2686142505
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0818_2",
+      "source": "ゆめゆめ油断厳禁☆",
+      "target": "Never Let Your Guard Down☆",
+      "status": "translated",
+      "source_hash": 2997807047
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0818_3",
+      "source": "ゆめゆめ油断厳禁☆",
+      "target": "Never Let Your Guard Down☆",
+      "status": "translated",
+      "source_hash": 168984738
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_0904",
+      "source": "漆黒を舞う熱き想念",
+      "target": "Fiery Passion in Shadow",
+      "status": "translated",
+      "source_hash": 1732443599
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_AF01",
+      "source": "忘レナ草",
+      "target": "Forget-Me-Not",
+      "status": "translated",
+      "source_hash": 2001482224
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_AF02",
+      "source": "ＭａｋｅＰＯＳＥ",
+      "target": "ＭａｋｅＰＯＳＥ",
+      "status": "translated",
+      "source_hash": 1710857758
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CF01",
+      "source": "あの日に戻れるなら",
+      "target": "If I Could Return to That Day",
+      "status": "translated",
+      "source_hash": 4042003603
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CF02",
+      "source": "カタクナ／ロリータ",
+      "target": "Stubborn / Lolita",
+      "status": "translated",
+      "source_hash": 3797531517
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CMF21_1",
+      "source": "魔王の微笑み",
+      "target": "The Demon Lord's Smile",
+      "status": "translated",
+      "source_hash": 1723133155
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CMF21_2",
+      "source": "魔王の微笑み",
+      "target": "The Demon Lord's Smile",
+      "status": "translated",
+      "source_hash": 1946239757
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CMF21_3",
+      "source": "魔王の微笑み",
+      "target": "The Demon Lord's Smile",
+      "status": "translated",
+      "source_hash": 3434947688
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CSF11",
+      "source": "ピタゴラスアクション",
+      "target": "Pythagoras Action",
+      "status": "translated",
+      "source_hash": 3312880734
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CSF12",
+      "source": "思い出、砂糖多め",
+      "target": "Memories, Extra Sugar",
+      "status": "translated",
+      "source_hash": 3619890096
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_CSF21",
+      "source": "ピンボケメモル",
+      "target": "Blurry Memories",
+      "status": "translated",
+      "source_hash": 1274645437
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_DF01",
+      "source": "ＧｅｔＩｔＯｕｔ！",
+      "target": "ＧｅｔＩｔＯｕｔ！",
+      "status": "translated",
+      "source_hash": 219540710
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_DF02",
+      "source": "ナチュラル・ハイ",
+      "target": "Natural High",
+      "status": "translated",
+      "source_hash": 530596616
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_DF03",
+      "source": "思い出、砂糖多め",
+      "target": "Memories, Extra Sugar",
+      "status": "translated",
+      "source_hash": 2803639405
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_DF04",
+      "source": "ラブ・アテンション",
+      "target": "Love Attention",
+      "status": "translated",
+      "source_hash": 986389716
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_DF05",
+      "source": "あの日に戻れるなら",
+      "target": "If I Could Return to That Day",
+      "status": "translated",
+      "source_hash": 2188868529
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_DF06",
+      "source": "ココロブレーキング",
+      "target": "Heart Breaking",
+      "status": "translated",
+      "source_hash": 2428687455
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_KSF11",
+      "source": "こんなのはいかが？",
+      "target": "How About This?",
+      "status": "translated",
+      "source_hash": 1487756012
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_KSF21",
+      "source": "なないろの輝き",
+      "target": "Seven-Colored Sparkle",
+      "status": "translated",
+      "source_hash": 3592576271
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_KSF22",
+      "source": "素晴らしきＧ",
+      "target": "Wonderful G",
+      "status": "translated",
+      "source_hash": 3298292449
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_LF01",
+      "source": "ボクたちの黒歴史",
+      "target": "Our Dark Past",
+      "status": "translated",
+      "source_hash": 2114352041
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_LF02",
+      "source": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "target": "ＦＬＡＳＨ←ＢＡＣＫ",
+      "status": "translated",
+      "source_hash": 1823726663
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_UAP_NAME_MF01_1",
+      "source": "魔人の囁き",
+      "target": "Demon's Whisper",
+      "status": "translated",
+      "source_hash": 3635367746
+    }
+  ]
+}

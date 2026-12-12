@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "category": "commu_gameover_stage_cml_gameover_03_0004_00",
+  "description": "Extracted from UE4 Commu DataTable CML_GameOver_03_0004_00 (3 rows).",
+  "entries": [
+    {
+      "namespace": "CML_GameOver_03_0004_00",
+      "key": "CM_GameOver_03_0004_00_001",
+      "source": "（ディアマントには遠く及ばなかった……。\nこれでは、共演なんて夢のまた夢だ……）",
+      "target": "(We weren't even close to Diamant… Sharing\na stage with them is just a pipe dream…)",
+      "status": "translated",
+      "source_hash": 860930373,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_GameOver_03_0004_00",
+      "key": "CM_GameOver_03_0004_00_002",
+      "source": "（そして……俺の不安は的中した……）",
+      "target": "(And then… my worst fears came true…)",
+      "status": "translated",
+      "source_hash": 623809038,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_GameOver_03_0004_00",
+      "key": "CM_GameOver_03_0004_00_003",
+      "source": "（年末の『クリスタルウィンター』で結果を出せず、\nルミナスの『スターリットシーズン』は終了した）",
+      "target": "(We fell short at the year-end Crystal Winter,\nand LUMINOUS's Starlit Season came to an end.)",
+      "status": "translated",
+      "source_hash": 3443010427,
+      "speaker": "P"
+    }
+  ]
+}

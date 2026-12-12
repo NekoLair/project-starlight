@@ -1,0 +1,1400 @@
+{
+  "schema_version": 1,
+  "category": "out_md_tasks_02",
+  "description": "Out_MD.locres [tasks] part 2/3 (174 entries, 174 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_09",
+      "source": "<Col_sys>スコアアップ★★★</>習得<col_sys>{8}</>人で\r\nLv<col_sys>{6}</>平日ステージ<col_sys>{1}</>回",
+      "target": "<Col_sys>Score Up ★★★</>: <col_sys>{8}</>+ idols\r\nLv<col_sys>{6}</> Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 797889757
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_10",
+      "source": "<Col_sys>思い出ドライブ DUO</>使用\r\nLv<col_sys>{6}</>平日ステージ<col_sys>{1}</>回",
+      "target": "Use <Col_sys>Memory Drive DUO</>\r\nLv<col_sys>{6}</> Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 2653723593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_11",
+      "source": "<Col_sys>思い出ドライブTRIO</>使用\r\nLv<col_sys>{6}</>平日ステージ<col_sys>{1}</>回",
+      "target": "Use <Col_sys>Memory Drive TRIO</>\r\nLv<col_sys>{6}</> Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 647036076
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_12",
+      "source": "<Col_sys>思い出ドライブQUARTET</>\r\nLv<col_sys>{6}</>平日ステージ<col_sys>{1}</>回",
+      "target": "Use <Col_sys>Memory Drive QUARTET</>\r\nLv<col_sys>{6}</> Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 874861378
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_13",
+      "source": "<Col_sys>ユニゾンチャージ</>使用\r\nLv<col_sys>{6}</>平日ステージ<col_sys>{1}</>回",
+      "target": "Use <Col_sys>Unison Charge</>\r\nLv<col_sys>{6}</> Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 2358850599
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_14",
+      "source": "<Col_sys>ユニゾンカウンター</>使用\r\nLv<col_sys>{6}</>平日フェス<col_sys>{1}</>回",
+      "target": "Use <Col_sys>Unison Counter</>\r\nLv<col_sys>{6}</> Weekday Fes x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 290327710
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_15",
+      "source": "<col_sys>クライマックスアピール</>使用\r\nLv<col_sys>{6}</>平日ステージ<col_sys>{1}</>回",
+      "target": "Use <col_sys>Climax Appeal</>\r\nLv<col_sys>{6}</> Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 2851236859
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_16",
+      "source": "アカデミーのユニゾンアピールで\r\nLv<col_sys>{6}</>平日ステージ<col_sys>{1}</>回",
+      "target": "With Academy Unison Appeal\r\nLv<col_sys>{6}</> Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 3142042645
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_17",
+      "source": "ステージLv<col_sys>{6}</>以上の\r\n平日ステージ<col_sys>{1}</>回",
+      "target": "Stage Lv<col_sys>{6}</> or higher\r\nWeekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 66823024
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_18",
+      "source": "ルミナスのメンバーが習得した\r\nスキル総数<col_sys>{1}</>個",
+      "target": "Skills learned by LUMINOUS:\r\n<col_sys>{1}</> total",
+      "status": "translated",
+      "source_hash": 1536733990
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_19",
+      "source": "クライマックスアピール<col_sys>{1}</>個",
+      "target": "Climax Appeals: <col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 3810841667
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_20",
+      "source": "Lv<col_sys>{4}</>以上の\r\nユニゾンアピール<col_sys>{1}</>個",
+      "target": "Lv<col_sys>{4}</> or higher\r\nUnison Appeals: <col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 279157802
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_21",
+      "source": "アカデミー習得のLv<col_sys>{4}</>以上\r\nユニゾンアピール<col_sys>{1}</>個",
+      "target": "Academy Lv<col_sys>{4}</>+\r\nUnison Appeal: <col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 2820668239
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_22",
+      "source": "難易度<col_sys>BEGINNER</>全レッスン\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: All Lessons\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3131724961
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_23",
+      "source": "難易度<col_sys>BEGINNER</>全レッスン\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: All Lessons\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 35009476
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_24",
+      "source": "難易度<col_sys>BEGINNER</>全レッスン\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: All Lessons\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2680228733
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_25",
+      "source": "難易度<col_sys>BEGINNER</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 662531096
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_26",
+      "source": "難易度<col_sys>BEGINNER</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 902349814
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_27",
+      "source": "難易度<col_sys>BEGINNER</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2373231763
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_28",
+      "source": "難易度<col_sys>BEGINNER</><col_Da>Da.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3575100613
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_29",
+      "source": "難易度<col_sys>BEGINNER</><col_Da>Da.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1839977376
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_30",
+      "source": "難易度<col_sys>BEGINNER</><col_Da>Da.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3691617460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_31",
+      "source": "難易度<col_sys>BEGINNER</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1689648081
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_32",
+      "source": "難易度<col_sys>BEGINNER</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1979733055
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_33",
+      "source": "難易度<col_sys>BEGINNER</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3468440410
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_34",
+      "source": "難易度<col_sys>REGULAR</>レッスン\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: Lessons\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1399524323
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_35",
+      "source": "難易度<col_sys>REGULAR</>レッスン\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: Lessons\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3956763782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_36",
+      "source": "難易度<col_sys>REGULAR</>レッスン\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: Lessons\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4183999336
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_37",
+      "source": "難易度<col_sys>REGULAR</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1105110029
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_38",
+      "source": "難易度<col_sys>REGULAR</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 431862875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_39",
+      "source": "難易度<col_sys>REGULAR</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2701251390
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_40",
+      "source": "難易度<col_sys>REGULAR</><col_Da>Da.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3603731885
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_41",
+      "source": "難易度<col_sys>REGULAR</><col_Da>Da.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1852895944
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_42",
+      "source": "難易度<col_sys>REGULAR</><col_Da>Da.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2093309222
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_43",
+      "source": "難易度<col_sys>REGULAR</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3296279107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_44",
+      "source": "難易度<col_sys>REGULAR</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1504576250
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_45",
+      "source": "難易度<col_sys>REGULAR</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3776079263
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_46",
+      "source": "難易度<col_sys>EXPERT</>レッスン\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: Lessons\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4087859825
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_47",
+      "source": "難易度<col_sys>EXPERT</>レッスン\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: Lessons\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1260104980
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_48",
+      "source": "難易度<col_sys>EXPERT</>レッスン\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: Lessons\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 326679874
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_49",
+      "source": "難易度<col_sys>EXPERT</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2881804839
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_50",
+      "source": "難易度<col_sys>EXPERT</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 442930483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_51",
+      "source": "難易度<col_sys>EXPERT</><col_Vo>Vo.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vo>Vo. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2732257878
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_52",
+      "source": "難易度<col_sys>EXPERT</><col_Da>Da.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2960088504
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_53",
+      "source": "難易度<col_sys>EXPERT</><col_Da>Da.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 148060893
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_54",
+      "source": "難易度<col_sys>EXPERT</><col_Da>Da.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Da>Da. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2500067940
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_55",
+      "source": "難易度<col_sys>EXPERT</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>NORMAL</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>NORMAL</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 767059201
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_56",
+      "source": "難易度<col_sys>EXPERT</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>GOOD</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>GOOD</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1057868527
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_57",
+      "source": "難易度<col_sys>EXPERT</><col_Vi>Vi.レッスン</>\r\n結果<col_sys>PERFECT</><col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vi>Vi. Lesson</>\r\nResult <col_sys>PERFECT</>: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2276568458
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_58",
+      "source": "難易度<col_sys>BEGINNER</>全レッスン\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: All Lessons\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3755130332
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_59",
+      "source": "難易度<col_sys>BEGINNER</><col_Vo>Vo.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vo>Vo. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1735318201
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_60",
+      "source": "難易度<col_sys>BEGINNER</><col_Da>Da.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Da>Da. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2498335440
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_61",
+      "source": "難易度<col_sys>BEGINNER</><col_Vi>Vi.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>BEGINNER</>: <col_Vi>Vi. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 743830965
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_62",
+      "source": "難易度<col_sys>REGULAR</>レッスン\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: Lessons\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1054890587
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_63",
+      "source": "難易度<col_sys>REGULAR</><col_Vo>Vo.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vo>Vo. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2254191934
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_64",
+      "source": "難易度<col_sys>REGULAR</><col_Da>Da.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Da>Da. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 462095751
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_65",
+      "source": "難易度<col_sys>REGULAR</><col_Vi>Vi.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>REGULAR</>: <col_Vi>Vi. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2738316002
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_66",
+      "source": "難易度<col_sys>EXPERT</>レッスン\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: Lessons\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2978139404
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_67",
+      "source": "難易度<col_sys>EXPERT</><col_Vo>Vo.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vo>Vo. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 155101801
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_68",
+      "source": "難易度<col_sys>EXPERT</><col_Da>Da.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Da>Da. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1365097023
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_69",
+      "source": "難易度<col_sys>EXPERT</><col_Vi>Vi.レッスン</>\r\nコンプリート<col_sys>{1}</>回",
+      "target": "<col_sys>EXPERT</>: <col_Vi>Vi. Lesson</>\r\nComplete: <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3923893594
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_70",
+      "source": "<col_sys>{8}</>チェイン以上で\r\nLv<col_sys>{6}</>以上の平日ステージ<col_sys>{1}</>回",
+      "target": "<col_sys>{8}</>+ Chains\r\nLv<col_sys>{6}</>+ Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 1480823374
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_71",
+      "source": "BAD回数<col_sys>{8}</>以下での\r\nLv<col_sys>{6}</>以上の平日ステージ<col_sys>{1}</>回",
+      "target": "<col_sys>{8}</> or fewer BADs\r\nLv<col_sys>{6}</>+ Weekday Stage x<col_sys>{1}</>",
+      "status": "translated",
+      "source_hash": 3774870827
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_72",
+      "source": "ランキング『ライブ』の\r\nスコア獲得<col_sys>{8}</>以上",
+      "target": "Ranking \"Live\":\r\nScore <col_sys>{8}</> or higher",
+      "status": "translated",
+      "source_hash": 4064959173
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_73",
+      "source": "ランキング『メドレー』の\r\nスコア獲得<col_sys>{8}</>以上",
+      "target": "Ranking \"Medley\":\r\nScore <col_sys>{8}</> or higher",
+      "status": "translated",
+      "source_hash": 1257651616
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_74",
+      "source": "<Col_sys>思い出ドライブ DUO</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Memory Drive DUO</> learned by\r\n<col_sys>{1}</>+ LUMINOUS members",
+      "status": "translated",
+      "source_hash": 3609265433
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_75",
+      "source": "<Col_sys>思い出ドライブ TRIO</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Memory Drive TRIO</> learned by\r\n<col_sys>{1}</>+ LUMINOUS members",
+      "status": "translated",
+      "source_hash": 1872585340
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_76",
+      "source": "<Col_sys>思い出ドライブ QUARTET</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Memory Drive QUARTET</>:\r\n<col_sys>{1}</>+ LUMINOUS idols",
+      "status": "translated",
+      "source_hash": 2099826066
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_77",
+      "source": "<Col_sys>思い出ドライブ QUINTET</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Memory Drive QUINTET</>:\r\n<col_sys>{1}</>+ LUMINOUS idols",
+      "status": "translated",
+      "source_hash": 3314854647
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_78",
+      "source": "<Col_sys>ユニゾンチャージ</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Unison Charge</> learned by\r\n<col_sys>{1}</>+ LUMINOUS members",
+      "status": "translated",
+      "source_hash": 2650258081
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_79",
+      "source": "<Col_sys>ユニゾンカウンター</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Unison Counter</> learned by\r\n<col_sys>{1}</>+ LUMINOUS members",
+      "status": "translated",
+      "source_hash": 625728964
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_80",
+      "source": "<Col_sys>スコアアップ★</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Score Up ★</> learned by\r\n<col_sys>{1}</>+ LUMINOUS members",
+      "status": "translated",
+      "source_hash": 2170781922
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_81",
+      "source": "<Col_sys>スコアアップ★★</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Score Up ★★</> learned by\r\n<col_sys>{1}</>+ LUMINOUS members",
+      "status": "translated",
+      "source_hash": 970975111
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleList_82",
+      "source": "<Col_sys>スコアアップ★★★</>習得\r\nルミナスのメンバー<col_sys>{1}</>人以上",
+      "target": "<Col_sys>Score Up ★★★</> learned by\r\n<col_sys>{1}</>+ LUMINOUS members",
+      "status": "translated",
+      "source_hash": 728385641
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_01",
+      "source": "ユニットLv<col_sys>{7}</>以上の<col_sys>{8}</>人以上のユニットで\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "With a unit of <col_sys>{8}</>+ idols at Unit Lv<col_sys>{7}</>+:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1049670006
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_02",
+      "source": "ユニットLv<col_sys>{7}</>以上の<col_sys>{8}</>人以上のユニット3組で、\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "With 3 units of <col_sys>{8}</>+ idols at Unit Lv<col_sys>{7}</>+:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 740630168
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_03",
+      "source": "<col_sys>Vo.Da.Vi.パラメータ</>が全て<col_sys>{3}</>以上となる\r\nアイドルが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ idols with all\r\n<col_sys>Vo.Da.Vi. parameters</> at <col_sys>{3}</> or higher",
+      "status": "translated",
+      "source_hash": 2493086205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_04",
+      "source": "<Col_Vo>Vo.パラメータが</><col_sys>{3}</>以上となるアイドルが<col_sys>{1}</>人以上いる",
+      "target": "<Col_Vo>Vo. parameter</> at <col_sys>{3}</> or higher: <col_sys>{1}</>+ idols",
+      "status": "translated",
+      "source_hash": 156123460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_05",
+      "source": "<Col_Da>Da.パラメータが</><col_sys>{3}</>以上となるアイドルが<col_sys>{1}</>人以上いる",
+      "target": "<Col_Da>Da. parameter</> at <col_sys>{3}</> or higher: <col_sys>{1}</>+ idols",
+      "status": "translated",
+      "source_hash": 2985436705
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_06",
+      "source": "<Col_Vi>Vi.パラメータが</><col_sys>{3}</>以上となるアイドルが<col_sys>{1}</>人以上いる",
+      "target": "<Col_Vi>Vi. parameter</> at <col_sys>{3}</> or higher: <col_sys>{1}</>+ idols",
+      "status": "translated",
+      "source_hash": 2739374543
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_07",
+      "source": "スキル<Col_sys>『スコアアップ★』</>を習得したアイドル<col_sys>{8}</>人以上で\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "With <col_sys>{8}</>+ idols who learned <Col_sys>\"Score Up ★\"</>:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 469495466
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_08",
+      "source": "スキル<Col_sys>『スコアアップ★★』</>を習得したアイドル<col_sys>{8}</>人以上で\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "With <col_sys>{8}</>+ idols who learned <Col_sys>\"Score Up ★★\"</>:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1134100220
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_09",
+      "source": "スキル<Col_sys>『スコアアップ★★★』</>を習得したアイドル<col_sys>{8}</>人以上で\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "With <col_sys>{8}</>+ idols who learned <Col_sys>\"Score Up ★★★\"</>:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4213479833
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_10",
+      "source": "スキル<Col_sys>『思い出ドライブ DUO』</>以上を使用して\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Using <Col_sys>\"Memory Drive DUO\"</> or higher:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1250350733
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_100",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3163068314
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_101",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 70578431
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_102",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 377577233
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_103",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2923247732
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_104",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 870973645
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_105",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2337695656
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_106",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2581841990
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_107",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 559918883
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_108",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2034024309
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_109",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3246446608
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_11",
+      "source": "スキル<Col_sys>『思い出ドライブ TRIO』</>以上を使用して\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Using <Col_sys>\"Memory Drive TRIO\"</> or higher:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4063932904
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_110",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1881315076
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_111",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3365859425
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_112",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3660275599
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_113",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1654077674
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_114",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4282384467
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_115",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1207723830
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_116",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1430898904
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_117",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3992301501
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_118",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3046555627
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_119",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 220911758
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_12",
+      "source": "スキル<Col_sys>『思い出ドライブ QUARTET』</>以上を使用して\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Using <Col_sys>\"Memory Drive QUARTET\"</> or higher:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3767475718
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_120",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4272787687
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_121",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1175582594
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_122",
+      "source": "スキル<Col_sys>『思い出ドライブDUO』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Memory Drive DUO\"</>",
+      "status": "translated",
+      "source_hash": 1420056684
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_123",
+      "source": "スキル<Col_sys>『思い出ドライブTRIO』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Memory Drive TRIO\"</>",
+      "status": "translated",
+      "source_hash": 3961011977
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_124",
+      "source": "スキル<Col_sys>『思い出ドライブQUARTET』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Memory Drive QUARTET\"</>",
+      "status": "translated",
+      "source_hash": 1909393328
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_125",
+      "source": "スキル<Col_sys>『思い出ドライブQUINTET』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Memory Drive QUINTET\"</>",
+      "status": "translated",
+      "source_hash": 3379781845
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_126",
+      "source": "スキル<Col_sys>『ユニゾンチャージ』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Unison Charge\"</>",
+      "status": "translated",
+      "source_hash": 3687239483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_127",
+      "source": "スキル<Col_sys>『ユニゾンカウンター』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Unison Counter\"</>",
+      "status": "translated",
+      "source_hash": 1668982878
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_128",
+      "source": "スキル<Col_sys>『スコアアップ★』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Score Up ★\"</>",
+      "status": "translated",
+      "source_hash": 991541256
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_129",
+      "source": "スキル<Col_sys>『スコアアップ★★』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Score Up ★★\"</>",
+      "status": "translated",
+      "source_hash": 2208685933
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_13",
+      "source": "スキル<Col_sys>『ユニゾンチャージ』</>を使用して\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Using <Col_sys>\"Unison Charge\"</>:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1479768419
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_130",
+      "source": "スキル<Col_sys>『スコアアップ★★★』</>を習得した\r\nルミナスのメンバーが<col_sys>{1}</>人以上いる",
+      "target": "Have <col_sys>{1}</>+ LUMINOUS members\r\nwho learned <Col_sys>\"Score Up ★★★\"</>",
+      "status": "translated",
+      "source_hash": 839356537
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_14",
+      "source": "スキル<Col_sys>『ユニゾンカウンター』</>を使用して\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Using <Col_sys>\"Unison Counter\"</>:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3320070618
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_15",
+      "source": "<Col_sys>クライマックスアピール</>を使用して\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Using <Col_sys>Climax Appeal</>:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2102929087
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_16",
+      "source": "<Col_sys>ユニゾンアカデミーで習得したユニゾンアピール</>を使用して\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Using a <Col_sys>Unison Appeal learned at Unison Academy</>:\r\nClear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1877838161
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_17",
+      "source": "ステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Clear Lv<col_sys>{6}</>+ Weekday Stages <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3612470836
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_18",
+      "source": "ルミナスのメンバーが習得したスキル総数を<col_sys>{1}</>個以上にする",
+      "target": "Have LUMINOUS members learn <col_sys>{1}</>+ skills total",
+      "status": "translated",
+      "source_hash": 2402483810
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_19",
+      "source": "クライマックスアピールを<col_sys>{1}</>個以上にする",
+      "target": "Have <col_sys>{1}</>+ Climax Appeals",
+      "status": "translated",
+      "source_hash": 932092167
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_20",
+      "source": "Lv<col_sys>{4}</>以上のユニゾンアピールを<col_sys>{1}</>個以上にする",
+      "target": "Have <col_sys>{1}</>+ Unison Appeals at Lv<col_sys>{4}</>+",
+      "status": "translated",
+      "source_hash": 3288977774
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_21",
+      "source": "ユニゾンアカデミーで習得した\r\nLv<col_sys>{4}</>以上のユニゾンアピールを<col_sys>{1}</>個以上にする",
+      "target": "Have <col_sys>{1}</>+ Unison Appeals learned at Unison Academy\r\nat Lv<col_sys>{4}</>+",
+      "status": "translated",
+      "source_hash": 2092283403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_22",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1845500389
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_23",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3602677376
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_24",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1265321529
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_25",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 4090962268
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_26",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3781332658
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_27",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1507781079
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_28",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 29227393
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_29",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3103891172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_30",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 144953840
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_31",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2954868373
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_32",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2729056635
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_33",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 437681694
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_34",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2277590695
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_35",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1065165250
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_36",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 768118316
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_37",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2507467081
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_38",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3440900383
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_39",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1974181498
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_40",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 40294633
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_41",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3134898060
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_42",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2825850978
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_43",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 282294023
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_44",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2365870014
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_45",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 901261531
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_46",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 655198005
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_47",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2679234640
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_48",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3352489990
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_49",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2137954147
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_50",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3469531255
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_51",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1987100434
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_52",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1690636540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_53",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3698947993
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_54",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1101942560
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_55",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>NORMAL</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 4178716741
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_56",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>GOOD</>+, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3953625003
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_57",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nwith Result <col_sys>PERFECT</>, <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1394335950
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_58",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 192475288
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_59",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3016005629
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_60",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1078189972
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_61",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>BEGINNER</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 4177508593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_62",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3930724127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_63",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1391882362
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_64",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3475065027
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_65",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>REGULAR</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2006790054
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_66",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear any Lesson at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1697153096
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_67",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vo>Vo.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vo>Vo. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 3717523245
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_68",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Da>Da.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Da>Da. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 2247620475
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_69",
+      "source": "難易度<col_sys>EXPERT</>以上の<col_Vi>Vi.レッスン</>を\r\nコンプリートで<col_sys>{1}</>回クリア※オートレッスンは含まない",
+      "target": "Clear <col_Vi>Vi. Lesson</> at Difficulty <col_sys>EXPERT</>+\r\nEarn a Complete <col_sys>{1}</> times (no Auto Lessons)",
+      "status": "translated",
+      "source_hash": 1028362270
+    }
+  ]
+}

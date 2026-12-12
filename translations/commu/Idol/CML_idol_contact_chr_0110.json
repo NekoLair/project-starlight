@@ -1,0 +1,2419 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0110",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0110 (268 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_001",
+      "source": "（伊織が雑誌を読んでいるみたいだ……。\n声をかけてみよう）",
+      "target": "(Looks like Iori is reading a magazine…\nI'll go talk to her.)",
+      "status": "translated",
+      "source_hash": 4187725947,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_002",
+      "source": "伊織、何を読んでいるんだ？",
+      "target": "What are you reading, Iori?",
+      "status": "translated",
+      "source_hash": 3690645688,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_003",
+      "source": "ん、これ？　海外の情報雑誌よ。スーパーアイドルの\n伊織ちゃんは、忙しくてロクに海外旅行も出来ないの",
+      "target": "Hm, this? A foreign travel magazine. Super\nidol Iori-chan's too busy to travel abroad.",
+      "status": "translated",
+      "source_hash": 764947524,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_004",
+      "source": "だからせめて、\n雑誌を見ながら旅行の想像しているのよ",
+      "target": "So the least I can do is flip through this\nand imagine going on a trip.",
+      "status": "translated",
+      "source_hash": 922302480,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_005",
+      "source": "そうだな、伊織も頑張ってるし、\nどこか旅行に行けるといいな……",
+      "target": "Yeah, you've been working hard, Iori. It'd be\nnice if you could take a trip somewhere…",
+      "status": "translated",
+      "source_hash": 3475832355,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_006",
+      "source": "（伊織が海外旅行と言ったら……）",
+      "target": "(Speaking of Iori going on an overseas trip…)",
+      "status": "translated",
+      "source_hash": 3634707800,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_007",
+      "source": "ヨーロッパ",
+      "target": "Europe",
+      "status": "translated",
+      "source_hash": 330959636,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_008",
+      "source": "ハワイ",
+      "target": "Hawaii",
+      "status": "translated",
+      "source_hash": 1702769487,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_009",
+      "source": "温泉",
+      "target": "Hot springs",
+      "status": "translated",
+      "source_hash": 303694436,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_010",
+      "source": "伊織は、ヨーロッパの街並みとか似合いそうだな！",
+      "target": "I feel like European streets\nwould really suit you, Iori!",
+      "status": "translated",
+      "source_hash": 1754873198,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_011",
+      "source": "いい場所を選んだわね！　ふふ、ヨーロッパは、\n超絶美少女伊織ちゃんにぴったりね♪",
+      "target": "Great pick! Hehe, Europe really is the perfect\nmatch for stunningly gorgeous Iori-chan♪",
+      "status": "translated",
+      "source_hash": 395065191,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_012",
+      "source": "芸能人と言ったら……ハワイか！",
+      "target": "When you think of celebrities… Hawaii, maybe?!",
+      "status": "translated",
+      "source_hash": 724644444,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_013",
+      "source": "たまにはハワイもよさそうね。子どもの頃は、\n毎年行ってたけど……最近行ってないものね",
+      "target": "Hawaii sounds nice for a change. I went\nevery year as a kid, but not lately.",
+      "status": "translated",
+      "source_hash": 3421272311,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_014",
+      "source": "遠出するほどの暇がないなら、\n近場の温泉にでも入って、気分転換するのはどうかな",
+      "target": "If you don't have time to go far, how about a\nquick change of pace at a nearby hot spring?",
+      "status": "translated",
+      "source_hash": 658670068,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_015",
+      "source": "あのね、旅行に行きたいって話だったでしょ？\n温泉というか、スパで気分転換は悪くない発想だけど",
+      "target": "Excuse me, we were talking travel, right?\nThough a spa isn't a bad idea, I suppose.",
+      "status": "translated",
+      "source_hash": 269761926,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_016",
+      "source": "よし！　ルミナスが無事目標を達成したら、\nみんなで慰安旅行に行こう！",
+      "target": "Alright! Once LUMINOUS hits our goal,\nlet's all go on a company trip together!",
+      "status": "translated",
+      "source_hash": 565232085,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_01_017",
+      "source": "あら、うちの事務所にそんな予算があるの？\nでも、楽しみにしておくわね♪",
+      "target": "Oh my, does our agency even have the budget\nfor that? Still, I'll hold you to it♪",
+      "status": "translated",
+      "source_hash": 4006576403,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_001",
+      "source": "（伊織とふたりで、伊織中心のミニライブの\n打ち合わせをしている……）",
+      "target": "(Iori and I are having a meeting about\na mini-live centered around her…)",
+      "status": "translated",
+      "source_hash": 1779773872,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_002",
+      "source": "よし、大体セットリストは決まったな。\n他に決めておくことは……と",
+      "target": "Alright, the setlist is mostly decided.\nNow, what else do we need to settle…",
+      "status": "translated",
+      "source_hash": 3736629900,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_003",
+      "source": "ねぇ、このスーパーアイドル伊織ちゃんが\nもっと輝くアイディアって、ないのかしら？",
+      "target": "Hey, don't you have any ideas to make super idol\nIori-chan shine even brighter?",
+      "status": "translated",
+      "source_hash": 1652251094,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_004",
+      "source": "もっと輝くアイディア……か。\n勿論、歌以外でってことだよな？",
+      "target": "Ideas to make you shine brighter, huh…\nBesides the singing itself, of course?",
+      "status": "translated",
+      "source_hash": 3819141763,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_005",
+      "source": "もちろん！　せっかくだもの、\nファンが驚くようなことじゃなきゃ！",
+      "target": "Obviously! If we're doing this, it has to be\nsomething that'll blow the fans away!",
+      "status": "translated",
+      "source_hash": 146865256,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_006",
+      "source": "（ファンが驚くような演出のアイディア……か）",
+      "target": "(Stage direction ideas to\nblow the fans away, huh…)",
+      "status": "translated",
+      "source_hash": 1643653092,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_007",
+      "source": "ワイヤーアクション",
+      "target": "Wirework stunts",
+      "status": "translated",
+      "source_hash": 2585399668,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_008",
+      "source": "光り輝くステージ",
+      "target": "A dazzlingly lit stage",
+      "status": "translated",
+      "source_hash": 876034341,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_009",
+      "source": "ステージからダイブ",
+      "target": "Stage dive",
+      "status": "translated",
+      "source_hash": 932154034,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_010",
+      "source": "そうだな、思い切ってワイヤーアクション！\n……なんてどうだ？",
+      "target": "Let's see… how about going bold with some\nwirework stunts?",
+      "status": "translated",
+      "source_hash": 4130131272,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_011",
+      "source": "天使のように舞い降りる伊織ちゃんってことね！\nにひひっ♪　私にピッタリのアイディアじゃない",
+      "target": "So Iori-chan descends from above like an angel!\nHeheh♪ Now that's an idea worthy of me!",
+      "status": "translated",
+      "source_hash": 748103764,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_012",
+      "source": "ステージのライティングを派手にして\n光り輝くステージっていうのはどうだ？",
+      "target": "What if we crank up the stage lighting and make\nthe whole stage dazzle?",
+      "status": "translated",
+      "source_hash": 3786695141,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_013",
+      "source": "ふぅん……悪くはないわね。でもそれって\n私じゃなくて、ステージが目立ちそうじゃない？",
+      "target": "Hmm… Not bad. Still, wouldn't that\nmake the stage stand out more than me?",
+      "status": "translated",
+      "source_hash": 2124367697,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_014",
+      "source": "ステージから客席にダイブ！\nなんてのはどうだ？　危ないか……",
+      "target": "How about a stage dive right into the crowd?!\n…Okay, maybe too dangerous.",
+      "status": "translated",
+      "source_hash": 1693069684,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_015",
+      "source": "そ、それは……客席に直接落ちるの？\nちょっと怖いわね……。怪我しそうだし……",
+      "target": "W-Wait… drop straight into the crowd?!\nThat's scary… Someone could get hurt…",
+      "status": "translated",
+      "source_hash": 2070965607,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_016",
+      "source": "まあ、まだミニライブまでには時間もあるし、\n急いで決める必要はないよ。一緒に考えていこう",
+      "target": "We still have time before the mini-live,\nso no rush. Let's figure it out together.",
+      "status": "translated",
+      "source_hash": 3249559018,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_017",
+      "source": "そうね、大事なライブだもの。私も考えてみるから、\nもっといい案があったら、すぐに連絡してくれる？",
+      "target": "True, it's an important live show. I'll\nthink too—tell me if you get a better idea.",
+      "status": "translated",
+      "source_hash": 4100725133,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_02_018",
+      "source": "ああ、もちろん！\nいいライブにしような",
+      "target": "Yeah, of course!\nLet's make it a great live show.",
+      "status": "translated",
+      "source_hash": 1537499081,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_001",
+      "source": "（ん……？　伊織が何か見てるな。\n声をかけてみよう）",
+      "target": "(Hm…? Looks like Iori's staring at something.\nI'll go check on her.)",
+      "status": "translated",
+      "source_hash": 149048749,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_002",
+      "source": "伊織、何を見てるんだ……？\nって、杏が置いていったぬいぐるみか",
+      "target": "What are you looking at, Iori…?\nOh, is that the plushie Anzu left behind?",
+      "status": "translated",
+      "source_hash": 3488271721,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_003",
+      "source": "そうよ。でも、ぬいぐるみっていうより、\n杏のことね。……なんだかアレに似てるな、って",
+      "target": "Yeah. Though I was thinking about Anzu, not the\nplushie. …She kinda reminds me of someone.",
+      "status": "translated",
+      "source_hash": 871834367,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_004",
+      "source": "（アレ……？　杏に似ているのって言えば……）",
+      "target": "(Someone…? Who could Anzu remind her of…?)",
+      "status": "translated",
+      "source_hash": 717135215,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_005",
+      "source": "美希",
+      "target": "Miki",
+      "status": "translated",
+      "source_hash": 356996161,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_006",
+      "source": "俺",
+      "target": "Me",
+      "status": "translated",
+      "source_hash": 3009012514,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_007",
+      "source": "伊織",
+      "target": "Iori",
+      "status": "translated",
+      "source_hash": 1554062238,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_008",
+      "source": "杏が似てるって、もしかして美希、か？\nふたりとも昼寝が好きだしな",
+      "target": "Who Anzu reminds you of… Could it be Miki?\nThey both love taking naps, after all.",
+      "status": "translated",
+      "source_hash": 1976101936,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_009",
+      "source": "あら、正解よ♪　\n美希と杏って、ちょっと似てるわよね",
+      "target": "Oh, bingo♪ Miki and Anzu really\nare a bit alike, aren't they?",
+      "status": "translated",
+      "source_hash": 1420774168,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_010",
+      "source": "杏が似てるっていうのは……俺、なんてな！",
+      "target": "The one Anzu reminds you of is… me, maybe?!",
+      "status": "translated",
+      "source_hash": 2801375362,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_011",
+      "source": "ああ、アンタも普段ボーっとしているのに、やる時は\nやる……って、違うわよ、美希のことを話してるの！",
+      "target": "You space out normally, yet come through\nwhen it counts… Wait, I meant Miki!",
+      "status": "translated",
+      "source_hash": 3945699791,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_012",
+      "source": "杏が似てるのは……、ああ、伊織か！",
+      "target": "Who Anzu reminds you of… Oh, it's you, Iori!",
+      "status": "translated",
+      "source_hash": 2353439630,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_013",
+      "source": "どうして伊織ちゃんになるのよ！\n私が話してるのは、美希のこと！",
+      "target": "How on earth did you get Iori-chan from that?!\nI'm talking about Miki!",
+      "status": "translated",
+      "source_hash": 1619211786,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_014",
+      "source": "伊織もうさぎのぬいぐるみを持っているから、\n杏のぬいぐるみが欲しいのかと思ったよ",
+      "target": "Since you have a bunny plushie too, I thought\nmaybe you wanted Anzu's plushie.",
+      "status": "translated",
+      "source_hash": 3479143040,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_015",
+      "source": "そんなわけないでしょ。美希と杏って、ステージでは\nしっかりアイドルなところが、似てるって思ったの",
+      "target": "As if! I meant how Miki and Anzu both switch\ngears and act like true idols on stage.",
+      "status": "translated",
+      "source_hash": 3787401879,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_016",
+      "source": "はは、確かにな。それなら、伊織と杏も\nいいコンビになるってことだな！",
+      "target": "Haha, that's true. Then that means you and Anzu\nwould make a great duo too!",
+      "status": "translated",
+      "source_hash": 2697230852,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_03_017",
+      "source": "そんなの……私の面倒が増えるだけじゃない。\nま、別にいいんだけど……！",
+      "target": "Like heck… That'd just mean more trouble for\nme to deal with. Well, not that I'd mind…!",
+      "status": "translated",
+      "source_hash": 2288995008,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_001",
+      "source": "（今日は伊織と街に買い物に出ている）",
+      "target": "(I'm out shopping in town with Iori today.)",
+      "status": "translated",
+      "source_hash": 3420861571,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_002",
+      "source": "お、ここ、小学生の『将来の夢』の絵を\n展示し始めたのか。たくさんあるな",
+      "target": "Oh, they put up elementary schoolers'\n\"Future Dream\" drawings. So many of them.",
+      "status": "translated",
+      "source_hash": 1892316979,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_003",
+      "source": "ふふ、いろんな将来の夢があるのね。そういえば\nアンタって子どもの頃、何になりたかったの？",
+      "target": "Hehe, so many different dreams. Come to think of\nit, what did you want to be when you were a kid?",
+      "status": "translated",
+      "source_hash": 4175514713,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_004",
+      "source": "子どもの頃の夢か。\nよく覚えていないなぁ……なんだったかな",
+      "target": "My childhood dream, huh?\nI don't really remember… What was it again?",
+      "status": "translated",
+      "source_hash": 3948756902,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_005",
+      "source": "（伊織の子どもの頃の夢って、なんだろう？）",
+      "target": "(I wonder what Iori's childhood dream was?)",
+      "status": "translated",
+      "source_hash": 854532895,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_006",
+      "source": "普通の女の子",
+      "target": "An ordinary girl",
+      "status": "translated",
+      "source_hash": 2386271458,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_007",
+      "source": "お姫様",
+      "target": "A princess",
+      "status": "translated",
+      "source_hash": 1174021736,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_008",
+      "source": "水瀬グループ総帥",
+      "target": "Head of the Minase Group",
+      "status": "translated",
+      "source_hash": 3453177830,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_009",
+      "source": "伊織の子どもの頃の夢は、普通の女の子に\nなりたい！　……とかだったりしたのか？",
+      "target": "Was your childhood dream to be an ordinary girl\nor something like that, Iori?",
+      "status": "translated",
+      "source_hash": 4056445280,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_010",
+      "source": "まぁ、そんな時もあったかもね……\n私が恵まれた環境だってことくらい、分かってたし",
+      "target": "Well, maybe I felt like that sometimes…\nI always knew how privileged my upbringing was.",
+      "status": "translated",
+      "source_hash": 2995206470,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_011",
+      "source": "伊織の子どもの頃の夢は、お姫様とかか？\nすごく似合いそうだけど……",
+      "target": "Was your childhood dream to be a princess, Iori?\nIt feels like it'd suit you really well…",
+      "status": "translated",
+      "source_hash": 1245445722,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_012",
+      "source": "ふふん。これだけ超絶美少女なんだから、\nお姫様なんて、似合って当然でしょ？",
+      "target": "Hmph. When you're this gorgeous, being a\nprincess comes naturally, wouldn't you say?",
+      "status": "translated",
+      "source_hash": 763622412,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_013",
+      "source": "伊織の子どもの頃の夢……それは、\n水瀬グループの総帥！　だったりしないか？",
+      "target": "Your childhood dream… Was it to become\nhead of the Minase Group, by any chance?",
+      "status": "translated",
+      "source_hash": 3446421911,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_014",
+      "source": "しないけど？　まだそんな大きな夢は\n持ってなかったわよ。……子どもだったから",
+      "target": "No way! I didn't have dreams that huge\nback then. …I was just a kid, after all.",
+      "status": "translated",
+      "source_hash": 1567203187,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_015",
+      "source": "そうか。でも今の伊織は、トップアイドル……。\nいつ頃から、アイドルになろうと思ってたんだ？",
+      "target": "I see. Yet now you're a top idol…\nWhen did you start wanting to become an idol?",
+      "status": "translated",
+      "source_hash": 4177190635,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_016",
+      "source": "それは……いつだっていいじゃないの。\n気がついたらもう、私はアイドルになってたわ",
+      "target": "What does it matter when? Before I even\nrealized it, I was already an idol.",
+      "status": "translated",
+      "source_hash": 378270860,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_017",
+      "source": "そうなのか……俺もいつの間にか、みんなを\n輝かせたいって思って、今の仕事を選んでたよ",
+      "target": "Really… Come to think of it, I chose this\njob because I wanted to help you all shine.",
+      "status": "translated",
+      "source_hash": 3749298148,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_04_018",
+      "source": "なら伊織ちゃんはもちろん、ルミナスを更に輝かせて\nちょうだいね。アンタならできるでしょ、にひひっ♪",
+      "target": "Then make LUMINOUS—and Iori-chan, of course—\nshine even brighter! You can do it, right?♪",
+      "status": "translated",
+      "source_hash": 1913244115,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_001",
+      "source": "（仕事帰り、お祭りの屋台通りのそばを通った）",
+      "target": "(On the way home from work, we passed a street\nlined with festival food stalls.)",
+      "status": "translated",
+      "source_hash": 1530398418,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_002",
+      "source": "あ、今日がお祭りだったのか。提灯とか出てたから、\n近いとは思ってたが……しかし、人がたくさんいるな",
+      "target": "Oh, the festival's today? I saw lanterns up\nand figured it was soon… Sure is packed.",
+      "status": "translated",
+      "source_hash": 3093331961,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_003",
+      "source": "ちょうどいいわね。プロデューサー、小腹が空いたし、\n何か縁日っぽい食べ物を、買ってちょうだい♪",
+      "target": "Perfect timing. Producer, I'm getting peckish,\nso go buy me some festival food♪",
+      "status": "translated",
+      "source_hash": 2670230508,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_004",
+      "source": "そうだな、少し小腹も空いたしな。\n伊織が喜びそうな縁日の食べ物はっと……",
+      "target": "Yeah, I could go for a snack too.\nLet's see, what festival food would Iori like…",
+      "status": "translated",
+      "source_hash": 4216513647,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_005",
+      "source": "りんご飴",
+      "target": "Candy apple",
+      "status": "translated",
+      "source_hash": 947033722,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_006",
+      "source": "たこ焼き",
+      "target": "Takoyaki",
+      "status": "translated",
+      "source_hash": 3494412007,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_007",
+      "source": "じゃがバター",
+      "target": "Buttered potato",
+      "status": "translated",
+      "source_hash": 2754703103,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_008",
+      "source": "縁日の屋台といえば、りんご飴なんてどうだ？\n甘いけどさっぱりもしてて、美味しいぞ",
+      "target": "For stalls, how about a candy apple?\nSweet yet refreshing—really delicious.",
+      "status": "translated",
+      "source_hash": 402666318,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_009",
+      "source": "ふぅん、りんご飴……いいじゃない。アンタも\nこの伊織ちゃんの喜ばせ方、分かってきたようね♪",
+      "target": "Hmm, a candy apple… Not bad. Looks like you're\nfinally learning how to please Iori-chan♪",
+      "status": "translated",
+      "source_hash": 2491290548,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_010",
+      "source": "うん、食欲をそそるソースのいい匂いだ！\nたこ焼きはどうだ？",
+      "target": "Mmm, that savory sauce smells amazing!\nHow about some takoyaki?",
+      "status": "translated",
+      "source_hash": 4202455398,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_011",
+      "source": "たこ焼き……普段はあんまり食べないし、\n縁日っぽくていいんじゃない？",
+      "target": "Takoyaki… I don't eat it much normally, so it\nfeels nice and festive, I suppose.",
+      "status": "translated",
+      "source_hash": 2004664878,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_012",
+      "source": "あ、じゃがバターの屋台が出てるぞ",
+      "target": "Oh, there's a buttered potato stall over there.",
+      "status": "translated",
+      "source_hash": 3627857136,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_013",
+      "source": "あのじゃがいも、大きすぎじゃない？\n私が持って歩くには無理があるわよ",
+      "target": "Aren't those potatoes way too huge?\nThere's no way I can walk around eating one.",
+      "status": "translated",
+      "source_hash": 3262392960,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_014",
+      "source": "他にもたくさん食べ物の屋台が並んでるな",
+      "target": "There are tons of other\nfood stalls lined up too.",
+      "status": "translated",
+      "source_hash": 1427357955,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_015",
+      "source": "私、食べ歩きするの、実は好きなのよね。\nケーキは売ってないかしら？",
+      "target": "I actually love snacking while I walk around.\nDo you think anyone's selling cake?",
+      "status": "translated",
+      "source_hash": 2672288718,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_016",
+      "source": "うーん……屋台でケーキは流石に無いと思うぞ。\nけど、少し時間もあるし、一緒に回って見てみるか？",
+      "target": "Hmm… I doubt a festival stall sells cake.\nWe have some time though—wanna browse together?",
+      "status": "translated",
+      "source_hash": 1697137,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_05_017",
+      "source": "そうね。せっかくのお祭りだもの、しょうがないから\n一緒に行ってあげるわ。にひひっ♪",
+      "target": "Fine. Since we're already at a festival, I guess\nI'll humor you and tag along. Heheh♪",
+      "status": "translated",
+      "source_hash": 579470477,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_001",
+      "source": "（伊織の仕事終わり、\n気分転換を兼ねて公園に散歩に来た）",
+      "target": "(After Iori's job wrapped up, we went for a walk\nin the park for a change of pace.)",
+      "status": "translated",
+      "source_hash": 3722278978,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_002",
+      "source": "あ～、疲れた。伊織ちゃん、のどがカラカラだわ。\nね、なにか飲み物を買ってきてくれない？",
+      "target": "Ugh, I'm wiped. Iori-chan is totally parched.\nHey, go buy me something to drink, will you?",
+      "status": "translated",
+      "source_hash": 4188892144,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_003",
+      "source": "そうだな、結構歩いたし、ちょっと疲れたな。\nそこに自販機があるし、買ってくるよ",
+      "target": "Right, we walked quite a bit. There's a vending\nmachine right there, so I'll grab us something.",
+      "status": "translated",
+      "source_hash": 38284490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_004",
+      "source": "（ええと、何にしようかな……）",
+      "target": "(Let's see, what should I get her…)",
+      "status": "translated",
+      "source_hash": 1192462204,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_005",
+      "source": "フルーツジュース",
+      "target": "Fruit juice",
+      "status": "translated",
+      "source_hash": 1196427363,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_006",
+      "source": "お汁粉",
+      "target": "Sweet red bean soup",
+      "status": "translated",
+      "source_hash": 3983564421,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_007",
+      "source": "お茶",
+      "target": "Tea",
+      "status": "translated",
+      "source_hash": 1127196346,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_008",
+      "source": "伊織、飲み物を買ってきたぞ",
+      "target": "Iori, I got our drinks.",
+      "status": "translated",
+      "source_hash": 2068846327,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_009",
+      "source": "あら、ありがと。\nアンタも伊織ちゃんのこと分かってるじゃない♪",
+      "target": "Oh, thanks.\nYou actually know Iori-chan pretty well♪",
+      "status": "translated",
+      "source_hash": 3210835629,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Nice! She looks super happy with it…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_011",
+      "source": "伊織、飲み物を買ってきたぞ",
+      "target": "Iori, I got our drinks.",
+      "status": "translated",
+      "source_hash": 2068846327,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_012",
+      "source": "ありがとう……あら、ちょっと変わったものを\n買ってきたわね？　ふふっ♪　面白そうじゃない",
+      "target": "Thanks… Oh, that's an unusual pick, isn't it?\nHehe♪ Seems fun enough, though.",
+      "status": "translated",
+      "source_hash": 2399375382,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_013",
+      "source": "（ふう、どうやら喜んでくれたみたいだ）",
+      "target": "(Phew, looks like she liked it.)",
+      "status": "translated",
+      "source_hash": 3649559163,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_014",
+      "source": "伊織、飲み物を買ってきたぞ",
+      "target": "Iori, I got our drinks.",
+      "status": "translated",
+      "source_hash": 2068846327,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_015",
+      "source": "ありがと、プロデューサー……って、\n私、缶入りのお茶は苦手よ。知らなかった？",
+      "target": "Thanks, Producer… Wait, I'm not big\non canned tea. Didn't you know that?",
+      "status": "translated",
+      "source_hash": 3827248751,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_06_016",
+      "source": "（うーん、あまり喜んでくれなかったみたいだ……）",
+      "target": "(Hmm, doesn't seem like she liked that much…)",
+      "status": "translated",
+      "source_hash": 1346126490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_001",
+      "source": "（仕事をしていたら、伊織がやってきた）",
+      "target": "(While I was working, Iori came over.)",
+      "status": "translated",
+      "source_hash": 663451545,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_002",
+      "source": "（事務所にいた子たちとジャンケンをして、負け\n続けて悔しいらしく、俺に挑んできたそうだ……）",
+      "target": "(She kept losing rock-paper-scissors to the\nothers, so now she's challenging me…)",
+      "status": "translated",
+      "source_hash": 710897282,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_003",
+      "source": "アンタには負けないんだから。\n私、パーを出すからね！　分かってるわよね？",
+      "target": "I'm not losing to you, got it?! I'm throwing\nPaper! You understand what that means?",
+      "status": "translated",
+      "source_hash": 3471644769,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_004",
+      "source": "（心理戦をしかけてきたぞ。さて、どうするか……）",
+      "target": "(She's playing mind games\nwith me. What should I do…)",
+      "status": "translated",
+      "source_hash": 927092680,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_005",
+      "source": "勝ちを譲る",
+      "target": "Let her win",
+      "status": "translated",
+      "source_hash": 2766279163,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_006",
+      "source": "あいこにする",
+      "target": "Make it a tie",
+      "status": "translated",
+      "source_hash": 2982655831,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_007",
+      "source": "勝ちに行く",
+      "target": "Go for the win",
+      "status": "translated",
+      "source_hash": 625403901,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_008",
+      "source": "ジャンケン、ポンッ！　グーだ！",
+      "target": "Rock, paper, scissors… Rock!",
+      "status": "translated",
+      "source_hash": 3519283892,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_009",
+      "source": "や、やっと勝ったわ！　……伊織ちゃんが\n勝つのは当然だから、別に嬉しくないけどっ",
+      "target": "I-I finally won! …Not that I'm happy or\nanything! Iori-chan winning is only natural!",
+      "status": "translated",
+      "source_hash": 1837574474,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Nice! She looks super happy with it…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_011",
+      "source": "ジャンケン、ポンッ！　パー！",
+      "target": "Rock, paper, scissors… Paper!",
+      "status": "translated",
+      "source_hash": 2466879047,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_012",
+      "source": "あいこね……アンタ、いい度胸してるじゃないの。\n覚悟しなさい、次は私が勝つんだから！",
+      "target": "A tie, huh… You've got nerve, I'll give\nyou that. Brace yourself, I'm winning next!",
+      "status": "translated",
+      "source_hash": 2692978925,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_013",
+      "source": "（ふう。どうやら喜んでくれたみたいだ）",
+      "target": "(Phew. Looks like she liked it.)",
+      "status": "translated",
+      "source_hash": 2477369989,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_014",
+      "source": "ジャンケン、ポンッ！　チョキ！",
+      "target": "Rock, paper, scissors… Scissors!",
+      "status": "translated",
+      "source_hash": 1021524776,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_015",
+      "source": "ま、また負けた……ちょっとアンタ、\nどういうつもりなのよーっ！",
+      "target": "I-I lost again… Hey, what is your problem?!",
+      "status": "translated",
+      "source_hash": 3156707647,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_07_016",
+      "source": "（しまった、裏をかいたつもり\nだったんだが……失敗だったな）",
+      "target": "(Oops, I tried to outthink her,\nbut… that backfired.)",
+      "status": "translated",
+      "source_hash": 3336646162,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_001",
+      "source": "（伊織が雑誌を読みながら休憩しているな。\nなんの雑誌を読んでるんだ？）",
+      "target": "(Iori's taking a break while reading a magazine.\nWhat kind of magazine is that?)",
+      "status": "translated",
+      "source_hash": 4197056788,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_002",
+      "source": "伊織、何を読んで……って、情報誌か。\nなにか知りたいことでもあるのか？",
+      "target": "What are you reading, Iori… Oh, a city guide?\nLooking up something in particular?",
+      "status": "translated",
+      "source_hash": 738084856,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_003",
+      "source": "ルミナスのメンバーで行けそうな場所を探してるの。\n息抜きにもなるしね。アンタ、いい案ない？",
+      "target": "I'm looking for places the LUMINOUS girls can\nall hang out and unwind. Got any good ideas?",
+      "status": "translated",
+      "source_hash": 3866914996,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_004",
+      "source": "（ルミナスのみんなで行けそうなところ、か……）",
+      "target": "(Somewhere everyone in\nLUMINOUS could go, huh…)",
+      "status": "translated",
+      "source_hash": 3342812020,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_005",
+      "source": "ショッピングモール",
+      "target": "Shopping mall",
+      "status": "translated",
+      "source_hash": 1379627032,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_006",
+      "source": "動物園",
+      "target": "The zoo",
+      "status": "translated",
+      "source_hash": 3098033605,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_007",
+      "source": "噴水広場",
+      "target": "Fountain plaza",
+      "status": "translated",
+      "source_hash": 3050737058,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_008",
+      "source": "ショッピングモールなんてどうだ？\nみんなで買い物するのも楽しそうだしな",
+      "target": "How about a shopping mall? Shopping together\nwith everyone sounds like a blast.",
+      "status": "translated",
+      "source_hash": 3188110508,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_009",
+      "source": "あら、なかなかいいアイディアじゃない！\n今度遊びに行く時の参考にするわ、にひひっ♪",
+      "target": "Oh, that's actually a pretty good idea!\nI'll keep it in mind for our next outing. Heheh♪",
+      "status": "translated",
+      "source_hash": 1275612402,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Nice! She looks super happy with it…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_011",
+      "source": "動物園とかかな。\n息抜きにもなりそうだし、どうだろう？",
+      "target": "Maybe the zoo? It seems like a fun way\nto unwind. What do you think?",
+      "status": "translated",
+      "source_hash": 3812882118,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_012",
+      "source": "ちょっとした遠足みたいになりそうね。\nまあ、悪くないんじゃない？",
+      "target": "That'd feel like a little field trip.\nWell, I guess that's not bad.",
+      "status": "translated",
+      "source_hash": 2309895600,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_013",
+      "source": "（ふう。どうやら喜んでくれたみたいだ）",
+      "target": "(Phew. Looks like she liked it.)",
+      "status": "translated",
+      "source_hash": 2477369989,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_014",
+      "source": "噴水広場とか……？　広場でダンスとかしてる子も\nいるから、伊織達もレッスンできるんじゃないか？",
+      "target": "A fountain plaza, maybe? People practice dance\nthere, so you could even fit a lesson in, right?",
+      "status": "translated",
+      "source_hash": 1298303663,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_015",
+      "source": "息抜きで遊びに行くつもりなのに、\nレッスンのこと考えたら逆効果でしょ？",
+      "target": "We're out to take a break! Thinking about\nlessons defeats the whole purpose, right?",
+      "status": "translated",
+      "source_hash": 460854523,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_B_20_08_016",
+      "source": "（うーん、あまり喜んでくれなかったみたいだ……）",
+      "target": "(Hmm, doesn't seem like she liked that much…)",
+      "status": "translated",
+      "source_hash": 1346126490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_C_30_01_001",
+      "source": "（伊織の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Iori's job wrapped up, we decided\nto head out for a change of pace…)",
+      "status": "translated",
+      "source_hash": 598296907,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_C_30_01_002",
+      "source": "（もうこんな時間か……。\n伊織も楽しんでくれたようだな）",
+      "target": "(Is it this late already…?\nLooks like Iori had a good time, too.)",
+      "status": "translated",
+      "source_hash": 2654779478,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_C_30_01_003",
+      "source": "にひひっ♪　今日は楽しかったわ。この次も、\n伊織ちゃんを楽しませるように。わかった？",
+      "target": "Heheh♪ Today was fun. Make sure you keep\nIori-chan entertained next time too, got it?",
+      "status": "translated",
+      "source_hash": 1173056313,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "Idolchr_0110_C_30_01_004",
+      "source": "今日はありがと。ま、アンタにしてはよくやったわ。\n次もしっかりエスコートしなさいよねっ",
+      "target": "Thanks for today. You did alright, for you.\nEscort me properly next time too!",
+      "status": "translated",
+      "source_hash": 2500070269,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_A_01_00_001",
+      "source": "やあ、伊織。おはよう。\n朝早いが……、今日は何か用があったのか？",
+      "target": "Hey, Iori. Morning.\nYou're up early… Did you have plans today?",
+      "status": "translated",
+      "source_hash": 3704319802,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_A_01_00_002",
+      "source": "あら、プロデューサー。おはよう。\nたまたま早起きしちゃっただけよ",
+      "target": "Oh, Producer. Good morning.\nI just happened to wake up early, that's all.",
+      "status": "translated",
+      "source_hash": 1653761136,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_A_01_00_003",
+      "source": "そうか。なら少し話しながら事務所に行こうか。\nそうだな……ルミナスの調子はどうだ？",
+      "target": "Gotcha. Then let's chat on the way to the\noffice. Let's see… how is LUMINOUS doing?",
+      "status": "translated",
+      "source_hash": 3660676098,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_A_01_00_004",
+      "source": "ふふん♪　このトップアイドルの水瀬伊織ちゃんが\nいるんだから、ルミナスもトップ間違いなしね！",
+      "target": "Hmph♪ With top idol Iori Minase-chan here,\nLUMINOUS is practically guaranteed #1!",
+      "status": "translated",
+      "source_hash": 926541423,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_A_01_00_005",
+      "source": "いつも通りということか。\nそれは良かった",
+      "target": "Business as usual, then.\nGood to hear.",
+      "status": "translated",
+      "source_hash": 1614731560,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_A_01_00_006",
+      "source": "そう！　だからアンタも私に負けないように\n頑張りなさいよね！　無理しない程度に、だけど",
+      "target": "Exactly! So you better work just as hard to keep\nup with me! …Without overdoing it, though.",
+      "status": "translated",
+      "source_hash": 1376229916,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_A_01_00_007",
+      "source": "ああ、一緒に頑張っていこうな",
+      "target": "Yeah, let's give it our best together.",
+      "status": "translated",
+      "source_hash": 1000209389,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_B_02_00_001",
+      "source": "あら？\nプロデューサーじゃない、おはよう",
+      "target": "Oh?\nIf it isn't Producer. Good morning.",
+      "status": "translated",
+      "source_hash": 2287554744,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_B_02_00_002",
+      "source": "伊織。おはよう、\nこの時間に会うなんて、珍しいな",
+      "target": "Morning, Iori.\nRare to bump into you at this hour.",
+      "status": "translated",
+      "source_hash": 378189870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_B_02_00_003",
+      "source": "そうね。朝早くから伊織ちゃんに会えるなんて、\nラッキーじゃない。今日はいいことがあるわよ",
+      "target": "Right? Running into Iori-chan first thing—\nhow lucky! Today's bound to be a great day.",
+      "status": "translated",
+      "source_hash": 2768099000,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_B_02_00_004",
+      "source": "はは、そうかもしれないな",
+      "target": "Haha, you might be right about that.",
+      "status": "translated",
+      "source_hash": 1498574498,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_B_02_00_005",
+      "source": "にひひっ♪　せっかくだから、このまま\n事務所までエスコートしてもらおうかしら？",
+      "target": "Heheh♪ Since we're both here, why don't you\nescort me all the way to the office?",
+      "status": "translated",
+      "source_hash": 1541457014,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_B_02_00_006",
+      "source": "ああ、もちろん。\nそれじゃあ一緒に事務所まで行こうか",
+      "target": "Yeah, of course.\nShall we head to the office together, then?",
+      "status": "translated",
+      "source_hash": 1790335627,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_B_02_00_007",
+      "source": "ふふっ♪\nよろしく頼むわね！",
+      "target": "Hehe♪\nLead the way!",
+      "status": "translated",
+      "source_hash": 832793902,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_C_03_00_001",
+      "source": "プロデューサー……？\nアンタ、こんな時間まで仕事してたの？",
+      "target": "Producer…?\nHave you been working until this late?",
+      "status": "translated",
+      "source_hash": 3538268358,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_C_03_00_002",
+      "source": "ああ、伊織か。\n仕事はもう終わって、ちょうど帰るところだ",
+      "target": "Oh, hey Iori.\nI just wrapped up work and was heading home.",
+      "status": "translated",
+      "source_hash": 2670767737,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_C_03_00_003",
+      "source": "ふーん……。ここのところ、プロデュース、\n結構……頑張ってるんじゃない？",
+      "target": "Hmm… Lately, you've been working pretty hard\nto produce us, haven't you?",
+      "status": "translated",
+      "source_hash": 3166268640,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_C_03_00_004",
+      "source": "伊織にそう言われると励みになるな",
+      "target": "Hearing that from you really keeps me going.",
+      "status": "translated",
+      "source_hash": 1850026754,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_C_03_00_005",
+      "source": "ふふ、でしょう？　これからも、しっかり\n励んでよね。……でも、無理はしないこと。いい？",
+      "target": "Hehe, I bet. Keep up the good work from here on\nout, okay? …Just don't push yourself too hard.",
+      "status": "translated",
+      "source_hash": 3946582469,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_C_03_00_006",
+      "source": "ああ、ありがとな伊織",
+      "target": "Yeah, thanks, Iori.",
+      "status": "translated",
+      "source_hash": 402667603,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_C_03_00_007",
+      "source": "別に……当然のことを言っただけよ。\nそれじゃ、お先に。お疲れさま",
+      "target": "It's nothing… I just stated the obvious.\nAnyway, I'm heading off. Good work today.",
+      "status": "translated",
+      "source_hash": 1337570432,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_001",
+      "source": "（伊織に新作オレンジジュースの\nキャンペーンガールの依頼が入った）",
+      "target": "(Iori got an offer to be the campaign girl\nfor a new orange juice.)",
+      "status": "translated",
+      "source_hash": 3489739876,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_002",
+      "source": "伊織、オレンジジュースが好きだったよな？\n今回の仕事、まさにぴったりじゃないか",
+      "target": "You love orange juice, don't you, Iori?\nThis job couldn't be a more perfect fit.",
+      "status": "translated",
+      "source_hash": 2964196074,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_003",
+      "source": "ええ、そうよ。伊織ちゃん以上に、\nこの仕事に適したアイドルはいないわ！",
+      "target": "Yes, obviously! There isn't an idol on earth\nbetter suited for this gig than Iori-chan!",
+      "status": "translated",
+      "source_hash": 3011364711,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_004",
+      "source": "そうだな。好きなものの仕事か……。\nやり甲斐があるな",
+      "target": "Right. A job for something you actually love…\nThat's gotta feel rewarding.",
+      "status": "translated",
+      "source_hash": 2720970164,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_005",
+      "source": "そうね、この伊織ちゃんを起用するなんて、\nなかなかセンスのある企業ね♪　にひひっ♪",
+      "target": "Indeed. Picking Iori-chan for the job proves\nthis company actually has some taste♪ Heheh♪",
+      "status": "translated",
+      "source_hash": 434635393,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_006",
+      "source": "スーパーアイドル伊織ちゃんが、このジュースを\n世界一有名なオレンジジュースにしてあげるわ！",
+      "target": "Super idol Iori-chan is going to make this\nthe most famous orange juice in the world!",
+      "status": "translated",
+      "source_hash": 509482629,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_007",
+      "source": "そうだな、その意気だ。それにジュースが売れれば、\n伊織のチャンスにもつながるぞ！",
+      "target": "That's the spirit. Plus, if the juice sells big,\nit'll open up even more doors for you!",
+      "status": "translated",
+      "source_hash": 972947669,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_008",
+      "source": "私が担当する以上、売れることは決まってるわ！\nでもひとつ問題があるとすれば……それは売り方よ！",
+      "target": "With me on the job, it's guaranteed to sell!\nIf there's one catch… it's how we sell it!",
+      "status": "translated",
+      "source_hash": 720116726,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_009",
+      "source": "伊織ちゃんが普通の売り方をしても、つまらないわ♪\nねえ、なにかいい考えはないかしら？",
+      "target": "Having Iori-chan sell it the ordinary way would\nbe boring♪ Hey, do you have any bright ideas?",
+      "status": "translated",
+      "source_hash": 1587421242,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_010",
+      "source": "なるほど、ちょっと変わった売り方か。\nじゃあ……",
+      "target": "I see, an unconventional sales pitch…\nIn that case…",
+      "status": "translated",
+      "source_hash": 3175707664,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_011",
+      "source": "路上で伊織が配る",
+      "target": "Have Iori hand it out",
+      "status": "translated",
+      "source_hash": 3574318780,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_012",
+      "source": "とにかく褒める",
+      "target": "Just praise it endlessly",
+      "status": "translated",
+      "source_hash": 4265432887,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_013",
+      "source": "いつも通り宣伝する",
+      "target": "Market it as usual",
+      "status": "translated",
+      "source_hash": 862497072,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_014",
+      "source": "伊織の実家を頼る",
+      "target": "Rely on Iori's family",
+      "status": "translated",
+      "source_hash": 1879080546,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_015",
+      "source": "伊織が直接路上で配ってみるのはどうだ？\n人が集まるし、絶対盛り上がるぞ！",
+      "target": "How about handing out samples yourself?\nIt'll draw a crowd and create huge buzz!",
+      "status": "translated",
+      "source_hash": 1355415918,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_016",
+      "source": "にひひっ♪　そうね、話題にならないはずないわね！\nオレンジジュースブームを起こしてあげるわよ！",
+      "target": "Heheh♪ Of course it'll get people talking!\nI'll spark a whole orange juice craze!",
+      "status": "translated",
+      "source_hash": 1432683527,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_017",
+      "source": "あっ、でも私が配ることが事前にわかっちゃったら\nみんな大パニックになるから……秘密でお願いね♪",
+      "target": "Oh, wait—if word gets out early, it'll\ncause a panic… so keep it secret, okay?♪",
+      "status": "translated",
+      "source_hash": 2007090773,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_018",
+      "source": "新商品のオレンジジュースよ。\nこの秘密の味、あなたも飲んで確かめてみて♪",
+      "target": "Here's a brand-new orange juice. Try a sip\nand discover this secret taste for yourself♪",
+      "status": "translated",
+      "source_hash": 836206846,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_019",
+      "source": "えっ！？　伊織ちゃんじゃないか！　伊織ちゃんが\nくれたジュース……もったいなくて飲めないよー！",
+      "target": "Whoa?! It's Iori-chan! Juice handed to me by\nIori-chan herself… I can't bear to drink it!",
+      "status": "translated",
+      "source_hash": 3720923434,
+      "speaker": "ファン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_020",
+      "source": "（伊織が直接サンプルドリンクを手渡すシークレット\nイベント……そのおかげでジュースは大ヒット！）",
+      "target": "(A secret event where Iori handed out samples…\nThanks to that, the juice became a huge hit!)",
+      "status": "translated",
+      "source_hash": 3732277455,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_021",
+      "source": "（思惑通りにオレンジジュースブームも\n到来し、伊織も大満足の結果になった！）",
+      "target": "(Just as planned, an orange juice craze\ntook off, and Iori couldn't be happier!)",
+      "status": "translated",
+      "source_hash": 2010023678,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_022",
+      "source": "そうだな、伊織が試飲して、\n新作ジュースを褒めるっていうのはどうだ？",
+      "target": "How about you taste-test the new juice and\ntalk up how good it is?",
+      "status": "translated",
+      "source_hash": 1215152637,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_023",
+      "source": "なんだかヒネリのない感じだけど、悪くないわね。\nさっき試飲させてもらったけど、美味しかったしね♪",
+      "target": "Feels a bit plain, though not a bad angle.\nI tried some earlier—really tasty♪",
+      "status": "translated",
+      "source_hash": 2874678685,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_024",
+      "source": "ゴクゴク……ぷはぁ♪　これが飲みたかったのよ！\n伊織ちゃんも大満足な、最高のオレンジジュース！",
+      "target": "*Gulp, gulp*… Ahh♪ Now THAT hits the spot!\nThe ultimate juice, even for Iori-chan!",
+      "status": "translated",
+      "source_hash": 1382491803,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_025",
+      "source": "（伊織が実際に飲んで、オレンジジュースを\n褒めたことで、伊織のファンが興味をもってくれた）",
+      "target": "(Seeing Iori actually drink and praise the juice\npiqued her fans' curiosity.)",
+      "status": "translated",
+      "source_hash": 2611052615,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_026",
+      "source": "（口コミが広がり、ファン以外も購入してくれて\n中々の売り上げになったみたいだ！）",
+      "target": "(Word of mouth spread, drawing in non-fans too,\nand sales turned out pretty solid!)",
+      "status": "translated",
+      "source_hash": 3197417441,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_027",
+      "source": "あえて広告っぽさをなくして、伊織の\nいつも通りの様子のままで行こう",
+      "target": "Let's skip the sales-pitch vibe and just show\nyou acting natural, like you always do.",
+      "status": "translated",
+      "source_hash": 2419862732,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_028",
+      "source": "それってどういう狙いなのよ？\n私は普段通りにジュースを飲んでればいいわけ？",
+      "target": "What's the angle there supposed to be?\nSo I just drink juice like I normally would?",
+      "status": "translated",
+      "source_hash": 4223083387,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_029",
+      "source": "（ジュースはそこそこ売れたけれど、伊織の影響力は\nあまり感じられず、クライアントは曇り顔だった）",
+      "target": "(Sales were decent, but Iori's star power\ndidn't shine through—client underwhelmed.)",
+      "status": "translated",
+      "source_hash": 2939818621,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_030",
+      "source": "伊織の実家、水瀬グループの大企業の力を使おう。\nそれこそ、伊織しか出来ないことだ",
+      "target": "Let's leverage your family's Minase Group clout.\nThat's something only you can pull off, Iori.",
+      "status": "translated",
+      "source_hash": 3071453540,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_031",
+      "source": "アンタ、私の力だけじゃ売れないって思ってるの？\n……いいわ、言われた通りやってあげるわよっ",
+      "target": "Do you think it won't sell on my merit alone?!\n…Fine, I'll do it your way!",
+      "status": "translated",
+      "source_hash": 3694155714,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_032",
+      "source": "（伊織は話をしてくれたが、企業同士の交渉は\n難航し、企画自体が没になってしまった……）",
+      "target": "(Iori put in a word, but corporate talks stalled\nand the whole campaign got scrapped…)",
+      "status": "translated",
+      "source_hash": 3006957457,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_033",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(That job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_A_01_00_034",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(That job didn't go well.\nWe'll nail it next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_001",
+      "source": "伊織、ＴＶの仕事だ。\nバラエティ番組に出演が決まったぞ！",
+      "target": "Iori, I landed you a TV gig.\nYou're set to appear on a variety show!",
+      "status": "translated",
+      "source_hash": 2771466532,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_002",
+      "source": "アンタがとって来た仕事ね。\nどんな内容かしら？",
+      "target": "A job you lined up, huh?\nLet's hear what it's about.",
+      "status": "translated",
+      "source_hash": 3025217575,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_003",
+      "source": "えーと……テーマは『アイドル×山ガール』か……。\n山ガール、ってことはもしかして……",
+      "target": "Let's see… The theme is \"Idol × Mountain\nGirl\"… \"Mountain Girl\"—wait, does that mean…",
+      "status": "translated",
+      "source_hash": 661744679,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_004",
+      "source": "伊織、ロケで山に行くみたいなんだが、\nどうだ？　大丈夫そうか？",
+      "target": "Looks like you'll be filming up in the\nmountains, Iori. Think you'll be okay with that?",
+      "status": "translated",
+      "source_hash": 455376178,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_005",
+      "source": "あら、もしかして山が平気か心配しているの？\n大丈夫よ、家族で乗馬しに高原に行くこともあるしね",
+      "target": "Worried I can't handle mountains? Please,\nmy family goes riding in the highlands.",
+      "status": "translated",
+      "source_hash": 3941777393,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_006",
+      "source": "乗馬で高原にか……でも、今回の企画は\nどうも登山っぽくてな。用意が要るんじゃないか",
+      "target": "Riding in the highlands… This looks more\nlike mountain climbing, though. Let's prep.",
+      "status": "translated",
+      "source_hash": 1680939779,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_007",
+      "source": "高原だって山みたいなものでしょ？\nでも、山に必要なものが分からないわね……",
+      "target": "Highlands are basically mountains, right?\nStill, I have no idea what to bring…",
+      "status": "translated",
+      "source_hash": 1579088568,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_008",
+      "source": "服とか持ち物とか……。\n何を持っていけばいいのかしら？",
+      "target": "Like clothes and gear…\nWhat am I even supposed to pack?",
+      "status": "translated",
+      "source_hash": 1308295381,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_009",
+      "source": "そうだな、山に必要なものは……",
+      "target": "Let's see, what do you need for the mountains…",
+      "status": "translated",
+      "source_hash": 1696209689,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_010",
+      "source": "靴",
+      "target": "Shoes",
+      "status": "translated",
+      "source_hash": 1027950242,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_011",
+      "source": "服装",
+      "target": "Outfit",
+      "status": "translated",
+      "source_hash": 511962335,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_012",
+      "source": "飲み物",
+      "target": "Drinks",
+      "status": "translated",
+      "source_hash": 2097120300,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_013",
+      "source": "お弁当",
+      "target": "Bento box",
+      "status": "translated",
+      "source_hash": 780436195,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_014",
+      "source": "とにかく靴だな。普段の靴じゃ山道は歩けないし、\n慣れない状況だからこそ、靴が大事だと思うぞ",
+      "target": "Shoes, first and foremost. Regular shoes\nwon't cut it on unfamiliar trails.",
+      "status": "translated",
+      "source_hash": 4140447419,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_015",
+      "source": "あら、的確なアドバイスね♪　それじゃあ早速、\n私にぴったりの登山シューズを作るわよ！",
+      "target": "Oh, surprisingly spot-on advice♪ Let's get\nhiking boots custom-made for me right away!",
+      "status": "translated",
+      "source_hash": 2337895172,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_016",
+      "source": "作る？　買うじゃなくてか？",
+      "target": "Custom-made? You don't mean just buying a pair?",
+      "status": "translated",
+      "source_hash": 3953727261,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_017",
+      "source": "伊織ちゃんの足を支えるんだから、\nオーダーメイドに決まってるでしょ？",
+      "target": "They'll be supporting Iori-chan's feet!\nOf course they have to be made to order!",
+      "status": "translated",
+      "source_hash": 100082580,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_018",
+      "source": "ねえ、プロデューサー、どんな登山シューズが\n私に似合うか、特別に選ばせてあげるわ！",
+      "target": "Hey, Producer, I'll grant you the honor of\nhelping pick which boots suit me best!",
+      "status": "translated",
+      "source_hash": 3217560737,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_019",
+      "source": "ああ、分かった。伊織が怪我をしないように、\nちゃんと合ったものを作ろう",
+      "target": "Got it. Let's have a proper pair made\nthat fits you well so you don't get hurt.",
+      "status": "translated",
+      "source_hash": 3864541018,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_020",
+      "source": "（伊織はオーダーシューズで意気揚々と番組撮影に\n挑み、山道も難なくクリアした！）",
+      "target": "(Iori tackled the shoot in her custom boots\nand cleared the mountain trails with ease!)",
+      "status": "translated",
+      "source_hash": 3658524902,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_021",
+      "source": "（伊織の靴も話題になった結果、商品化の相談が\n来たりもして、企画は大好評だった！）",
+      "target": "(Her boots even went viral, sparking merch\noffers—the whole episode was a massive hit!)",
+      "status": "translated",
+      "source_hash": 1808148863,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_022",
+      "source": "服装かな。服装が大事だと思うぞ。\n山の天気は変わりやすいしな",
+      "target": "Your outfit, probably. Clothing matters up\nthere, since mountain weather changes fast.",
+      "status": "translated",
+      "source_hash": 329238423,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_023",
+      "source": "そうね、動きやすくて通気性もよくって、\nちゃんと汚れてもいい服を考えないとね",
+      "target": "True, I'll need something easy to move in,\nbreathable, and okay to get dirty.",
+      "status": "translated",
+      "source_hash": 1379406575,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_024",
+      "source": "お気に入りのブランドのデザイナーに\n登山服を作ってもらっちゃおうかしら♪",
+      "target": "Maybe I'll have a designer from my favorite\nbrand whip up a hiking outfit for me♪",
+      "status": "translated",
+      "source_hash": 1902776208,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_025",
+      "source": "（確かに服は大事だった。おかげで伊織の登山は\n快適に過ごせたし、服自体も話題になったぞ！）",
+      "target": "(The outfit mattered—Iori stayed comfy the\nwhole climb, and her look got buzz!)",
+      "status": "translated",
+      "source_hash": 1499913554,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_026",
+      "source": "（ただ、山道が少し歩きにくそうだったから、\n靴も考えたほうが良かったかもしれないな）",
+      "target": "(Still, she struggled a bit on the trails.\nMaybe I should've thought about her shoes.)",
+      "status": "translated",
+      "source_hash": 1416081629,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_027",
+      "source": "飲み物がなくなったら大変だから、\nドリンクを用意した方がいいな",
+      "target": "Running out of fluids would be bad, so you\nshould definitely pack plenty of drinks.",
+      "status": "translated",
+      "source_hash": 4211012772,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_028",
+      "source": "そうね。じゃあ、アンタ、当日までに\nオレンジジュースを用意しなさいよ！",
+      "target": "Good point. Then make sure you have orange juice\nready for me by the shoot!",
+      "status": "translated",
+      "source_hash": 2896414058,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_029",
+      "source": "（オレンジジュースを用意していったけれど、\n途中で、お茶やお水が欲しくなってしまった）",
+      "target": "(I brought orange juice, but halfway up\nwe desperately wanted water or tea.)",
+      "status": "translated",
+      "source_hash": 4065291497,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_030",
+      "source": "（伊織の具合が悪くなってしまい、\n収録は中断になってしまった……）",
+      "target": "(Iori started feeling unwell, and the shoot had\nto be called off…)",
+      "status": "translated",
+      "source_hash": 3426625334,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_031",
+      "source": "そうだな、お腹が空いたら大変だし、\nお弁当の用意もしないとな",
+      "target": "Right, going hungry out there would be rough,\nso we'd better prepare a bento box too.",
+      "status": "translated",
+      "source_hash": 4133120921,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_032",
+      "source": "そうね、お腹が空いたら動けないものね。\n完璧なお弁当を用意するわ！",
+      "target": "True, you can't hike on an empty stomach.\nI'll put together the ultimate bento!",
+      "status": "translated",
+      "source_hash": 4274706371,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_033",
+      "source": "（伊織の完璧なお弁当はすごく豪華だったが、\n重すぎて山頂に辿り着けなかった……）",
+      "target": "(Iori's \"ultimate bento\" was super luxurious,\nbut way too heavy to make it to the summit…)",
+      "status": "translated",
+      "source_hash": 3965366564,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_034",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(That job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_B_01_00_035",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(That job didn't go well.\nWe'll nail it next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_001",
+      "source": "（雑誌で『水瀬伊織のライブＭＣの魅力に迫る！』\nという、特集記事が組まれることになったが……）",
+      "target": "(A magazine is running a feature titled \"The\nCharm of Iori Minase's Live MCs!\"—but…)",
+      "status": "translated",
+      "source_hash": 3710708641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_002",
+      "source": "伊織、今日はそのＭＣの取材のために、\n雑誌の記者がライブに来ているぞ",
+      "target": "Iori, a magazine reporter is at today's\nlive show to cover your MC segments.",
+      "status": "translated",
+      "source_hash": 2335206280,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_003",
+      "source": "え、あれってライブ後のインタビューじゃなくて、\n今から始まるライブに密着取材って内容だったの？　",
+      "target": "Wait, not a post-live interview? They're\ncovering behind-the-scenes of this live?!",
+      "status": "translated",
+      "source_hash": 1757676252,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_004",
+      "source": "あ、ああ。ライブの後よりも、ライブ開始前や\n本番の様子を主にレポートしたいらしくて",
+      "target": "Y-Yeah. They wanted to report on pre-show\nprep and the live show itself.",
+      "status": "translated",
+      "source_hash": 2044127530,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_005",
+      "source": "もしかして、取材内容を間違えて伝えてたか？\nそうだとしたら俺のミスだな、すまん……",
+      "target": "Did I mix up the details when I briefed you?\nIf so, that's completely on me. Sorry…",
+      "status": "translated",
+      "source_hash": 3377034555,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_006",
+      "source": "そういえば……ライブ密着取材って書いてたわ……。\nもう！　私が勝手にカン違いしただけよ！",
+      "target": "Now that I think about it… it did say\nlive coverage. Ugh, I jumped to conclusions!",
+      "status": "translated",
+      "source_hash": 4147253818,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_007",
+      "source": "でも今日のＭＣで特別なことなんて、\nなにも考えて来なかったわ……",
+      "target": "Still, I didn't prepare anything special\nfor today's MC at all…",
+      "status": "translated",
+      "source_hash": 3347506944,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_008",
+      "source": "プロデューサー、ちょっと参考までに聞くけど、\nなにかいいアイディアはない？",
+      "target": "Producer, just for reference—do you happen\nto have any good ideas?",
+      "status": "translated",
+      "source_hash": 2580160917,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_009",
+      "source": "もっと魅力的なＭＣをするには、か……",
+      "target": "How to make her MC even more captivating, huh…",
+      "status": "translated",
+      "source_hash": 3910750842,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_010",
+      "source": "お礼を言う",
+      "target": "Thank the fans",
+      "status": "translated",
+      "source_hash": 1612090625,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_011",
+      "source": "いつも通り",
+      "target": "Just be yourself",
+      "status": "translated",
+      "source_hash": 1618718590,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_012",
+      "source": "甘えてみる",
+      "target": "Act cute and clingy",
+      "status": "translated",
+      "source_hash": 2304996034,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_013",
+      "source": "俺に言うみたいに",
+      "target": "Talk like you do to me",
+      "status": "translated",
+      "source_hash": 3369260192,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_014",
+      "source": "そうだな、応援してくれるファンに\nたまには素直にお礼を言ってみたらどうだ？",
+      "target": "Let's see… Why not try earnestly thanking\nthe fans for always supporting you?",
+      "status": "translated",
+      "source_hash": 3284348606,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_015",
+      "source": "たまにはってなによ、いつも言ってるでしょ？\nでも、そうね……素直に言葉にするのも悪くないわね",
+      "target": "What do you mean \"for once\"? I always do!\n…Still, speaking from the heart isn't bad.",
+      "status": "translated",
+      "source_hash": 1475460714,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_016",
+      "source": "にひひっ♪　スーパーアイドルとして、\nファンのみんなを、もっと夢中にさせちゃいそうね！",
+      "target": "Heheh♪ As a super idol, I might just make\nall my fans fall for me even harder!",
+      "status": "translated",
+      "source_hash": 1650081840,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_017",
+      "source": "ああ、きっとファンのみんなが喜んでくれるぞ！",
+      "target": "Yeah, the fans are definitely going to love it!",
+      "status": "translated",
+      "source_hash": 2516852144,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_018",
+      "source": "……ここから見ると、光がすごくきれい……。\nみんなー、いつも応援してくれてありがとう！",
+      "target": "…The lights look so gorgeous from here…\nEveryone—thank you for always cheering me on!",
+      "status": "translated",
+      "source_hash": 83676891,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_019",
+      "source": "こ、こちらこそ、ありがとう～！！",
+      "target": "N-No, thank YOU—!!",
+      "status": "translated",
+      "source_hash": 3543619760,
+      "speaker": "ファン達"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_020",
+      "source": "（伊織とファンとの素直な応答に、記者も感激して\nいた……後日の雑誌記事も、熱いものになった）",
+      "target": "(Even the reporter was moved by Iori's\nheartfelt words—making a glowing article.)",
+      "status": "translated",
+      "source_hash": 3107901853,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_021",
+      "source": "（記事のおかげか、雑誌の売上もよく、\nライブも前より盛り上がるようになったぞ！）",
+      "target": "(The magazine sold great thanks to it, and\nour live shows are livelier than ever!)",
+      "status": "translated",
+      "source_hash": 1974019549,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_022",
+      "source": "いつも通りのＭＣでいいんじゃないか？\n伊織の魅力が一番伝わると思うぞ",
+      "target": "Why not stick to your usual MC? I think that's\nwhat shows off your charm best, Iori.",
+      "status": "translated",
+      "source_hash": 2819660199,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_023",
+      "source": "そうね、私は『世界のアイドル』だもの。\n見てなさい、いつも通り盛り上げて見せるわ♪",
+      "target": "True, I am the \"World's Top Idol\" after all.\nJust watch—I'll hype them up like I always do♪",
+      "status": "translated",
+      "source_hash": 587923034,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_024",
+      "source": "ああ、頑張ってくれ！　頼んだぞ！",
+      "target": "Yeah, go get 'em! I'm counting on you!",
+      "status": "translated",
+      "source_hash": 2163044987,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_025",
+      "source": "次の曲は、みんなの大好きな伊織ちゃんのあの曲！\nさ、いっしょに歌いましょ♪",
+      "target": "Up next is that song from Iori-chan you\nall love! Come on, let's sing together♪",
+      "status": "translated",
+      "source_hash": 2293762037,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_026",
+      "source": "（記者は興奮した様子でメモを取っていた。\n後日の雑誌記事も、場の興奮が伝わるものとなった）",
+      "target": "(The reporter scribbled excitedly. The piece\ncaptured all the venue's electric energy.)",
+      "status": "translated",
+      "source_hash": 3524312351,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_027",
+      "source": "（記事のおかげか、雑誌の評判も良く、\n伊織の自然な振る舞いも各所で好評だ！）",
+      "target": "(The issue got great reviews, and Iori's natural\nstage presence drew praise everywhere!)",
+      "status": "translated",
+      "source_hash": 313779251,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_028",
+      "source": "たまには甘えた感じでファンに接するのも\nいいんじゃないか？",
+      "target": "How about acting a little sweet and spoiled with\nthe fans for a change?",
+      "status": "translated",
+      "source_hash": 593624457,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_029",
+      "source": "え？　甘え、って……たとえば、翼みたいな感じ？\n私のそういう姿、ファンに見せていいのかしら",
+      "target": "Huh? Spoiled… like Tsubasa, you mean? Would\nthe fans really want to see that side of me?",
+      "status": "translated",
+      "source_hash": 2752296441,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_030",
+      "source": "（甘えた雰囲気はファンに好評だったが、記事には\n『もっと辛口の魅力が恋しい』と書かれた……）",
+      "target": "(Fans liked the sweet vibe, though the piece\nread, \"I miss her sharp-tongued charm…\")",
+      "status": "translated",
+      "source_hash": 3137484306,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_031",
+      "source": "普段のステージでの伊織じゃなく、俺に接する\nみたいに遠慮なく、色々言ってみたらどうだ？",
+      "target": "Instead of your usual stage persona, why not\nspeak your mind freely, like how you talk to me?",
+      "status": "translated",
+      "source_hash": 1260502083,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_032",
+      "source": "ちょっと、普段の伊織ちゃんに文句でもあるの！？\n……わかったわよ、やりたいようにやってやるわ",
+      "target": "Excuse me?! Got a problem with my persona?!\n…Fine then, I'll do things my own way!",
+      "status": "translated",
+      "source_hash": 639133819,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_033",
+      "source": "（ライブのＭＣで伊織はいつもよりも強気な発言を\n繰り返し、記者もファンも唖然とさせてしまった）",
+      "target": "(Iori fired off fiercer jabs than usual in\nher live MC, leaving everyone stunned.)",
+      "status": "translated",
+      "source_hash": 4108821184,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_034",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(That job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "workchr_0110_C_01_00_035",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(That job didn't go well.\nWe'll nail it next time!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_D_01_00_001",
+      "source": "……あら、プロデューサーじゃない。\n今日もしっかり働きなさいよね♪",
+      "target": "…Oh, if it isn't Producer.\nMake sure you work hard today too♪",
+      "status": "translated",
+      "source_hash": 30987373,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_D_01_01_001",
+      "source": "ちょっと、プロデューサー！　そんな眠たそうな\n顔をしていないで、シャキっとしなさいよ！",
+      "target": "Hey, Producer! Stop looking so half-asleep\nand snap out of it already!",
+      "status": "translated",
+      "source_hash": 2933481531,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_E_02_00_001",
+      "source": "お疲れ様、プロデューサー。\n明日も馬車馬のごとく働きなさい。にひひっ♪",
+      "target": "Good work today, Producer.\nWork like a horse tomorrow too, okay? Heheh♪",
+      "status": "translated",
+      "source_hash": 4288343752,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0110",
+      "key": "runintochr_0110_E_02_01_001",
+      "source": "ふふっ、今日はどのバブルバスにしようかしら♪\nプロデューサーも、しっかりと休みなさいよね",
+      "target": "Hehe, which bubble bath should I pick tonight?♪\nYou get some proper rest too, Producer.",
+      "status": "translated",
+      "source_hash": 2666340227,
+      "speaker": "伊織"
+    }
+  ]
+}

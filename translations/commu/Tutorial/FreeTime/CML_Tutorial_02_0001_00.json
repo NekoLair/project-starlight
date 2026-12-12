@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "category": "commu_tutorial_freetime_cml_tutorial_02_0001_00",
+  "description": "Extracted from UE4 Commu DataTable CML_Tutorial_02_0001_00 (4 rows).",
+  "entries": [
+    {
+      "namespace": "CML_Tutorial_02_0001_00",
+      "key": "CM_Tutorial_02_0001_00_0000",
+      "source": "プルルルル……プルルルル……プルルルル……ピ",
+      "target": "*Ring… ring… ring…* *Beep*",
+      "status": "translated",
+      "source_hash": 3478621927,
+      "speaker": "B"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0001_00",
+      "key": "CM_Tutorial_02_0001_00_0001",
+      "source": "プロデューサーさん！\n新しいお店がオープンしましたよ！",
+      "target": "Producer-san!\nA brand-new shop just opened up!",
+      "status": "translated",
+      "source_hash": 3323569122,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0001_00",
+      "key": "CM_Tutorial_02_0001_00_0002",
+      "source": "なんでも女の子に人気の、癒しのアイテムが揃って\nいるみたいです。みんなにも役立つかもしれません",
+      "target": "They apparently stock soothing items popular\nwith girls. Might come in handy for everyone!",
+      "status": "translated",
+      "source_hash": 3535487748,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "CML_Tutorial_02_0001_00",
+      "key": "CM_Tutorial_02_0001_00_0003",
+      "source": "本当ですか、ありがとうございます！\nこの後、リサーチしに行こうと思います",
+      "target": "Really? Thank you!\nI'll go check the place out right after this.",
+      "status": "translated",
+      "source_hash": 4135079382,
+      "speaker": "P"
+    }
+  ]
+}

@@ -1,0 +1,1456 @@
+{
+  "schema_version": 1,
+  "category": "commu_md_09",
+  "description": "Commu_MD.locres part 9/10 (Title_main_0012_X_12_00_EX .. Title_runintochr_0306_B_02_00, 181 JP).",
+  "locres_target": "Commu_MD",
+  "entries": [
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_X_12_00_EX",
+      "source": "１２／３１　その７　ＥＸ",
+      "target": "12/31 — Part 7 EX",
+      "status": "translated",
+      "source_hash": 3100553115
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_X_50_00_EX",
+      "source": "１２／１２　その１　ＥＸ",
+      "target": "12/12 — Part 1 EX",
+      "status": "translated",
+      "source_hash": 3392098187
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_X_51_00_EX",
+      "source": "１２／１２　その２　ＥＸ",
+      "target": "12/12 — Part 2 EX",
+      "status": "translated",
+      "source_hash": 3415913110
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_X_52_00_EX",
+      "source": "１２／１３　その２　ＥＸ",
+      "target": "12/13 — Part 2 EX",
+      "status": "translated",
+      "source_hash": 3376723377
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_X_53_00_EX",
+      "source": "１２／１５　その１　ＥＸ",
+      "target": "12/15 — Part 1 EX",
+      "status": "translated",
+      "source_hash": 3371255980
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_X_54_00_EX",
+      "source": "１２／１５　その２　ＥＸ",
+      "target": "12/15 — Part 2 EX",
+      "status": "translated",
+      "source_hash": 3438853119
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_Z_01_00",
+      "source": "エピローグ その１",
+      "target": "Epilogue — Part 1",
+      "status": "translated",
+      "source_hash": 3652428747
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_Z_02_00",
+      "source": "エピローグ その２",
+      "target": "Epilogue — Part 2",
+      "status": "translated",
+      "source_hash": 4034598713
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_Z_03_00",
+      "source": "エピローグ その３",
+      "target": "Epilogue — Part 3",
+      "status": "translated",
+      "source_hash": 1578337960
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_Z_04_00",
+      "source": "エピローグ その４",
+      "target": "Epilogue — Part 4",
+      "status": "translated",
+      "source_hash": 2750054109
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_main_0012_Z_50_00",
+      "source": "エピローグ その５",
+      "target": "Epilogue — Part 5",
+      "status": "translated",
+      "source_hash": 1548870213
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0101_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 1151168668
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0101_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1871430473
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0101_C_03_00",
+      "source": "仕事終わりにばったり　感謝　",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 3226906565
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0101_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1140816373
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0101_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 4215479952
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0101_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1803694106
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0101_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3544078207
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0102_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 545065826
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0102_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 191609015
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0102_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 2763445307
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0102_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 656343563
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0102_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2678285678
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0102_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 258100196
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0102_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3084790913
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0103_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 3037585399
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0103_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 2652597282
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0103_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 835059886
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0103_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2993673886
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0103_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 181645819
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0103_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2584911729
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0103_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 581892116
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0104_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 3921542302
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0104_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 3266006859
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0104_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 1836458951
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0104_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 4007654903
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0104_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 1449366162
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0104_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3332553752
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0104_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2115951485
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0105_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 2093819915
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0105_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1474010078
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0105_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 4161206098
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0105_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2075074914
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0105_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3272820231
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0105_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1406298253
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0105_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3949858792
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0106_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 405623797
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0106_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 859562016
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0106_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 2632354988
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0106_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 525294236
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0106_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2817736185
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0106_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 926028659
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0106_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2408477718
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0107_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 2371716960
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0107_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 2789946549
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0107_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 160847929
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0107_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2319420937
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0107_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 847505772
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0107_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2722285542
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0107_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 452894851
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0108_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 2706183463
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0108_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 2321262322
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0108_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 629590654
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0108_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2788105294
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0108_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 512981803
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0108_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2387760545
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0108_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 921580228
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0109_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 876462514
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0109_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 522941031
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0109_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 2968919787
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0109_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 861915355
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0109_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2346954686
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0109_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 455246132
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0109_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2745099857
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0110_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 2125018702
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0110_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1438614939
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0110_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 4200786199
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0110_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2043363111
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0110_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3245824066
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0110_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1370912456
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0110_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3909751213
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0111_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 3956925147
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0111_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 3234812174
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0111_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 1863466370
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0111_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3971738546
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0111_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 1409780951
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0111_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3301352029
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0111_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2088420664
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0112_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 2402916645
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0112_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 2754554608
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0112_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 200427132
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0112_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2287702092
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0112_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 820508457
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0112_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2686900643
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0112_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 412794566
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0113_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 441011632
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0113_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 828374629
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0113_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 2659357417
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0113_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 489374937
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0113_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2778145724
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0113_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 894831926
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0113_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2380950099
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0201_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 988100666
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0201_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 301173743
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0201_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 3190744931
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0201_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1032270163
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0201_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2235258422
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0201_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 368736444
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0201_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2907054041
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0202_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 1577403332
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0202_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1964240913
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0202_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 3670973597
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0202_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1499941549
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0202_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3789237704
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0202_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1897530178
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0202_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3383125031
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0203_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 3413481297
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0203_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 3764593796
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0203_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 1337870344
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0203_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3424099896
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0203_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 1957427549
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0203_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3832207319
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0203_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 1557573810
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0204_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 2546316344
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0204_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 3167946733
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0204_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 319712097
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0204_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2426912081
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0204_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 672913972
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0204_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3101357246
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0204_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 6722523
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0205_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 45441197
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0205_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 698602360
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0205_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 2256453620
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0205_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 98003396
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0205_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3177909921
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0205_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 766124075
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0205_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2501265230
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0206_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 1716853587
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0206_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1296279686
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0206_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 3802055690
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0206_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1630999098
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0206_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3649795423
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0206_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1229609941
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0206_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 4059446448
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0301_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 281870424
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0301_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1004254093
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0301_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 2483478273
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0301_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 397347121
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0301_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2937286228
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0301_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1070743774
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0301_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2272143291
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0302_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 1949137830
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0302_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1597753459
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0302_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 4041647359
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0302_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1934586575
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0302_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3421705642
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0302_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 1530018592
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0302_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3817757765
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0303_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 3781013299
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0303_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 3393920230
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0303_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 1704357994
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0303_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3862931034
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0303_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 1585692991
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0303_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3460493237
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0303_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 1996392656
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0304_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 3186461786
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0304_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 2533048207
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0304_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 958812931
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0304_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 3129967923
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0304_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 36954710
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0304_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 2465385692
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0304_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 709798841
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0305_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 681400527
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0305_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 59501338
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0305_C_03_00",
+      "source": "仕事終わりにばったり　感謝",
+      "target": "After-Work Run-In — Gratitude",
+      "status": "translated",
+      "source_hash": 2891351958
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0305_D_01_00",
+      "source": "通勤路でばったり　挨拶1",
+      "target": "Commute Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 805261734
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0305_D_01_01",
+      "source": "通勤路でばったり　挨拶2",
+      "target": "Commute Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 2537764547
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0305_E_02_00",
+      "source": "仕事終わりにばったり　挨拶1",
+      "target": "After-Work Run-In — Greeting 1",
+      "status": "translated",
+      "source_hash": 125966409
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0305_E_02_01",
+      "source": "仕事終わりにばったり　挨拶2",
+      "target": "After-Work Run-In — Greeting 2",
+      "status": "translated",
+      "source_hash": 3208544044
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0306_A_01_00",
+      "source": "通勤路でばったり　雑談１",
+      "target": "Commute Run-In — Chat 1",
+      "status": "translated",
+      "source_hash": 1283269425
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_runintochr_0306_B_02_00",
+      "source": "通勤路でばったり　雑談２",
+      "target": "Commute Run-In — Chat 2",
+      "status": "translated",
+      "source_hash": 1735102692
+    }
+  ]
+}

@@ -1,0 +1,1384 @@
+{
+  "schema_version": 1,
+  "category": "in_md_04",
+  "description": "In_MD.locres part 4/8 (TEXT_01_7309 .. TEXT_01_CAP_DETAIL_SF42, 172 JP).",
+  "locres_target": "In_MD",
+  "entries": [
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7309",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3705256434
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7310",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 1836840678
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7311",
+      "source": "<appeal_def>ユニゾンアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Unison Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3586625923
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7312",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3346153069
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7313",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 2144229640
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7314",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3793314225
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7315",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1520764628
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7316",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1209051450
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7317",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットのシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 4037856863
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7318",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 2832195081
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7319",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 276019564
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7320",
+      "source": "<appeal_def>ユニゾンチャージのサポート時に</>\r\n<appeal_def>ユニットのスターゲージを{0}％増やす</>",
+      "target": "<appeal_def>On Unison Charge support:</>\r\n<appeal_def>Unit Star Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3824480517
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7321",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 1531483744
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7322",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 1241332110
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7323",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 4047593195
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7324",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットのスターゲージを{0}％増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Star Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1821795922
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7325",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3559522615
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7326",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3332353753
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7327",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 2116274620
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7328",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 641784298
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7329",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 2667363983
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7330",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>ユニットのスターゲージを{0}％増やす</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Unit Star Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 794751387
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7401",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVo.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vo.</>",
+      "status": "translated",
+      "source_hash": 1844803730
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7402",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをDa.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Da.</>",
+      "status": "translated",
+      "source_hash": 2134955900
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7403",
+      "source": "<appeal_def>ユニゾンアピール開始から{0}秒間</>\r\n<appeal_def>能力リクエストをVi.に変える</>",
+      "target": "<appeal_def>Unison Appeal start ({0}s):</>\r\n<appeal_def>Ability Requests become Vi.</>",
+      "status": "translated",
+      "source_hash": 3355226137
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7404",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 1512802464
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7405",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3801608133
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7406",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 4028776491
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7407",
+      "source": "<appeal_def>ユニゾンアピールが発生している間</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>During Unison Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1218324302
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7408",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>ユニットの思い出を{0}増やす</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>Unit Memories +{0}</>",
+      "status": "translated",
+      "source_hash": 285030168
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7409",
+      "source": "<appeal_def>ユニゾンアピール開始時に</>\r\n<appeal_def>自分の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>At Unison Appeal start:</>\r\n<appeal_def>Own All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 2822852733
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7410",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに全員のテンションを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>All Tension +{0}% each</>",
+      "status": "translated",
+      "source_hash": 434315113
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7411",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>全員の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 2707388428
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7412",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>Rival Tension -{0}% each</>",
+      "status": "translated",
+      "source_hash": 3018512354
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7501",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のVo.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Vo. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 4132451581
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7502",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のDa.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Da. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 3840252691
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7503",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員のVi.スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Vi. Skill Boost +{0}%</>",
+      "status": "translated",
+      "source_hash": 1549401206
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7504",
+      "source": "<appeal_def>ユニゾンカウンター発生時に</>\r\n<appeal_def>相手の思い出を{0}減らす</>",
+      "target": "<appeal_def>On Unison Counter:</>\r\n<appeal_def>Rival Memories -{0}</>",
+      "status": "translated",
+      "source_hash": 3247359183
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7505",
+      "source": "<appeal_def>ユニゾンアピール中のPERFECT達成</>\r\n<appeal_def>1回ごとに相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>On Unison Appeal PERFECT:</>\r\n<appeal_def>Rival Synchro Gauge -{0}% each</>",
+      "status": "translated",
+      "source_hash": 2033361834
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_7506",
+      "source": "<appeal_def>ユニゾンコンプリート達成時に</>\r\n<appeal_def>全員の全スキルブーストを{0}％上げる</>",
+      "target": "<appeal_def>On Unison Complete:</>\r\n<appeal_def>All Skill Boosts +{0}%</>",
+      "status": "translated",
+      "source_hash": 1804012612
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8001",
+      "source": "４月３０日",
+      "target": "April 30",
+      "status": "translated",
+      "source_hash": 3759744215
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8002",
+      "source": "カレイドパビリオン",
+      "target": "Kaleido Pavilion",
+      "status": "translated",
+      "source_hash": 4071394105
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8003",
+      "source": "５月２８日",
+      "target": "May 28",
+      "status": "translated",
+      "source_hash": 1242623068
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8004",
+      "source": "スカイヒルズホール",
+      "target": "Sky Hills Hall",
+      "status": "translated",
+      "source_hash": 3620197605
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8005",
+      "source": "６月３０日",
+      "target": "June 30",
+      "status": "translated",
+      "source_hash": 1870377856
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8006",
+      "source": "アイドルフューチャー",
+      "target": "Idol Future",
+      "status": "translated",
+      "source_hash": 2110659694
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8007",
+      "source": "７月３０日",
+      "target": "July 30",
+      "status": "translated",
+      "source_hash": 3312614155
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8008",
+      "source": "スプラッシュガーデン",
+      "target": "Splash Garden",
+      "status": "translated",
+      "source_hash": 2635164509
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8009",
+      "source": "８月２７日",
+      "target": "August 27",
+      "status": "translated",
+      "source_hash": 632097848
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8010",
+      "source": "デルタライトキャンプ",
+      "target": "Delta Light Camp",
+      "status": "translated",
+      "source_hash": 2484028204
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8011",
+      "source": "９月３０日",
+      "target": "September 30",
+      "status": "translated",
+      "source_hash": 749937737
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8012",
+      "source": "LOVEフラッグシアター",
+      "target": "LOVE Flag Theater",
+      "status": "translated",
+      "source_hash": 1040616359
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8013",
+      "source": "１０月２９日",
+      "target": "October 29",
+      "status": "translated",
+      "source_hash": 2260397250
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8014",
+      "source": "ナイトメアカーニバル",
+      "target": "Nightmare Carnival",
+      "status": "translated",
+      "source_hash": 460182651
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8015",
+      "source": "１１月３０日",
+      "target": "November 30",
+      "status": "translated",
+      "source_hash": 2748429086
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8016",
+      "source": "サプライズ☆アリーナ",
+      "target": "Surprise☆Arena",
+      "status": "translated",
+      "source_hash": 2976128240
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8017",
+      "source": "１２月３１日",
+      "target": "December 31",
+      "status": "translated",
+      "source_hash": 165182357
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_8018",
+      "source": "スターリットドーム",
+      "target": "Starlit Dome",
+      "status": "translated",
+      "source_hash": 1371237315
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0355",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3468824780
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0357",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1691080775
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0360",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2006181661
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0373_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2314995447
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0373_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2605295897
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0373_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 603311740
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0374_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 4251250552
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0374_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 4023468182
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0374_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1466771443
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0377_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2331655560
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0377_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2555351654
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0377_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 552858883
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0507",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 3273028547
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0509_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 437357366
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0509_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 144975064
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0509_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2954380221
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0512_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3320561321
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0512_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3613266247
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0512_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1877112354
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0601",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2447638255
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0609",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1415042560
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0616",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3231631048
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0628",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2932782616
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0702",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 418585966
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0704",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1033388722
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0706",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2542897721
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0708",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2001665290
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0710",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2119226747
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0712",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3562610160
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0801",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2027040241
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0802",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1785168415
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0803",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3537626490
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0805",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 4155554470
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0806",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3842315592
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0807",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1572434477
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0809",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3177579806
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0810",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 214190602
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0811",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3027774831
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0815",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 991607352
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0818_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 2576175205
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0818_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 2335768459
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_0818_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 864327918
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_AF01",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3299302803
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_AF02",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3591565949
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_CF01",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1124563184
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_CF02",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1370674974
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_CMF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のシンクロゲージを{0}％減らす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Synchro Gauge -{0}%</>",
+      "status": "translated",
+      "source_hash": 182509872
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_CSF11",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1120546534
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_CSF12",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1350533384
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_CSF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3427084549
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_DF01",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3204350085
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_DF02",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2890608491
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_DF03",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 351750158
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_DF04",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2300604599
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_DF05",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 832313298
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_DF06",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 589936700
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_KSF11",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3742496852
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_KSF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1369374647
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_KSF22",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1126912089
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_LF01",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 3454869450
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_LF02",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3747131428
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF01_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3778631438
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF01_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 4086102240
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF01_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1261477765
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF02_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2527561214
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF02_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2215782928
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF02_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1018056053
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF03_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 218286481
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF03_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 532113023
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF03_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2802516250
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF04_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2040143902
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF04_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1798279152
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF04_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3549685909
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF05_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3795807345
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF05_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 4035625887
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF05_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1211540730
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF06_1",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2510405249
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF06_2",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2266239343
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MF06_3",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 1068004874
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MSF11",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 1530029441
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MSF12",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 1233635951
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MSF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 3585958498
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_MSF22",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3339242892
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_NSF11",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 4103809099
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_NSF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2048143272
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_QSF01",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2758341585
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_QSF02",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3067960383
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_QSF03",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 241253210
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF17",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 1289820460
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF18",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 344066426
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF19",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2889772575
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF20",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 1605969526
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF21",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3875881235
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF22",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 4122013437
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF23",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 1292667288
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF24",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3504058657
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF25",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 1751635524
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF26",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2060614058
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF27",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 3261996751
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF28",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2584546969
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF29",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 582052348
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF30",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 2467505896
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF31",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 732905869
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF32",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 958066275
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF33",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロゲージを{0}％増やす</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gauge +{0}%</>",
+      "status": "translated",
+      "source_hash": 2175174918
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF34",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 477213119
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF35",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 2764953306
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF36",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3061348660
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF37",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 247733841
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF38",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 1453788679
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF39",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 3994773858
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF40",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>相手のテンションを{0}％下げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Rival Tension -{0}%</>",
+      "status": "translated",
+      "source_hash": 2580951025
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF41",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のシンクロ増加量を{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Synchro Gain +{0}%</>",
+      "status": "translated",
+      "source_hash": 560613524
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_CAP_DETAIL_SF42",
+      "source": "<appeal_def>クライマックスアピール終了時に</>\r\n<appeal_def>自分のテンションを{0}％上げる</>",
+      "target": "<appeal_def>After Climax Appeal:</>\r\n<appeal_def>Own Tension +{0}%</>",
+      "status": "translated",
+      "source_hash": 870311802
+    }
+  ]
+}

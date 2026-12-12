@@ -1,0 +1,1320 @@
+{
+  "schema_version": 1,
+  "category": "out_ui_03",
+  "description": "Out-of-Stage Menus & Office UI part 3/6 (OPTION_CATEGORY_KEY_006 .. Option_CategoryInfo_023) from Out_UI.locres.",
+  "locres_target": "Out_UI",
+  "entries": [
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_006",
+      "source": "カーソル移動（右）",
+      "target": "Move Cursor (Right)",
+      "status": "translated",
+      "source_hash": 794613766
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_007",
+      "source": "タブ切替（左）",
+      "target": "Switch Tab (Left)",
+      "status": "translated",
+      "source_hash": 2548088675
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_008",
+      "source": "タブ切替（右）",
+      "target": "Switch Tab (Right)",
+      "status": "translated",
+      "source_hash": 3481513781
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_009",
+      "source": "カメラ移動/モデル移動",
+      "target": "Move Camera / Model",
+      "status": "translated",
+      "source_hash": 2000668752
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_011",
+      "source": "システムメニューを開く",
+      "target": "Open System Menu",
+      "status": "translated",
+      "source_hash": 2116149281
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_012",
+      "source": "アイテム/ステージスタート",
+      "target": "Item / Start Stage",
+      "status": "translated",
+      "source_hash": 1821659087
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_013",
+      "source": "メニューを開く",
+      "target": "Open Menu",
+      "status": "translated",
+      "source_hash": 3559401642
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_014",
+      "source": "アイテム/ステージスタート",
+      "target": "Item / Start Stage",
+      "status": "translated",
+      "source_hash": 1241452563
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_015",
+      "source": "台詞送り",
+      "target": "Advance Dialogue",
+      "status": "translated",
+      "source_hash": 4047730550
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_016",
+      "source": "バックログ",
+      "target": "Backlog",
+      "status": "translated",
+      "source_hash": 3824605336
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_017",
+      "source": "選択肢（上）",
+      "target": "Select Option (Up)",
+      "status": "translated",
+      "source_hash": 1531625469
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_018",
+      "source": "選択肢（下）",
+      "target": "Select Option (Down)",
+      "status": "translated",
+      "source_hash": 53063595
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_019",
+      "source": "UI非表示",
+      "target": "Hide UI",
+      "status": "translated",
+      "source_hash": 3147155662
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_001",
+      "source": "↑　　　　　　　",
+      "target": "↑　　　　　　　",
+      "status": "translated",
+      "source_hash": 2623794681
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_002",
+      "source": "→　　　　　　　",
+      "target": "→　　　　　　　",
+      "status": "translated",
+      "source_hash": 2396406295
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_003",
+      "source": "←　　　　　　　",
+      "target": "←　　　　　　　",
+      "status": "translated",
+      "source_hash": 912926066
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_004",
+      "source": "↓　　　　　　　",
+      "target": "↓　　　　　　　",
+      "status": "translated",
+      "source_hash": 2881297867
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_005",
+      "source": "決めポーズ１　　",
+      "target": "Signature Pose 1",
+      "status": "translated",
+      "source_hash": 318864046
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_006",
+      "source": "決めポーズ２　　",
+      "target": "Signature Pose 2",
+      "status": "translated",
+      "source_hash": 28628288
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_007",
+      "source": "決めポーズ３　　",
+      "target": "Signature Pose 3",
+      "status": "translated",
+      "source_hash": 3104354853
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Da_008",
+      "source": "決めポーズ４　　",
+      "target": "Signature Pose 4",
+      "status": "translated",
+      "source_hash": 3781927539
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_001",
+      "source": "表情指示１　　　",
+      "target": "Expression 1",
+      "status": "translated",
+      "source_hash": 2817034361
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_002",
+      "source": "表情指示２　　　",
+      "target": "Expression 2",
+      "status": "translated",
+      "source_hash": 3042781079
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_003",
+      "source": "表情指示３　　　",
+      "target": "Expression 3",
+      "status": "translated",
+      "source_hash": 232866034
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_004",
+      "source": "表情指示４　　　",
+      "target": "Expression 4",
+      "status": "translated",
+      "source_hash": 2419488843
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_005",
+      "source": "ポーズ指示１　　",
+      "target": "Pose 1",
+      "status": "translated",
+      "source_hash": 680140590
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_006",
+      "source": "ポーズ指示２　　",
+      "target": "Pose 2",
+      "status": "translated",
+      "source_hash": 977252544
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_007",
+      "source": "ポーズ指示３　　",
+      "target": "Pose 3",
+      "status": "translated",
+      "source_hash": 2189678501
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_008",
+      "source": "ポーズ指示４　　",
+      "target": "Pose 4",
+      "status": "translated",
+      "source_hash": 3672164339
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_009",
+      "source": "特別な演技指示１",
+      "target": "Special Performance 1",
+      "status": "translated",
+      "source_hash": 1650237590
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vi_010",
+      "source": "特別な演技指示２",
+      "target": "Special Performance 2",
+      "status": "translated",
+      "source_hash": 3556700034
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_001",
+      "source": "発声１　　　　　",
+      "target": "Vocalization 1",
+      "status": "translated",
+      "source_hash": 600511916
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_002",
+      "source": "発声２　　　　　",
+      "target": "Vocalization 2",
+      "status": "translated",
+      "source_hash": 830388802
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_003",
+      "source": "発声３　　　　　",
+      "target": "Vocalization 3",
+      "status": "translated",
+      "source_hash": 2311249191
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_004",
+      "source": "発声４　　　　　",
+      "target": "Vocalization 4",
+      "status": "translated",
+      "source_hash": 336979358
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_005",
+      "source": "ブレス１　　　　",
+      "target": "Breath 1",
+      "status": "translated",
+      "source_hash": 2896790267
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_006",
+      "source": "ブレス２　　　　",
+      "target": "Breath 2",
+      "status": "translated",
+      "source_hash": 3189517589
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_007",
+      "source": "音階変化 上　　　",
+      "target": "Pitch Up",
+      "status": "translated",
+      "source_hash": 111168112
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_Vo_008",
+      "source": "音階変化 下　　　",
+      "target": "Pitch Down",
+      "status": "translated",
+      "source_hash": 1589860902
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_001",
+      "source": "1st（5人編成時）",
+      "target": "1st (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 3826432364
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_002",
+      "source": "2nd（5人編成時）",
+      "target": "2nd (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 4138145410
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_003",
+      "source": "3rd（5人編成時）",
+      "target": "3rd (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 1310421479
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_004",
+      "source": "4th（5人編成時）",
+      "target": "4th (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 3553380702
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_005",
+      "source": "5th（5人編成時）",
+      "target": "5th (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 1802513979
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_006",
+      "source": "ユニゾンアピール使用アイドル変更→",
+      "target": "Change Unison Appeal Idol →",
+      "status": "translated",
+      "source_hash": 2042986965
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_007",
+      "source": "ユニゾンアピール使用アイドル変更←",
+      "target": "Change Unison Appeal Idol ←",
+      "status": "translated",
+      "source_hash": 3245991600
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_009",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 564564355
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_011",
+      "source": "クライマックスアピール",
+      "target": "Climax Appeal",
+      "status": "translated",
+      "source_hash": 683194866
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_012",
+      "source": "思い出アピール",
+      "target": "Memory Appeal",
+      "status": "translated",
+      "source_hash": 973936156
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_LIVE_013",
+      "source": "ユニゾンチャージを減らす",
+      "target": "Decrease Unison Charge",
+      "status": "translated",
+      "source_hash": 2192667001
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_001",
+      "source": "ターゲット切替↑/カーソル移動↑",
+      "target": "Switch Target ↑/Move Cursor ↑",
+      "status": "translated",
+      "source_hash": 664308280
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_002",
+      "source": "ターゲット切替↓/カーソル移動↓",
+      "target": "Switch Target ↓/Move Cursor ↓",
+      "status": "translated",
+      "source_hash": 892151254
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_003",
+      "source": "ターゲット切替←/カーソル移動←",
+      "target": "Switch Target ←/Move Cursor ←",
+      "status": "translated",
+      "source_hash": 2375107251
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_004",
+      "source": "ターゲット切替→/カーソル移動→",
+      "target": "Switch Target →/Move Cursor →",
+      "status": "translated",
+      "source_hash": 273054218
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_005",
+      "source": "位置リセット",
+      "target": "Reset Position",
+      "status": "translated",
+      "source_hash": 2834963823
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_006",
+      "source": "ロール/ズームリセット",
+      "target": "Reset Roll/Zoom",
+      "status": "translated",
+      "source_hash": 3125785217
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_007",
+      "source": "フォトモード終了ダイアログ",
+      "target": "Exit Photo Mode Dialog",
+      "status": "translated",
+      "source_hash": 49534436
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_008",
+      "source": "高解像度モード",
+      "target": "High-Resolution Mode",
+      "status": "translated",
+      "source_hash": 1519437234
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_009",
+      "source": "カメラ操作切替/タブ切替（左）",
+      "target": "Switch Camera Controls/Switch Tab (Left)",
+      "status": "translated",
+      "source_hash": 3794576087
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_013",
+      "source": "効果・フレーム切替/初期値に戻す",
+      "target": "Switch Effects/Frames/Reset to Default",
+      "status": "translated",
+      "source_hash": 1094402605
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_014",
+      "source": "設定メニュー呼び出し/閉じる",
+      "target": "Open Settings Menu/Close",
+      "status": "translated",
+      "source_hash": 3706485396
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_015",
+      "source": "ガイドON/OFF/決定",
+      "target": "Guide On/Off / Confirm",
+      "status": "translated",
+      "source_hash": 1682972145
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_PHOTO_016",
+      "source": "カメラモード切替/閉じる",
+      "target": "Switch Camera Mode/Close",
+      "status": "translated",
+      "source_hash": 1994764831
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_001",
+      "source": "カメラ切替↑（UP CAM/CAM1)",
+      "target": "Switch Camera ↑ (UP CAM/CAM1)",
+      "status": "translated",
+      "source_hash": 1359608505
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_002",
+      "source": "カメラ切替↓（LONG CAM/CAM4)",
+      "target": "Switch Camera ↓ (LONG CAM/CAM4)",
+      "status": "translated",
+      "source_hash": 1136416087
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_003",
+      "source": "カメラ切替←（MID CAM/CAM2)",
+      "target": "Switch Camera ← (MID CAM/CAM2)",
+      "status": "translated",
+      "source_hash": 4211094066
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_004",
+      "source": "カメラ切替→（AUTO CAM/CAM3)",
+      "target": "Switch Camera → (AUTO CAM/CAM3)",
+      "status": "translated",
+      "source_hash": 1725368971
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_005",
+      "source": "1stアイドル注目（5人編成時）",
+      "target": "Focus 1st Idol (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 3731582446
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_006",
+      "source": "2ndアイドル注目（5人編成時）",
+      "target": "Focus 2nd Idol (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 3437150720
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_007",
+      "source": "3rdアイドル注目（5人編成時）",
+      "target": "Focus 3rd Idol (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 1952621925
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_008",
+      "source": "4thアイドル注目（5人編成時）",
+      "target": "Focus 4th Idol (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 738309427
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_009",
+      "source": "5thアイドル注目（5人編成時）",
+      "target": "Focus 5th Idol (5-Member Formation)",
+      "status": "translated",
+      "source_hash": 2495468118
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_010",
+      "source": "予約（カメラ切替時アイドル注目）/解除",
+      "target": "Reserve (Focus Idol on Camera Switch)/Cancel",
+      "status": "translated",
+      "source_hash": 622828866
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_011",
+      "source": "アングル↑",
+      "target": "Angle ↑",
+      "status": "translated",
+      "source_hash": 2644769319
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_012",
+      "source": "アングル↓",
+      "target": "Angle ↓",
+      "status": "translated",
+      "source_hash": 2400605641
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_013",
+      "source": "アングル←",
+      "target": "Angle ←",
+      "status": "translated",
+      "source_hash": 933900972
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_014",
+      "source": "アングル→",
+      "target": "Angle →",
+      "status": "translated",
+      "source_hash": 2860321301
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_015",
+      "source": "UI非表示",
+      "target": "Hide UI",
+      "status": "translated",
+      "source_hash": 314666352
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_016",
+      "source": "フォトモード",
+      "target": "Photo Mode",
+      "status": "translated",
+      "source_hash": 7651998
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_017",
+      "source": "PAUSE",
+      "target": "PAUSE",
+      "status": "translated",
+      "source_hash": 3100157435
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_018",
+      "source": "カメラモード切替",
+      "target": "Switch Camera Mode",
+      "status": "translated",
+      "source_hash": 3769349549
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_019",
+      "source": "ユニゾンアピール使用アイドル変更",
+      "target": "Change Unison Appeal Idol",
+      "status": "translated",
+      "source_hash": 1477956296
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_020",
+      "source": "（ホールド）CUSTOM　SETTING1",
+      "target": "(Hold) CUSTOM SETTING1",
+      "status": "translated",
+      "source_hash": 2878380705
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_021",
+      "source": "（ホールド）CUSTOM　SETTING2",
+      "target": "(Hold) CUSTOM SETTING2",
+      "status": "translated",
+      "source_hash": 321715652
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_026",
+      "source": "ユニゾンアピール使用アイドル変更→",
+      "target": "Change Unison Appeal Idol →",
+      "status": "translated",
+      "source_hash": 2398864765
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_027",
+      "source": "ユニゾンアピール使用アイドル変更←",
+      "target": "Change Unison Appeal Idol ←",
+      "status": "translated",
+      "source_hash": 910664216
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_028",
+      "source": "CUSTOM発動1（SETTING1 SET1）",
+      "target": "CUSTOM Trigger 1 (SETTING1 SET1)",
+      "status": "translated",
+      "source_hash": 1847898702
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_029",
+      "source": "CUSTOM発動2（SETTING1 SET2）",
+      "target": "CUSTOM Trigger 2 (SETTING1 SET2)",
+      "status": "translated",
+      "source_hash": 3600340267
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_030",
+      "source": "CUSTOM発動3（SETTING1 SET3）",
+      "target": "CUSTOM Trigger 3 (SETTING1 SET3)",
+      "status": "translated",
+      "source_hash": 1731893823
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_031",
+      "source": "CUSTOM発動4（SETTING1 SET4）",
+      "target": "CUSTOM Trigger 4 (SETTING1 SET4)",
+      "status": "translated",
+      "source_hash": 3750165850
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_032",
+      "source": "CUSTOM発動5（SETTING2 SET5）",
+      "target": "CUSTOM Trigger 5 (SETTING2 SET5)",
+      "status": "translated",
+      "source_hash": 3442692788
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_033",
+      "source": "CUSTOM発動6（SETTING2 SET6）",
+      "target": "CUSTOM Trigger 6 (SETTING2 SET6)",
+      "status": "translated",
+      "source_hash": 1972319697
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_034",
+      "source": "CUSTOM発動7（SETTING2 SET7）",
+      "target": "CUSTOM Trigger 7 (SETTING2 SET7)",
+      "status": "translated",
+      "source_hash": 3898084712
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_S4U_035",
+      "source": "CUSTOM発動8（SETTING2 SET8）",
+      "target": "CUSTOM Trigger 8 (SETTING2 SET8)",
+      "status": "translated",
+      "source_hash": 1357146637
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_001",
+      "source": "画面の解像度を設定します。",
+      "target": "Sets the screen resolution.",
+      "status": "translated",
+      "source_hash": 61771881
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_002",
+      "source": "画面をフルスクリーンにするかウインドウにするかを設定します。",
+      "target": "Sets fullscreen or windowed mode.",
+      "status": "translated",
+      "source_hash": 286998407
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_003",
+      "source": "1秒間に絵を描画する際の最大回数を設定します。",
+      "target": "Sets the maximum number of frames drawn per second.",
+      "status": "translated",
+      "source_hash": 2846316770
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_004",
+      "source": "アンチエイリアスの品質を設定します。",
+      "target": "Sets the anti-aliasing quality.",
+      "status": "translated",
+      "source_hash": 879779931
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_005",
+      "source": "内部解像度を設定します。",
+      "target": "Sets the internal rendering resolution.",
+      "status": "translated",
+      "source_hash": 2362181438
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_006",
+      "source": "影の品質を設定します。",
+      "target": "Sets the shadow quality.",
+      "status": "translated",
+      "source_hash": 2658773200
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_007",
+      "source": "垂直同期(VSync)の有効無効を設定します。",
+      "target": "Enables or disables vertical sync (VSync).",
+      "status": "translated",
+      "source_hash": 650497973
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_008",
+      "source": "被写界深度の品質を設定します。",
+      "target": "Sets the depth-of-field quality.",
+      "status": "translated",
+      "source_hash": 2124865507
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_009",
+      "source": "LevelOfDetailがかかる距離を設定します。",
+      "target": "Sets the distance at which LOD is applied.",
+      "status": "translated",
+      "source_hash": 3323639942
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_010",
+      "source": "映り込みの品質を設定します。",
+      "target": "Sets the reflection quality.",
+      "status": "translated",
+      "source_hash": 2008610706
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_HELP_GRAPHIC_011",
+      "source": "使用するDirectXのバージョンを設定します。",
+      "target": "Sets the DirectX version to use.",
+      "status": "translated",
+      "source_hash": 3473182967
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_KEY_TAB_001",
+      "source": "COMMON",
+      "target": "COMMON",
+      "status": "translated",
+      "source_hash": 4099799114
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_KEY_TAB_004",
+      "source": "S4U",
+      "target": "S4U",
+      "status": "translated",
+      "source_hash": 3280144504
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_KEY_TAB_005",
+      "source": "PHOTO",
+      "target": "PHOTO",
+      "status": "translated",
+      "source_hash": 2067754781
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TAB_001",
+      "source": "Vo.\r\nLESSON",
+      "target": "Vo.\r\nLESSON",
+      "status": "translated",
+      "source_hash": 3530129894
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TAB_002",
+      "source": "Da.\r\nLESSON",
+      "target": "Da.\r\nLESSON",
+      "status": "translated",
+      "source_hash": 3235655176
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TAB_003",
+      "source": "Vi.\r\nLESSON",
+      "target": "Vi.\r\nLESSON",
+      "status": "translated",
+      "source_hash": 2019576173
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_001",
+      "source": "音に合わせて{0}を押してください。\r\n10回入力後に設定が設定されます。",
+      "target": "Press {0} in time with the music.\r\nThe setting is applied after 10 inputs.",
+      "status": "translated",
+      "source_hash": 2636858942
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_003",
+      "source": "回",
+      "target": "Times",
+      "status": "translated",
+      "source_hash": 925011637
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_004",
+      "source": "現在の値でタイミングが調整されています。",
+      "target": "Timing is adjusted to the current value.",
+      "status": "translated",
+      "source_hash": 2868229644
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_005",
+      "source": "左右の入力で変更もできます。",
+      "target": "You can also change it with left/right input.",
+      "status": "translated",
+      "source_hash": 306827625
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_006",
+      "source": "初期化",
+      "target": "Reset",
+      "status": "translated",
+      "source_hash": 16547463
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_007",
+      "source": "終了",
+      "target": "Exit",
+      "status": "translated",
+      "source_hash": 3091208674
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_008",
+      "source": "試聴",
+      "target": "Preview",
+      "status": "translated",
+      "source_hash": 3760392628
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_TEXT_009",
+      "source": "削除",
+      "target": "Delete",
+      "status": "translated",
+      "source_hash": 1486843601
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_BONUS_000",
+      "source": "{0}人",
+      "target": "{0} people",
+      "status": "translated",
+      "source_hash": 3078457528
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_000",
+      "source": "ファン人数指標",
+      "target": "Fan Count Target",
+      "status": "translated",
+      "source_hash": 1648274140
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_001",
+      "source": "残り必要ファン人数",
+      "target": "Fans Needed",
+      "status": "translated",
+      "source_hash": 3666005433
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_005",
+      "source": "期間",
+      "target": "Dates",
+      "status": "translated",
+      "source_hash": 1440766702
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_STAGE_001",
+      "source": "週末ステージ１",
+      "target": "Weekend Stage 1",
+      "status": "translated",
+      "source_hash": 576199662
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_STAGE_002",
+      "source": "週末ステージ２",
+      "target": "Weekend Stage 2",
+      "status": "translated",
+      "source_hash": 820884480
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_STAGE_003",
+      "source": "週末ステージ３",
+      "target": "Weekend Stage 3",
+      "status": "translated",
+      "source_hash": 2287063909
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_STAGE_004",
+      "source": "週末ステージ４",
+      "target": "Weekend Stage 4",
+      "status": "translated",
+      "source_hash": 361163740
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_FANTARGET_STAGE_005",
+      "source": "平日ステージ",
+      "target": "Weekday",
+      "status": "translated",
+      "source_hash": 2906295481
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_000",
+      "source": "月間条件２",
+      "target": "Monthly Requirement 2",
+      "status": "translated",
+      "source_hash": 1057878538
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_001",
+      "source": "ステージ選考",
+      "target": "Stage Selection",
+      "status": "translated",
+      "source_hash": 2276562287
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_002",
+      "source": "開催日",
+      "target": "Date",
+      "status": "translated",
+      "source_hash": 2500082305
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_003",
+      "source": "参加人数",
+      "target": "Members",
+      "status": "translated",
+      "source_hash": 767057380
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_004",
+      "source": "課題曲",
+      "target": "Assigned Song",
+      "status": "translated",
+      "source_hash": 2960090461
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_006",
+      "source": "自由選択",
+      "target": "Free Choice",
+      "status": "translated",
+      "source_hash": 442936790
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_007",
+      "source": "合宿後に改めて検討予定",
+      "target": "To Be Reviewed After Camp",
+      "status": "translated",
+      "source_hash": 2732247731
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_008",
+      "source": "参加ステージ",
+      "target": "Stages Entered",
+      "status": "translated",
+      "source_hash": 4206484197
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_STAGE_009",
+      "source": "最終ステージ",
+      "target": "Final Stage",
+      "status": "translated",
+      "source_hash": 1107672448
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_TEXT_000",
+      "source": "獲得ファン人数",
+      "target": "Fans Gained",
+      "status": "translated",
+      "source_hash": 185015840
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_TEXT_001",
+      "source": "月間条件１",
+      "target": "Monthly Requirement 1",
+      "status": "translated",
+      "source_hash": 3015407941
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_TEXT_002",
+      "source": "新規獲得",
+      "target": "New Fans",
+      "status": "translated",
+      "source_hash": 2702104235
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_TEXT_003",
+      "source": "進捗",
+      "target": "Progress",
+      "status": "translated",
+      "source_hash": 431141326
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_TITLE_000",
+      "source": "O",
+      "target": "O",
+      "status": "translated",
+      "source_hash": 2341394801
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_TITLE_001",
+      "source": "RDER",
+      "target": "RDER",
+      "status": "translated",
+      "source_hash": 858963476
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ORDER_TITLE_002",
+      "source": "{0}月選考条件",
+      "target": "Month {0} Selection Requirements",
+      "status": "translated",
+      "source_hash": 562500090
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_001",
+      "source": "楽曲の音量を調整します。",
+      "target": "Adjusts the song volume.",
+      "status": "translated",
+      "source_hash": 1596024597
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_002",
+      "source": "ボイスの音量を調整します。",
+      "target": "Adjusts the voice volume.",
+      "status": "translated",
+      "source_hash": 1301596411
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_003",
+      "source": "SEの音量を調整します。",
+      "target": "Adjusts the sound effects volume.",
+      "status": "translated",
+      "source_hash": 4113084318
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_004",
+      "source": "ステージ中のボーカルの音量を調整します。",
+      "target": "Adjusts the Vocal volume during stages.",
+      "status": "translated",
+      "source_hash": 1761580839
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_005",
+      "source": "歓声の音量を調整します。",
+      "target": "Adjusts the crowd cheering volume.",
+      "status": "translated",
+      "source_hash": 3494113346
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_006",
+      "source": "サラウンド音響効果を設定します。お使いの機器によっては最適なバランスになります。",
+      "target": "Adjusts surround sound for optimal balance on your audio device.",
+      "status": "translated",
+      "source_hash": 3270926252
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_007",
+      "source": "振動機能の設定を行います。",
+      "target": "Configures vibration settings.",
+      "status": "translated",
+      "source_hash": 2051684553
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_011",
+      "source": "アンコールや「S4U!」のステージでの楽曲タイトルの表示を設定します。",
+      "target": "Sets song title display during Encore and S4U! stages.",
+      "status": "translated",
+      "source_hash": 2475386763
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_012",
+      "source": "アンコールや「S4U!」のステージでの歌詞の表示を設定します。",
+      "target": "Sets lyric display during Encore and S4U! stages.",
+      "status": "translated",
+      "source_hash": 2168375397
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_013",
+      "source": "アンコールや「S4U!」のステージ開始時のカメラを設定します。",
+      "target": "Sets the camera at the start of Encore and S4U! stages.",
+      "status": "translated",
+      "source_hash": 964865792
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_014",
+      "source": "アンコールや「S4U!」のステージ開始時の選択アイドルを設定します。",
+      "target": "Sets the chosen idol at the start of Encore/S4U! stages.",
+      "status": "translated",
+      "source_hash": 2757072825
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_015",
+      "source": "コミュのスキップを行う際に確認を行います。",
+      "target": "Prompts for confirmation when skipping a Commu.",
+      "status": "translated",
+      "source_hash": 485093596
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_016",
+      "source": "リハーサル（手動設定）",
+      "target": "Rehearsal (Manual Settings)",
+      "status": "translated",
+      "source_hash": 240934706
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_017",
+      "source": "現在の設定",
+      "target": "Current Settings",
+      "status": "translated",
+      "source_hash": 3068147799
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_018",
+      "source": "ステージ終了後にアンコールを行うか設定します。",
+      "target": "Sets whether to play an Encore after a stage.",
+      "status": "translated",
+      "source_hash": 4001572865
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_019",
+      "source": "プロデューサー名の変更を行います。",
+      "target": "Change your Producer name.",
+      "status": "translated",
+      "source_hash": 1446989668
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_020",
+      "source": "ボイス設定",
+      "target": "Voice Settings",
+      "status": "translated",
+      "source_hash": 2780301069
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_021",
+      "source": "リバーブ効果の強さを変更します。 ※ライブシーンのみに影響します",
+      "target": "Changes reverb strength. Only affects Live scenes.",
+      "status": "translated",
+      "source_hash": 486826088
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_022",
+      "source": "リバーブ効果にヘッドフォン向けのサラウンド効果を付与します。",
+      "target": "Adds a headphone surround effect to reverb.",
+      "status": "translated",
+      "source_hash": 263311238
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_023",
+      "source": "アンコールや「S4U!」のステージシーンでのステージガイドの表示を設定します。",
+      "target": "Sets stage guide display during Encore and S4U! stages.",
+      "status": "translated",
+      "source_hash": 3071125731
+    }
+  ]
+}

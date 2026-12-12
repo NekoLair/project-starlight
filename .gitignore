@@ -1,0 +1,45 @@
+# Proprietary game files & dumps (NEVER commit copyrighted game assets)
+game_files/
+extracted/
+dumps/
+*.pak
+*.ucas
+*.utoc
+*.uasset
+*.uexp
+*.ubulk
+*.locres
+
+# Local machine paths, playtest screenshots & private workspace configs
+config/local.json
+screenshots/
+.agent/
+.agents/
+.opencode/
+AGENTS.md
+opencode.jsonc
+scripts/opencode_swarm.py
+docs/ANTIGRAVITY_HANDOFF.md
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,1384 @@
+{
+  "schema_version": 1,
+  "category": "in_md_01",
+  "description": "In_MD.locres part 1/8 (TEXT_01_0001 .. TEXT_01_2008, 172 JP).",
+  "locres_target": "In_MD",
+  "entries": [
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0001",
+      "source": "今日もノッてくぜー！！",
+      "target": "Let's get hyped today, too!!",
+      "status": "translated",
+      "source_hash": 2466954136
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0002",
+      "source": "ええー、もう終わりー？",
+      "target": "Aww, already over?",
+      "status": "translated",
+      "source_hash": 2176783478
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0011",
+      "source": "全然ユレがたんないよ！！",
+      "target": "The hype's not nearly enough yet!!",
+      "status": "translated",
+      "source_hash": 1604369158
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0012",
+      "source": "もっとノッてこー！",
+      "target": "Let's get even more into it!",
+      "status": "translated",
+      "source_hash": 1293227240
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0021",
+      "source": "ノッてきた！",
+      "target": "Now we're fired up!",
+      "status": "translated",
+      "source_hash": 3509566693
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0022",
+      "source": "チケットとれて良かったー！",
+      "target": "Glad I could get a ticket!",
+      "status": "translated",
+      "source_hash": 3281654539
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0031",
+      "source": "テンション上がってきたー！",
+      "target": "My excitement's through the roof!",
+      "status": "translated",
+      "source_hash": 495303803
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0032",
+      "source": "ユレてきた！！",
+      "target": "Now the venue's rocking!!",
+      "status": "translated",
+      "source_hash": 254808981
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0041",
+      "source": "やっぱ、歌は生できかないとね！",
+      "target": "You've gotta hear singing live, right?",
+      "status": "translated",
+      "source_hash": 390116706
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0042",
+      "source": "この歌声を待ってたんだ！",
+      "target": "I've been waiting for that voice!",
+      "status": "translated",
+      "source_hash": 99949196
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0051",
+      "source": "キャー！今のステップステキー！！",
+      "target": "Kyaa! That footwork was amazing!!",
+      "status": "translated",
+      "source_hash": 3689592316
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0052",
+      "source": "踊りがカッコイイよね！！",
+      "target": "The dancing is so cool!!",
+      "status": "translated",
+      "source_hash": 3378453010
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0061",
+      "source": "あ、今こっち見て笑ったよね！！",
+      "target": "Oh! She just looked over here and smiled, didn't she!!",
+      "status": "translated",
+      "source_hash": 1432728095
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_0062",
+      "source": "あの笑顔に、いやされるんだよなあ！",
+      "target": "That smile totally melts my heart!",
+      "status": "translated",
+      "source_hash": 1204821489
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1001",
+      "source": "合格できるのは上位{CLEAR_RANK}組までですよ",
+      "target": "Only the top {CLEAR_RANK} groups will pass, okay?",
+      "status": "translated",
+      "source_hash": 1029843465
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1002",
+      "source": "ふー……。お疲れ様です",
+      "target": "Whew… Good work.",
+      "status": "translated",
+      "source_hash": 802653671
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1051",
+      "source": "私の指示通りの順番でアピールしてください",
+      "target": "Please appeal in the order I give you.",
+      "status": "translated",
+      "source_hash": 1971463277
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1052",
+      "source": "そうです！素晴らしいですね",
+      "target": "Yes! That's wonderful.",
+      "status": "translated",
+      "source_hash": 1731693443
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1053",
+      "source": "…ちょっと難しかったでしょうか？",
+      "target": "…Was that a little too difficult?",
+      "status": "translated",
+      "source_hash": 3750489318
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1061",
+      "source": "元気がいいアイドル、ポイント高いですよ！",
+      "target": "An energetic idol earns lots of points!",
+      "status": "translated",
+      "source_hash": 4211942286
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1062",
+      "source": "あなたの歌声、魅力的です！",
+      "target": "Your singing voice is so charming!",
+      "status": "translated",
+      "source_hash": 3921185888
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1063",
+      "source": "あなたのダンス、目が離せません！",
+      "target": "I can't take my eyes off your dancing!",
+      "status": "translated",
+      "source_hash": 1359276805
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1064",
+      "source": "あなたの笑顔、素敵ですね！",
+      "target": "Your smile is lovely!",
+      "status": "translated",
+      "source_hash": 3436434364
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1065",
+      "source": "センターの子に注目ね！",
+      "target": "Keep your eyes on the center girl!",
+      "status": "translated",
+      "source_hash": 1953477849
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1066",
+      "source": "あなたアピールが少ないわ、見せてくれる",
+      "target": "You're holding back—show me more appeal!",
+      "status": "translated",
+      "source_hash": 1725569847
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1067",
+      "source": "私のジンクス２番の位置の子に注目よ！",
+      "target": "My lucky hunch says watch the girl in position 2!",
+      "status": "translated",
+      "source_hash": 3731258450
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1068",
+      "source": "私のジンクス３番の位置の子に注目よ！",
+      "target": "My lucky hunch says watch the girl in position 3!",
+      "status": "translated",
+      "source_hash": 2248502276
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1069",
+      "source": "私のジンクス４番の位置の子に注目よ！",
+      "target": "My lucky hunch says watch the girl in position 4!",
+      "status": "translated",
+      "source_hash": 1052314465
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1070",
+      "source": "私のジンクス５番の位置の子に注目よ！",
+      "target": "My lucky hunch says watch the girl in position 5!",
+      "status": "translated",
+      "source_hash": 2400928885
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1101",
+      "source": "俺の番組に出演できるのは上位{CLEAR_RANK}組まで！",
+      "target": "Only the top {CLEAR_RANK} groups can appear on my show!",
+      "status": "translated",
+      "source_hash": 2798085734
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1102",
+      "source": "そこまで！みんな、お疲れ！",
+      "target": "That's it! Nice work, everyone!",
+      "status": "translated",
+      "source_hash": 3027421576
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1151",
+      "source": "指示した順番通りにアピールしてみろ！",
+      "target": "Try appealing in the order I told you!",
+      "status": "translated",
+      "source_hash": 3995559938
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1152",
+      "source": "やるじゃないか！そうこなくっちゃな！",
+      "target": "Not bad! That's the way to do it!",
+      "status": "translated",
+      "source_hash": 4237477868
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1153",
+      "source": "おいおい…がっかりさせないでくれよ",
+      "target": "Hey now… don't let me down.",
+      "status": "translated",
+      "source_hash": 1143906441
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1161",
+      "source": "元気が１番！キミに注目だ！",
+      "target": "Energy is number one! I'm watching you!",
+      "status": "translated",
+      "source_hash": 1621651425
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1162",
+      "source": "そこのキミ、いい声出てるじゃないか！",
+      "target": "You there, you've got a great voice!",
+      "status": "translated",
+      "source_hash": 1914552335
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1163",
+      "source": "そこのキミ、キレのいい動きしてるな！",
+      "target": "You there, nice sharp moves!",
+      "status": "translated",
+      "source_hash": 3399591786
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1164",
+      "source": "そこのキミ、輝いてるな！",
+      "target": "You there, you're shining!",
+      "status": "translated",
+      "source_hash": 1467391955
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1165",
+      "source": "センターが気になるよね",
+      "target": "The center's got everyone's attention, right?",
+      "status": "translated",
+      "source_hash": 4023056566
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1166",
+      "source": "キミはアピールできてないな、みせてくれ！",
+      "target": "You're not appealing enough—show me what you've got!",
+      "status": "translated",
+      "source_hash": 4252981080
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1167",
+      "source": "俺のジンクス２番の子はどうかな",
+      "target": "My hunch says position 2—how about it?",
+      "status": "translated",
+      "source_hash": 1170419773
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1168",
+      "source": "俺のジンクス３番の子はどうかな",
+      "target": "My hunch says position 3—how about it?",
+      "status": "translated",
+      "source_hash": 497033323
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1169",
+      "source": "俺のジンクス４番の子はどうかな",
+      "target": "My hunch says position 4—how about it?",
+      "status": "translated",
+      "source_hash": 2770093838
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1170",
+      "source": "俺のジンクス５番の子はどうかな",
+      "target": "My hunch says position 5—how about it?",
+      "status": "translated",
+      "source_hash": 347998234
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1201",
+      "source": "上位{CLEAR_RANK}組まで合格だ、力を見せてくれ",
+      "target": "The top {CLEAR_RANK} groups pass. Show me what you've got.",
+      "status": "translated",
+      "source_hash": 3512317078
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1202",
+      "source": "審査は終了だ、ご苦労",
+      "target": "That's the end of the audition. Good work.",
+      "status": "translated",
+      "source_hash": 3287030648
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1251",
+      "source": "指示した順にアピールできるか、チェックだ",
+      "target": "Let's see if you can appeal in the order I gave.",
+      "status": "translated",
+      "source_hash": 2579086066
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1252",
+      "source": "ふむ、そうこなくてはな",
+      "target": "Hmm, that's more like it.",
+      "status": "translated",
+      "source_hash": 2332824860
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1253",
+      "source": "…期待しすぎたか？",
+      "target": "…Did I expect too much?",
+      "status": "translated",
+      "source_hash": 867201657
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1261",
+      "source": "あんたの元気の良さ、評価に値するな",
+      "target": "Your energy is worthy of praise.",
+      "status": "translated",
+      "source_hash": 389463313
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1262",
+      "source": "いい声を持っているな、あんた",
+      "target": "You've got a great voice.",
+      "status": "translated",
+      "source_hash": 92476159
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1263",
+      "source": "あんたの身のこなし、ただものじゃないな",
+      "target": "Your moves are something else.",
+      "status": "translated",
+      "source_hash": 3175052698
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1264",
+      "source": "あんた、なかなか華があるじゃないか",
+      "target": "You've got real star quality, haven't you?",
+      "status": "translated",
+      "source_hash": 552095011
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1265",
+      "source": "センターは大丈夫か？",
+      "target": "Is the center holding up?",
+      "status": "translated",
+      "source_hash": 2555652678
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1266",
+      "source": "あんたアピールが少ないな、できるのか？",
+      "target": "You're not appealing much. Can you do it?",
+      "status": "translated",
+      "source_hash": 2330035624
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1267",
+      "source": "ジンクスでいけば２番の子が気になるな",
+      "target": "Going by my hunch, position 2 has my eye.",
+      "status": "translated",
+      "source_hash": 845013709
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1268",
+      "source": "ジンクスでいけば３番の子が気になるな",
+      "target": "Going by my hunch, position 3 has my eye.",
+      "status": "translated",
+      "source_hash": 1782510235
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1269",
+      "source": "ジンクスでいけば４番の子が気になるな",
+      "target": "Going by my hunch, position 4 has my eye.",
+      "status": "translated",
+      "source_hash": 3531773438
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1270",
+      "source": "ジンクスでいけば５番の子が気になるな",
+      "target": "Going by my hunch, position 5 has my eye.",
+      "status": "translated",
+      "source_hash": 1663097578
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1301",
+      "source": "私が認めるのは上位{CLEAR_RANK}組までです",
+      "target": "I shall recognize only the top {CLEAR_RANK} groups.",
+      "status": "translated",
+      "source_hash": 1258092793
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1302",
+      "source": "そこまで。あなたたちの実力はわかりました",
+      "target": "That will be all. I have witnessed your skill.",
+      "status": "translated",
+      "source_hash": 1481201431
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1351",
+      "source": "私の指示通り、動いてもらいましょうか",
+      "target": "You shall move as I instruct you.",
+      "status": "translated",
+      "source_hash": 35452573
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1352",
+      "source": "なるほど……悪くありませんね",
+      "target": "I see… Not bad at all.",
+      "status": "translated",
+      "source_hash": 279533939
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1353",
+      "source": "あなたには失望しました",
+      "target": "You have disappointed me.",
+      "status": "translated",
+      "source_hash": 2819964438
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1361",
+      "source": "あなたの活発さ……目を引きますね",
+      "target": "Your liveliness… it draws the eye.",
+      "status": "translated",
+      "source_hash": 2358505854
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1362",
+      "source": "あなたの歌声……耳に残りますね",
+      "target": "Your singing… it lingers in the ear.",
+      "status": "translated",
+      "source_hash": 2653314704
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1363",
+      "source": "あなたのダンス……もっと見せなさい",
+      "target": "Your dance… show me more.",
+      "status": "translated",
+      "source_hash": 647641589
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1364",
+      "source": "あなたの輝き……見過ごせませんね",
+      "target": "Your brilliance… I cannot overlook it.",
+      "status": "translated",
+      "source_hash": 3142385996
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1365",
+      "source": "センターはどうですか？",
+      "target": "How fares the center?",
+      "status": "translated",
+      "source_hash": 66151977
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1366",
+      "source": "あなた、アピールが足りていませんよ？",
+      "target": "You are lacking in appeal, are you not?",
+      "status": "translated",
+      "source_hash": 289720775
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1367",
+      "source": "２番のあなた……チャンスをあげましょう",
+      "target": "You in position two… I shall grant you a chance.",
+      "status": "translated",
+      "source_hash": 2851647138
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1368",
+      "source": "３番のあなた……チャンスをあげましょう",
+      "target": "You in position three… I shall grant you a chance.",
+      "status": "translated",
+      "source_hash": 4053516020
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1369",
+      "source": "４番のあなた……チャンスをあげましょう",
+      "target": "You in position four… I shall grant you a chance.",
+      "status": "translated",
+      "source_hash": 1227348369
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1370",
+      "source": "５番のあなた……チャンスをあげましょう",
+      "target": "You in position five… I shall grant you a chance.",
+      "status": "translated",
+      "source_hash": 4169504389
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1401",
+      "source": "さあ、はじめましょう！上位{CLEAR_RANK}組まで合格よ",
+      "target": "Now, let us begin! The top {CLEAR_RANK} groups shall pass!",
+      "status": "translated",
+      "source_hash": 1046745462
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1402",
+      "source": "審査はここまで！……素晴らしい競演だったわ",
+      "target": "The audition ends here! …What a magnificent performance.",
+      "status": "translated",
+      "source_hash": 751943320
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1451",
+      "source": "わたしの指示通りに動いてみせて！",
+      "target": "Show me that you can follow my directions!",
+      "status": "translated",
+      "source_hash": 1988370194
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1452",
+      "source": "あら、アナタ、とてもいいわ！",
+      "target": "My, my, you are simply wonderful!",
+      "status": "translated",
+      "source_hash": 1680978172
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1453",
+      "source": "どうやら見込み違いだったようね……",
+      "target": "It seems I misjudged you…",
+      "status": "translated",
+      "source_hash": 3700283289
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1461",
+      "source": "アナタの情熱……もっと燃やしてみなさい！",
+      "target": "Your passion… burn all the brighter for me!",
+      "status": "translated",
+      "source_hash": 4161476849
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1462",
+      "source": "アナタ、いい歌声を持っているのね",
+      "target": "You have a lovely singing voice, don't you?",
+      "status": "translated",
+      "source_hash": 3938367263
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1463",
+      "source": "そこのアナタ！なんて機敏なダンスなの！",
+      "target": "You there! What nimble dancing!",
+      "status": "translated",
+      "source_hash": 1375916154
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1464",
+      "source": "アナタの美しさ……目が離せないわ",
+      "target": "Your beauty… I simply cannot look away.",
+      "status": "translated",
+      "source_hash": 3486902467
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1465",
+      "source": "アナタの時間よ、センター！",
+      "target": "Your moment has come, center!",
+      "status": "translated",
+      "source_hash": 2003406758
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1466",
+      "source": "そこのアナタ、もっとアピールなさい",
+      "target": "You there, show me more appeal!",
+      "status": "translated",
+      "source_hash": 1708925000
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1467",
+      "source": "わたしの勘は２番に注目と言っているわ！",
+      "target": "My intuition tells me to watch position two!",
+      "status": "translated",
+      "source_hash": 3714074413
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1468",
+      "source": "わたしの勘は３番に注目と言っているわ！",
+      "target": "My intuition tells me to watch position three!",
+      "status": "translated",
+      "source_hash": 2231588731
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1469",
+      "source": "わたしの勘は４番に注目と言っているわ！",
+      "target": "My intuition tells me to watch position four!",
+      "status": "translated",
+      "source_hash": 1035939870
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1470",
+      "source": "わたしの勘は５番に注目と言っているわ！",
+      "target": "My intuition tells me to watch position five!",
+      "status": "translated",
+      "source_hash": 2350743306
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1501",
+      "source": "上位{CLEAR_RANK}組まで合格ね！アゲていこっ♪",
+      "target": "The top {CLEAR_RANK} groups pass! Let's pump it up!",
+      "status": "translated",
+      "source_hash": 2780912921
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1502",
+      "source": "はい、そこまで～！いい感じだったょ",
+      "target": "Yep, that's a wrap～! You were all doing great♪",
+      "status": "translated",
+      "source_hash": 3077894903
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1551",
+      "source": "あたしのお願い、聞いてくれるよね？",
+      "target": "You'll grant my request, right?",
+      "status": "translated",
+      "source_hash": 3978384253
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1552",
+      "source": "うんうん！いい感じ♪",
+      "target": "Mm-hmm! Nice vibes♪",
+      "status": "translated",
+      "source_hash": 4287954067
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1553",
+      "source": "普通そこで失敗するぅ？",
+      "target": "Seriously, you messed up THERE?!",
+      "status": "translated",
+      "source_hash": 1193843702
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1561",
+      "source": "あの子、テンションぶちアゲだね！",
+      "target": "That girl's energy is off the charts!",
+      "status": "translated",
+      "source_hash": 1672369310
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1562",
+      "source": "ちょっと、あの子見て！歌うまっ！",
+      "target": "Whoa, check her out! She can really sing!",
+      "status": "translated",
+      "source_hash": 1897659248
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1563",
+      "source": "あの子のダンス見た！？マジヤバっ！",
+      "target": "Did you see her dance!? Seriously amazing!",
+      "status": "translated",
+      "source_hash": 3383204885
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1564",
+      "source": "あの子、すっごいキレイ……",
+      "target": "She's so incredibly pretty…",
+      "status": "translated",
+      "source_hash": 1416668332
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1565",
+      "source": "センターはどう？盛り上がってるぅ？",
+      "target": "How's the center? Having fun out there?",
+      "status": "translated",
+      "source_hash": 3972842441
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1566",
+      "source": "あの子、もしかして恥ずかしがり屋さん？",
+      "target": "Is she maybe a little shy?",
+      "status": "translated",
+      "source_hash": 4269370407
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1567",
+      "source": "２番の子！あたしが見てるょ！",
+      "target": "Position 2! I've got my eyes on you♪",
+      "status": "translated",
+      "source_hash": 1187318594
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1568",
+      "source": "３番の子！あたしが見てるょ！",
+      "target": "Position 3! I've got my eyes on you♪",
+      "status": "translated",
+      "source_hash": 514202388
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1569",
+      "source": "４番の子！あたしが見てるょ！",
+      "target": "Position 4! I've got my eyes on you♪",
+      "status": "translated",
+      "source_hash": 2786753649
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1570",
+      "source": "５番の子！あたしが見てるょ！",
+      "target": "Position 5! I've got my eyes on you♪",
+      "status": "translated",
+      "source_hash": 397947749
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1601",
+      "source": "いきますよ！上位{CLEAR_RANK}組までが合格です",
+      "target": "Shall we begin! The top {CLEAR_RANK} groups will pass.",
+      "status": "translated",
+      "source_hash": 3529478121
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1602",
+      "source": "そこまで！みなさん、よござんした",
+      "target": "That's all! Well done, everyone.",
+      "status": "translated",
+      "source_hash": 3236569095
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1651",
+      "source": "私の指導に、ついてこれますかな？",
+      "target": "Can you keep up with my guidance?",
+      "status": "translated",
+      "source_hash": 2596241805
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1652",
+      "source": "あっぱれ！お見事です",
+      "target": "Splendid! Magnificent work.",
+      "status": "translated",
+      "source_hash": 2282368611
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1653",
+      "source": "少し期待が過ぎましたか……",
+      "target": "Did I expect a little too much…?",
+      "status": "translated",
+      "source_hash": 817252614
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1661",
+      "source": "あなた、いい気迫ですね！すんばらしい",
+      "target": "Such spirit! Simply marvelous.",
+      "status": "translated",
+      "source_hash": 338724462
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1662",
+      "source": "あなたの歌唱力……もっと見せてください",
+      "target": "Your vocal skill… show me more.",
+      "status": "translated",
+      "source_hash": 109390208
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1663",
+      "source": "あなたの舞い姿……惹きつけられますね",
+      "target": "Your graceful dance… it captivates me.",
+      "status": "translated",
+      "source_hash": 3191426789
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1664",
+      "source": "あなたの美しさ……大輪の花のようだ",
+      "target": "Your beauty… like a great blooming flower.",
+      "status": "translated",
+      "source_hash": 602830428
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1665",
+      "source": "センター、あなたの出番ですよ",
+      "target": "Center, your moment has come.",
+      "status": "translated",
+      "source_hash": 2605846841
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1666",
+      "source": "あなた、もっとアピールなさい",
+      "target": "Come now, show me more appeal.",
+      "status": "translated",
+      "source_hash": 2313666263
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1667",
+      "source": "私のラッキーナンバー、２番はどうです？",
+      "target": "My lucky number—how about position two?",
+      "status": "translated",
+      "source_hash": 828103090
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1668",
+      "source": "私のラッキーナンバー、３番はどうです？",
+      "target": "My lucky number—how about position three?",
+      "status": "translated",
+      "source_hash": 1765329380
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1669",
+      "source": "私のラッキーナンバー、４番はどうです？",
+      "target": "My lucky number—how about position four?",
+      "status": "translated",
+      "source_hash": 3515133569
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1670",
+      "source": "私のラッキーナンバー、５番はどうです？",
+      "target": "My lucky number—how about position five?",
+      "status": "translated",
+      "source_hash": 1613160853
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1701",
+      "source": "はじめますわ。合格は上位{CLEAR_RANK}組までよ",
+      "target": "Let us begin. Only the top {CLEAR_RANK} groups will pass.",
+      "status": "translated",
+      "source_hash": 1241170822
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1702",
+      "source": "そこまで！さあ、最後に笑うのは誰かしら？",
+      "target": "That's all. Now… I wonder who will have the last laugh?",
+      "status": "translated",
+      "source_hash": 1531931752
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1751",
+      "source": "私のリクエスト、応えられて？",
+      "target": "Can you answer my request?",
+      "status": "translated",
+      "source_hash": 18533858
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1752",
+      "source": "少しは見所があるみたいね",
+      "target": "It seems you have some promise, at least.",
+      "status": "translated",
+      "source_hash": 330261004
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1753",
+      "source": "ふぅ……ガッカリさせないでくれる？",
+      "target": "Sigh… You won't disappoint me, will you?",
+      "status": "translated",
+      "source_hash": 2870150505
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1761",
+      "source": "ここは貴方の独壇場、もっと魅せなさい？",
+      "target": "This stage is yours to command—captivate me more!",
+      "status": "translated",
+      "source_hash": 2408958465
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1762",
+      "source": "貴方の歌声、もう少し聴かせてくれる？",
+      "target": "Your singing—won't you let me hear a little more?",
+      "status": "translated",
+      "source_hash": 2636146159
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1763",
+      "source": "貴方の舞踏、もう少し見させてくれる？",
+      "target": "Your dancing—won't you let me see a little more?",
+      "status": "translated",
+      "source_hash": 630981258
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1764",
+      "source": "貴方の美貌、もう少し咲かせてくれる？",
+      "target": "Your beauty—won't you let it bloom a little more?",
+      "status": "translated",
+      "source_hash": 3091937843
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1765",
+      "source": "センター、準備はよくて？見ているわよ",
+      "target": "Center, are you ready? I'm watching.",
+      "status": "translated",
+      "source_hash": 16211286
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1766",
+      "source": "貴方、アピールが足りないわ。本気を出して",
+      "target": "You lack appeal. Show me your all.",
+      "status": "translated",
+      "source_hash": 306377400
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1767",
+      "source": "今日の気分は２番……そう、貴方のことよ",
+      "target": "Today's mood says position two… yes, I mean you.",
+      "status": "translated",
+      "source_hash": 2868811229
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1768",
+      "source": "今日の気分は３番……そう、貴方のことよ",
+      "target": "Today's mood says position three… yes, I mean you.",
+      "status": "translated",
+      "source_hash": 4070409611
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1769",
+      "source": "今日の気分は４番……そう、貴方のことよ",
+      "target": "Today's mood says position four… yes, I mean you.",
+      "status": "translated",
+      "source_hash": 1243734766
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1770",
+      "source": "今日の気分は５番……そう、貴方のことよ",
+      "target": "Today's mood says position five… yes, I mean you.",
+      "status": "translated",
+      "source_hash": 4219710970
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1801",
+      "source": "上位{CLEAR_RANK}組までが合格だ。死力を尽くせ",
+      "target": "Only the top {CLEAR_RANK} groups pass. Give it your all!",
+      "status": "translated",
+      "source_hash": 997088503
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1802",
+      "source": "終わりだ。物足りないな……こんなものか？",
+      "target": "Time's up. Not enough… Is this all you've got?",
+      "status": "translated",
+      "source_hash": 702280473
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1851",
+      "source": "俺の指示通りに動いてみせろ",
+      "target": "Follow my instructions and show me what you can do.",
+      "status": "translated",
+      "source_hash": 1938707091
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1852",
+      "source": "少しはやるようだな？",
+      "target": "You're starting to show some promise, eh?",
+      "status": "translated",
+      "source_hash": 1631321469
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1853",
+      "source": "ふん……話にならん",
+      "target": "Hmph… You're hopeless.",
+      "status": "translated",
+      "source_hash": 3649542680
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1861",
+      "source": "いい気合いだ。もっとみせてみろ",
+      "target": "Good spirit. Show me more!",
+      "status": "translated",
+      "source_hash": 4244723056
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1862",
+      "source": "ボーカルは及第点だ。もっとないのか？",
+      "target": "Your Vocal is passable. Got anything more?",
+      "status": "translated",
+      "source_hash": 4021615262
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1863",
+      "source": "ダンスは及第点だ。もっとないのか？",
+      "target": "Your Dance is passable. Got anything more?",
+      "status": "translated",
+      "source_hash": 1460182523
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1864",
+      "source": "ビジュアルは及第点だ。もっとないのか？",
+      "target": "Your Visual is passable. Got anything more?",
+      "status": "translated",
+      "source_hash": 3403654466
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1865",
+      "source": "センター、本気を出してみろ",
+      "target": "Center, show me your all!",
+      "status": "translated",
+      "source_hash": 1919140391
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1866",
+      "source": "そこ、アピールが足りないぞ",
+      "target": "You there, you're not appealing enough!",
+      "status": "translated",
+      "source_hash": 1624665545
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1867",
+      "source": "２番、動けるか？……みせてみろ",
+      "target": "Position two, can you move? …Show me.",
+      "status": "translated",
+      "source_hash": 3630828204
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1868",
+      "source": "３番、動けるか？……みせてみろ",
+      "target": "Position three, can you move? …Show me.",
+      "status": "translated",
+      "source_hash": 2148080378
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1869",
+      "source": "４番、動けるか？……みせてみろ",
+      "target": "Position four, can you move? …Show me.",
+      "status": "translated",
+      "source_hash": 951418271
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1870",
+      "source": "５番、動けるか？……みせてみろ",
+      "target": "Position five, can you move? …Show me.",
+      "status": "translated",
+      "source_hash": 2299998859
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1901",
+      "source": "最終審査をはじめる。合格は上位{CLEAR_RANK}組までだ",
+      "target": "Final audition! Only the top {CLEAR_RANK} groups pass.",
+      "status": "translated",
+      "source_hash": 2697662616
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1902",
+      "source": "終わりだ。最終審査に相応しい戦いだった",
+      "target": "It's over. That was a battle worthy of the final audition.",
+      "status": "translated",
+      "source_hash": 2994650998
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1951",
+      "source": "さあ、俺の指示についてこれるか！？",
+      "target": "Now, can you keep up with my directions!?",
+      "status": "translated",
+      "source_hash": 3895140092
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1952",
+      "source": "素晴らしい……素晴らしいぞっ！",
+      "target": "Wonderful… Absolutely wonderful!!",
+      "status": "translated",
+      "source_hash": 4204704018
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1953",
+      "source": "少し期待をしすぎたか……",
+      "target": "Did I expect too much…?",
+      "status": "translated",
+      "source_hash": 1109579383
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1961",
+      "source": "いいテンションだ……！どこまでいける！？",
+      "target": "Great energy…! How far can you go!?",
+      "status": "translated",
+      "source_hash": 1722030367
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1962",
+      "source": "心が震える……！なんという歌唱力だ！",
+      "target": "It shakes my soul…! What vocal power!",
+      "status": "translated",
+      "source_hash": 1947318001
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1963",
+      "source": "胸が弾む……！なんて軽快なダンスだ！",
+      "target": "My heart's pounding…! What a lively dance!",
+      "status": "translated",
+      "source_hash": 3433943444
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1964",
+      "source": "目を奪われる……！圧倒的なビジュアルだ！",
+      "target": "I can't look away…! Overwhelming Visual appeal!",
+      "status": "translated",
+      "source_hash": 1367009581
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1965",
+      "source": "センター！お前はこんなものじゃないだろ？",
+      "target": "Center! You're better than this, aren't you?",
+      "status": "translated",
+      "source_hash": 3922103880
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1966",
+      "source": "アピールが足らないぞ！宝の持ち腐れだ！",
+      "target": "Not enough appeal! You're wasting your talent!",
+      "status": "translated",
+      "source_hash": 4218626470
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1967",
+      "source": "２番の調子はどうだ？もっと見せてくれ！",
+      "target": "How's position two doing? Show me more!",
+      "status": "translated",
+      "source_hash": 1137657539
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1968",
+      "source": "３番の調子はどうだ？もっと見せてくれ！",
+      "target": "How's position three doing? Show me more!",
+      "status": "translated",
+      "source_hash": 464279189
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1969",
+      "source": "４番の調子はどうだ？もっと見せてくれ！",
+      "target": "How's position four doing? Show me more!",
+      "status": "translated",
+      "source_hash": 2735747568
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_1970",
+      "source": "５番の調子はどうだ？もっと見せてくれ！",
+      "target": "How's position five doing? Show me more!",
+      "status": "translated",
+      "source_hash": 313687780
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2001",
+      "source": "幸せの笑顔届けます！",
+      "target": "Delivering Happy Smiles!",
+      "status": "translated",
+      "source_hash": 346726139
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2002",
+      "source": "みんなに素敵な時間を",
+      "target": "A Wonderful Time for All",
+      "status": "translated",
+      "source_hash": 102707477
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2003",
+      "source": "みんなの視線独り占め",
+      "target": "All Eyes on Me Alone",
+      "status": "translated",
+      "source_hash": 3198375536
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2004",
+      "source": "眠り姫の見る夢は……",
+      "target": "Sleeping Beauty's Dream",
+      "status": "translated",
+      "source_hash": 594833097
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2005",
+      "source": "約束の地に響く歌声",
+      "target": "Song to a Promised Land",
+      "status": "translated",
+      "source_hash": 2613578156
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2006",
+      "source": "蒼き鳥の羽ばたき",
+      "target": "Wings of the Azure Bird",
+      "status": "translated",
+      "source_hash": 2306713154
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2007",
+      "source": "キラメキ全開の元気！",
+      "target": "Full-Throttle Sparkle!",
+      "status": "translated",
+      "source_hash": 834781479
+    },
+    {
+      "namespace": "ST_In_MD",
+      "key": "TEXT_01_2008",
+      "source": "一緒にハイターッチ♪",
+      "target": "High-Five Together♪",
+      "status": "translated",
+      "source_hash": 1772278129
+    }
+  ]
+}

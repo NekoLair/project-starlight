@@ -1,0 +1,1384 @@
+{
+  "schema_version": 1,
+  "category": "out_md_tasks_03",
+  "description": "Out_MD.locres [tasks] part 3/3 (172 entries, 172 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_70",
+      "source": "<col_sys>{8}</>チェイン以上を行って\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "Achieve <col_sys>{8}</> chains or more\r\nClear <col_sys>{1}</> Weekday Stages at Stage Lv <col_sys>{6}</> or higher",
+      "status": "translated",
+      "source_hash": 2364137226
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_71",
+      "source": "アピールのBAD数<col_sys>{8}</>回以下で\r\nステージLv<col_sys>{6}</>以上の平日ステージを<col_sys>{1}</>回クリアする",
+      "target": "With <col_sys>{8}</> or fewer BAD appeals\r\nClear <col_sys>{1}</> Weekday Stages at Stage Lv <col_sys>{6}</> or higher",
+      "status": "translated",
+      "source_hash": 878033007
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_72",
+      "source": "トライアルゲートのランキングトライアル『ライブ』にて\r\nスコア：<col_sys>{8}</>以上獲得",
+      "target": "Trial Gate Ranking Trial \"Live\"\r\nEarn a score of <col_sys>{8}</> or higher",
+      "status": "translated",
+      "source_hash": 652220289
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_73",
+      "source": "トライアルゲートのランキングトライアル『メドレーライブ』にて\r\nスコア：<col_sys>{8}</>以上獲得",
+      "target": "Trial Gate Ranking Trial \"Medley Live\"\r\nEarn a score of <col_sys>{8}</> or higher",
+      "status": "translated",
+      "source_hash": 2656858340
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_74",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 59459677
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_75",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3140955960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_76",
+      "source": "難易度<col_sys>BEGINNER</>以上の全レッスンのいずれかを\r\n結果<col_sys>PERFECT</><col_sys>{1}で</>回クリア",
+      "target": "Clear any Lesson at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2843902166
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_77",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 289335219
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_78",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1230895077
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_79",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4058091648
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_80",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1439288742
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_81",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3983911619
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_82",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 4290774317
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_83",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1199333960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_84",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3668663025
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_85",
+      "source": "難易度<col_sys>BEGINNER</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lessons</> at <col_sys>BEGINNER</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1645690260
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_86",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1889702522
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_87",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3357472031
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_88",
+      "source": "難易度<col_sys>REGULAR</>以上の全レッスンのいずれかを\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2424169801
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_89",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 683770412
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_90",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2573454648
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_91",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vo>Vo.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vo>Vo. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 568306269
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_92",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 862586291
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_93",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2346083030
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_94",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Da>Da.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Da>Da. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 369187439
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_95",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 2931637514
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_96",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3154678500
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_97",
+      "source": "難易度<col_sys>REGULAR</>以上の<col_Vi>Vi.レッスン</>を\r\n結果<col_sys>PERFECT</>で<col_sys>{1}</>回クリア",
+      "target": "Clear <col_Vi>Vi. Lessons</> at <col_sys>REGULAR</> difficulty or higher\r\nwith a <col_sys>PERFECT</> result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 78968193
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_98",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\n結果<col_sys>NORMAL</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at <col_sys>EXPERT</> difficulty or higher\r\nwith a <col_sys>NORMAL</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 1557652951
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitleReq_99",
+      "source": "難易度<col_sys>EXPERT</>以上の全レッスンのいずれかを\r\n結果<col_sys>GOOD</>以上で<col_sys>{1}</>回クリア",
+      "target": "Clear any Lesson at <col_sys>EXPERT</> difficulty or higher\r\nwith a <col_sys>GOOD</> or higher result, <col_sys>{1}</> times",
+      "status": "translated",
+      "source_hash": 3832251058
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_001",
+      "source": "難度<col_sys>ＥＸＰＥＲＴ</>以上の<col_Vi>通常Ｖｉ．レッスン</>を\r\n評価<col_sys>ＮＯＲＭＡＬ</>以上<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vi>regular Vi. Lessons</> at <col_sys>EXPERT</> difficulty or higher\r\nwith a rating of <col_sys>NORMAL</> or higher, <col_sys>{Value1}</> times",
+      "status": "translated",
+      "source_hash": 3377207379
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_002",
+      "source": "難度<col_sys>ＥＸＰＥＲＴ</>以上の<col_Vi>通常Ｖｉ．レッスン</>を\r\n評価<col_sys>ＧＯＯＤ</>以上<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vi>regular Vi. Lessons</> at <col_sys>EXPERT</> difficulty or higher\r\nwith a rating of <col_sys>GOOD</> or higher, <col_sys>{Value1}</> times",
+      "status": "translated",
+      "source_hash": 3690575805
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_003",
+      "source": "難度<col_sys>ＥＸＰＥＲＴ</>以上の<col_Vi>通常Ｖｉ．レッスン</>を\r\n評価<col_sys>ＰＥＲＦＥＣＴ</><col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vi>regular Vi. Lessons</> at <col_sys>EXPERT</> difficulty or higher\r\nwith a <col_sys>PERFECT</> rating, <col_sys>{Value1}</> times",
+      "status": "translated",
+      "source_hash": 1665519832
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_004",
+      "source": "難度<col_sys>ＮＯＲＭＡＬ</>以上のいずれかの通常レッスンを\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear any regular Lesson at <col_sys>NORMAL</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 4271040609
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_005",
+      "source": "難度<col_sys>ＮＯＲＭＡＬ</>以上の通常<col_Vo>Ｖｏ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vo>regular Vo. Lessons</> at <col_sys>NORMAL</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 1177456388
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_006",
+      "source": "難度<col_sys>ＮＯＲＭＡＬ</>以上の通常<col_Da>Ｄａ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Da>regular Da. Lessons</> at <col_sys>NORMAL</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 1419452650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_007",
+      "source": "難度<col_sys>ＮＯＲＭＡＬ</>以上の通常<col_Vi>Ｖｉ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vi>regular Vi. Lessons</> at <col_sys>NORMAL</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 3961997199
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_008",
+      "source": "難度<col_sys>ＨＡＲＤ</>以上のいずれかの通常レッスンを\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear any regular Lesson at <col_sys>HARD</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 3024377817
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_009",
+      "source": "難度<col_sys>ＨＡＲＤ</>以上の通常<col_Vo>Ｖｏ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vo>regular Vo. Lessons</> at <col_sys>HARD</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 217591996
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_010",
+      "source": "難度<col_sys>ＨＡＲＤ</>以上の通常<col_Da>Ｄａ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Da>regular Da. Lessons</> at <col_sys>HARD</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 3176824744
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_011",
+      "source": "難度<col_sys>ＨＡＲＤ</>以上の通常<col_Vi>Ｖｉ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vi>regular Vi. Lessons</> at <col_sys>HARD</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 98965709
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_012",
+      "source": "難度<col_sys>ＥＸＰＥＲＴ</>以上のいずれかの通常レッスンを\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear any regular Lesson at <col_sys>EXPERT</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 391362339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_013",
+      "source": "難度<col_sys>ＥＸＰＥＲＴ</>以上の通常<col_Vo>Ｖｏ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vo>regular Vo. Lessons</> at <col_sys>EXPERT</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 2951729222
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_014",
+      "source": "難度<col_sys>ＥＸＰＥＲＴ</>以上の通常<col_Da>Ｄａ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Da>regular Da. Lessons</> at <col_sys>EXPERT</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 842590463
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_015",
+      "source": "難度<col_sys>ＥＸＰＥＲＴ</>以上の通常<col_Vi>Ｖｉ．レッスン</>を\r\nコンプリート<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_Vi>regular Vi. Lessons</> at <col_sys>EXPERT</> difficulty or higher\r\n<col_sys>{Value1}</> times with a COMPLETE result",
+      "status": "translated",
+      "source_hash": 2323943322
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_016",
+      "source": "<col_sys>{Value8}</>チェイン以上を達成しての平日ステージ<col_sys>{Value1}</>回クリア",
+      "target": "Achieve <col_sys>{Value8}</> chains or more and clear <col_sys>{Value1}</> Weekday Stages",
+      "status": "translated",
+      "source_hash": 2553356404
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_017",
+      "source": "ＢＡＤ回数<col_sys>{Value8}</>以下での平日ステージ<col_sys>{Value1}</>回クリア",
+      "target": "Clear <col_sys>{Value1}</> Weekday Stages with <col_sys>{Value8}</> or fewer BADs",
+      "status": "translated",
+      "source_hash": 546129681
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_018",
+      "source": "スコアトライアル：ソロライブ\r\nスコア：<col_sys>{Value8}</>以上獲得",
+      "target": "Score Trial: Solo Live\r\nEarn a score of <col_sys>{Value8}</> or higher",
+      "status": "translated",
+      "source_hash": 2028885831
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_019",
+      "source": "スコアトライアル：メドレーライブ\r\nスコア：<col_sys>{Value8}</>以上獲得",
+      "target": "Score Trial: Medley Live\r\nEarn a score of <col_sys>{Value8}</> or higher",
+      "status": "translated",
+      "source_hash": 3226611746
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_020",
+      "source": "９月２週：週間目標",
+      "target": "September, Week 2: Weekly Goal",
+      "status": "translated",
+      "source_hash": 869627979
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_021",
+      "source": "９月３週：週間目標",
+      "target": "September, Week 3: Weekly Goal",
+      "status": "translated",
+      "source_hash": 2338922286
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_022",
+      "source": "９月４週：週間目標",
+      "target": "September, Week 4: Weekly Goal",
+      "status": "translated",
+      "source_hash": 2581377216
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_023",
+      "source": "１０月１週：週間目標",
+      "target": "October, Week 1: Weekly Goal",
+      "status": "translated",
+      "source_hash": 559994789
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_024",
+      "source": "１０月２週：週間目標",
+      "target": "October, Week 2: Weekly Goal",
+      "status": "translated",
+      "source_hash": 3166170908
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_025",
+      "source": "１０月３週：週間目標",
+      "target": "October, Week 3: Weekly Goal",
+      "status": "translated",
+      "source_hash": 67864697
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_026",
+      "source": "１０月４週：週間目標",
+      "target": "October, Week 4: Weekly Goal",
+      "status": "translated",
+      "source_hash": 381560727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_027",
+      "source": "１１月１,2週：週間目標",
+      "target": "November, Weeks 1 & 2: Weekly Goal",
+      "status": "translated",
+      "source_hash": 2919383282
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_028",
+      "source": "１１月３週：週間目標",
+      "target": "November, Week 3: Weekly Goal",
+      "status": "translated",
+      "source_hash": 4133572772
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_029",
+      "source": "１１月４週：週間目標",
+      "target": "November, Week 4: Weekly Goal",
+      "status": "translated",
+      "source_hash": 1323120577
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_030",
+      "source": "１１月５週：週間目標",
+      "target": "November, Week 5: Weekly Goal",
+      "status": "translated",
+      "source_hash": 4286544085
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_031",
+      "source": "１２月１週：週間目標",
+      "target": "December, Week 1: Weekly Goal",
+      "status": "translated",
+      "source_hash": 1203969968
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_032",
+      "source": "１２月２週：週間目標",
+      "target": "December, Week 2: Weekly Goal",
+      "status": "translated",
+      "source_hash": 1433841758
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_033",
+      "source": "１２月３週：週間目標",
+      "target": "December, Week 3: Weekly Goal",
+      "status": "translated",
+      "source_hash": 3989493563
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_034",
+      "source": "１２月４週：週間目標",
+      "target": "December, Week 4: Weekly Goal",
+      "status": "translated",
+      "source_hash": 1881010050
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_035",
+      "source": "４月１週：フリーミッション１",
+      "target": "April, Week 1: Free Mission 1",
+      "status": "translated",
+      "source_hash": 3366029543
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_041",
+      "source": "４月３週：フリーミッション１",
+      "target": "April, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1292244649
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_047",
+      "source": "４月４週：フリーミッション１",
+      "target": "April, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1751992693
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_053",
+      "source": "５月１週：フリーミッション１",
+      "target": "May, Week 1: Free Mission 1",
+      "status": "translated",
+      "source_hash": 732290748
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_054",
+      "source": "５月１週：フリーミッション２",
+      "target": "May, Week 1: Free Mission 2",
+      "status": "translated",
+      "source_hash": 3060983301
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_059",
+      "source": "５月２週：フリーミッション１",
+      "target": "May, Week 2: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1142439640
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_060",
+      "source": "５月２週：フリーミッション２",
+      "target": "May, Week 2: Free Mission 2",
+      "status": "translated",
+      "source_hash": 3080681137
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_065",
+      "source": "５月３週：フリーミッション１",
+      "target": "May, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2151777923
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_066",
+      "source": "５月３週：フリーミッション２",
+      "target": "May, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2465474925
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_071",
+      "source": "５月４週：フリーミッション１",
+      "target": "May, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 3280539978
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_072",
+      "source": "５月４週：フリーミッション２",
+      "target": "May, Week 4: Free Mission 2",
+      "status": "translated",
+      "source_hash": 3510419108
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_077",
+      "source": "６月１週：フリーミッション１",
+      "target": "June, Week 1: Free Mission 1",
+      "status": "translated",
+      "source_hash": 3873590934
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_078",
+      "source": "６月１週：フリーミッション２",
+      "target": "June, Week 1: Free Mission 2",
+      "status": "translated",
+      "source_hash": 3196149440
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_083",
+      "source": "６月２週：フリーミッション１",
+      "target": "June, Week 2: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2963327853
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_084",
+      "source": "６月２週：フリーミッション２",
+      "target": "June, Week 2: Free Mission 2",
+      "status": "translated",
+      "source_hash": 762835924
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_089",
+      "source": "６月３週：フリーミッション１",
+      "target": "June, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 3743230729
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_090",
+      "source": "６月３週：フリーミッション２",
+      "target": "June, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1858036765
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_091",
+      "source": "６月３週：フリーミッション３",
+      "target": "June, Week 3: Free Mission 3",
+      "status": "translated",
+      "source_hash": 3590521720
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_095",
+      "source": "６月４週：フリーミッション１",
+      "target": "June, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1499567151
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_096",
+      "source": "６月４週：フリーミッション２",
+      "target": "June, Week 4: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1272200129
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_097",
+      "source": "６月４週：フリーミッション３",
+      "target": "June, Week 4: Free Mission 3",
+      "status": "translated",
+      "source_hash": 4083702948
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_101",
+      "source": "７月１週：フリーミッション１",
+      "target": "July, Week 1: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1391023164
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_102",
+      "source": "７月１週：フリーミッション２",
+      "target": "July, Week 1: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1079835602
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_103",
+      "source": "７月１週：フリーミッション３",
+      "target": "July, Week 1: Free Mission 3",
+      "status": "translated",
+      "source_hash": 4175469751
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_107",
+      "source": "７月２週：フリーミッション１",
+      "target": "July, Week 2: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2005011424
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_108",
+      "source": "７月２週：フリーミッション２",
+      "target": "July, Week 2: Free Mission 2",
+      "status": "translated",
+      "source_hash": 803281846
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_109",
+      "source": "７月２週：フリーミッション３",
+      "target": "July, Week 2: Free Mission 3",
+      "status": "translated",
+      "source_hash": 2539486419
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_113",
+      "source": "７月３週：フリーミッション１",
+      "target": "July, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 877304873
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_114",
+      "source": "７月３週：フリーミッション２",
+      "target": "July, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2845680784
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_115",
+      "source": "７月３週：フリーミッション３",
+      "target": "July, Week 3: Free Mission 3",
+      "status": "translated",
+      "source_hash": 287425525
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_119",
+      "source": "７月４週：フリーミッション１",
+      "target": "July, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1542945869
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_120",
+      "source": "７月４週：フリーミッション２",
+      "target": "July, Week 4: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2825925668
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_121",
+      "source": "７月４週：フリーミッション３",
+      "target": "July, Week 4: Free Mission 3",
+      "status": "translated",
+      "source_hash": 281826113
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_125",
+      "source": "８月３週：フリーミッション１",
+      "target": "August, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2679030806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_126",
+      "source": "８月３週：フリーミッション２",
+      "target": "August, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2367384568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_127",
+      "source": "８月３週：フリーミッション３",
+      "target": "August, Week 3: Free Mission 3",
+      "status": "translated",
+      "source_hash": 900140189
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_131",
+      "source": "８月４週：フリーミッション１",
+      "target": "August, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 3697693663
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_132",
+      "source": "８月４週：フリーミッション２",
+      "target": "August, Week 4: Free Mission 2",
+      "status": "translated",
+      "source_hash": 3469999153
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_133",
+      "source": "８月４週：フリーミッション３",
+      "target": "August, Week 4: Free Mission 3",
+      "status": "translated",
+      "source_hash": 1987025748
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_137",
+      "source": "９月１週：フリーミッション１",
+      "target": "September, Week 1: Free Mission 1",
+      "status": "translated",
+      "source_hash": 4178381827
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_138",
+      "source": "９月１週：フリーミッション２",
+      "target": "September, Week 1: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2708347989
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_139",
+      "source": "９月１週：フリーミッション３",
+      "target": "September, Week 1: Free Mission 3",
+      "status": "translated",
+      "source_hash": 433224496
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_143",
+      "source": "９月２週：フリーミッション１",
+      "target": "September, Week 2: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2091553357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_144",
+      "source": "９月２週：フリーミッション２",
+      "target": "September, Week 2: Free Mission 2",
+      "status": "translated",
+      "source_hash": 3783109364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_145",
+      "source": "９月２週：フリーミッション３",
+      "target": "September, Week 2: Free Mission 3",
+      "status": "translated",
+      "source_hash": 1505873297
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_149",
+      "source": "９月３週：フリーミッション１",
+      "target": "September, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 320303657
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_150",
+      "source": "９月３週：フリーミッション２",
+      "target": "September, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2729786685
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_151",
+      "source": "９月３週：フリーミッション３",
+      "target": "September, Week 3: Free Mission 3",
+      "status": "translated",
+      "source_hash": 436820568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_152",
+      "source": "９月３週：フリーミッション４",
+      "target": "September, Week 3: Free Mission 4",
+      "status": "translated",
+      "source_hash": 146601398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_155",
+      "source": "９月４週：フリーミッション１",
+      "target": "September, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2506870031
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_156",
+      "source": "９月４週：フリーミッション２",
+      "target": "September, Week 4: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2279498465
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_157",
+      "source": "９月４週：フリーミッション３",
+      "target": "September, Week 4: Free Mission 3",
+      "status": "translated",
+      "source_hash": 1063388548
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_158",
+      "source": "９月４週：フリーミッション４",
+      "target": "September, Week 4: Free Mission 4",
+      "status": "translated",
+      "source_hash": 1728124370
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_161",
+      "source": "１０月１週：フリーミッション１",
+      "target": "October, Week 1: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2491833787
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_162",
+      "source": "１０月１週：フリーミッション２",
+      "target": "October, Week 1: Free Mission 2",
+      "status": "translated",
+      "source_hash": 2251551317
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_163",
+      "source": "１０月１週：フリーミッション３",
+      "target": "October, Week 1: Free Mission 3",
+      "status": "translated",
+      "source_hash": 1049597232
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_164",
+      "source": "１０月１週：フリーミッション４",
+      "target": "October, Week 1: Free Mission 4",
+      "status": "translated",
+      "source_hash": 2740497801
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_167",
+      "source": "１０月２週：フリーミッション１",
+      "target": "October, Week 2: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2985099879
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_168",
+      "source": "１０月２週：フリーミッション２",
+      "target": "October, Week 2: Free Mission 2",
+      "status": "translated",
+      "source_hash": 3918402097
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_169",
+      "source": "１０月２週：フリーミッション３",
+      "target": "October, Week 2: Free Mission 3",
+      "status": "translated",
+      "source_hash": 1362261332
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_170",
+      "source": "１０月２週：フリーミッション４",
+      "target": "October, Week 2: Free Mission 4",
+      "status": "translated",
+      "source_hash": 3767548480
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_173",
+      "source": "１０月３週：フリーミッション１",
+      "target": "October, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 4062549422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_174",
+      "source": "１０月３週：フリーミッション２",
+      "target": "October, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1878174999
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_175",
+      "source": "１０月３週：フリーミッション３",
+      "target": "October, Week 3: Free Mission 3",
+      "status": "translated",
+      "source_hash": 3612265074
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_176",
+      "source": "１０月３週：フリーミッション４",
+      "target": "October, Week 3: Free Mission 4",
+      "status": "translated",
+      "source_hash": 3321587100
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_179",
+      "source": "１０月４週：フリーミッション１",
+      "target": "October, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2644014538
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_180",
+      "source": "１０月４週：フリーミッション２",
+      "target": "October, Week 4: Free Mission 2",
+      "status": "translated",
+      "source_hash": 967846124
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_181",
+      "source": "１０月４週：フリーミッション３",
+      "target": "October, Week 4: Free Mission 3",
+      "status": "translated",
+      "source_hash": 2165067657
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_182",
+      "source": "１０月４週：フリーミッション４",
+      "target": "October, Week 4: Free Mission 4",
+      "status": "translated",
+      "source_hash": 2478432359
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_185",
+      "source": "１１月１週２週：フリーミッション１",
+      "target": "November, Weeks 1 & 2: Free Mission 1",
+      "status": "translated",
+      "source_hash": 242145502
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_186",
+      "source": "１１月１週２週：フリーミッション２",
+      "target": "November, Weeks 1 & 2: Free Mission 2",
+      "status": "translated",
+      "source_hash": 484144944
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_187",
+      "source": "１１月１週２週：フリーミッション３",
+      "target": "November, Weeks 1 & 2: Free Mission 3",
+      "status": "translated",
+      "source_hash": 2758217813
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_188",
+      "source": "１１月１週２週：フリーミッション４",
+      "target": "November, Weeks 1 & 2: Free Mission 4",
+      "status": "translated",
+      "source_hash": 4228120579
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_189",
+      "source": "１１月１週２週：フリーミッション５",
+      "target": "November, Weeks 1 & 2: Free Mission 5",
+      "status": "translated",
+      "source_hash": 1152935782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_191",
+      "source": "１１月３週：フリーミッション１",
+      "target": "November, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1302744855
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_192",
+      "source": "１１月３週：フリーミッション２",
+      "target": "November, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1595138297
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_193",
+      "source": "１１月３週：フリーミッション３",
+      "target": "November, Week 3: Free Mission 3",
+      "status": "translated",
+      "source_hash": 3887040412
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_194",
+      "source": "１１月３週：フリーミッション４",
+      "target": "November, Week 3: Free Mission 4",
+      "status": "translated",
+      "source_hash": 2054733605
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_195",
+      "source": "１１月３週：フリーミッション５",
+      "target": "November, Week 3: Free Mission 5",
+      "status": "translated",
+      "source_hash": 3267680320
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_197",
+      "source": "１１月４週５週：フリーミッション１",
+      "target": "November, Weeks 4 & 5: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1758269643
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_198",
+      "source": "１１月４週５週：フリーミッション２",
+      "target": "November, Weeks 4 & 5: Free Mission 2",
+      "status": "translated",
+      "source_hash": 816709789
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_199",
+      "source": "１１月４週５週：フリーミッション３",
+      "target": "November, Weeks 4 & 5: Free Mission 3",
+      "status": "translated",
+      "source_hash": 2282907640
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_200",
+      "source": "１１月４週５週：フリーミッション４",
+      "target": "November, Weeks 4 & 5: Free Mission 4",
+      "status": "translated",
+      "source_hash": 2647384489
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_201",
+      "source": "１１月４週５週：フリーミッション５",
+      "target": "November, Weeks 4 & 5: Free Mission 5",
+      "status": "translated",
+      "source_hash": 628590284
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_203",
+      "source": "１２月１週：フリーミッション１",
+      "target": "December, Week 1: Free Mission 1",
+      "status": "translated",
+      "source_hash": 2407419463
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_204",
+      "source": "１２月１週：フリーミッション２",
+      "target": "December, Week 1: Free Mission 2",
+      "status": "translated",
+      "source_hash": 313095934
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_205",
+      "source": "１２月１週：フリーミッション３",
+      "target": "December, Week 1: Free Mission 3",
+      "status": "translated",
+      "source_hash": 2853507483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_206",
+      "source": "１２月１週：フリーミッション４",
+      "target": "December, Week 1: Free Mission 4",
+      "status": "translated",
+      "source_hash": 3097542261
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_207",
+      "source": "１２月１週：フリーミッション５",
+      "target": "December, Week 1: Free Mission 5",
+      "status": "translated",
+      "source_hash": 1890576
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_208",
+      "source": "１２月１週：フリーミッション６",
+      "target": "December, Week 1: Free Mission 6",
+      "status": "translated",
+      "source_hash": 1484769606
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_209",
+      "source": "１２月２週：フリーミッション１",
+      "target": "December, Week 2: Free Mission 1",
+      "status": "translated",
+      "source_hash": 3770920483
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_210",
+      "source": "１２月２週：フリーミッション２",
+      "target": "December, Week 2: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1365369143
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_211",
+      "source": "１２月２週：フリーミッション３",
+      "target": "December, Week 2: Free Mission 3",
+      "status": "translated",
+      "source_hash": 3923609170
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_212",
+      "source": "１２月２週：フリーミッション４",
+      "target": "December, Week 2: Free Mission 4",
+      "status": "translated",
+      "source_hash": 4217907644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_213",
+      "source": "１２月２週：フリーミッション５",
+      "target": "December, Week 2: Free Mission 5",
+      "status": "translated",
+      "source_hash": 1137987289
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_214",
+      "source": "１２月２週：フリーミッション６",
+      "target": "December, Week 2: Free Mission 6",
+      "status": "translated",
+      "source_hash": 3724768864
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_215",
+      "source": "１２月３週：フリーミッション１",
+      "target": "December, Week 3: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1723797765
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_216",
+      "source": "１２月３週：フリーミッション２",
+      "target": "December, Week 3: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1946861291
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_217",
+      "source": "１２月３週：フリーミッション３",
+      "target": "December, Week 3: Free Mission 3",
+      "status": "translated",
+      "source_hash": 3434535310
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_218",
+      "source": "１２月３週：フリーミッション４",
+      "target": "December, Week 3: Free Mission 4",
+      "status": "translated",
+      "source_hash": 2497038808
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_219",
+      "source": "１２月３週：フリーミッション５",
+      "target": "December, Week 3: Free Mission 5",
+      "status": "translated",
+      "source_hash": 745123517
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_220",
+      "source": "１２月３週：フリーミッション６",
+      "target": "December, Week 3: Free Mission 6",
+      "status": "translated",
+      "source_hash": 3756975828
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_221",
+      "source": "１２月４週：フリーミッション１",
+      "target": "December, Week 4: Free Mission 1",
+      "status": "translated",
+      "source_hash": 1733460401
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_222",
+      "source": "１２月４週：フリーミッション２",
+      "target": "December, Week 4: Free Mission 2",
+      "status": "translated",
+      "source_hash": 1978084959
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_223",
+      "source": "１２月４週：フリーミッション３",
+      "target": "December, Week 4: Free Mission 3",
+      "status": "translated",
+      "source_hash": 3445311802
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_224",
+      "source": "１２月４週：フリーミッション４",
+      "target": "December, Week 4: Free Mission 4",
+      "status": "translated",
+      "source_hash": 1351381379
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_225",
+      "source": "１２月４週：フリーミッション５",
+      "target": "December, Week 4: Free Mission 5",
+      "status": "translated",
+      "source_hash": 3895465702
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TaskTitle_226",
+      "source": "１２月４週：フリーミッション６",
+      "target": "December, Week 4: Free Mission 6",
+      "status": "translated",
+      "source_hash": 4203067656
+    }
+  ]
+}

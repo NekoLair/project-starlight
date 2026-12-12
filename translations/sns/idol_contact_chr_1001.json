@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "category": "sns_idol_contact_chr_1001",
+  "description": "Extracted from UE4 SNS DataTable idol_contact_chr_1001 (9 rows).",
+  "entries": [
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_TITLE_1001_000",
+      "source": "明日からの予定について",
+      "target": "Schedule Starting Tomorrow",
+      "status": "translated",
+      "source_hash": 2311615605,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0000",
+      "source": "ルミナスの活動初日、お疲れ様でした。\n明日からの予定をお送りしますね",
+      "target": "Great work on LUMINOUS's very first day!\nHere's the schedule starting tomorrow.",
+      "status": "translated",
+      "source_hash": 4129438286,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0001",
+      "source": "今週は歌唱メンバーを中心に\nプロデュースして下さい",
+      "target": "Please focus on the singing members\nwhen you produce this week.",
+      "status": "translated",
+      "source_hash": 3321145474,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0002",
+      "source": "火曜日：ダンスレッスン\n水曜日：ビジュアルレッスン",
+      "target": "Tuesday: Dance Lesson\nWednesday: Visual Lesson",
+      "status": "translated",
+      "source_hash": 1767068323,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0003",
+      "source": "木曜日：練習ステージ\n金曜日：練習ステージ",
+      "target": "Thursday: Practice Stage\nFriday: Practice Stage",
+      "status": "translated",
+      "source_hash": 1558696870,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0004",
+      "source": "土曜日：オフ\n日曜日：ルミナス初のステージ本番！",
+      "target": "Saturday: Day Off\nSunday: LUMINOUS's First Official Stage!",
+      "status": "translated",
+      "source_hash": 1864885742,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0005",
+      "source": "以上です",
+      "target": "That's everything!",
+      "status": "translated",
+      "source_hash": 1526523640,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0006",
+      "source": "今週はこちらで活動内容を決めさせて頂きましたが、\n来週からは、プロデューサーさんにお任せしますね",
+      "target": "I set up this week's activities on\nour end, but starting next week,\nI'll leave it to you, Producer-san!",
+      "status": "translated",
+      "source_hash": 4258281718,
+      "speaker": "小鳥"
+    },
+    {
+      "namespace": "idol_contact_chr_1001",
+      "key": "SNS_1001_000_0007",
+      "source": "それでは、明日もよろしくお願いします",
+      "target": "Well then, looking forward to tomorrow!",
+      "status": "translated",
+      "source_hash": 351184005,
+      "speaker": "小鳥"
+    }
+  ]
+}

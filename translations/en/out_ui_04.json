@@ -1,0 +1,2024 @@
+{
+  "schema_version": 1,
+  "category": "out_ui_04",
+  "description": "Out-of-Stage Menus & Office UI part 4/6 (Option_CategoryInfo_024 .. SHOP_TRIAL_ICON_003) from Out_UI.locres.",
+  "locres_target": "Out_UI",
+  "entries": [
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_024",
+      "source": "ステージ中のBGM、ボーカルの音量を調整します。",
+      "target": "Adjusts the BGM and Vocal volume during stages.",
+      "status": "translated",
+      "source_hash": 718966874
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_025",
+      "source": "汗の表現を行うか設定します。",
+      "target": "Sets whether to display sweat.",
+      "status": "translated",
+      "source_hash": 2456221503
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_026",
+      "source": "アンコールや「S4U!」のステージ開始時のカメラアングルを設定します。",
+      "target": "Sets the camera angle at the start of Encore and S4U! stages.",
+      "status": "translated",
+      "source_hash": 2161334481
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_027",
+      "source": "一部ＢＧＭを「THE IDOL M@STER」のものと切り替えます。",
+      "target": "Switches some BGM to tracks from \"THE IDOLM@STER\".",
+      "status": "translated",
+      "source_hash": 946814900
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryInfo_028",
+      "source": "決定とキャンセルのボタンを切り替えることができます。",
+      "target": "Swaps the Confirm and Cancel buttons.",
+      "status": "translated",
+      "source_hash": 1611411426
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_001",
+      "source": "BGM ボリューム",
+      "target": "BGM Volume",
+      "status": "translated",
+      "source_hash": 856972179
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_002",
+      "source": "ボイス ボリューム",
+      "target": "Voice Volume",
+      "status": "translated",
+      "source_hash": 564262013
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_003",
+      "source": "SE ボリューム",
+      "target": "SE Volume",
+      "status": "translated",
+      "source_hash": 2568852248
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_004",
+      "source": "ボーカル ボリューム",
+      "target": "Vocal Volume",
+      "status": "translated",
+      "source_hash": 80391073
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_005",
+      "source": "歓声 ボリューム",
+      "target": "Cheering Volume",
+      "status": "translated",
+      "source_hash": 3161902276
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_006",
+      "source": "サラウンド音響効果の軽減",
+      "target": "Reduce Surround Sound Effects",
+      "status": "translated",
+      "source_hash": 2932040490
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_007",
+      "source": "振動機能",
+      "target": "Vibration",
+      "status": "translated",
+      "source_hash": 377422927
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_008",
+      "source": "オート思い出アピール",
+      "target": "Auto Memory Appeal",
+      "status": "translated",
+      "source_hash": 1310463001
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_009",
+      "source": "オートユニゾンアピール",
+      "target": "Auto Unison Appeal",
+      "status": "translated",
+      "source_hash": 4137710460
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_010",
+      "source": "オートクライマックスアピール",
+      "target": "Auto Climax Appeal",
+      "status": "translated",
+      "source_hash": 1191328872
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_011",
+      "source": "楽曲タイトル表示",
+      "target": "Show Song Titles",
+      "status": "translated",
+      "source_hash": 4290665229
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_012",
+      "source": "歌詞表示設定",
+      "target": "Lyrics Display",
+      "status": "translated",
+      "source_hash": 3976983779
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_013",
+      "source": "ステージ初期カメラ",
+      "target": "Initial Stage Camera",
+      "status": "translated",
+      "source_hash": 1438094214
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_014",
+      "source": "初期選択アイドル",
+      "target": "Default Idol Selection",
+      "status": "translated",
+      "source_hash": 3361778495
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_015",
+      "source": "コミュスキップの確認",
+      "target": "Confirm Commu Skip",
+      "status": "translated",
+      "source_hash": 1893518426
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_016",
+      "source": "数値が大きくなると判断タイミングが早くなります。",
+      "target": "Higher values make input timing earlier.",
+      "status": "translated",
+      "source_hash": 1651073972
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_017",
+      "source": "数値設定",
+      "target": "Value Setting",
+      "status": "translated",
+      "source_hash": 3671393489
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_018",
+      "source": "アンコールスキップの確認",
+      "target": "Confirm Encore Skip",
+      "status": "translated",
+      "source_hash": 2192970887
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_019",
+      "source": "プロデューサー名を変更",
+      "target": "Change Producer Name",
+      "status": "translated",
+      "source_hash": 973763554
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_020",
+      "source": "ボイスボリュームの試聴キャラクターを指定します。",
+      "target": "Selects the character used to preview voice volume.",
+      "status": "translated",
+      "source_hash": 3381476235
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_021",
+      "source": "リバーブ効果の強さ",
+      "target": "Reverb Effect Strength",
+      "status": "translated",
+      "source_hash": 1899060462
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_022",
+      "source": "ヘッドフォンサラウンド効果",
+      "target": "Headphone Surround Effect",
+      "status": "translated",
+      "source_hash": 1669657344
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_023",
+      "source": "ステージガイド表示",
+      "target": "Show Stage Guide",
+      "status": "translated",
+      "source_hash": 3677918309
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_024",
+      "source": "ステージボリューム",
+      "target": "Stage Volume",
+      "status": "translated",
+      "source_hash": 1190112476
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_025",
+      "source": "汗の表現",
+      "target": "Sweat Display",
+      "status": "translated",
+      "source_hash": 4266904505
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_026",
+      "source": "初期カメラアングル",
+      "target": "Initial Camera Angle",
+      "status": "translated",
+      "source_hash": 3974521943
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_027",
+      "source": "一部ＢＧＭ切り替え",
+      "target": "Switch Some BGM",
+      "status": "translated",
+      "source_hash": 1415185202
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_CategoryName_028",
+      "source": "決定・キャンセルボタン設定",
+      "target": "Confirm/Cancel Button Setting",
+      "status": "translated",
+      "source_hash": 205067108
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_LargeCategoryInfo_003",
+      "source": "タイミング調整をします。",
+      "target": "Adjusts the timing.",
+      "status": "translated",
+      "source_hash": 2207161200
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_LargeCategory_001",
+      "source": "システム",
+      "target": "System",
+      "status": "translated",
+      "source_hash": 814991108
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_LargeCategory_002",
+      "source": "サウンド",
+      "target": "Sound",
+      "status": "translated",
+      "source_hash": 572942570
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_LargeCategory_003",
+      "source": "モニター遅延設定",
+      "target": "Monitor Delay Setting",
+      "status": "translated",
+      "source_hash": 2593787791
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_LargeCategory_004",
+      "source": "グラフィック",
+      "target": "Graphics",
+      "status": "translated",
+      "source_hash": 122500918
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_LargeCategory_005",
+      "source": "キーコンフィグ",
+      "target": "Key Config",
+      "status": "translated",
+      "source_hash": 3220262995
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_LargeCategory_006",
+      "source": "ライセンス",
+      "target": "License",
+      "status": "translated",
+      "source_hash": 2906980285
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_SelectText_001",
+      "source": "する",
+      "target": "On",
+      "status": "translated",
+      "source_hash": 3252941959
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_SelectText_002",
+      "source": "しない",
+      "target": "Off",
+      "status": "translated",
+      "source_hash": 3545652073
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_SelectText_003",
+      "source": "{0}：決定/{1}：キャンセル",
+      "target": "{0}: Confirm/{1}: Cancel",
+      "status": "translated",
+      "source_hash": 1810512908
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_SelectText_004",
+      "source": "{1}：決定/{0}：キャンセル",
+      "target": "{1}: Confirm/{0}: Cancel",
+      "status": "translated",
+      "source_hash": 4131194037
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_SelectText_005",
+      "source": "STARLIT SEASON",
+      "target": "STARLIT SEASON",
+      "status": "translated",
+      "source_hash": 1317102544
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "Option_SelectText_006",
+      "source": "THE IDOLM@STER",
+      "target": "THE IDOLM@STER",
+      "status": "translated",
+      "source_hash": 1546964030
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_HELP_001",
+      "source": "本日レッスン活動日",
+      "target": "Today: Lesson",
+      "status": "translated",
+      "source_hash": 2075251467
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TAB_001",
+      "source": "WEEKEND 1",
+      "target": "WEEKEND 1",
+      "status": "translated",
+      "source_hash": 3528558725
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TAB_002",
+      "source": "WEEKEND 2",
+      "target": "WEEKEND 2",
+      "status": "translated",
+      "source_hash": 3236177771
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TAB_003",
+      "source": "WEEKEND 3",
+      "target": "WEEKEND 3",
+      "status": "translated",
+      "source_hash": 2019049486
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TAB_004",
+      "source": "WEEKEND 4",
+      "target": "WEEKEND 4",
+      "status": "translated",
+      "source_hash": 3851385015
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TITLE_001",
+      "source": "T",
+      "target": "T",
+      "status": "translated",
+      "source_hash": 779738042
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TITLE_002",
+      "source": "ARGET",
+      "target": "ARGET",
+      "status": "translated",
+      "source_hash": 1020032084
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TITLE_003",
+      "source": "P",
+      "target": "P",
+      "status": "translated",
+      "source_hash": 2221937457
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TITLE_004",
+      "source": "ARAMETER",
+      "target": "ARAMETER",
+      "status": "translated",
+      "source_hash": 430386056
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PARAMETER_TITLE_005",
+      "source": "推奨パラメータ",
+      "target": "Rec. Stats",
+      "status": "translated",
+      "source_hash": 2702920941
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "POPUP_TITLE_001",
+      "source": "INFORMATION",
+      "target": "INFORMATION",
+      "status": "translated",
+      "source_hash": 994887448
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PRODUCE_CUTIN_000",
+      "source": "LESSON START",
+      "target": "LESSON START",
+      "status": "translated",
+      "source_hash": 1724708762
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PRODUCE_CUTIN_001",
+      "source": "WORK START",
+      "target": "WORK START",
+      "status": "translated",
+      "source_hash": 3731919103
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PSKILL_USETIME_000",
+      "source": "レッスン",
+      "target": "Lesson",
+      "status": "translated",
+      "source_hash": 2380637322
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PSKILL_USETIME_001",
+      "source": "営業",
+      "target": "Work",
+      "status": "translated",
+      "source_hash": 895075311
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PSKILL_USETIME_002",
+      "source": "営業・ステージ",
+      "target": "Work / Stage",
+      "status": "translated",
+      "source_hash": 669805569
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "PSKILL_USETIME_004",
+      "source": "キズナタイム",
+      "target": "Kizuna Time",
+      "status": "translated",
+      "source_hash": 42415069
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_ALL_TITLE",
+      "source": "JAPAN 47 RANKING",
+      "target": "JAPAN 47 RANKING",
+      "status": "translated",
+      "source_hash": 2693634466
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_INFO_000",
+      "source": "online ID",
+      "target": "online ID",
+      "status": "translated",
+      "source_hash": 3733017272
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_INFO_001",
+      "source": "称号",
+      "target": "Title",
+      "status": "translated",
+      "source_hash": 1715287517
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_S4U_000",
+      "source": "MV RANKING",
+      "target": "MV RANKING",
+      "status": "translated",
+      "source_hash": 3016565876
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_SCORE_TITLE",
+      "source": "SCORE RANKING",
+      "target": "SCORE RANKING",
+      "status": "translated",
+      "source_hash": 3541649610
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_SHOP_INFO_000",
+      "source": "アイドル",
+      "target": "Idol",
+      "status": "translated",
+      "source_hash": 4031099989
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_TEXT_000",
+      "source": "ランクインしているデータがありません",
+      "target": "No ranked data available.",
+      "status": "translated",
+      "source_hash": 1610799556
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_TEXT_BUTTON_000",
+      "source": "後の100位",
+      "target": "Next 100",
+      "status": "translated",
+      "source_hash": 3228931899
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_TEXT_BUTTON_001",
+      "source": "前の100位",
+      "target": "Previous 100",
+      "status": "translated",
+      "source_hash": 2026500190
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_TEXT_BUTTON_002",
+      "source": "自分の順位へ",
+      "target": "Go to My Rank",
+      "status": "translated",
+      "source_hash": 1786535856
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_TEXT_BUTTON_003",
+      "source": "プロフィール",
+      "target": "Profile",
+      "status": "translated",
+      "source_hash": 3535812821
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_TEXT_BUTTON_004",
+      "source": "MV再生",
+      "target": "Play MV",
+      "status": "translated",
+      "source_hash": 1326907500
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RANKING_TEXT_BUTTON_005",
+      "source": "購入",
+      "target": "Buy",
+      "status": "translated",
+      "source_hash": 4155205385
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_LESSON_000",
+      "source": "Other Members Average",
+      "target": "Other Members Average",
+      "status": "translated",
+      "source_hash": 3454540048
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_PEXP_000",
+      "source": "プロデューサーEXP",
+      "target": "Producer EXP",
+      "status": "translated",
+      "source_hash": 3248667708
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_PEXP_003",
+      "source": "Lv UP!!",
+      "target": "Lv UP!!",
+      "status": "translated",
+      "source_hash": 3541504978
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_PEXP_004",
+      "source": "P SKILL GET",
+      "target": "P SKILL GET",
+      "status": "translated",
+      "source_hash": 1321216875
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_STAGE_000",
+      "source": "自己ベスト",
+      "target": "Personal Best",
+      "status": "translated",
+      "source_hash": 111752937
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_STAGE_001",
+      "source": "CLIMAX\r\n    APPEAL",
+      "target": "CLIMAX\r\n    APPEAL",
+      "status": "translated",
+      "source_hash": 3189068172
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_TEXT_001",
+      "source": "今月の獲得ファン人数",
+      "target": "Fans Gained This Month",
+      "status": "translated",
+      "source_hash": 1182345770
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_TITLE_000",
+      "source": "R",
+      "target": "R",
+      "status": "translated",
+      "source_hash": 2989104530
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "RESULT_TITLE_001",
+      "source": "ESULT",
+      "target": "ESULT",
+      "status": "translated",
+      "source_hash": 177634039
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4ULIBRARY_INFO_000",
+      "source": "MV INFO",
+      "target": "MV INFO",
+      "status": "translated",
+      "source_hash": 1777517112
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_APPEAL_001",
+      "source": "アイドルが編成されていません",
+      "target": "No idols assigned.",
+      "status": "translated",
+      "source_hash": 3925878849
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_APPEAL_002",
+      "source": "編成不可",
+      "target": "Cannot Assign",
+      "status": "translated",
+      "source_hash": 4172646319
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_APPEAL_005",
+      "source": "APPEAL SETTING LIST",
+      "target": "APPEAL SETTING LIST",
+      "status": "translated",
+      "source_hash": 1700970262
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_HEDDER_000",
+      "source": "CUSTOM LIST",
+      "target": "CUSTOM LIST",
+      "status": "translated",
+      "source_hash": 2649148813
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_ICON_000",
+      "source": "リセット",
+      "target": "Reset",
+      "status": "translated",
+      "source_hash": 1368213353
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_ICON_001",
+      "source": "指定なし",
+      "target": "None",
+      "status": "translated",
+      "source_hash": 3912310796
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_001",
+      "source": "SET1",
+      "target": "SET1",
+      "status": "translated",
+      "source_hash": 663506520
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_002",
+      "source": "SET2",
+      "target": "SET2",
+      "status": "translated",
+      "source_hash": 892985782
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_003",
+      "source": "SET3",
+      "target": "SET3",
+      "status": "translated",
+      "source_hash": 2374338259
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_004",
+      "source": "SET4",
+      "target": "SET4",
+      "status": "translated",
+      "source_hash": 273858154
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_005",
+      "source": "SET5",
+      "target": "SET5",
+      "status": "translated",
+      "source_hash": 2834225423
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_006",
+      "source": "SET6",
+      "target": "SET6",
+      "status": "translated",
+      "source_hash": 3126556385
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_007",
+      "source": "SET7",
+      "target": "SET7",
+      "status": "translated",
+      "source_hash": 48697732
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_CUSTOM_SET_NUM_008",
+      "source": "SET8",
+      "target": "SET8",
+      "status": "translated",
+      "source_hash": 1518600658
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_COSTUME_000",
+      "source": "衣装を全員に反映",
+      "target": "Apply Costume to All",
+      "status": "translated",
+      "source_hash": 3005120967
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_COSTUME_001",
+      "source": "アイドル切替",
+      "target": "Switch Idol",
+      "status": "translated",
+      "source_hash": 195225250
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_LIBRARY_000",
+      "source": "メニュー呼び出し",
+      "target": "Open Menu",
+      "status": "translated",
+      "source_hash": 905439936
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_LIBRARY_001",
+      "source": "全て選択",
+      "target": "Select All",
+      "status": "translated",
+      "source_hash": 2370538917
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_LIBRARY_002",
+      "source": "選択完了",
+      "target": "Confirm Selection",
+      "status": "translated",
+      "source_hash": 2684232267
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_LIVE_000",
+      "source": "セーブロード",
+      "target": "Save/Load",
+      "status": "translated",
+      "source_hash": 2831915017
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_MUSIC_000",
+      "source": "歌唱アイドル",
+      "target": "Vocal Idols",
+      "status": "translated",
+      "source_hash": 2380392409
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_MUSIC_001",
+      "source": "楽曲情報",
+      "target": "Song Info",
+      "status": "translated",
+      "source_hash": 895320252
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_TIPS_001",
+      "source": "TIPS",
+      "target": "TIPS",
+      "status": "translated",
+      "source_hash": 987939185
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_TOP_000",
+      "source": "ランダム設定",
+      "target": "Random Settings",
+      "status": "translated",
+      "source_hash": 397303199
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_TOP_001",
+      "source": "クライマックスアピール設定",
+      "target": "Climax Appeal Settings",
+      "status": "translated",
+      "source_hash": 2937207546
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_GUIDE_UNIT_001",
+      "source": "アピール設定確認",
+      "target": "Check Appeal Settings",
+      "status": "translated",
+      "source_hash": 37140415
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_IDOL_HEDDER_000",
+      "source": "IDOL LIST",
+      "target": "IDOL LIST",
+      "status": "translated",
+      "source_hash": 2589451422
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_INFO_001",
+      "source": "編成人数",
+      "target": "Members",
+      "status": "translated",
+      "source_hash": 3316618350
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_INFO_003",
+      "source": "ステージ",
+      "target": "Stage",
+      "status": "translated",
+      "source_hash": 1873173733
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_INFO_TITLE_000",
+      "source": "LIVE13",
+      "target": "LIVE13",
+      "status": "translated",
+      "source_hash": 3920099370
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_INFO_TITLE_001",
+      "source": "LIVE29",
+      "target": "LIVE29",
+      "status": "translated",
+      "source_hash": 1360764751
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_INFO_TITLE_002",
+      "source": "LIVE32",
+      "target": "LIVE32",
+      "status": "translated",
+      "source_hash": 1135489185
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_INFO_TITLE_003",
+      "source": "MEDLEY",
+      "target": "MEDLEY",
+      "status": "translated",
+      "source_hash": 4212283332
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_INFO_TITLE_004",
+      "source": "SETTING INFORMATION",
+      "target": "SETTING INFORMATION",
+      "status": "translated",
+      "source_hash": 1724215165
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_GUIDE_000",
+      "source": "選択",
+      "target": "Select",
+      "status": "translated",
+      "source_hash": 3390710013
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_GUIDE_001",
+      "source": "登録",
+      "target": "Register",
+      "status": "translated",
+      "source_hash": 1923499928
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_INFO_001",
+      "source": "日付",
+      "target": "Date",
+      "status": "translated",
+      "source_hash": 2904120633
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_INFO_004",
+      "source": "ユニット名",
+      "target": "Unit Name",
+      "status": "translated",
+      "source_hash": 2596777227
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_INFO_005",
+      "source": "メンバー",
+      "target": "Members",
+      "status": "translated",
+      "source_hash": 578538094
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_MENU_000",
+      "source": "MV MENU",
+      "target": "MV MENU",
+      "status": "translated",
+      "source_hash": 243333148
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_MENU_001",
+      "source": "選択削除",
+      "target": "Delete Selected",
+      "status": "translated",
+      "source_hash": 3057426297
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_MENU_002",
+      "source": "ランキング登録",
+      "target": "Register to Ranking",
+      "status": "translated",
+      "source_hash": 2760454295
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_SORT_002",
+      "source": "人数",
+      "target": "Member Count",
+      "status": "translated",
+      "source_hash": 3158870365
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_SORT_003",
+      "source": "撮影場所",
+      "target": "Filming Location",
+      "status": "translated",
+      "source_hash": 83160632
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_SORT_004",
+      "source": "昇順",
+      "target": "Ascending",
+      "status": "translated",
+      "source_hash": 2569262721
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_SORT_005",
+      "source": "降順",
+      "target": "Descending",
+      "status": "translated",
+      "source_hash": 564113892
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIBRARY_TEXT_000",
+      "source": "MVがありません",
+      "target": "No MVs available.",
+      "status": "translated",
+      "source_hash": 2871439648
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_000",
+      "source": "舞台演出",
+      "target": "Stage Effects",
+      "status": "translated",
+      "source_hash": 713724282
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_001",
+      "source": "SETTING 1",
+      "target": "SETTING 1",
+      "status": "translated",
+      "source_hash": 2453075487
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_002",
+      "source": "SETTING 2",
+      "target": "SETTING 2",
+      "status": "translated",
+      "source_hash": 2156091889
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_003",
+      "source": "このライブでは\r\n使用できません",
+      "target": "Cannot be used\r\nin this Live.",
+      "status": "translated",
+      "source_hash": 943668884
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_004",
+      "source": "スロットに設定がありません",
+      "target": "No settings in this slot.",
+      "status": "translated",
+      "source_hash": 2783446573
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_005",
+      "source": "このライブでは使用できません",
+      "target": "Cannot be used in this Live.",
+      "status": "translated",
+      "source_hash": 492069192
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_SLOT_000",
+      "source": "{0} SLOT {1}",
+      "target": "{0} SLOT {1}",
+      "status": "translated",
+      "source_hash": 1546004630
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_UNIT_000",
+      "source": "UNIT SETTING",
+      "target": "UNIT SETTING",
+      "status": "translated",
+      "source_hash": 2789185475
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_UNIT_001",
+      "source": "LIVE13 SETTING",
+      "target": "LIVE13 SETTING",
+      "status": "translated",
+      "source_hash": 511963302
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_UNIT_002",
+      "source": "LIVE29 SETTING",
+      "target": "LIVE29 SETTING",
+      "status": "translated",
+      "source_hash": 204889928
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_UNIT_003",
+      "source": "LIVE32 SETTING",
+      "target": "LIVE32 SETTING",
+      "status": "translated",
+      "source_hash": 3028957229
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_INFO_UNIT_004",
+      "source": "MEDLEY SETTING",
+      "target": "MEDLEY SETTING",
+      "status": "translated",
+      "source_hash": 693960852
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_LIVE_TITLE_GUIDE_001",
+      "source": "ライブを実行する設定を\r\n選択してください",
+      "target": "Select the settings\r\nfor the Live.",
+      "status": "translated",
+      "source_hash": 205498891
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_INFO_002",
+      "source": "参加　{0}人",
+      "target": "Participants: {0}",
+      "status": "translated",
+      "source_hash": 80207796
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_MEDLEY_000",
+      "source": "SELECT",
+      "target": "SELECT",
+      "status": "translated",
+      "source_hash": 3761320690
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_MEDLEY_001",
+      "source": "MEDLEY SONG SETTING",
+      "target": "MEDLEY SONG SETTING",
+      "status": "translated",
+      "source_hash": 1485657495
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_MEDLEY_002",
+      "source": "楽曲の順番を設定してください",
+      "target": "Set the order of the songs.",
+      "status": "translated",
+      "source_hash": 1245248121
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_SET_000",
+      "source": "No.1",
+      "target": "No.1",
+      "status": "translated",
+      "source_hash": 2691055417
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_SET_001",
+      "source": "No.2",
+      "target": "No.2",
+      "status": "translated",
+      "source_hash": 416962652
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_SET_002",
+      "source": "No.3",
+      "target": "No.3",
+      "status": "translated",
+      "source_hash": 175110066
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_SORT_001",
+      "source": "デフォルト",
+      "target": "Default",
+      "status": "translated",
+      "source_hash": 362154960
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_SORT_002",
+      "source": "事務所",
+      "target": "Agency",
+      "status": "translated",
+      "source_hash": 119776318
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_MUSIC_SORT_003",
+      "source": "50音順",
+      "target": "Alphabetical",
+      "status": "translated",
+      "source_hash": 3214918491
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_RANDOM_HEDDER_000",
+      "source": "RANDOM",
+      "target": "RANDOM",
+      "status": "translated",
+      "source_hash": 2093660230
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_RANDOM_HEDDER_001",
+      "source": "ランダム設定を行いたい項目にチェックを入れてください",
+      "target": "Check the items you want to randomize.",
+      "status": "translated",
+      "source_hash": 3296124707
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVELOAD_000",
+      "source": "現在の編成",
+      "target": "Current Unit",
+      "status": "translated",
+      "source_hash": 486275259
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVELOAD_003",
+      "source": "共通設定以外をロード",
+      "target": "Load All Except Shared Settings",
+      "status": "translated",
+      "source_hash": 240015189
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVELOAD_005",
+      "source": "スロットの削除",
+      "target": "Delete Slot",
+      "status": "translated",
+      "source_hash": 723847305
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVE_SLOT_000",
+      "source": "SLOT１",
+      "target": "SLOT 1",
+      "status": "translated",
+      "source_hash": 1290007696
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVE_SLOT_001",
+      "source": "SLOT２",
+      "target": "SLOT 2",
+      "status": "translated",
+      "source_hash": 4099904501
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVE_SLOT_002",
+      "source": "SLOT３",
+      "target": "SLOT 3",
+      "status": "translated",
+      "source_hash": 3874110491
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVE_SLOT_003",
+      "source": "SLOT４",
+      "target": "SLOT 4",
+      "status": "translated",
+      "source_hash": 1582717822
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVE_SLOT_004",
+      "source": "SLOT５",
+      "target": "SLOT 5",
+      "status": "translated",
+      "source_hash": 3280036807
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_SAVE_SLOT_005",
+      "source": "SLOT６",
+      "target": "SLOT 6",
+      "status": "translated",
+      "source_hash": 2067596450
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_000",
+      "source": "マークライト",
+      "target": "Mark Lights",
+      "status": "translated",
+      "source_hash": 2314847418
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_001",
+      "source": "モニター",
+      "target": "Monitors",
+      "status": "translated",
+      "source_hash": 826647519
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_002",
+      "source": "エフェクト",
+      "target": "Effects",
+      "status": "translated",
+      "source_hash": 602934321
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_003",
+      "source": "床ギミック",
+      "target": "Floor Gimmicks",
+      "status": "translated",
+      "source_hash": 2605476692
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_004",
+      "source": "上部ギミック",
+      "target": "Overhead Gimmicks",
+      "status": "translated",
+      "source_hash": 110842861
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_005",
+      "source": "ワイプ",
+      "target": "Wipes",
+      "status": "translated",
+      "source_hash": 3190240392
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_006",
+      "source": "ライトカラー",
+      "target": "Light Color",
+      "status": "translated",
+      "source_hash": 2895289190
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_007",
+      "source": "使用可能な舞台演出",
+      "target": "Available Stage Effects",
+      "status": "translated",
+      "source_hash": 338623491
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_CATEGORY_008",
+      "source": "対応楽曲",
+      "target": "Compatible Songs",
+      "status": "translated",
+      "source_hash": 1280175189
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_STAGE_ICON_001",
+      "source": "時間帯",
+      "target": "Time of Day",
+      "status": "translated",
+      "source_hash": 3589074821
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_000",
+      "source": "MEMBER",
+      "target": "MEMBER",
+      "status": "translated",
+      "source_hash": 984682407
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_003",
+      "source": "COSTUME",
+      "target": "COSTUME",
+      "status": "translated",
+      "source_hash": 671391817
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_004",
+      "source": "CUSTOM",
+      "target": "CUSTOM",
+      "status": "translated",
+      "source_hash": 3050543344
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_005",
+      "source": "LIBRARY",
+      "target": "LIBRARY",
+      "status": "translated",
+      "source_hash": 225443733
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_007",
+      "source": "OPTION",
+      "target": "OPTION",
+      "status": "translated",
+      "source_hash": 2808493854
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_008",
+      "source": "LIVE",
+      "target": "LIVE",
+      "status": "translated",
+      "source_hash": 4278527816
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_009",
+      "source": "SAVE LOAD",
+      "target": "SAVE LOAD",
+      "status": "translated",
+      "source_hash": 1203322925
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TITLE_010",
+      "source": "STAGE FOR YOU!",
+      "target": "STAGE FOR YOU!",
+      "status": "translated",
+      "source_hash": 4128968505
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_TOP_MENU_003",
+      "source": "COSTUME",
+      "target": "COSTUME",
+      "status": "translated",
+      "source_hash": 1681462407
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_UNIT_000",
+      "source": "実行不可メンバー",
+      "target": "Unavailable Members",
+      "status": "translated",
+      "source_hash": 3279259656
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "S4U_UNIT_002",
+      "source": "ユニゾン",
+      "target": "Unison",
+      "status": "translated",
+      "source_hash": 1769750659
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SAVE_PLACE_004",
+      "source": "CLEAR DATA",
+      "target": "CLEAR DATA",
+      "status": "translated",
+      "source_hash": 1005369083
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SAVE_PLACE_005",
+      "source": "EPILOGUE DATA",
+      "target": "EPILOGUE DATA",
+      "status": "translated",
+      "source_hash": 2203111838
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SAVE_TEXT_000",
+      "source": "プレイ時間",
+      "target": "Play Time",
+      "status": "translated",
+      "source_hash": 3173984973
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SAVE_TEXT_003",
+      "source": "Story",
+      "target": "Story",
+      "status": "translated",
+      "source_hash": 2946139427
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SAVE_TEXT_004",
+      "source": "Slot",
+      "target": "Slot",
+      "status": "translated",
+      "source_hash": 843955610
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SAVE_TEXT_005",
+      "source": "AUTO",
+      "target": "AUTO",
+      "status": "translated",
+      "source_hash": 2331106047
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SAVE_TEXT_007",
+      "source": "{0}月{1}日({2})",
+      "target": "{0}/{1} ({2})",
+      "status": "translated",
+      "source_hash": 553128564
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SCHEDULE_TAB_000",
+      "source": "CALENDAR",
+      "target": "CALENDAR",
+      "status": "translated",
+      "source_hash": 904402556
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SCHEDULE_TAB_002",
+      "source": "TASK",
+      "target": "TASK",
+      "status": "translated",
+      "source_hash": 2682380023
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_000",
+      "source": "習得アピールの選択",
+      "target": "Select Appeal to Learn",
+      "status": "translated",
+      "source_hash": 3761921576
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_001",
+      "source": "習得アイドルの選択",
+      "target": "Select Idol to Learn",
+      "status": "translated",
+      "source_hash": 1485191501
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_002",
+      "source": "アピール習得状況",
+      "target": "Appeal Learning Status",
+      "status": "translated",
+      "source_hash": 1244894883
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_003",
+      "source": "ポテンシャルに空きがありません。\r\n入れ替えるアピールを選択してください。",
+      "target": "No open Potential slots.\r\nSelect an Appeal to replace.",
+      "status": "translated",
+      "source_hash": 4069519814
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_005",
+      "source": "アピールリスト",
+      "target": "Appeal List",
+      "status": "translated",
+      "source_hash": 3622088218
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_006",
+      "source": "必要マニー",
+      "target": "Money Required",
+      "status": "translated",
+      "source_hash": 3310420468
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_007",
+      "source": "ポテンシャル",
+      "target": "Potential",
+      "status": "translated",
+      "source_hash": 2112710289
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_008",
+      "source": "要入替",
+      "target": "Replace Required",
+      "status": "translated",
+      "source_hash": 630093511
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_009",
+      "source": "習得済",
+      "target": "Learned",
+      "status": "translated",
+      "source_hash": 2637304226
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_APPEAL_012",
+      "source": "入替不可",
+      "target": "Cannot Replace",
+      "status": "translated",
+      "source_hash": 2258212413
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_BUTTON_000",
+      "source": "店を出る",
+      "target": "Leave Shop",
+      "status": "translated",
+      "source_hash": 2755152935
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_BUTTON_001",
+      "source": "メンバーズカード",
+      "target": "Member's Card",
+      "status": "translated",
+      "source_hash": 478423874
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_BUTTON_002",
+      "source": "出る",
+      "target": "Exit",
+      "status": "translated",
+      "source_hash": 238126252
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_BUTTON_003",
+      "source": "購入",
+      "target": "Buy",
+      "status": "translated",
+      "source_hash": 3062752201
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_000",
+      "source": "全商品が{0}％割引",
+      "target": "All items {0}% off",
+      "status": "translated",
+      "source_hash": 446813850
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_001",
+      "source": "次のクラスまであと",
+      "target": "Until Next Class",
+      "status": "translated",
+      "source_hash": 2719855103
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_002",
+      "source": "MEMBER'S CARD",
+      "target": "MEMBER'S CARD",
+      "status": "translated",
+      "source_hash": 2963807761
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_003",
+      "source": "NEXT CLASS",
+      "target": "NEXT CLASS",
+      "status": "translated",
+      "source_hash": 135559540
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_CLASS_000",
+      "source": "{0}クラス",
+      "target": "{0} Class",
+      "status": "translated",
+      "source_hash": 1350969905
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_NEXTCLASS_000",
+      "source": "ブロンズ",
+      "target": "Bronze",
+      "status": "translated",
+      "source_hash": 245582195
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_NEXTCLASS_001",
+      "source": "シルバー",
+      "target": "Silver",
+      "status": "translated",
+      "source_hash": 3055496726
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_NEXTCLASS_002",
+      "source": "ゴールド",
+      "target": "Gold",
+      "status": "translated",
+      "source_hash": 2762637816
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_NEXTCLASS_003",
+      "source": "プラチナ",
+      "target": "Platinum",
+      "status": "translated",
+      "source_hash": 471262877
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_NEXTCLASS_004",
+      "source": "ブラック",
+      "target": "Black",
+      "status": "translated",
+      "source_hash": 2176966180
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_CARD_NEXTCLASS_005",
+      "source": "レインボー",
+      "target": "Rainbow",
+      "status": "translated",
+      "source_hash": 964540737
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DRESS_000",
+      "source": "発注済",
+      "target": "Ordered",
+      "status": "translated",
+      "source_hash": 2108089229
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_000",
+      "source": "整理中",
+      "target": "Organizing",
+      "status": "translated",
+      "source_hash": 96007200
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_001",
+      "source": "RED SEED",
+      "target": "RED SEED",
+      "status": "translated",
+      "source_hash": 3171193669
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_002",
+      "source": "BLUE SEED",
+      "target": "BLUE SEED",
+      "status": "translated",
+      "source_hash": 2947628203
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_003",
+      "source": "YELLOW SEED",
+      "target": "YELLOW SEED",
+      "status": "translated",
+      "source_hash": 386751438
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_004",
+      "source": "GREEN SEED",
+      "target": "GREEN SEED",
+      "status": "translated",
+      "source_hash": 2329568119
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_005",
+      "source": "RAINBOW SEED",
+      "target": "RAINBOW SEED",
+      "status": "translated",
+      "source_hash": 845546514
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_006",
+      "source": "POWER DRINK",
+      "target": "POWER DRINK",
+      "status": "translated",
+      "source_hash": 550743036
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_DUO_007",
+      "source": "TICKET",
+      "target": "TICKET",
+      "status": "translated",
+      "source_hash": 2557463705
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_000",
+      "source": "LESSON ITEM",
+      "target": "LESSON ITEM",
+      "status": "translated",
+      "source_hash": 76514424
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_001",
+      "source": "WORK ITEM",
+      "target": "WORK ITEM",
+      "status": "translated",
+      "source_hash": 3157517085
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_002",
+      "source": "STAGE ITEM",
+      "target": "STAGE ITEM",
+      "status": "translated",
+      "source_hash": 2928037107
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_003",
+      "source": "AROMA CANDLE",
+      "target": "AROMA CANDLE",
+      "status": "translated",
+      "source_hash": 372910998
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_004",
+      "source": "O2 CHARGE",
+      "target": "O2 CHARGE",
+      "status": "translated",
+      "source_hash": 2347569967
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_005",
+      "source": "HONEY",
+      "target": "HONEY",
+      "status": "translated",
+      "source_hash": 860976202
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_006",
+      "source": "SINGLE CANDY",
+      "target": "SINGLE CANDY",
+      "status": "translated",
+      "source_hash": 568646564
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_007",
+      "source": "CHOCOLATE",
+      "target": "CHOCOLATE",
+      "status": "translated",
+      "source_hash": 2572729537
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_008",
+      "source": "MIX CANDY",
+      "target": "MIX CANDY",
+      "status": "translated",
+      "source_hash": 3241913495
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_009",
+      "source": "COOKIE",
+      "target": "COOKIE",
+      "status": "translated",
+      "source_hash": 2038942706
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_HEALING_010",
+      "source": "CHARM",
+      "target": "CHARM",
+      "status": "translated",
+      "source_hash": 3357902054
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_ITEM_000",
+      "source": "所持数",
+      "target": "Owned",
+      "status": "translated",
+      "source_hash": 1803719388
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_ITEM_001",
+      "source": "残数",
+      "target": "Remaining",
+      "status": "translated",
+      "source_hash": 3544118713
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_ITEM_002",
+      "source": "購入\r\n不可",
+      "target": "Cannot\r\nBuy",
+      "status": "translated",
+      "source_hash": 3247135319
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_ITEM_004",
+      "source": "所持マニー",
+      "target": "Current Money",
+      "status": "translated",
+      "source_hash": 3839886731
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_TRIAL_000",
+      "source": "ユニット名変更",
+      "target": "Change Unit Name",
+      "status": "translated",
+      "source_hash": 2912351611
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_TRIAL_004",
+      "source": "報酬",
+      "target": "Reward",
+      "status": "translated",
+      "source_hash": 586441260
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_TRIAL_005",
+      "source": "準備中",
+      "target": "Coming Soon",
+      "status": "translated",
+      "source_hash": 2588411209
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_TRIAL_ICON_000",
+      "source": "EASY",
+      "target": "EASY",
+      "status": "translated",
+      "source_hash": 1797018039
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_TRIAL_ICON_001",
+      "source": "NORMAL",
+      "target": "NORMAL",
+      "status": "translated",
+      "source_hash": 3550492370
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "SHOP_TRIAL_ICON_003",
+      "source": "EXPERT",
+      "target": "EXPERT",
+      "status": "translated",
+      "source_hash": 2041183833
+    }
+  ]
+}

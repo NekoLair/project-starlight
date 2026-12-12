@@ -1,0 +1,49 @@
+Project STARLIGHT — Licensing Summary
+=====================================
+
+Project STARLIGHT is published by NekoLair under a dual-license structure:
+
+1. Toolchain & Source Code (`src/`, `tests/`, build/validation scripts):
+   Licensed under the MIT License (full text below).
+
+2. Fan-Translation Text, Glossaries & Documentation (`translations/`, `docs/`):
+   Licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+   International License (CC BY-NC-SA 4.0). See `LICENSE-TRANSLATIONS` for full terms.
+
+3. Custom Font (`Nekolair Maru` / `nekolair-maru.ttf`):
+   Derived from Zen Maru Gothic and licensed under the SIL Open Font License 1.1.
+   See `docs/FONT_LICENSE_OFL.txt` for full license text and attribution.
+
+Non-Commercial Fan Project Disclaimer:
+This repository contains only original fan-translation text, glossaries,
+documentation, and open-source localization tooling. No copyrighted game assets
+(.pak, .sig, .uasset, .uexp, .locres, audio, or textures) are stored or
+distributed here. THE iDOLM@STER: STARLIT SEASON and all related trademarks,
+characters, and original assets are the property of Bandai Namco Entertainment Inc.
+and their respective rights holders. Project STARLIGHT is an unofficial,
+non-commercial fan project and is not affiliated with or endorsed by
+Bandai Namco Entertainment Inc.
+
+-------------------------------------------------------------------------------
+
+MIT License (Applies to Toolchain & Source Code)
+
+Copyright (c) 2026 NekoLair and Project STARLIGHT Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

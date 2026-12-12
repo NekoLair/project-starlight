@@ -1,0 +1,2370 @@
+{
+  "schema_version": 1,
+  "category": "commu_npc_cml_connectionnpc_1211",
+  "description": "Extracted from UE4 Commu DataTable CML_ConnectionNpc_1211 (263 rows).",
+  "entries": [
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0001",
+      "source": "（体にいいという噂を聞き、サウナにやってきた\nのだが、この時間は人が少ないみたいだ……）",
+      "target": "(Heard saunas are good for health, so I came\nby, though it's pretty quiet right now…)",
+      "status": "translated",
+      "source_hash": 1226082492,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0002",
+      "source": "おっ、何や、今日は先客がおんのかい",
+      "target": "Oh, what's this? Looks like\nsomeone beat me to it today.",
+      "status": "translated",
+      "source_hash": 3130717017,
+      "speaker": "？？？"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0003",
+      "source": "おう、兄ちゃん、見ぃひん顔やな。\nココ初めてなん？",
+      "target": "Hey there, kid, don't recognize your face.\nIs this your first time here?",
+      "status": "translated",
+      "source_hash": 758657404,
+      "speaker": "サウナ好きのオッサン"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0004",
+      "source": "はい。体にいいという噂を聞いてきてみました。\nお見受けしたところ、常連さんのようですが……",
+      "target": "Yes, sir. Heard it's good for health, so I\ntried it. You seem like quite the regular…",
+      "status": "translated",
+      "source_hash": 4291071447,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0005",
+      "source": "常連も常連！　そらもう、ヌシっちゅうくらいの\n常連や！　ココのオートロウリュは最高やでホンマ！",
+      "target": "Regular? Practically a fixture here! I'm\ntellin' ya, the auto-loyly here is top-notch!",
+      "status": "translated",
+      "source_hash": 727421084,
+      "speaker": "サウナ好きのオッサン"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0006",
+      "source": "……ところで兄ちゃん、仕事、何してん？　こない\n真っ昼間にサウナて、普通の職業ちゃうやろ？",
+      "target": "…By the way, kid, what do you do? Hittin'\nthe sauna midday ain't a normal job.",
+      "status": "translated",
+      "source_hash": 562034080,
+      "speaker": "サウナ好きのオッサン"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0007",
+      "source": "（親切そうな人みたいだし、なにやら同業者の\n雰囲気がするぞ。よし、ここは正直に……）",
+      "target": "(He seems friendly, and I'm getting an industry\nvibe from him. Alright, I'll be honest…)",
+      "status": "translated",
+      "source_hash": 2612453046,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0008",
+      "source": "プロジェクトルミナスという、\nアイドルユニットのプロデューサーをしています",
+      "target": "I'm the Producer of an idol unit\ncalled Project LUMINOUS.",
+      "status": "translated",
+      "source_hash": 451558876,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0009",
+      "source": "アイドルのプロデューサー！？　ホンマか！？\nワシもそれでブイブイ言わしとった時代あったわ！",
+      "target": "An idol Producer?! Are you serious?! Back in my\nday, I used to tear up the scene doing that!",
+      "status": "translated",
+      "source_hash": 841876773,
+      "speaker": "サウナ好きのオッサン"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0010",
+      "source": "『金成大蔵』って知らんか？\nそれ、ワシや、ワシ！",
+      "target": "Ever heard the name \"Taizo Kanari\"?\nThat's me! Right here!",
+      "status": "translated",
+      "source_hash": 3974016831,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0011",
+      "source": "金成大蔵さん……確か、２５年以上前に人気絶頂\nだったアイドルのプロデューサーをしていたという",
+      "target": "Taizo Kanari-san… Wait, weren't you the\nProducer for huge idols over 25 years ago?",
+      "status": "translated",
+      "source_hash": 1608259837,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0012",
+      "source": "心血注いだ活動が有名なプロデューサーだったと、\n社長から聞いたことがあります！",
+      "target": "Our president said you were famous as a\nProducer who poured his heart into his work!",
+      "status": "translated",
+      "source_hash": 3951945978,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0013",
+      "source": "兄ちゃん、そこは『仕掛け人』言うてほしいわ。\nプロデューサーっちゅうんは、どうも馴染めんのや",
+      "target": "Aw, kid, call me a \"mastermind\" instead.\n\"Producer\" just never felt like my style.",
+      "status": "translated",
+      "source_hash": 735750703,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0014",
+      "source": "そんなすごいプロデューサーだとは気づかず、\n失礼しました！",
+      "target": "I had no idea you were such a legendary\nProducer! Please excuse my ignorance!",
+      "status": "translated",
+      "source_hash": 2015948124,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0015",
+      "source": "あ、改めてご挨拶を。自分はプロジェクトルミナスと\nいうアイドルユニットのプロデューサーです！",
+      "target": "Oh, let me introduce myself properly. I'm the\nProducer for the idol unit Project LUMINOUS!",
+      "status": "translated",
+      "source_hash": 3457232130,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0016",
+      "source": "……それで金成さんは今、\n何をされているのでしょうか？",
+      "target": "…So, Kanari-san, what kind of work\nare you doing these days?",
+      "status": "translated",
+      "source_hash": 358719195,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0017",
+      "source": "今か？　今は仕掛け稼業と投資半々ちゅうとこやな。\nファッションからペットフードまで幅広うな",
+      "target": "Me? I split my time between showmaking\nand investing. From fashion to pet food!",
+      "status": "translated",
+      "source_hash": 2409149386,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0018",
+      "source": "せや、後で名刺交換せえへんか？　かつてワシが\n心血注いだビジネスしてるっちゅうんが気に入った！",
+      "target": "Say, swap business cards later? I like that\nyou're in the game I poured my heart into!",
+      "status": "translated",
+      "source_hash": 251938791,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0019",
+      "source": "ま、兄ちゃんと取引するかは、まだわからんけどな、\n今後の活躍次第で、エエ話、持ってくるかも知れんで",
+      "target": "Can't say yet if we'll do business, but show\nme what you've got and I might hook you up!",
+      "status": "translated",
+      "source_hash": 2532419963,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0020",
+      "source": "はい、よろしくお願いします！\nそれで、活躍次第というのは？",
+      "target": "Yes, sir! I'd really appreciate that! Wait,\nwhat do you mean by \"show me what you've got\"?",
+      "status": "translated",
+      "source_hash": 1595792687,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0021",
+      "source": "そうやなぁ、兄ちゃんのプロデューサーの腕前\nちゅうもんを示してもらわんとな",
+      "target": "Let's see… First, you've gotta\nprove your chops as a Producer to me.",
+      "status": "translated",
+      "source_hash": 2680249615,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0022",
+      "source": "腕前あげてくれんと、仕事の話がでけへん。\n……これ、ワシからの課題な",
+      "target": "Can't talk business till you level up your\nskills. …Consider that your first task.",
+      "status": "translated",
+      "source_hash": 1789343071,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0023",
+      "source": "はい、わかりました！",
+      "target": "Yes, sir! Understood!",
+      "status": "translated",
+      "source_hash": 1327305460,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0024",
+      "source": "（金成さんか……。\n思わぬところで出会ったな）",
+      "target": "(Kanari-san, huh… Didn't expect\nto run into someone like him here.)",
+      "status": "translated",
+      "source_hash": 1170292953,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0025",
+      "source": "（金成さんは良し悪しの評価が分かれる人だと\n聞いた事があるけど、悪い人には思えなかった）",
+      "target": "(I've heard mixed opinions about Kanari-san,\nbut he didn't seem like a bad guy at all.)",
+      "status": "translated",
+      "source_hash": 2290789848,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_01_00_0026",
+      "source": "（それはそれとして、肩こりは綺麗に吹き飛んだ。\nどうやら、これが『整った』効果らしい）",
+      "target": "(That aside, my stiff shoulders feel totally\ngone. Guess that's the \"sauna high.\")",
+      "status": "translated",
+      "source_hash": 3558868177,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0001",
+      "source": "（プロデューサーの腕前、少しは上がった気がする。\n……よし、サウナに行ってみよう）",
+      "target": "(I feel like I've improved a bit as a Producer.\n…Alright, time to hit the sauna.)",
+      "status": "translated",
+      "source_hash": 2960386922,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0002",
+      "source": "おう、兄ちゃん！　よお来た！\nまあ、こっちに来ぃや",
+      "target": "Hey, kid! Good to see ya!\nCome on over, have a seat.",
+      "status": "translated",
+      "source_hash": 364192382,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0003",
+      "source": "あ、お疲れ様です！",
+      "target": "Oh, good to see you too, sir!",
+      "status": "translated",
+      "source_hash": 2818048128,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0004",
+      "source": "兄ちゃんが仕掛けとる、ええと……\n何つったかいな？　ボーナス？",
+      "target": "That project you're runnin', uh…\nWhat was it called again? Bonus?",
+      "status": "translated",
+      "source_hash": 303699646,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0005",
+      "source": "プロジェクトルミナス、です",
+      "target": "It's Project LUMINOUS.",
+      "status": "translated",
+      "source_hash": 772445973,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0006",
+      "source": "ああせやせや、ルミナスや！\n噂は聞いとるで、けっこう人気あるやんか！",
+      "target": "Oh right, right, LUMINOUS! I've been\nhearin' the buzz—they're pretty popular!",
+      "status": "translated",
+      "source_hash": 1196963356,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0007",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0008",
+      "source": "若いっちゅうんに、なかなかやるやん！\n見どころあんで、ホンマ！",
+      "target": "For a young guy, you sure know what you're\ndoing! You've got real promise, kid—I mean it!",
+      "status": "translated",
+      "source_hash": 3821922828,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0009",
+      "source": "バン！　バン！　バン！",
+      "target": "*WHAM! WHAM! WHAM!*",
+      "status": "translated",
+      "source_hash": 4126982030
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0010",
+      "source": "あ、ありがとうございます！",
+      "target": "Th-Thank you, sir!",
+      "status": "translated",
+      "source_hash": 1220578973,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0011",
+      "source": "ところで、兄ちゃん。\nキョービ、アイドルビジネスて儲かんのんか？",
+      "target": "By the way, kid. Does the idol business\nactually turn a profit these days?",
+      "status": "translated",
+      "source_hash": 2883558196,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0012",
+      "source": "そうですね……。頂点に立てば、おそらく。\nですが、何しろ群雄割拠状態なので、なかなか……",
+      "target": "Well… If you reach the very top, probably.\nStill, with so many rivals right now…",
+      "status": "translated",
+      "source_hash": 3861603986,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0013",
+      "source": "何、弱気吐いてんねんな！\nええか、兄ちゃんには才能がある！",
+      "target": "What's with the weak talk?!\nListen to me, kid—you've got real talent!",
+      "status": "translated",
+      "source_hash": 3837117303,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0014",
+      "source": "兄ちゃんは、もっともっと伸びる！\nこの金成が太鼓判を押したる！",
+      "target": "You're gonna go way, way further! You've got\nTaizo Kanari's personal guarantee on that!",
+      "status": "translated",
+      "source_hash": 4219690404,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0015",
+      "source": "あ、ありがとうございます。\nそう言っていただけると、自信が持てます！",
+      "target": "Th-Thank you so much! Hearing you say\nthat really boosts my confidence!",
+      "status": "translated",
+      "source_hash": 2618904661,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0016",
+      "source": "そうや！　その意気や！",
+      "target": "That's the spirit! Keep that fire burning!",
+      "status": "translated",
+      "source_hash": 4182576075,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0017",
+      "source": "バン！　バン！　バン！",
+      "target": "*WHAM! WHAM! WHAM!*",
+      "status": "translated",
+      "source_hash": 4126982030
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0018",
+      "source": "いてて……",
+      "target": "Ow, ow, ow…",
+      "status": "translated",
+      "source_hash": 1170521813,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0019",
+      "source": "おっと、ワシ、そろそろ水風呂入ってくるわ。\nココのはアンダー１５℃でワシ好みやねん！　ほなな",
+      "target": "Oops, time for my cold plunge! Theirs is under\n15°C, just how I like it! Catch ya later!",
+      "status": "translated",
+      "source_hash": 2142858110,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0020",
+      "source": "は、はい！　失礼します！",
+      "target": "Y-Yes, sir! See you later!",
+      "status": "translated",
+      "source_hash": 2880392538,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_02_00_0021",
+      "source": "（金成さんの言葉、お世辞半分だとしても嬉しい。\nもっと頑張らないといけないな……）",
+      "target": "(Even if Kanari-san's praise was half\nflattery, it feels great. Gotta work harder…)",
+      "status": "translated",
+      "source_hash": 2222653710,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0001",
+      "source": "おう、兄ちゃん！　こっち座りや！\n……で、どや、商売の方は？",
+      "target": "Hey, kid! Grab a seat over here!\n…So, how's business treating ya?",
+      "status": "translated",
+      "source_hash": 3508657319,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0002",
+      "source": "ぼちぼちです。ただ、大きな活動をするには資金が\n必要なので、なかなか思うようにはいきません",
+      "target": "So-so. Big projects take serious funding,\nso things don't always go as smoothly.",
+      "status": "translated",
+      "source_hash": 1028140764,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0003",
+      "source": "まあ、せやろな。若いウチは特に。\n……よっしゃ、ワシが金儲けの指南したる！",
+      "target": "Yeah, I hear ya, especially starting out.\n…Alright! Let me school you on making money!",
+      "status": "translated",
+      "source_hash": 3438470474,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0004",
+      "source": "本当ですか、ありがとうございます！",
+      "target": "Really? Thank you so much!",
+      "status": "translated",
+      "source_hash": 2653578364,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0005",
+      "source": "ビジネスにはな、そのプロジェクトに見合った\n仕掛けと人選が必要なんや",
+      "target": "In business, you need the right setup and the\nright people to match the scale of your project.",
+      "status": "translated",
+      "source_hash": 2580002202,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0006",
+      "source": "それには、最低限これだけのっちゅう、\n初期投資用の資金が無いとアカン",
+      "target": "And to pull that off, you've gotta have at least\na solid chunk of seed money upfront.",
+      "status": "translated",
+      "source_hash": 233672353,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0007",
+      "source": "でもな、これが逆に多過ぎてもアカンねん。\nモノに見合った対価にせんと、人は怠けよる",
+      "target": "On the flip side, too much money's no good\neither. Overpay 'em and folks get lazy.",
+      "status": "translated",
+      "source_hash": 2246767200,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0008",
+      "source": "なるほど。仕事と報酬の間には\n過不足があってはいけないんですね",
+      "target": "I see. So the work and the reward have to be\nbalanced—neither too little nor too much.",
+      "status": "translated",
+      "source_hash": 1025106996,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0009",
+      "source": "兄ちゃん、飲み込み早いわー。\n……ほんなら、兄ちゃんにテストしたる",
+      "target": "Man, you pick things up quick, kid!\n…Alright then, I've got a little test for ya.",
+      "status": "translated",
+      "source_hash": 445766642,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0010",
+      "source": "金集めには天脈・地脈・人脈の３つの要素がある。\n中でも、金の方から愛される天脈が一番重要なんや",
+      "target": "Money takes three things: luck, timing, ties.\nAbove all, being loved by fortune is king.",
+      "status": "translated",
+      "source_hash": 3699980927,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0011",
+      "source": "天脈ちゅうんは生まれながらに持たされたモンやさけ\n努力とか根性で何とかなるモンとはちゃうねん",
+      "target": "That luck's something you're born with, see?\nGrit and elbow grease alone can't buy it.",
+      "status": "translated",
+      "source_hash": 3606298076,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0012",
+      "source": "兄ちゃんが、どんだけ金から愛されてるんか見たい。\n……どや？　このテスト、受ける気あるか？",
+      "target": "I wanna see just how much fortune smiles on you,\nkid. …Well? Think you're up for this test?",
+      "status": "translated",
+      "source_hash": 4267831905,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0013",
+      "source": "この先、勝負を仕掛ける時に避けられない道です。\n金成さんのテスト、受けさせてください！",
+      "target": "To make big moves ahead, I can't dodge this.\nPlease, Kanari-san—let me take your test!",
+      "status": "translated",
+      "source_hash": 3218388751,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0014",
+      "source": "かっかっ！　兄ちゃんならそう答えると思とったわ！\nほなら、次会う時までに、一皮剥けて来てみぃ！",
+      "target": "Hahaha! I knew you'd say that, kid! Then shed\na layer and level up before we meet again!",
+      "status": "translated",
+      "source_hash": 2329926613,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0015",
+      "source": "プロデューサーとしての腕前、\nあげてきてくれへんか？",
+      "target": "Think you can sharpen your skills\nas a Producer for me?",
+      "status": "translated",
+      "source_hash": 3728312625,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0016",
+      "source": "はい、わかりました！",
+      "target": "Yes, sir! Understood!",
+      "status": "translated",
+      "source_hash": 1327305460,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0017",
+      "source": "おっと、フィーバータイム前に水風呂入って来んと。\n……ほな、愉しみにしてんで、兄ちゃん！",
+      "target": "Whoa, gotta hit the cold bath before steam\nrush hits! …Looking forward to it, kid!",
+      "status": "translated",
+      "source_hash": 685320843,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0018",
+      "source": "（どれだけ俺がお金に愛されてるか、か……。\n何をもって、それを証明するかわからないけど……）",
+      "target": "(How much money loves me, huh… I'm not\nsure how I'm supposed to prove that, but…)",
+      "status": "translated",
+      "source_hash": 55204940,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_03_00_0019",
+      "source": "（とりあえず、プロデューサーとしての実力を\n今よりも上げていくしかないな）",
+      "target": "(For now, all I can do is keep improving\nmy real abilities as a Producer.)",
+      "status": "translated",
+      "source_hash": 3743772301,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0001",
+      "source": "おう、兄ちゃん！　待っとったで！\n今日のアロマはユーカリメントールっちゅう話や",
+      "target": "Hey, kid! Been waitin' for ya! Word is\ntoday's steam aroma is eucalyptus menthol.",
+      "status": "translated",
+      "source_hash": 3589413927,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0002",
+      "source": "それと、ちゃ～んと課題クリアしたみたいやな！\nさすが、ワシが見込んだ男や！",
+      "target": "And you cleared my task right on cue!\nJust what I'd expect from the guy I picked!",
+      "status": "translated",
+      "source_hash": 4041054481,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0003",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0004",
+      "source": "兄ちゃんは、もっともっと伸びるで～\nこの金成が保証する！　頑張りや！",
+      "target": "You're gonna keep growing even bigger, kid!\nTake it from Taizo Kanari—keep at it!",
+      "status": "translated",
+      "source_hash": 368446919,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0005",
+      "source": "そう言っていただけると、\n気力がみなぎってくる気がしますね",
+      "target": "Hearing that from you really makes me feel\nlike I'm bursting with energy!",
+      "status": "translated",
+      "source_hash": 461650409,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0006",
+      "source": "はははっ！\nそれは、サウナ効果とちゃうか～？",
+      "target": "Hahaha!\nSure that's not just the sauna kicking in?",
+      "status": "translated",
+      "source_hash": 3630192170,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0007",
+      "source": "それはそうと……俺、お金から\n愛されてるってのが、どうしてもわからなくて……",
+      "target": "Anyway… I still can't quite wrap my head\naround how I'm supposedly \"loved by money\"…",
+      "status": "translated",
+      "source_hash": 3873602828,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0008",
+      "source": "かっかっか！\nンなモン、愛されてるに決まっとるやろが",
+      "target": "Gahahaha!\nOf course you are—ain't it obvious?!",
+      "status": "translated",
+      "source_hash": 323528980,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0009",
+      "source": "えっ……？",
+      "target": "Huh…?",
+      "status": "translated",
+      "source_hash": 2043209781,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0010",
+      "source": "兄ちゃんの評判はワシの耳にも入っとるし、\nそのやる気に満ちた顔は今、ワシの眼にも映っとる",
+      "target": "Word of your work's already reached my ears, and\nI can see that fired-up look right in your eyes.",
+      "status": "translated",
+      "source_hash": 2616700709,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0011",
+      "source": "プロジェクトルミナスやろ、兄ちゃんが手掛けとる\nアイドル。あの子たちは皆ホンマモンや",
+      "target": "Project LUMINOUS, right? Those idols you\nmanage. Every last one is the real deal.",
+      "status": "translated",
+      "source_hash": 793327318,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0012",
+      "source": "それだけの目ェを持った人間、そうはおらん。\n天性の金儲けのセンスがあるっちゅうこっちゃ",
+      "target": "Not many folks have an eye like that. Means\nyou've got a natural knack for making bank!",
+      "status": "translated",
+      "source_hash": 2848076421,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0013",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0014",
+      "source": "そして……兄ちゃん。\nアンタには天脈だけやのうて強い人脈もある！",
+      "target": "And on top of that, kid… You don't just\nhave luck—you've got rock-solid ties!",
+      "status": "translated",
+      "source_hash": 3881229033,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0015",
+      "source": "陰日向で兄ちゃんを支えてくれよる優秀なスタッフ。\n果報モンやで、ホンマ！",
+      "target": "Crack staff backing you up behind the scenes\nand out. You're one lucky fella, I tell ya!",
+      "status": "translated",
+      "source_hash": 2573869260,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0016",
+      "source": "バン！　バン！　バン！",
+      "target": "*WHAM! WHAM! WHAM!*",
+      "status": "translated",
+      "source_hash": 4126982030
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0017",
+      "source": "あいたたた……あ、ありがとうございます！",
+      "target": "Owowow… Th-Thank you, sir!",
+      "status": "translated",
+      "source_hash": 1410382092,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0018",
+      "source": "（相変わらず背中が腫れ上がりそうな張り手だ……）",
+      "target": "(His back-slaps still hit hard\nenough to leave a welt…)",
+      "status": "translated",
+      "source_hash": 2390721080,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0019",
+      "source": "おっと、そろそろ水風呂に行かな。\nほなまたな、兄ちゃん！",
+      "target": "Oops, better hit that cold plunge!\nCatch ya later, kid!",
+      "status": "translated",
+      "source_hash": 2672749050,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_04_00_0020",
+      "source": "（本物のアイドルと優秀なスタッフか……。\n今日は差し入れでも買って帰ろうかな）",
+      "target": "(Real-deal idols and amazing staff…\nMaybe I'll pick up treats on the way back.)",
+      "status": "translated",
+      "source_hash": 343794412,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0001",
+      "source": "おっ、また会うたな、プロデューサーさん！",
+      "target": "Oh, we meet again, Producer-san!",
+      "status": "translated",
+      "source_hash": 1021061018,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0002",
+      "source": "ぷ、プロデューサーさんって……。\n急にどうしたんですか、金成さん？",
+      "target": "P-Producer-san…?\nWhat's with the sudden change, Kanari-san?",
+      "status": "translated",
+      "source_hash": 139859518,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0003",
+      "source": "ワシ、間違うたコト、言うてへんやろ？\nそれより、仕事の調子はどないや？",
+      "target": "Hey, I ain't sayin' anything wrong, am I?\nMore importantly, how's work coming along?",
+      "status": "translated",
+      "source_hash": 1621966829,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0004",
+      "source": "おかげさまで、いろいろと忙しくなってきました。\nでも、仕事が増えた分、どれを選ぶか迷う事も多くて",
+      "target": "Thanks to you, things are getting busy. With\nmore offers, though, it's tough to choose.",
+      "status": "translated",
+      "source_hash": 960870284,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0005",
+      "source": "まあ、仕事選ぶんは大切かも知れんけどな、\n若いうちは、まずやらせてみるこっちゃ",
+      "target": "Well, picking the right jobs matters, sure, but\nwhile you're young, just let 'em give it a shot!",
+      "status": "translated",
+      "source_hash": 3760511718,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0006",
+      "source": "シクジんのもエエ勉強やし、\n苦手な事はノビシロやと覚えとき",
+      "target": "Messing up is great training too.\nRemember: weak spots just mean room to grow!",
+      "status": "translated",
+      "source_hash": 748656658,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0007",
+      "source": "ワシ自身、若い頃は散々シクジリまくったわぁ。\n今みたいにマニュアルなんぞ無かった時代やしな",
+      "target": "Hell, I screwed up plenty when I was young.\nBack then, we didn't have rulebooks like today!",
+      "status": "translated",
+      "source_hash": 686033812,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0008",
+      "source": "そうなんですか？\nでも、自分の器以上の仕事をさせるわけには……",
+      "target": "Really? Still, I can't give them\nwork beyond their capacity…",
+      "status": "translated",
+      "source_hash": 1247803506,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0009",
+      "source": "コップに注いだ水は確かに器以上には入らん。\n……でもな、かき氷を思い浮かべてみぃ",
+      "target": "Sure, a glass can't hold more than its\nbrim. …But picture a bowl of shaved ice.",
+      "status": "translated",
+      "source_hash": 4102274393,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0010",
+      "source": "器以上に盛る事も出来んねん。\n要はプロデューサーの腕次第っちゅうこっちゃ",
+      "target": "You can pile that way higher than the rim! Point\nis, it all comes down to the Producer's skill.",
+      "status": "translated",
+      "source_hash": 3006757967,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0011",
+      "source": "俺の腕次第で、アイドルの子たちの伸びしろも\n増えていくって事ですか？",
+      "target": "So how much the idols can grow\ndepends on my own skill as well?",
+      "status": "translated",
+      "source_hash": 1764423063,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0012",
+      "source": "せや。サ友からのささやかなアドバイスや",
+      "target": "Bingo. Just a little advice\nfrom your sauna buddy.",
+      "status": "translated",
+      "source_hash": 2970295106,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0013",
+      "source": "ありがとうございました！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 806760432,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0014",
+      "source": "ちゅう訳で恒例のワシからの課題や。腕や、腕！\n次会う時までに、その腕、磨いといたってや",
+      "target": "Time for my usual task: skill! Polish\nthose chops before the next time we meet!",
+      "status": "translated",
+      "source_hash": 4085648170,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0015",
+      "source": "急に来ましたね。……わかりました。\nプロデューサーの腕、ピカピカに磨いてきます",
+      "target": "That came out of nowhere… Got it.\nI'll polish my Producer skills till they shine!",
+      "status": "translated",
+      "source_hash": 3656452554,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_05_00_0016",
+      "source": "（プロデューサーの腕次第……か。\n俺自身、もっともっと成長しないとな！）",
+      "target": "(It all comes down to the Producer's skill,\nhuh… I need to keep growing myself, too!)",
+      "status": "translated",
+      "source_hash": 3912599470,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0001",
+      "source": "おっ、元気しとったか、プロデューサーさん！",
+      "target": "Hey there! Keeping well, Producer-san?",
+      "status": "translated",
+      "source_hash": 1089270718,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0002",
+      "source": "はい、おかげさまで。\n金成さんの方はいかがですか？",
+      "target": "Yes, thanks to you.\nHow have things been on your end, Kanari-san?",
+      "status": "translated",
+      "source_hash": 1884001040,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0003",
+      "source": "サウナ効果で、\n身体も金回りもメチャメチャ調子エエわ！",
+      "target": "Thanks to the sauna effect,\nboth my health and my cash flow are booming!",
+      "status": "translated",
+      "source_hash": 684378140,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0004",
+      "source": "（サウナ効果と金回りは関係ないような……）",
+      "target": "(I don't think the sauna\naffects cash flow, though…)",
+      "status": "translated",
+      "source_hash": 3282428330,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0005",
+      "source": "それはそうと、ちゃ～んと課題クリアしたようやな！\nプロデューサーさんは、さらに伸びるで～",
+      "target": "Anyway, looks like you aced the assignment\nagain! You're gonna keep climbing, Producer-san!",
+      "status": "translated",
+      "source_hash": 3412372194,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0006",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0007",
+      "source": "ルミナスの活躍な、ワシも良うＴＶで観てんで。\n無茶振りに応えようと頑張る姿、最高やな、ホンマ",
+      "target": "Been catchin' LUMINOUS on TV lately. Seeing\n'em tackle wild curveballs? Pure gold!",
+      "status": "translated",
+      "source_hash": 2888994082,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0008",
+      "source": "金成さんのアドバイス、\nルミナスの活動に活用させてもらってます",
+      "target": "I've been putting your advice to work\nwith LUMINOUS's activities.",
+      "status": "translated",
+      "source_hash": 1575535428,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0009",
+      "source": "本当にありがとうございました！",
+      "target": "Thank you so much for everything!",
+      "status": "translated",
+      "source_hash": 2906057677,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0010",
+      "source": "礼には及ばんて！\nそれより、今度一緒にメシ食いに行こか！",
+      "target": "Don't mention it! More importantly,\nlet's grab a bite together sometime!",
+      "status": "translated",
+      "source_hash": 197998415,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0011",
+      "source": "はい、是非！\n『サウナ飯』ってヤツですね",
+      "target": "Yes, I'd love to!\nA post-sauna meal, right?",
+      "status": "translated",
+      "source_hash": 2105327541,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0012",
+      "source": "まあ、ここのサウナ飯も美味しいねんけどな、\n話する場ァとしては、ちとアレや……",
+      "target": "Well, the food here ain't bad and all,\nbut as a place for serious talk, it's kinda…",
+      "status": "translated",
+      "source_hash": 1531251720,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0013",
+      "source": "（……どういう意味だろう？）",
+      "target": "(…What does he mean by that?)",
+      "status": "translated",
+      "source_hash": 3338847798,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0014",
+      "source": "おお、ワシ、水風呂行ってくるわ！\nその後の外気浴で整いそうや！　ほなまた！",
+      "target": "Ooh, I'm hittin' the cold bath! Fresh air\nafter's gonna feel heavenly! Catch ya later!",
+      "status": "translated",
+      "source_hash": 312113248,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_06_00_0015",
+      "source": "（その後、俺も整った！\nこの後の仕事もバリバリこなせそうだ！）",
+      "target": "(After that, I hit that sauna high too! Feels\nlike I can crush the rest of today's work!)",
+      "status": "translated",
+      "source_hash": 1550697017,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0001",
+      "source": "おっ、仕事はあんじょう回っとるか、\nプロデューサーさん！",
+      "target": "Hey, is business running smoothly,\nProducer-san?",
+      "status": "translated",
+      "source_hash": 1047944660,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0002",
+      "source": "あ、はい！ おかげさまで！",
+      "target": "Oh, yes! Thanks to you!",
+      "status": "translated",
+      "source_hash": 712134822,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0003",
+      "source": "さよか。仕事が回れば金も回る、\nこれ以上の幸せは無いなぁ。かっかっかっ！",
+      "target": "Good to hear! When work flows, money flows.\nDoesn't get any happier than that! Hahaha!",
+      "status": "translated",
+      "source_hash": 2326379982,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0004",
+      "source": "『金は天下の回り物』って言いますけど、\n俺のところなんて、ただの通過点ですよ",
+      "target": "They say money's meant to circulate, sure,\nbut with me, it just passes right on through.",
+      "status": "translated",
+      "source_hash": 858549970,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0005",
+      "source": "それでエエねんて。金っちゅうんはな、\n貯め込むだけやったら、タダの渋チン……",
+      "target": "That's how it oughta be! Hoarding cash\njust makes you a plain old tightwad…",
+      "status": "translated",
+      "source_hash": 4270035601,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0006",
+      "source": "金にとっても『死に金』や。\nせやから、回って来たら回さなアカン",
+      "target": "Makes it \"dead money,\" too. So when it\ncomes your way, you gotta keep it moving.",
+      "status": "translated",
+      "source_hash": 961183675,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0007",
+      "source": "何も無駄遣いせえっちゅう話ちゃうで？\n使う時には使えっちゅう話や",
+      "target": "I ain't sayin' blow it all on junk, ya hear?\nJust spend it when the time calls for it.",
+      "status": "translated",
+      "source_hash": 574859738,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0008",
+      "source": "それが活きたお金の使い方って事なんですね",
+      "target": "So that's what it means\nto put money to good use.",
+      "status": "translated",
+      "source_hash": 2885342309,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0009",
+      "source": "そういうこっちゃ。金もマグロとおんなじでな、\n動かな死んでまうねん",
+      "target": "You got it. Money's just like a tuna:\nif it stops moving, it keels over dead!",
+      "status": "translated",
+      "source_hash": 3675301810,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0010",
+      "source": "ちゅうワケで、金の動かし方。今回の課題はコレや。\n金の動きは仕事の動きや",
+      "target": "So today's assignment is all about moving money.\nWhere the cash flows, the work flows!",
+      "status": "translated",
+      "source_hash": 1281028137,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0011",
+      "source": "おっきく動かすにはもっともっと腕をあげないかん！",
+      "target": "To move big bucks, you gotta level up way more!",
+      "status": "translated",
+      "source_hash": 2356484595,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0012",
+      "source": "わかりました！\nプロデューサーとして、成長してきます！",
+      "target": "Understood!\nI'll keep growing as a Producer!",
+      "status": "translated",
+      "source_hash": 125522328,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0013",
+      "source": "かっかっかっ！　エエ目してんで今の自分！\n……おっ、他の客が来よった。本日のサ育はここまで",
+      "target": "Hahaha! Love that fire in your eyes! …Oh,\nmore guests. Class dismissed for today!",
+      "status": "translated",
+      "source_hash": 2280471058,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_07_00_0014",
+      "source": "（使う時に使ってこそのお金か……。\n……早く一人前のプロデューサーになりたいな）",
+      "target": "(Money shines when spent right, huh… I\nhope I become a full-fledged Producer soon.)",
+      "status": "translated",
+      "source_hash": 3001699195,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0001",
+      "source": "おっ、プロデューサーさん！\n何してんねんな、早よ、こっちこっち！",
+      "target": "Oh, Producer-san! What're you standing\naround for? Hurry on over here!",
+      "status": "translated",
+      "source_hash": 1773185218,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0002",
+      "source": "あ、はい。今、行きます！",
+      "target": "Oh, yes, sir! Coming right now!",
+      "status": "translated",
+      "source_hash": 2029154441,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0003",
+      "source": "ほほう、金に好かれそうな面構えになってきたなぁ",
+      "target": "Ho-ho, you're gettin' the\nlook of a guy fortune favors!",
+      "status": "translated",
+      "source_hash": 1359066684,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0004",
+      "source": "またまた、そんな信憑性の無い事を……。\nそれで、そんなに慌ててどうしたんですか？",
+      "target": "Come on, there's no proof of that…\nAnyway, what's got you in such a rush?",
+      "status": "translated",
+      "source_hash": 1775353063,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0005",
+      "source": "まだ当面先の話で、実現するかわからんけどな、\n折り入って話しときたい事があんねん",
+      "target": "Still a ways off and not set in stone, but\nthere's something big I wanna run by ya.",
+      "status": "translated",
+      "source_hash": 727643105,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0006",
+      "source": "……実はな、海外で\nファッションショーを手掛ける事になったんや",
+      "target": "…Truth is, I've been tapped to produce\na fashion show overseas.",
+      "status": "translated",
+      "source_hash": 1202169946,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0007",
+      "source": "それは、すごいじゃないですか！",
+      "target": "Whoa, that's incredible!",
+      "status": "translated",
+      "source_hash": 3485288969,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0008",
+      "source": "そこでプロデューサーさんに相談や。世界レベルで\n通用する子をルミナスメンバーから育てて欲しい",
+      "target": "Here's my pitch, Producer-san: raise a\nLUMINOUS member who shines on the world stage.",
+      "status": "translated",
+      "source_hash": 1784065995,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0009",
+      "source": "確かに、今のままでもアイドルとして充分輝いとる。\n……でも、世界となったら、そら話は別モンや",
+      "target": "Sure, they dazzle as idols right now. …But\ntaking on the world's a different beast.",
+      "status": "translated",
+      "source_hash": 2111489539,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0010",
+      "source": "実現するかビミョーな話で心苦しいとこやけど……\n今後、それを踏まえて動いてもらえると有難いわ",
+      "target": "Hate askin' when the deal's up in the air…\nbut keep it in mind as you plan ahead.",
+      "status": "translated",
+      "source_hash": 554565579,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0011",
+      "source": "……まあ、ココで深く話す事でもあらへんし、\n今ンとこは心の片隅にでも置いといてくれんか",
+      "target": "…Well, no need to dig into details here.\nJust tuck it in the back of your mind for now.",
+      "status": "translated",
+      "source_hash": 835348698,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0012",
+      "source": "なるほど……わかりました。\n覚えておきます",
+      "target": "I see… Understood.\nI'll definitely keep it in mind.",
+      "status": "translated",
+      "source_hash": 525891201,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0013",
+      "source": "おっとアカン！　大事なモン忘れるとこやったわ。\n課題クリア、おめでとうさん",
+      "target": "Whoa, almost forgot the main thing!\nCongrats on clearing the assignment!",
+      "status": "translated",
+      "source_hash": 3291624954,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0014",
+      "source": "プロデューサーさんは、もっともっと伸びるで！\nほな、水風呂行ってくるわ！",
+      "target": "You've still got tons more growth in ya,\nProducer-san! Now I'm off to the cold plunge!",
+      "status": "translated",
+      "source_hash": 647756697,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0015",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0016",
+      "source": "（世界レベルか……。だけどルミナスには\nまだまだやらなくてはならない事が残ってる……）",
+      "target": "(World-class, huh… Still, LUMINOUS has\nplenty left on our plate right here first…)",
+      "status": "translated",
+      "source_hash": 4237818910,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0017",
+      "source": "（金成さんからのお話はありがたいけど、\nまだ自分の中で留めておいた方が良さそうだな……）",
+      "target": "(I'm grateful for Kanari-san's offer, but\nI'd better keep it to myself for now…)",
+      "status": "translated",
+      "source_hash": 2023268200,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_08_00_0018",
+      "source": "（……それはそうと、\n整った後のイオニック飲料水は最高だ！）",
+      "target": "(…That aside, an ice-cold sports drink\nafter a good sauna hits like nothing else!)",
+      "status": "translated",
+      "source_hash": 105571836,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0001",
+      "source": "（金成さんから大至急会いたいとの電話連絡があり、\n指定された目的地へと向かうことにした）",
+      "target": "(Kanari-san called needing to see me ASAP,\nso I headed straight to the spot he named.)",
+      "status": "translated",
+      "source_hash": 1264907285,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0002",
+      "source": "（……といっても、いつものサウナだけど）",
+      "target": "(…Even though it's just our usual sauna.)",
+      "status": "translated",
+      "source_hash": 2573870098,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0003",
+      "source": "おっ、プロデューサーさん！\nすまんな、忙しいトコ呼び出してもうて",
+      "target": "Oh, Producer-san!\nSorry for draggin' you out while you're busy.",
+      "status": "translated",
+      "source_hash": 3553079510,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0004",
+      "source": "いえ、大丈夫です！\n……それで、お話というのは？",
+      "target": "No, it's totally fine!\n…So, what did you want to talk about?",
+      "status": "translated",
+      "source_hash": 2961832044,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0005",
+      "source": "そうそう、マエ話した海外でファッションショーな、\n具体的に話が進み出したんや！",
+      "target": "Right, that overseas fashion show I mentioned?\nPlans are officially moving forward!",
+      "status": "translated",
+      "source_hash": 1410411631,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0006",
+      "source": "本当ですか！　おめでとうございます！",
+      "target": "Seriously?! Congratulations, sir!",
+      "status": "translated",
+      "source_hash": 1320979876,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0007",
+      "source": "時期はまだ来年の秋冬頃と先なんやけどな、\n改めて頼んますわ",
+      "target": "It's not till next fall or winter, still a\nways off, but I'm officially counting on you!",
+      "status": "translated",
+      "source_hash": 469261006,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0008",
+      "source": "是非ともプロデューサーさんと仕事がしたい！\nルミナスの参加メンバーとコラボさせて欲しいねん！",
+      "target": "I really wanna team up with you, Producer-san!\nLet me collaborate with the LUMINOUS members!",
+      "status": "translated",
+      "source_hash": 808329559,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0009",
+      "source": "……お話、ありがとうございます！",
+      "target": "…Thank you so much for the offer!",
+      "status": "translated",
+      "source_hash": 3243413247,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0010",
+      "source": "とは言え相手は世界や。ある程度根回しするにしても\n最低限、それに見合うパフォーマンスが必要になる",
+      "target": "Our stage is the world. Even with prep, we\nneed performances worthy of that spotlight.",
+      "status": "translated",
+      "source_hash": 2311559376,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0011",
+      "source": "これはアイドルだけの話やない。\n彼女らを支え、動かすプロデューサーの技量も然りや",
+      "target": "That ain't just on the idols, either. Takes\na sharp Producer guiding and backing 'em up.",
+      "status": "translated",
+      "source_hash": 302151993,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0012",
+      "source": "……行けるか？",
+      "target": "…Think you can swing it?",
+      "status": "translated",
+      "source_hash": 3476358188,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0013",
+      "source": "最低限なんてダメですよ。\n金成さんの仕掛け、最大限でお応えしてみせます！",
+      "target": "\"At least\" won't cut it, sir. We'll answer\nyour big play with everything we've got!",
+      "status": "translated",
+      "source_hash": 4269533912,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0014",
+      "source": "おおっ！\nそれでこそ、ワシの見込んだ男や！　ありがとうな！",
+      "target": "Oh-ho!\nNow THAT'S the guy I bet on! Appreciate it!",
+      "status": "translated",
+      "source_hash": 2225715095,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0015",
+      "source": "ワシが求めんのは超一流の腕前や。世界相手に\nアイドル動かすんには、必ず必要や",
+      "target": "I'm askin' for world-class skill. You'll\nneed it to steer idols onto the global stage.",
+      "status": "translated",
+      "source_hash": 1335183680,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0016",
+      "source": "わかりました。絶対に到達してみせます！",
+      "target": "Understood. I'll get there no matter what!",
+      "status": "translated",
+      "source_hash": 3940337539,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0017",
+      "source": "よう言うた！　頼むで、プロデューサー！",
+      "target": "Now you're talking! I'm\ncountin' on you, Producer!",
+      "status": "translated",
+      "source_hash": 4014243320,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0018",
+      "source": "はい！",
+      "target": "Yes, sir!",
+      "status": "translated",
+      "source_hash": 183059655,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_09_00_0019",
+      "source": "（金成さんの信頼を裏切る訳にはいかない。\n今はただルミナスを信じて全力で頑張るしかない！）",
+      "target": "(I can't let Kanari-san's trust down. Right now,\nI just have to believe in LUMINOUS and push!)",
+      "status": "translated",
+      "source_hash": 294924479,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0001",
+      "source": "おっ、プロデューサーさん！\nこっちや、こっち！",
+      "target": "Oh, Producer-san!\nOver here, over here!",
+      "status": "translated",
+      "source_hash": 504932718,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0002",
+      "source": "あ、はい！",
+      "target": "Oh, yes, sir!",
+      "status": "translated",
+      "source_hash": 3604394721,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0003",
+      "source": "（金成さんは、どこにいても変わらないな）",
+      "target": "(Kanari-san really is the same\nno matter where he goes.)",
+      "status": "translated",
+      "source_hash": 3376049335,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0004",
+      "source": "まずは課題クリア、おめでとうさん",
+      "target": "First off, congrats on clearing that assignment!",
+      "status": "translated",
+      "source_hash": 326426180,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0005",
+      "source": "ようこの課題をクリアしてきたな。\nプロデューサーとして、さらに伸びるで！",
+      "target": "Man, you really pulled off that assignment!\nYou'll keep growing even more as a Producer!",
+      "status": "translated",
+      "source_hash": 1612477553,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0006",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0007",
+      "source": "プロデューサーさんには、もう無茶苦茶感謝しとる！\nルミナスは世界のどこにでも通用するアイドルや！",
+      "target": "I owe you huge, Producer-san—seriously! LUMINOUS\nare idols who can shine anywhere in the world!",
+      "status": "translated",
+      "source_hash": 750624253,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0008",
+      "source": "そんなに褒められると、少し照れくさいですが……。\nありがとうございます！",
+      "target": "Hearing that much praise is a bit\nembarrassing, but… thank you very much!",
+      "status": "translated",
+      "source_hash": 2600212421,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0009",
+      "source": "プロデューサーさんのその手腕……\nこのワシのモトで振るってみる気ィ、無いか？",
+      "target": "Those skills of yours, Producer-san…\nEver thought about putting 'em to work under me?",
+      "status": "translated",
+      "source_hash": 3227511795,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0010",
+      "source": "ええっ！？",
+      "target": "Whaaat?!",
+      "status": "translated",
+      "source_hash": 2619515965,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0011",
+      "source": "（こ、これって、引き抜きってやつじゃ……）",
+      "target": "(W-Wait, is he trying to poach me right now…?)",
+      "status": "translated",
+      "source_hash": 3362858542,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0012",
+      "source": "プロデューサーさんを支えてるスタッフや、\n育ててきたアイドルの子たちを悪ぅ言う気は無いんや",
+      "target": "Don't get me wrong, Producer-san—nothin'\nbad to say about your staff or your idols.",
+      "status": "translated",
+      "source_hash": 606967198,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0013",
+      "source": "ただ純粋にプロデューサーさんの腕が欲しい！\nワシの右腕、いずれは後継者として育ててみたい！",
+      "target": "I just want your talent, Producer-san! My\nright-hand man—maybe groom ya as successor!",
+      "status": "translated",
+      "source_hash": 2589082118,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0014",
+      "source": "おたくの事務所には筋を通す！\n要求する額面は一括で全額支払う！",
+      "target": "I'll do right by your agency, too! Whatever\nbuyout they ask, I'll pay every cent upfront!",
+      "status": "translated",
+      "source_hash": 2644776392,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0015",
+      "source": "ワシの生きてきた証でもある金を、\n一気に使う時が来たと、ビビッと来たんや！",
+      "target": "This cash is proof of the life I've lived—my\ngut's screaming now's the time to spend it!",
+      "status": "translated",
+      "source_hash": 603239535,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0016",
+      "source": "俺をそこまで高く評価してくれた事、感謝します",
+      "target": "I'm deeply grateful you think so highly of me.",
+      "status": "translated",
+      "source_hash": 168273664,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0017",
+      "source": "…………でも、申し訳ありません！\n俺には、やらなくちゃいけない事があるんです",
+      "target": "…However, I'm truly sorry! I have\nsomething here that I need to see through.",
+      "status": "translated",
+      "source_hash": 2175041457,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0018",
+      "source": "……どうしてもアカンか？",
+      "target": "…No chance at all, huh?",
+      "status": "translated",
+      "source_hash": 476221871,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0019",
+      "source": "……はい",
+      "target": "…No, sir.",
+      "status": "translated",
+      "source_hash": 3237325602,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0020",
+      "source": "今すぐに答える必要は無いねんで？\nそれでもアカンか？",
+      "target": "You don't gotta answer right this\nsecond, ya know. Still a no?",
+      "status": "translated",
+      "source_hash": 3432211816,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0021",
+      "source": "はい！",
+      "target": "Yes, sir!",
+      "status": "translated",
+      "source_hash": 183059655,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0022",
+      "source": "……さよか。\nかっかっかっ、この金成大蔵、見事にフラれたわい！",
+      "target": "…Is that so.\nHahaha! Taizo Kanari just got shot down flat!",
+      "status": "translated",
+      "source_hash": 388164271,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0023",
+      "source": "……すみません",
+      "target": "…I'm sorry.",
+      "status": "translated",
+      "source_hash": 140184282,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0024",
+      "source": "もう、いつまでショボくれてんねんな～。\n話は水に流して、昼食を愉しもうやないか！",
+      "target": "Aw, quit lookin' so down in the dumps already!\nWater under the bridge—let's enjoy some lunch!",
+      "status": "translated",
+      "source_hash": 4175666971,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0025",
+      "source": "あ、はい！",
+      "target": "Oh, yes, sir!",
+      "status": "translated",
+      "source_hash": 3604394721,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_A_10_00_0026",
+      "source": "（金成さんのお話を断った事に悔いは無い。\n今まで以上に、この仕事を頑張っていこう！）",
+      "target": "(Zero regrets turning down his offer. I'll\npour even more heart into this job now!)",
+      "status": "translated",
+      "source_hash": 3635642610,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0001",
+      "source": "トゥルルルルル……ピッ",
+      "target": "*Riiing… Click.*",
+      "status": "translated",
+      "source_hash": 2953505100
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0002",
+      "source": "もしもし？",
+      "target": "Hello?",
+      "status": "translated",
+      "source_hash": 2279597881,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0003",
+      "source": "おう、兄ちゃん！　ワシやワシ、ワシ！\nちょお待て、新手の詐欺ちゃうで！　金成や！",
+      "target": "Hey, kid! It's me, it's me! Whoa, hold\non—ain't some phone scam! It's Kanari!",
+      "status": "translated",
+      "source_hash": 908594060,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0004",
+      "source": "ああ、金成さんでしたか！　お疲れ様です。\n……どうかされましたか？",
+      "target": "Oh, Kanari-san! Good to hear from you.\n…Did something come up?",
+      "status": "translated",
+      "source_hash": 1507813804,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0005",
+      "source": "今な、事務所近くの喫茶店におんねんけど、\nすぐ来れたりするか？",
+      "target": "I'm at a cafe near your office right now.\nThink you could swing by in a bit?",
+      "status": "translated",
+      "source_hash": 2320216972,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0006",
+      "source": "あ、はい、わかりました！",
+      "target": "Oh, yes! I'll be right there!",
+      "status": "translated",
+      "source_hash": 797183335,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0007",
+      "source": "お待たせしました！",
+      "target": "Sorry to keep you waiting!",
+      "status": "translated",
+      "source_hash": 3775260150,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0008",
+      "source": "おっ、兄ちゃん！\n今度ワシな、新手のビジネス仕掛けんねん！",
+      "target": "Hey, kid!\nI'm cooking up a brand-new business venture!",
+      "status": "translated",
+      "source_hash": 529692083,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0009",
+      "source": "無名やけどエエセンスしたファッションデザイナーと\n話つけて、若者向けの新ブランドを立ち上げんねや",
+      "target": "Signed an unknown designer with killer\ntaste. Launching a new brand for young folks!",
+      "status": "translated",
+      "source_hash": 3536875730,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0010",
+      "source": "けどな、無名やし、ホンマに行けるかどうか、\nこのワシにもわからん……",
+      "target": "Problem is, they're a nobody, so even I\nain't sure if it's really gonna take off…",
+      "status": "translated",
+      "source_hash": 3176781492,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0011",
+      "source": "そこでや！　試作品を兄ちゃんトコに送るさけ、\n若い子ォの反応をな、知らせて欲しいんや",
+      "target": "Here's the deal! I'll send samples over,\nand you tell me what the young crowd thinks!",
+      "status": "translated",
+      "source_hash": 2099097459,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0012",
+      "source": "速乾性の機能優先の優れモンやで！\nどや、悪い取引ちゃうやろ？",
+      "target": "Quick-dry fabric, top-notch function-first gear!\nNot a bad trade, eh?",
+      "status": "translated",
+      "source_hash": 2350390876,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_01_00_0013",
+      "source": "ありがとうございます！\nみんなに着てもらって、感想をお伝えします！",
+      "target": "Thank you very much! I'll have everyone\ntry them on and share their thoughts!",
+      "status": "translated",
+      "source_hash": 2378559452,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0001",
+      "source": "（事務所への帰り道、俺は金成さんに呼び出され、\nルミナス事務所近くの喫茶店へと向かっていた）",
+      "target": "(On my way back to the office, Kanari-san\ncalled me to a cafe right near LUMINOUS HQ.)",
+      "status": "translated",
+      "source_hash": 3788364176,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0002",
+      "source": "お待たせしました、金成さん！",
+      "target": "Sorry to keep you waiting, Kanari-san!",
+      "status": "translated",
+      "source_hash": 952495743,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0003",
+      "source": "おっ、兄ちゃん！　こないだ立ち上げた\nファッションブランドな、どエラく好調やねん！",
+      "target": "Hey, kid! That fashion brand we launched\nis selling like absolute gangbusters!",
+      "status": "translated",
+      "source_hash": 1394963170,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0004",
+      "source": "それはおめでとうございます！",
+      "target": "Congratulations! That's awesome news!",
+      "status": "translated",
+      "source_hash": 2708302964,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0005",
+      "source": "ほんでな、今度、ワシが投資している製菓店と\nタイアップさせよ思てな……",
+      "target": "So next up, I'm thinkin' of doing a tie-in\nwith a sweets shop I invested in…",
+      "status": "translated",
+      "source_hash": 2075578689,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0006",
+      "source": "ブランド発展のため、兄ちゃんトコの若い子ォの\n協力、また頼んますわ！　このとーり！",
+      "target": "To help the brand grow, I need your young crew's\nhelp one more time! Pretty please!",
+      "status": "translated",
+      "source_hash": 2636154576,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0007",
+      "source": "わ、わかりましたから、頭を上げてください",
+      "target": "A-Alright, I got it, so please raise your head!",
+      "status": "translated",
+      "source_hash": 4223767322,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0008",
+      "source": "新デザインのシャツと一緒に菓子も回すわ。\n若い子、好っきゃろ？",
+      "target": "I'll send over some sweets with the new\nshirts too. Young folks love sweets, right?",
+      "status": "translated",
+      "source_hash": 3193297795,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_02_00_0009",
+      "source": "ありがとうございます。\nみんな喜ぶと思います！",
+      "target": "Thank you very much.\nI'm sure everyone will love them!",
+      "status": "translated",
+      "source_hash": 4041643987,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0001",
+      "source": "（事務所への帰り道、俺は金成さんからの電話で\nルミナス事務所近くの喫茶店へと呼び出された）",
+      "target": "(On my way back, Kanari-san called and asked me\nto meet him at the cafe near LUMINOUS HQ.)",
+      "status": "translated",
+      "source_hash": 24401347,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0002",
+      "source": "金成さん、お待たせしました！",
+      "target": "Sorry to keep you waiting, Kanari-san!",
+      "status": "translated",
+      "source_hash": 545437894,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0003",
+      "source": "おっ、プロデューサーさん！\nわざわざ呼び出してスマンなぁ",
+      "target": "Oh, Producer-san!\nSorry for dragging you all the way out here.",
+      "status": "translated",
+      "source_hash": 2829901019,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0004",
+      "source": "いえいえ、お気になさらず。\n……それで、今日は？",
+      "target": "Not at all, don't worry about it.\n…So, what brings us here today?",
+      "status": "translated",
+      "source_hash": 3386405395,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0005",
+      "source": "製菓店とのタイアップ効果もあってな、\nファッションブランド、ホンマ順調やねん！",
+      "target": "Thanks in part to that sweets shop tie-in,\nthe fashion brand's doing seriously great!",
+      "status": "translated",
+      "source_hash": 2431835610,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0006",
+      "source": "ほいで今度、海外にも進出する事にしたんや",
+      "target": "So now we've decided to expand overseas too!",
+      "status": "translated",
+      "source_hash": 1567387490,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0007",
+      "source": "もう海外進出ですか。すごいですね！",
+      "target": "Already going global? That's amazing!",
+      "status": "translated",
+      "source_hash": 1998824735,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0008",
+      "source": "でもな、今抱えとるデザイナーだけやと\n明らかにキャパオーバーやねん",
+      "target": "Problem is, with just our current designers,\nwe're clearly stretched way too thin.",
+      "status": "translated",
+      "source_hash": 2147022789,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0009",
+      "source": "でな、知り合いのデザイナーを何人かテストして、\nやっとひとり、ワシの目ェに止まった奴がおったんや",
+      "target": "So I tested a bunch of designers I know,\nand finally one of 'em caught my eye!",
+      "status": "translated",
+      "source_hash": 274599224,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0010",
+      "source": "そいつがデザインした、海外でもイケる『楽しい』を\nテーマにした自信作が上がったんはエエねんけど……",
+      "target": "They whipped up a banger on a \"fun\"\ntheme that'll kill it overseas, only…",
+      "status": "translated",
+      "source_hash": 3245476142,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0011",
+      "source": "仰りたい事はわかりました。ルミナスの子たちで\nよければ、また協力させてください",
+      "target": "Say no more, I know what you're going to ask. If\nthe LUMINOUS girls can help, count us in again!",
+      "status": "translated",
+      "source_hash": 2272647438,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0012",
+      "source": "ホンマか！　助かるわ！\nほんなら、早速送らせてもらうわ！",
+      "target": "Really?! You're a lifesaver!\nThen I'll ship 'em right over!",
+      "status": "translated",
+      "source_hash": 3054228719,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_03_00_0013",
+      "source": "こちらこそ、いつもありがとうございます！",
+      "target": "No, thank you! We're always grateful!",
+      "status": "translated",
+      "source_hash": 2908385513,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0001",
+      "source": "（事務所への帰り道、俺は金成さんからの電話で\nとあるレストランへと呼び出された）",
+      "target": "(On my way back, Kanari-san called and asked\nme to meet him at a certain restaurant.)",
+      "status": "translated",
+      "source_hash": 2098756192,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0002",
+      "source": "お待たせしました！",
+      "target": "Sorry to keep you waiting!",
+      "status": "translated",
+      "source_hash": 3775260150,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0003",
+      "source": "おっ、プロデューサーさん！\n今日、時間、大丈夫なん？",
+      "target": "Oh, Producer-san!\nYou good on time today?",
+      "status": "translated",
+      "source_hash": 892964394,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0004",
+      "source": "はい。特に急ぎの仕事は入ってませんから。\n……それで、今日は？",
+      "target": "Yes, nothing urgent on the schedule right now.\n…So, what's the occasion today?",
+      "status": "translated",
+      "source_hash": 3633760529,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0005",
+      "source": "今度ワシな、\nスーパー銭湯を手掛けることになったんや",
+      "target": "So next up, I'm launching\na huge super sento bathhouse!",
+      "status": "translated",
+      "source_hash": 1981212797,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0006",
+      "source": "スーパー銭湯ですか。\nそれはまた手広い事業ですね",
+      "target": "A super sento? You really have your\nhands in all kinds of businesses.",
+      "status": "translated",
+      "source_hash": 259807908,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0007",
+      "source": "でもな、ただのスーパー銭湯じゃおもんない！\nちゅう事で、参考に各地の温泉巡りをして来たんや",
+      "target": "An ordinary bathhouse'd be boring! So I\ntoured hot springs nationwide for ideas.",
+      "status": "translated",
+      "source_hash": 2360947109,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0008",
+      "source": "土産代わりに、温泉巡りでインスパイアされて作った\nデザインのＴシャツ、送らせてもらうわ！",
+      "target": "As a souvenir, I'm sending over some T-shirts\nwith designs inspired by my hot spring tour!",
+      "status": "translated",
+      "source_hash": 3493507758,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0009",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0010",
+      "source": "金っちゅうんはな、\n喜んでもらえるために、あんねんで",
+      "target": "Money, you see…\nIt exists to bring folks joy.",
+      "status": "translated",
+      "source_hash": 1938035945,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_04_00_0011",
+      "source": "……今更言うんもアレやねんけどな、\n今日は一緒にメシ食う約束、果たさせてもらうで",
+      "target": "…Kinda late to mention it now, I guess, but\ntoday I'm making good on our promise for a meal!",
+      "status": "translated",
+      "source_hash": 1455213430,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0001",
+      "source": "おっ、プロデューサーさん！\n会えてよかったわ！",
+      "target": "Oh, Producer-san!\nGood thing I caught ya!",
+      "status": "translated",
+      "source_hash": 2390943679,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0002",
+      "source": "あれ、金成さん！\nこんなところでどうしたんですか？",
+      "target": "Oh, Kanari-san!\nWhat brings you out here?",
+      "status": "translated",
+      "source_hash": 2978171299,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0003",
+      "source": "おたくの事務所に\n挨拶してきたトコなんや",
+      "target": "Just finished stopping by\nyour office to say hello.",
+      "status": "translated",
+      "source_hash": 2428494726,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0004",
+      "source": "今までプロデューサーさんとルミナスには\nエラい世話になったさかいなぁ",
+      "target": "After all, Producer-san, you and LUMINOUS have\nhelped me out a whole heck of a lot up to now.",
+      "status": "translated",
+      "source_hash": 1610917905,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0005",
+      "source": "世話だなんて、そんな……。\nこちらこそ、金成さんにはいろいろ教えて頂きました",
+      "target": "Helped you out? No, not at all… If anything,\nyou're the one who taught me so much!",
+      "status": "translated",
+      "source_hash": 715276093,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0006",
+      "source": "ほんでな、ルミナスの為にウチのトップデザイナーに\nデザインさせたＴシャツを回させてもらう事にしたわ",
+      "target": "So I had my top designer whip up T-shirts\nfor LUMINOUS, and I'm sending 'em over!",
+      "status": "translated",
+      "source_hash": 2039500148,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0007",
+      "source": "え！？　ル、ルミナスのＴシャツを、ですか？",
+      "target": "Huh?! T-T-shirts made for LUMINOUS?!",
+      "status": "translated",
+      "source_hash": 405036678,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0008",
+      "source": "話はもう高木社長と全部つけてある。\nもちろん、お礼やから、タダやで",
+      "target": "Already cleared it with President Takagi.\nAnd it's a thank-you gift, so totally free!",
+      "status": "translated",
+      "source_hash": 2030695753,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0009",
+      "source": "タダっちゅうても、失敗作とかちゃうで！\nこのワシ自ら何度もダメ出し入れた力作や！",
+      "target": "Free don't mean rejects, either! I personally\nnitpicked 'em till they were masterpieces!",
+      "status": "translated",
+      "source_hash": 797344600,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0010",
+      "source": "ルミナスの『華やかさ』をテーマにした自信作や。\n気に入ってくれるとエエんやけどな",
+      "target": "They're my pride and joy, themed on LUMINOUS's\n\"glamour.\" Hope the girls take a shine to 'em!",
+      "status": "translated",
+      "source_hash": 1340202732,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0011",
+      "source": "絶対気に入りますよ！\nありがとうございます！",
+      "target": "I'm sure they'll love them!\nThank you so much!",
+      "status": "translated",
+      "source_hash": 2277746544,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0012",
+      "source": "……ところで、その旅行鞄、\nどこかへ出張されるんですか？",
+      "target": "…By the way, with that suitcase,\nare you heading out on a business trip?",
+      "status": "translated",
+      "source_hash": 3454631401,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0013",
+      "source": "新規の儲け話のネタ集めに\n世界を飛び回って来るっちゅうだけの話や",
+      "target": "Just jetting around the globe\nto hunt down fresh moneymaking ideas!",
+      "status": "translated",
+      "source_hash": 349643596,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0014",
+      "source": "せ、世界中を……ですか？\nそれで、今度は何を仕掛ける気なんです？",
+      "target": "A-Around the whole world…?\nSo what big venture are you planning next?",
+      "status": "translated",
+      "source_hash": 153428335,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0015",
+      "source": "それはな……まだヒ・ミ・ツや♪",
+      "target": "Well, that's… still a se-cret♪",
+      "status": "translated",
+      "source_hash": 163106231,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0016",
+      "source": "ははは……タフですね、金成さんは",
+      "target": "Haha… You sure have\nboundless energy, Kanari-san.",
+      "status": "translated",
+      "source_hash": 1198635908,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0017",
+      "source": "取り敢えずは例のファッションショーや。\n……絶対に成功させよな",
+      "target": "First up is that fashion show of ours.\n…Let's make sure it's a smash hit!",
+      "status": "translated",
+      "source_hash": 2415956278,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0018",
+      "source": "はい！",
+      "target": "Yes, sir!",
+      "status": "translated",
+      "source_hash": 183059655,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0019",
+      "source": "ほな、そろそろ行くわ。\nフィンランド行きの飛行機に乗らなアカンねん",
+      "target": "Welp, gotta run.\nGot a plane to Finland to catch!",
+      "status": "translated",
+      "source_hash": 2232769582,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0020",
+      "source": "フィンランドって……\nまさかサウナ巡りじゃないですよね？",
+      "target": "Wait, Finland…\nDon't tell me you're just going on a sauna tour?",
+      "status": "translated",
+      "source_hash": 896176231,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0021",
+      "source": "ん～、１５点ちゅうトコやな。\n今度会う時までにツッコミの勉強しといてや",
+      "target": "Hmm, I'd give that a 15 out of 100.\nBrush up on your comebacks before we meet again!",
+      "status": "translated",
+      "source_hash": 813180370,
+      "speaker": "金成　大蔵"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0022",
+      "source": "（俺が金成さんくらいの歳になった時、\nあのバイタリティを持っているだろうか？）",
+      "target": "(When I reach Kanari-san's age, I wonder\nif I'll still have that kind of vitality?)",
+      "status": "translated",
+      "source_hash": 3401079640,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1211",
+      "key": "ConnectionNpc_1211_B_05_00_0023",
+      "source": "（……そんな先のことは分からないけど、\n今この時を、もっと精力的に頑張っていこう！）",
+      "target": "(…Can't see that far ahead, but right here\nand now, I'll give it everything I've got!)",
+      "status": "translated",
+      "source_hash": 399029759,
+      "speaker": "P"
+    }
+  ]
+}

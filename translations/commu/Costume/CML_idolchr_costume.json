@@ -1,0 +1,5506 @@
+{
+  "schema_version": 1,
+  "category": "commu_costume_cml_idolchr_costume",
+  "description": "Extracted from UE4 Commu DataTable CML_idolchr_costume (611 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_001",
+      "source": "みんな、『スプリングナイト』で着る\n衣装のサンプルが届いたぞ",
+      "target": "Everyone, the sample costumes for Spring Night\nhave arrived!",
+      "status": "translated",
+      "source_hash": 2608592352,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_003",
+      "source": "心白、お願いするよ",
+      "target": "Kohaku, please.",
+      "status": "translated",
+      "source_hash": 3653694560,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_004",
+      "source": "響、頼んだ！",
+      "target": "Hibiki, you're up!",
+      "status": "translated",
+      "source_hash": 1478716770,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_005",
+      "source": "春香、よろしく",
+      "target": "Haruka, please.",
+      "status": "translated",
+      "source_hash": 2518597918,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_006",
+      "source": "伊織、着てみてくれ",
+      "target": "Iori, try it on.",
+      "status": "translated",
+      "source_hash": 3938753076,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_007",
+      "source": "真、着てみないか？",
+      "target": "Makoto, want to try it?",
+      "status": "translated",
+      "source_hash": 3935556698,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_008",
+      "source": "未来、着てみるか？",
+      "target": "Mirai, want to try it?",
+      "status": "translated",
+      "source_hash": 2154264397,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_009",
+      "source": "杏、出番だ",
+      "target": "Anzu, you're up.",
+      "status": "translated",
+      "source_hash": 4067639152,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_010",
+      "source": "菜々、任せた",
+      "target": "Nana, you're up.",
+      "status": "translated",
+      "source_hash": 2872931946,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_011",
+      "source": "甘奈、頼む",
+      "target": "Amana, please.",
+      "status": "translated",
+      "source_hash": 3853679311,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_012",
+      "source": "甜花、着てみるか？",
+      "target": "Tenka, want to try it?",
+      "status": "translated",
+      "source_hash": 1778641683,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_013",
+      "source": "心白、お願いするよ",
+      "target": "Kohaku, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 3653694560,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_014",
+      "source": "私ですか？\n分かりました、試着してみますね",
+      "target": "Me?\nOkay, I'll try it on.",
+      "status": "translated",
+      "source_hash": 3013807443,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_015",
+      "source": "衣装を着ると、気が引き締まりますね！\n本番のステージが楽しみです",
+      "target": "Putting on this costume really focuses my mind!\nI can't wait for the real stage.",
+      "status": "translated",
+      "source_hash": 2023222618,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_016",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_017",
+      "source": "響、頼んだ！",
+      "target": "Hibiki, I'm counting on you!",
+      "status": "translated",
+      "source_hash": 1478716770,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_018",
+      "source": "もちろん！\nプロデューサー、自分に任せてよ",
+      "target": "Of course!\nLeave it to me, Producer!",
+      "status": "translated",
+      "source_hash": 1144426762,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_019",
+      "source": "うんうん、すっごくいい衣装だぞ！\n動きやすいし、気に入ったさー♪",
+      "target": "Yeah, yeah, this is an awesome costume!\nIt's easy to move in too—I love it♪",
+      "status": "translated",
+      "source_hash": 588421336,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_020",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_021",
+      "source": "春香、よろしく",
+      "target": "Haruka, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 2518597918,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_022",
+      "source": "はい！　どんな衣装なんだろう……？\nさっそく着てみますね♪",
+      "target": "Yes! I wonder what kind of costume it is…\nI'll go put it on right away♪",
+      "status": "translated",
+      "source_hash": 2581105792,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_023",
+      "source": "春っぽい色で、カラフルで……かわいい衣装ですね！\n実はちょっと着てみたかったので、嬉しいです♪",
+      "target": "The spring colors are so bright and cute!\nI wanted to try it on, so I'm really happy♪",
+      "status": "translated",
+      "source_hash": 2489188720,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_024",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_025",
+      "source": "伊織、着てみてくれ",
+      "target": "Iori, try it on for me.",
+      "status": "translated",
+      "source_hash": 3938753076,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_026",
+      "source": "この伊織ちゃんにモデルを頼むなんて、\n高くつくわよ？",
+      "target": "Asking the great Iori-chan to model for you\nis going to cost you, you know?",
+      "status": "translated",
+      "source_hash": 695051375,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_027",
+      "source": "アンタにしちゃ悪くない衣装じゃない。\nモデル代は勘弁してあげるわ、にひひっ♪",
+      "target": "Not a bad costume, coming from you.\nI'll let you off on the modeling fee. Nihihi♪",
+      "status": "translated",
+      "source_hash": 2393541721,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_028",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_029",
+      "source": "真、着てみないか？",
+      "target": "Makoto, want to try it on?",
+      "status": "translated",
+      "source_hash": 3935556698,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_030",
+      "source": "いいんですか！？\nへへっ、やーりぃ！　任せてください！",
+      "target": "Really, I can?!\nHehe, awesome! Leave it to me!",
+      "status": "translated",
+      "source_hash": 2427783421,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_031",
+      "source": "いいですね！　パステルカラーっていうんですか？\nすっごくかわいくて、本番で着るのが楽しみです！",
+      "target": "Nice! Are these pastel colors?\nIt's super cute—I can't wait to wear it!",
+      "status": "translated",
+      "source_hash": 154563041,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_032",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_033",
+      "source": "未来、着てみるか？",
+      "target": "Mirai, want to try it on?",
+      "status": "translated",
+      "source_hash": 2154264397,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_034",
+      "source": "はい！　やったー、実は着てみたかったんです！\nどんな衣装かなー♪",
+      "target": "Yes! Yay, I actually really wanted to try it!\nI wonder what it looks like♪",
+      "status": "translated",
+      "source_hash": 1185884981,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_035",
+      "source": "すっごくかわいい衣装ですね、本番が楽しみです！\nはやくステージに立ちたいな～！　でへへ♪",
+      "target": "It's such a cute costume! I can't wait for the\nshow! I want to get on stage right now～ Dehehe♪",
+      "status": "translated",
+      "source_hash": 3506588230,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_036",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_037",
+      "source": "杏、出番だ",
+      "target": "Anzu, you're up.",
+      "status": "translated",
+      "source_hash": 4067639152,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_038",
+      "source": "杏？　ああ、サイズが合ってるか見ておきたいんだ？\nそれならしょうがない、着てみるか……",
+      "target": "Anzu? Oh, you want to check the sizing? Well,\nif there's no helping it, I'll try it on…",
+      "status": "translated",
+      "source_hash": 849566904,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_039",
+      "source": "人によってちょっと形が違うのはポイント高いよね。\nってことで……モデルになったご褒美に、飴くれ～",
+      "target": "Nice touch how the cut varies a little per\nperson. So anyway… candy for modeling, please～",
+      "status": "translated",
+      "source_hash": 2144632132,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_040",
+      "source": "飴はまた後でな。\n衣装、本番までに全員分用意しておくよ",
+      "target": "Candy can wait until later. I'll have the\ncostumes ready for everyone by showtime.",
+      "status": "translated",
+      "source_hash": 2699703621,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_041",
+      "source": "菜々、任せた",
+      "target": "Nana, I'm leaving it to you.",
+      "status": "translated",
+      "source_hash": 2872931946,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_042",
+      "source": "うわぁっ、いいんですか？\n任されましたっ♪",
+      "target": "Whoa, are you sure?\nLeave it to me♪",
+      "status": "translated",
+      "source_hash": 480834481,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_043",
+      "source": "うわわ、かわいい衣装ですね！　これを着てると、\nウサミンパワーがぎゅんぎゅん溜まりそうですっ☆",
+      "target": "Whoa, what a cute costume! Wearing this makes me\nfeel Usamin Power surging right up inside me☆",
+      "status": "translated",
+      "source_hash": 3990981664,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_044",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_045",
+      "source": "甘奈、頼む",
+      "target": "Amana, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 3853679311,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_046",
+      "source": "はーい！\nしっかり着こなせるといいな～",
+      "target": "Okay～!\nI hope I can really pull it off～",
+      "status": "translated",
+      "source_hash": 2609292101,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_047",
+      "source": "かわいー！　この衣装、めっちゃいいね☆\n甜花ちゃんが着てるところも早く見てみたいな～",
+      "target": "So cuuute! This costume is totally awesome☆\nI can't wait to see Tenka-chan wearing it too～",
+      "status": "translated",
+      "source_hash": 899899940,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_048",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_049",
+      "source": "甜花、着てみるか？",
+      "target": "Tenka, want to try it on?",
+      "status": "translated",
+      "source_hash": 1778641683,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_050",
+      "source": "甜花……？\nが……頑張る……！",
+      "target": "Tenka…?\nI… I'll do my best…!",
+      "status": "translated",
+      "source_hash": 2988499244,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_051",
+      "source": "この衣装……すごくかわいい\n甜花、ちゃんとできた……かな……？",
+      "target": "This costume is… super cute.\nDid Tenka… do okay…?",
+      "status": "translated",
+      "source_hash": 2962966320,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_04_00_052",
+      "source": "ちゃんとお披露目、できてたぞ。\n本番までに全員分用意しておくからな",
+      "target": "You showed it off just fine. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2078122805,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_001",
+      "source": "みんな、今度の『単独ライブ』で着る\n衣装のサンプルが届いたぞ",
+      "target": "Everyone, the sample costumes for our upcoming\nSolo Live have arrived!",
+      "status": "translated",
+      "source_hash": 730874146,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_003",
+      "source": "杏にお願いしよう",
+      "target": "Let's ask Anzu.",
+      "status": "translated",
+      "source_hash": 2739083645,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_004",
+      "source": "蘭子に頼もう",
+      "target": "Let's ask Ranko.",
+      "status": "translated",
+      "source_hash": 1581735232,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_005",
+      "source": "美嘉がモデルだ！",
+      "target": "Mika's our model!",
+      "status": "translated",
+      "source_hash": 2781715938,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_006",
+      "source": "菜々に任せよう",
+      "target": "Let's leave it to Nana.",
+      "status": "translated",
+      "source_hash": 3767673616,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_007",
+      "source": "きらりの出番だ",
+      "target": "It's Kirari's turn.",
+      "status": "translated",
+      "source_hash": 866330876,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_008",
+      "source": "杏にお願いしようかな",
+      "target": "Maybe I'll ask Anzu.",
+      "status": "translated",
+      "source_hash": 2988349103,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_009",
+      "source": "杏かー、いいよー。\nその代わり次の仕事は、楽なのでよろしくー",
+      "target": "Anzu, huh? Sure, fine～\nJust make my next job an easy one, okay～?",
+      "status": "translated",
+      "source_hash": 4151520295,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_010",
+      "source": "緑がキラキラしてて、まぶしいねー。\nダンスが映えそうで、いい衣装なんじゃない？",
+      "target": "All that sparkling green is dazzling～ Should\nmake the dance really pop. Pretty good, huh?",
+      "status": "translated",
+      "source_hash": 1236768683,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_011",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_012",
+      "source": "蘭子に頼もうか",
+      "target": "Should I ask Ranko?",
+      "status": "translated",
+      "source_hash": 2241963359,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_013",
+      "source": "≪瞳≫を持つ者よ、我が名を呼ぶとは……。\n天の采配に、星は歓喜の声を上げるわ！",
+      "target": "O bearer of the Eye, calling my name…\nThe stars cry out in joy at Heaven's decree!",
+      "status": "translated",
+      "source_hash": 290149636,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_014",
+      "source": "（私ですか？\nプロデューサーに選んで貰えて嬉しいです！）",
+      "target": "(Me? I'm so happy\nProducer chose me!)",
+      "status": "translated",
+      "source_hash": 1298751069,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_015",
+      "source": "フフフ……。\n汝が望むなら、翠緑の光を纏い天を駆けよう！",
+      "target": "Fufufu… If thou wishest it, I\nshall soar clad in emerald light!",
+      "status": "translated",
+      "source_hash": 1155673143,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_016",
+      "source": "（キラキラした緑の衣装ですね、\n早くステージで着てみたいです♪）",
+      "target": "(What a sparkly green costume!\nI can't wait to wear it on stage♪)",
+      "status": "translated",
+      "source_hash": 3967283219,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_017",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_018",
+      "source": "美嘉がモデルだ！",
+      "target": "Mika's our model!",
+      "status": "translated",
+      "source_hash": 2781715938,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_019",
+      "source": "まっかせて★\nどんな衣装でも、バッチリ着こなしてみせるから♪",
+      "target": "Leave it to me★\nWhatever costume it is, I'll totally rock it♪",
+      "status": "translated",
+      "source_hash": 1894516962,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_020",
+      "source": "いいじゃんっ！　動きやすいし、ライトが当たったら\nキラキラして映えそう！　いい衣装だと思うな♪",
+      "target": "Awesome! Easy to move in, and it'll really shine\nunder the stage lights! I think it's great♪",
+      "status": "translated",
+      "source_hash": 2755163545,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_021",
+      "source": "さすが美嘉、しっかりした感想で助かるよ。\n本番までに全員分用意しておくからな",
+      "target": "Thanks for the solid feedback, Mika. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2912446574,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_022",
+      "source": "菜々に任せよう",
+      "target": "I'll leave it to Nana.",
+      "status": "translated",
+      "source_hash": 3767673616,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_023",
+      "source": "はい、任せてください♪　プロデューサーさんに\n指名されたら、張り切っちゃいますよー！",
+      "target": "Yes, leave it to me♪ When Producer-san picks me,\nI can't help but get all fired up!",
+      "status": "translated",
+      "source_hash": 2092842325,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_024",
+      "source": "この衣装、すっごくかわいいですねっ！\nウサミン星でも人気が出そうです♪",
+      "target": "This costume is super cute!\nI bet it'd be a big hit on Planet Usamin too♪",
+      "status": "translated",
+      "source_hash": 3974028029,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_025",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_026",
+      "source": "きらりの出番だ",
+      "target": "It's Kirari's turn.",
+      "status": "translated",
+      "source_hash": 866330876,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_027",
+      "source": "うっきゃー、うれすぃ～！\nきらりにお任せだよぉ☆",
+      "target": "Ooh, yay! I'm so happy～!\nLeave it to Kirari☆",
+      "status": "translated",
+      "source_hash": 465886330,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_028",
+      "source": "キラキラ衣装はぁ、とーってもかわいくって～\n着ただけで、ハピハピになっちゃうにぃ☆",
+      "target": "This sparkly costume is just sooo cute～\nJust wearing it makes me feel all hapihapi☆",
+      "status": "translated",
+      "source_hash": 2132283949,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_05_00_029",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_001",
+      "source": "みんな、『ＨＥＬＬＯ☆アイドルフューチャー』で\n着る衣装のサンプルが、届いたぞ",
+      "target": "Everyone, the sample costumes for\nHELLO☆Idol Future have arrived!",
+      "status": "translated",
+      "source_hash": 1951101998,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_003",
+      "source": "甜花、頼むよ",
+      "target": "Tenka, please.",
+      "status": "translated",
+      "source_hash": 121409954,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_004",
+      "source": "咲耶、着てみてくれ",
+      "target": "Sakuya, try it on.",
+      "status": "translated",
+      "source_hash": 3587365942,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_005",
+      "source": "果穂、お願いするよ",
+      "target": "Kaho, please.",
+      "status": "translated",
+      "source_hash": 233938023,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_006",
+      "source": "甘奈、よろしく",
+      "target": "Amana, please.",
+      "status": "translated",
+      "source_hash": 3349605100,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_007",
+      "source": "凛世、いいかな？",
+      "target": "Rinze, is that okay?",
+      "status": "translated",
+      "source_hash": 1347725679,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_008",
+      "source": "甜花、頼むよ",
+      "target": "Tenka, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 121409954,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_009",
+      "source": "あう……て、甜花……？\nわ、分かった……頑張る……",
+      "target": "Auu… T-Tenka…?\nO-Okay… I'll try my best…",
+      "status": "translated",
+      "source_hash": 968235080,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_010",
+      "source": "この衣装……雨の、しずく……みたい……。\nかわいい……にへへ……",
+      "target": "This costume… looks like… raindrops…\nIt's cute… Nihehe…",
+      "status": "translated",
+      "source_hash": 1091793565,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_011",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_012",
+      "source": "咲耶、着てみてくれ",
+      "target": "Sakuya, try it on for me.",
+      "status": "translated",
+      "source_hash": 3587365942,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_013",
+      "source": "選んでくれてありがとう。\nフフ、しっかり見ていてくれ……！",
+      "target": "Thank you for choosing me.\nFufu, keep your eyes firmly on me…!",
+      "status": "translated",
+      "source_hash": 1191642280,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_014",
+      "source": "どうだったかな？\n雨の妖精になった気持ちで着てみたのだけれど",
+      "target": "How did I look? I wore it imagining\nmyself as a fairy of the rain.",
+      "status": "translated",
+      "source_hash": 3655004613,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_015",
+      "source": "ああ、よく似合ってるよ。\n本番までに全員分用意しておくからな",
+      "target": "Yeah, it suits you great. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2929888662,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_016",
+      "source": "果穂、お願いするよ",
+      "target": "Kaho, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 233938023,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_017",
+      "source": "わぁっ……はいっ！　すぐ着替えてきます！\nちょっと待っててください……！",
+      "target": "Whoa… Yes, sir! I'll go change right away!\nPlease wait just a moment…!",
+      "status": "translated",
+      "source_hash": 2450055987,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_018",
+      "source": "水色がキラキラで、スッゴくきれいですっ！\n早くみなさんと一緒に歌いたいです……！",
+      "target": "The light blue sparkles so much—it's suuuper\npretty! I can't wait to sing with everyone…!",
+      "status": "translated",
+      "source_hash": 178429727,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_019",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_020",
+      "source": "甘奈、よろしく",
+      "target": "Amana, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 3349605100,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_021",
+      "source": "やったぁ☆\nえへへ、どんな衣装だろう？　楽しみだな～！",
+      "target": "Yay☆\nEhehe, what's the costume like? I can't wait～!",
+      "status": "translated",
+      "source_hash": 878014713,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_022",
+      "source": "雨がテーマの衣装かあ、めっちゃ素敵！\nプロデューサーさん、どう？　似合ってるかな？",
+      "target": "A rain-themed costume, huh? Totally gorgeous!\nHow is it, Producer-san? Does it suit me?",
+      "status": "translated",
+      "source_hash": 536954295,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_023",
+      "source": "ああ、よく似合ってるよ。\n本番までに全員分用意しておくからな",
+      "target": "Yeah, it suits you great. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2929888662,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_024",
+      "source": "凛世、いいかな？",
+      "target": "Rinze, would you mind?",
+      "status": "translated",
+      "source_hash": 1347725679,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_025",
+      "source": "はい……\n凛世が……お役にたてるなら……",
+      "target": "Yes…\nIf Rinze… can be of service…",
+      "status": "translated",
+      "source_hash": 2370517675,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_026",
+      "source": "優しい……雨のように……\n素晴らしい衣装……",
+      "target": "Like a gentle… rain…\nWhat a wonderful costume…",
+      "status": "translated",
+      "source_hash": 3977997281,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_06_00_027",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_001",
+      "source": "みんな、今度の『サマードルフィン』で着る\n衣装のサンプルが、届いたぞ",
+      "target": "Everyone, the sample costumes for Summer Dolphin\nhave arrived!",
+      "status": "translated",
+      "source_hash": 400942549,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_003",
+      "source": "心白に頼もう",
+      "target": "Let's ask Kohaku.",
+      "status": "translated",
+      "source_hash": 2149611112,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_004",
+      "source": "美希はどうだ？",
+      "target": "How about Miki?",
+      "status": "translated",
+      "source_hash": 665458051,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_005",
+      "source": "翼に着てもらおう",
+      "target": "Let Tsubasa wear it.",
+      "status": "translated",
+      "source_hash": 3163732188,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_006",
+      "source": "美嘉に任せよう",
+      "target": "Let's leave it to Mika.",
+      "status": "translated",
+      "source_hash": 3120312775,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_007",
+      "source": "果穂がいいかな",
+      "target": "Maybe Kaho?",
+      "status": "translated",
+      "source_hash": 3223863119,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_008",
+      "source": "やよいはどうかな？",
+      "target": "How about Yayoi?",
+      "status": "translated",
+      "source_hash": 3517999312,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_009",
+      "source": "雪歩に着てもらおう",
+      "target": "Let's have Yukiho wear it.",
+      "status": "translated",
+      "source_hash": 814363608,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_010",
+      "source": "亜美の出番だ",
+      "target": "Ami's up.",
+      "status": "translated",
+      "source_hash": 2837543241,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_011",
+      "source": "真美がモデルだ",
+      "target": "Mami's the model.",
+      "status": "translated",
+      "source_hash": 3351756369,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_012",
+      "source": "歌織さんにお願い",
+      "target": "Ask Kaori-san.",
+      "status": "translated",
+      "source_hash": 1220661793,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_013",
+      "source": "きらりはどうかな？",
+      "target": "How about Kirari?",
+      "status": "translated",
+      "source_hash": 771795377,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_014",
+      "source": "心白に頼もう",
+      "target": "I'll ask Kohaku.",
+      "status": "translated",
+      "source_hash": 2149611112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_015",
+      "source": "はい、頼まれました。\nふふ……新しい衣装、楽しみです♪",
+      "target": "Yes, I'm on it.\nFufu… I'm excited for the new costume♪",
+      "status": "translated",
+      "source_hash": 1205811127,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_016",
+      "source": "夏にピッタリな、かわいい衣装ですね♪\nステージでも映えそうです",
+      "target": "What a cute costume, perfect for summer♪\nIt'll look great on stage too.",
+      "status": "translated",
+      "source_hash": 3021922063,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_017",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_018",
+      "source": "美希はどうだ？",
+      "target": "How about Miki?",
+      "status": "translated",
+      "source_hash": 665458051,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_019",
+      "source": "プロデューサーがどうしてもって言うなら、\nミキ、着てみてもいいの☆",
+      "target": "If Producer insists so much,\nMiki guesses she can try it on☆",
+      "status": "translated",
+      "source_hash": 1755413785,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_020",
+      "source": "マリン服っぽくて、ミキ的にはオッケーってカンジ♪\nねぇ、プロデューサー。ミキ、似合ってる？",
+      "target": "Has a sailor vibe—Miki gives it an A-OK♪\nHey, Producer. Does it look good on Miki?",
+      "status": "translated",
+      "source_hash": 4227949345,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_021",
+      "source": "ああ、似合ってるよ。気に入ってくれてよかった。\n本番までに全員分用意しておくからな",
+      "target": "Yeah, it looks great. I'm glad you like it. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1614779194,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_022",
+      "source": "翼に着てもらおう",
+      "target": "Let's have Tsubasa try it on.",
+      "status": "translated",
+      "source_hash": 3163732188,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_023",
+      "source": "はーい、着ちゃいますねー。\n一番に新しい衣装が着れるなんて、嬉しいな～♪",
+      "target": "Okay～, I'll put it right on! I'm so happy\nI get to wear the new costume first～♪",
+      "status": "translated",
+      "source_hash": 1191074433,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_024",
+      "source": "かわい～！　夏にピッタリだし、ステージが\n盛り上がりそうですね♪　気に入っちゃいました～",
+      "target": "So cuuute! Perfect for summer—this'll really\nget the stage hyped up♪ I love it already～",
+      "status": "translated",
+      "source_hash": 2707005617,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_025",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_026",
+      "source": "美嘉に任せよう",
+      "target": "I'll leave it to Mika.",
+      "status": "translated",
+      "source_hash": 3120312775,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_027",
+      "source": "任せてくれるなら、はりきっちゃう♪\n新しい衣装、楽しみにしてたんだ！",
+      "target": "If you're counting on me, I'll give it my all♪\nI've been looking forward to this new costume!",
+      "status": "translated",
+      "source_hash": 2332152835,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_028",
+      "source": "かわいいっ★　みんなでこれを着て、\nステージに並んだら、絶対サイッコーにイケてるよ！",
+      "target": "So cute★ When we all line up on stage\nwearing this, we're gonna look SO cool!",
+      "status": "translated",
+      "source_hash": 2896217958,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_029",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_030",
+      "source": "果穂がいいかな",
+      "target": "Maybe Kaho would be good.",
+      "status": "translated",
+      "source_hash": 3223863119,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_031",
+      "source": "わかりました！\nカッコいいポーズをきめちゃいますっ！",
+      "target": "Understood!\nI'll strike an awesome pose!",
+      "status": "translated",
+      "source_hash": 709703346,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_032",
+      "source": "えへへっ、なんだか水兵さんみたいです！\n次のステージがスッゴく楽しみです！",
+      "target": "Ehehe, I feel just like a sailor!\nI'm suuuper excited for our next stage!",
+      "status": "translated",
+      "source_hash": 2732532171,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_033",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_034",
+      "source": "やよいはどうかな？",
+      "target": "How about Yayoi?",
+      "status": "translated",
+      "source_hash": 3517999312,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_035",
+      "source": "はい！　あのっ、私でいいなら……\n着てみたいですー！",
+      "target": "Yes! Um, if someone like me will do…\nI'd love to try it on!",
+      "status": "translated",
+      "source_hash": 3817855151,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_036",
+      "source": "わぁっ！　夏っぽくってかわいい衣装ですー！\n本番もがんばるぞーって、気持ちになりますっ♪",
+      "target": "Whoa! Such a summery, cute costume!\nIt makes me want to give the real show my all♪",
+      "status": "translated",
+      "source_hash": 2397858393,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_037",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_038",
+      "source": "雪歩に着てもらおう",
+      "target": "Let's have Yukiho try it on.",
+      "status": "translated",
+      "source_hash": 814363608,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_039",
+      "source": "わ、私みたいなひんそーな子が着ても、\n参考になるんでしたら……",
+      "target": "I-If having someone plain like me wear it\nwill actually be helpful…",
+      "status": "translated",
+      "source_hash": 191881723,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_040",
+      "source": "プロデューサー、爽やかで素敵な衣装ですね。\nこの衣装が似合うくらい、頑張ろうって思いました",
+      "target": "Producer, it's such a fresh, lovely costume. I\nwant to work hard enough to truly do it justice.",
+      "status": "translated",
+      "source_hash": 1852303372,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_041",
+      "source": "似合うくらいって……今でも充分似合ってるぞ。\n本番までに全員分用意しておくからな",
+      "target": "Do it justice? It already suits you plenty. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1259035229,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_042",
+      "source": "亜美の出番だ",
+      "target": "Ami, you're up.",
+      "status": "translated",
+      "source_hash": 2837543241,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_043",
+      "source": "んっふっふ～♪\n兄ちゃんなら、亜美を選ぶと思ってたよ！",
+      "target": "Nfufu～♪\nI knew Nii-chan would pick Ami!",
+      "status": "translated",
+      "source_hash": 3275005871,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_044",
+      "source": "この衣装、亜美にピッタシだね♪　さぁ兄ちゃん、\n亜美のスーパーデルモっぷりに、ひれ伏すがよいー！",
+      "target": "This outfit is SO Ami's style♪ Come on,\nNii-chan, bow to Ami's top-model greatness!",
+      "status": "translated",
+      "source_hash": 4270442966,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_045",
+      "source": "わかったわかった、亜美は気に入ったんだな。\n本番までに全員分用意しておくよ",
+      "target": "Alright, alright, so you like it, Ami. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 881147717,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_046",
+      "source": "真美がモデルだ",
+      "target": "Mami's our model.",
+      "status": "translated",
+      "source_hash": 3351756369,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_047",
+      "source": "待ってました！　さすが兄ちゃん！\nスーパーデルモの真美に任せて、大正解だよ！",
+      "target": "Right on cue! Nice call, Nii-chan! Leaving\nit to top-model Mami was the best choice!",
+      "status": "translated",
+      "source_hash": 2222228575,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_048",
+      "source": "ねぇねぇ兄ちゃん、大丈夫かな！？　真美ってば、\nこの衣装、怖いくらい似合いすぎちゃってない！？",
+      "target": "Hey, hey, Nii-chan, is this okay?! Does\nthis costume suit Mami almost scarily well?!",
+      "status": "translated",
+      "source_hash": 2716415951,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_049",
+      "source": "似合っているよ、さすが真美だ。\n本番までに全員分用意しておくからな",
+      "target": "It looks great on you, Mami. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1315064651,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_050",
+      "source": "歌織さんにお願いしたいです",
+      "target": "Kaori-san, could I ask you to try it on?",
+      "status": "translated",
+      "source_hash": 4039603139,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_051",
+      "source": "まあ、私がですか？\n私でいいなら、是非着てみたいです♪",
+      "target": "Oh my, me?\nIf I'm alright, I'd love to try it on♪",
+      "status": "translated",
+      "source_hash": 1056199512,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_052",
+      "source": "ふふ、夏らしい、爽やかな衣装ですね。\nステージで素敵なハーモニーが生まれそうです♪",
+      "target": "Fufu, what a refreshing, summery costume. I feel\nlike we'll make wonderful harmony on stage♪",
+      "status": "translated",
+      "source_hash": 188247955,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_053",
+      "source": "気に入ってくれてよかったです。\n本番までに全員分用意しておきますね",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2493059115,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_054",
+      "source": "きらりはどうかな？",
+      "target": "How about Kirari?",
+      "status": "translated",
+      "source_hash": 771795377,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_055",
+      "source": "うっぴゃー♪ 試着うれすぃー！\nきらりん頑張っちゃうにぃ☆",
+      "target": "Yay♪ I'm so happy I get to try it on!\nKirarin's gonna give it her all☆",
+      "status": "translated",
+      "source_hash": 3391052376,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_056",
+      "source": "スッキリ爽やかな衣装で、すっかりサマータイム☆\nとーってもきゃわゆ～い！　にゅふふ♪",
+      "target": "So breezy and fresh—total summertime vibes☆\nIt's super cute! Hehe♪",
+      "status": "translated",
+      "source_hash": 3644763119,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_07_00_057",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_001",
+      "source": "みんな、今度の『アイドルサマー』で着る\n衣装のサンプルが、届いたぞ",
+      "target": "Everyone, the sample costumes for Idol Summer\nhave arrived!",
+      "status": "translated",
+      "source_hash": 2765753460,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_003",
+      "source": "未来、任せる！",
+      "target": "Counting on you, Mirai!",
+      "status": "translated",
+      "source_hash": 1591194971,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_004",
+      "source": "静香、よろしく！",
+      "target": "Shizuka, please!",
+      "status": "translated",
+      "source_hash": 4241182694,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_005",
+      "source": "翼、着てみないか？",
+      "target": "Tsubasa, want to try it?",
+      "status": "translated",
+      "source_hash": 166543950,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_006",
+      "source": "紬、どうだ？",
+      "target": "Tsumugi, how about you?",
+      "status": "translated",
+      "source_hash": 984970799,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_007",
+      "source": "歌織さん、お願い！",
+      "target": "Kaori-san, please!",
+      "status": "translated",
+      "source_hash": 1662310943,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_008",
+      "source": "未来、任せる！",
+      "target": "Mirai, I'm leaving it to you!",
+      "status": "translated",
+      "source_hash": 1591194971,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_009",
+      "source": "ラジャー！　私、アイドルらしく、\nバッチリ着こなしてみせます！",
+      "target": "Roger that! Just like a real idol,\nI'll wear it to perfection!",
+      "status": "translated",
+      "source_hash": 1746959589,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_010",
+      "source": "ロックって感じの、かっこいい衣装ですね！\nうわーって、テンションがあがってきちゃいました♪",
+      "target": "It's such a cool, rock-style costume!\nWhoa, it's really getting me pumped up♪",
+      "status": "translated",
+      "source_hash": 3082074734,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_011",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_012",
+      "source": "静香、よろしく！",
+      "target": "Shizuka, I'm counting on you!",
+      "status": "translated",
+      "source_hash": 4241182694,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_013",
+      "source": "よろしくって……そんな気軽に言わないでください。\n試着すればいいんですね",
+      "target": "Don't just toss it off so casually like that.\nI just need to try it on, right?",
+      "status": "translated",
+      "source_hash": 3594516758,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_014",
+      "source": "制服をかっこよくアレンジしたような衣装ですね。\n強そうで……気合いが入ります",
+      "target": "It's like a cool twist on a uniform.\nLooks tough… really fires me up.",
+      "status": "translated",
+      "source_hash": 1797393974,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_015",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_016",
+      "source": "翼、着てみないか？",
+      "target": "Tsubasa, want to try it on?",
+      "status": "translated",
+      "source_hash": 166543950,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_017",
+      "source": "いいですよ～。プロデューサーさんってば、\nわたしが衣装を着た姿……見たいってことですよね？",
+      "target": "Sure thing～ Producer-san, you just wanted\nto see me in costume… didn't you?",
+      "status": "translated",
+      "source_hash": 3271942019,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_018",
+      "source": "モテ路線とはちょっと違うけど、かっこよくって\nいいですね♪　どうですか、似合ってますか～？",
+      "target": "It's a bit different from my usual cute look,\nbut it's cool♪ How is it—does it suit me～?",
+      "status": "translated",
+      "source_hash": 3675312988,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_019",
+      "source": "ああ、翼によく似合ってるよ。\n本番までに全員分用意しておくからな",
+      "target": "Yeah, it looks great on you, Tsubasa. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 4070525038,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_020",
+      "source": "紬、どうだ？",
+      "target": "Tsumugi, what do you think?",
+      "status": "translated",
+      "source_hash": 984970799,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_021",
+      "source": "どうだって、プロデューサーなら指名はちゃんと\nするべきです。……その、一応、試着はしますけど",
+      "target": "As Producer, you should make your selection\nproperly. …Well, I suppose I'll try it on.",
+      "status": "translated",
+      "source_hash": 1754972952,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_022",
+      "source": "これまでとはまた少し違ったお衣装ですね。\nええ、悪くないと……思います",
+      "target": "This outfit is a little different from our past\nones. Yes, I'd say it isn't bad… at all.",
+      "status": "translated",
+      "source_hash": 694760012,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_023",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_024",
+      "source": "歌織さん、お願いします！",
+      "target": "Kaori-san, please!",
+      "status": "translated",
+      "source_hash": 3909187124,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_025",
+      "source": "はい、お願いされました♪\n着こなせるかわかりませんが、頑張ってみますね",
+      "target": "Yes, right away♪ I'm not sure how\nwell I'll pull it off, but I'll try!",
+      "status": "translated",
+      "source_hash": 3627013012,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_026",
+      "source": "ふふ……この衣装、制服みたいで……ちょっと\nドキドキしちゃいますね。ステージが楽しみです♪",
+      "target": "Fufu… This outfit feels like a uniform—my\nheart's racing a bit. Can't wait for the stage♪",
+      "status": "translated",
+      "source_hash": 1983914286,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_08_00_027",
+      "source": "すごくよく似合っていますよ。\n本番までに全員分用意しておきますね",
+      "target": "It looks fantastic on you. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 898732292,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_001",
+      "source": "みんな、今度の『単独ライブ』で着る\n衣装のサンプルが、届いたぞ",
+      "target": "Everyone, the sample costumes for our upcoming\nSolo Live have arrived!",
+      "status": "translated",
+      "source_hash": 2462405616,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_003",
+      "source": "春香だ！",
+      "target": "Haruka!",
+      "status": "translated",
+      "source_hash": 3432602898,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_004",
+      "source": "千早に！",
+      "target": "Chihaya!",
+      "status": "translated",
+      "source_hash": 2744176162,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_005",
+      "source": "美希だ！",
+      "target": "Miki!",
+      "status": "translated",
+      "source_hash": 2474550521,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_006",
+      "source": "貴音に！",
+      "target": "Takane!",
+      "status": "translated",
+      "source_hash": 2128897182,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_007",
+      "source": "響だ！",
+      "target": "Hibiki!",
+      "status": "translated",
+      "source_hash": 3276539324,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_008",
+      "source": "やよいに！",
+      "target": "Yayoi!",
+      "status": "translated",
+      "source_hash": 3297714984,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_009",
+      "source": "伊織だ！",
+      "target": "Iori!",
+      "status": "translated",
+      "source_hash": 1811810174,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_010",
+      "source": "雪歩に！",
+      "target": "Yukiho!",
+      "status": "translated",
+      "source_hash": 2959288286,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_011",
+      "source": "律子だ！",
+      "target": "Ritsuko!",
+      "status": "translated",
+      "source_hash": 700775614,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_012",
+      "source": "あずささんに！",
+      "target": "Azusa-san!",
+      "status": "translated",
+      "source_hash": 4174887895,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_013",
+      "source": "亜美だ！",
+      "target": "Ami!",
+      "status": "translated",
+      "source_hash": 1280009301,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_014",
+      "source": "真美に！",
+      "target": "Mami!",
+      "status": "translated",
+      "source_hash": 3737229243,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_015",
+      "source": "真だ！",
+      "target": "Makoto!",
+      "status": "translated",
+      "source_hash": 2901190131,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_016",
+      "source": "春香だ！　春香に着てもらおう",
+      "target": "Haruka! Let's have Haruka wear it.",
+      "status": "translated",
+      "source_hash": 3123611822,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_017",
+      "source": "はい！　分かりました、着てみますね。\nどんな衣装だろう……楽しみです♪",
+      "target": "Yes! Got it, I'll try it on.\nI wonder what it looks like… I'm excited♪",
+      "status": "translated",
+      "source_hash": 1161116337,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_018",
+      "source": "赤が印象的な、かっこいい衣装ですね！\n次のステージ、かっこよくキメたくなっちゃいます♪",
+      "target": "The striking red makes it look so cool!\nMakes me want to nail the next stage in style♪",
+      "status": "translated",
+      "source_hash": 1308286342,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_019",
+      "source": "ああ、かっこいいライブもいいな。\n本番までに全員分用意しておくよ",
+      "target": "Yeah, a cool Live sounds great too. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 397096488,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_020",
+      "source": "千早に着てもらおう！",
+      "target": "Let's have Chihaya wear it!",
+      "status": "translated",
+      "source_hash": 1861428160,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_021",
+      "source": "え！？　わ、私ですか？\n分かりました……着てみます",
+      "target": "Huh?! M-Me?\nUnderstood… I'll try it on.",
+      "status": "translated",
+      "source_hash": 836432352,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_022",
+      "source": "衣装のお披露目って、ドキドキしますね。\n早くこの衣装を着て……歌いたいです……！",
+      "target": "A new costume always makes my heart race.\nI want to put it on and… sing right away!",
+      "status": "translated",
+      "source_hash": 2256465377,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_023",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_024",
+      "source": "美希だ！　美希に着てもらおう",
+      "target": "Miki! Let's have Miki wear it.",
+      "status": "translated",
+      "source_hash": 4223092870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_025",
+      "source": "任せてなの☆\nミキ、絶対似合うと思うな",
+      "target": "Leave it to Miki☆\nMiki knows it'll look amazing on her.",
+      "status": "translated",
+      "source_hash": 1037935454,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_026",
+      "source": "うん、やっぱりミキによく似合う衣装ってカンジ♪\n次のステージ、楽しみなの☆",
+      "target": "Yep, just as expected, it fits Miki great♪\nI can't wait for the next stage☆",
+      "status": "translated",
+      "source_hash": 2715557888,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_027",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_028",
+      "source": "貴音に着てもらおう！",
+      "target": "Let's have Takane wear it!",
+      "status": "translated",
+      "source_hash": 1866629011,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_029",
+      "source": "私が……ですか？\nプロデューサーがおっしゃるのなら……",
+      "target": "Me…? Very well.\nIf Producer so desires…",
+      "status": "translated",
+      "source_hash": 801800426,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_030",
+      "source": "これは……真、艶やかな衣装ですね。\nきっとすてーじでも良く映えることでしょう……",
+      "target": "This is… a truly resplendent costume.\nI am certain it shall shine upon the stage…",
+      "status": "translated",
+      "source_hash": 3143112380,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_031",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_032",
+      "source": "響だ！　響に着てもらおう",
+      "target": "Hibiki! Let's have Hibiki wear it.",
+      "status": "translated",
+      "source_hash": 782996180,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_033",
+      "source": "やったーっ！\n実は着てみたかったんだー♪",
+      "target": "Awesome!\nI actually really wanted to try this one on♪",
+      "status": "translated",
+      "source_hash": 2073377612,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_034",
+      "source": "思ってた以上に華やかで、かっこいいぞ～！　これで\nステージに立ったら、最高の気分になりそうさー",
+      "target": "It's even flashier and cooler than I imagined～!\nStanding on stage in this is gonna feel amazing!",
+      "status": "translated",
+      "source_hash": 3745195673,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_035",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_036",
+      "source": "やよいに着てもらおう！",
+      "target": "Let's have Yayoi wear it!",
+      "status": "translated",
+      "source_hash": 2370519208,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_037",
+      "source": "はい！　任せてくださいっ！\nお披露目、頑張りますっ！",
+      "target": "Yes! Leave it to me!\nI'll do my best modeling it!",
+      "status": "translated",
+      "source_hash": 2209727789,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_038",
+      "source": "かっこいい衣装です～！　赤くて黒くて、\nきっとステージでも目を引いちゃいますねっ♪",
+      "target": "What a cool costume～! All that red and black\nis sure to catch everyone's eye on stage♪",
+      "status": "translated",
+      "source_hash": 1417872563,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_039",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_040",
+      "source": "伊織だ！　伊織に着てもらおう",
+      "target": "Iori! Let's have Iori wear it.",
+      "status": "translated",
+      "source_hash": 433307164,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_041",
+      "source": "あら、いいわよ。その代わり、伊織ちゃんの\n試着した姿、ちゃーんと見ておきなさい？",
+      "target": "Oh, very well. In exchange, make sure you get\na gooood look at Iori-chan modeling it, okay?",
+      "status": "translated",
+      "source_hash": 2412160039,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_042",
+      "source": "鮮やかな赤がメインで、ステージにピッタリね♪\nアンタなりに頑張ったみたいじゃない",
+      "target": "That vivid red is perfect for the stage♪\nLooks like you actually put some effort in.",
+      "status": "translated",
+      "source_hash": 4016070573,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_043",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_044",
+      "source": "雪歩に着てもらおう！",
+      "target": "Let's have Yukiho wear it!",
+      "status": "translated",
+      "source_hash": 85460550,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_045",
+      "source": "は、はい、分かりました！　……えへへ、\n新しい衣装、結構楽しみにしてたんです",
+      "target": "Y-Yes, understood! …Ehehe, I've actually\nbeen looking forward to the new outfit.",
+      "status": "translated",
+      "source_hash": 1315207101,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_046",
+      "source": "こ、こんなに派手な衣装だなんて……！\nちょっとだけ恥ずかしいですぅ",
+      "target": "I-I didn't know it'd be this flashy…!\nIt's just a little embarrassing…",
+      "status": "translated",
+      "source_hash": 1523932223,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_047",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_048",
+      "source": "律子だ！　律子に着てもらおう",
+      "target": "Ritsuko! Let's have Ritsuko wear it.",
+      "status": "translated",
+      "source_hash": 2774097338,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_049",
+      "source": "分かりました。試着とはいえ、衣装のいいところ、\n悪いところ……しっかり分析させてもらいますね",
+      "target": "Understood. Even if it's just a fitting, I'll\nthoroughly analyze its pros and cons.",
+      "status": "translated",
+      "source_hash": 348305374,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_050",
+      "source": "プロデューサー、この衣装、完璧です！　動きも\n魅力的に見えるし、ステージ映え間違いなしですよ！",
+      "target": "Producer, this costume is perfection! It'll\nhighlight our moves and pop on stage!",
+      "status": "translated",
+      "source_hash": 3091805260,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_051",
+      "source": "律子がそこまで言ってくれると、安心するな。\n本番までに全員分用意しておくからな",
+      "target": "Hearing that from you is a relief, Ritsuko.\nI'll have them ready for everyone by showtime.",
+      "status": "translated",
+      "source_hash": 436742400,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_052",
+      "source": "あずささんに着てもらおう！",
+      "target": "Let's have Azusa-san wear it!",
+      "status": "translated",
+      "source_hash": 3204728716,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_053",
+      "source": "はい。私、新しい衣装……とっても楽しみに\nしていたので、試着できるなんて嬉しいです♪",
+      "target": "Yes. I've been looking forward to the new\ncostume, so I'm really happy I get to try it on♪",
+      "status": "translated",
+      "source_hash": 3662379655,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_054",
+      "source": "自然と気が引き締まりますね。プロデューサーさん、\n素敵な衣装を用意してくれて、ありがとうございます",
+      "target": "It naturally puts me in the right mindset.\nThank you for this lovely outfit, Producer-san.",
+      "status": "translated",
+      "source_hash": 4237462401,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_055",
+      "source": "本番が楽しみになりますね。\nそれまでに全員分用意しておきます",
+      "target": "It really makes me excited for the real thing.\nI'll have them ready for everyone by then.",
+      "status": "translated",
+      "source_hash": 972242034,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_056",
+      "source": "亜美だ！　亜美に着てもらおう",
+      "target": "Ami! Let's have Ami wear it.",
+      "status": "translated",
+      "source_hash": 1485488405,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_057",
+      "source": "アイアイサー♪　バッチシ着こなして、兄ちゃんに\n亜美の大人のミリキを、見せつけてあげるかんね☆",
+      "target": "Aye-aye, sir♪ I'll rock this so hard, Nii-chan,\nI'll dazzle you with Ami's grown-up charm☆",
+      "status": "translated",
+      "source_hash": 344237036,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_058",
+      "source": "こ、これは……亜美がせくしーになり過ぎて、\nみんながサットーしちゃうっ！　ジンジャーだよー！",
+      "target": "Oh no… Ami got TOO sexy, and now fans are\ngonna stampede! It's total ginger, Nii-chan!",
+      "status": "translated",
+      "source_hash": 4172236817,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_059",
+      "source": "デンジャーな。気に入ったみたいで良かったよ。\n本番までに全員分用意しておくからな",
+      "target": "You mean \"danger.\" Well, glad you like it. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 275063187,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_060",
+      "source": "真美に着てもらおう！",
+      "target": "Let's have Mami wear it!",
+      "status": "translated",
+      "source_hash": 1693859664,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_061",
+      "source": "んっふっふ……兄ちゃん、見る目があるようだね。\n真美にお任せあれだよー！",
+      "target": "Nfufu… Looks like you've got good\ntaste, Nii-chan. Leave it all to Mami!",
+      "status": "translated",
+      "source_hash": 3052549676,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_062",
+      "source": "兄ちゃん、大変だよ！　こんなお色気真美を世間に\nお披露目したら……大大大人気になっちゃうよーっ！",
+      "target": "Big trouble, Nii-chan! If the world sees Mami\nthis alluring… I'll become mega-ultra-popular!",
+      "status": "translated",
+      "source_hash": 2256512,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_063",
+      "source": "いいことじゃないか。気に入ったみたいだな。\n本番までに全員分用意しておくからな",
+      "target": "That's great—looks like you like it.\nI'll have them ready before the show.",
+      "status": "translated",
+      "source_hash": 2228405454,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_064",
+      "source": "真だ！　真に着てもらおう",
+      "target": "Makoto! Let's have Makoto wear it.",
+      "status": "translated",
+      "source_hash": 3891128581,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_065",
+      "source": "分かりました、任せてください。\nボクなりに着こなしてみせます！",
+      "target": "Got it, leave it to me.\nI'll pull it off in my own style!",
+      "status": "translated",
+      "source_hash": 112669499,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_066",
+      "source": "動きやすいし、フリルのスカートがかわいいし、\n言うことなしです！　さすがプロデューサーですね！",
+      "target": "Easy to move in, plus a cute frilly skirt—\nno complaints here! Way to go, Producer!",
+      "status": "translated",
+      "source_hash": 1377537482,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_09_00_067",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_001",
+      "source": "みんな、今度の『ハロウィンオータム』で着る\n衣装のサンプルが、届いたぞ",
+      "target": "Everyone, the sample costumes for\nHalloween Autumn have arrived!",
+      "status": "translated",
+      "source_hash": 3628840136,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_003",
+      "source": "心白がいいな",
+      "target": "Kohaku sounds good.",
+      "status": "translated",
+      "source_hash": 1429407569,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_004",
+      "source": "貴音に頼もう",
+      "target": "Let's ask Takane.",
+      "status": "translated",
+      "source_hash": 1004955571,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_005",
+      "source": "千早にお願いしよう",
+      "target": "Let's ask Chihaya.",
+      "status": "translated",
+      "source_hash": 598737201,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_006",
+      "source": "律子に任せよう",
+      "target": "Let's leave it to Ritsuko.",
+      "status": "translated",
+      "source_hash": 2474556020,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_007",
+      "source": "あずささんなら",
+      "target": "Azusa-san would suit it.",
+      "status": "translated",
+      "source_hash": 2254697696,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_008",
+      "source": "静香に着てもらおう",
+      "target": "Let Shizuka wear it.",
+      "status": "translated",
+      "source_hash": 1507427053,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_009",
+      "source": "紬に頼むぞ",
+      "target": "Ask Tsumugi.",
+      "status": "translated",
+      "source_hash": 2698057362,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_010",
+      "source": "蘭子はどうだ",
+      "target": "How about Ranko?",
+      "status": "translated",
+      "source_hash": 514187001,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_011",
+      "source": "咲耶にお願いしたい",
+      "target": "I'd like to ask Sakuya.",
+      "status": "translated",
+      "source_hash": 1164491604,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_012",
+      "source": "凛世に頼みたい",
+      "target": "I'd like to ask Rinze.",
+      "status": "translated",
+      "source_hash": 1195488846,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_013",
+      "source": "心白がいいな",
+      "target": "Kohaku would be great.",
+      "status": "translated",
+      "source_hash": 1429407569,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_014",
+      "source": "はい！\nふふ、一番に衣装が着れるなんて、嬉しいです♪",
+      "target": "Yes!\nFufu, I'm happy I get to wear it first♪",
+      "status": "translated",
+      "source_hash": 946053268,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_015",
+      "source": "わあ……魔女をイメージした衣装ですよね？\n夜空にバラが咲いたみたいで……すっごく素敵です♪",
+      "target": "Whoa… It's witch-themed, isn't it? Like roses\nblooming in the night sky… So gorgeous♪",
+      "status": "translated",
+      "source_hash": 72546619,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_016",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_017",
+      "source": "貴音に頼もう",
+      "target": "I'll ask Takane.",
+      "status": "translated",
+      "source_hash": 1004955571,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_018",
+      "source": "はい、承知いたしました。私でよろしければ、\n誠心誠意、着こなしてみせましょう",
+      "target": "Yes, understood. If I am acceptable,\nI shall wear it with utmost sincerity.",
+      "status": "translated",
+      "source_hash": 677931446,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_019",
+      "source": "月が美しく輝く夜空のような……真、良き衣装です。\nプロデューサーのご尽力の賜物かと……",
+      "target": "Like a night sky lit by a luminous moon…\nFinest attire, proof of Producer's devotion.",
+      "status": "translated",
+      "source_hash": 4082262303,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_020",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_021",
+      "source": "千早にお願いしよう",
+      "target": "I'll ask Chihaya.",
+      "status": "translated",
+      "source_hash": 598737201,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_022",
+      "source": "次のライブの衣装ですね。\n実はどんな衣装なのか、楽しみにしていました……",
+      "target": "The costume for our next Live, right?\nI was actually looking forward to seeing it…",
+      "status": "translated",
+      "source_hash": 4258974222,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_023",
+      "source": "魔女をモチーフにしつつ、大人っぽく仕上がって\nいますね。本番のステージが……楽しみです……！",
+      "target": "It has a witch motif, yet feels so mature.\nI'm really… looking forward to the show…!",
+      "status": "translated",
+      "source_hash": 78793037,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_024",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_025",
+      "source": "律子に任せよう",
+      "target": "I'll leave it to Ritsuko.",
+      "status": "translated",
+      "source_hash": 2474556020,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_026",
+      "source": "任せてください。プロデューサーのセンス、\nしっかり確認させてもらいますよ",
+      "target": "Leave it to me. I'll be sure to put\nProducer's fashion sense to the test.",
+      "status": "translated",
+      "source_hash": 2868553276,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_027",
+      "source": "バラがポイントに入った魔女風の衣装……うん、\nいいですね！　さすがですよ、プロデューサー殿",
+      "target": "A witch-style outfit accented with roses…\nNice! Impressive work as always, Producer.",
+      "status": "translated",
+      "source_hash": 2509057638,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_028",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_029",
+      "source": "あずささんなら！",
+      "target": "Azusa-san would be great!",
+      "status": "translated",
+      "source_hash": 165218513,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_030",
+      "source": "あらあら……私ですか？\nふふ、なんだかちょっぴり緊張しちゃいますね",
+      "target": "Oh my… Me?\nFufu, I'm feeling just a little bit nervous.",
+      "status": "translated",
+      "source_hash": 230803999,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_031",
+      "source": "大人っぽくって素敵な衣装ですね。ステージが\nミステリアスな雰囲気になりそうで、楽しみです♪",
+      "target": "What a lovely, mature costume. It'll give the\nstage such a mysterious atmosphere—I can't wait♪",
+      "status": "translated",
+      "source_hash": 2921658026,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_032",
+      "source": "気に入ってくれてよかったです。\n本番までに全員分用意しておきますね",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2493059115,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_033",
+      "source": "静香に着てもらおう",
+      "target": "Let's have Shizuka try it on.",
+      "status": "translated",
+      "source_hash": 1507427053,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_034",
+      "source": "わかりました。試着してみます。\nどんな衣装なんでしょう……",
+      "target": "Understood. I'll try it on.\nI wonder what kind of costume it is…",
+      "status": "translated",
+      "source_hash": 2022075970,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_035",
+      "source": "腕周りも繊細なデザインの綺麗な衣装ですね。\n本番のステージで着るのが、楽しみになりました",
+      "target": "What a pretty outfit, even down to the sleeves.\nNow I'm excited to wear it on the real stage.",
+      "status": "translated",
+      "source_hash": 753244931,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_036",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_037",
+      "source": "紬に頼むぞ",
+      "target": "Tsumugi, I'm asking you.",
+      "status": "translated",
+      "source_hash": 2698057362,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_038",
+      "source": "しっかり指名をするのはいいと思いますが、\n私に似合うかどうかは……",
+      "target": "Being properly chosen is one thing, but\nwhether it actually suits me is another…",
+      "status": "translated",
+      "source_hash": 924818933,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_039",
+      "source": "シックなのにステージで目立つ、素敵なお衣装……。\nあなたはたまに、細やかなセンスを発揮されますね",
+      "target": "Chic, yet striking on stage—a lovely outfit…\nOn rare occasions, you do show thoughtful taste.",
+      "status": "translated",
+      "source_hash": 2590661307,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_040",
+      "source": "気に入ってくれて良かったよ\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1938436063,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_041",
+      "source": "蘭子はどうだ",
+      "target": "How about Ranko?",
+      "status": "translated",
+      "source_hash": 514187001,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_042",
+      "source": "我が望みを叶える者よ、\n聖衣に袖を通す、許しを与え給え！",
+      "target": "O granter of my dearest wishes, bestow upon\nme permission to don this sacred garb!",
+      "status": "translated",
+      "source_hash": 739045577,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_043",
+      "source": "（着てみたかったので、嬉しいです♪）",
+      "target": "(I wanted to wear it, so I'm really happy♪)",
+      "status": "translated",
+      "source_hash": 1057661748,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_044",
+      "source": "漆黒の夜を司る魔の者が、舞い降りる……\n気高き黒衣の福音を、汝に届けるわ！",
+      "target": "She who rules the pitch-black night descends…\nI shall bring thee the gospel of noble ebony!",
+      "status": "translated",
+      "source_hash": 3614520528,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_045",
+      "source": "（黒い魔女、素敵です！\nいいステージにできそうな気がします！）",
+      "target": "(A black witch—so lovely! I feel like\nwe can put on a great stage in this!)",
+      "status": "translated",
+      "source_hash": 47916002,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_046",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_047",
+      "source": "咲耶にお願いしたい",
+      "target": "Sakuya, I'd like to ask you.",
+      "status": "translated",
+      "source_hash": 1164491604,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_048",
+      "source": "嬉しいよ。プロデューサーがどんな衣装を\n用意してくれたのか、とても興味があったからね",
+      "target": "I'm honored. I was very curious to see\nwhat sort of costume Producer prepared for us.",
+      "status": "translated",
+      "source_hash": 133170567,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_049",
+      "source": "夜を切り取ったような衣装……とても素敵だ。\n本番が楽しみだよ！",
+      "target": "An outfit like a piece cut from the night…\nSo lovely. I can't wait for the real thing!",
+      "status": "translated",
+      "source_hash": 462976493,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_050",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_051",
+      "source": "凛世に頼みたい",
+      "target": "Rinze, I'd like to ask you.",
+      "status": "translated",
+      "source_hash": 1195488846,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_052",
+      "source": "凛世で……よろしければ……",
+      "target": "If Rinze… will suffice…",
+      "status": "translated",
+      "source_hash": 25565885,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_053",
+      "source": "夜を……思わせる……\n美しい衣装……",
+      "target": "An exquisite costume…\nreminiscent of the night…",
+      "status": "translated",
+      "source_hash": 2509863514,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_10_00_054",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_001",
+      "source": "みんな、『最終選考会』で着る\n衣装のサンプルが、届いたぞ",
+      "target": "Everyone, the sample costumes for the\nFinal Selection have arrived!",
+      "status": "translated",
+      "source_hash": 1322076810,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_003",
+      "source": "心白",
+      "target": "Kohaku",
+      "status": "translated",
+      "source_hash": 2378132032,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_004",
+      "source": "春香",
+      "target": "Haruka",
+      "status": "translated",
+      "source_hash": 240707541,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_005",
+      "source": "千早",
+      "target": "Chihaya",
+      "status": "translated",
+      "source_hash": 895938100,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_006",
+      "source": "美希",
+      "target": "Miki",
+      "status": "translated",
+      "source_hash": 356996161,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_007",
+      "source": "響",
+      "target": "Hibiki",
+      "status": "translated",
+      "source_hash": 119371672,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_008",
+      "source": "貴音",
+      "target": "Takane",
+      "status": "translated",
+      "source_hash": 346525838,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_009",
+      "source": "やよい",
+      "target": "Yayoi",
+      "status": "translated",
+      "source_hash": 685688875,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_010",
+      "source": "伊織",
+      "target": "Iori",
+      "status": "translated",
+      "source_hash": 1554062238,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_011",
+      "source": "真",
+      "target": "Makoto",
+      "status": "translated",
+      "source_hash": 2021713408,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_012",
+      "source": "雪歩",
+      "target": "Yukiho",
+      "status": "translated",
+      "source_hash": 4186323342,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_013",
+      "source": "律子",
+      "target": "Ritsuko",
+      "status": "translated",
+      "source_hash": 352981320,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_014",
+      "source": "あずさ",
+      "target": "Azusa",
+      "status": "translated",
+      "source_hash": 1004205120,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_015",
+      "source": "亜美",
+      "target": "Ami",
+      "status": "translated",
+      "source_hash": 1527946902,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_016",
+      "source": "真美",
+      "target": "Mami",
+      "status": "translated",
+      "source_hash": 3143498798,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_017",
+      "source": "未来",
+      "target": "Mirai",
+      "status": "translated",
+      "source_hash": 48564488,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_018",
+      "source": "静香",
+      "target": "Shizuka",
+      "status": "translated",
+      "source_hash": 934171239,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_019",
+      "source": "翼",
+      "target": "Tsubasa",
+      "status": "translated",
+      "source_hash": 2992200046,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_020",
+      "source": "紬",
+      "target": "Tsumugi",
+      "status": "translated",
+      "source_hash": 2542351513,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_021",
+      "source": "歌織",
+      "target": "Kaori",
+      "status": "translated",
+      "source_hash": 2292305275,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_022",
+      "source": "蘭子",
+      "target": "Ranko",
+      "status": "translated",
+      "source_hash": 1198766549,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_023",
+      "source": "杏",
+      "target": "Anzu",
+      "status": "translated",
+      "source_hash": 2947238610,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_024",
+      "source": "美嘉",
+      "target": "Mika",
+      "status": "translated",
+      "source_hash": 747304395,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_025",
+      "source": "菜々",
+      "target": "Nana",
+      "status": "translated",
+      "source_hash": 2665175543,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_026",
+      "source": "きらり",
+      "target": "Kirari",
+      "status": "translated",
+      "source_hash": 3219895041,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_027",
+      "source": "甜花",
+      "target": "Tenka",
+      "status": "translated",
+      "source_hash": 3071926928,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_028",
+      "source": "咲耶",
+      "target": "Sakuya",
+      "status": "translated",
+      "source_hash": 303988714,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_029",
+      "source": "果穂",
+      "target": "Kaho",
+      "status": "translated",
+      "source_hash": 996635020,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_030",
+      "source": "甘奈",
+      "target": "Amana",
+      "status": "translated",
+      "source_hash": 1239510934,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_031",
+      "source": "凛世",
+      "target": "Rinze",
+      "status": "translated",
+      "source_hash": 3028418473,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_032",
+      "source": "心白、着てみてくれるかな？",
+      "target": "Kohaku, would you try it on?",
+      "status": "translated",
+      "source_hash": 2667956025,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_033",
+      "source": "はい、もちろん！\n最終選考会用の衣装……緊張してきちゃいますね",
+      "target": "Yes, of course! The Final Selection\ncostume… It makes me nervous!",
+      "status": "translated",
+      "source_hash": 4176912399,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_034",
+      "source": "かっこいい衣装ですね。\n自然と、身が引き締まります……！",
+      "target": "What a cool costume.\nIt naturally makes me stand up straight…!",
+      "status": "translated",
+      "source_hash": 1840788846,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_035",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_036",
+      "source": "春香、着てもらえるかな？",
+      "target": "Haruka, could you try it on?",
+      "status": "translated",
+      "source_hash": 2525507307,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_037",
+      "source": "はい、大事な最終選考会用の衣装を、\n私が試着できるなんて……嬉しいです",
+      "target": "Yes! I'm so happy I get to try on such an\nimportant costume for the Final Selection.",
+      "status": "translated",
+      "source_hash": 4118366391,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_038",
+      "source": "わあ、銀色のクールな衣装ですね！　みんなで着て\nステージに立ったら、すごく印象に残りそうです！",
+      "target": "Whoa, a cool silver costume! Wearing this\ntogether on stage will leave a huge impact!",
+      "status": "translated",
+      "source_hash": 2699630787,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_039",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_040",
+      "source": "千早にお願いしたい",
+      "target": "I'd like to ask Chihaya.",
+      "status": "translated",
+      "source_hash": 2237773503,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_041",
+      "source": "分かりました。\n最終選考会の大事な衣装……緊張しますね",
+      "target": "Understood. Our vital Final Selection\ncostume… How nerve-wracking.",
+      "status": "translated",
+      "source_hash": 3342814863,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_042",
+      "source": "この衣装を着ると、ステージに向けて気合いが\n入ります。準備は万端にして臨みたいと思います",
+      "target": "Putting this on steels my resolve for the\nstage. I'll prepare well and give it my all.",
+      "status": "translated",
+      "source_hash": 2761846910,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_043",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_044",
+      "source": "美希、いいかな？",
+      "target": "Miki, is that okay?",
+      "status": "translated",
+      "source_hash": 2771657722,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_045",
+      "source": "もちろんなの♪\nミキが、バッチリ着こなしてあげる☆",
+      "target": "Of course it is♪\nMiki will pull it off to perfection☆",
+      "status": "translated",
+      "source_hash": 136775940,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_046",
+      "source": "プロデューサー、見て見て、かっこいいでしょ？\nミキ的にも、いいカンジなの！",
+      "target": "Look, look, Producer—cool, right?\nMiki thinks it's totally awesome too!",
+      "status": "translated",
+      "source_hash": 1239228159,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_047",
+      "source": "ああ、かっこいいな。気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "Yeah, super cool. I'm glad you like it. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 3254527058,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_048",
+      "source": "響に着てもらおう",
+      "target": "Let's have Hibiki try it on.",
+      "status": "translated",
+      "source_hash": 337028044,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_049",
+      "source": "うん、バッチリ着てみせるぞ！\n次のステージの衣装、どんなのか楽しみだなー",
+      "target": "Yep, I'll rock it for sure! Can't wait\nto see our costume for the next stage～",
+      "status": "translated",
+      "source_hash": 3924697343,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_050",
+      "source": "プロデューサー、かっこいい衣装だねっ！\n自分、この衣装で早く歌いたいぞ！",
+      "target": "Producer, this costume is so cool!\nI want to sing in this right away!",
+      "status": "translated",
+      "source_hash": 1480165545,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_051",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_052",
+      "source": "貴音、お願いするよ",
+      "target": "Takane, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 604003887,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_053",
+      "source": "はい、お任せください。\nどのような衣装なのでしょうか……",
+      "target": "Yes, leave it to me.\nI wonder what sort of attire awaits…",
+      "status": "translated",
+      "source_hash": 1731324055,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_054",
+      "source": "なんと凛々しい、銀の衣装……。\nステージでは月のように輝くことでしょう",
+      "target": "How dignified, a gown of silver… Upon the\nstage, it shall surely gleam like the moon.",
+      "status": "translated",
+      "source_hash": 4096824235,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_055",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_056",
+      "source": "やよいが着てみてくれるか？",
+      "target": "Yayoi, would you try it on?",
+      "status": "translated",
+      "source_hash": 630041813,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_057",
+      "source": "はい、私、張り切って着ますね！\nえへへ、どんな衣装なんでしょう？",
+      "target": "Yes, I'll put it right on with full energy!\nEhehe, I wonder what kind of costume it is?",
+      "status": "translated",
+      "source_hash": 1945642965,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_058",
+      "source": "かっこいい衣装ですね！　これを着て、\n早く歌ったりダンスしたいです！　えへへ♪",
+      "target": "What a cool costume! Wearing this makes me want\nto sing and dance right away! Ehehe♪",
+      "status": "translated",
+      "source_hash": 510149456,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_059",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_060",
+      "source": "伊織、モデルになってくれるか？",
+      "target": "Iori, would you model it for us?",
+      "status": "translated",
+      "source_hash": 236123050,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_061",
+      "source": "いいわよ、この世界一かわいい伊織ちゃんが\nモデルになってあげるわ！",
+      "target": "Sure! The cutest girl in the world, Iori-chan,\nwill gladly be your model!",
+      "status": "translated",
+      "source_hash": 2163078687,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_062",
+      "source": "シルバーの布地がステージライトで映えそうね。\nどう？　伊織ちゃんの着こなしは！",
+      "target": "This silver fabric will really shine under stage\nlights. Well? How's Iori-chan looking in it?",
+      "status": "translated",
+      "source_hash": 3780760276,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_063",
+      "source": "とても似合っているよ。\n本番までに全員分用意しておくからな",
+      "target": "It looks fantastic on you. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 3450345870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_064",
+      "source": "真、よろしく頼む！",
+      "target": "Makoto, I'm counting on you!",
+      "status": "translated",
+      "source_hash": 735611850,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_065",
+      "source": "ボクがモデルですか？\nへへ、お任せあれっ！",
+      "target": "I'm the model?\nHehe, leave it to me!",
+      "status": "translated",
+      "source_hash": 3006221111,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_066",
+      "source": "どうです、プロデューサー！　似合ってますか？\n最終選考会に向けて、気合いも入りますね！",
+      "target": "How is it, Producer?! Does it suit me?\nIt really fires me up for the Final Selection!",
+      "status": "translated",
+      "source_hash": 3632260205,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_067",
+      "source": "バッチリ似合っているぞ。\n本番までに全員分用意しておくからな",
+      "target": "It looks awesome on you. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 21775636,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_068",
+      "source": "雪歩、お願いするよ",
+      "target": "Yukiho, please.",
+      "status": "translated",
+      "source_hash": 369962711,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_069",
+      "source": "は、はい、着てみますね……！\nちょ、ちょっと緊張します",
+      "target": "Y-Yes, I'll try it on…!\nI-I'm a little nervous.",
+      "status": "translated",
+      "source_hash": 231153700,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_070",
+      "source": "凛々しい衣装ですね。\nなんだかちょっと、かっこよくなれそうですぅ",
+      "target": "What a gallant costume. It feels like I\nmight look a little cool in it too…",
+      "status": "translated",
+      "source_hash": 720762045,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_071",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_072",
+      "source": "律子、よろしく",
+      "target": "Ritsuko, please.",
+      "status": "translated",
+      "source_hash": 3881473107,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_073",
+      "source": "ふふ、もちろん！　最終選考会の衣装、\n私もすっごく気になってたんです",
+      "target": "Fufu, of course! I've been super curious\nabout our Final Selection costume too.",
+      "status": "translated",
+      "source_hash": 497088022,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_074",
+      "source": "背筋が伸びるような衣装ですね。\nこれで必ず最終選考会を勝ち抜きましょう！",
+      "target": "This outfit makes you stand tall.\nLet's win our way through the Final Selection!",
+      "status": "translated",
+      "source_hash": 1763817129,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_075",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_076",
+      "source": "あずささん、いいですか？",
+      "target": "Azusa-san, would you mind?",
+      "status": "translated",
+      "source_hash": 4036625634,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_077",
+      "source": "ふふ、一番に着られるなんて、嬉しいです♪\nどんな衣装かしら？",
+      "target": "Fufu, I'm so happy I get to wear it first♪\nI wonder what kind of costume it is?",
+      "status": "translated",
+      "source_hash": 2611775742,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_078",
+      "source": "素敵な衣装ですね。この衣装に負けないくらい\nかっこいいステージにしなければ、ですね～",
+      "target": "What a lovely outfit. We'll have to put on\na stage every bit as cool as this costume～",
+      "status": "translated",
+      "source_hash": 2566227486,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_079",
+      "source": "気に入ってくれてよかったです。\n本番までに全員分用意しておきますね",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2493059115,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_080",
+      "source": "亜美、よろしくな",
+      "target": "Ami, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 807175530,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_081",
+      "source": "いいよ！　亜美、バッチリカッチリシッカリ\n着こなしてあげるかんね！",
+      "target": "Sure thing! Ami's gonna rock this cleanly,\nslickly, and totally-wickedly!",
+      "status": "translated",
+      "source_hash": 1140015087,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_082",
+      "source": "ヒュー！　兄ちゃん、かっちょいー衣装だね！\n亜美、いつも以上のステージにしちゃうよ！",
+      "target": "Whew! Nii-chan, what a wicked-cool costume!\nAmi's gonna make this the best stage ever!",
+      "status": "translated",
+      "source_hash": 1099688525,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_083",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_084",
+      "source": "真美、着てみてくれ",
+      "target": "Mami, try it on for me.",
+      "status": "translated",
+      "source_hash": 3945753127,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_085",
+      "source": "ラジャー！　真美がキュートにクールにせくしーに\n着こなしてあげるかんね！",
+      "target": "Roger that! Mami's gonna pull it off cute,\ncool, and ultra-sexy!",
+      "status": "translated",
+      "source_hash": 613392294,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_086",
+      "source": "ひえー！　兄ちゃん、すっごくりりしー衣装だ！\nサイッコーのステージにしないとだね！",
+      "target": "Whoa! Nii-chan, this outfit is super fierce!\nWe've gotta make this the coolest stage ever!",
+      "status": "translated",
+      "source_hash": 898258760,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_087",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_088",
+      "source": "未来、お願いしていいかな？",
+      "target": "Mirai, could I ask you?",
+      "status": "translated",
+      "source_hash": 129519585,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_089",
+      "source": "もちろんです！　どんな衣装なんだろうなー。\nあ、着たら、写真撮ってもいいですか？",
+      "target": "Of course! I wonder what it looks like～\nOh, once I put it on, can I take a photo?",
+      "status": "translated",
+      "source_hash": 2253930275,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_090",
+      "source": "でへへ、かっこいいー！\nプロデューサーさん、一緒に写真撮りましょうよー！",
+      "target": "Dehehe, it's so cool!\nProducer-san, let's take a picture together!",
+      "status": "translated",
+      "source_hash": 564559293,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_091",
+      "source": "撮ってもいいけど、まだ内緒にしておくんだぞ？\n本番までに全員分用意しておくからな",
+      "target": "Sure, just keep it a secret for now, okay? I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 3709526393,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_092",
+      "source": "静香、よろしく頼む",
+      "target": "Shizuka, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 2893602011,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_093",
+      "source": "はい……！　次のステージ、\nどんな衣装で挑むことになるんでしょう……",
+      "target": "Yes…! I wonder what kind of costume\nwe'll be taking on the next stage in…",
+      "status": "translated",
+      "source_hash": 1642768801,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_094",
+      "source": "すっと背筋が伸びる衣装ですね。ステージの上で、\n恥をかかないようにレッスンしないと……",
+      "target": "It makes you straighten up. I'd better hit\nmy lessons so I don't embarrass myself…",
+      "status": "translated",
+      "source_hash": 1366509014,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_095",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_096",
+      "source": "翼、いいかな？",
+      "target": "Tsubasa, is that okay?",
+      "status": "translated",
+      "source_hash": 2377701066,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_097",
+      "source": "もちろん、オッケーでーす！\nわたしの着こなし、見ていてくださいね♪",
+      "target": "Of course, A-OK～!\nWatch closely to see how I pull it off♪",
+      "status": "translated",
+      "source_hash": 3651642080,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_098",
+      "source": "シルバーのキラキラ衣装ですねー。\nどうですかー？　わたし、結構似合ってると思うなー",
+      "target": "Ooh, a sparkly silver costume～\nHow is it～? I think it suits me pretty well～",
+      "status": "translated",
+      "source_hash": 605137877,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_099",
+      "source": "ああ、よく似合ってるぞ。\n本番までに全員分用意しておくからな",
+      "target": "Yeah, it looks great on you. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1394441781,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_100",
+      "source": "紬にお願いしてもいいか？",
+      "target": "Tsumugi, could I ask you?",
+      "status": "translated",
+      "source_hash": 3290693173,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_101",
+      "source": "私にですか……！？\nい、いいですけど……",
+      "target": "M-Me…?!\nV-Very well, then…",
+      "status": "translated",
+      "source_hash": 2469142760,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_102",
+      "source": "凛々しくて、素敵な衣装ですね……。\nあ、あんまり見られると……その、戸惑います……",
+      "target": "What a gallant, lovely costume… P-Please\ndon't stare too much… It's flustering…",
+      "status": "translated",
+      "source_hash": 725872017,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_103",
+      "source": "モデルだから、しっかり見せてくれるとありがたいよ。\n本番までに全員分用意しておくからな",
+      "target": "You're the model, so showing it off helps.\nI'll have them ready before the show.",
+      "status": "translated",
+      "source_hash": 4183871601,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_104",
+      "source": "歌織さん、お願いします",
+      "target": "Kaori-san, please.",
+      "status": "translated",
+      "source_hash": 3944696295,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_105",
+      "source": "プロデューサーさんが、私にとおっしゃって\nくださるなら、張り切って着ちゃいますね♪",
+      "target": "If Producer-san is asking me personally,\nI'll gladly put my heart into modeling it♪",
+      "status": "translated",
+      "source_hash": 3683885245,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_106",
+      "source": "このかっこいい衣装をみんなで着るのが楽しみです。\n素敵なステージにしましょうね♪",
+      "target": "I can't wait for us all to wear this cool\noutfit. Let's put on a wonderful show♪",
+      "status": "translated",
+      "source_hash": 3223739297,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_107",
+      "source": "はい。気に入ってくれてよかったです。\n本番までに全員分用意しておきますね",
+      "target": "Yes. I'm glad you like it. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2518534233,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_108",
+      "source": "蘭子、頼んでいいかな？",
+      "target": "Ranko, would you mind?",
+      "status": "translated",
+      "source_hash": 2213266265,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_109",
+      "source": "新しき聖衣に包まれ、\n我が魂は喜びに燃え上がる！",
+      "target": "Wrapped in this new sacred raiment,\nmy soul blazes with rapture!",
+      "status": "translated",
+      "source_hash": 2177378731,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_110",
+      "source": "（嬉しいです！　プロデューサーが\n選んでくれた衣装、着てみたいです！）",
+      "target": "(I'm so happy! I really want to wear\nthe costume Producer chose!)",
+      "status": "translated",
+      "source_hash": 3642292187,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_111",
+      "source": "白銀が我に新たな力をもたらすわ！\nさあ奏でましょう、涼やかなる調べを！",
+      "target": "Silver bestows newfound power upon me!\nCome, let us play a crisp, resonant melody!",
+      "status": "translated",
+      "source_hash": 2773357334,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_112",
+      "source": "（シルバーの涼やかな衣装ですね。\nこの衣装なら、みんな楽しく歌えますよ！）",
+      "target": "(What a crisp silver costume.\nEveryone can sing happily in this!)",
+      "status": "translated",
+      "source_hash": 2951653974,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_113",
+      "source": "気に入ったみたいだな。\n本番までに全員分用意しておくからな",
+      "target": "Looks like you're a fan. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1913299835,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_114",
+      "source": "杏にお願いしよう",
+      "target": "I'll ask Anzu.",
+      "status": "translated",
+      "source_hash": 2739083645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_115",
+      "source": "おっと、杏に？　まあいいよー。\n試着だけなら……試着だけだよ？",
+      "target": "Whoa, Anzu? Well, sure～\nOnly for the fitting… just the fitting, okay?",
+      "status": "translated",
+      "source_hash": 2558841010,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_116",
+      "source": "へ～、かっこいい感じの衣装だね。\nみんな、気合いが入るんじゃない？",
+      "target": "Ooh～ That's a pretty cool costume. Bet\neveryone's gonna get all fired up in this, huh?",
+      "status": "translated",
+      "source_hash": 759753020,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_117",
+      "source": "杏にも、気合いが入ってほしいところだけどな。\n本番までに全員分用意しておくからな",
+      "target": "I'd like you to get fired up too, Anzu. I'll\nhave them ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2253338058,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_118",
+      "source": "美嘉、いいかな？",
+      "target": "Mika, is that okay?",
+      "status": "translated",
+      "source_hash": 1624570905,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_119",
+      "source": "もちろん！　断るなんて、ありえないし★\nふふっ、アタシに任せて！",
+      "target": "Of course! No way I'd ever turn you down★\nHehe, leave it to me!",
+      "status": "translated",
+      "source_hash": 3276634750,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_120",
+      "source": "クールでいい衣装だね！　うん、次のステージ、\nダンゼン気合い、入っちゃうな★",
+      "target": "Cool and stylish—great costume! Yep, this\ntotally fires me up for the next stage★",
+      "status": "translated",
+      "source_hash": 599146895,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_121",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_122",
+      "source": "菜々、頼んだ",
+      "target": "Nana, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 1776341368,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_123",
+      "source": "ナナにおまかせください！　どんな衣装も長い経験で\n……あ、いえ、かわいく着こなしてみせますね！",
+      "target": "Leave it to Nana! With all my years of—\nuh, I mean, I'll wear it super cutely!",
+      "status": "translated",
+      "source_hash": 3929785339,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_124",
+      "source": "銀色だからか、ちょっと未来っぽくなりますね♪\nとてもいいと思います！",
+      "target": "Maybe it's the silver, but it looks futuristic♪\nI think it's really great!",
+      "status": "translated",
+      "source_hash": 4040577061,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_125",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_126",
+      "source": "きらりにお願いしよう",
+      "target": "Let's ask Kirari.",
+      "status": "translated",
+      "source_hash": 3817377101,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_127",
+      "source": "にょわー！　きらりんがイチバンノリノリ☆\nＰちゃんが選んでくれた衣装、着ちゃいまーっしゅ！",
+      "target": "Nyowa! Kirarin's the most hyped of all☆\nGonna try on the outfit P-chan picked now!",
+      "status": "translated",
+      "source_hash": 2643712299,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_128",
+      "source": "うっきゃー、とってもきらきらきらりんで\nかっこいい衣装だにぃ！　完璧ぱーぺき☆",
+      "target": "Ooh, yay! It's so sparkly-Kirarin and cool!\nTotally, utterly perfect☆",
+      "status": "translated",
+      "source_hash": 3855582236,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_129",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_130",
+      "source": "甜花、いいかな？",
+      "target": "Tenka, is that okay?",
+      "status": "translated",
+      "source_hash": 1013076209,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_131",
+      "source": "甜花が……モデル……？　が、頑張る……から、\n見てて……プロデューサーさん……！",
+      "target": "Tenka… as the model…? I-I'll do my best…\nso watch me… Producer-san…!",
+      "status": "translated",
+      "source_hash": 3532469578,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_132",
+      "source": "小さい時……なーちゃんと、大事にしてた……\n折り紙の色、みたい……！　かっこいい……！",
+      "target": "Like the origami paper… Naa-chan and I\ntreasured when we were little…! So cool…!",
+      "status": "translated",
+      "source_hash": 2022871300,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_133",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_134",
+      "source": "咲耶、任せていいか？",
+      "target": "Sakuya, can I leave it to you?",
+      "status": "translated",
+      "source_hash": 129618354,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_135",
+      "source": "もちろん。\nどんな衣装なのかと、楽しみにしていたところだよ",
+      "target": "Of course. I was just wondering\nwhat sort of outfit it would be.",
+      "status": "translated",
+      "source_hash": 1174101457,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_136",
+      "source": "まるで鏡をドレスに仕立てたような衣装だね。\nファンの笑顔を映す鏡になれるのなら光栄だ",
+      "target": "Like a mirror tailored into a dress.\nIt's an honor to reflect our fans' smiles in it.",
+      "status": "translated",
+      "source_hash": 2598075778,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_137",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_138",
+      "source": "果穂、頼んだ！",
+      "target": "Kaho, you're up!",
+      "status": "translated",
+      "source_hash": 483636252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_139",
+      "source": "たのまれましたっ！\nしっかり着こなしてみせます！",
+      "target": "Yes, sir! I'm on it!\nI'll wear it to perfection!",
+      "status": "translated",
+      "source_hash": 1655170921,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_140",
+      "source": "銀色の、カッコいい衣装です！\n次のステージ、たくさんたっくさんがんばりますっ！",
+      "target": "A cool silver costume!\nI'll work super, super hard for the next stage!",
+      "status": "translated",
+      "source_hash": 1150405713,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_141",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_142",
+      "source": "甘奈、いいかな？",
+      "target": "Amana, is that okay?",
+      "status": "translated",
+      "source_hash": 3362017276,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_143",
+      "source": "はーい！\n甘奈に似合うといいなぁ",
+      "target": "Okay～!\nI hope it looks good on me～",
+      "status": "translated",
+      "source_hash": 3452688174,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_144",
+      "source": "わ、シルバーが映えるかっこいい衣装だね！\n当日が楽しみだな、えへへ☆",
+      "target": "Whoa, silver pops so well on this cool costume!\nCan't wait for the real day, ehehe☆",
+      "status": "translated",
+      "source_hash": 2197147047,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_145",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_146",
+      "source": "凛世、お願いするよ",
+      "target": "Rinze, please.",
+      "status": "translated",
+      "source_hash": 3047452928,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_147",
+      "source": "はい……\n凛世で……よろしければ……",
+      "target": "Yes…\nIf Rinze… will suffice…",
+      "status": "translated",
+      "source_hash": 2226637317,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_148",
+      "source": "白銀のような……\n魅力的な衣装……",
+      "target": "Like gleaming silver…\nA captivating costume…",
+      "status": "translated",
+      "source_hash": 1289733145,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_11_00_149",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_001",
+      "source": "みんな、『クリスタルウィンター』で着る\n衣装のサンプルが、届いたぞ",
+      "target": "Everyone, the sample costumes for Crystal Winter\nhave arrived!",
+      "status": "translated",
+      "source_hash": 304914250,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_002",
+      "source": "えーっと、誰にサンプルを着てもらおうかな……",
+      "target": "Let's see… Who should I\nhave try on the sample…",
+      "status": "translated",
+      "source_hash": 302795281,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_003",
+      "source": "心白",
+      "target": "Kohaku",
+      "status": "translated",
+      "source_hash": 2378132032,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_004",
+      "source": "春香",
+      "target": "Haruka",
+      "status": "translated",
+      "source_hash": 240707541,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_005",
+      "source": "千早",
+      "target": "Chihaya",
+      "status": "translated",
+      "source_hash": 895938100,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_006",
+      "source": "美希",
+      "target": "Miki",
+      "status": "translated",
+      "source_hash": 356996161,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_007",
+      "source": "響",
+      "target": "Hibiki",
+      "status": "translated",
+      "source_hash": 119371672,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_008",
+      "source": "貴音",
+      "target": "Takane",
+      "status": "translated",
+      "source_hash": 346525838,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_009",
+      "source": "やよい",
+      "target": "Yayoi",
+      "status": "translated",
+      "source_hash": 685688875,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_010",
+      "source": "伊織",
+      "target": "Iori",
+      "status": "translated",
+      "source_hash": 1554062238,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_011",
+      "source": "真",
+      "target": "Makoto",
+      "status": "translated",
+      "source_hash": 2021713408,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_012",
+      "source": "雪歩",
+      "target": "Yukiho",
+      "status": "translated",
+      "source_hash": 4186323342,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_013",
+      "source": "律子",
+      "target": "Ritsuko",
+      "status": "translated",
+      "source_hash": 352981320,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_014",
+      "source": "あずさ",
+      "target": "Azusa",
+      "status": "translated",
+      "source_hash": 1004205120,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_015",
+      "source": "亜美",
+      "target": "Ami",
+      "status": "translated",
+      "source_hash": 1527946902,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_016",
+      "source": "真美",
+      "target": "Mami",
+      "status": "translated",
+      "source_hash": 3143498798,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_017",
+      "source": "未来",
+      "target": "Mirai",
+      "status": "translated",
+      "source_hash": 48564488,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_018",
+      "source": "静香",
+      "target": "Shizuka",
+      "status": "translated",
+      "source_hash": 934171239,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_019",
+      "source": "翼",
+      "target": "Tsubasa",
+      "status": "translated",
+      "source_hash": 2992200046,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_020",
+      "source": "紬",
+      "target": "Tsumugi",
+      "status": "translated",
+      "source_hash": 2542351513,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_021",
+      "source": "歌織",
+      "target": "Kaori",
+      "status": "translated",
+      "source_hash": 2292305275,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_022",
+      "source": "蘭子",
+      "target": "Ranko",
+      "status": "translated",
+      "source_hash": 1198766549,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_023",
+      "source": "杏",
+      "target": "Anzu",
+      "status": "translated",
+      "source_hash": 2947238610,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_024",
+      "source": "美嘉",
+      "target": "Mika",
+      "status": "translated",
+      "source_hash": 747304395,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_025",
+      "source": "菜々",
+      "target": "Nana",
+      "status": "translated",
+      "source_hash": 2665175543,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_026",
+      "source": "きらり",
+      "target": "Kirari",
+      "status": "translated",
+      "source_hash": 3219895041,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_027",
+      "source": "甜花",
+      "target": "Tenka",
+      "status": "translated",
+      "source_hash": 3071926928,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_028",
+      "source": "咲耶",
+      "target": "Sakuya",
+      "status": "translated",
+      "source_hash": 303988714,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_029",
+      "source": "果穂",
+      "target": "Kaho",
+      "status": "translated",
+      "source_hash": 996635020,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_030",
+      "source": "甘奈",
+      "target": "Amana",
+      "status": "translated",
+      "source_hash": 1239510934,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_031",
+      "source": "凛世",
+      "target": "Rinze",
+      "status": "translated",
+      "source_hash": 3028418473,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_032",
+      "source": "心白、お願いしていいかな",
+      "target": "Kohaku, could I ask you?",
+      "status": "translated",
+      "source_hash": 1439066420,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_033",
+      "source": "はい、いよいよ……ですね。\n試着でも、ドキドキしちゃいます！",
+      "target": "Yes, it's finally here… isn't it.\nEven just a fitting makes my heart pound!",
+      "status": "translated",
+      "source_hash": 1558927345,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_034",
+      "source": "わぁ……オーロラをまとっているみたいで、とっても\n素敵です！　さらにやる気が上がっちゃいました♪",
+      "target": "Whoa… It's like wearing an aurora—so lovely!\nNow I'm even more motivated♪",
+      "status": "translated",
+      "source_hash": 1677019127,
+      "speaker": "心白"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_035",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_036",
+      "source": "春香にお願いしよう",
+      "target": "Let's ask Haruka.",
+      "status": "translated",
+      "source_hash": 2979662869,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_037",
+      "source": "はい、着てみますね。\n１２月のステージ……どんな衣装なんだろう？",
+      "target": "Yes, I'll try it on.\nOur December stage… What's the costume like?",
+      "status": "translated",
+      "source_hash": 1957364827,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_038",
+      "source": "この衣装を着ると、これまでの日々を思い出して\n胸がいっぱいに……。ステージ、頑張りますね！",
+      "target": "Wearing this brings back all our memories…\nMy heart's so full. I'll give the stage my all!",
+      "status": "translated",
+      "source_hash": 2952543687,
+      "speaker": "春香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_039",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_040",
+      "source": "千早に頼みたい",
+      "target": "I'd like to ask Chihaya.",
+      "status": "translated",
+      "source_hash": 723764390,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_041",
+      "source": "はい、分かりました。\nさっそく着てみます！",
+      "target": "Yes, understood.\nI'll try it on right away!",
+      "status": "translated",
+      "source_hash": 238768939,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_042",
+      "source": "緊張で、ぎゅっと……身が引き締まる思いです。\n同時に、この衣装で歌う日が待ち遠しくなります……",
+      "target": "The nerves make my heart tighten up… Yet it\nmakes me long for the day I sing in this…",
+      "status": "translated",
+      "source_hash": 2427318740,
+      "speaker": "千早"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_043",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_044",
+      "source": "美希、頼んだ",
+      "target": "Miki, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 3809327760,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_045",
+      "source": "ミキに任せて正解なの☆　プロデューサーに、\nとっておきの姿を、見せてあげるね☆",
+      "target": "Smart choice trusting Miki☆ Miki'll show\nProducer something extra special☆",
+      "status": "translated",
+      "source_hash": 2938783208,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_046",
+      "source": "真っ白でキラキラしてて……ウェディングドレスを\n着ている気分になれちゃうカンジ♪　あはっ☆",
+      "target": "Pure white and sparkly… Makes Miki feel like\nshe's wearing a wedding dress♪ Aha☆",
+      "status": "translated",
+      "source_hash": 401463620,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_047",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_048",
+      "source": "響にお願いしようかな",
+      "target": "Maybe I'll ask Hibiki.",
+      "status": "translated",
+      "source_hash": 1652531595,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_049",
+      "source": "任せるさー！\n１２月のステージを飾る衣装、楽しみだぞ～！",
+      "target": "Leave it to me!\nCan't wait to see our December stage costume～!",
+      "status": "translated",
+      "source_hash": 817406319,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_050",
+      "source": "キラキラした衣装だね～！\nこれでステージに立ったら、きっと最高の気分さー！",
+      "target": "What a sparkly costume～! Standing on\nstage in this is gonna feel the best!",
+      "status": "translated",
+      "source_hash": 1714548056,
+      "speaker": "響"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_051",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_052",
+      "source": "貴音、頼むよ",
+      "target": "Takane, please.",
+      "status": "translated",
+      "source_hash": 581160528,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_053",
+      "source": "私が……？　承知いたしました。\nその大役……見事、務めてみせましょう",
+      "target": "Me…? Understood.\nI shall fulfill this great duty with grace.",
+      "status": "translated",
+      "source_hash": 1041201531,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_054",
+      "source": "これは……心が高揚します。胸が高鳴るとは……\nきっと、このような心持ちのことなのですね……",
+      "target": "How uplifting this feels… So this is what\nit means for one's heart to race…",
+      "status": "translated",
+      "source_hash": 1851881524,
+      "speaker": "貴音"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_055",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_056",
+      "source": "やよいにお願いしてもいいかな？",
+      "target": "Yayoi, could I ask you?",
+      "status": "translated",
+      "source_hash": 858233219,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_057",
+      "source": "わ、私ですか！？　わかりました！\nプロデューサー、任せてくださいっ！",
+      "target": "M-Me?! Got it!\nProducer, leave it to me!",
+      "status": "translated",
+      "source_hash": 2106764050,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_058",
+      "source": "キラキラ……こんなにきれいな衣装が着れるなんて。\n……えへへへ、ステージ、頑張らなくっちゃ！",
+      "target": "So sparkly… To wear such a pretty costume.\n…Ehehehe, I've gotta do my best on stage!",
+      "status": "translated",
+      "source_hash": 3245667699,
+      "speaker": "やよい"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_059",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_060",
+      "source": "伊織、お願いするよ",
+      "target": "Iori, please.",
+      "status": "translated",
+      "source_hash": 2022175010,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_061",
+      "source": "大事な衣装の試着に、伊織ちゃんを選ぶなんて……\nアンタも分かってるじゃない",
+      "target": "Picking Iori-chan to fit such a big costume…\nLooks like you actually get it.",
+      "status": "translated",
+      "source_hash": 2112216740,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_062",
+      "source": "きれいなドレス……こ、これまでの私たちの集大成\nなんだから、このクオリティは、当たり前よね！",
+      "target": "What a gorgeous dress… As the culmination\nof our work, this quality is a given!",
+      "status": "translated",
+      "source_hash": 2757762008,
+      "speaker": "伊織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_063",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_064",
+      "source": "真、頼むよ",
+      "target": "Makoto, please.",
+      "status": "translated",
+      "source_hash": 1184525036,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_065",
+      "source": "はい！　へへっ！\nボクだったらいいな～って、思ってました！",
+      "target": "Yes! Hehe!\nI was secretly hoping you'd pick me～!",
+      "status": "translated",
+      "source_hash": 3848450035,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_066",
+      "source": "こんな、お姫様みたいなドレスが着られるなんて……\nボク、ボク……めちゃくちゃ頑張りますっ！！！",
+      "target": "To wear a princess-like dress like this…\nI-I'll… give it everything I've got!!!",
+      "status": "translated",
+      "source_hash": 266469193,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_067",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_068",
+      "source": "雪歩、着てくれるかな",
+      "target": "Yukiho, would you try it on?",
+      "status": "translated",
+      "source_hash": 634339873,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_069",
+      "source": "ひぇ……私ですか～？　１２月の衣装、試着……。\nうぅ……大役ですぅ……",
+      "target": "Eek… Me～? Fitting the December costume…\nUuu… That's such a huge responsibility…",
+      "status": "translated",
+      "source_hash": 507930384,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_070",
+      "source": "わぁ……雪がドレスになったみたいで……すっごく\nきれい……！　えへへ、気持ちが盛り上がりますね",
+      "target": "Whoa… It's like snow turned into a dress…\nSo pretty! Ehehe, I'm really getting excited.",
+      "status": "translated",
+      "source_hash": 3640864237,
+      "speaker": "雪歩"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_071",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_072",
+      "source": "律子、いいかな？",
+      "target": "Ritsuko, is that okay?",
+      "status": "translated",
+      "source_hash": 1350425107,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_073",
+      "source": "ええ、大事なステージの衣装です。少し緊張しますが\n……しっかりチェックしないとですね！",
+      "target": "Yes, it's for a vital stage. A bit\nnerve-wracking, so I'll inspect it closely!",
+      "status": "translated",
+      "source_hash": 1417976058,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_074",
+      "source": "どこも問題ありません。この衣装でステージに立つ\n私たちは……絶対に最高のステージを披露しますよ！",
+      "target": "Not a single flaw. Standing on stage in these,\nwe're guaranteed to put on our finest show ever!",
+      "status": "translated",
+      "source_hash": 1150461604,
+      "speaker": "律子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_075",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_076",
+      "source": "あずささん、お願いします",
+      "target": "Azusa-san, please.",
+      "status": "translated",
+      "source_hash": 705288215,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_077",
+      "source": "まぁ、私ですか？　大事なステージの衣装を\n確認できるなんて……とっても嬉しいです♪",
+      "target": "Oh my, me? Checking the costume for such a big\nstage… I'm really happy♪",
+      "status": "translated",
+      "source_hash": 95384530,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_078",
+      "source": "とってもきれいですね～♪　ふふ……なんだか少し、\nウェディングドレ……あ、いえ、なんでもありません",
+      "target": "It's so pretty～♪ Fufu… Somehow it feels a bit\nlike a wedding dre—oh, never mind, it's nothing.",
+      "status": "translated",
+      "source_hash": 3334374348,
+      "speaker": "あずさ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_079",
+      "source": "気に入ってくれてよかったです。\n本番までに全員分用意しておきますね",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2493059115,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_080",
+      "source": "亜美、頼んだ",
+      "target": "Ami, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 2380310862,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_081",
+      "source": "ここ一番って時に、亜美を指名する……\nそんな兄ちゃんの期待に応えてしんぜよ～！",
+      "target": "Picking Ami when it really counts… I'll\nanswer Nii-chan's expectations with flair～!",
+      "status": "translated",
+      "source_hash": 993162681,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_082",
+      "source": "兄ちゃん！　このドレス、びっくりゴージャスだね！\n絶対ステージが、盛り上がっちゃうよ～♪",
+      "target": "Nii-chan! This dress is shockingly gorgeous!\nThe stage is totally gonna blow the roof off～♪",
+      "status": "translated",
+      "source_hash": 2669474183,
+      "speaker": "亜美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_083",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_084",
+      "source": "真美、頼むぞ",
+      "target": "Mami, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 3805966192,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_085",
+      "source": "兄ちゃんの頼みなら、真美はヒトハダも\nフタハダも脱いであげても～……いいよっ☆",
+      "target": "If Nii-chan's asking, Mami'll go the extra\nmile—or even two extra miles～… for you☆",
+      "status": "translated",
+      "source_hash": 1087728113,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_086",
+      "source": "わぁーっ！　キラキラで、ひらひらで、さいっこーの\n衣装じゃんかー！　兄ちゃんやるね！　さすがだよ！",
+      "target": "Whoa! All sparkly and frilly—it's the best\ncostume ever! Nice going, Nii-chan! You rock!",
+      "status": "translated",
+      "source_hash": 279343927,
+      "speaker": "真美"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_087",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_088",
+      "source": "未来、よろしく頼むよ",
+      "target": "Mirai, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 4059178972,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_089",
+      "source": "はいっ！　大事なステージの衣装ですよね！\n私に任せてくださいっ！",
+      "target": "Yes! The costume for our big stage, right?\nLeave it to me!",
+      "status": "translated",
+      "source_hash": 3813410653,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_090",
+      "source": "わぁ～きれいなドレス……プロデューサーさん、\n私、今すぐ、ステージに立ちたくなっちゃいました！",
+      "target": "Whoa～ What a pretty dress… Producer-san,\nI want to get up on stage right this second!",
+      "status": "translated",
+      "source_hash": 3108986345,
+      "speaker": "未来"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_091",
+      "source": "今すぐは無理だけど、気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "Not right now, but I'm glad you like it.\nI'll have them ready before the show.",
+      "status": "translated",
+      "source_hash": 44824924,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_092",
+      "source": "静香、着てみてくれるか？",
+      "target": "Shizuka, would you try it on?",
+      "status": "translated",
+      "source_hash": 1327817521,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_093",
+      "source": "こ、こんな大事な衣装を私が、ですか……！？\nわかりました……精一杯、務めさせていただきます！",
+      "target": "M-Me, for such an important costume…?!\nUnderstood… I'll do my absolute best!",
+      "status": "translated",
+      "source_hash": 3176779793,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_094",
+      "source": "まるで夢みたいにきれいな色……こんなに素敵な\n衣装を用意してもらえて、光栄です……！",
+      "target": "Colors as lovely as a dream… It's an honor\nto be given such a wonderful costume…!",
+      "status": "translated",
+      "source_hash": 3391957782,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_095",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_096",
+      "source": "翼、お願いするよ",
+      "target": "Tsubasa, please.",
+      "status": "translated",
+      "source_hash": 2585109971,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_097",
+      "source": "わぁ、いいんですか～？\n衣装の試着、目いっぱい楽しんじゃいまーす♪",
+      "target": "Whoa, really～?\nI'm gonna enjoy this fitting to the fullest～♪",
+      "status": "translated",
+      "source_hash": 558613714,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_098",
+      "source": "真っ白できれ～♪　プロデューサーさん、これって\n実は……ウェディングドレスだったりしませんかー？",
+      "target": "Pure white and pretty～♪ Producer-san, could this\nactually be… a wedding dress by any chance～?",
+      "status": "translated",
+      "source_hash": 816813365,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_099",
+      "source": "え！？　そ、そんなことは……ないぞ！\n本番までに全員分用意しておくからな",
+      "target": "Huh?! N-No, it's definitely… not! I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 3509974751,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_100",
+      "source": "紬、着てもらえるかな",
+      "target": "Tsumugi, could you try it on?",
+      "status": "translated",
+      "source_hash": 705679951,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_101",
+      "source": "わ、私がですか……！？　わかりました……！　\n大事なお衣装ですから……しっかり挑みます！",
+      "target": "M-Me…?! Understood…!\nIt's a vital outfit, so… I'll give it my all!",
+      "status": "translated",
+      "source_hash": 2354207402,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_102",
+      "source": "なんてきれいな……本番では、この素敵なお衣装に\n恥じない振る舞いができるといいのですが……",
+      "target": "How lovely… I only hope I can carry myself\nin a way worthy of this fine outfit on stage…",
+      "status": "translated",
+      "source_hash": 2118318872,
+      "speaker": "紬"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_103",
+      "source": "今までレッスンしてきたんだから、大丈夫だよ。\n本番までに全員分用意しておくからな",
+      "target": "After all those Lessons, you'll be fine.\nI'll have them ready for everyone by showtime.",
+      "status": "translated",
+      "source_hash": 3909837871,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_104",
+      "source": "歌織さん、いいですか？",
+      "target": "Kaori-san, is that okay?",
+      "status": "translated",
+      "source_hash": 831296786,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_105",
+      "source": "はい。大切なステージの大切な衣装……。\n私が試着させてもらえるなんて、光栄です",
+      "target": "An important outfit for a vital stage…\nI'm honored you're letting me try it on.",
+      "status": "translated",
+      "source_hash": 411411735,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_106",
+      "source": "様々な思い出や、想いが浮かんできますね……。\n本番では、最高のハーモニーをお届けしましょうね",
+      "target": "So many memories and feelings come to mind…\nLet's deliver our finest harmony on stage!",
+      "status": "translated",
+      "source_hash": 733904432,
+      "speaker": "歌織"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_107",
+      "source": "はい！　衣装、気に入ってくれてよかったです。\n本番までに全員分用意しておきますね",
+      "target": "Yes! I'm glad you like the costume. I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1279002607,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_108",
+      "source": "蘭子、お願いするよ",
+      "target": "Ranko, please.",
+      "status": "translated",
+      "source_hash": 2377700439,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_109",
+      "source": "高鳴る我が鼓動を聞け！\n選ばれし聖衣で、飛翔する刻が来たわ！",
+      "target": "Hear my pounding heartbeat! The hour to\ntake flight in the chosen raiment is nigh!",
+      "status": "translated",
+      "source_hash": 4222635330,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_110",
+      "source": "（嬉しくて胸がはちきれそう……！　大事な衣装の\n試着ができるなんて、空をも飛べそうです！）",
+      "target": "(My heart's bursting with joy…! Trying on\nthis costume makes me feel like I can fly!)",
+      "status": "translated",
+      "source_hash": 2561564931,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_111",
+      "source": "これがクリスタルの囁き……プリズムの導き……！\n共に最後の舞台を照らしてみせよう！",
+      "target": "The crystal's whisper… the prism's guide!\nTogether, we shall light our final stage!",
+      "status": "translated",
+      "source_hash": 3853875694,
+      "speaker": "蘭子"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_112",
+      "source": "（キラキラ輝いてて、素敵です！\n一緒にステージを照らせるように頑張ります！）",
+      "target": "(It sparkles so much—it's lovely! I'll do my\nbest to light up the stage with everyone!)",
+      "status": "translated",
+      "source_hash": 2400068747,
+      "speaker": "蘭子ログ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_113",
+      "source": "気に入ったみたいだな。\n本番までに全員分用意しておくからな",
+      "target": "Looks like you're a fan. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 1913299835,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_114",
+      "source": "杏、頼む",
+      "target": "Anzu, please.",
+      "status": "translated",
+      "source_hash": 3785931485,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_115",
+      "source": "ここで杏を選ぶとは思わなかったなー。\n選ばれたからには、衣装のお披露目、頑張るよ～",
+      "target": "Didn't think you'd pick Anzu here～ Since I'm\nup, I'll do my best showing off the outfit～",
+      "status": "translated",
+      "source_hash": 2824172507,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_116",
+      "source": "おお～さすがに気合いが入るね～。\nま、これで今日の仕事は終わったようなもんだね",
+      "target": "Ooh～ Even I'm getting fired up here～ Well,\nthat pretty much wraps up today's work, right?",
+      "status": "translated",
+      "source_hash": 950965048,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_117",
+      "source": "こらこら、終わってないぞ！\n本番までに全員分用意しておくからな",
+      "target": "Hey now, we're not done yet! I'll have\nthem ready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2749342099,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_118",
+      "source": "美嘉、試着を頼んだ！",
+      "target": "Mika, please try it on!",
+      "status": "translated",
+      "source_hash": 71642632,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_119",
+      "source": "オッケー★　こんな大事な衣装の試着ができるなんて\nはりきっちゃうに決まってるじゃん♪",
+      "target": "Okay★ Getting to try on such a big costume,\nof course I'm gonna give it everything I've got♪",
+      "status": "translated",
+      "source_hash": 3266553962,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_120",
+      "source": "サイコーのステージにサイコーの衣装……！\nプロデューサーが揃えてくれたんだよね、ありがと！",
+      "target": "The best costume for the best stage…!\nProducer, you put this together for us—thanks!",
+      "status": "translated",
+      "source_hash": 3375326553,
+      "speaker": "美嘉"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_121",
+      "source": "ここまで来られたのは、みんなの力だよ。\n本番までに全員分用意しておくからな",
+      "target": "We only got this far thanks to all of you.\nI'll have them ready before the show.",
+      "status": "translated",
+      "source_hash": 528796724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_122",
+      "source": "菜々、お願いしていいか？",
+      "target": "Nana, could I ask you?",
+      "status": "translated",
+      "source_hash": 2326547388,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_123",
+      "source": "はい、もちろんですっ！\nナナ、立派にモデルを務めてみせますね♪",
+      "target": "Yes, of course!\nNana will be an amazing model for you♪",
+      "status": "translated",
+      "source_hash": 3692859143,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_124",
+      "source": "こんなにきれいな衣装が着られるなんて……ウサミン\nパワーが溢れて、ステージに立ちたくなります～っ☆",
+      "target": "Wearing such a gorgeous costume… Usamin Power\nis overflowing—I wanna get on stage right now☆",
+      "status": "translated",
+      "source_hash": 935299794,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_125",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_126",
+      "source": "きらり、着てみないか？",
+      "target": "Kirari, want to try it on?",
+      "status": "translated",
+      "source_hash": 590139431,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_127",
+      "source": "にょわー！　大事な衣装の試着なんてドッキドキ☆\nきらりん、頑張りましゅ！　びしぃ☆",
+      "target": "Nyowa! Fitting such a big costume has my\nheart racing☆ Kirarin's on it! *Salute*☆",
+      "status": "translated",
+      "source_hash": 1651873650,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_128",
+      "source": "キラキラのドレス……うれすぃ♪　きゃわいくって、\nきゅんきゅんして、ハピハピになっちゃうよぉ～☆",
+      "target": "A sparkly dress… I'm so happy♪ It's so\ncute, it makes my heart go all hapihapi～☆",
+      "status": "translated",
+      "source_hash": 3847543493,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_129",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_130",
+      "source": "甜花、お願いするよ",
+      "target": "Tenka, please.",
+      "status": "translated",
+      "source_hash": 2671121358,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_131",
+      "source": "大事な衣装のお披露目……\n責任重大……て、甜花、頑張る……！",
+      "target": "Showing off such an important costume… Big\nresponsibility… T-Tenka will do her best…!",
+      "status": "translated",
+      "source_hash": 3473564878,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_132",
+      "source": "にへへ……\nこの衣装、とっても……きれい……！",
+      "target": "Nihehe…\nThis costume is… so… pretty…!",
+      "status": "translated",
+      "source_hash": 2650922301,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_133",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_134",
+      "source": "咲耶、着てみてくれるかな？",
+      "target": "Sakuya, would you try it on?",
+      "status": "translated",
+      "source_hash": 3333476071,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_135",
+      "source": "もちろん、任せてもらえるなんて嬉しいな。\n衣装に負けないよう、しっかり着こなしてみせるよ",
+      "target": "Of course, I'm honored you'd trust me with it.\nI'll wear it well enough to match its beauty.",
+      "status": "translated",
+      "source_hash": 2230447570,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_136",
+      "source": "氷の輝きを形にしたようで美しいね。\n早くステージに立ちたいと思わせてくれる衣装だ",
+      "target": "Beautiful, like the radiance of ice given form.\nAn outfit that makes you yearn for the stage.",
+      "status": "translated",
+      "source_hash": 1376172308,
+      "speaker": "咲耶"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_137",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_138",
+      "source": "果穂、お願いするよ",
+      "target": "Kaho, please.",
+      "status": "translated",
+      "source_hash": 233938023,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_139",
+      "source": "はいっ！　大事なステージの、大切な衣装なので……\nモデル役、がんばりますっ！",
+      "target": "Yes! It's an important costume for a big\nstage… so I'll do my best as the model!",
+      "status": "translated",
+      "source_hash": 3316685630,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_140",
+      "source": "わあっ！　氷のお姫様みたいで\nスッゴくスーッゴくきれいですっ！",
+      "target": "Whoa! It's like an ice princess—\nsuuuper, duuuper pretty!",
+      "status": "translated",
+      "source_hash": 3499023905,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_141",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_142",
+      "source": "甘奈、お願いするよ",
+      "target": "Amana, please.",
+      "status": "translated",
+      "source_hash": 2527903453,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_143",
+      "source": "大舞台の衣装だよね。\n緊張するけど……試着できるの、嬉しい",
+      "target": "It's for the big stage, right?\nI'm nervous, but… happy I get to try it on.",
+      "status": "translated",
+      "source_hash": 1411104190,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_144",
+      "source": "わぁっ！　すっごく綺麗！　　\nこれを着てたら緊張、どっかいっちゃいそう",
+      "target": "Whoa! It's super gorgeous! Wearing this\nmakes all my nerves melt right away.",
+      "status": "translated",
+      "source_hash": 407453090,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_145",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_146",
+      "source": "凛世、着てみてくれないか？",
+      "target": "Rinze, would you try it on?",
+      "status": "translated",
+      "source_hash": 2921472244,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_147",
+      "source": "はい……大事な衣装……\n身が……引き締まります……",
+      "target": "Yes… Such an important costume…\nIt steels… my heart…",
+      "status": "translated",
+      "source_hash": 211524875,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_148",
+      "source": "星のきらめき……氷の輝きのような……\n素晴らしい衣装……",
+      "target": "Like starlight… and gleaming ice…\nA truly marvelous costume…",
+      "status": "translated",
+      "source_hash": 3405800774,
+      "speaker": "凛世"
+    },
+    {
+      "namespace": "CML_idolchr_costume",
+      "key": "Costume_01_12_00_149",
+      "source": "気に入ってくれてよかったよ。\n本番までに全員分用意しておくからな",
+      "target": "I'm glad you like it. I'll have them\nready for everyone before the show.",
+      "status": "translated",
+      "source_hash": 2946893774,
+      "speaker": "Ｐ"
+    }
+  ]
+}

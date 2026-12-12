@@ -1,0 +1,4804 @@
+{
+  "schema_version": 1,
+  "category": "sns_idol_contact_chr_0403",
+  "description": "Extracted from UE4 SNS DataTable idol_contact_chr_0403 (533 rows).",
+  "entries": [
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_001",
+      "source": "よろしくお願いします！",
+      "target": "Nice to meet you!",
+      "status": "translated",
+      "source_hash": 1455982253,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_001_0001",
+      "source": "プロデューサーさん、お疲れ様です！\n小宮果穂です<img id=\"emoji_00\"/>",
+      "target": "Great work today, Producer-san!\nI'm Kaho Komiya!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 820422748,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_001_0002",
+      "source": "これから、プロジェクトルミナスで\nお世話になります！",
+      "target": "I'm counting on you in\nProject LUMINOUS from now on!",
+      "status": "translated",
+      "source_hash": 2628370730,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_001_0003",
+      "source": "ルミナスのみなさんは、スゴく\nカッコよくて、キラキラしてて……",
+      "target": "Everyone in LUMINOUS is so\ncool and super sparkly…",
+      "status": "translated",
+      "source_hash": 258665433,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_001_0004",
+      "source": "たくさんの素敵なせんぱいたちと一緒に\nお仕事ができるの、夢みたいです<img id=\"emoji_05\"/>",
+      "target": "Getting to work with so many amazing\nseniors feels like a dream!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1986923574,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_001_0005",
+      "source": "みなさんと笑顔でステージに\n立てるように、いっぱいがんばります<img id=\"emoji_00\"/>",
+      "target": "I'll do my very best so I can stand\non stage smiling with everyone!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3968173339,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_002",
+      "source": "アイドルヒーロールミナスです！",
+      "target": "Idol Hero LUMINOUS!",
+      "status": "translated",
+      "source_hash": 3824961912,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0001",
+      "source": "お花見でみなさんとたくさんたーっくさん\nお話しできました！　楽しかったです<img id=\"emoji_00\"/>",
+      "target": "I got to talk tons and tons with everyone\nat flower viewing! It was so much fun!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3135322048,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0002",
+      "source": "お腹がいっぱいになったあとは、\nみなさんとヒーローごっこをしました！",
+      "target": "After our tummies were full,\nwe all played heroes together!",
+      "status": "translated",
+      "source_hash": 1467719095,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0003",
+      "source": "アイドルヒーロールミナスの前に、\nおそろしい敵がやってくるんです……！",
+      "target": "A terrifying enemy appeared right in\nfront of Idol Hero LUMINOUS…!",
+      "status": "translated",
+      "source_hash": 3397524879,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0004",
+      "source": "その名も悪の組織のボス、ハルカです<img id=\"emoji_01\"/>\nま王のつえで、ヒーローを苦しめてきます<img id=\"emoji_04\"/>",
+      "target": "Her name was Haruka, boss of the\nevil group!<img id=\"emoji_01\"/> She tormented us with\nher Demon King Staff!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 338550162,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0005",
+      "source": "スッゴく強かったけど、\nあたしたちには協力技があります！",
+      "target": "She was super duper strong, but\nwe have our combo attack!",
+      "status": "translated",
+      "source_hash": 3814438187,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0006",
+      "source": "７人の心を合わせて放つ、\n『ルミナスレインボーショット』です<img id=\"emoji_01\"/>",
+      "target": "With all seven hearts united, we fired\nthe \"LUMINOUS Rainbow Shot\"!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2564871743,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0007",
+      "source": "みなさんとの協力技でハルカをたおし、\n世界の平和を守ることができました<img id=\"emoji_00\"/>",
+      "target": "We defeated Haruka with our combo attack\nand protected world peace!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 86795787,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_002_0008",
+      "source": "みなさんとやったヒーローごっこ。\nとってもとっても楽しかったです<img id=\"emoji_01\"/>",
+      "target": "Playing heroes with everyone was\nso, so, SO much fun!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3576242006,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_003",
+      "source": "菜々さんとヒーロー！",
+      "target": "Nana-san and Heroes!",
+      "status": "translated",
+      "source_hash": 2297197849,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_003_0001",
+      "source": "今日は、カラオケに連れていってくれて\nありがとうございました！",
+      "target": "Thank you so much for taking us\nto karaoke today!",
+      "status": "translated",
+      "source_hash": 1526106781,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_003_0002",
+      "source": "ジャスティスⅤの歌をみなさんと歌えて\nスッゴくうれしかったです！",
+      "target": "Singing the Justice V song with everyone\nmade me super duper happy!",
+      "status": "translated",
+      "source_hash": 3171921676,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_003_0003",
+      "source": "菜々さんは、ヒーローソングを\nいーっぱい知ってるんです！",
+      "target": "Nana-san knows a whole ton\nof hero songs!",
+      "status": "translated",
+      "source_hash": 945889092,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_003_0004",
+      "source": "初めて聞くヒーローソングも\n歌ってました<img id=\"emoji_00\"/>",
+      "target": "She even sang hero songs\nI'd never heard before!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1308318774,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_003_0005",
+      "source": "きっとあたしが知らないヒーローのことも、\nたくさん知ってるんだと思います<img id=\"emoji_05\"/>",
+      "target": "I bet she knows lots of heroes\nthat I don't even know yet!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1416378435,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_003_0006",
+      "source": "今度、菜々さんとヒーローについて\nたくさんお話ししたいです<img id=\"emoji_00\"/>",
+      "target": "Next time, I want to talk with Nana-san\nall about heroes!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 963024554,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_004",
+      "source": "詩花さん、優しかったです！",
+      "target": "Shika-san Was So Kind!",
+      "status": "translated",
+      "source_hash": 2350061245,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_004_0001",
+      "source": "ルミナスのレッスンを一緒にやってくれたり\nアドバイスをくれたり",
+      "target": "She joined our LUMINOUS lesson\nand gave us advice too.",
+      "status": "translated",
+      "source_hash": 3986961282,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_004_0002",
+      "source": "詩花さんって\nスッゴく素敵なお姉さんだなって思います<img id=\"emoji_05\"/>",
+      "target": "I think Shika-san is a super\nwonderful big sister!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2456711727,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_004_0003",
+      "source": "詩花さんが教えてくれると、\nみなさんが笑顔になるんです<img id=\"emoji_00\"/>",
+      "target": "Whenever Shika-san teaches us,\neveryone starts smiling!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2556627838,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_004_0004",
+      "source": "特訓が終わったあとは、詩花さんと\n美嘉さんと、事務所でおしゃべりしました",
+      "target": "After special training, I chatted at the\noffice with Shika-san and Mika-san.",
+      "status": "translated",
+      "source_hash": 1156684771,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_004_0005",
+      "source": "詩花さんと美嘉さんは『ばえ』とか\n『ばず』のことをお話ししていました<img id=\"emoji_00\"/>",
+      "target": "Shika-san and Mika-san were talking\nabout \"aesthetic\" and \"going viral\"!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3242645672,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_004_0006",
+      "source": "あたしも、『ばえ』と『ばず』のこと\n勉強したほうがいいでしょうか！？",
+      "target": "Should I study \"aesthetic\" and\n\"going viral\" too?!",
+      "status": "translated",
+      "source_hash": 1449271675,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_005",
+      "source": "ライバル、です！",
+      "target": "We're Rivals!",
+      "status": "translated",
+      "source_hash": 3921198138,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_005_0001",
+      "source": "プロデューサーさん！\nライブお疲れ様でした<img id=\"emoji_00\"/>",
+      "target": "Producer-san!\nGreat work at the Live!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 538629037,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_005_0002",
+      "source": "オーディションも生放送ライブも\n大成功でスッゴくうれしいです！",
+      "target": "Both the Audition and the broadcast Live\nwere huge successes! I'm so happy!",
+      "status": "translated",
+      "source_hash": 4125070208,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_005_0003",
+      "source": "ライブは家族みんなも見てくれてて、\nよかったよって言ってくれました<img id=\"emoji_05\"/>",
+      "target": "My whole family watched the Live and\ntold me I did a great job!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 610670218,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_005_0004",
+      "source": "あと、詩花さんがいるディアマントと\n戦うことになって、びっくりしました",
+      "target": "Also, I was surprised we're going to\ncompete against Shika-san's Diamant.",
+      "status": "translated",
+      "source_hash": 3043308308,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_005_0005",
+      "source": "これからはライバルってことですよね？",
+      "target": "That means we're rivals now, right?",
+      "status": "translated",
+      "source_hash": 1101322121,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_005_0006",
+      "source": "ライバルは\n『せっさたくま』して強くなります",
+      "target": "Rivals get stronger by pushing\neach other to improve!",
+      "status": "translated",
+      "source_hash": 3794404162,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_005_0007",
+      "source": "あたし、詩花さんたちと『せっさたくま』\nできるように、がんばります<img id=\"emoji_01\"/>",
+      "target": "I'll work hard so Shika-san's team and\nI can push each other to improve!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3771276458,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_006",
+      "source": "みんなで走りました！",
+      "target": "We All Ran Together!",
+      "status": "translated",
+      "source_hash": 592814648,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0001",
+      "source": "今日は外で走れて、\nスッゴく気持ちよかったです！",
+      "target": "Running outside today felt\nsuper duper refreshing!",
+      "status": "translated",
+      "source_hash": 3413134602,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0002",
+      "source": "いっぱい走って、\nパワーアップした気がします！",
+      "target": "I ran so much that I feel like\nI powered up!",
+      "status": "translated",
+      "source_hash": 952060967,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0003",
+      "source": "響さんと春香さんは\n全然息切れしなくて、カッコよかったです！",
+      "target": "Hibiki-san and Haruka-san didn't even\nget out of breath! They were so cool!",
+      "status": "translated",
+      "source_hash": 36811857,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0004",
+      "source": "仲間で集まって特訓をするの、\nなんだかヒーローみたいだなって思います<img id=\"emoji_00\"/>",
+      "target": "Doing special training with teammates\nfeels just like being heroes!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3914413392,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0005",
+      "source": "ジャスティスⅤに\n夕日に向かって走る回があるんです！",
+      "target": "There's an episode of Justice V where\nthey run toward the sunset!",
+      "status": "translated",
+      "source_hash": 1656357772,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0006",
+      "source": "夕日じゃなくて白い雲だったけど、\n同じことができてうれしかったです<img id=\"emoji_05\"/>",
+      "target": "It was white clouds instead of a sunset,\nbut I was happy to do the same thing!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 428951873,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0007",
+      "source": "走ったあとは、響さんが遊んでくれました！\nスッゴく楽しかったです<img id=\"emoji_01\"/>",
+      "target": "After our run, Hibiki-san played with me!\nIt was super duper fun!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2353833893,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_006_0008",
+      "source": "今度は夕日に向かって走りたいです！",
+      "target": "Next time, I want to\nrun toward the sunset!",
+      "status": "translated",
+      "source_hash": 339788614,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_007",
+      "source": "あたしも、キラキラしたいです！",
+      "target": "I Want to Sparkle Too!",
+      "status": "translated",
+      "source_hash": 541769028,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_007_0001",
+      "source": "ディアマントのみなさん、\nスッゴくスッゴくキラキラしてました<img id=\"emoji_00\"/>",
+      "target": "Everyone in Diamant was sparkling\nso, so brightly!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3016734644,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_007_0002",
+      "source": "あたしもあんなふうに\nカッコよくステージに立ちたいです<img id=\"emoji_00\"/>",
+      "target": "I want to stand on stage looking\nthat cool too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3782660332,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_007_0003",
+      "source": "あたしには、\nまだまだできないことがたくさんあります",
+      "target": "There are still lots of things\nI can't do yet.",
+      "status": "translated",
+      "source_hash": 418732059,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_007_0004",
+      "source": "すぐに詩花さんたちみたいにはなれません\nでも、あきらめません！",
+      "target": "I can't become like Shika-san and the\nothers right away, but I won't give up!",
+      "status": "translated",
+      "source_hash": 2144439875,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_007_0005",
+      "source": "『絶対にあきらめるな！\n必ずチャンスはくる！』",
+      "target": "\"Never give up!\nYour chance will definitely come!\"",
+      "status": "translated",
+      "source_hash": 1358029521,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_007_0006",
+      "source": "好きなヒーローのセリフです<img id=\"emoji_05\"/>",
+      "target": "That's a line from my favorite hero!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3226682471,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_007_0007",
+      "source": "この言葉を胸に\n明日からもっともっとがんばります",
+      "target": "With those words in my heart,\nI'll work even harder starting tomorrow!",
+      "status": "translated",
+      "source_hash": 256983455,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_008",
+      "source": "ルミナスライトブルー！",
+      "target": "LUMINOUS Light Blue!",
+      "status": "translated",
+      "source_hash": 3005388371,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_008_0001",
+      "source": "今日はみなさんと海に行けて、\nスッゴく楽しかったです！",
+      "target": "Going to the beach with everyone today\nwas super duper fun!",
+      "status": "translated",
+      "source_hash": 4272289046,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_008_0002",
+      "source": "あたしと翼さんが乗ってるうきわを、\n響さんがひっぱってくれて",
+      "target": "Hibiki-san pulled the swim ring that\nTsubasa-san and I were riding on,",
+      "status": "translated",
+      "source_hash": 3361951518,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_008_0003",
+      "source": "スゴいスピードで、ぐーんって、\n進んでいったんです<img id=\"emoji_01\"/>",
+      "target": "and we zoomed forward at\nan amazing speed!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1521225353,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_008_0004",
+      "source": "オレンジのボールがういてるところまで、\nすぐに行けちゃいました<img id=\"emoji_05\"/>",
+      "target": "We made it all the way to the floating\norange buoys in no time!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2309880404,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_008_0005",
+      "source": "響さん、泳ぐのがとっても速くて\nさすがルミナスライトブルーです<img id=\"emoji_00\"/>",
+      "target": "Hibiki-san swims so fast—just what\nyou'd expect from LUMINOUS Light Blue!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 11062323,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_008_0006",
+      "source": "響さんみたいに泳げたらいいなって\n思いました<img id=\"emoji_01\"/>",
+      "target": "I thought it'd be awesome if I could\nswim like Hibiki-san!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2775624168,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_008_0007",
+      "source": "今度、響さんに泳ぎ方を教えてください！\nってお願いしてみます！",
+      "target": "Next time, I'll ask Hibiki-san,\n\"Please teach me how to swim!\"",
+      "status": "translated",
+      "source_hash": 4092732672,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_009",
+      "source": "サインの特訓！",
+      "target": "Autograph Training!",
+      "status": "translated",
+      "source_hash": 1737236866,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0001",
+      "source": "今日のサイン会、お客さんが待ってるって\n思ったら、スッゴくドキドキしました<img id=\"emoji_04\"/>",
+      "target": "When I thought about fans waiting at the\nsigning today, my heart pounded so fast!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1312216960,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0002",
+      "source": "春香さんたちは全然そうじゃなくて\nすらすらサインを書いててスゴかったです<img id=\"emoji_00\"/>",
+      "target": "Haruka-san and the others weren't nervous\nat all—they signed so smoothly!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3251412158,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0003",
+      "source": "ファンのみなさんと、\nお話もいっぱいしてました<img id=\"emoji_05\"/>",
+      "target": "They chatted tons with all the fans too!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1096664082,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0004",
+      "source": "あたしはきんちょうで\nちょっと失敗しちゃいました……",
+      "target": "I got so nervous that I messed up\na little bit…",
+      "status": "translated",
+      "source_hash": 1511694277,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0005",
+      "source": "でも、ファンのみなさんとお話しできるから\nサイン会は好きです！",
+      "target": "Still, I love autograph signings because\nI get to talk with all the fans!",
+      "status": "translated",
+      "source_hash": 1922007152,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0006",
+      "source": "みなさんの笑顔が、\nあたしにパワーをくれるんです！",
+      "target": "Everyone's smiles give me\nso much power!",
+      "status": "translated",
+      "source_hash": 4178711318,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0007",
+      "source": "次はもっともっとパワーアップして、\nファンのみなさんに会いたいです<img id=\"emoji_05\"/>",
+      "target": "Next time, I want to power up even more\nbefore I meet the fans again!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2024457764,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_009_0008",
+      "source": "まずは、お話ししながらサインを書けるように\n特訓したいと思います<img id=\"emoji_01\"/>",
+      "target": "First, I'll do special training to sign\nmy name while chatting!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1323276378,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_010",
+      "source": "色んなおばけがいました！",
+      "target": "So Many Ghosts!",
+      "status": "translated",
+      "source_hash": 417698084,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_010_0001",
+      "source": "ハロウィンイベント、たくさんの人が\n来てくれてうれしかったです<img id=\"emoji_00\"/>",
+      "target": "I was so happy that so many people came\nto the Halloween event!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3117605853,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_010_0002",
+      "source": "色んなイベントの準備もあって、\nいそがしかったんですけど……",
+      "target": "We were busy getting ready for all\nsorts of events, too, but…",
+      "status": "translated",
+      "source_hash": 133722636,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_010_0003",
+      "source": "来てくれた人が笑ってくれたので、\nがんばってよかったです！",
+      "target": "Seeing everyone who came smile made\nall that hard work totally worth it!",
+      "status": "translated",
+      "source_hash": 2027364045,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_010_0004",
+      "source": "そういえば、蘭子さんが言ってた\nドッペルゲンガーってなんなんでしょうか<img id=\"emoji_02\"/>",
+      "target": "By the way, what's a \"doppelganger\"\nthat Ranko-san was talking about?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1847306394,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_010_0005",
+      "source": "ドッペルゲンガー\nなんだか音の感じがこわそうです……",
+      "target": "Doppelganger…\nEven the sound of it seems scary…",
+      "status": "translated",
+      "source_hash": 3481791894,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_010_0006",
+      "source": "もしかして、怪人のことでしょうか<img id=\"emoji_00\"/><img id=\"emoji_02\"/>",
+      "target": "Could it be some kind of monster?!<img id=\"emoji_00\"/><img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1280322966,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_010_0007",
+      "source": "怪人なら、みなさんを守るために\nたおさないといけません<img id=\"emoji_01\"/>",
+      "target": "If it's a monster, I have to defeat it\nto protect everyone!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3351480135,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_011",
+      "source": "ルミナスは、やっぱりスゴいです！",
+      "target": "LUMINOUS Is So Amazing!",
+      "status": "translated",
+      "source_hash": 177380486,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_011_0001",
+      "source": "今日のステージ、ファンのみなさんが\nいつもよりもっと笑顔だった気がします！",
+      "target": "I feel like the fans were smiling even\nbigger than usual at today's show!",
+      "status": "translated",
+      "source_hash": 3974177551,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_011_0002",
+      "source": "きっと、歌やダンスが\n今までで一番よかったからだと思います！",
+      "target": "I bet it's because our song and\ndance were the best they've ever been!",
+      "status": "translated",
+      "source_hash": 61503720,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_011_0003",
+      "source": "なんだか、ルミナスのみなさんと\n協力技を出したみたいでした<img id=\"emoji_01\"/>",
+      "target": "It felt just like pulling off a combo\nattack with everyone in LUMINOUS!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2434191393,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_011_0004",
+      "source": "あたしもスッゴくスッゴく楽しくて\n笑顔になっちゃいました！",
+      "target": "I had so, so much fun that I couldn't\nstop smiling either!",
+      "status": "translated",
+      "source_hash": 1306287347,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_011_0005",
+      "source": "でも、戦いはこれで終わりじゃありません！",
+      "target": "But the battle isn't over yet!",
+      "status": "translated",
+      "source_hash": 3022576457,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_011_0006",
+      "source": "番組みたいに、エンディングが流れたり\nお話が終わったりしないので……",
+      "target": "Unlike a TV show, no ending theme plays\nand the story doesn't stop here…",
+      "status": "translated",
+      "source_hash": 3874036636,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_011_0007",
+      "source": "ディアマントのみなさんに負けないように、\n今までよりも、レッスンがんばります<img id=\"emoji_01\"/>",
+      "target": "So we won't lose to Diamant, I'll work\neven harder at every lesson!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2166771762,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_012",
+      "source": "クリスマス、きれいでした！",
+      "target": "Christmas Was So Pretty!",
+      "status": "translated",
+      "source_hash": 2004432891,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_012_0001",
+      "source": "クリスマスパーティーを開いてくれて、\nありがとうございました！",
+      "target": "Thank you so much for throwing\nthe Christmas party!",
+      "status": "translated",
+      "source_hash": 497571631,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_012_0002",
+      "source": "事務所がキラキラしてて\n会場にいるだけでワクワクしました<img id=\"emoji_05\"/>",
+      "target": "The office was so sparkly that just\nbeing there got me super excited!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 543931981,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_012_0003",
+      "source": "ごはんもおかしも\n全部とっても美味しかったです<img id=\"emoji_00\"/>",
+      "target": "All the food and sweets were\nsuper duper delicious!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1448154181,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_012_0004",
+      "source": "それに響さんや菜々さんたちと、\nヒーローのお話もいっぱいしちゃいました<img id=\"emoji_00\"/>",
+      "target": "Plus, I got to talk tons about heroes\nwith Hibiki-san, Nana-san, and everyone!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 151283827,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_012_0005",
+      "source": "スッゴく楽しかったので……家に帰ったら、\nちょっぴりさびしくなっちゃいました<img id=\"emoji_04\"/>",
+      "target": "It was so much fun that when I got home,\nI felt a tiny bit lonely…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 822717826,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_012_0006",
+      "source": "それで、プロデューサーさんに\nメッセージを送っちゃいました……",
+      "target": "So I ended up sending you a message,\nProducer-san…",
+      "status": "translated",
+      "source_hash": 467890212,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_012_0007",
+      "source": "プロデューサーさんも、さびしくなったら、\nあたしにメッセージを送ってください！",
+      "target": "Producer-san, if you ever feel lonely,\nplease send me a message too!",
+      "status": "translated",
+      "source_hash": 2713486066,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_013",
+      "source": "協力技、さくれつ！　です！",
+      "target": "Combo Attack Unleashed!",
+      "status": "translated",
+      "source_hash": 3344388808,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0001",
+      "source": "プロデューサーさん<img id=\"emoji_00\"/>　最後のステージ、\nスッゴくスッゴく楽しかったです<img id=\"emoji_01\"/>",
+      "target": "Producer-san!<img id=\"emoji_00\"/> The final stage was\nso, so, SO much fun!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3032230675,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0002",
+      "source": "ライブに来てくれたたくさんの人が、\n笑顔になってくれて……",
+      "target": "So many people who came to the Live\nwere smiling from ear to ear…",
+      "status": "translated",
+      "source_hash": 710259196,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0003",
+      "source": "ルミナスの協力技が、ビシーッて\n決まった感じがしました！",
+      "target": "It felt like LUMINOUS's combo attack\nlanded with a total direct hit!",
+      "status": "translated",
+      "source_hash": 2132146286,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0004",
+      "source": "ルミナスのみなさんは、\n本当に、スゴくて、カッコいいです<img id=\"emoji_05\"/>",
+      "target": "Everyone in LUMINOUS is truly\namazing and super cool!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 413269098,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0005",
+      "source": "だから、みなさんとのパフォーマンスが\nもうできないのは、スゴくさびしいです……",
+      "target": "So it makes me really sad that we can't\nperform together anymore…",
+      "status": "translated",
+      "source_hash": 29459510,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0006",
+      "source": "でも、ヒーロー番組には\n続編や劇場版があります！",
+      "target": "But hero shows always get\nsequels and movies!",
+      "status": "translated",
+      "source_hash": 489580807,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0007",
+      "source": "だからきっと、ルミナスも、\n『続き』がありますよね！",
+      "target": "So I'm sure LUMINOUS will have\na \"continuation\" too, right?!",
+      "status": "translated",
+      "source_hash": 2357833433,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_013_0008",
+      "source": "そのときのために、\nあたし、今よりもっと強くなります<img id=\"emoji_00\"/>",
+      "target": "I'll get even stronger than I am now\nfor when that day comes!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 619102576,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_014",
+      "source": "仲間を助けるのがヒーローです！",
+      "target": "Heroes Help Their Friends!",
+      "status": "translated",
+      "source_hash": 2168070964,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0001",
+      "source": "今日のライブ、とってもとっても\nとーってもすごかったです！",
+      "target": "Today's Live was so, so,\nSOOO incredible!",
+      "status": "translated",
+      "source_hash": 3574533867,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0002",
+      "source": "今まで戦ったライバルと力を合わせて、\n一緒にステージへ立つ……",
+      "target": "Joining forces with rivals we fought\nbefore to stand on stage together…",
+      "status": "translated",
+      "source_hash": 844984952,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0003",
+      "source": "今まで見てきたヒーローみたいに\n熱い展開でした！",
+      "target": "It was an awesome plot twist just like\nthe heroes I've always watched!",
+      "status": "translated",
+      "source_hash": 2919341152,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0004",
+      "source": "今日のステージも、ルミナスで過ごした\n１年も、あたしには夢みたいです<img id=\"emoji_05\"/>",
+      "target": "Today's show and my whole year in\nLUMINOUS feel like a dream!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3156779142,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0005",
+      "source": "プロデューサーさん、今日のステージを\n作ってくれて、ありがとうございます<img id=\"emoji_00\"/>",
+      "target": "Producer-san, thank you for giving us\nsuch an amazing show today!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3895779838,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0006",
+      "source": "ルミナスは終わっちゃいますけど、\nプロデューサーさんはあたしの司令官です<img id=\"emoji_00\"/>",
+      "target": "LUMINOUS may be ending, Producer-san,\nbut you're still my Commander!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1804460679,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0007",
+      "source": "司令官に何かあったら、\nあたしがかけつけます<img id=\"emoji_00\"/>",
+      "target": "If anything happens to my Commander,\nI'll come rushing right over!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2723870385,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_014_0008",
+      "source": "だから、\n困ったらあたしのことを呼んでください！",
+      "target": "So whenever you're in trouble,\nplease call for me!",
+      "status": "translated",
+      "source_hash": 1256206620,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_015",
+      "source": "ヒーローは、カッコいいんです！",
+      "target": "Heroes Are So Cool!",
+      "status": "translated",
+      "source_hash": 1164104418,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_015_0001",
+      "source": "プロデューサーさんにあたしのヒーローの\n気持ち、伝わってよかったです<img id=\"emoji_00\"/>",
+      "target": "I'm so glad my feelings about heroes\ngot through to you, Producer-san!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2516616460,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_015_0002",
+      "source": "ヒーローは色んなことを教えてくれます",
+      "target": "Heroes teach us all kinds of things.",
+      "status": "translated",
+      "source_hash": 396048955,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_015_0003",
+      "source": "なにがあっても\n最後まであきらめちゃダメだってこと<img id=\"emoji_00\"/>",
+      "target": "Like how you must never give up until\nthe very end, no matter what!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3419137240,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_015_0004",
+      "source": "仲間を守るためには、\n勇気も必要なこと<img id=\"emoji_00\"/>",
+      "target": "And how you need courage to\nprotect your friends!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1570763029,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_015_0005",
+      "source": "そうしたら、正義は必ず勝つんです！",
+      "target": "If you do that, justice will always win!",
+      "status": "translated",
+      "source_hash": 3039365202,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_015_0006",
+      "source": "がんばるヒーローは、\nみんなを笑顔にしてくれて、スゴいんです！",
+      "target": "Hard-working heroes make everyone smile,\nand that's what makes them amazing!",
+      "status": "translated",
+      "source_hash": 2823631088,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_015_0007",
+      "source": "だからあたしも、ヒーローみたいに、\nみんなを笑顔にできたらなって思います！",
+      "target": "So I want to make everyone smile just\nlike a hero does!",
+      "status": "translated",
+      "source_hash": 1624525988,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_016",
+      "source": "司令官、カッコいいです！",
+      "target": "Commander, You're So Cool!",
+      "status": "translated",
+      "source_hash": 2752461275,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0001",
+      "source": "お疲れ様です、司令官！\n今日はダンスのレッスンをしました！",
+      "target": "Great work today, Commander!\nI did a Dance lesson today!",
+      "status": "translated",
+      "source_hash": 685292998,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0002",
+      "source": "っていう報告です！\n報告は大事です！",
+      "target": "That's my report!\nReporting in is super important!",
+      "status": "translated",
+      "source_hash": 3130899423,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0003",
+      "source": "プロデューサーさんに、司令官になるって\n言ってもらえて、うれしかったです<img id=\"emoji_00\"/>",
+      "target": "I was so happy when you said you'd be\nmy Commander, Producer-san!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1207025953,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0004",
+      "source": "それに、ルミナスのみなさんがヒーロー\nっていうのも、スゴいです！",
+      "target": "And everyone in LUMINOUS being heroes\nis super awesome too!",
+      "status": "translated",
+      "source_hash": 2185484133,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0005",
+      "source": "今まで出てきたヒーローが集まって\n活やくする、劇場版みたいです！",
+      "target": "It's just like a movie where all the\nprevious heroes team up to save the day!",
+      "status": "translated",
+      "source_hash": 668676584,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0006",
+      "source": "劇場版はいつもより大変なことが\n起きて、大ピンチになるんですけど",
+      "target": "In movies, even bigger trouble happens\nand everyone's in a huge pinch, but…",
+      "status": "translated",
+      "source_hash": 1838568860,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0007",
+      "source": "みんなで力を合わせて乗りこえるんです！",
+      "target": "Everyone combines their strength to\novercome it!",
+      "status": "translated",
+      "source_hash": 3937732593,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_016_0008",
+      "source": "だからあたしも、\nみなさんと一緒にがんばります<img id=\"emoji_00\"/>",
+      "target": "So I'll do my very best together\nwith everyone too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 361268750,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_017",
+      "source": "『ごくい』、わかりました！",
+      "target": "I Learned the \"Secret\"!",
+      "status": "translated",
+      "source_hash": 562753211,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_017_0001",
+      "source": "ドッジボールのごくい、教えてくれて\nありがとうございました<img id=\"emoji_00\"/>",
+      "target": "Thank you for teaching me the secret\nto dodgeball!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4100780114,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_017_0002",
+      "source": "プロデューサーさんは、ドッジボールにも\nくわしいんですね。スゴいです<img id=\"emoji_05\"/>",
+      "target": "You know a lot about dodgeball too,\nProducer-san! That's amazing!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3791246888,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_017_0003",
+      "source": "次に学校で練習するとき、\nみんなにも、ごくいを伝えておきます！",
+      "target": "Next time we practice at school,\nI'll share the secret with everyone!",
+      "status": "translated",
+      "source_hash": 1125374142,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_017_0004",
+      "source": "それで、みんなと気持ちをひとつにして、\n協力技を完成させるんです！",
+      "target": "Then we'll unite our hearts and\ncomplete our combo attack!",
+      "status": "translated",
+      "source_hash": 3007210175,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_017_0005",
+      "source": "そうやってヒーローみたいに特訓したら、\n絶対に勝てますよね！",
+      "target": "If we do special training like heroes,\nwe're guaranteed to win, right?!",
+      "status": "translated",
+      "source_hash": 1794273765,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_017_0006",
+      "source": "あたし、次のドッジボール大会、\nがんばります<img id=\"emoji_00\"/>",
+      "target": "I'll give it my all at the next\ndodgeball tournament!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1148405807,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_017_0007",
+      "source": "だから、プロデューサーさんも\nおうえんよろしくお願いします<img id=\"emoji_00\"/><img id=\"emoji_00\"/>",
+      "target": "So please cheer us on too,\nProducer-san!<img id=\"emoji_00\"/><img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1953934332,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_018",
+      "source": "一緒に食べられてよかったです！",
+      "target": "So Glad We Ate Together!",
+      "status": "translated",
+      "source_hash": 2646853257,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_018_0001",
+      "source": "こんばんは！　今日食べたおかし\nスッゴく美味しかったです！",
+      "target": "Good evening! The snacks we ate today\nwere super duper delicious!",
+      "status": "translated",
+      "source_hash": 524817175,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_018_0002",
+      "source": "あたし、食べるまでどんな味がするの\nかなってドキドキしてたんです！",
+      "target": "My heart was pounding wondering what\nthey'd taste like before I tried them!",
+      "status": "translated",
+      "source_hash": 578676802,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_018_0003",
+      "source": "プロデューサーさんはどうでしたか？",
+      "target": "How were they for you, Producer-san?",
+      "status": "translated",
+      "source_hash": 6241143,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_018_0004",
+      "source": "本当にたくさんあって、\nどれにしようかスゴくなやんじゃいました",
+      "target": "There were so many of them that I had\na really hard time picking!",
+      "status": "translated",
+      "source_hash": 1363445226,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_018_0005",
+      "source": "真っ赤なおせんべいみたいなのとか、\n真っ赤な水？　に入ったおかしとか……",
+      "target": "Like the bright red rice cracker thing,\nand the snack in bright red water…?",
+      "status": "translated",
+      "source_hash": 42329649,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_018_0006",
+      "source": "みんな、レッドみたいに\nピカピカしてました！",
+      "target": "They were all shiny and bright\njust like Red!",
+      "status": "translated",
+      "source_hash": 4067198785,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_018_0007",
+      "source": "また今度、\n一緒にお買い物に行ってください！",
+      "target": "Please go shopping with me again\nsometime!",
+      "status": "translated",
+      "source_hash": 1180322527,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_019",
+      "source": "海外デビュー、スゴいです！",
+      "target": "Overseas Debut Is Amazing!",
+      "status": "translated",
+      "source_hash": 2439328556,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_019_0001",
+      "source": "プロデューサーさん、聞いてください<img id=\"emoji_00\"/>",
+      "target": "Producer-san, listen to this!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 995516080,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_019_0002",
+      "source": "お母さんたちと、\nもし海外デビューしたらって話をしました",
+      "target": "I talked with Mom and Dad about what\nit'd be like if I debuted overseas.",
+      "status": "translated",
+      "source_hash": 855089208,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_019_0003",
+      "source": "そしたら、お父さんがアメリカの人が\n歌ってるＣＤを貸してくれました！",
+      "target": "Then Dad lent me a CD with songs sung\nby people from America!",
+      "status": "translated",
+      "source_hash": 463369002,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_019_0004",
+      "source": "英語で歌詞の意味は分からなかったけど\nスゴくかっこいい曲でした！",
+      "target": "It was in English so I didn't get the\nlyrics, but the songs were super cool!",
+      "status": "translated",
+      "source_hash": 110943092,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_019_0005",
+      "source": "何回も聞いてたら、あたしも\n歌いたくなっちゃいました",
+      "target": "After listening to it over and over,\nI started wanting to sing it too!",
+      "status": "translated",
+      "source_hash": 86930553,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_019_0006",
+      "source": "だからあたし、もっともっと英語のこと、\n勉強してみます<img id=\"emoji_00\"/>",
+      "target": "So I'm going to study English\neven harder!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2089014310,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_019_0007",
+      "source": "プロデューサーさん、よかったら、\n今度英語でお話をさせてください！",
+      "target": "Producer-san, if it's okay, please\ntalk with me in English next time!",
+      "status": "translated",
+      "source_hash": 3495579210,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_020",
+      "source": "ヒーローショー、楽しみです！",
+      "target": "Excited for a Hero Show!",
+      "status": "translated",
+      "source_hash": 3082037218,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_020_0001",
+      "source": "ヒーローショーのお仕事を探してくれるの、\nスッゴくスッゴくうれしいです！",
+      "target": "I'm so, so happy you're going to look\nfor a hero show job for me!",
+      "status": "translated",
+      "source_hash": 596204143,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_020_0002",
+      "source": "プロデューサーさんは、ヒーローショーを\n見たことってありますか？",
+      "target": "Have you ever seen a hero show,\nProducer-san?",
+      "status": "translated",
+      "source_hash": 3099272528,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_020_0003",
+      "source": "ＴＶの中のヒーローが\n本当に目の前にいるみたいなんです！",
+      "target": "It's like the heroes from TV are\nreally right there in front of you!",
+      "status": "translated",
+      "source_hash": 2055411942,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_020_0004",
+      "source": "いつ見てもわくわくして、\nたくさんおうえんしちゃいます！",
+      "target": "Every time I watch, I get super excited\nand cheer my heart out!",
+      "status": "translated",
+      "source_hash": 2086317705,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_020_0005",
+      "source": "こわい敵が出てきたら、泣いちゃう子も\nいるんですけど……",
+      "target": "Some kids cry when the scary bad guys\ncome out, though…",
+      "status": "translated",
+      "source_hash": 1406858290,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_020_0006",
+      "source": "ヒーローがカッコよく助けてくれるから、\n最後はみんな笑顔になれるんです！",
+      "target": "The heroes swoop in and save them, so\neveryone's smiling in the end!",
+      "status": "translated",
+      "source_hash": 1678539820,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_020_0007",
+      "source": "あたしも、みんなを笑顔にする\nお手伝いができたらなって思います<img id=\"emoji_05\"/>",
+      "target": "I hope I can help make everyone\nsmile like that too!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3083463822,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_021",
+      "source": "ごめんなさい<img id=\"emoji_00\"/>",
+      "target": "I'm Sorry!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4249759286,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0001",
+      "source": "ファイナルジャッジ光線じゅうの\n使い方を言い忘れてました<img id=\"emoji_00\"/>",
+      "target": "I forgot to tell you how to use the\nFinal Judge Ray Gun!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 498787007,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0002",
+      "source": "知らないと\nいざというときに困っちゃいますよね！",
+      "target": "If you don't know, you'll be in trouble\nwhen an emergency happens!",
+      "status": "translated",
+      "source_hash": 3672397852,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0003",
+      "source": "まず、正義の赤とか、冷静の青とか、\nジャッジメントディスクが７枚あるんです！",
+      "target": "First, there are 7 Judgment Discs, like\nRed of Justice and Blue of Calm!",
+      "status": "translated",
+      "source_hash": 3584231620,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0004",
+      "source": "ディスクを光線じゅうにセットすると、\nパワーがチャージされるので",
+      "target": "When you load a disc into the ray gun,\nit charges up with power, so…",
+      "status": "translated",
+      "source_hash": 342827483,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0005",
+      "source": "『プルオーバー<img id=\"emoji_00\"/>』って言いながら\n引き金を引いてください！",
+      "target": "Shout \"Pull Over!<img id=\"emoji_00\"/>\" while you\npull the trigger!",
+      "status": "translated",
+      "source_hash": 161508394,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0006",
+      "source": "そのあと、『ジャッジメント<img id=\"emoji_01\"/>』って声と\n一緒に、光線が発射されます<img id=\"emoji_00\"/><img id=\"emoji_00\"/>",
+      "target": "Then a voice yells \"Judgment!<img id=\"emoji_01\"/>\" and\nthe beam fires right out!<img id=\"emoji_00\"/><img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2371801464,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0007",
+      "source": "これでプロデューサーさんも、\n使い方が分かったと思います！",
+      "target": "Now I'm sure you know how to use it,\nProducer-san!",
+      "status": "translated",
+      "source_hash": 37587845,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_021_0008",
+      "source": "ふたりで世界の平和をまもりましょう<img id=\"emoji_01\"/>",
+      "target": "Let's protect world peace together!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2574155322,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_022",
+      "source": "牛乳が好きになれますように",
+      "target": "Hoping I'll Like Milk!",
+      "status": "translated",
+      "source_hash": 3894308353,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_022_0001",
+      "source": "プロデューサーさん！　報告です！",
+      "target": "Producer-san! I have a report!",
+      "status": "translated",
+      "source_hash": 2766439615,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_022_0002",
+      "source": "あのあと事務所で、未来さんと\n牛乳にチャレンジしてみました",
+      "target": "After that, I took on the milk challenge\nwith Mirai-san at the office.",
+      "status": "translated",
+      "source_hash": 4100902614,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_022_0003",
+      "source": "未来さんのスゴい技を、\n試してみたんですけど……",
+      "target": "I tried out Mirai-san's amazing\ntechnique, but…",
+      "status": "translated",
+      "source_hash": 1127402415,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_022_0004",
+      "source": "やっぱり、においが気になりました……",
+      "target": "The smell still bothered me…",
+      "status": "translated",
+      "source_hash": 55032937,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_022_0005",
+      "source": "きっと、あたしはまだあの技を、\n習得できてないんだと思います！",
+      "target": "I bet I just haven't mastered that\ntechnique yet!",
+      "status": "translated",
+      "source_hash": 929518112,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_022_0006",
+      "source": "そのことを未来さんに話したら、\n技の『ごくい』も教えてもらいました<img id=\"emoji_00\"/>",
+      "target": "When I told Mirai-san, she taught me\nthe \"secret\" to the technique too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3378527139,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_022_0007",
+      "source": "今特訓中です<img id=\"emoji_01\"/>\n次こそ牛乳を美味しく飲んでみせます！",
+      "target": "I'm doing special training now!<img id=\"emoji_01\"/>\nNext time I'll drink milk and love it!",
+      "status": "translated",
+      "source_hash": 457700304,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_023",
+      "source": "休けいの特訓も、楽しかったです！",
+      "target": "Break Training Was Fun!",
+      "status": "translated",
+      "source_hash": 2122840077,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_023_0001",
+      "source": "司令官<img id=\"emoji_00\"/>\n小宮果穂、休けいの特訓が終わりました<img id=\"emoji_00\"/>",
+      "target": "Commander!<img id=\"emoji_00\"/> Kaho Komiya, finished\nwith break-time training!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2109048255,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_023_0002",
+      "source": "なんだかスッゴくすっきりした感じです<img id=\"emoji_05\"/>",
+      "target": "I feel super duper refreshed now!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3395397093,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_023_0003",
+      "source": "プロデューサーさんが休けいの特訓のことを\n教えてくれたおかげです<img id=\"emoji_00\"/>",
+      "target": "It's all thanks to you teaching me about\nbreak-time training, Producer-san!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2166586487,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_023_0004",
+      "source": "『キミの元気で、みんなを助けることが\nできる！』って、ヒーローも言ってました<img id=\"emoji_05\"/>",
+      "target": "\"Your energy can save everyone!\"\nA hero said that too!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4047597914,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_023_0005",
+      "source": "あたしの元気でだれかを助けられたら\nいいなって思います！",
+      "target": "I hope my energy can help\nsave someone too!",
+      "status": "translated",
+      "source_hash": 562733345,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_023_0006",
+      "source": "それで、家でもう一回、ヒーローの\n特訓中のシーンを見てたんですけど……",
+      "target": "So I rewatched a hero special training\nscene at home, and…",
+      "status": "translated",
+      "source_hash": 156456642,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_023_0007",
+      "source": "次に特訓をするときは、おっきい丸太とか、\nタイヤとかがあった方がいいんでしょうか？",
+      "target": "Next time we train, should we have\na giant log or a tire or something?",
+      "status": "translated",
+      "source_hash": 547216967,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_024",
+      "source": "『努力は、人をかがやかせる！』",
+      "target": "\"Effort Makes You Shine!\"",
+      "status": "translated",
+      "source_hash": 1516210245,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_024_0001",
+      "source": "プロデューサーさんはやっぱり、\n毎日特訓をしてるんですね<img id=\"emoji_00\"/>",
+      "target": "I knew it—you do special training\nevery day too, Producer-san!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1440137508,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_024_0002",
+      "source": "運を持ってるのに、毎日努力も\nしてるなんて、スゴいです<img id=\"emoji_01\"/>",
+      "target": "You're already lucky, and you still\nwork hard every day! That's amazing!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3558448120,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_024_0003",
+      "source": "ルミナスのみなさんも、\n毎日たくさん特訓をしてます<img id=\"emoji_00\"/>",
+      "target": "Everyone in LUMINOUS does lots of\nspecial training every day too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2850537896,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_024_0004",
+      "source": "だからみなさん、\nいつもスッゴくカッコいいんですね<img id=\"emoji_05\"/>",
+      "target": "That's why they're always\nsuper duper cool!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3146913848,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_024_0005",
+      "source": "あたしも、そんな素敵な大人に\nなれたらいいなって思いました(*^▽^*)",
+      "target": "I hope I can grow up into a wonderful\nadult like them too! (^▽^)",
+      "status": "translated",
+      "source_hash": 2266587336,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_024_0006",
+      "source": "もっともっと特訓して、\n早くみなさんに追いつきます！",
+      "target": "I'll train even harder and catch up\nto everyone super fast!",
+      "status": "translated",
+      "source_hash": 1743254216,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_025",
+      "source": "『敗者は、明日の勝者だ！』",
+      "target": "\"Lose Today, Win Next!\"",
+      "status": "translated",
+      "source_hash": 1341566384,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_025_0001",
+      "source": "プロデューサーさん！　たくさん話を\n聞いてくれて、ありがとうございました！",
+      "target": "Producer-san! Thank you so much for\nlistening to me go on and on!",
+      "status": "translated",
+      "source_hash": 2352848661,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_025_0002",
+      "source": "ヒーローも負けちゃうことがあります。\nでもそのあとの特訓で、もっと強くなります",
+      "target": "Even heroes lose sometimes. But they\ntrain afterward and get even stronger!",
+      "status": "translated",
+      "source_hash": 4002985585,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_025_0003",
+      "source": "アイドルも同じだったんですね……",
+      "target": "Idols are the same way…",
+      "status": "translated",
+      "source_hash": 631600125,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_025_0004",
+      "source": "負けちゃって、スゴく悲しくても……\nきっとそれから、強くなれるんですよね<img id=\"emoji_00\"/>",
+      "target": "Even if losing makes me super sad…\nI'm sure I can grow stronger from it!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 80811090,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_025_0005",
+      "source": "そのことに気づかなかったら、あたし、\nどうしたらいいか、わからないままでした",
+      "target": "If I hadn't realized that, I wouldn't\nhave known what to do at all.",
+      "status": "translated",
+      "source_hash": 1486810765,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_025_0006",
+      "source": "だからプロデューサーさんに、\n教えてもらえてよかったです<img id=\"emoji_05\"/>",
+      "target": "So I'm really glad you taught me,\nProducer-san!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2870843958,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_025_0007",
+      "source": "本当に、ありがとうございました！",
+      "target": "Thank you so, so much!",
+      "status": "translated",
+      "source_hash": 3602430062,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_026",
+      "source": "仲間って、やっぱりスゴいです<img id=\"emoji_01\"/>",
+      "target": "Teammates Are Amazing!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1301631141,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_026_0001",
+      "source": "あたし、気づいたことがあるんです！",
+      "target": "I noticed something!",
+      "status": "translated",
+      "source_hash": 1221524686,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_026_0002",
+      "source": "プロデューサーさんとルミナスのみなさんと\n出会って、いっぱいびっくりしてるって<img id=\"emoji_00\"/>",
+      "target": "Since meeting you, Producer-san, and\nLUMINOUS, I've been surprised so much!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2778605927,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_026_0003",
+      "source": "みなさんとレッスンしてると、いつのまにか\nできることが増えてるんです！",
+      "target": "When I do a lesson with everyone, I can\nsuddenly do more before I even know it!",
+      "status": "translated",
+      "source_hash": 74329137,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_026_0004",
+      "source": "他にもいろんなびっくりがあって、でも、\nどれもスゴく素敵なびっくりなんです<img id=\"emoji_05\"/>",
+      "target": "There are lots of other surprises too,\nand every single one is wonderful!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3880781185,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_026_0005",
+      "source": "プロジェクトルミナスに入れて\nよかったなって思います！",
+      "target": "I'm so glad I got to join\nProject LUMINOUS!",
+      "status": "translated",
+      "source_hash": 2860600593,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_026_0006",
+      "source": "あたしはみんなを笑顔にできる\nヒーローアイドルを目指してるけど……",
+      "target": "I'm aiming to be a hero idol who can\nmake everyone smile, and…",
+      "status": "translated",
+      "source_hash": 1991504762,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_026_0007",
+      "source": "プロデューサーさんは、そんなあたしを\n笑顔にしてくれるヒーローです<img id=\"emoji_01\"/>",
+      "target": "Producer-san, you're the hero who\nmakes me smile!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1703937632,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_027",
+      "source": "スリーレッド集結、です！",
+      "target": "Three Reds Assembled!",
+      "status": "translated",
+      "source_hash": 4281240674,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_027_0001",
+      "source": "スッゴくうれしいことがありました<img id=\"emoji_01\"/>\n春香さんと未来さんと、お話できたんです！",
+      "target": "Something super happy happened!<img id=\"emoji_01\"/> I got\nto talk with Haruka-san and Mirai-san!",
+      "status": "translated",
+      "source_hash": 311705039,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_027_0002",
+      "source": "春香さんは、あこがれのキラキラに\n向かって進んでる感じでした<img id=\"emoji_05\"/>",
+      "target": "Haruka-san feels like she's charging\ntoward the sparkle she admires!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1303636670,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_027_0003",
+      "source": "未来さんは、キラキラするのに\nたくさんレッスンする感じです<img id=\"emoji_05\"/>",
+      "target": "Mirai-san feels like she does tons of\nlessons so she can sparkle!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3647563212,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_027_0004",
+      "source": "春香さんも未来さんもレッドみたいで\nやっぱりカッコいいなって思いました<img id=\"emoji_00\"/>",
+      "target": "Both Haruka-san and Mirai-san are just\nlike Red—so cool!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 401992314,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_027_0005",
+      "source": "あたしもレッドみたいにカッコよくなって\nスリーレッドユニットを組んでみたいです！",
+      "target": "I want to get cool like Red too and\nform a Three Reds unit someday!",
+      "status": "translated",
+      "source_hash": 33211558,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_028",
+      "source": "ルミナスのヒーロー番組！",
+      "target": "A LUMINOUS Hero Show!",
+      "status": "translated",
+      "source_hash": 2227506825,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_028_0001",
+      "source": "ヒーローとアイドルが似てるって、\n言ってもらえてうれしかったです！",
+      "target": "I was so happy when you said heroes\nand idols are alike!",
+      "status": "translated",
+      "source_hash": 2137453262,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_028_0002",
+      "source": "あたし、ルミナスのみなさんは、\nヒーローみたいだなって思ってるんです<img id=\"emoji_00\"/>",
+      "target": "I really think everyone in LUMINOUS\nis just like a team of heroes!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2552087155,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_028_0003",
+      "source": "ルミナスのみなさんが出る、\nヒーロー番組があれば見てみたいです！",
+      "target": "If there were a hero show starring\nLUMINOUS, I'd love to watch it!",
+      "status": "translated",
+      "source_hash": 2743029549,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_028_0004",
+      "source": "春香さんはピンチにかけつけてくれて、\n未来さんは大事な場面でボタンをおして……",
+      "target": "Haruka-san rushes in during a pinch,\nand Mirai-san hits the big button…",
+      "status": "translated",
+      "source_hash": 4190394540,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_028_0005",
+      "source": "カッコよくなりそうですよね！　いつか、\n本当にできたらいいなって思います！",
+      "target": "Doesn't that sound super cool?!\nI hope we can really do it someday!",
+      "status": "translated",
+      "source_hash": 2880286012,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_029",
+      "source": "バッジそうちゃくです！",
+      "target": "Badge Equipped!",
+      "status": "translated",
+      "source_hash": 4236650329,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_029_0001",
+      "source": "プロデューサーさーん<img id=\"emoji_00\"/>\nバッジ、ありがとうございました<img id=\"emoji_01\"/>",
+      "target": "Producer-saaan!<img id=\"emoji_00\"/>\nThank you so much for the badge!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2183221926,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_029_0002",
+      "source": "ジャスティスⅤが全員並んでて、\nスッゴくカッコいいです<img id=\"emoji_05\"/>",
+      "target": "All of Justice V lined up together\nlooks super duper cool!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3772306458,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_029_0003",
+      "source": "家に帰って、どこにつけようかなって\n考えたんですけど……",
+      "target": "When I got home, I thought about\nwhere to pin it, but…",
+      "status": "translated",
+      "source_hash": 1920162322,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_029_0004",
+      "source": "迷っちゃって、部屋にかざっています！",
+      "target": "I couldn't decide, so I'm displaying\nit in my room for now!",
+      "status": "translated",
+      "source_hash": 629138173,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_029_0005",
+      "source": "つける場所が決まったら、\n写真を送りますね！",
+      "target": "Once I pick where to put it,\nI'll send you a picture!",
+      "status": "translated",
+      "source_hash": 2645346795,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_030",
+      "source": "マメ丸といぬ美ちゃん！",
+      "target": "Mamemaru and Inumi-chan!",
+      "status": "translated",
+      "source_hash": 3652868262,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_030_0001",
+      "source": "聞いてください！　あのあと、響さんと\n事務所で会ったんです！",
+      "target": "Listen to this! After that, I ran into\nHibiki-san at the office!",
+      "status": "translated",
+      "source_hash": 1934133047,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_030_0002",
+      "source": "それで、マメ丸の写真を見せたら、響さんも\nいぬ美ちゃんの写真を見せてくれました",
+      "target": "When I showed her Mamemaru's photo,\nHibiki-san showed me Inumi-chan's too!",
+      "status": "translated",
+      "source_hash": 1960223708,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_030_0003",
+      "source": "あたしとマメ丸にいぬ美ちゃんを\n会わせたいって、響さんが言ってくれて",
+      "target": "Hibiki-san said she wants Inumi-chan\nto meet me and Mamemaru, so…",
+      "status": "translated",
+      "source_hash": 1506052694,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_030_0004",
+      "source": "今度、一緒に公園で\n遊ぶことになりました<img id=\"emoji_00\"/>",
+      "target": "We're going to play together at the\npark next time!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4269481657,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_030_0005",
+      "source": "あたしもマメ丸も、響さんといぬ美ちゃんと\n遊べるの、スッゴく楽しみです<img id=\"emoji_05\"/>",
+      "target": "Both Mamemaru and I can't wait to play\nwith Hibiki-san and Inumi-chan!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 980950003,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_031",
+      "source": "コツコツ、やってみます！",
+      "target": "I'll Take It Step by Step!",
+      "status": "translated",
+      "source_hash": 402730757,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_031_0001",
+      "source": "あたしのスピードで成長していけばいいって\n言ってくれて、ありがとうございました！",
+      "target": "Thank you for telling me it's okay\nto grow at my own pace!",
+      "status": "translated",
+      "source_hash": 92470311,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_031_0002",
+      "source": "ルミナスのみなさんがスッゴく素敵だから\nもっとがんばらなきゃって思ったんです",
+      "target": "Everyone in LUMINOUS is so wonderful,\nI thought I had to push way harder.",
+      "status": "translated",
+      "source_hash": 1370910267,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_031_0003",
+      "source": "だけど、ちょっとずつがんばれば\nいいんだってわかって、ほっとしました！",
+      "target": "Hearing it's okay to work hard little\nby little made me feel so relieved!",
+      "status": "translated",
+      "source_hash": 1941122446,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_031_0004",
+      "source": "無茶じゃない努力をいっぱいして、\nヒーローアイドルを目指し続けます！",
+      "target": "I'll work hard without overdoing it\nand keep aiming to be a hero idol!",
+      "status": "translated",
+      "source_hash": 3577327772,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_031_0005",
+      "source": "だからプロデューサーさん、\nこれからもよろしくお願いします<img id=\"emoji_01\"/>",
+      "target": "So I'll keep counting on you,\nProducer-san!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3756978519,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_032",
+      "source": "あたしらしさ！",
+      "target": "Being Myself!",
+      "status": "translated",
+      "source_hash": 710500955,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_032_0001",
+      "source": "今日のお仕事も、プロデューサーさんが\nいてくれて、よかったなって思いました！",
+      "target": "I'm really glad you were there with me\nfor today's job too, Producer-san!",
+      "status": "translated",
+      "source_hash": 1555898108,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_032_0002",
+      "source": "あたしらしいところって、どんなところか、\nよくわからなかったんですけど……",
+      "target": "I didn't really understand what makes\nme \"me,\" you know, but…",
+      "status": "translated",
+      "source_hash": 2927002197,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_032_0003",
+      "source": "プロデューサーさんに言ってもらえたから、\n楽しくお仕事することができました<img id=\"emoji_03\"/>",
+      "target": "Because of what you told me, Producer-san,\nI had so much fun working!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4191871713,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_032_0004",
+      "source": "だから、一緒に仕事をした子も、\nみんなスッゴく楽しそうでした！",
+      "target": "And all the kids I worked with looked\nlike they were having a blast too!",
+      "status": "translated",
+      "source_hash": 4069133920,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_032_0005",
+      "source": "みんなを笑顔にできるなんて、\nプロデューサーさんはスゴいです<img id=\"emoji_00\"/>",
+      "target": "Being able to make everyone smile is\nso amazing, Producer-san!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2367357241,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_033",
+      "source": "色んな水着がありました！",
+      "target": "So Many Swimsuits!",
+      "status": "translated",
+      "source_hash": 3078272780,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_033_0001",
+      "source": "プロデューサーさんと一緒なら、\nどんな戦いでも勝てる気がします<img id=\"emoji_00\"/>",
+      "target": "With you, Producer-san, I feel like\nwe can win any battle!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 990160793,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_033_0002",
+      "source": "今日も、水着のさつえい、どんな風に\nなるんだろうって思ってたんですけど……",
+      "target": "I was wondering how today's swimsuit\nshoot would go, too, but…",
+      "status": "translated",
+      "source_hash": 1172231603,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_033_0003",
+      "source": "プロデューサーさんがアドバイスして\nくれて、ちゃんとお仕事できました",
+      "target": "Thanks to your advice, Producer-san,\nI was able to do my job properly!",
+      "status": "translated",
+      "source_hash": 1616910618,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_033_0004",
+      "source": "最初から最後まで、笑顔でさつえいできて\n楽しかったです<img id=\"emoji_00\"/>",
+      "target": "I smiled from start to finish during\nthe shoot—it was so much fun!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4000798721,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_033_0005",
+      "source": "もっと大きくなったら、お姉さんみたいな\n水着にもちょうせんしてみたいです！",
+      "target": "When I'm bigger, I want to try wearing\na grown-up swimsuit like the older girls!",
+      "status": "translated",
+      "source_hash": 2593360499,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_034",
+      "source": "忘れられないショーになりました！",
+      "target": "An Unforgettable Show!",
+      "status": "translated",
+      "source_hash": 902869465,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_034_0001",
+      "source": "プロデューサーさん！　どんな役がいいのか\n教えてくれて、ありがとうございました！",
+      "target": "Producer-san! Thank you for telling me\nwhat kind of role would fit best!",
+      "status": "translated",
+      "source_hash": 643709383,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_034_0002",
+      "source": "あたし、今日のヒーローショー、\nスッゴくスッゴく楽しかったです！",
+      "target": "I had so, so, SO much fun at today's\nhero show!",
+      "status": "translated",
+      "source_hash": 2194284002,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_034_0003",
+      "source": "ヤキニクマンが罠にかかったとき、レッドが\nカッコよくジャンプしてスゴかったです！",
+      "target": "When Yakinikuman fell into the trap,\nRed's cool jump was awesome!",
+      "status": "translated",
+      "source_hash": 2562569992,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_034_0004",
+      "source": "あと、亜美さんと真美さんが\nショーを見に来てくれたんです！",
+      "target": "Also, Ami-san and Mami-san came to\nwatch the show!",
+      "status": "translated",
+      "source_hash": 2456237549,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_034_0005",
+      "source": "あたしの演技すごかったよって\nほめてくれました！　うれしいです<img id=\"emoji_01\"/>",
+      "target": "They praised my acting and said it was\namazing! I'm so happy!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4287243571,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_035",
+      "source": "明日もたくさん歌いたいです！",
+      "target": "Wanna Sing Tons Tomorrow!",
+      "status": "translated",
+      "source_hash": 3418290546,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_035_0001",
+      "source": "今日も、トレーナーさんの前で\nたっくさん歌ってきました！",
+      "target": "I sang tons and tons in front of\nTrainer-san today too!",
+      "status": "translated",
+      "source_hash": 3587809175,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_035_0002",
+      "source": "前よりも高い声と低い声が出せたり、\n声を長く出し続けられるようになりました<img id=\"emoji_03\"/>",
+      "target": "I can hit higher and lower notes now,\nand hold my notes longer too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3347129303,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_035_0003",
+      "source": "これも、プロデューサーさんと\nいっぱい特訓したおかげです<img id=\"emoji_00\"/>",
+      "target": "It's all thanks to all the special\ntraining I did with you, Producer-san!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4050101789,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_036",
+      "source": "ダンスのレッスンをしてきました！",
+      "target": "I Did a Dance Lesson!",
+      "status": "translated",
+      "source_hash": 3611240470,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_036_0001",
+      "source": "今までできなかったステップが\nできるようになってたんです<img id=\"emoji_00\"/>",
+      "target": "I was able to do steps today that\nI couldn't do before!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1174046530,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_036_0002",
+      "source": "テンポに合わせてしっかりおどれました！",
+      "target": "I danced right on beat the whole time!",
+      "status": "translated",
+      "source_hash": 2992852484,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_036_0003",
+      "source": "これって、\nダンスが上手になったってことですよね！",
+      "target": "That means my dance skills\nhave improved, right?!",
+      "status": "translated",
+      "source_hash": 612002028,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_037",
+      "source": "どう見えるか、教えてください！",
+      "target": "Tell Me How I Look!",
+      "status": "translated",
+      "source_hash": 1671511836,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_037_0001",
+      "source": "最近、家族とか学校の友達に、前より\nキラキラして見えるって言われたんです！",
+      "target": "Lately my family and school friends\nsay I look sparklier than before!",
+      "status": "translated",
+      "source_hash": 3616916334,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_037_0002",
+      "source": "これって、ヒーローアイドルに\n近付けてるってことですよね……！",
+      "target": "That means I'm getting closer to\nbeing a hero idol, right…?!",
+      "status": "translated",
+      "source_hash": 2386424750,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_037_0003",
+      "source": "自分で写真をとってみました！\nプロデューサーさんはどう思いますか？",
+      "target": "I took a photo of myself!\nWhat do you think, Producer-san?",
+      "status": "translated",
+      "source_hash": 219966978,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_038",
+      "source": "レッスンのセンター！",
+      "target": "Lesson Center!",
+      "status": "translated",
+      "source_hash": 1203087920,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_038_0001",
+      "source": "あたしがレッスンのセンターをするなんて、\nドキドキしました……！",
+      "target": "Being the center for our lesson\nmade my heart pound so fast…!",
+      "status": "translated",
+      "source_hash": 1757034237,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_038_0002",
+      "source": "でも、ルミナスのみなさんがいっぱい\n助けてくれたから、楽しかったです<img id=\"emoji_05\"/>",
+      "target": "Everyone in LUMINOUS helped me out\nso much, though, so it was super fun!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2924510004,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_038_0003",
+      "source": "あたしも、みなさんみたいなアイドルに\nなれるように、レッスンがんばります<img id=\"emoji_00\"/>",
+      "target": "I'll work hard at every lesson so I can\nbe an idol like them too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4176954877,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_039",
+      "source": "お姉ちゃんでした！",
+      "target": "Just Like Big Sisters!",
+      "status": "translated",
+      "source_hash": 3907445091,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_039_0001",
+      "source": "みなさんと一緒にお仕事できて\n楽しかったです！",
+      "target": "Working together with everyone\nwas so much fun!",
+      "status": "translated",
+      "source_hash": 309242982,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_039_0002",
+      "source": "わからないことはみなさんが\nすぐ教えてくれました<img id=\"emoji_05\"/>",
+      "target": "Whenever I didn't understand something,\nthey taught me right away!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3095030070,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_039_0003",
+      "source": "スゴく優しくて、お姉ちゃんがいたら\nこんな感じなのかなって思いました<img id=\"emoji_01\"/>",
+      "target": "They're so kind—I thought, \"Maybe this\nis what having big sisters is like!\"<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 622229516,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_040",
+      "source": "初めてのセンターです！",
+      "target": "My First Time as Center!",
+      "status": "translated",
+      "source_hash": 2686613393,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_040_0001",
+      "source": "今日のステージ、\nスッゴく楽しかったです！",
+      "target": "Today's show was\nsuper duper fun!",
+      "status": "translated",
+      "source_hash": 2509195836,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_040_0002",
+      "source": "ちゃんとできたかわからないですけど、\nあたしなりにがんばってみました！",
+      "target": "I'm not sure if I did it right, but\nI gave it my very best!",
+      "status": "translated",
+      "source_hash": 1821265669,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_040_0003",
+      "source": "プロデューサーさんはどう思いましたか？\nあとで教えてください<img id=\"emoji_00\"/>",
+      "target": "What did you think, Producer-san?\nPlease tell me later!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 404099334,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_041",
+      "source": "大勝利です！",
+      "target": "Big Victory!",
+      "status": "translated",
+      "source_hash": 2915588462,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_041_0001",
+      "source": "あたし、合格って言われたとき、\nうれしくてジャンプしちゃいそうでした<img id=\"emoji_00\"/>",
+      "target": "When they said we passed, I was so\nhappy I almost jumped for joy!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3111550129,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_041_0002",
+      "source": "でも\nこれはあたしだけの勝利じゃありません！",
+      "target": "But this isn't just\nmy victory alone!",
+      "status": "translated",
+      "source_hash": 1495947404,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_041_0003",
+      "source": "ルミナスみんなの勝利です<img id=\"emoji_00\"/>",
+      "target": "It's a victory for all of LUMINOUS!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 90443148,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_042",
+      "source": "ライバルと対決！",
+      "target": "Rival Showdown!",
+      "status": "translated",
+      "source_hash": 479031524,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_042_0001",
+      "source": "フェスで勝ててうれしいです！",
+      "target": "I'm so happy we won the Fes!",
+      "status": "translated",
+      "source_hash": 1357361653,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_042_0002",
+      "source": "ヒーローは、ライバルとの\n戦いには負けられないんです！",
+      "target": "A hero can never lose in a\nshowdown against a rival!",
+      "status": "translated",
+      "source_hash": 2413228393,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_042_0003",
+      "source": "だからちょっとだけ、ヒーローアイドルに\n近づけた気がします<img id=\"emoji_00\"/>",
+      "target": "So I feel like I got a little closer\nto being a hero idol!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2370706709,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_043",
+      "source": "たんけん、楽しかったです！",
+      "target": "Exploring Was So Fun!",
+      "status": "translated",
+      "source_hash": 1093344907,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_043_0001",
+      "source": "今日のたんけん、\nスッゴく楽しかったです<img id=\"emoji_00\"/>",
+      "target": "Exploring today was\nsuper duper fun!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2553359280,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_043_0002",
+      "source": "みなさんと一緒だと、どんどん\n知らない場所が見つかっちゃいます<img id=\"emoji_05\"/>",
+      "target": "With everyone, we keep discovering\nnew places I never knew about!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2251213298,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_043_0003",
+      "source": "プロデューサーさん、あたし、\nまたみなさんとたんけんしたいです<img id=\"emoji_00\"/>",
+      "target": "Producer-san, I want to go exploring\nwith everyone again!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 675356963,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_044",
+      "source": "モードチェンジです！",
+      "target": "Mode Change!",
+      "status": "translated",
+      "source_hash": 2630791095,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_044_0001",
+      "source": "プロデューサーさん<img id=\"emoji_00\"/>　今のあたしは、\nどんな技でも使えます<img id=\"emoji_00\"/>",
+      "target": "Producer-san!<img id=\"emoji_00\"/> Right now, I can\nuse any move there is!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 225394393,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_044_0002",
+      "source": "ルミナスレッド・ファイナルフォーム<img id=\"emoji_01\"/><img id=\"emoji_01\"/>\nあたしのモードチェンジです<img id=\"emoji_05\"/>",
+      "target": "LUMINOUS Red Final Form!<img id=\"emoji_01\"/><img id=\"emoji_01\"/>\nThat's my Mode Change!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2866284496,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_044_0003",
+      "source": "これも、プロデューサーさんのおかげです<img id=\"emoji_01\"/>\n本当にありがとうございます<img id=\"emoji_01\"/><img id=\"emoji_01\"/>",
+      "target": "It's all thanks to you, Producer-san!<img id=\"emoji_01\"/>\nThank you so, so much!<img id=\"emoji_01\"/><img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3013117581,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_045",
+      "source": "マメ丸スタンプです！",
+      "target": "Mamemaru Stickers!",
+      "status": "translated",
+      "source_hash": 1698866146,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_045_0001",
+      "source": "プロデューサーさん！\nかわいいスタンプを見つけました！",
+      "target": "Producer-san!\nI found some super cute stickers!",
+      "status": "translated",
+      "source_hash": 2220243152,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_045_0002",
+      "source": "かわいくて、犬種も一緒で、なんだか\nマメ丸に似てる気がします∪･ω･∪",
+      "target": "They're cute and the same breed—\nkind of like Mamemaru! ∪･ω･∪",
+      "status": "translated",
+      "source_hash": 3851025682,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_045_0003",
+      "source": "これからたくさん使いたいです<img id=\"emoji_05\"/>",
+      "target": "I want to use them lots from now on!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 90437291,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_046",
+      "source": "マメ丸、しあわせそうでした！",
+      "target": "Mamemaru Looked So Happy!",
+      "status": "translated",
+      "source_hash": 2278206189,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_046_0001",
+      "source": "プロデューサーさん、１１月１日は\n『いぬの日』なんだそうです∪･ω･∪",
+      "target": "Producer-san, November 1st is\n\"Dog Day,\" you know! ∪･ω･∪",
+      "status": "translated",
+      "source_hash": 1711376684,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_046_0002",
+      "source": "響さんに教えてもらって、家族にも話したら\nマメ丸のご飯が、ごちそうになりました！",
+      "target": "Hibiki-san told me, and when I told my\nfamily, Mamemaru got a feast for dinner!",
+      "status": "translated",
+      "source_hash": 150228953,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_046_0003",
+      "source": "マメ丸がスッゴく喜んでくれて\nとってもかわいかったです<img id=\"emoji_07\"/>",
+      "target": "Mamemaru was super duper happy and\nlooked so adorable!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 3358322328,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_047",
+      "source": "予告も面白そうでした！",
+      "target": "The Preview Was Awesome!",
+      "status": "translated",
+      "source_hash": 1765873391,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_047_0001",
+      "source": "プロデューサーさん！　次の日曜日に、\nヒーローのスペシャル番組があるんです！",
+      "target": "Producer-san! Next Sunday, there's\ngoing to be a hero TV special!",
+      "status": "translated",
+      "source_hash": 1393754128,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_047_0002",
+      "source": "今のシリーズのヒーローと、前に出てた\nヒーローが出会うお話なんですよ<img id=\"emoji_05\"/>",
+      "target": "It's a story where the current hero\nmeets the heroes from before!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3596895242,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_047_0003",
+      "source": "スッゴく楽しみなんです！\nよかったら見てみてください<img id=\"emoji_00\"/>",
+      "target": "I'm super excited for it!\nPlease watch it if you can!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3463031570,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_048",
+      "source": "最近のプロデューサーさん",
+      "target": "Producer-san Lately",
+      "status": "translated",
+      "source_hash": 1074356495,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_048_0001",
+      "source": "はづきさんと、プロデューサーさんの\nお話をたくさんしてきました！",
+      "target": "I talked lots with Hazuki-san all\nabout you, Producer-san!",
+      "status": "translated",
+      "source_hash": 2177453342,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_048_0002",
+      "source": "はづきさんが、最近のプロデューサーさん、\nスゴくたよりになるって言ってました",
+      "target": "Hazuki-san said you've become super\nreliable lately, Producer-san!",
+      "status": "translated",
+      "source_hash": 1567866377,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_048_0003",
+      "source": "あたしも、プロデューサーさんのこと\nいっぱいたよりにしています<img id=\"emoji_00\"/>",
+      "target": "I rely on you lots and lots too,\nProducer-san!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 68137135,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_049",
+      "source": "もっともっとスゴいです！",
+      "target": "Even More Amazing!",
+      "status": "translated",
+      "source_hash": 2476610190,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_049_0001",
+      "source": "プロデューサーさん、\nなんだか前より強くなった気がします！",
+      "target": "Producer-san, I feel like you've\ngotten stronger than before!",
+      "status": "translated",
+      "source_hash": 349870116,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_049_0002",
+      "source": "もしかして、スゴい秘密特訓を\nしてるんですか……<img id=\"emoji_00\"/><img id=\"emoji_02\"/>",
+      "target": "Could it be that you're doing super\nsecret special training…?!<img id=\"emoji_00\"/><img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 423409810,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_049_0003",
+      "source": "あたしも負けていられません！\nもっと特訓、がんばります<img id=\"emoji_01\"/>",
+      "target": "I can't lose to you!\nI'll train even harder too!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3736131984,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_050",
+      "source": "アイドルヒーロー！",
+      "target": "Idol Heroes!",
+      "status": "translated",
+      "source_hash": 1764627502,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_050_0001",
+      "source": "ルミナスの衣装、\n色んなのを着たなって思います！",
+      "target": "I've gotten to wear so many different\nLUMINOUS outfits!",
+      "status": "translated",
+      "source_hash": 546398054,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_050_0002",
+      "source": "ヒーローみたいな衣装も\nいつか着たりするでしょうか……！？",
+      "target": "I wonder if we'll ever get to wear\nhero-like outfits someday…?!",
+      "status": "translated",
+      "source_hash": 3305994922,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_050_0003",
+      "source": "そしたら、\nアイドルヒーロールミナスができますね<img id=\"emoji_00\"/>",
+      "target": "Then we'd really be\nIdol Hero LUMINOUS!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2826310790,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_051",
+      "source": "うれしかったです！",
+      "target": "That Made Me So Happy!",
+      "status": "translated",
+      "source_hash": 1092982624,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_051_0001",
+      "source": "プロデューサーさん！　聞いてください！！\n近所のお店のおばあちゃんが",
+      "target": "Producer-san! Listen to this!!\nThe grandma at a local shop told me,",
+      "status": "translated",
+      "source_hash": 1188174446,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_051_0002",
+      "source": "『プロジェクトルミナスがんばってね』って\n言ってくれたんです<img id=\"emoji_00\"/>",
+      "target": "\"Do your best with Project LUMINOUS!\"<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4801751,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_051_0003",
+      "source": "あたしたち、色んな人におうえんして\nもらえてるんですね<img id=\"emoji_05\"/>　うれしいです<img id=\"emoji_01\"/>",
+      "target": "So many people are cheering us on!<img id=\"emoji_05\"/>\nI'm so happy!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 699004839,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_052",
+      "source": "『好きは、広がっていくんだ！』",
+      "target": "\"What You Love Spreads!\"",
+      "status": "translated",
+      "source_hash": 4223044982,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_052_0001",
+      "source": "プロデューサーさん！　同じ年の\n女の子から、ファンレターをもらいました！",
+      "target": "Producer-san! I got a fan letter from\na girl the same age as me!",
+      "status": "translated",
+      "source_hash": 2203395601,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_052_0002",
+      "source": "あたしが話してるのを見て、ジャスティスⅤ\nを好きになってくれたそうです<img id=\"emoji_01\"/>",
+      "target": "She said watching me talk about it\nmade her love Justice V too!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3757626160,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_052_0003",
+      "source": "好きなものを、ファンの人にも好きになって\nもらえて、スッゴくスッゴくうれしいです<img id=\"emoji_00\"/>",
+      "target": "Having a fan love what I love too\nmakes me super duper happy!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 401034282,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_053",
+      "source": "大ニュースです！",
+      "target": "Big News!",
+      "status": "translated",
+      "source_hash": 1234003661,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_053_0001",
+      "source": "ヒーローショーのかんとくさんに、ルミナス\nが話題になってるって教えてもらいました！",
+      "target": "The hero show director told me\nLUMINOUS is a huge topic right now!",
+      "status": "translated",
+      "source_hash": 3811829736,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_053_0002",
+      "source": "『ルミナスでヒーロ―番組を作ったら、\n大ヒットまちがいなしだね』って<img id=\"emoji_01\"/>",
+      "target": "He said, \"A hero show with LUMINOUS\nwould be a guaranteed hit!\"<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1942763431,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_053_0003",
+      "source": "本当になったらとってもとっても\nスゴいなって思います<img id=\"emoji_05\"/>",
+      "target": "If that really happened, it would be\nso, so amazing!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1330014964,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_054",
+      "source": "司令官、お願いします！",
+      "target": "Commander, Please!",
+      "status": "translated",
+      "source_hash": 893292964,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_054_0001",
+      "source": "聞いてください。千早さんに、\nアイドルの心得を教えてもらいました！",
+      "target": "Listen to this! Chihaya-san taught me\nan important idol mindset!",
+      "status": "translated",
+      "source_hash": 2752269486,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_054_0002",
+      "source": "『どんなささいなことでも、アイドルとして\n成長するきっかけになる』だそうです<img id=\"emoji_05\"/>",
+      "target": "\"Even the smallest thing can be a\nchance to grow as an idol!\"<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2622602610,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_054_0003",
+      "source": "あたし、前にジャスティスⅤでも\n似てること言ってたなって、思い出しました",
+      "target": "I remembered Justice V said something\nsimilar before too!",
+      "status": "translated",
+      "source_hash": 1565608397,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_054_0004",
+      "source": "千早さんは、ヒーローと同じ考え\nだったんですね。スゴいです！",
+      "target": "Chihaya-san thinks just like a hero!\nThat's so amazing!",
+      "status": "translated",
+      "source_hash": 3917209503,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_054_0005",
+      "source": "それで、プロデューサーさん。これから\n司令官として、報告を聞いてくれませんか？",
+      "target": "So, Producer-san, as my Commander,\nwill you listen to my reports?",
+      "status": "translated",
+      "source_hash": 3463523346,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_054_0006",
+      "source": "『成長のきっかけ』みつけたいです！\nお願いします！",
+      "target": "I want to find \"chances to grow\"!\nPlease!",
+      "status": "translated",
+      "source_hash": 346160594,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_055",
+      "source": "席がえの任務です！",
+      "target": "Seat-Change Mission!",
+      "status": "translated",
+      "source_hash": 2259068874,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_055_0001",
+      "source": "司令官！\n今日は学校の報告をします！",
+      "target": "Commander!\nHere's my school report for today!",
+      "status": "translated",
+      "source_hash": 2177771560,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_055_0002",
+      "source": "月に一回の席がえがあって、\n一番後ろの席になりました！",
+      "target": "We had our monthly seat change, and\nI got the very back seat!",
+      "status": "translated",
+      "source_hash": 1146279437,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_055_0003",
+      "source": "いいなって思ってた席だったから、\nうれしかったです<img id=\"emoji_03\"/>",
+      "target": "It's the seat I was hoping for,\nso I'm super happy!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 351002339,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_055_0004",
+      "source": "あたし、前に座ると、後ろの人が\n黒板を見られなくなっちゃうんです<img id=\"emoji_04\"/>",
+      "target": "If I sit in front, the people behind\nme can't see the blackboard!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 2226170116,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_055_0005",
+      "source": "これなら、みんな困らないで、\n授業を受けられます(*^▽^*)",
+      "target": "This way, nobody has any trouble\nduring class! (^▽^)",
+      "status": "translated",
+      "source_hash": 115661452,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_055_0006",
+      "source": "それに、仲良しの子ととなりになれたから、\nグループ学習も一緒にできるんです<img id=\"emoji_03\"/>",
+      "target": "Plus I'm next to my close friend, so\nwe can do group study together!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3985772338,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_056",
+      "source": "ダンスの特訓、盛り上がりました！",
+      "target": "Dance Training Was Fun!",
+      "status": "translated",
+      "source_hash": 446361645,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_056_0001",
+      "source": "お疲れ様です、司令官！\n今日の特訓の成果を報告します！",
+      "target": "Great work today, Commander!\nReporting today's training results!",
+      "status": "translated",
+      "source_hash": 3043938452,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_056_0002",
+      "source": "雪歩さんと亜美さんと一緒に、\nダンスの自主レッスンをしてきました！",
+      "target": "I did an extra Dance lesson with\nYukiho-san and Ami-san!",
+      "status": "translated",
+      "source_hash": 3489562222,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_056_0003",
+      "source": "雪歩さんに難しいところを、\nいろいろ教えてもらったんです",
+      "target": "Yukiho-san taught me all sorts of\ntricky parts!",
+      "status": "translated",
+      "source_hash": 1155937455,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_056_0004",
+      "source": "レッスンが終わったあとは、亜美さんが\nヒーローのモノマネをしてくれました！",
+      "target": "After the lesson, Ami-san did\nimpressions of heroes for us!",
+      "status": "translated",
+      "source_hash": 4011014968,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_056_0005",
+      "source": "どれもスッゴく似てて、面白かったです<img id=\"emoji_03\"/>",
+      "target": "Every single one was spot-on and\nso funny!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1551617727,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_056_0006",
+      "source": "最後は、雪歩さんがいれてくれたお茶を\nみんなで飲みました！　美味しかったです<img id=\"emoji_00\"/>",
+      "target": "At the end, we all drank tea Yukiho-san\nbrewed! It was delicious!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4277921889,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_057",
+      "source": "体育で成果をあげました！",
+      "target": "Big Results in P.E.!",
+      "status": "translated",
+      "source_hash": 2898877045,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_057_0001",
+      "source": "司令官、聞いてください！",
+      "target": "Commander, listen to this!",
+      "status": "translated",
+      "source_hash": 2815586259,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_057_0002",
+      "source": "体育の授業で鉄ぼうがあって、\n前回りと逆上がりをしたんです",
+      "target": "We did horizontal bars in P.E., and\nI did a forward roll and hip pullover!",
+      "status": "translated",
+      "source_hash": 4287212920,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_057_0003",
+      "source": "どっちもきれいに決められました<img id=\"emoji_00\"/>",
+      "target": "I nailed both of them super cleanly!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3212585576,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_057_0004",
+      "source": "スゴく上手にできたので、\n先生にもほめてもらえました<img id=\"emoji_05\"/>",
+      "target": "I did them so well that even my\nteacher praised me!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 879864176,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_057_0005",
+      "source": "あたしも、自分があんなにくるっと\n回れるなんて、思いませんでした<img id=\"emoji_00\"/>",
+      "target": "Even I didn't think I could spin\naround that smoothly!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3772459276,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_057_0006",
+      "source": "いつもアイドルのレッスンを\nしていたおかげだと思います！",
+      "target": "I bet it's thanks to all the idol\nlessons I've been doing!",
+      "status": "translated",
+      "source_hash": 1525874805,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_058",
+      "source": "スゴいことがわかりました！",
+      "target": "Learned Something Amazing!",
+      "status": "translated",
+      "source_hash": 3856500892,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_058_0001",
+      "source": "司令官、大変です<img id=\"emoji_00\"/>",
+      "target": "Commander, big news!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1726622065,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_058_0002",
+      "source": "この前、学校の帰り道で、\nお姉さんに声をかけられました！",
+      "target": "The other day on my way home from\nschool, a nice lady called out to me!",
+      "status": "translated",
+      "source_hash": 1036741259,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_058_0003",
+      "source": "あたしのランドセルのこと、\n『おしゃれ』だねって言ってくれたんです！",
+      "target": "She said my school backpack\nwas super \"stylish\"!",
+      "status": "translated",
+      "source_hash": 3905667539,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_058_0004",
+      "source": "あたしもお気に入りのランドセルだから、\nスゴくうれしかったです！",
+      "target": "It's my favorite backpack too,\nso that made me super happy!",
+      "status": "translated",
+      "source_hash": 3136798369,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_058_0005",
+      "source": "お姉さんが教えてくれたんですけど、最近は\n大人の人もランドセルを使うそうです<img id=\"emoji_00\"/>",
+      "target": "She told me that lately, even grown-ups\nuse school backpacks!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2572228828,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_058_0006",
+      "source": "ランドセルを『おしゃれ』に使うって\n大人の人ってスゴいです！",
+      "target": "Using a school backpack to be \"stylish\"\nis so cool! Grown-ups are amazing!",
+      "status": "translated",
+      "source_hash": 1946033513,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_059",
+      "source": "努力は力になります！",
+      "target": "Hard Work Brings Strength!",
+      "status": "translated",
+      "source_hash": 2559567016,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_059_0001",
+      "source": "司令官に、特訓の成果の報告です<img id=\"emoji_00\"/>",
+      "target": "Reporting my training results to you,\nCommander!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2805859301,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_059_0002",
+      "source": "合唱コンクールがもうすぐなので、クラスの\nみんなで歌の練習をしたんです",
+      "target": "Our choir contest is coming up soon,\nso our whole class practiced singing!",
+      "status": "translated",
+      "source_hash": 443556426,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_059_0003",
+      "source": "先生から、上手な歌い方を\n教えてあげてねって言われました<img id=\"emoji_00\"/>",
+      "target": "My teacher asked me to show everyone\nhow to sing well!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2514527830,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_059_0004",
+      "source": "だから、アイドルの特訓でつかんだコツを\nみんなに伝えました！",
+      "target": "So I shared the tips I picked up\nfrom idol special training!",
+      "status": "translated",
+      "source_hash": 2420882913,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_059_0005",
+      "source": "まっすぐに立って、肩の力を抜いて、\n思いきり歌ってみてって<img id=\"emoji_00\"/>",
+      "target": "I told them to stand up straight,\nrelax their shoulders, and\nsing with all they've got!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 232366053,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_059_0006",
+      "source": "そうしたら、合唱が\n前より素敵になりました！",
+      "target": "And our choir sounded even better\nthan before!",
+      "status": "translated",
+      "source_hash": 3783351772,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_059_0007",
+      "source": "みんなの役にたてて、よかったです<img id=\"emoji_03\"/>",
+      "target": "I'm so glad I could help everyone!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2810147987,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_060",
+      "source": "子どもたちとの遊びの報告です！",
+      "target": "Playing with Kids Report!",
+      "status": "translated",
+      "source_hash": 245274698,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_060_0001",
+      "source": "司令官、お仕事は終わりましたか？\n今日の活動の報告です！",
+      "target": "Commander, are you done with work?\nHere's my report on today's mission!",
+      "status": "translated",
+      "source_hash": 3999361328,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_060_0002",
+      "source": "今日は、やよいさんと公園で\nさつえいをしてきました",
+      "target": "Today, I did a photo shoot at the park\nwith Yayoi-san!",
+      "status": "translated",
+      "source_hash": 1822351516,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_060_0003",
+      "source": "大きいブランコとかシーソーがあって、\nスゴく楽しかったです！",
+      "target": "There was a big swing set and a seesaw,\nand it was super fun!",
+      "status": "translated",
+      "source_hash": 147135222,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_060_0004",
+      "source": "さつえいが終わったら、公園に来てた子たち\nから遊ぼうってさそわれました<img id=\"emoji_00\"/>",
+      "target": "After the shoot, the kids at the park\nasked us to play with them!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3624294092,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_060_0005",
+      "source": "だからやよいさんも一緒に、\n砂場でみんなで遊びました<img id=\"emoji_03\"/>",
+      "target": "So Yayoi-san and I played together\nwith everyone in the sandbox!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3351754822,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_060_0006",
+      "source": "遊んでるときに、みんなから『かほ先生』、\n『やよい先生』って呼んでもらったんです",
+      "target": "While we played, they called us\n\"Kaho-sensei\" and \"Yayoi-sensei\"!",
+      "status": "translated",
+      "source_hash": 1066519519,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_060_0007",
+      "source": "なんだか、ちょっとだけ\n大人になれた気がしました……<img id=\"emoji_05\"/>",
+      "target": "It made me feel like I grew up\njust a tiny bit…<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 840728830,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_061",
+      "source": "手作りヒーローグッズです！",
+      "target": "Handmade Hero Merch!",
+      "status": "translated",
+      "source_hash": 2957819810,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_061_0001",
+      "source": "司令官！\nいつもとちがう力を強化しました<img id=\"emoji_00\"/>",
+      "target": "Commander!\nI powered up a different skill today!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 253551498,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_061_0002",
+      "source": "この前、学校で図工の授業があったんです！\nねん土で好きなものを自由に作る時間でした",
+      "target": "We had arts and crafts at school! We got\nto make anything we wanted with clay!",
+      "status": "translated",
+      "source_hash": 440644139,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_061_0003",
+      "source": "あたしは\nジャスティスⅤ全員を作りました<img id=\"emoji_00\"/>",
+      "target": "I made all of\nJustice V!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1077031334,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_061_0004",
+      "source": "ねん土に絵の具を混ぜて、\nジャスティスⅤ全員に色をつけました！",
+      "target": "I mixed paint into the clay and\ncolored every member of Justice V!",
+      "status": "translated",
+      "source_hash": 900013594,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_061_0005",
+      "source": "すごくカッコよくできたので、\n部屋にかざりました<img id=\"emoji_00\"/>",
+      "target": "They turned out super cool, so I\ndisplayed them in my room!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2755558388,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_061_0006",
+      "source": "自分で作るグッズもいいなって思いました<img id=\"emoji_00\"/>",
+      "target": "Making my own merch is awesome too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 73597960,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_061_0007",
+      "source": "いつかプロデューサーさんにも\n見てもらいたいです<img id=\"emoji_05\"/>",
+      "target": "I want to show them to you someday\ntoo, Producer-san!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2041171932,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_062",
+      "source": "マメ丸も、おふたりが大好きです！",
+      "target": "Mamemaru Loves Them Too!",
+      "status": "translated",
+      "source_hash": 2980993602,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_062_0001",
+      "source": "司令官はお散歩ってしますか？\nあたしは、マメ丸とお散歩してます！",
+      "target": "Do you go for walks, Commander?\nI go for walks with Mamemaru!",
+      "status": "translated",
+      "source_hash": 2198215738,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_062_0002",
+      "source": "今日は、お散歩のとちゅうで\n歌織さんと咲耶さんと会ったんです",
+      "target": "Today, we ran into Kaori-san and\nSakuya-san during our walk!",
+      "status": "translated",
+      "source_hash": 3855772868,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_062_0003",
+      "source": "ちょうどさつえいの休けい中で……\nマメ丸と、少しだけ遊んでくれました<img id=\"emoji_00\"/><img id=\"emoji_00\"/>",
+      "target": "They were on a break from a shoot…\nand played with Mamemaru for a bit!<img id=\"emoji_00\"/><img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1311058223,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_062_0004",
+      "source": "マメ丸を優しくなでてくれる歌織さんは、\n学校の先生みたいでした<img id=\"emoji_00\"/>",
+      "target": "Kaori-san gently petted Mamemaru—she\nwas just like a school teacher!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2893897781,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_062_0005",
+      "source": "咲耶さんは、マメ丸をだっこしてくれて！\nカッコいい大人のお姉さんって感じでした<img id=\"emoji_00\"/>",
+      "target": "And Sakuya-san even held Mamemaru!\nShe felt like a super cool big sister!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2392393758,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_062_0006",
+      "source": "やっぱり歌織さんも咲耶さんも、\nキラキラしてて素敵だなって思いました<img id=\"emoji_05\"/>",
+      "target": "Kaori-san and Sakuya-san really are\nso sparkly and wonderful!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4183710002,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_063",
+      "source": "『信条』です！",
+      "target": "My \"Creed\"!",
+      "status": "translated",
+      "source_hash": 3031496417,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_063_0001",
+      "source": "司令官！\n今日は『一日一善』をしました！",
+      "target": "Commander!\nToday I did my \"one good deed a day\"!",
+      "status": "translated",
+      "source_hash": 584614311,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_063_0002",
+      "source": "学校の帰りに、お財布の落とし物を見つけて\n近くの交番にとどけたんです<img id=\"emoji_00\"/>",
+      "target": "On my way home from school, I found a lost\nwallet and turned it in to the police!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2527225220,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_063_0003",
+      "source": "おまわりさんが\nありがとう、えらいねってほめてくれて",
+      "target": "The officer praised me and said,\n\"Thank you, good job!\"",
+      "status": "translated",
+      "source_hash": 2165775667,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_063_0004",
+      "source": "持ち主さんにあたしのこと教える？　って\n聞いてくれたんですけど",
+      "target": "He asked if he should tell the owner\nmy name, but…",
+      "status": "translated",
+      "source_hash": 1049532887,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_063_0005",
+      "source": "教えなくて大丈夫ですって言いました<img id=\"emoji_00\"/>",
+      "target": "I told him he didn't need to!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1661558904,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_063_0006",
+      "source": "困ってる人を助けられたら\nそれで十分だと思います！",
+      "target": "Helping someone in trouble is\nmore than enough for me!",
+      "status": "translated",
+      "source_hash": 2128966264,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_064",
+      "source": "甘奈さんとおしゃれなお店！",
+      "target": "Shopping With Amana-san!",
+      "status": "translated",
+      "source_hash": 2401514963,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_064_0001",
+      "source": "司令官<img id=\"emoji_00\"/>　今日はお買い物の報告です",
+      "target": "Commander!<img id=\"emoji_00\"/> Today's a shopping report!",
+      "status": "translated",
+      "source_hash": 1071970632,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_064_0002",
+      "source": "甘奈さんに、いつもおしゃれで\n素敵ですってお話したんです",
+      "target": "I told Amana-san she's always so\nstylish and wonderful!",
+      "status": "translated",
+      "source_hash": 636940423,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_064_0003",
+      "source": "そしたら、歌のレッスンが終わったあと\n甘奈さんがお買い物に誘ってくれました！",
+      "target": "Then, after our singing lesson,\nAmana-san invited me to go shopping!",
+      "status": "translated",
+      "source_hash": 634464951,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_064_0004",
+      "source": "連れて行ってもらったお店、スッゴく\nおしゃれで大人な雑貨屋さんでした<img id=\"emoji_00\"/>",
+      "target": "The shop she took me to was a super\nstylish, grown-up lifestyle store!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4248129413,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_064_0005",
+      "source": "甘奈さんの真似をして、\nちょっぴり大人のお買い物をしました！",
+      "target": "I copied Amana-san and did a little\nbit of grown-up shopping!",
+      "status": "translated",
+      "source_hash": 1787218383,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_064_0006",
+      "source": "でも、まだひとりでお店に入るのは\n勇気が足りません……",
+      "target": "I still don't have enough courage to\ngo into a shop like that alone, though…",
+      "status": "translated",
+      "source_hash": 975963858,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_064_0007",
+      "source": "ひとりでもおしゃれなお店に\n行けるようになりたいです！",
+      "target": "I want to be able to visit stylish\nshops all by myself someday!",
+      "status": "translated",
+      "source_hash": 1557956272,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_065",
+      "source": "大変です……！",
+      "target": "Big Trouble…!",
+      "status": "translated",
+      "source_hash": 2337671543,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_065_0001",
+      "source": "司令官！　あたし、ピンチなんです……",
+      "target": "Commander! I'm in a huge pinch…",
+      "status": "translated",
+      "source_hash": 3954884473,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_065_0002",
+      "source": "今日は、お母さんのお手伝いで、\nスーパーに行ってきました",
+      "target": "Today I went to the supermarket\nto help Mom out.",
+      "status": "translated",
+      "source_hash": 2591878664,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_065_0003",
+      "source": "そこで、ジャスティスⅤの絵を\n見つけたんです！",
+      "target": "And while I was there, I spotted\na picture of Justice V!",
+      "status": "translated",
+      "source_hash": 2772551512,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_065_0004",
+      "source": "なんだろうって思ったら、\n新発売の牛乳<img id=\"emoji_00\"/>　だったんです……",
+      "target": "I wondered what it was, and it was\na brand-new milk…<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 368533234,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_065_0005",
+      "source": "『牛乳を飲む……それは、ジャスティス！』\nって、書いてあって<img id=\"emoji_04\"/>",
+      "target": "It said, \"Drinking milk… THAT is\njustice!\" on the carton…<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1743078601,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_065_0006",
+      "source": "司令官、牛乳って大人になったら\n飲めるようになりますか……？",
+      "target": "Commander, will I be able to drink\nmilk once I grow up…?",
+      "status": "translated",
+      "source_hash": 372789658,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_066",
+      "source": "仲間です！",
+      "target": "Fellow Fans!",
+      "status": "translated",
+      "source_hash": 2191747808,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_066_0001",
+      "source": "司令官にうれしいことの報告です<img id=\"emoji_00\"/>",
+      "target": "I have a happy report for you,\nCommander!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1634862666,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_066_0002",
+      "source": "今日、マメ丸のお散歩で\n公園を通ったときの話です！",
+      "target": "This happened when I walked through\nthe park with Mamemaru today!",
+      "status": "translated",
+      "source_hash": 132083971,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_066_0003",
+      "source": "ジャスティスⅤの歌を歌ってたら……",
+      "target": "While I was singing the Justice V song…",
+      "status": "translated",
+      "source_hash": 639392156,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_066_0004",
+      "source": "小さい男の子たちが、\n気づいてくれたんです<img id=\"emoji_05\"/>",
+      "target": "Some little boys noticed me!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1875596948,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_066_0005",
+      "source": "それで、ジャスティスⅤのカッコいい回の\nお話をいっぱいしてきました<img id=\"emoji_00\"/>",
+      "target": "So we talked tons about all the cool\nepisodes of Justice V!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1386092103,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_066_0006",
+      "source": "そのまま、ジャスティスⅤごっこもして、\nスゴく楽しかったです<img id=\"emoji_01\"/>",
+      "target": "Then we played Justice V together,\nand it was super fun!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3952004455,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_067",
+      "source": "ヒーローの研究です！",
+      "target": "Hero Research!",
+      "status": "translated",
+      "source_hash": 270771066,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_067_0001",
+      "source": "司令官、今日はヒーローについて、\n勉強してきました<img id=\"emoji_00\"/>",
+      "target": "Commander, I studied all about\nheroes today!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2884686261,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_067_0002",
+      "source": "レッスンのあと、菜々さんとヒーローの\nＤＶＤを見ました！",
+      "target": "After our lesson, I watched hero\nDVDs with Nana-san!",
+      "status": "translated",
+      "source_hash": 682377585,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_067_0003",
+      "source": "菜々さんが色んなヒーローのＤＶＤを\n持ってきてくれたんです！",
+      "target": "Nana-san brought DVDs of all kinds\nof different heroes!",
+      "status": "translated",
+      "source_hash": 1840498418,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_067_0004",
+      "source": "ソファで寝ていた杏さんも一緒に、\nヒーローの研究会をしました<img id=\"emoji_00\"/>",
+      "target": "Anzu-san was napping on the sofa, and\nwe had a hero study group together!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4179821713,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_067_0005",
+      "source": "初めて見たヒーロー番組もあって、\nあたし、スッゴくドキドキしました<img id=\"emoji_05\"/>",
+      "target": "There were hero shows I'd never seen\nbefore, and my heart was racing!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 633455826,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_067_0006",
+      "source": "杏さんも、『まーいいんじゃないー』って\n言ってたので、楽しんでたと思います！",
+      "target": "Anzu-san said, \"Eh, not bad,\" so\nI think she had fun too!",
+      "status": "translated",
+      "source_hash": 2102992646,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_067_0007",
+      "source": "今度は司令官も一緒に見ましょう！",
+      "target": "Let's watch them together next time,\nCommander!",
+      "status": "translated",
+      "source_hash": 1183283464,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_068",
+      "source": "司令官は司令官です！",
+      "target": "Commander Is Commander!",
+      "status": "translated",
+      "source_hash": 4075872985,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_068_0001",
+      "source": "司令官！　お疲れ様です！",
+      "target": "Great work today, Commander!",
+      "status": "translated",
+      "source_hash": 2387424688,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_068_0002",
+      "source": "今まであたしの報告を聞いてくれて、\nありがとうございました<img id=\"emoji_01\"/>",
+      "target": "Thank you so much for listening to\nall my reports up until now!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 815931160,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_068_0003",
+      "source": "もうちょっとでルミナスの活動が終わるので\nこれが最後の報告です！",
+      "target": "LUMINOUS's activities are almost over,\nso this is my final report!",
+      "status": "translated",
+      "source_hash": 3569067576,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_068_0004",
+      "source": "さびしいですけど、お仕事もありますし、\nしょうがないですよね……",
+      "target": "It's sad, but you have work to do too,\nso I understand…",
+      "status": "translated",
+      "source_hash": 1190907037,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_068_0005",
+      "source": "でも……本当はもっと\nたくさん報告したいと思ってて",
+      "target": "Still… I really want to keep\nreporting tons of things to you!",
+      "status": "translated",
+      "source_hash": 1745179474,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_068_0006",
+      "source": "ルミナスの活動が終わったあとも、\nときどきメッセージを送ってもいいですか？",
+      "target": "Even after LUMINOUS ends, can I still\nsend you messages sometimes?",
+      "status": "translated",
+      "source_hash": 3604023539,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_069",
+      "source": "こいのぼり、きれいでした！",
+      "target": "Carp Streamers So Pretty!",
+      "status": "translated",
+      "source_hash": 2842352474,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_069_0001",
+      "source": "プロデューサーさん<img id=\"emoji_00\"/>\n今日は『たんごのせっく』です！",
+      "target": "Producer-san!<img id=\"emoji_00\"/>\nToday is Children's Day!",
+      "status": "translated",
+      "source_hash": 181661885,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_069_0002",
+      "source": "おり紙をつなげて、\nちょっと大きなこいのぼりを作りました<img id=\"emoji_05\"/>",
+      "target": "I connected origami paper together\nto make a pretty big carp streamer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3822767250,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_069_0003",
+      "source": "風がふくとゆれて、\n気持ちよさそうに泳いでました<img id=\"emoji_03\"/>",
+      "target": "When the wind blew, it swayed and\nlooked like it was swimming happily!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 370534804,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_069_0004",
+      "source": "あと、お母さんが、かしわもちと\nちまきを用意してくれました！",
+      "target": "Also, Mom made kashiwa mochi and\nchimaki for us!",
+      "status": "translated",
+      "source_hash": 2425963998,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_069_0005",
+      "source": "あたし、お母さんのかしわもちとちまき、\n大好きなんです<img id=\"emoji_07\"/>",
+      "target": "I love Mom's kashiwa mochi and\nchimaki so much!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 3231745503,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_069_0006",
+      "source": "健康にすごせますようにって、みんなで\n食べました。スゴく美味しかったです！",
+      "target": "We all ate them wishing for good\nhealth. They were super delicious!",
+      "status": "translated",
+      "source_hash": 4145484731,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_070",
+      "source": "プールでひんやり、です！",
+      "target": "Cooling Off in the Pool!",
+      "status": "translated",
+      "source_hash": 1895924577,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_070_0001",
+      "source": "もう夏ですね<img id=\"emoji_00\"/>　最近外を歩いていると、\n頭がジリジリしちゃいます！",
+      "target": "It's already summer!<img id=\"emoji_00\"/> Walking outside\nlately makes my head feel super hot!",
+      "status": "translated",
+      "source_hash": 463650674,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_070_0002",
+      "source": "あせがたくさんでて大変ですけど、\n楽しみなこともあります<img id=\"emoji_00\"/>",
+      "target": "Sweating so much is tough, but I have\nsomething fun to look forward to!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1918207630,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_070_0003",
+      "source": "あたしの学校、\nもうすぐプール開きがあるんです<img id=\"emoji_03\"/>",
+      "target": "My school's pool season is\nopening soon!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3284840067,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_070_0004",
+      "source": "プールで泳ぐと、スッゴくすずしいし、\nみんなと入るのが楽しみなんです<img id=\"emoji_01\"/>",
+      "target": "Swimming in the pool is so refreshing,\nand I can't wait to swim with everyone!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1895661264,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_070_0005",
+      "source": "マメ丸も暑くてぐったりしてるときが\nあるので……",
+      "target": "Mamemaru gets worn out from the heat\nsometimes too, so…",
+      "status": "translated",
+      "source_hash": 11023293,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_070_0006",
+      "source": "今度マメ丸と、ビニールプールで\n水遊びしようかなって思ってます∪･ω･∪",
+      "target": "I'm thinking of playing in a kiddie\npool with Mamemaru next time! ∪･ω･∪",
+      "status": "translated",
+      "source_hash": 2231118323,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_071",
+      "source": "お団子と紅葉",
+      "target": "Dango and Autumn Leaves",
+      "status": "translated",
+      "source_hash": 4262046492,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_071_0001",
+      "source": "今日は春香さんが、\nお団子を持ってきてくれたんです<img id=\"emoji_00\"/>",
+      "target": "Haruka-san brought dango for us\ntoday!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3042594326,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_071_0002",
+      "source": "伊織さんと真美さんが景色のいいところで\n食べましょうって言ってくれて……",
+      "target": "Iori-san and Mami-san suggested eating\nthem somewhere with a great view…",
+      "status": "translated",
+      "source_hash": 2940361109,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_071_0003",
+      "source": "事務所の屋上で食べました<img id=\"emoji_00\"/>\nこれ、春香さんがとってくれた写真です！",
+      "target": "So we ate on the office roof!<img id=\"emoji_00\"/>\nHere's the photo Haruka-san took!",
+      "status": "translated",
+      "source_hash": 3341080673,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_071_0004",
+      "source": "えへへ、春香さんの作ってくれたお団子、\nスゴく美味しかったです！",
+      "target": "Hehe, the dango Haruka-san made\nwere super delicious!",
+      "status": "translated",
+      "source_hash": 2113530338,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_071_0005",
+      "source": "屋上からは、町の紅葉がたくさん見れて、\nスッゴく、きれいでした<img id=\"emoji_05\"/>",
+      "target": "From the roof, we could see autumn\nleaves all over town—so pretty!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1003598441,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_071_0006",
+      "source": "あと、春香さんはなんでも作れるって、\n伊織さんと真美さんが教えてくれました<img id=\"emoji_00\"/>",
+      "target": "Iori-san and Mami-san told me\nHaruka-san can make anything!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3620741136,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_071_0007",
+      "source": "春香さん、おかしのまほうを\n使えるみたいで、スゴいです……<img id=\"emoji_00\"/>",
+      "target": "It's like Haruka-san can use sweets\nmagic—she's amazing…!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3500309601,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_072",
+      "source": "冬の散歩、がんばります！",
+      "target": "Doing My Best on Walks!",
+      "status": "translated",
+      "source_hash": 2231317348,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_072_0001",
+      "source": "最近スゴく寒いですね<img id=\"emoji_00\"/>\nマメ丸もたまに寒そうなときがあります！",
+      "target": "It's been super cold lately!<img id=\"emoji_00\"/>\nEven Mamemaru looks chilly sometimes!",
+      "status": "translated",
+      "source_hash": 128409285,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_072_0002",
+      "source": "でも、外がスゴく寒くても\nマメ丸の散歩は欠かせません！",
+      "target": "Still, no matter how cold it gets,\nMamemaru's walks are a must!",
+      "status": "translated",
+      "source_hash": 569818970,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_072_0003",
+      "source": "マメ丸も、外に出ると元気いっぱいに\nなるんですよ！",
+      "target": "Once Mamemaru goes outside, he gets\nfull of energy right away!",
+      "status": "translated",
+      "source_hash": 4144677893,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_072_0004",
+      "source": "けど、あたしは寒いのでちょっと大変です<img id=\"emoji_04\"/>",
+      "target": "It's a bit tough for me since I'm\ncold, though!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 2360469302,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_072_0005",
+      "source": "そういうときは、マメ丸と一緒に\n走っちゃいます！",
+      "target": "When that happens, I just run\ntogether with Mamemaru!",
+      "status": "translated",
+      "source_hash": 2591727995,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_072_0006",
+      "source": "たくさんお散歩できて、あったかくなって、\n『いっせきにちょう』です！",
+      "target": "We get a great walk AND warm up—\nit's \"two birds with one stone\"!",
+      "status": "translated",
+      "source_hash": 2548504161,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_073",
+      "source": "グッズは、どれもキラキラしてます",
+      "target": "Every Merch Item Sparkles!",
+      "status": "translated",
+      "source_hash": 1076129105,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_073_0001",
+      "source": "プロデューサーさん！\n聞いてください！",
+      "target": "Producer-san!\nListen to this!",
+      "status": "translated",
+      "source_hash": 2867856374,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_073_0002",
+      "source": "お父さんとお母さんが、ジャスティスⅤの\n人形をプレゼントしてくれました<img id=\"emoji_01\"/>",
+      "target": "Mom and Dad got me Justice V\nfigures as a present!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1141978835,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_073_0003",
+      "source": "お仕事をがんばったからだそうです！\nスッゴくうれしいです<img id=\"emoji_00\"/>",
+      "target": "They said it's for working so hard!\nI'm super duper happy!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 508632422,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_073_0004",
+      "source": "すぐに部屋にかざっちゃいました！",
+      "target": "I displayed them in my room right away!",
+      "status": "translated",
+      "source_hash": 2304439076,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_073_0005",
+      "source": "ヒーローのポスターとか、ガジェットとか\nずかんとかもあります<img id=\"emoji_05\"/>",
+      "target": "I have hero posters, gadgets, and\nencyclopedias too!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3858538825,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_073_0006",
+      "source": "見てるだけで元気がわいてきます<img id=\"emoji_01\"/>",
+      "target": "Just looking at them fills me with\nenergy!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1786363158,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_074",
+      "source": "あきらめない、強い気持ち！",
+      "target": "A Heart That Never Quits!",
+      "status": "translated",
+      "source_hash": 90223914,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_074_0001",
+      "source": "『マジカル☆シトリン』\nって知ってますか<img id=\"emoji_02\"/>",
+      "target": "Do you know \"Magical☆Citrine\"?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 389449105,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_074_0002",
+      "source": "女の子が戦う番組です！\nスッゴく感動するんです！",
+      "target": "It's a show where a girl fights!\nIt's super duper moving!",
+      "status": "translated",
+      "source_hash": 92642069,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_074_0003",
+      "source": "主人公の女の子は、無敵じゃなくて\n負けちゃうこともあるんですけど……",
+      "target": "The main girl isn't invincible, so\nshe loses sometimes, but…",
+      "status": "translated",
+      "source_hash": 611407453,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_074_0004",
+      "source": "『あたしを希望とする人たちのために！』\nって、何回でも立ち上がるんです！",
+      "target": "She gets back up again and again,\nsaying, \"For all who put hope in me!\"",
+      "status": "translated",
+      "source_hash": 4055595989,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_074_0005",
+      "source": "でも、敵の幹部が来て本当にピンチ<img id=\"emoji_01\"/>\nってなったときに、キセキが……！",
+      "target": "When an enemy boss came and she was in\na real pinch,<img id=\"emoji_01\"/> a miracle happened…!",
+      "status": "translated",
+      "source_hash": 1743868689,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_074_0006",
+      "source": "助けてきた人たちのパワーが集まって、\n女の子は新しい力に目覚めるんです<img id=\"emoji_00\"/>",
+      "target": "The power of everyone she saved came\ntogether, awakening a new power!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1841397434,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_074_0007",
+      "source": "やっぱり、あきらめなかったらキセキは\n起こるんですね！　スゴいです！",
+      "target": "Miracles really do happen if you never\ngive up! That's so amazing!",
+      "status": "translated",
+      "source_hash": 1103888700,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_075",
+      "source": "響さん、大家族です！",
+      "target": "Hibiki-san's Huge Family!",
+      "status": "translated",
+      "source_hash": 1890338939,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_075_0001",
+      "source": "今日はマメ丸と一緒に、\n響さんのお家へ遊びに行ってきました！",
+      "target": "Today I took Mamemaru to visit\nHibiki-san's house and play!",
+      "status": "translated",
+      "source_hash": 3544365474,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_075_0002",
+      "source": "響さんのお家には、\nたくさん家族がいました<img id=\"emoji_00\"/>",
+      "target": "Hibiki-san has so many family members\nat her house!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4024580092,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_075_0003",
+      "source": "いぬ美ちゃんは優しくて、うさ江ちゃんは\nモフモフでかわいかったです<img id=\"emoji_00\"/>",
+      "target": "Inumi-chan was so gentle, and Usae-chan\nwas super fluffy and cute!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1034356689,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_075_0004",
+      "source": "ハム蔵くんはすばやかったですし、\nモモ次郎くんはカッコよかったです<img id=\"emoji_05\"/>",
+      "target": "Hamuzo-kun was super fast, and\nMomojiro-kun was so cool!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2802307948,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_075_0005",
+      "source": "お散歩にも行って、マメ丸といぬ美ちゃん、\nとっても仲良しになりました<img id=\"emoji_03\"/>",
+      "target": "We went for a walk too, and Mamemaru\nand Inumi-chan became best friends!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1649062310,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_075_0006",
+      "source": "あたしも響さんとたくさんお話しできて、\nスゴくうれしかったです！",
+      "target": "I got to talk tons with Hibiki-san\ntoo—I was super happy!",
+      "status": "translated",
+      "source_hash": 2266248627,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_076",
+      "source": "小宮家がライブ会場です！",
+      "target": "Komiya House Live Venue!",
+      "status": "translated",
+      "source_hash": 629999889,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_076_0001",
+      "source": "今日は家族と、\nルミナスのライブえいぞうを見ました！",
+      "target": "Today I watched LUMINOUS's Live\nfootage with my family!",
+      "status": "translated",
+      "source_hash": 4107775018,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_076_0002",
+      "source": "ルミナスのみなさんとのライブ\nスッゴく楽しんでくれて",
+      "target": "They really enjoyed the Live with\neveryone in LUMINOUS,",
+      "status": "translated",
+      "source_hash": 1257845009,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_076_0003",
+      "source": "あたしの歌とダンスを\nいっぱいほめてくれました<img id=\"emoji_00\"/>",
+      "target": "and they praised my singing and\ndance tons!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1318365948,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_076_0004",
+      "source": "家族みんな、マメ丸も\nあたしのことおうえんしてくれて",
+      "target": "My whole family—and Mamemaru too—\nalways cheer me on,",
+      "status": "translated",
+      "source_hash": 3536700773,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_076_0005",
+      "source": "困ったことがあると、\nいつも相談に乗ってくれるんです",
+      "target": "and whenever I'm in trouble, they're\nalways there to listen to me.",
+      "status": "translated",
+      "source_hash": 2546531567,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_076_0006",
+      "source": "だから、おうえんしてくれる家族のためにも\nもっとかがやきたいです！",
+      "target": "So I want to shine even brighter for\nmy family who supports me!",
+      "status": "translated",
+      "source_hash": 3472076734,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_077",
+      "source": "表しょう状",
+      "target": "Certificate of Merit",
+      "status": "translated",
+      "source_hash": 3279283972,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_077_0001",
+      "source": "プロデューサーさん<img id=\"emoji_00\"/>\nあなたは、スゴい司令官です<img id=\"emoji_00\"/>",
+      "target": "Producer-san!<img id=\"emoji_00\"/>\nYou are an amazing Commander!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3911211183,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_077_0002",
+      "source": "いつも小宮果穂のことを、\nよく見てくれています",
+      "target": "You always watch over Kaho Komiya\nso carefully.",
+      "status": "translated",
+      "source_hash": 3525332870,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_077_0003",
+      "source": "司令官がいれば彼女がルミナスのメンバー\nとして、キラキラする日も近いでしょう！",
+      "target": "With you, Commander, the day she\nsparkles in LUMINOUS is surely near!",
+      "status": "translated",
+      "source_hash": 724490462,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_077_0004",
+      "source": "そのことをあたしが、\nここに表しょうします！",
+      "target": "For this, I hereby present you with\nthis commendation!",
+      "status": "translated",
+      "source_hash": 1894377786,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_077_0005",
+      "source": "おどろきましたか？",
+      "target": "Did I surprise you?",
+      "status": "translated",
+      "source_hash": 2269596722,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_077_0006",
+      "source": "あたしがルミナスのみなさんと\n一緒に活動できるのは",
+      "target": "The reason I can work alongside\neveryone in LUMINOUS is…",
+      "status": "translated",
+      "source_hash": 3331209900,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_077_0007",
+      "source": "プロデューサーさんのおかげです<img id=\"emoji_00\"/>\n本当にありがとうございます<img id=\"emoji_01\"/>",
+      "target": "All thanks to you, Producer-san!<img id=\"emoji_00\"/>\nThank you so, so much!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 902114014,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_078",
+      "source": "アメリカのヒーロー！",
+      "target": "American Heroes!",
+      "status": "translated",
+      "source_hash": 3055303165,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_078_0001",
+      "source": "今日は学校で、地理の勉強をしてきました<img id=\"emoji_00\"/>",
+      "target": "We studied geography at school today!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3680822055,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_078_0002",
+      "source": "世界地図を見たら、アメリカって\nやっぱりスッゴく遠いなって思いました！",
+      "target": "Looking at the world map, America\nreally is super duper far away!",
+      "status": "translated",
+      "source_hash": 4043832196,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_078_0003",
+      "source": "プロデューサーさんはあんなに遠いところで\nお仕事してたんですね……！",
+      "target": "You were working in a place that\nfar away, Producer-san…!",
+      "status": "translated",
+      "source_hash": 1978840723,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_078_0004",
+      "source": "アメリカについて教わったけど、\nヒーローのことはわかりませんでした……",
+      "target": "I learned about America, but I didn't\nlearn about its heroes…",
+      "status": "translated",
+      "source_hash": 2018165542,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_078_0005",
+      "source": "あの！　プロデューサーさんは、\nアメリカのヒーローのこと、知ってますか？",
+      "target": "Um! Producer-san, do you know about\nAmerican heroes?",
+      "status": "translated",
+      "source_hash": 3420737657,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_078_0006",
+      "source": "今後お仕事が終わったときに\nお話ししてほしいです<img id=\"emoji_00\"/>",
+      "target": "Please tell me all about them after\nwork sometime!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1295834304,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_079",
+      "source": "ヒーローの大切な人！",
+      "target": "A Hero's Important Person!",
+      "status": "translated",
+      "source_hash": 2905848665,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_079_0001",
+      "source": "プロデューサーさん、いつも\nありがとうございます！",
+      "target": "Producer-san, thank you for\neverything as always!",
+      "status": "translated",
+      "source_hash": 4272958620,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_079_0002",
+      "source": "あの、さっき見てたヒーローのお話が、\n司令官ががんばる話だったんです！",
+      "target": "Um, the hero episode I just watched\nwas about the Commander working hard!",
+      "status": "translated",
+      "source_hash": 4239933802,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_079_0003",
+      "source": "司令官は、ヒーローが戦いやすいように、\n基地でいろいろ動いてくれてました<img id=\"emoji_00\"/>",
+      "target": "The Commander worked at base so the\nheroes could fight their best!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 420012723,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_079_0004",
+      "source": "新しい武器を用意してたり、\n特訓の準備をしてたり……",
+      "target": "Preparing new weapons, setting up\nspecial training…",
+      "status": "translated",
+      "source_hash": 1944408393,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_079_0005",
+      "source": "それであたし、プロデューサーさんみたい\nって思ったんです！",
+      "target": "And I thought, \"That's just like\nProducer-san!\"",
+      "status": "translated",
+      "source_hash": 2147713241,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_079_0006",
+      "source": "だからどうしてもお礼が\n言いたくなっちゃいました<img id=\"emoji_01\"/>",
+      "target": "So I just had to say thank you!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1836422447,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_079_0007",
+      "source": "ありがとうございます<img id=\"emoji_01\"/>",
+      "target": "Thank you so much!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3763142904,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_TITLE_0403_080",
+      "source": "物語は続きます！",
+      "target": "The Story Continues!",
+      "status": "translated",
+      "source_hash": 3066797822,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_080_0001",
+      "source": "今日は、プロデューサーさんに\n聞きたいことがあるんです<img id=\"emoji_00\"/>",
+      "target": "Producer-san, there's something\nI want to ask you today!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 462271514,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_080_0002",
+      "source": "プロデューサーさんはプロジェクト\nルミナスが終わったら、どうなりますか？",
+      "target": "What will you do after Project\nLUMINOUS ends, Producer-san?",
+      "status": "translated",
+      "source_hash": 1666576301,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_080_0003",
+      "source": "プロデューサーさんは、あたしたちルミナス\nのみんなを笑顔にしてくれました",
+      "target": "You made all of us in LUMINOUS\nsmile, Producer-san.",
+      "status": "translated",
+      "source_hash": 3355798293,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_080_0004",
+      "source": "プロデューサーさんは、これからもだれかを\n笑顔にするお仕事をするんでしょうか",
+      "target": "Will you keep doing a job that makes\nsomeone smile, Producer-san?",
+      "status": "translated",
+      "source_hash": 38371889,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_080_0005",
+      "source": "もし次のお仕事が決まったら、あたしにも\n教えてほしいです<img id=\"emoji_00\"/>",
+      "target": "Once your next job is decided,\nplease tell me too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1772387141,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_080_0006",
+      "source": "それで、あたしにできることがあったら、\nお手伝いさせてください！",
+      "target": "And if there's anything I can do,\nplease let me help!",
+      "status": "translated",
+      "source_hash": 3468896264,
+      "speaker": "果穂"
+    },
+    {
+      "namespace": "idol_contact_chr_0403",
+      "key": "SNS_0403_080_0007",
+      "source": "約束です<img id=\"emoji_01\"/>",
+      "target": "It's a promise!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1809063101,
+      "speaker": "果穂"
+    }
+  ]
+}

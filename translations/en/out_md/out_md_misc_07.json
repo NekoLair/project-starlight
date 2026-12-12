@@ -1,0 +1,1968 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_07",
+  "description": "Out_MD.locres [misc] part 7/10 (245 entries, 184 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_020",
+      "source": "ウィングマスター",
+      "target": "Wing Master",
+      "status": "translated",
+      "source_hash": 3375939874
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_021",
+      "source": "心白の絆マスター",
+      "target": "Kohaku Kizuna Master",
+      "status": "translated",
+      "source_hash": 1904518727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_022",
+      "source": "春香の絆マスター",
+      "target": "Haruka Kizuna Master",
+      "status": "translated",
+      "source_hash": 1664158121
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_023",
+      "source": "千早の絆マスター",
+      "target": "Chihaya Kizuna Master",
+      "status": "translated",
+      "source_hash": 3683479244
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_024",
+      "source": "雪歩の絆マスター",
+      "target": "Yukiho Kizuna Master",
+      "status": "translated",
+      "source_hash": 1180325493
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_025",
+      "source": "やよいの絆マスター",
+      "target": "Yayoi Kizuna Master",
+      "status": "translated",
+      "source_hash": 4276498704
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_026",
+      "source": "律子の絆マスター",
+      "target": "Ritsuko Kizuna Master",
+      "status": "translated",
+      "source_hash": 3964903166
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_027",
+      "source": "あずさの絆マスター",
+      "target": "Azusa Kizuna Master",
+      "status": "translated",
+      "source_hash": 1425013147
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_028",
+      "source": "伊織の絆マスター",
+      "target": "Iori Kizuna Master",
+      "status": "translated",
+      "source_hash": 210561485
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_029",
+      "source": "真の絆マスター",
+      "target": "Makoto Kizuna Master",
+      "status": "translated",
+      "source_hash": 3023081128
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_030",
+      "source": "亜美の絆マスター",
+      "target": "Ami Kizuna Master",
+      "status": "translated",
+      "source_hash": 93503932
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_031",
+      "source": "真美の絆マスター",
+      "target": "Mami Kizuna Master",
+      "status": "translated",
+      "source_hash": 3173951193
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_032",
+      "source": "美希の絆マスター",
+      "target": "Miki Kizuna Master",
+      "status": "translated",
+      "source_hash": 2946173239
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_033",
+      "source": "貴音の絆マスター",
+      "target": "Takane Kizuna Master",
+      "status": "translated",
+      "source_hash": 388460114
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_034",
+      "source": "響の絆マスター",
+      "target": "Hibiki Kizuna Master",
+      "status": "translated",
+      "source_hash": 2331006699
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_035",
+      "source": "未来の絆マスター",
+      "target": "Mirai Kizuna Master",
+      "status": "translated",
+      "source_hash": 843854222
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_036",
+      "source": "静香の絆マスター",
+      "target": "Shizuka Kizuna Master",
+      "status": "translated",
+      "source_hash": 553229920
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_037",
+      "source": "翼の絆マスター",
+      "target": "Tsubasa Kizuna Master",
+      "status": "translated",
+      "source_hash": 2554722565
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_038",
+      "source": "歌織の絆マスター",
+      "target": "Kaori Kizuna Master",
+      "status": "translated",
+      "source_hash": 3223775571
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_039",
+      "source": "紬の絆マスター",
+      "target": "Tsumugi Kizuna Master",
+      "status": "translated",
+      "source_hash": 2023394870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_040",
+      "source": "菜々の絆マスター",
+      "target": "Nana Kizuna Master",
+      "status": "translated",
+      "source_hash": 257411237
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_041",
+      "source": "蘭子の絆マスター",
+      "target": "Ranko Kizuna Master",
+      "status": "translated",
+      "source_hash": 3085676480
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_042",
+      "source": "美嘉の絆マスター",
+      "target": "Mika Kizuna Master",
+      "status": "translated",
+      "source_hash": 2774401070
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_043",
+      "source": "杏の絆マスター",
+      "target": "Anzu Kizuna Master",
+      "status": "translated",
+      "source_hash": 501376843
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_044",
+      "source": "きらりの絆マスター",
+      "target": "Kirari Kizuna Master",
+      "status": "translated",
+      "source_hash": 2150981618
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_045",
+      "source": "咲耶の絆マスター",
+      "target": "Sakuya Kizuna Master",
+      "status": "translated",
+      "source_hash": 948517015
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_046",
+      "source": "果穂の絆マスター",
+      "target": "Kaho Kizuna Master",
+      "status": "translated",
+      "source_hash": 708614009
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_047",
+      "source": "凛世の絆マスター",
+      "target": "Rinze Kizuna Master",
+      "status": "translated",
+      "source_hash": 2457923612
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_048",
+      "source": "甘奈の絆マスター",
+      "target": "Amana Kizuna Master",
+      "status": "translated",
+      "source_hash": 3403931722
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_049",
+      "source": "甜花の絆マスター",
+      "target": "Tenka Kizuna Master",
+      "status": "translated",
+      "source_hash": 1918863151
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_050",
+      "source": "ザ・コネクションマスター",
+      "target": "The Connection Master",
+      "status": "translated",
+      "source_hash": 3288188987
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_051",
+      "source": "スターリットシーズン制覇",
+      "target": "Starlit Season Conqueror",
+      "status": "translated",
+      "source_hash": 2067902302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_052",
+      "source": "パーフェクトクリスタル",
+      "target": "Perfect Crystal",
+      "status": "translated",
+      "source_hash": 1777598640
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_053",
+      "source": "熱血コーチ",
+      "target": "Passionate Coach",
+      "status": "translated",
+      "source_hash": 3511183317
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_054",
+      "source": "溌剌ネゴシエーター",
+      "target": "Vivacious Negotiator",
+      "status": "translated",
+      "source_hash": 1285513068
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_055",
+      "source": "情熱プロモーター",
+      "target": "Passionate Promoter",
+      "status": "translated",
+      "source_hash": 4095948809
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_056",
+      "source": "モチベーション向上の達人",
+      "target": "Master of Motivation",
+      "status": "translated",
+      "source_hash": 3868628967
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_057",
+      "source": "団結のマリアージュ",
+      "target": "Marriage of Unity",
+      "status": "translated",
+      "source_hash": 1579872386
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_058",
+      "source": "穴埋め名人",
+      "target": "Master Gap-Filler",
+      "status": "translated",
+      "source_hash": 105504980
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_059",
+      "source": "クロスオーバーマスター",
+      "target": "Crossover Master",
+      "status": "translated",
+      "source_hash": 3203762097
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_060",
+      "source": "ライブマスター",
+      "target": "Live Master",
+      "status": "translated",
+      "source_hash": 1299369944
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_061",
+      "source": "オーディションマスター",
+      "target": "Audition Master",
+      "status": "translated",
+      "source_hash": 4123961533
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_062",
+      "source": "フェスマスター",
+      "target": "Fes Master",
+      "status": "translated",
+      "source_hash": 3883599699
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_063",
+      "source": "トライアルマスター",
+      "target": "Trial Master",
+      "status": "translated",
+      "source_hash": 1606901814
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_064",
+      "source": "賢才マニーバンカー",
+      "target": "Savvy Money Banker",
+      "status": "translated",
+      "source_hash": 3255851151
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_065",
+      "source": "癒しのロイヤルユーザー",
+      "target": "Healing Shop VIP",
+      "status": "translated",
+      "source_hash": 2058108906
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_066",
+      "source": "オーバーザ５０００００",
+      "target": "Over 500,000",
+      "status": "translated",
+      "source_hash": 1746505732
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_067",
+      "source": "クライマックスマスター",
+      "target": "Climax Master",
+      "status": "translated",
+      "source_hash": 3500537697
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_068",
+      "source": "ユニゾンアピールマスター",
+      "target": "Unison Appeal Master",
+      "status": "translated",
+      "source_hash": 2294736695
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_069",
+      "source": "思い出アピールマスター",
+      "target": "Memory Appeal Master",
+      "status": "translated",
+      "source_hash": 813334610
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_070",
+      "source": "輝くコーデプロデューサー",
+      "target": "Shining Coord Producer",
+      "status": "translated",
+      "source_hash": 2178469702
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_071",
+      "source": "サウンドプロデューサー",
+      "target": "Sound Producer",
+      "status": "translated",
+      "source_hash": 962897955
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_072",
+      "source": "楓のプロデューサー",
+      "target": "Kaede's Producer",
+      "status": "translated",
+      "source_hash": 735119309
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_073",
+      "source": "琴葉のプロデューサー",
+      "target": "Kotoha's Producer",
+      "status": "translated",
+      "source_hash": 2473418920
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_074",
+      "source": "摩美々のプロデューサー",
+      "target": "Mamimi's Producer",
+      "status": "translated",
+      "source_hash": 247093265
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_075",
+      "source": "玲音のプロデューサー",
+      "target": "Leon's Producer",
+      "status": "translated",
+      "source_hash": 3053862772
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_076",
+      "source": "詩花のプロデューサー",
+      "target": "Shika's Producer",
+      "status": "translated",
+      "source_hash": 2763231386
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_077",
+      "source": "亜夜のプロデューサー",
+      "target": "Aya's Producer",
+      "status": "translated",
+      "source_hash": 470808575
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_078",
+      "source": "日本全国★コンプリート",
+      "target": "All of Japan ★ Complete",
+      "status": "translated",
+      "source_hash": 1147987881
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_082",
+      "source": "北東エリア★コンプリート",
+      "target": "Northeast Area ★ Complete",
+      "status": "translated",
+      "source_hash": 4075885921
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_083",
+      "source": "中央エリア★コンプリート",
+      "target": "Central Area ★ Complete",
+      "status": "translated",
+      "source_hash": 1246589444
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_084",
+      "source": "南エリア★コンプリート",
+      "target": "South Area ★ Complete",
+      "status": "translated",
+      "source_hash": 3617213117
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_085",
+      "source": "西エリア★コンプリート",
+      "target": "West Area ★ Complete",
+      "status": "translated",
+      "source_hash": 1864773080
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_086",
+      "source": "上方エリア★コンプリート",
+      "target": "Kamigata Area ★ Complete",
+      "status": "translated",
+      "source_hash": 2106819126
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_087",
+      "source": "首都エリア★コンプリート",
+      "target": "Capital Area ★ Complete",
+      "status": "translated",
+      "source_hash": 3308250451
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_088",
+      "source": "※仮：アフターストーリー【ルミナス・アズール編】 ※クール",
+      "target": "*Tentative: After Story [LUMINOUS Azure Arc] *Cool",
+      "status": "translated",
+      "source_hash": 2639066373
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_089",
+      "source": "※仮：アフターストーリー【スマイルフェスタ編】　※１５周年",
+      "target": "*Tentative: After Story [Smile Festa Arc] *15th Anniversary",
+      "status": "translated",
+      "source_hash": 636523104
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_090",
+      "source": "※仮：アフターストーリー【スターリットレインボー】　※765AS",
+      "target": "*Tentative: After Story [Starlit Rainbow] *765AS",
+      "status": "translated",
+      "source_hash": 2488458612
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_091",
+      "source": "※仮：アフターストーリー【ルミナス・ジャッロ編】※パッション",
+      "target": "*Tentative: After Story [LUMINOUS Giallo Arc] *Passion",
+      "status": "translated",
+      "source_hash": 753842705
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_092",
+      "source": "※仮：アフターストーリー【ルミナス・ルーフス編】　※キュート",
+      "target": "*Tentative: After Story [LUMINOUS Rufus Arc] *Cute",
+      "status": "translated",
+      "source_hash": 1046156799
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_093",
+      "source": "炎をつなぐ人",
+      "target": "The One Who Carries the Flame",
+      "status": "translated",
+      "source_hash": 2263315098
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_094",
+      "source": "ファイヤーパフォーマー",
+      "target": "Fire Performer",
+      "status": "translated",
+      "source_hash": 456149539
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_095",
+      "source": "ディアマントのプロデューサー",
+      "target": "Diamant's Producer",
+      "status": "translated",
+      "source_hash": 2743872838
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_096",
+      "source": "ルミナスの絆ビギナー",
+      "target": "LUMINOUS Kizuna Beginner",
+      "status": "translated",
+      "source_hash": 2973336232
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_097",
+      "source": "ルミナスの絆エキスパート",
+      "target": "LUMINOUS Kizuna Expert",
+      "status": "translated",
+      "source_hash": 159770061
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_098",
+      "source": "ルミナスの絆マスター",
+      "target": "LUMINOUS Kizuna Master",
+      "status": "translated",
+      "source_hash": 1374090651
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "PRODUCERTITLE_POP_001",
+      "source": "称号を取得しました",
+      "target": "Title acquired!",
+      "status": "translated",
+      "source_hash": 890592409
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_001",
+      "source": "プロジェクトルミナスのプロデュースを開始した",
+      "target": "Began to Produce Project LUMINOUS",
+      "status": "translated",
+      "source_hash": 2343214955
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_002",
+      "source": "PLvが3になった",
+      "target": "Reached PLv 3",
+      "status": "translated",
+      "source_hash": 2568958085
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_003",
+      "source": "PLvが5になった",
+      "target": "Reached PLv 5",
+      "status": "translated",
+      "source_hash": 564352992
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_004",
+      "source": "PLvが8になった",
+      "target": "Reached PLv 8",
+      "status": "translated",
+      "source_hash": 3161747289
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_005",
+      "source": "PLvが11になった",
+      "target": "Reached PLv 11",
+      "status": "translated",
+      "source_hash": 80218172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_006",
+      "source": "PLvが14になった",
+      "target": "Reached PLv 14",
+      "status": "translated",
+      "source_hash": 377333714
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_007",
+      "source": "PLvが17になった",
+      "target": "Reached PLv 17",
+      "status": "translated",
+      "source_hash": 2931933367
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_008",
+      "source": "PLvがMAXになった",
+      "target": "Reached max PLv",
+      "status": "translated",
+      "source_hash": 4137865441
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_009",
+      "source": "全てのルミナスメンバーの絆Lvが12の状態で\r\nトゥルーエンドをクリア",
+      "target": "Cleared the True End with every LUMINOUS\r\nmember at Kizuna Lv 12",
+      "status": "translated",
+      "source_hash": 1310635908
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_010",
+      "source": "誰か一人の絆Lvが4に到達",
+      "target": "Reached Kizuna Lv 4 with any idol",
+      "status": "translated",
+      "source_hash": 4290574480
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_011",
+      "source": "誰か一人の絆Lvが8に到達",
+      "target": "Reached Kizuna Lv 8 with any idol",
+      "status": "translated",
+      "source_hash": 1191223285
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_012",
+      "source": "誰か一人の絆Lvが12に到達",
+      "target": "Reached Kizuna Lv 12 with any idol",
+      "status": "translated",
+      "source_hash": 1437937691
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_013",
+      "source": "765所属のアイドルの絆Lvの総合値が\r\n78に到達",
+      "target": "Total Kizuna Lv of 765Pro idols reached\r\n78",
+      "status": "translated",
+      "source_hash": 3976812414
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_014",
+      "source": "765所属の全てのアイドルの絆Lvが\r\n13に到達",
+      "target": "Every 765Pro idol reached\r\nKizuna Lv 13",
+      "status": "translated",
+      "source_hash": 1893625799
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_015",
+      "source": "ミリオン所属のアイドルの絆Lvの総合値が\r\n30に到達",
+      "target": "Total Kizuna Lv of Million Live! idols\r\nreached 30",
+      "status": "translated",
+      "source_hash": 3361867938
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_016",
+      "source": "ミリオン所属の全てのアイドルの絆Lvが\r\n13に到達",
+      "target": "Every Million Live! idol reached\r\nKizuna Lv 13",
+      "status": "translated",
+      "source_hash": 3671566156
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_017",
+      "source": "シンデレラ所属のアイドルの絆Lvの総合値が\r\n30に到達",
+      "target": "Total Kizuna Lv of Cinderella Girls idols\r\nreached 30",
+      "status": "translated",
+      "source_hash": 1651228713
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_018",
+      "source": "シンデレラ所属の全てのアイドルの絆Lvが\r\n13に到達",
+      "target": "Every Cinderella Girls idol reached\r\nKizuna Lv 13",
+      "status": "translated",
+      "source_hash": 973656191
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_019",
+      "source": "シャイニー所属のアイドルの絆Lvの総合値が\r\n30に到達",
+      "target": "Total Kizuna Lv of Shiny Colors idols\r\nreached 30",
+      "status": "translated",
+      "source_hash": 2192881434
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_020",
+      "source": "シャイニー所属の全てのアイドルの絆Lvが\r\n13に到達",
+      "target": "Every Shiny Colors idol reached\r\nKizuna Lv 13",
+      "status": "translated",
+      "source_hash": 1899233139
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_021",
+      "source": "心白との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Kohaku",
+      "status": "translated",
+      "source_hash": 3381630998
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_022",
+      "source": "春香との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Haruka",
+      "status": "translated",
+      "source_hash": 3678025720
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_023",
+      "source": "千早との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Chihaya",
+      "status": "translated",
+      "source_hash": 1669746845
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_024",
+      "source": "雪歩との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Yukiho",
+      "status": "translated",
+      "source_hash": 4266747940
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_025",
+      "source": "やよいとの絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Yayoi",
+      "status": "translated",
+      "source_hash": 1189941057
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_026",
+      "source": "律子との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Ritsuko",
+      "status": "translated",
+      "source_hash": 1415094447
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_027",
+      "source": "あずさとの絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Azusa",
+      "status": "translated",
+      "source_hash": 3974416330
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_028",
+      "source": "伊織との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Iori",
+      "status": "translated",
+      "source_hash": 3028801436
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_029",
+      "source": "真との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Makoto",
+      "status": "translated",
+      "source_hash": 205238521
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_030",
+      "source": "亜美との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Ami",
+      "status": "translated",
+      "source_hash": 3180986349
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_031",
+      "source": "真美との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Mami",
+      "status": "translated",
+      "source_hash": 86349960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_032",
+      "source": "美希との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Miki",
+      "status": "translated",
+      "source_hash": 395327334
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_033",
+      "source": "貴音との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Takane",
+      "status": "translated",
+      "source_hash": 2938916867
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_034",
+      "source": "響との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Hibiki",
+      "status": "translated",
+      "source_hash": 855337146
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_035",
+      "source": "未来との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Mirai",
+      "status": "translated",
+      "source_hash": 2319912927
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_036",
+      "source": "静香との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Shizuka",
+      "status": "translated",
+      "source_hash": 2566037553
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_037",
+      "source": "翼との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Tsubasa",
+      "status": "translated",
+      "source_hash": 542033748
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_038",
+      "source": "歌織との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Kaori",
+      "status": "translated",
+      "source_hash": 2016270082
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_039",
+      "source": "紬との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Tsumugi",
+      "status": "translated",
+      "source_hash": 3230773351
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_040",
+      "source": "菜々との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Nana",
+      "status": "translated",
+      "source_hash": 3076323060
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_041",
+      "source": "蘭子との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Ranko",
+      "status": "translated",
+      "source_hash": 266375569
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_042",
+      "source": "美嘉との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Mika",
+      "status": "translated",
+      "source_hash": 492125823
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_043",
+      "source": "杏との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Anzu",
+      "status": "translated",
+      "source_hash": 2783533338
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_044",
+      "source": "きらりとの絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Kirari",
+      "status": "translated",
+      "source_hash": 943612323
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_045",
+      "source": "咲耶との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Sakuya",
+      "status": "translated",
+      "source_hash": 2156005062
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_046",
+      "source": "果穂との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Kaho",
+      "status": "translated",
+      "source_hash": 2453121320
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_047",
+      "source": "凛世との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Rinze",
+      "status": "translated",
+      "source_hash": 713805389
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_048",
+      "source": "甘奈との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Amana",
+      "status": "translated",
+      "source_hash": 1927863835
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_049",
+      "source": "甜花との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with Tenka",
+      "status": "translated",
+      "source_hash": 3394550142
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_050",
+      "source": "全ての関係者との信頼LvがMAXになった",
+      "target": "Maxed out Trust Lv with all contacts",
+      "status": "translated",
+      "source_hash": 2079782506
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_051",
+      "source": "プロジェクトルミナスをプロデュースし\r\nスターリットシーズンを制覇させた",
+      "target": "Produced Project LUMINOUS and\r\nconquered Starlit Season",
+      "status": "translated",
+      "source_hash": 3276443919
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_052",
+      "source": "トゥルーエンドを達成",
+      "target": "Achieved the True End",
+      "status": "translated",
+      "source_hash": 3523165921
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_053",
+      "source": "レッスンを100回行わせた\r\n（全てのレッスンが対象）",
+      "target": "Completed 100 Lessons\r\n(All Lesson types count)",
+      "status": "translated",
+      "source_hash": 1766021508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_054",
+      "source": "営業を100回行わせた\r\n（全ての営業が対象）",
+      "target": "Completed Work 100 times\r\n(All Work types count)",
+      "status": "translated",
+      "source_hash": 4103364925
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_055",
+      "source": "ステージを100回行わせた\r\n（全てのステージが対象）",
+      "target": "Completed 100 Stages\r\n(All Stage types count)",
+      "status": "translated",
+      "source_hash": 1277691480
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_056",
+      "source": "絆コミュを累計100回実行",
+      "target": "Viewed 100 Kizuna Commus in total",
+      "status": "translated",
+      "source_hash": 1587390902
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_057",
+      "source": "団結コミュを２９種類見た",
+      "target": "Viewed all 29 Unity Commu types",
+      "status": "translated",
+      "source_hash": 3860975315
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_058",
+      "source": "クロスオーバー 50%達成",
+      "target": "Reached 50% Crossover",
+      "status": "translated",
+      "source_hash": 3192053381
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_059",
+      "source": "クロスオーバーコミュを全て見た",
+      "target": "Viewed all Crossover Commus",
+      "status": "translated",
+      "source_hash": 117357024
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_060",
+      "source": "ライブを30回行わせた",
+      "target": "Held 30 Lives",
+      "status": "translated",
+      "source_hash": 4118409609
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_061",
+      "source": "オーディションを30回行わせた",
+      "target": "Held 30 Auditions",
+      "status": "translated",
+      "source_hash": 1304794860
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_062",
+      "source": "フェスを30回行わせた",
+      "target": "Held 30 Fes events",
+      "status": "translated",
+      "source_hash": 1601190146
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_063",
+      "source": "トライアルゲートでステージを30回行わせた\r\n（トライアルゲート内の全てのステージが対象）",
+      "target": "Completed 30 Stages at the Trial Gate\r\n(All Trial Gate Stages count)",
+      "status": "translated",
+      "source_hash": 3888930407
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_064",
+      "source": "これまでに獲得したマニーが1,000,000に達した\r\n（DLC購入分は除く）",
+      "target": "Total Money earned reached 1,000,000\r\n(Excludes Money from DLC purchases)",
+      "status": "translated",
+      "source_hash": 2048616158
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_065",
+      "source": "ラッキーオーラで使ったマニーの総額が\r\n100,000に達した",
+      "target": "Total Money spent on Lucky Aura\r\nreached 100,000",
+      "status": "translated",
+      "source_hash": 3265724859
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_066",
+      "source": "1回のステージでアイドルたちが\r\n500,000以上のスコアを獲得した",
+      "target": "Idols scored 500,000 or more\r\nin a single Stage",
+      "status": "translated",
+      "source_hash": 3490885205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_067",
+      "source": "アイドルたちにクライマックスアピールを\r\n発動させた回数が30回に達した",
+      "target": "Had idols trigger Climax Appeals\r\n30 times",
+      "status": "translated",
+      "source_hash": 1756285232
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_068",
+      "source": "アイドルたちにユニゾンアピールを発動させた回数が\r\n100回に達した",
+      "target": "Had idols trigger Unison Appeals\r\n100 times",
+      "status": "translated",
+      "source_hash": 818796902
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_069",
+      "source": "アイドルたちに思い出アピールを発動させた回数が\r\n500回に達した",
+      "target": "Had idols trigger Memory Appeals\r\n500 times",
+      "status": "translated",
+      "source_hash": 2289155587
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_070",
+      "source": "衣装を全て購入した",
+      "target": "Purchased all costumes",
+      "status": "translated",
+      "source_hash": 970191127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_071",
+      "source": "全ての楽曲を獲得した",
+      "target": "Unlocked all songs",
+      "status": "translated",
+      "source_hash": 2171573874
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_072",
+      "source": "楓の絆Lvが13に到達",
+      "target": "Reached Kizuna Lv 13 with Kaede",
+      "status": "translated",
+      "source_hash": 2480552348
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_073",
+      "source": "琴葉の絆Lvが13に到達",
+      "target": "Reached Kizuna Lv 13 with Kotoha",
+      "status": "translated",
+      "source_hash": 728129273
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_074",
+      "source": "摩美々の絆Lvが13に到達",
+      "target": "Reached Kizuna Lv 13 with Mamimi",
+      "status": "translated",
+      "source_hash": 3065079360
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_075",
+      "source": "玲音の絆Lvが13に到達",
+      "target": "Reached Kizuna Lv 13 with Leon",
+      "status": "translated",
+      "source_hash": 235733285
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_076",
+      "source": "詩花の絆Lvが13に到達",
+      "target": "Reached Kizuna Lv 13 with Shika",
+      "status": "translated",
+      "source_hash": 481865419
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_077",
+      "source": "亜夜の絆Lvが13に到達",
+      "target": "Reached Kizuna Lv 13 with Aya",
+      "status": "translated",
+      "source_hash": 2751777198
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_078",
+      "source": "『るみなすじゃぱん』の全てのエリアをクリアした",
+      "target": "Cleared every area in LUMINOUS Japan",
+      "status": "translated",
+      "source_hash": 4234664440
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_079",
+      "source": "累計最大チェイン数が10,000を超えた",
+      "target": "Total maximum Chain exceeded 10,000",
+      "status": "translated",
+      "source_hash": 1155251869
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_080",
+      "source": "ユニゾンチャージを1000回発動",
+      "target": "Triggered Unison Charge 1,000 times",
+      "status": "translated",
+      "source_hash": 3774079931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_081",
+      "source": "思い出ドライブを1000回発動",
+      "target": "Triggered Memory Drive 1,000 times",
+      "status": "translated",
+      "source_hash": 1481606366
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_082",
+      "source": "『るみなすじゃぱん』の北東エリアをクリアした",
+      "target": "Cleared the Northeast Area of LUMINOUS Japan",
+      "status": "translated",
+      "source_hash": 1257909040
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_083",
+      "source": "『るみなすじゃぱん』の中央エリアをクリアした",
+      "target": "Cleared the Central Area of LUMINOUS Japan",
+      "status": "translated",
+      "source_hash": 4064693333
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_084",
+      "source": "『るみなすじゃぱん』の南エリアをクリアした",
+      "target": "Cleared the South Area of LUMINOUS Japan",
+      "status": "translated",
+      "source_hash": 1871803628
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_085",
+      "source": "『るみなすじゃぱん』の西エリアをクリアした",
+      "target": "Cleared the West Area of LUMINOUS Japan",
+      "status": "translated",
+      "source_hash": 3610055561
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_086",
+      "source": "『るみなすじゃぱん』の上方エリアをクリアした",
+      "target": "Cleared the Kamigata Area of LUMINOUS Japan",
+      "status": "translated",
+      "source_hash": 3315121255
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_087",
+      "source": "『るみなすじゃぱん』の首都エリアをクリアした",
+      "target": "Cleared the Capital Area of LUMINOUS Japan",
+      "status": "translated",
+      "source_hash": 2099567362
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_088",
+      "source": "アフターストーリー【ルミナス・アズール編】をクリアする",
+      "target": "Clear After Story [LUMINOUS Azure Arc]",
+      "status": "translated",
+      "source_hash": 625462100
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_089",
+      "source": "アフターストーリー【スマイルフェスタ編】をクリアする",
+      "target": "Clear After Story [Smile Festa Arc]",
+      "status": "translated",
+      "source_hash": 2650516529
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_090",
+      "source": "アフターストーリー【スターリットレインボー編】をクリアする",
+      "target": "Clear After Story [Starlit Rainbow Arc]",
+      "status": "translated",
+      "source_hash": 744088357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_091",
+      "source": "アフターストーリー【ルミナス・ジャッロ編】をクリアする",
+      "target": "Clear After Story [LUMINOUS Giallo Arc]",
+      "status": "translated",
+      "source_hash": 2498069568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_092",
+      "source": "アフターストーリー【ルミナス・ルーフス編】をクリアする",
+      "target": "Clear After Story [LUMINOUS Rufus Arc]",
+      "status": "translated",
+      "source_hash": 2253401006
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_093",
+      "source": "961所属のアイドルの絆Lvの総合値が18に到達（6Lv×3人）",
+      "target": "Total Kizuna Lv of 961Pro idols reached 18 (Lv 6 × 3 idols)",
+      "status": "translated",
+      "source_hash": 1055673547
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_094",
+      "source": "961所属の全てのアイドルの絆Lvが13に到達",
+      "target": "Every 961Pro idol reached Kizuna Lv 13",
+      "status": "translated",
+      "source_hash": 2738582642
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_095",
+      "source": "ディアマントチャレンジ・ファイナルをクリアする",
+      "target": "Clear Diamant Challenge Final",
+      "status": "translated",
+      "source_hash": 461837079
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_096",
+      "source": "ルミナスのメンバーたちとの\r\n絆Lvの合計が５０になった",
+      "target": "Total Kizuna Lv with LUMINOUS members\r\nreached 50",
+      "status": "translated",
+      "source_hash": 154320121
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_097",
+      "source": "ルミナスのメンバーたちとの\r\n絆Lvの合計が２００になった",
+      "target": "Total Kizuna Lv with LUMINOUS members\r\nreached 200",
+      "status": "translated",
+      "source_hash": 2978929564
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_098",
+      "source": "ルミナスのメンバー全員との絆LvがMAXになった",
+      "target": "Maxed out Kizuna Lv with all LUMINOUS members",
+      "status": "translated",
+      "source_hash": 3924675530
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "P_TITLE_NAME_EXPLANATION_100",
+      "source": "この条件はまだ開放されていません\r\n※ゲームが進行すると条件が表示されます",
+      "target": "This condition is not yet unlocked\r\n* It appears as the game progresses",
+      "status": "translated",
+      "source_hash": 2830349409
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_001",
+      "source": "LIVE",
+      "target": "LIVE",
+      "status": "translated",
+      "source_hash": 1034746939
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_002",
+      "source": "AUDITION",
+      "target": "AUDITION",
+      "status": "translated",
+      "source_hash": 790189013
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_003",
+      "source": "FES",
+      "target": "FES",
+      "status": "translated",
+      "source_hash": 2544186544
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_004",
+      "source": "MEDLEY LIVE",
+      "target": "MEDLEY LIVE",
+      "status": "translated",
+      "source_hash": 175246345
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_005",
+      "source": "MEDLEY AUDITION",
+      "target": "MEDLEY AUDITION",
+      "status": "translated",
+      "source_hash": 2999872364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_006",
+      "source": "MEDLEY FES",
+      "target": "MEDLEY FES",
+      "status": "translated",
+      "source_hash": 2692465794
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_007",
+      "source": "NEW",
+      "target": "NEW",
+      "status": "translated",
+      "source_hash": 415736807
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_008",
+      "source": "UNIT",
+      "target": "UNIT",
+      "status": "translated",
+      "source_hash": 1084535729
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_009",
+      "source": "MEDLEY",
+      "target": "MEDLEY",
+      "status": "translated",
+      "source_hash": 4162376916
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_010",
+      "source": "LIVE13",
+      "target": "LIVE13",
+      "status": "translated",
+      "source_hash": 1236966336
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_011",
+      "source": "LIVE29",
+      "target": "LIVE29",
+      "status": "translated",
+      "source_hash": 4043766949
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_012",
+      "source": "LIVE32",
+      "target": "LIVE32",
+      "status": "translated",
+      "source_hash": 3820180299
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_013",
+      "source": "TOTAL",
+      "target": "TOTAL",
+      "status": "translated",
+      "source_hash": 1527723054
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_015",
+      "source": "HOKKAIDO",
+      "target": "HOKKAIDO",
+      "status": "translated",
+      "source_hash": 2120510450
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_017",
+      "source": "AOMORI",
+      "target": "AOMORI",
+      "status": "translated",
+      "source_hash": 3563955065
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_018",
+      "source": "AKITA",
+      "target": "AKITA",
+      "status": "translated",
+      "source_hash": 2349773615
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_019",
+      "source": "IWATE",
+      "target": "IWATE",
+      "status": "translated",
+      "source_hash": 884134986
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_020",
+      "source": "YAMAGATA",
+      "target": "YAMAGATA",
+      "status": "translated",
+      "source_hash": 3342179363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_021",
+      "source": "MIYAGI",
+      "target": "MIYAGI",
+      "status": "translated",
+      "source_hash": 2139749190
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_022",
+      "source": "FUKUSHIMA",
+      "target": "FUKUSHIMA",
+      "status": "translated",
+      "source_hash": 1832670376
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_023",
+      "source": "GIFU",
+      "target": "GIFU",
+      "status": "translated",
+      "source_hash": 3581948877
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_024",
+      "source": "AICHI",
+      "target": "AICHI",
+      "status": "translated",
+      "source_hash": 1213664116
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_025",
+      "source": "ISHIKAWA",
+      "target": "ISHIKAWA",
+      "status": "translated",
+      "source_hash": 4041960465
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_026",
+      "source": "FUKUI",
+      "target": "FUKUI",
+      "status": "translated",
+      "source_hash": 3797861375
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_027",
+      "source": "NIIGATA",
+      "target": "NIIGATA",
+      "status": "translated",
+      "source_hash": 1524802714
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_028",
+      "source": "NAGANO",
+      "target": "NAGANO",
+      "status": "translated",
+      "source_hash": 42054860
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_029",
+      "source": "SHIZUOKA",
+      "target": "SHIZUOKA",
+      "status": "translated",
+      "source_hash": 3124614057
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_030",
+      "source": "TOYAMA",
+      "target": "TOYAMA",
+      "status": "translated",
+      "source_hash": 195009725
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_031",
+      "source": "FUKUOKA",
+      "target": "FUKUOKA",
+      "status": "translated",
+      "source_hash": 3005479896
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_032",
+      "source": "SAGA",
+      "target": "SAGA",
+      "status": "translated",
+      "source_hash": 2710983734
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_033",
+      "source": "NAGASAKI",
+      "target": "NAGASAKI",
+      "status": "translated",
+      "source_hash": 422196051
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_034",
+      "source": "OITA",
+      "target": "OITA",
+      "status": "translated",
+      "source_hash": 2231176170
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_035",
+      "source": "KUMAMOTO",
+      "target": "KUMAMOTO",
+      "status": "translated",
+      "source_hash": 1010920591
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_036",
+      "source": "MIYAZAKI",
+      "target": "MIYAZAKI",
+      "status": "translated",
+      "source_hash": 787792737
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_037",
+      "source": "KAGOSHIMA",
+      "target": "KAGOSHIMA",
+      "status": "translated",
+      "source_hash": 2521342980
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_038",
+      "source": "OKINAWA",
+      "target": "OKINAWA",
+      "status": "translated",
+      "source_hash": 3458970706
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_039",
+      "source": "HIROSHIMA",
+      "target": "HIROSHIMA",
+      "status": "translated",
+      "source_hash": 1989661495
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_040",
+      "source": "TOTTORI",
+      "target": "TOTTORI",
+      "status": "translated",
+      "source_hash": 22713764
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_041",
+      "source": "SHIMANE",
+      "target": "SHIMANE",
+      "status": "translated",
+      "source_hash": 3118920385
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_042",
+      "source": "YAMAGUCHI",
+      "target": "YAMAGUCHI",
+      "status": "translated",
+      "source_hash": 2874367279
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_043",
+      "source": "EHIME",
+      "target": "EHIME",
+      "status": "translated",
+      "source_hash": 334445130
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_044",
+      "source": "KOCHI",
+      "target": "KOCHI",
+      "status": "translated",
+      "source_hash": 2386035443
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_045",
+      "source": "TOKUSHIMA",
+      "target": "TOKUSHIMA",
+      "status": "translated",
+      "source_hash": 914646422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_046",
+      "source": "KAGAWA",
+      "target": "KAGAWA",
+      "status": "translated",
+      "source_hash": 607242872
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_047",
+      "source": "OOSAKA",
+      "target": "OOSAKA",
+      "status": "translated",
+      "source_hash": 2626530589
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_048",
+      "source": "KYOTO",
+      "target": "KYOTO",
+      "status": "translated",
+      "source_hash": 3303980363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_049",
+      "source": "NARA",
+      "target": "NARA",
+      "status": "translated",
+      "source_hash": 2085804590
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_050",
+      "source": "SHIGA",
+      "target": "SHIGA",
+      "status": "translated",
+      "source_hash": 3455096122
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_051",
+      "source": "WAKAYAMA",
+      "target": "WAKAYAMA",
+      "status": "translated",
+      "source_hash": 1967977055
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_052",
+      "source": "MIE",
+      "target": "MIE",
+      "status": "translated",
+      "source_hash": 1744395697
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_053",
+      "source": "HYOGO",
+      "target": "HYOGO",
+      "status": "translated",
+      "source_hash": 3745856212
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_054",
+      "source": "OKAYAMA",
+      "target": "OKAYAMA",
+      "status": "translated",
+      "source_hash": 1116865133
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_055",
+      "source": "TOKYO A",
+      "target": "TOKYO A",
+      "status": "translated",
+      "source_hash": 4197344520
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_056",
+      "source": "SAITAMA",
+      "target": "SAITAMA",
+      "status": "translated",
+      "source_hash": 3902524134
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_057",
+      "source": "CHIBA",
+      "target": "CHIBA",
+      "status": "translated",
+      "source_hash": 1344777603
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_058",
+      "source": "KANAGAWA",
+      "target": "KANAGAWA",
+      "status": "translated",
+      "source_hash": 138722773
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_059",
+      "source": "GUNMA",
+      "target": "GUNMA",
+      "status": "translated",
+      "source_hash": 2969098928
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_060",
+      "source": "TOCHIGI",
+      "target": "TOCHIGI",
+      "status": "translated",
+      "source_hash": 1132434137
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_061",
+      "source": "IBARAKI",
+      "target": "IBARAKI",
+      "status": "translated",
+      "source_hash": 4223923644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_062",
+      "source": "YAMANASHI",
+      "target": "YAMANASHI",
+      "status": "translated",
+      "source_hash": 3916847698
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TAB_TEXT_063",
+      "source": "TOKYO B",
+      "target": "TOKYO B",
+      "status": "translated",
+      "source_hash": 1372208439
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_012",
+      "source": "ライブランキング",
+      "target": "Live Ranking",
+      "status": "translated",
+      "source_hash": 1553852499
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_013",
+      "source": "オーディションランキング",
+      "target": "Audition Ranking",
+      "status": "translated",
+      "source_hash": 3827404598
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_014",
+      "source": "フェスランキング",
+      "target": "Fes Ranking",
+      "status": "translated",
+      "source_hash": 2046211983
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_015",
+      "source": "メドレーライブランキング",
+      "target": "Medley Live Ranking",
+      "status": "translated",
+      "source_hash": 3242905834
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_016",
+      "source": "メドレーオーディションランキング",
+      "target": "Medley Audition Ranking",
+      "status": "translated",
+      "source_hash": 3556736772
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_017",
+      "source": "メドレーフェスランキング",
+      "target": "Medley Fes Ranking",
+      "status": "translated",
+      "source_hash": 1799559265
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_018",
+      "source": "新着MVランキング",
+      "target": "New MV Ranking",
+      "status": "translated",
+      "source_hash": 857737271
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "RANKING_TITLE_TEXT_019",
+      "source": "UNITランキング",
+      "target": "Unit Ranking",
+      "status": "translated",
+      "source_hash": 2342285138
+    }
+  ]
+}

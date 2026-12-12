@@ -1,0 +1,1424 @@
+{
+  "schema_version": 1,
+  "category": "out_md_tutorial_03",
+  "description": "Out_MD.locres [tutorial] part 3/5 (177 entries, 169 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_00",
+      "source": "ステージ活動中『<col_sys>ユニゾンアピール</>』に複数のアイドルが\r\n同時に参加することで、その効果をアップするスキルがあります。\r\nそれが『<col_sys>ユニゾンチャージ</>』です",
+      "target": "<col_sys>Unison Charge</> is a stage skill that boosts\r\n<col_sys>Unison Appeal</> by having multiple idols\r\njoin in at once.",
+      "status": "translated",
+      "source_hash": 1543618938
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_01",
+      "source": "シンクロゲージがMAXのときに『<col_sys>ユニゾンチャージボタン</>』を\r\n押すと、ユニゾンアピールに他のアイドルが参加する形で、\r\n『<col_sys>ユニゾンチャージDUO</>』に切り替わります",
+      "target": "With a MAX Synchro Gauge, press the\r\n<col_sys>Unison Charge button</> to add another idol to\r\nyour Unison Appeal as <col_sys>Unison Charge DUO</>.",
+      "status": "translated",
+      "source_hash": 3837634079
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_02",
+      "source": "また、このスキルを習得しているアイドルが多ければ、\r\n『<col_sys>TRIO</>』『<col_sys>QUARTET</>』『<col_sys>QUINTET</>』と、\r\n参加人数を、さらに増やすことができます",
+      "target": "With more idols who know this skill, you can\r\nadd even more participants: <col_sys>TRIO</>,\r\n<col_sys>QUARTET</>, and <col_sys>QUINTET</>.",
+      "status": "translated",
+      "source_hash": 4127721969
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_03",
+      "source": "ただし、ユニゾンチャージを行うには『<col_sys>思い出</>』が必要です。\r\n参加人数を増やすたび、思い出を『<col_sys>１つ消費</>』します",
+      "target": "Unison Charge requires <col_sys>Memory</>.\r\nEach extra idol added <col_sys>uses 1 Memory</>.",
+      "status": "translated",
+      "source_hash": 1320447636
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_04",
+      "source": "ユニゾンチャージを行った状態で、ユニゾンアピールを\r\n使用すると、使用者のユニゾンアピールに加えて、参加アイドルの\r\nユニゾンアピールが持つ『<col_sys>追加効果</>』が『<col_sys>同時</>』に発生します",
+      "target": "Using a charged Unison Appeal triggers the user's\r\neffect plus every joined idol's <col_sys>extra effects</>\r\n<col_sys>at the same time</>.",
+      "status": "translated",
+      "source_hash": 3546502701
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_05",
+      "source": "また、ユニゾンチャージを行った状態で、ユニゾンアピールを\r\n使用すると、同時に『<col_sys>ユニゾンチャージボーナス</>』が発生し、\r\n多くの『<col_sys>スコア</>』を獲得します",
+      "target": "A charged Unison Appeal also grants a\r\n<col_sys>Unison Charge Bonus</> for a huge boost\r\nto your <col_sys>Score</>.",
+      "status": "translated",
+      "source_hash": 1809789256
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_06",
+      "source": "スキルの効果を発揮するには、ステージに参加する\r\nユニットの中に、このスキルを習得しているアイドルが\r\n『<col_sys>２名以上</>』必要です",
+      "target": "To activate Unison Charge, your stage unit needs\r\n<col_sys>2 or more</> idols who know this skill.",
+      "status": "translated",
+      "source_hash": 2037030566
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_07",
+      "source": "ユニゾンチャージを行うと、シンクロゲージ下に表示されている、\r\nユニゾンアピールの『<col_sys>参加アイドル</>』が増えていきます。\r\n一番左のアイドルが、ユニゾンアピールの『<col_sys>使用者</>』です",
+      "target": "Charging adds <col_sys>participants</> to the Unison Appeal\r\nlist under the Synchro Gauge. The leftmost idol\r\nis the appeal's <col_sys>user</>.",
+      "status": "translated",
+      "source_hash": 3252091331
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_08",
+      "source": "このスキルを習得していないアイドルが使用者のときに、\r\nユニゾンチャージを行うと、スキルを習得しているアイドルに\r\n『<col_sys>使用者</>』が切り替わります",
+      "target": "If the current user doesn't know this skill,\r\ncharging switches the <col_sys>user</> to an idol\r\nwho does.",
+      "status": "translated",
+      "source_hash": 2578835861
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_09",
+      "source": "ただし『<col_sys>能力リクエスト変更</>』の追加効果のみ、\r\nその効果の重複はせず、参加アイドルの並びに対し、\r\n『<col_sys>右側にいるアイドル</>』の追加効果が『<col_sys>優先</>』されます",
+      "target": "<col_sys>Ability Request Change</> effects don't stack.\r\nAmong participants, the <col_sys>rightmost idol</>'s\r\neffect takes <col_sys>priority</>.",
+      "status": "translated",
+      "source_hash": 554274544
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_50_10",
+      "source": "なお、ユニゾンチャージに参加できるアイドルは、\r\nユニゾンチャージの『<col_sys>スキル</>』を習得しているアイドルのみです。\r\nそれは、ユニゾンアピールの使用者も同じです",
+      "target": "Only idols with the Unison Charge <col_sys>skill</> can\r\njoin a charge—including the Unison Appeal's user.",
+      "status": "translated",
+      "source_hash": 2427175396
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_60_00",
+      "source": "ステージ活動の『<col_sys>フェス</>』では、\r\nライバルも『<col_sys>ユニゾンアピール</>』を使用します。\r\nその間は、自分たちのユニゾンアピールは使えません",
+      "target": "In <col_sys>Fes</> stages, rivals also use <col_sys>Unison Appeal</>.\r\nWhile theirs is active, you can't use yours.",
+      "status": "translated",
+      "source_hash": 4087909552
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_60_01",
+      "source": "ただし、ライバルのユニゾンアピール中であっても、\r\n自分たちのユニゾンアピールを使えるようにする\r\nスキルがあります。それが『<col_sys>ユニゾンカウンター</>』です",
+      "target": "<col_sys>Unison Counter</> lets you trigger your own\r\nUnison Appeal even during a rival's.",
+      "status": "translated",
+      "source_hash": 1259662293
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_60_02",
+      "source": "ライバルのユニゾンアピール中に、\r\n『<col_sys>シンクロゲージ</>』をMAXにすると、\r\nユニゾンカウンターを使用できます",
+      "target": "Fill your <col_sys>Synchro Gauge</> to MAX during a rival's\r\nUnison Appeal to activate Unison Counter.",
+      "status": "translated",
+      "source_hash": 1503740987
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_60_03",
+      "source": "スキルの効果を発揮するには、ステージに参加する\r\nユニットの中に、このスキルを習得しているアイドルが\r\n『<col_sys>１名</>』必要です",
+      "target": "Your stage unit only needs <col_sys>1 idol</> who knows\r\nthis skill to activate it.",
+      "status": "translated",
+      "source_hash": 3776783198
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_60_04",
+      "source": "ユニゾンカウンターを使用すると、使用と同時に\r\nライバルのユニゾンアピールを『<col_sys>中断</>』し、\r\nすぐに『<col_sys>自分たちのユニゾンアピール</>』を開始します",
+      "target": "Unison Counter <col_sys>interrupts</> the rival's Unison\r\nAppeal and starts <col_sys>your own Unison Appeal</>.",
+      "status": "translated",
+      "source_hash": 2093620199
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_70_00",
+      "source": "ステージ活動の『<col_sys>フェス</>』では、\r\nライバルも『<col_sys>クライマックスアピール</>』を使用します",
+      "target": "In <col_sys>Fes</> stages, rivals also use\r\n<col_sys>Climax Appeal</>.",
+      "status": "translated",
+      "source_hash": 2530195446
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_70_01",
+      "source": "ライバルのクライマックスアピール中、\r\n自分たちの『<col_sys>ユニゾンアピール</>』と\r\n『<col_sys>クライマックスアピール</>』は使えません",
+      "target": "While a rival's Climax Appeal is active, you can't\r\nuse <col_sys>Unison Appeal</> or <col_sys>Climax Appeal</>.",
+      "status": "translated",
+      "source_hash": 779341971
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_70_02",
+      "source": "ただし、ライバルのクライマックスアピール中であっても、\r\n自分たちのクライマックスアピールを使えるようにする\r\nスキルがあります。それが『<col_sys>クライマックスカウンター</>』です",
+      "target": "<col_sys>Climax Counter</> lets you trigger your own\r\nClimax Appeal even during a rival's.",
+      "status": "translated",
+      "source_hash": 1019641725
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_70_03",
+      "source": "ライバルのクライマックスアピール中に、\r\n『<col_sys>スターゲージ</>』をMAXにすると、\r\nクライマックスカウンターを使用できます",
+      "target": "Fill your <col_sys>Star Gauge</> to MAX during a rival's\r\nClimax Appeal to activate Climax Counter.",
+      "status": "translated",
+      "source_hash": 2222594072
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_70_04",
+      "source": "スキルの効果を発揮するには、ステージに参加する\r\nユニットの中に、このスキルを習得しているアイドルが\r\n『<col_sys>１名</>』必要です",
+      "target": "Your stage unit only needs <col_sys>1 idol</> who knows\r\nthis skill to activate it.",
+      "status": "translated",
+      "source_hash": 430776481
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_70_05",
+      "source": "クライマックスカウンターを使用すると、使用と同時に\r\nライバルのクライマックスアピールを『<col_sys>中断</>』し、\r\nすぐに『<col_sys>自分たちのクライマックスアピール</>』を開始します",
+      "target": "Climax Counter <col_sys>interrupts</> the rival's Climax\r\nAppeal and starts <col_sys>your own Climax Appeal</>.",
+      "status": "translated",
+      "source_hash": 2702264260
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_80_00",
+      "source": "各アイドルのスキルボードから、\r\nそのアイドル『<col_sys>専用</>』の『<col_sys>ユニゾンアピール</>』を、\r\n新たに習得することができます",
+      "target": "Unlock each idol's <col_sys>exclusive</> <col_sys>Unison Appeal</>\r\non their Skill Board.",
+      "status": "translated",
+      "source_hash": 3931162583
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_80_01",
+      "source": "ただし、ステージ活動では、そのステージ中に使用できる\r\nユニゾンアピールは、アイドル１人につき『<col_sys>１つ</>』までです。\r\n活動前に『<col_sys>誰</>』が『<col_sys>何</>』を使うかを選んで下さい",
+      "target": "Each idol can bring only <col_sys>1</> Unison Appeal per\r\nstage. Choose <col_sys>who</> uses <col_sys>which</> before starting.",
+      "status": "translated",
+      "source_hash": 1391239346
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_80_02",
+      "source": "使用するユニゾンアピールの選択は、\r\nステージ活動前の『<col_sys>ユニット編成</>』から行えます。\r\nそのステージに合ったユニゾンアピールを選びましょう",
+      "target": "Set Unison Appeals in <col_sys>Unit Formation</> before\r\nthe stage. Pick ones that fit the stage.",
+      "status": "translated",
+      "source_hash": 1079578460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_077_00_00",
+      "source": "各レッスンの難易度『<col_sys>MASTER</>』では、ミニゲームに\r\n新しいルールが加わり、より一層難しくなります",
+      "target": "On <col_sys>MASTER</> Lesson difficulty, new minigame\r\nrules raise the challenge even further.",
+      "status": "translated",
+      "source_hash": 1983835256
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_077_00_01",
+      "source": "ですが、その難しくなった分だけ、レッスン効果が高くなり、\r\nアイドルのパラメータが『<col_sys>より大きく成長</>』します",
+      "target": "In return, Lesson rewards increase, boosting your\r\nidols' stats <col_sys>even further</>.",
+      "status": "translated",
+      "source_hash": 3464661789
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_078_00_00",
+      "source": "『<col_sys>Vo.レッスン</>』の難易度MASTERは、新たに\r\n『<col_sys>音階変化</>』の指示が追加されます。発声ボタンを入力したまま、\r\nその指示のタイミングで『<col_sys>↑</>』『<col_sys>↓</>』を入力しましょう",
+      "target": "MASTER <col_sys>Vocal Lesson</> adds <col_sys>pitch change</> cues.\r\nHold the vocal button, then press <col_sys>↑</> or <col_sys>↓</> on cue.",
+      "status": "translated",
+      "source_hash": 2140731331
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_078_00_01",
+      "source": "さらに、１セットの発生指示が長くなり、途中で\r\n『<col_sys>ブレスゲージ</>』を『<col_sys>回復</>』しないと、失敗してしまいます。\r\nそのため、発声指示の合間で、こまめに回復をしましょう",
+      "target": "Vocal sets also run longer—you'll fail unless you\r\n<col_sys>recover</> your <col_sys>Breath Gauge</> mid-set.\r\nRecover often between cues.",
+      "status": "translated",
+      "source_hash": 3341062310
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_079_00_00",
+      "source": "『<col_sys>Da.レッスン</>』の難易度MASTERは、ダンス入力の最後に\r\n『<col_sys>決めポーズ</>』が追加されます。トレーナーの指示に合わせて\r\n表示される『<col_sys>決めポーズボタン</>』を入力しましょう",
+      "target": "MASTER <col_sys>Dance Lesson</> ends each dance with a\r\n<col_sys>finishing pose</>. Press the shown <col_sys>pose button</>\r\non the trainer's cue.",
+      "status": "translated",
+      "source_hash": 2116881118
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_080_00_00",
+      "source": "『<col_sys>Vi.レッスン</>』の難易度MASTERは、\r\nポーズに『<col_sys>特別な演技</>』の指示が追加されます。\r\n表情と合わせて、指定された演技を入力しましょう",
+      "target": "MASTER <col_sys>Visual Lesson</> adds <col_sys>special acting</> cues\r\nto poses. Match the required acting alongside\r\nthe expression.",
+      "status": "translated",
+      "source_hash": 699808234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_081_00_00",
+      "source": "絆コミュの中には、選択肢ではなく、\r\nアイドルをタッチして『<col_sys>親愛度</>』を得る\r\n『<col_sys>タッチイベント</>』が発生するコミュがあります",
+      "target": "Some Kizuna Commus feature <col_sys>Touch Events</> instead\r\nof choices—touch the idol to gain <col_sys>Affection</>.",
+      "status": "translated",
+      "source_hash": 671335671
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_081_00_01",
+      "source": "相手をより理解した場所をタッチすることで、\r\nより多くの『<col_sys>親愛度</>』を得ることができます",
+      "target": "Touch a spot that shows you understand the idol\r\nto earn even more <col_sys>Affection</>.",
+      "status": "translated",
+      "source_hash": 2428478354
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_081_00_02",
+      "source": "タッチ可能な場所に『<col_sys>ポインタ</>』を移動させると、\r\n画面右下に『<col_sys>タッチボタン</>』が表示されます。\r\nそのボタンを入力すると、タッチイベントが進みます",
+      "target": "Move the <col_sys>pointer</> over a touchable spot to show\r\nthe <col_sys>Touch button</> at the bottom right.\r\nPress it to advance the event.",
+      "status": "translated",
+      "source_hash": 2181696636
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_00",
+      "source": "絆コミュを進める事で『<col_sys>玲音</>・<col_sys>詩花</>・<col_sys>亜夜</>』、\r\nそれぞれのプロデュース活動を限定して行うことができます",
+      "target": "Advance Kizuna Commus to unlock limited Produce\r\nactivities for <col_sys>Leon</>, <col_sys>Shika</>, and <col_sys>Aya</>.",
+      "status": "translated",
+      "source_hash": 719176656
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_01",
+      "source": "プロデュース活動の内容は、\r\n絆ミッションから発生する『<col_sys>絆ステージ</>』と『<col_sys>絆営業</>』です",
+      "target": "These Produce activities are <col_sys>Kizuna Stages</> and\r\n<col_sys>Kizuna Work</>, unlocked via Kizuna Missions.",
+      "status": "translated",
+      "source_hash": 2455872693
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_02",
+      "source": "どちらの活動も『<col_sys>プロデュースタイム</>』から選択ができます。\r\nただし、その場合はルミナスの活動は行えません",
+      "target": "Pick either during <col_sys>Produce Time</>, though you\r\ncan't run LUMINOUS activities at the same time.",
+      "status": "translated",
+      "source_hash": 2161380187
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_03",
+      "source": "玲音・詩花・亜夜に対するレッスン活動はありません。\r\n３名の能力は『<col_sys>絆コミュ</>』を通して成長していきます",
+      "target": "Leon, Shika, and Aya have no Lessons.\r\nTheir stats grow through <col_sys>Kizuna Commus</>.",
+      "status": "translated",
+      "source_hash": 946367550
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_04",
+      "source": "絆コミュで獲得した『<col_sys>SP</>』を、スキルボードに使用することで、\r\n『<col_sys>Vo.</>・<col_sys>Da.</>・<col_sys>Vi.</>』それぞれの『<col_sys>パラメータアップ</>』の\r\nスキルを習得することができます",
+      "target": "Spend <col_sys>SP</> from Kizuna Commus on the Skill Board\r\nfor <col_sys>Vo.</>, <col_sys>Da.</>, and <col_sys>Vi.</> <col_sys>Parameter Up</> skills.",
+      "status": "translated",
+      "source_hash": 2780779655
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_05",
+      "source": "また、他のアイドル同様に、\r\nスキルボードから『<col_sys>他のスキル</>』の習得も可能となっています。\r\nなお、この３名には団結ポイントは使用しません",
+      "target": "Like other idols, they can also learn\r\n<col_sys>other skills</> on the Skill Board.\r\nUnity Points aren't used for these three.",
+      "status": "translated",
+      "source_hash": 486749154
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_07",
+      "source": "Vo.Da.Vi.パラメータを成長させるアイテム\r\n『<col_sys>レッドシード</>・<col_sys>ブルーシード</>・<col_sys>イエローシード</>』は、\r\n玲音・詩花・亜夜の３名には、使用できません",
+      "target": "<col_sys>Red Seed</>, <col_sys>Blue Seed</>, and <col_sys>Yellow Seed</> raise\r\nVo./Da./Vi. stats, but can't be used on Leon,\r\nShika, or Aya.",
+      "status": "translated",
+      "source_hash": 3070950249
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_08",
+      "source": "ですが、ユニゾンアピールEXPを増やすアイテム\r\n『<col_sys>グリーンシード</>』は、使用できます",
+      "target": "However, you can still use <col_sys>Green Seeds</> to boost\r\ntheir Unison Appeal EXP.",
+      "status": "translated",
+      "source_hash": 4016696127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_10",
+      "source": "『<col_sys>玲音</>・<col_sys>詩花</>・<col_sys>亜夜</>』の３名も、それぞれ\r\n他のアイドルと同様、絆コミュを行えます",
+      "target": "<col_sys>Leon</>, <col_sys>Shika</>, and <col_sys>Aya</> can each do Kizuna Commus\r\njust like the other idols.",
+      "status": "translated",
+      "source_hash": 3866608462
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_11",
+      "source": "この３名の親愛度や絆Lvは、\r\nメニュー『<col_sys>COMMU</>』の『<col_sys>IDOL</>』から\r\n『<col_sys>DIAMANT</>』を選ぶと確認できます",
+      "target": "Check their Affection and Kizuna Lv under\r\n<col_sys>COMMU</> > <col_sys>IDOL</> > <col_sys>DIAMANT</>.",
+      "status": "translated",
+      "source_hash": 1590404139
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_12",
+      "source": "『<col_sys>玲音</>・<col_sys>詩花</>・<col_sys>亜夜</>』のステージでは、\r\nはじめのうちは『<col_sys>クライマックスアピール</>』を使用できません",
+      "target": "<col_sys>Climax Appeal</> starts locked on stages for\r\n<col_sys>Leon</>, <col_sys>Shika</>, and <col_sys>Aya</>.",
+      "status": "translated",
+      "source_hash": 1283328965
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_082_00_13",
+      "source": "フリータイムにて利用できる、\r\n新しい施設『<col_sys>ディアマントチャレンジ</>』の\r\nステージをクリアすると、使用できるようになります",
+      "target": "Clear the <col_sys>Diamant Challenge</> facility stage\r\nduring Free Time to unlock it.",
+      "status": "translated",
+      "source_hash": 4106382496
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_083_00_00",
+      "source": "『<col_sys>DIAMANT</>』メンバーへのプロデュース協力活動として\r\n『<col_sys>トライアルゲート</>』と『<col_sys>ユニゾンアカデミー</>』を\r\n利用することができます",
+      "target": "You can use <col_sys>Trial Gate</> and <col_sys>Unison Academy</>\r\nto help Produce <col_sys>DIAMANT</> members.",
+      "status": "translated",
+      "source_hash": 728252109
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_084_00_00",
+      "source": "ディアマントチャレンジでは、玲音・詩花・亜夜の\r\n３名全員で行う『<col_sys>ステージ</>』に挑戦することができます",
+      "target": "In Diamant Challenge, take on a <col_sys>Stage</> with\r\nLeon, Shika, and Aya all together.",
+      "status": "translated",
+      "source_hash": 794938782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_084_00_01",
+      "source": "このステージには何度でも挑戦できますが、初回のみ\r\nクリアすると、ディアマントとルミナスの両方で使用可能な\r\n『<col_sys>楽曲</>』や『<col_sys>衣装</>』など、様々なボーナスがあります",
+      "target": "You can replay this Stage anytime. Your first clear\r\nunlocks <col_sys>songs</>, <col_sys>costumes</>, and other bonuses\r\nfor both Diamant and LUMINOUS.",
+      "status": "translated",
+      "source_hash": 2547886843
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_085_00_00",
+      "source": "玲音・詩花・亜夜の３名は、それぞれトライアルゲートの\r\n『<col_sys>トレジャートライアル</>』『<col_sys>ランキングトライアル</>』に\r\n挑戦できます",
+      "target": "Leon, Shika, and Aya can enter <col_sys>Treasure Trials</>\r\nand <col_sys>Ranking Trials</> at Trial Gate.",
+      "status": "translated",
+      "source_hash": 785657987
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_085_00_01",
+      "source": "『<col_sys>１名</>』での挑戦から、\r\n『<col_sys>最大３名のユニット</>』として挑戦することができます。\r\nただし、他のアイドルと混成したユニットでの挑戦はできません",
+      "target": "Enter solo with <col_sys>1 idol</> or as a <col_sys>unit of up to 3</>.\r\nThey can't be mixed with other idols in a unit.",
+      "status": "translated",
+      "source_hash": 2523420646
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_085_00_02",
+      "source": "トレジャートライアルでは、団結トライアルを除く、\r\n『<col_sys>アピールトライアル</>』と『<col_sys>シードトライアル</>』に、\r\n挑戦することができます",
+      "target": "In Treasure Trials, they can enter <col_sys>Appeal Trials</>\r\nand <col_sys>Seed Trials</>, but not Unity Trials.",
+      "status": "translated",
+      "source_hash": 2229139464
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_085_00_03",
+      "source": "ランキングトライアルでは、\r\n『<col_sys>ライブ</>』『<col_sys>オーディション</>』『<col_sys>フェス</>』に挑戦することができます。\r\nメドレーステージには挑戦できません",
+      "target": "In Ranking Trials, they can enter <col_sys>Live</>,\r\n<col_sys>Audition</>, and <col_sys>Fes</> stages, but not Medley.",
+      "status": "translated",
+      "source_hash": 1013030765
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_085_00_04",
+      "source": "玲音・詩花・亜夜が使用できる楽曲に関しては\r\n楽曲を選択する画面にて『<col_sys>DIAMANTのマーク</>』が表示されます",
+      "target": "Songs Leon, Shika, and Aya can perform show a\r\n<col_sys>DIAMANT mark</> on the song select screen.",
+      "status": "translated",
+      "source_hash": 2713102292
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_085_00_05",
+      "source": "その楽曲を選ぶと、ユニット編成にて、\r\n玲音・詩花・亜夜の３名専用の新たな編成ユニット枠\r\n『<col_sys>DIAMANT</>』を選ぶことができます",
+      "target": "Pick one of those songs to unlock the exclusive\r\n<col_sys>DIAMANT</> unit slot in Unit Formation for\r\nLeon, Shika, and Aya.",
+      "status": "translated",
+      "source_hash": 420135089
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_085_00_06",
+      "source": "編成を決定すると、トライアルゲートのステージに挑戦できます。\r\nただし、絆コミュを始めていないアイドルは、\r\nステージに参加することはできません",
+      "target": "Confirm your unit to enter the Trial Gate stage.\r\nIdols whose Kizuna Commus haven't started can't\r\njoin the stage.",
+      "status": "translated",
+      "source_hash": 197095263
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_00_00",
+      "source": "この『<col_sys>スマイルフェスタ編</>』では、\r\n765プロのアイドルと共に『<col_sys>心白</>』と『<col_sys>亜夜</>』も、\r\n同じステージに参加します",
+      "target": "In the <col_sys>Smile Festa arc</>, <col_sys>Kohaku</> and <col_sys>Aya</>\r\nperform on stage alongside 765Pro idols.",
+      "status": "translated",
+      "source_hash": 3153486984
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_00_01",
+      "source": "そのため、先に『<col_sys>参加アイドル</>』のプロデュースを行い、\r\nパラメータなどを『<col_sys>成長</>』させてから、\r\nこのストーリーをプレイすることを推奨します",
+      "target": "It's best to Produce the <col_sys>participating idols</>\r\nfirst and <col_sys>raise</> their stats before playing.",
+      "status": "translated",
+      "source_hash": 55182317
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_00_02",
+      "source": "なお『<col_sys>亜夜</>』のプロデュースは、スターリットシーズン本編の\r\nクリアデータをロードして、各種パラメータを引き継いだ、\r\n『<col_sys>２周目以降</>』の『<col_sys>5/5</>』から、行えるようになります",
+      "target": "You can Produce <col_sys>Aya</> from <col_sys>5/5</> in <col_sys>New Game Plus</>,\r\nafter loading cleared Starlit Season data with\r\nyour stats carried over.",
+      "status": "translated",
+      "source_hash": 301968387
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_01_00",
+      "source": "この『<col_sys>ルミナス・アズール編</>』では、\r\nルミナスのアイドルと共に『<col_sys>高垣 楓</>』と『<col_sys>玲音</>』も、\r\n同じステージに参加します",
+      "target": "In the <col_sys>LUMINOUS Azure arc</>, <col_sys>Kaede Takagaki</>\r\nand <col_sys>Leon</> perform alongside LUMINOUS idols.",
+      "status": "translated",
+      "source_hash": 362738969
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_01_01",
+      "source": "そのため、先に『<col_sys>参加アイドル</>』のプロデュースを行い、\r\nパラメータなどを『<col_sys>成長</>』させてから、\r\nこのストーリーをプレイすることを推奨します",
+      "target": "It's best to Produce the <col_sys>participating idols</>\r\nfirst and <col_sys>raise</> their stats before playing.",
+      "status": "translated",
+      "source_hash": 2904724092
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_01_02",
+      "source": "なお『<col_sys>高垣 楓</>』は、スターリットシーズン本編にて、\r\n『<col_sys>レッスン</>』や『<col_sys>ステージ</>』を行うと、各パラメータが成長します",
+      "target": "Raise <col_sys>Kaede Takagaki</>'s stats through <col_sys>Lessons</>\r\nand <col_sys>Stages</> in the main Starlit Season story.",
+      "status": "translated",
+      "source_hash": 3214359954
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_01_03",
+      "source": "パラメータ成長の他に『<col_sys>絆コミュ</>』にて『<col_sys>SP</>』を獲得し、\r\n『<col_sys>レッスン</>・<col_sys>グループ営業</>・<col_sys>ステージ</>』から、\r\nそれぞれ『<col_sys>団結ポイント</>』を獲得します",
+      "target": "She also earns <col_sys>SP</> from <col_sys>Kizuna Commus</> and\r\n<col_sys>Unity Points</> from <col_sys>Lessons</>, <col_sys>Group Work</>,\r\nand <col_sys>Stages</>.",
+      "status": "translated",
+      "source_hash": 120281847
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_01_04",
+      "source": "獲得した『<col_sys>SP</>』と『<col_sys>団結ポイント</>』は、\r\nスキルボードで使うことで『<col_sys>スキル</>』を習得できます",
+      "target": "Spend <col_sys>SP</> and <col_sys>Unity Points</> on the Skill Board\r\nto unlock <col_sys>Skills</>.",
+      "status": "translated",
+      "source_hash": 2600231502
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_01_05",
+      "source": "また『<col_sys>玲音</>』のプロデュースは、スターリットシーズン本編の\r\nクリアデータをロードして、各種パラメータを引き継いだ、\r\n『<col_sys>２周目以降</>』の『<col_sys>5/5</>』から、行えるようになります",
+      "target": "You can Produce <col_sys>Leon</> from <col_sys>5/5</> in <col_sys>New Game Plus</>,\r\nafter loading cleared Starlit Season data with\r\nyour stats carried over.",
+      "status": "translated",
+      "source_hash": 574620971
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_02_00",
+      "source": "この『<col_sys>ルミナス・ルーフス編</>』では、\r\nルミナスのアイドルと共に『<col_sys>田中 琴葉</>』と『<col_sys>詩花</>』も、\r\n同じステージに参加します",
+      "target": "In the <col_sys>LUMINOUS Rufus arc</>, <col_sys>Kotoha Tanaka</>\r\nand <col_sys>Shika</> perform alongside LUMINOUS idols.",
+      "status": "translated",
+      "source_hash": 1012285931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_02_01",
+      "source": "そのため、先に『<col_sys>参加アイドル</>』のプロデュースを行い、\r\nパラメータなどを『<col_sys>成長</>』させてから、\r\nこのストーリーをプレイすることを推奨します",
+      "target": "It's best to Produce the <col_sys>participating idols</>\r\nfirst and <col_sys>raise</> their stats before playing.",
+      "status": "translated",
+      "source_hash": 2229937806
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_02_02",
+      "source": "なお『<col_sys>田中 琴葉</>』は、スターリットシーズン本編にて、\r\n『<col_sys>レッスン</>』や『<col_sys>ステージ</>』を行うと、各パラメータが成長します",
+      "target": "Raise <col_sys>Kotoha Tanaka</>'s stats through <col_sys>Lessons</>\r\nand <col_sys>Stages</> in the main Starlit Season story.",
+      "status": "translated",
+      "source_hash": 2522843488
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_02_03",
+      "source": "パラメータ成長の他に『<col_sys>絆コミュ</>』にて『<col_sys>SP</>』を獲得し、\r\n『<col_sys>レッスン</>・<col_sys>グループ営業</>・<col_sys>ステージ</>』から、\r\nそれぞれ『<col_sys>団結ポイント</>』を獲得します",
+      "target": "She also earns <col_sys>SP</> from <col_sys>Kizuna Commus</> and\r\n<col_sys>Unity Points</> from <col_sys>Lessons</>, <col_sys>Group Work</>,\r\nand <col_sys>Stages</>.",
+      "status": "translated",
+      "source_hash": 786689541
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_02_04",
+      "source": "獲得した『<col_sys>SP</>』と『<col_sys>団結ポイント</>』は、\r\nスキルボードで使うことで『<col_sys>スキル</>』を習得できます",
+      "target": "Spend <col_sys>SP</> and <col_sys>Unity Points</> on the Skill Board\r\nto unlock <col_sys>Skills</>.",
+      "status": "translated",
+      "source_hash": 3006584508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_02_05",
+      "source": "また『<col_sys>詩花</>』のプロデュースは、スターリットシーズン本編の\r\nクリアデータをロードして、各種パラメータを引き継いだ、\r\n『<col_sys>２周目以降</>』の『<col_sys>5/5</>』から、行えるようになります",
+      "target": "You can Produce <col_sys>Shika</> from <col_sys>5/5</> in <col_sys>New Game Plus</>,\r\nafter loading cleared Starlit Season data with\r\nyour stats carried over.",
+      "status": "translated",
+      "source_hash": 193507801
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_03_00",
+      "source": "この『<col_sys>ルミナス・ジャッロ編</>』では、\r\nルミナスのアイドルと共に『<col_sys>田中 摩美々</>』と『<col_sys>亜夜</>』も、\r\n同じステージに参加します",
+      "target": "In the <col_sys>LUMINOUS Giallo arc</>, <col_sys>Mamimi Tanaka</>\r\nand <col_sys>Aya</> perform alongside LUMINOUS idols.",
+      "status": "translated",
+      "source_hash": 2453590138
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_03_01",
+      "source": "そのため、先に『<col_sys>参加アイドル</>』のプロデュースを行い、\r\nパラメータなどを『<col_sys>成長</>』させてから、\r\nこのストーリーをプレイすることを推奨します",
+      "target": "It's best to Produce the <col_sys>participating idols</>\r\nfirst and <col_sys>raise</> their stats before playing.",
+      "status": "translated",
+      "source_hash": 713209631
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_03_02",
+      "source": "なお『<col_sys>田中 摩美々</>』は、スターリットシーズン本編にて、\r\n『<col_sys>レッスン</>』や『<col_sys>ステージ</>』を行うと、各パラメータが成長します",
+      "target": "Raise <col_sys>Mamimi Tanaka</>'s stats through <col_sys>Lessons</>\r\nand <col_sys>Stages</> in the main Starlit Season story.",
+      "status": "translated",
+      "source_hash": 943134961
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_03_03",
+      "source": "パラメータ成長の他に『<col_sys>絆コミュ</>』にて『<col_sys>SP</>』を獲得し、\r\n『<col_sys>レッスン</>・<col_sys>グループ営業</>・<col_sys>ステージ</>』から、\r\nそれぞれ『<col_sys>団結ポイント</>』を獲得します",
+      "target": "She also earns <col_sys>SP</> from <col_sys>Kizuna Commus</> and\r\n<col_sys>Unity Points</> from <col_sys>Lessons</>, <col_sys>Group Work</>,\r\nand <col_sys>Stages</>.",
+      "status": "translated",
+      "source_hash": 2156625812
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_03_04",
+      "source": "獲得した『<col_sys>SP</>』と『<col_sys>団結ポイント</>』は、\r\nスキルボードで使うことで『<col_sys>スキル</>』を習得できます",
+      "target": "Spend <col_sys>SP</> and <col_sys>Unity Points</> on the Skill Board\r\nto unlock <col_sys>Skills</>.",
+      "status": "translated",
+      "source_hash": 492586797
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_DLC_03_05",
+      "source": "また『<col_sys>亜夜</>』のプロデュースは、スターリットシーズン本編の\r\nクリアデータをロードして、各種パラメータを引き継いだ、\r\n『<col_sys>２周目以降</>』の『<col_sys>5/5</>』から、行えるようになります",
+      "target": "You can Produce <col_sys>Aya</> from <col_sys>5/5</> in <col_sys>New Game Plus</>,\r\nafter loading cleared Starlit Season data with\r\nyour stats carried over.",
+      "status": "translated",
+      "source_hash": 2782928968
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_00_00",
+      "source": "日本全国凱旋ステージ『<col_sys>るみなすじゃぱん47</>』は、\r\nスターリットシーズン本編から、独立した無料コンテツです",
+      "target": "<col_sys>LUMINOUS Japan 47</> is a free nationwide tour\r\nseparate from the main Starlit Season story.",
+      "status": "translated",
+      "source_hash": 2963734591
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_00_01",
+      "source": "スターリットシーズンのNo.1に輝いたルミナスが、\r\n『<col_sys>日本全国を巡る凱旋ステージ</>』を行います",
+      "target": "Fresh off winning Starlit Season, LUMINOUS sets\r\nout on a <col_sys>victory tour across Japan</>.",
+      "status": "translated",
+      "source_hash": 136013658
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_00_02",
+      "source": "日本を『<col_sys>全６エリア</>』に分け、各エリアの都道府県にて、\r\nそれぞれステージを行い、成功の証のスタンプを集めましょう。\r\nそれが日本全国凱旋ステージ『<col_sys>るみなすじゃぱん47</>』の目標です",
+      "target": "Japan is split into <col_sys>6 areas</>. Clear stages in\r\neach prefecture to collect stamps—that's your\r\ngoal in <col_sys>LUMINOUS Japan 47</>.",
+      "status": "translated",
+      "source_hash": 447662260
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_00_03",
+      "source": "なお、各エリアをクリアすると、\r\nそれぞれのエリアにちなんだ『<col_sys>特別演出</>』を行う、\r\n新しい『<col_sys>ユニゾンアピール</>』を習得できるようになります",
+      "target": "Clearing an area unlocks a new <col_sys>Unison Appeal</>\r\nwith a <col_sys>special performance</> themed to that area.",
+      "status": "translated",
+      "source_hash": 2719133649
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_00_04",
+      "source": "新しいユニゾンアピールは、フリータイムにて利用できる\r\n『<col_sys>施設：ユニゾンアカデミー</>』に追加され、以降どのアイドルでも、\r\nまた、何人でも習得することができます",
+      "target": "New Unison Appeals are added to the Free Time\r\n<col_sys>Unison Academy</> facility, where as many idols\r\nas you like can learn them.",
+      "status": "translated",
+      "source_hash": 1069913960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_01_00",
+      "source": "各エリアは『<col_sys>２つのブロック</>』に区分けされ、\r\n１つのブロックは『<col_sys>４つの都道府県</>』で構成されます",
+      "target": "Each area has <col_sys>2 blocks</>, and each block\r\nincludes <col_sys>4 prefectures</>.",
+      "status": "translated",
+      "source_hash": 516919726
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_01_01",
+      "source": "各エリアごとのブロックを、２つともクリアすることで、\r\nそのエリアの『<col_sys>制覇</>』となります",
+      "target": "Clear both blocks in an area to <col_sys>conquer</> it.",
+      "status": "translated",
+      "source_hash": 2792617675
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_01_02",
+      "source": "また、全国にルミナスの魅力を伝える顔として、\r\n各都道府県ごとに『<col_sys>アイドル大使</>』が決まっています。\r\nそのアイドル大使を中心にして、ステージを行います",
+      "target": "Each prefecture has an <col_sys>Idol Ambassador</> as\r\nLUMINOUS's local face. Stages are built around\r\nthat ambassador.",
+      "status": "translated",
+      "source_hash": 3032897829
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_01_03",
+      "source": "そのため、ステージを行うユニットの、\r\nポジション『<col_sys>1st</>』は、アイドル大使から『<col_sys>選出</>』します",
+      "target": "The unit's <col_sys>1st</> spot must be <col_sys>chosen</> from that\r\nprefecture's Idol Ambassadors.",
+      "status": "translated",
+      "source_hash": 209337920
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_01_04",
+      "source": "1stに選出したアイドルは、より多くの『<col_sys>注目</>』を集めます。\r\nそのため、ステージでアピールなどを行った際は、\r\n他のメンバーより、多くの『<col_sys>スコア</>』を獲得することができます",
+      "target": "The 1st idol draws extra <col_sys>attention</>, earning\r\nmore <col_sys>Score</> from appeals than the other members.",
+      "status": "translated",
+      "source_hash": 2444035833
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_01_07",
+      "source": "『<col_sys>るみなすじゃぱん47</>』では、\r\n各都道府県、全てのステージにおいて、\r\n『<col_sys>アイテム</>』を使用することはできません",
+      "target": "<col_sys>Items</> can't be used on any stage in\r\n<col_sys>LUMINOUS Japan 47</>.",
+      "status": "translated",
+      "source_hash": 2199431447
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_01_08",
+      "source": "また、全てのステージにおいて『<col_sys>楽曲のトレンド</>』による\r\n『<col_sys>ファン人数</>・<col_sys>プロデューサーEXP</>』ボーナスはありません。\r\nそのため、使用する楽曲は自由に選びましょう！",
+      "target": "<col_sys>Song trend</> bonuses to <col_sys>Fan Count</> and\r\n<col_sys>Producer EXP</> don't apply on tour stages,\r\nso pick any song you like!",
+      "status": "translated",
+      "source_hash": 3682318657
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_02_00",
+      "source": "都道府県によって、そのステージで有効となる\r\n『<col_sys>ユニゾンアピール</>』が設定されている場合があります",
+      "target": "Some prefectures feature a recommended\r\n<col_sys>Unison Appeal</> that excels on that stage.",
+      "status": "translated",
+      "source_hash": 923215196
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_02_01",
+      "source": "ステージ中に、そのユニゾンアピールを使うことで、\r\nより多くの『<col_sys>スコア</>』を獲得することができます",
+      "target": "Use that Unison Appeal on stage to earn\r\nextra <col_sys>Score</>.",
+      "status": "translated",
+      "source_hash": 2411414073
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_TOUR_02_02",
+      "source": "どのユニゾンアピールが対象となるのかは、\r\n『<col_sys>都道府県選択</>』にて、確認することができます",
+      "target": "Check which Unison Appeals get a bonus on the\r\n<col_sys>Prefecture Select</> screen.",
+      "status": "translated",
+      "source_hash": 2635001303
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_00_00",
+      "source": "プロデュースタイム",
+      "target": "Produce Time",
+      "status": "translated",
+      "source_hash": 779053643
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_00_01",
+      "source": "歌唱メンバー活動日",
+      "target": "Vocal Member Activity Day",
+      "status": "translated",
+      "source_hash": 2530413870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_00_02",
+      "source": "歌唱メンバー活動日",
+      "target": "Vocal Member Activity Day",
+      "status": "translated",
+      "source_hash": 2221318848
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_00_03",
+      "source": "歌唱メンバー活動日",
+      "target": "Vocal Member Activity Day",
+      "status": "translated",
+      "source_hash": 1020970405
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_00_04",
+      "source": "オールメンバー活動日",
+      "target": "All-Member Activity Day",
+      "status": "translated",
+      "source_hash": 2702048540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_00_05",
+      "source": "オールメンバー活動日",
+      "target": "All-Member Activity Day",
+      "status": "translated",
+      "source_hash": 431069817
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_00_06",
+      "source": "活動の選択",
+      "target": "Select an Activity",
+      "status": "translated",
+      "source_hash": 184825239
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_000_10_00",
+      "source": "チュートリアルの見返し",
+      "target": "Tutorial Review",
+      "status": "translated",
+      "source_hash": 1258836237
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_001_00_00",
+      "source": "ユニット",
+      "target": "Unit",
+      "status": "translated",
+      "source_hash": 802854742
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_001_00_01",
+      "source": "ユニット",
+      "target": "Unit",
+      "status": "translated",
+      "source_hash": 2540105779
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_001_00_02",
+      "source": "アイドルのパラメータ",
+      "target": "Idol Stats",
+      "status": "translated",
+      "source_hash": 2245222365
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_001_00_03",
+      "source": "UNIT Lv",
+      "target": "UNIT Lv",
+      "status": "translated",
+      "source_hash": 1030699192
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_002_00_00",
+      "source": "レッスンのユニット編成",
+      "target": "Lesson Unit Formation",
+      "status": "translated",
+      "source_hash": 755273841
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_003_00_00",
+      "source": "Vo.レッスン",
+      "target": "Vocal Lesson",
+      "status": "translated",
+      "source_hash": 749825388
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_003_00_01",
+      "source": "リングに合わせて発声しよう",
+      "target": "Sing With the Rings",
+      "status": "translated",
+      "source_hash": 2483882505
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_003_00_02",
+      "source": "発声時間に合わせて発声しよう",
+      "target": "Match the Vocal Timing",
+      "status": "translated",
+      "source_hash": 2260248039
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_003_00_03",
+      "source": "スコアを獲得しよう",
+      "target": "Earn Score",
+      "status": "translated",
+      "source_hash": 1040499330
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_003_00_04",
+      "source": "合間にブレスを回復しよう",
+      "target": "Recover Breath Between Cues",
+      "status": "translated",
+      "source_hash": 2748578363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_003_00_05",
+      "source": "レッスンの終了",
+      "target": "Lesson Complete",
+      "status": "translated",
+      "source_hash": 460299614
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_004_00_00",
+      "source": "レッスンの結果",
+      "target": "Lesson Results",
+      "status": "translated",
+      "source_hash": 683187775
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_004_00_01",
+      "source": "COMPLETE",
+      "target": "COMPLETE",
+      "status": "translated",
+      "source_hash": 2416245082
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_004_00_02",
+      "source": "COMPLETE",
+      "target": "COMPLETE",
+      "status": "translated",
+      "source_hash": 2192660148
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_005_00_00",
+      "source": "フリータイム",
+      "target": "Free Time",
+      "status": "translated",
+      "source_hash": 688743202
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_005_00_01",
+      "source": "フリータイム",
+      "target": "Free Time",
+      "status": "translated",
+      "source_hash": 2444297287
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_006_00_00",
+      "source": "絆コミュ",
+      "target": "Kizuna Commu",
+      "status": "translated",
+      "source_hash": 735273989
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_006_00_01",
+      "source": "親愛度と絆Lv",
+      "target": "Affection & Kizuna Lv",
+      "status": "translated",
+      "source_hash": 2473526112
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_006_00_02",
+      "source": "絆Lvの確認",
+      "target": "Check Kizuna Lv",
+      "status": "translated",
+      "source_hash": 2178591886
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_007_00_00",
+      "source": "Da.レッスン",
+      "target": "Dance Lesson",
+      "status": "translated",
+      "source_hash": 711366936
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_007_00_01",
+      "source": "お手本を覚えよう",
+      "target": "Memorize the Demo",
+      "status": "translated",
+      "source_hash": 2463825533
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_007_00_02",
+      "source": "テンポに合わせてダンスしよう",
+      "target": "Dance to the Tempo",
+      "status": "translated",
+      "source_hash": 2154779027
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_007_00_03",
+      "source": "テンポアップで慌てないで",
+      "target": "Stay Calm on Tempo Up",
+      "status": "translated",
+      "source_hash": 953366262
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_007_00_04",
+      "source": "スコアを獲得しよう",
+      "target": "Earn Score",
+      "status": "translated",
+      "source_hash": 2768506447
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_008_00_00",
+      "source": "Vi.レッスン",
+      "target": "Visual Lesson",
+      "status": "translated",
+      "source_hash": 599818915
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_008_00_01",
+      "source": "ポーズと表情を合わせよう",
+      "target": "Match Pose & Expression",
+      "status": "translated",
+      "source_hash": 2608653766
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_008_00_02",
+      "source": "制限時間に気を付けて",
+      "target": "Watch the Time Limit",
+      "status": "translated",
+      "source_hash": 2311670312
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_008_00_03",
+      "source": "スコアを獲得しよう",
+      "target": "Earn Score",
+      "status": "translated",
+      "source_hash": 829762893
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_009_00_00",
+      "source": "関係者",
+      "target": "Associates",
+      "status": "translated",
+      "source_hash": 578125758
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_009_00_01",
+      "source": "関係者",
+      "target": "Associates",
+      "status": "translated",
+      "source_hash": 2596870363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_009_00_02",
+      "source": "関係者",
+      "target": "Associates",
+      "status": "translated",
+      "source_hash": 2289874741
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_009_00_03",
+      "source": "関係者",
+      "target": "Associates",
+      "status": "translated",
+      "source_hash": 817942608
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_010_00_00",
+      "source": "信頼Lvとアポイントミッション",
+      "target": "Trust & Appointment Mission",
+      "status": "translated",
+      "source_hash": 3753209825
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_010_00_01",
+      "source": "信頼Lvとアポイントミッション",
+      "target": "Trust & Appointment Mission",
+      "status": "translated",
+      "source_hash": 1728645252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_010_00_02",
+      "source": "信頼Lvとアポイントミッション",
+      "target": "Trust & Appointment Mission",
+      "status": "translated",
+      "source_hash": 1975297898
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_011_00_00",
+      "source": "ステージ活動",
+      "target": "Stage Activities",
+      "status": "translated",
+      "source_hash": 3724579580
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_011_00_01",
+      "source": "ステージ活動",
+      "target": "Stage Activities",
+      "status": "translated",
+      "source_hash": 1723659673
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_012_00_00",
+      "source": "ステージのユニット編成",
+      "target": "Stage Unit Formation",
+      "status": "translated",
+      "source_hash": 3705574875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_012_00_01",
+      "source": "ポジション",
+      "target": "Position",
+      "status": "translated",
+      "source_hash": 1684206270
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_012_00_02",
+      "source": "UNIT Lv",
+      "target": "UNIT Lv",
+      "status": "translated",
+      "source_hash": 1993825616
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_012_00_03",
+      "source": "UNIT Lv",
+      "target": "UNIT Lv",
+      "status": "translated",
+      "source_hash": 3463133749
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_012_00_04",
+      "source": "衣装の設定",
+      "target": "Costume Settings",
+      "status": "translated",
+      "source_hash": 1404830348
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_012_00_05",
+      "source": "ステージによる指定",
+      "target": "Stage Requirements",
+      "status": "translated",
+      "source_hash": 3942671849
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_012_10_00",
+      "source": "参加人数の変更",
+      "target": "Changing Unit Size",
+      "status": "translated",
+      "source_hash": 3115953821
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_013_00_00",
+      "source": "スコア",
+      "target": "Score",
+      "status": "translated",
+      "source_hash": 3714803910
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_014_00_00",
+      "source": "アピール",
+      "target": "Appeal",
+      "status": "translated",
+      "source_hash": 3647118229
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_014_00_01",
+      "source": "アピール",
+      "target": "Appeal",
+      "status": "translated",
+      "source_hash": 1642003696
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_014_00_02",
+      "source": "アピール",
+      "target": "Appeal",
+      "status": "translated",
+      "source_hash": 1936413470
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_015_00_00",
+      "source": "テンション",
+      "target": "Tension",
+      "status": "translated",
+      "source_hash": 3637995144
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_015_00_01",
+      "source": "テンション",
+      "target": "Tension",
+      "status": "translated",
+      "source_hash": 1617625581
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_015_00_02",
+      "source": "テンション",
+      "target": "Tension",
+      "status": "translated",
+      "source_hash": 1927196163
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_016_00_00",
+      "source": "チェインボーナス",
+      "target": "Chain Bonus",
+      "status": "translated",
+      "source_hash": 3658047919
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_016_00_01",
+      "source": "チェインボーナス",
+      "target": "Chain Bonus",
+      "status": "translated",
+      "source_hash": 1656030922
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_016_00_02",
+      "source": "チェインボーナス",
+      "target": "Chain Bonus",
+      "status": "translated",
+      "source_hash": 1879091492
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_016_00_03",
+      "source": "チェインボーナス",
+      "target": "Chain Bonus",
+      "status": "translated",
+      "source_hash": 3367816769
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_016_10_00",
+      "source": "リハーサル（モニター遅延設定）",
+      "target": "Rehearsal (Monitor Delay)",
+      "status": "translated",
+      "source_hash": 3211680489
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_016_10_01",
+      "source": "リハーサル（モニター遅延設定）",
+      "target": "Rehearsal (Monitor Delay)",
+      "status": "translated",
+      "source_hash": 131218828
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_017_00_00",
+      "source": "思い出アピール",
+      "target": "Memory Appeal",
+      "status": "translated",
+      "source_hash": 3686571186
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_017_00_01",
+      "source": "思い出アピール",
+      "target": "Memory Appeal",
+      "status": "translated",
+      "source_hash": 1661008855
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_017_00_02",
+      "source": "思い出アピール",
+      "target": "Memory Appeal",
+      "status": "translated",
+      "source_hash": 1907708985
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_00_00",
+      "source": "ユニゾンアピール",
+      "target": "Unison Appeal",
+      "status": "translated",
+      "source_hash": 3524953865
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_00_01",
+      "source": "シンクロゲージ",
+      "target": "Synchro Gauge",
+      "status": "translated",
+      "source_hash": 1789321324
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_00_02",
+      "source": "ユニゾンアピールの使用",
+      "target": "Using Unison Appeal",
+      "status": "translated",
+      "source_hash": 2014531458
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_00_03",
+      "source": "ユニゾンアピールの効果",
+      "target": "Unison Appeal Effects",
+      "status": "translated",
+      "source_hash": 3232704743
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_00_04",
+      "source": "ユニゾンアピールの追加効果",
+      "target": "Unison Appeal Extra Effects",
+      "status": "translated",
+      "source_hash": 1568149598
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_00_05",
+      "source": "ユニゾンアピールの切り替え",
+      "target": "Switching Unison Appeals",
+      "status": "translated",
+      "source_hash": 3854858043
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_10_00",
+      "source": "ユニゾンアピールLv",
+      "target": "Unison Appeal Lv",
+      "status": "translated",
+      "source_hash": 3078470735
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_10_01",
+      "source": "ユニゾンアピールEXP",
+      "target": "Unison Appeal EXP",
+      "status": "translated",
+      "source_hash": 264362794
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_018_10_02",
+      "source": "ユニゾンアピールEXP",
+      "target": "Unison Appeal EXP",
+      "status": "translated",
+      "source_hash": 494171332
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_019_00_00",
+      "source": "スキル",
+      "target": "Skills",
+      "status": "translated",
+      "source_hash": 3551492628
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_019_10_00",
+      "source": "STATUS LIST",
+      "target": "STATUS LIST",
+      "status": "translated",
+      "source_hash": 3066577234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_019_10_01",
+      "source": "PARAMETER",
+      "target": "PARAMETER",
+      "status": "translated",
+      "source_hash": 242492983
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_019_10_02",
+      "source": "Vo.・Da.・Vi.",
+      "target": "Vo. / Da. / Vi.",
+      "status": "translated",
+      "source_hash": 482445785
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_019_10_03",
+      "source": "Vo.・Da.・Vi.",
+      "target": "Vo. / Da. / Vi.",
+      "status": "translated",
+      "source_hash": 2759716540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_019_10_04",
+      "source": "Vo.・Da.・Vi.",
+      "target": "Vo. / Da. / Vi.",
+      "status": "translated",
+      "source_hash": 967497221
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_019_10_05",
+      "source": "SKILL",
+      "target": "SKILL",
+      "status": "translated",
+      "source_hash": 2165748064
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_TITLE_020_00_00",
+      "source": "スキル",
+      "target": "Skills",
+      "status": "translated",
+      "source_hash": 380266334
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "category": "commu_gameover_stage_cml_gameover_03_0002_00",
+  "description": "Extracted from UE4 Commu DataTable CML_GameOver_03_0002_00 (3 rows).",
+  "entries": [
+    {
+      "namespace": "CML_GameOver_03_0002_00",
+      "key": "CM_GameOver_03_0002_00_001",
+      "source": "（新しいパフォーマンスは無理なのか……。このまま\n『スターリットシーズン』を進んでいけるのか……）",
+      "target": "(Is a new performance out of reach…? Can we\neven keep going in Starlit Season like this…)",
+      "status": "translated",
+      "source_hash": 1180304406,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_GameOver_03_0002_00",
+      "key": "CM_GameOver_03_0002_00_002",
+      "source": "（そして…俺の不安は的中した……）",
+      "target": "(And then… my worst fears came true…)",
+      "status": "translated",
+      "source_hash": 1325267492,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_GameOver_03_0002_00",
+      "key": "CM_GameOver_03_0002_00_003",
+      "source": "（月末ステージで結果を出せず、\nそこで『スターリットシーズン』は終了した）",
+      "target": "(We couldn't deliver on the month-end stage,\nand our Starlit Season came to an end there.)",
+      "status": "translated",
+      "source_hash": 132986961,
+      "speaker": "P"
+    }
+  ]
+}

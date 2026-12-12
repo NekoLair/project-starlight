@@ -1,0 +1,1488 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_03",
+  "description": "Out_MD.locres [misc] part 3/10 (185 entries, 184 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_006",
+      "source": "プロジェクトルミナスの９月の目標に関して",
+      "target": "Regarding Project LUMINOUS's September Goal",
+      "status": "translated",
+      "source_hash": 627616568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_007",
+      "source": "プロジェクトルミナスの１０月の目標に関して",
+      "target": "Regarding Project LUMINOUS's October Goal",
+      "status": "translated",
+      "source_hash": 2647968861
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_008",
+      "source": "プロジェクトルミナスの１１月の目標に関して",
+      "target": "Regarding Project LUMINOUS's November Goal",
+      "status": "translated",
+      "source_hash": 3317160971
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CommuCoverText_009",
+      "source": "プロジェクトルミナスの１２月の目標に関して",
+      "target": "Regarding Project LUMINOUS's December Goal",
+      "status": "translated",
+      "source_hash": 2097920878
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_001",
+      "source": "自由選択",
+      "target": "Free Choice",
+      "status": "translated",
+      "source_hash": 3059749375
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_002",
+      "source": "カラフルセッション",
+      "target": "Colorful Session",
+      "status": "translated",
+      "source_hash": 2765471249
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_003",
+      "source": "スカーレットナイツ",
+      "target": "Scarlet Knights",
+      "status": "translated",
+      "source_hash": 476698996
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_004",
+      "source": "ダイヤモンドスパークル",
+      "target": "Diamond Sparkle",
+      "status": "translated",
+      "source_hash": 2176770509
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_005",
+      "source": "レッスンウェア",
+      "target": "Lesson Wear",
+      "status": "translated",
+      "source_hash": 956466856
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_006",
+      "source": "ナツイロミズギ",
+      "target": "Summer-Color Swimsuit",
+      "status": "translated",
+      "source_hash": 733423942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_007",
+      "source": "カガヤキミズギ",
+      "target": "Sparkling Swimsuit",
+      "status": "translated",
+      "source_hash": 2466991651
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_008",
+      "source": "ホシゾラミズギ",
+      "target": "Starry Sky Swimsuit",
+      "status": "translated",
+      "source_hash": 3412614773
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_009",
+      "source": "ドリームオブウィンター",
+      "target": "Dream of Winter",
+      "status": "translated",
+      "source_hash": 1943288080
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_010",
+      "source": "ホープウィズユー ",
+      "target": "Hope with You",
+      "status": "translated",
+      "source_hash": 3262543364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_011",
+      "source": "ロックン・アンジュ",
+      "target": "Rock \"n\" Ange",
+      "status": "translated",
+      "source_hash": 2060063073
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_012",
+      "source": "原初の乙女",
+      "target": "Primordial Maiden",
+      "status": "translated",
+      "source_hash": 1753202319
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_013",
+      "source": "ナイトスピカ",
+      "target": "Knight Spica",
+      "status": "translated",
+      "source_hash": 3502496234
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_014",
+      "source": "ホットマリンスタイル",
+      "target": "Hot Marine Style",
+      "status": "translated",
+      "source_hash": 1293214035
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_015",
+      "source": "ビクトリー★ドリーム",
+      "target": "Victory★Dream",
+      "status": "translated",
+      "source_hash": 4121462326
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_016",
+      "source": "ディアマイウィッチ",
+      "target": "Dear My Witch",
+      "status": "translated",
+      "source_hash": 3877448152
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_017",
+      "source": "オリエンタルブロッサム",
+      "target": "Oriental Blossom",
+      "status": "translated",
+      "source_hash": 1604406973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_018",
+      "source": "フレグラントオータム",
+      "target": "Fragrant Autumn",
+      "status": "translated",
+      "source_hash": 130178795
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_019",
+      "source": "スプリングラヴァーズ",
+      "target": "Spring Lovers",
+      "status": "translated",
+      "source_hash": 3212720526
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_020",
+      "source": "アンリミテッドサマー",
+      "target": "Unlimited Summer",
+      "status": "translated",
+      "source_hash": 1291416039
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_021",
+      "source": "レイニードロップレット",
+      "target": "Rainy Droplet",
+      "status": "translated",
+      "source_hash": 4098168450
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_022",
+      "source": "コーラルドレス",
+      "target": "Coral Dress",
+      "status": "translated",
+      "source_hash": 3874535788
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_023",
+      "source": "マシュマロドリーミー",
+      "target": "Marshmallow Dreamy",
+      "status": "translated",
+      "source_hash": 1582095881
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_024",
+      "source": "青薔薇の騎士",
+      "target": "Knight of the Blue Rose",
+      "status": "translated",
+      "source_hash": 3281774256
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_025",
+      "source": "白銀のバラッド",
+      "target": "Silver Ballad",
+      "status": "translated",
+      "source_hash": 2066186709
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_026",
+      "source": "レトロガールドリーム",
+      "target": "Retro Girl Dream",
+      "status": "translated",
+      "source_hash": 1771187771
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_027",
+      "source": "ショコラミントパーティー",
+      "target": "Choco Mint Party",
+      "status": "translated",
+      "source_hash": 3509471582
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_028",
+      "source": "キャプテンバタフライ",
+      "target": "Captain Butterfly",
+      "status": "translated",
+      "source_hash": 2303547656
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_029",
+      "source": "エメラルドフェアリー",
+      "target": "Emerald Fairy",
+      "status": "translated",
+      "source_hash": 837893741
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_030",
+      "source": "アーリーサマーワンピ",
+      "target": "Early Summer Dress",
+      "status": "translated",
+      "source_hash": 2152952185
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_031",
+      "source": "ドレッシースターダスト",
+      "target": "Dressy Stardust",
+      "status": "translated",
+      "source_hash": 955192860
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_032",
+      "source": "マツリダンス",
+      "target": "Festival Dance",
+      "status": "translated",
+      "source_hash": 710588914
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_033",
+      "source": "クラウンTシャツスタイル",
+      "target": "Crown T-Shirt Style",
+      "status": "translated",
+      "source_hash": 2464603799
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_034",
+      "source": "スイーツTシャツスタイル",
+      "target": "Sweets T-Shirt Style",
+      "status": "translated",
+      "source_hash": 254928430
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_035",
+      "source": "ゴーストTシャツスタイル",
+      "target": "Ghost T-Shirt Style",
+      "status": "translated",
+      "source_hash": 3079504203
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_036",
+      "source": "オンセンTシャツスタイル",
+      "target": "Onsen T-Shirt Style",
+      "status": "translated",
+      "source_hash": 2771922597
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_037",
+      "source": "ルミナスTシャツスタイル",
+      "target": "LUMINOUS T-Shirt Style",
+      "status": "translated",
+      "source_hash": 495208896
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_038",
+      "source": "ストリームセーラー",
+      "target": "Stream Sailor",
+      "status": "translated",
+      "source_hash": 1172789654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_039",
+      "source": "スウィートドールズ",
+      "target": "Sweet Dolls",
+      "status": "translated",
+      "source_hash": 4250615539
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_040",
+      "source": "ワンダーハートクイーン",
+      "target": "Wonder Heart Queen",
+      "status": "translated",
+      "source_hash": 2325117024
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_041",
+      "source": "ダンスオンザギャラクシー",
+      "target": "Dance on the Galaxy",
+      "status": "translated",
+      "source_hash": 841621253
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_042",
+      "source": "ACE COMBAT 7 オリジナル",
+      "target": "ACE COMBAT 7 Original",
+      "status": "translated",
+      "source_hash": 547336427
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_043",
+      "source": "リトルデビルミズギ",
+      "target": "Little Devil Swimsuit",
+      "status": "translated",
+      "source_hash": 2552485774
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_044",
+      "source": "スターリー・フューチャーズ",
+      "target": "Starry Futures",
+      "status": "translated",
+      "source_hash": 99938103
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_045",
+      "source": "スターピースメモリーズ",
+      "target": "Starpiece Memories",
+      "status": "translated",
+      "source_hash": 3175647314
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_046",
+      "source": "メモリアルレッスンウェア",
+      "target": "Memorial Lesson Wear",
+      "status": "translated",
+      "source_hash": 2952603580
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_047",
+      "source": "TOARISE シオンオリジナル",
+      "target": "TOARISE Shion Original",
+      "status": "translated",
+      "source_hash": 390152409
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_048",
+      "source": "シークレットガーデン",
+      "target": "Secret Garden",
+      "status": "translated",
+      "source_hash": 1327648911
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_049",
+      "source": "ネオンナイト",
+      "target": "Neon Night",
+      "status": "translated",
+      "source_hash": 4154341354
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_050",
+      "source": "MOTアソビスタイル",
+      "target": "MOT Play Style",
+      "status": "translated",
+      "source_hash": 1178368254
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_051",
+      "source": "暁のゆかた",
+      "target": "Dawn Yukata",
+      "status": "translated",
+      "source_hash": 4269809563
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_052",
+      "source": "トワイライトラベンダー",
+      "target": "Twilight Lavender",
+      "status": "translated",
+      "source_hash": 3962941557
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_053",
+      "source": "ミッドナイトギャラリー",
+      "target": "Midnight Gallery",
+      "status": "translated",
+      "source_hash": 1418319632
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_054",
+      "source": "ノーブルハート",
+      "target": "Noble Heart",
+      "status": "translated",
+      "source_hash": 3378442153
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_055",
+      "source": "ピュアホワイトミズギ",
+      "target": "Pure White Swimsuit",
+      "status": "translated",
+      "source_hash": 1910671564
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_056",
+      "source": "マーチングUK",
+      "target": "Marching UK",
+      "status": "translated",
+      "source_hash": 1666656034
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_057",
+      "source": "私服",
+      "target": "Casual Wear",
+      "status": "translated",
+      "source_hash": 3689627719
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_058",
+      "source": "レッドTシャツスタイル",
+      "target": "Red T-Shirt Style",
+      "status": "translated",
+      "source_hash": 2206748689
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_059",
+      "source": "イエローＴシャツスタイル",
+      "target": "Yellow T-Shirt Style",
+      "status": "translated",
+      "source_hash": 993277812
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_060",
+      "source": "サイン入りTシャツスタイル",
+      "target": "Signed T-Shirt Style",
+      "status": "translated",
+      "source_hash": 3367206685
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_061",
+      "source": "THE IDOLM@STER",
+      "target": "THE IDOLM@STER",
+      "status": "translated",
+      "source_hash": 1880037496
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_062",
+      "source": "ミリオンライブ！",
+      "target": "Million Live!",
+      "status": "translated",
+      "source_hash": 1656403862
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_063",
+      "source": "シンデレラガールズ",
+      "target": "Cinderella Girls",
+      "status": "translated",
+      "source_hash": 3657879795
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeName_064",
+      "source": "シャイニーカラーズ",
+      "target": "Shiny Colors",
+      "status": "translated",
+      "source_hash": 1204938826
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_001",
+      "source": "オミット",
+      "target": "Omit",
+      "status": "translated",
+      "source_hash": 1691788805
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_002",
+      "source": "響け、みんなの歌声！　色とりどりの声が集まって\r\nきらめく、最高のセッションをここから始めよう！",
+      "target": "Let every voice ring out in color!\r\nA dazzling, one-of-a-kind session begins!",
+      "status": "translated",
+      "source_hash": 1986202091
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_003",
+      "source": "情熱は隠したりなんかしない。私の胸に咲く炎の花は\r\n誰より美しい。強くしなやかな女性のための衣装。",
+      "target": "A fiery bloom of passion in my chest.\r\nAn outfit for strong, graceful women.",
+      "status": "translated",
+      "source_hash": 3470749326
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_004",
+      "source": "私はずっと輝き続ける。歌い続ける。踊り続ける。\r\nダイヤモンドに誓うわ。だって永遠なんでしょう？",
+      "target": "I'll shine, sing, and dance forever.\r\nI swear it on this eternal diamond.",
+      "status": "translated",
+      "source_hash": 1393055287
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_005",
+      "source": "輝ける舞台の裏には見えない努力が詰まっている。\r\n少女達の努力を支え続けるウェア。",
+      "target": "Behind every stage lies unseen effort.\r\nWear that supports the girls' hard work.",
+      "status": "translated",
+      "source_hash": 3954454866
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_006",
+      "source": "夏に咲く鮮やかな花々を思わせるキュートな水着。\r\n思い出はいつだって夏色ロマン。",
+      "target": "A cute swimsuit of vivid summer blooms.\r\nMemories are a summer-colored romance.",
+      "status": "translated",
+      "source_hash": 4177632956
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_007",
+      "source": "まるで太陽のように砂浜で一番輝く鮮やかな水着。\r\n思い出はいつまでも鮮やかに！",
+      "target": "A vivid swimsuit shining like the sun.\r\nMay your beach memories stay bright!",
+      "status": "translated",
+      "source_hash": 1102969305
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_008",
+      "source": "空の青よりも深く、海の青よりも鮮やかな色の水着。\r\n思い出は星のように瞬いて胸の中で輝く。",
+      "target": "Deeper than sky, brighter than the sea.\r\nStarry memories shining in your heart.",
+      "status": "translated",
+      "source_hash": 434039183
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_009",
+      "source": "ありがとう。このきらめきは一瞬なんかじゃない。\r\n夢のステージにふさわしい冬の王女の装い。",
+      "target": "This sparkle isn't a fleeting moment.\r\nA winter princess dress for dream stages.",
+      "status": "translated",
+      "source_hash": 2707590890
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_010",
+      "source": "離れてもすれ違っても朝と夜がいつか出会うように。\r\nいつか夢見た、君と歌うためのステージ衣装。",
+      "target": "Morning and night will meet someday.\r\nAn outfit for the day I sing with you.",
+      "status": "translated",
+      "source_hash": 281068030
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_011",
+      "source": "誰にだって叫びたい時はあるでしょ？\r\nだから声をあげて、翼を広げて、ロックに叫ぶんだ！",
+      "target": "Everyone wants to scream sometimes!\r\nSpread your wings and rock your voice out!",
+      "status": "translated",
+      "source_hash": 2826741403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_012",
+      "source": "神話に登場する清らかな乙女をイメージした衣装。\r\n光の中で歌う姿は祈りを捧げているよう。",
+      "target": "Inspired by pure maidens of mythology.\r\nSinging in the light, like a prayer.",
+      "status": "translated",
+      "source_hash": 3133737333
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_013",
+      "source": "真っ暗闇の夜空に輝く星をスポットライトにして、\r\n朝がくるまで踊り明かそう。二人だけの秘密だよ。",
+      "target": "With stars in the night as our spotlight,\r\nlet's dance till dawn. Our little secret.",
+      "status": "translated",
+      "source_hash": 41250320
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_014",
+      "source": "青い空、白い雲、輝く太陽、そして広い海！\r\n夏をホットに盛り上げるナンバーワンマリン衣装！",
+      "target": "Blue skies, bright sun, and open sea!\r\nThe top marine outfit to heat up summer!",
+      "status": "translated",
+      "source_hash": 2678216361
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_015",
+      "source": "頑張る君を応援するアイドルチアリーダー！\r\nちょっぴり弱気な心も元気になっちゃうよ。",
+      "target": "An idol cheerleader rooting for you!\r\nEven a tired heart will feel fired up.",
+      "status": "translated",
+      "source_hash": 656290252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_016",
+      "source": "星の綺麗な夜にだけ現れる美しい魔女をイメージした\r\nドレス。秘密の魔法で君を惑わせる。",
+      "target": "Modeled on a witch of starry nights.\r\nShe'll bewitch you with secret magic.",
+      "status": "translated",
+      "source_hash": 900439586
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_017",
+      "source": "花びらが舞い散る中、華麗に舞いましょう。\r\n春の訪れを告げる、異国情緒溢れたロングドレス。",
+      "target": "Dance gracefully amid swirling petals.\r\nAn exotic long dress welcoming spring.",
+      "status": "translated",
+      "source_hash": 2367158599
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_018",
+      "source": "秋の訪れと恋に落ちるのはいつだって突然。\r\n紅葉に負けない情熱の赤で彩ったステージ衣装。",
+      "target": "Autumn and love both arrive suddenly.\r\nA red outfit rivaling the autumn leaves.",
+      "status": "translated",
+      "source_hash": 3581208849
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_019",
+      "source": "飛んで跳ねて歌って君と手をつないで笑うんだ。\r\n想いを春の花びらにのせた華やかなステージ衣装。",
+      "target": "Leaping, singing, laughing hand in hand.\r\nA bright dress carried on spring petals.",
+      "status": "translated",
+      "source_hash": 1841860212
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_020",
+      "source": "命を感じる緑の息吹は夏の中でこそ光り輝く。君と\r\n僕の夏は終わらない。限界を超えるステージ衣装。",
+      "target": "Green life shines brightest in summer.\r\nAn outfit for our endless summer!",
+      "status": "translated",
+      "source_hash": 2656028189
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_021",
+      "source": "雨の日だって楽しんじゃおう。まるで歌っているよう\r\nに弾ける雨の雫をイメージしたステージ衣装。",
+      "target": "Let's enjoy even rainy days together.\r\nInspired by raindrops splashing in song.",
+      "status": "translated",
+      "source_hash": 653500792
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_022",
+      "source": "ステージは広大に広がる海原。その海を華やかに彩る\r\nサンゴの色で染め上げたようなドレス。",
+      "target": "The stage is a vast, spreading sea.\r\nA coral dress painting it in splendor.",
+      "status": "translated",
+      "source_hash": 877006486
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_023",
+      "source": "夢のようにふわふわひらひらきらきらカラフル。\r\n夢を忘れない乙女のために作られた衣装。",
+      "target": "Soft, sparkling, colorful—like a dream.\r\nFor a maiden who never stops dreaming.",
+      "status": "translated",
+      "source_hash": 2365221363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_024",
+      "source": "あの日立てた誓いを胸に仲間と共に立ち上がる。\r\n情熱を秘めた蒼の騎士達の装い。",
+      "target": "With that oath, we rise with our friends.\r\nBlue knights hiding a burning passion.",
+      "status": "translated",
+      "source_hash": 288182602
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_025",
+      "source": "このバラッドを届けよう、どこまでも、いつまでも、\r\nあなたに聞こえるその時まで。",
+      "target": "Let this ballad travel far and wide,\r\nforevermore, until it reaches your ears.",
+      "status": "translated",
+      "source_hash": 2844866095
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_026",
+      "source": "ちょっぴりレトロが一番モダン。\r\n過ぎゆく時代に花を添えるコスチューム。",
+      "target": "A little retro is the height of modern.\r\nA costume adding blossoms to the ages.",
+      "status": "translated",
+      "source_hash": 3139738049
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_027",
+      "source": "爽やかなショコラミントをデザインしたワンピース。\r\nパーティーのデザートはチョコミントアイスに決定☆",
+      "target": "A refreshing choco-mint inspired dress.\r\nParty dessert: choco-mint ice cream☆",
+      "status": "translated",
+      "source_hash": 60358308
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_028",
+      "source": "目指すはお宝、海の果て。大航海に飛び出した\r\nキャプテンバタフライって、私のこと！",
+      "target": "Seeking treasure at the edge of the sea!\r\nCaptain Butterfly sets sail—that's me!",
+      "status": "translated",
+      "source_hash": 1543237362
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_029",
+      "source": "森の奥に秘密の湖がある。翡翠を溶かしたような湖の\r\n水面を舞う妖精たちをイメージした衣装。",
+      "target": "A secret lake deep in the forest.\r\nFairies dancing on waters of melted jade.",
+      "status": "translated",
+      "source_hash": 3813116311
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_030",
+      "source": "初夏の日差しの中で待ち合わせ。\r\nこのワンピース、あの人は気に入ってくれるかな？",
+      "target": "A meeting in the early summer sunshine.\r\nI wonder—will they like this dress?",
+      "status": "translated",
+      "source_hash": 1390790275
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_031",
+      "source": "星屑を散りばめてデコレーションしたドレス。\r\n特別な夜にふさわしく貴方をドレスアップ！",
+      "target": "A dress decorated with scattered stardust.\r\nDress up for a night unlike any other!",
+      "status": "translated",
+      "source_hash": 3931742694
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_032",
+      "source": "朝顔が描かれた踊りやすい浴衣衣装。\r\n夏のお祭りはマツリダンスにおまかせ。",
+      "target": "A morning-glory yukata made for dancing.\r\nLeave the summer festival dance to us!",
+      "status": "translated",
+      "source_hash": 4176219656
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_033",
+      "source": "速乾性に優れたトレーニング用Tシャツ。\r\n女性向けのデザインを選ぶ心配りを感じる。",
+      "target": "A quick-drying T-shirt for training.\r\nThoughtfully designed for women.",
+      "status": "translated",
+      "source_hash": 1079011693
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_034",
+      "source": "有名な製菓店のロゴをあしらった人気のデザイン。\r\nもちろん事務所にお菓子の差し入れも届いたとか。",
+      "target": "A hit tee with a famed sweet-shop logo.\r\nThey even sent treats to the office!",
+      "status": "translated",
+      "source_hash": 3716633044
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_035",
+      "source": "知り合いのデザイナーに楽しくレッスンできるような\r\nデザインで発注された楽しげなゴーストのTシャツ。",
+      "target": "A cheerful ghost tee from a friend,\r\ndesigned to make every lesson fun.",
+      "status": "translated",
+      "source_hash": 1698379441
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_036",
+      "source": "温泉巡りでインスパイアされ、作られたTシャツ。\r\nとても通気性がよいため、レッスン着に適している。",
+      "target": "A tee inspired by a hot springs tour.\r\nSuper breathable and great for lessons.",
+      "status": "translated",
+      "source_hash": 2005834079
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_037",
+      "source": "頑張るアイドル達のために用意されたＴシャツ。\r\nルミナスのロゴが華やかにデザインされている。",
+      "target": "T-shirts for all the hardworking idols.\r\nFeaturing a dazzling LUMINOUS logo.",
+      "status": "translated",
+      "source_hash": 3476225594
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_038",
+      "source": "ずっと目指していた舞台の上、光さす場所。\r\nここから始まる、憧れのドリームストーリー！",
+      "target": "On the light-bathed stage we aimed for,\r\nour longed-for dream story begins here!",
+      "status": "translated",
+      "source_hash": 2538729068
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_039",
+      "source": "無機質なボディに血が通うハートの鼓動響かせる。\r\nドールだって誰にも負けない立派なアイドル！",
+      "target": "A beating heart in a lifeless frame.\r\nEven a doll can be a first-rate idol!",
+      "status": "translated",
+      "source_hash": 804096265
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_040",
+      "source": "ようこそワンダーランドへ☆　ハートクイーンの\r\nショータイムはどんな時も愛と驚きで満ちている！",
+      "target": "Welcome to Wonderland☆ The Heart Queen's\r\nshowtime brims with love and surprise!",
+      "status": "translated",
+      "source_hash": 1478545306
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_041",
+      "source": "ステップを止めないで、音楽はどこまでも響くから！\r\n銀河の果てまで輝きを放つクールなダンス衣装。",
+      "target": "Keep dancing—the music echoes forever!\r\nA cool outfit shining across the galaxy.",
+      "status": "translated",
+      "source_hash": 3768363263
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_042",
+      "source": "ADF-11F Ravenの機体をまとったバトルスーツ。\r\nアイドルのバトルはいつだってライブステージの上！",
+      "target": "A battle suit styled on the ADF-11F Raven.\r\nAn idol's battlefield is the live stage!",
+      "status": "translated",
+      "source_hash": 4062775057
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_043",
+      "source": "出会ったのは、月のない真っ暗闇の夜の隙間。\r\nアナタとふたり、秘密の時間を過ごしましょう。",
+      "target": "We met under a pitch-black, moonless sky.\r\nLet's share a secret time, just us two.",
+      "status": "translated",
+      "source_hash": 1251303540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_044",
+      "source": "輝く星々が集い、未来へと歌声を届ける。\r\n海を越えて、時を越えて、あの空の彼方まで！",
+      "target": "Shining stars carry songs to the future.\r\nOver sea and time, to the far sky!",
+      "status": "translated",
+      "source_hash": 3611449549
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_045",
+      "source": "星のモチーフが様々なところについた衣装。\r\n夜空に光る星のような輝きをアナタに！",
+      "target": "Adorned with star motifs all around.\r\nShine like night-sky stars—for you!",
+      "status": "translated",
+      "source_hash": 1878933416
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_046",
+      "source": "夢に向かって、みんな夢中でレッスンをしたね。\r\nたくさんの思い出がつまったレッスンウェア。",
+      "target": "We poured our all into lessons & dreams.\r\nLesson wear packed with fond memories.",
+      "status": "translated",
+      "source_hash": 2102104134
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_047",
+      "source": "白い衣を身にまとった少女の決意は、荊の奥深くに。\r\nさあ、舞台の上で気高く舞い踊れ！",
+      "target": "The girl in white's resolve amid thorns.\r\nNow—dance nobly upon the stage!",
+      "status": "translated",
+      "source_hash": 3321362211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_048",
+      "source": "花咲き誇る緑の園で、蝶と舞い鳥と歌った。\r\n思い出はすべて、あの庭園に仕舞ってあるの。",
+      "target": "Singing with birds amid blooming flowers.\r\nEvery memory rests in that lush garden.",
+      "status": "translated",
+      "source_hash": 2643781493
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_049",
+      "source": "夜空にネオン、唇にはビビッドカラー。\r\n最高潮のテンションで、この夜を盛り上げて！",
+      "target": "Neon in the night, vivid color on lips.\r\nAt peak energy, let's rock this night!",
+      "status": "translated",
+      "source_hash": 623411216
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_050",
+      "source": "世界中に笑顔を届けるサーカスがはじまるよ！\r\n一緒に歌って笑って、飛び跳ねちゃおう♪",
+      "target": "A circus of smiles for the world begins!\r\nSing, laugh, and jump along with us♪",
+      "status": "translated",
+      "source_hash": 2492124932
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_051",
+      "source": "夜明けを颯爽と駆け抜けるくノ一のように、\r\n朝も夜も味方につける心強い浴衣衣装。",
+      "target": "Like a kunoichi dashing through dawn,\r\na yukata making day and night your allies.",
+      "status": "translated",
+      "source_hash": 741779553
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_052",
+      "source": "トワイライトの曖昧な境界線に漂う夢を形にすれば、\r\nきっとそれはラベンダー色をしているの。",
+      "target": "Shape the dreams drifting at twilight,\r\nand they'll surely be lavender-hued.",
+      "status": "translated",
+      "source_hash": 1048774543
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_053",
+      "source": "真夜中に抜け出して夜の街を駆け抜ける。\r\n貴方にだけ、誰も知らない風景を見せてあげる。",
+      "target": "Slip out and race through night streets.\r\nI'll show you secret sights, just for you.",
+      "status": "translated",
+      "source_hash": 2252300522
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_054",
+      "source": "どんな舞台でも、凛と背筋を伸ばす。\r\nそんな少女の高貴な心を象徴するドレス。",
+      "target": "On any stage, she stands proud and tall.\r\nA dress symbolizing her noble heart.",
+      "status": "translated",
+      "source_hash": 468211795
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_055",
+      "source": "ピュアなハートにふさわしい可憐な水着。\r\n何色にも染まらない、君の色を知りたいから。",
+      "target": "A lovely swimsuit for a pure heart.\r\nI want to know your one-of-a-kind color.",
+      "status": "translated",
+      "source_hash": 2740207414
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_056",
+      "source": "さあ、マーチングバンドのメロディにあわせて駆け\r\n出そう！　パレードは君が来るのを待っている！",
+      "target": "Run to the marching band's melody—\r\nthe parade is waiting for you to arrive!",
+      "status": "translated",
+      "source_hash": 2984349912
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_057",
+      "source": "アイドルたちの、普段の姿。\r\n舞台で見せる姿とは違った輝きに溢れている。",
+      "target": "The everyday side of the idols.\r\nA different sparkle than on the stage.",
+      "status": "translated",
+      "source_hash": 157153213
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_058",
+      "source": "気軽に着れるレッスンウェア。赤いTシャツで\r\n気合い十分！どんなダンスも踊れちゃうかも？",
+      "target": "Easygoing lesson wear. This red T-shirt\r\nfires you up to dance anything!",
+      "status": "translated",
+      "source_hash": 1363077099
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_059",
+      "source": "運動に適したレッスンウェア。黄色いTシャツは、\r\nちょっぴり気持ちをハッピーにしてくれる♪",
+      "target": "Exercise lesson wear. This yellow T-shirt\r\nbrightens your mood just a little♪",
+      "status": "translated",
+      "source_hash": 3917643918
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_060",
+      "source": "みんなの気持ちが込められたサイン入りTシャツ。\r\n素敵な思い出は、いつだってあなたのそばに。",
+      "target": "A signed T-shirt full of our feelings.\r\nGreat memories are always beside you.",
+      "status": "translated",
+      "source_hash": 436586727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_061",
+      "source": "運動に適したレッスンウェア。\r\n『THE IDOLM@STER』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nTHE IDOLM@STER version!",
+      "status": "translated",
+      "source_hash": 2730078082
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_062",
+      "source": "運動に適したレッスンウェア。\r\n『ミリオンライブ！』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nMillion Live! version!",
+      "status": "translated",
+      "source_hash": 2953576556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_063",
+      "source": "運動に適したレッスンウェア。\r\n『シンデレラガールズ』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nCinderella Girls version!",
+      "status": "translated",
+      "source_hash": 145778441
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "CostumeText_064",
+      "source": "運動に適したレッスンウェア。\r\n『シャイニーカラーズ』バージョン！",
+      "target": "Lesson wear made for exercise.\r\nShiny Colors version!",
+      "status": "translated",
+      "source_hash": 2506579888
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DATA_LOAD_ERROR",
+      "source": "破損しているシステムセーブを削除し、再度作成します",
+      "target": "The corrupted system save will be deleted and recreated.",
+      "status": "translated",
+      "source_hash": 3256908955
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DEFAULT_NAME",
+      "source": "アイマス",
+      "target": "Idolmaster",
+      "status": "translated",
+      "source_hash": 1516675948
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DEFAULT_UNIT_NAME_000",
+      "source": "ルミナス",
+      "target": "LUMINOUS",
+      "status": "translated",
+      "source_hash": 1953765793
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DELAY_INFO1",
+      "source": "リハーサル（遅延設定）を終了しますか？",
+      "target": "End rehearsal (delay settings)?",
+      "status": "translated",
+      "source_hash": 543401279
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_00",
+      "source": "『<pop_G>{0}</>』が活動に参加できるようになりました！",
+      "target": "<pop_G>{0}</> can now participate in activities!",
+      "status": "translated",
+      "source_hash": 2029997866
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_01",
+      "source": "玲音・詩花・亜夜の、親愛度や絆Lvを確認できる\r\n項目『<pop_G>DIAMANT</>』が開放されました！",
+      "target": "You can now check Leon, Shika, and Aya's Affection and\r\nKizuna Lv in the <pop_G>DIAMANT</> menu!",
+      "status": "translated",
+      "source_hash": 3225626703
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_02",
+      "source": "玲音・詩花・亜夜の３名が、\r\n『<pop_G>既存の施設</>』を利用できるようになりました！",
+      "target": "Leon, Shika, and Aya can now use\r\n<pop_G>existing facilities</>!",
+      "status": "translated",
+      "source_hash": 3539371937
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_03",
+      "source": "新たな施設『<pop_G>ディアマントチャレンジ</>』が\r\n開放されました！",
+      "target": "A new facility, <pop_G>Diamant Challenge</>, is now\r\nopen!",
+      "status": "translated",
+      "source_hash": 1783292100
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_04",
+      "source": "トライアルゲートのステージを、ユニット\r\n『<pop_G>DIAMANT</>』が利用できるようになりました！",
+      "target": "The <pop_G>DIAMANT</> unit can now use Trial Gate\r\nstages!",
+      "status": "translated",
+      "source_hash": 4154316925
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_05",
+      "source": "『<pop_G>玲音</>・<pop_G>詩花</>・<pop_G>亜夜</>』が利用可能になりました！\r\n※それぞれがプロデュース開放で利用できます",
+      "target": "<pop_G>Leon</>, <pop_G>Shika</>, and <pop_G>Aya</> are now available!\r\n* Each is unlocked through their own Produce.",
+      "status": "translated",
+      "source_hash": 1327611672
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_05_1",
+      "source": "ユニゾンアカデミーにて\r\n『<pop_G>玲音</>』がユニゾンアピールを\r\n習得できるようになりました！",
+      "target": "At Unison Academy,\r\n<pop_G>Leon</> can now learn\r\nUnison Appeal!",
+      "status": "translated",
+      "source_hash": 3464736027
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_05_2",
+      "source": "ユニゾンアカデミーにて\r\n『<pop_G>詩花</>』がユニゾンアピールを\r\n習得できるようになりました！",
+      "target": "At Unison Academy,\r\n<pop_G>Shika</> can now learn\r\nUnison Appeal!",
+      "status": "translated",
+      "source_hash": 3694527221
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_OPEN_05_3",
+      "source": "ユニゾンアカデミーにて\r\n『<pop_G>亜夜</>』がユニゾンアピールを\r\n習得できるようになりました！",
+      "target": "At Unison Academy,\r\n<pop_G>Aya</> can now learn\r\nUnison Appeal!",
+      "status": "translated",
+      "source_hash": 1686791568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_STAGE_POU_UP_CAP_LUMINUS",
+      "source": "玲音・詩花・亜夜の３名が\r\n『<pop_G>ルミナス用のクライマックスアピール</>』を\r\n使用可能になりました！",
+      "target": "Leon, Shika, and Aya can now use\r\n<pop_G>LUMINOUS Climax Appeals</>\r\non stage!",
+      "status": "translated",
+      "source_hash": 1998184988
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_STAGE_POU_UP_COS_LUMINUS",
+      "source": "玲音・詩花・亜夜の３名が\r\n『<pop_G>ルミナス用の衣装</>』を使用可能になりました！",
+      "target": "Leon, Shika, and Aya can now use\r\n<pop_G>outfits for LUMINOUS</>!",
+      "status": "translated",
+      "source_hash": 1022589197
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_STAGE_POU_UP_S4U_RIVAL",
+      "source": "玲音・詩花・亜夜の３名が、\r\n『<pop_G>STAGE FOR YOU!</>』で使用可能になりました！",
+      "target": "Leon, Shika, and Aya are now usable in\r\n<pop_G>STAGE FOR YOU!</>!",
+      "status": "translated",
+      "source_hash": 2438547458
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_STAGE_POU_UP_SNG_LUMINUS",
+      "source": "玲音・詩花・亜夜の３名が\r\n『<pop_G>ルミナス用の楽曲</>』を使用可能になりました！\r\n※『GR@TITUDE』は除く",
+      "target": "Leon, Shika, and Aya can now use\r\n<pop_G>songs for LUMINOUS</>!\r\n* Excluding GR@TITUDE.",
+      "status": "translated",
+      "source_hash": 2243321186
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DIAMANT_STAGE_POU_UP_SNG_LUMINUS2",
+      "source": "玲音・詩花・亜夜の３名が\r\n『<pop_G>楽曲：GR@TITUDE</>』を\r\n使用できるようになりました！",
+      "target": "Leon, Shika, and Aya can now perform\r\n<pop_G>Song: GR@TITUDE</>\r\non stage!",
+      "status": "translated",
+      "source_hash": 2707428300
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_BGM_NAME_001",
+      "source": "アーケード版「THE IDOLM@STER」BGM",
+      "target": "Arcade Version THE IDOLM@STER BGM",
+      "status": "translated",
+      "source_hash": 1233334179
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_001",
+      "source": "アイドル２９人全員の舞台演出(モニター、ワイプ、ライトカラー)や\r\nフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and\r\nphoto frames for all 29 idols.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 272963713
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_002",
+      "source": "『THE IDOLM@STER』１３人の舞台演出(モニター、ワイプ、ライトカラー)や\r\nフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and\r\nphoto frames for the 13 THE IDOLM@STER idols.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 49330031
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_003",
+      "source": "『シンデレラガールズ』５人の舞台演出(モニター、ワイプ、ライトカラー)や\r\nフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and\r\nphoto frames for the 5 Cinderella Girls idols.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3125596170
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_004",
+      "source": "『ミリオンライブ！』５人の舞台演出(モニター、ワイプ、ライトカラー)や\r\nフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and\r\nphoto frames for the 5 Million Live! idols.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 664529075
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_005",
+      "source": "『シャイニーカラーズ』５人の舞台演出(モニター、ワイプ、ライトカラー)や\r\nフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and\r\nphoto frames for the 5 Shiny Colors idols.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 2670170070
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_006",
+      "source": "『ディアマント』３人の舞台演出(モニター、ワイプ、ライトカラー)や\r\nフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and\r\nphoto frames for the 3 Diamant idols.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 2375163960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_007",
+      "source": "春香の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Haruka.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 892225373
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_008",
+      "source": "千早の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Chihaya.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1833785099
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_009",
+      "source": "美希の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Miki.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3589353582
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_010",
+      "source": "雪歩の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Yukiho.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1683193722
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_011",
+      "source": "やよいの舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Yayoi.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3706656799
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_012",
+      "source": "律子の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Ritsuko.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3462051825
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_013",
+      "source": "あずさの舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Azusa.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1994838164
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_014",
+      "source": "伊織の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Iori.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3945916461
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_015",
+      "source": "真の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Makoto.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1401786184
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_016",
+      "source": "亜美の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Ami.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1094197414
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_017",
+      "source": "真美の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Mami.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 4186195907
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_018",
+      "source": "貴音の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Takane.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 2716293013
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_019",
+      "source": "響の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Hibiki.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 425406704
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_020",
+      "source": "未来の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Mirai.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3940317337
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_021",
+      "source": "静香の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Shizuka.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1382031356
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_022",
+      "source": "翼の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Tsubasa.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1087746066
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_023",
+      "source": "紬の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Tsumugi.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 4167686007
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_024",
+      "source": "歌織の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Kaori.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1707012046
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_025",
+      "source": "菜々の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Nana.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3707930795
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_026",
+      "source": "美嘉の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Mika.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 3484886853
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_027",
+      "source": "蘭子の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Ranko.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 1997226016
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_028",
+      "source": "杏の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Anzu.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 795365494
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_029",
+      "source": "きらりの舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Kirari.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 2547267347
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_030",
+      "source": "咲耶の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Sakuya.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 645298183
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_031",
+      "source": "凛世の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Rinze.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 2664046434
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_032",
+      "source": "果穂の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Kaho.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 2357178508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_033",
+      "source": "甘奈の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Amana.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 885250025
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_GIMMICK_INFO_034",
+      "source": "甜花の舞台演出(モニター、ワイプ、ライトカラー)やフォトフレームのセットです。\r\nSTAGE FOR YOU!（S4U!）で使えます。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。",
+      "target": "A set of stage effects (monitors, wipes, and light colors) and photo frames for Tenka.\r\nUsable in STAGE FOR YOU! (S4U!).\r\n* Other products contain the same content—please beware of duplicate purchases.",
+      "status": "translated",
+      "source_hash": 2836721488
+    }
+  ]
+}

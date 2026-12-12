@@ -1,0 +1,4928 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idolchr_0204_a",
+  "description": "Extracted from UE4 Commu DataTable CML_idolchr_0204_A (547 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_001",
+      "source": "Ｐちゃん、おっつおっつ☆",
+      "target": "P-chan, good work today!☆",
+      "status": "translated",
+      "source_hash": 3311645325,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_002",
+      "source": "お疲れ様、きらり。\n今日も元気いっぱいで、良い感じだな",
+      "target": "Good work, Kirari.\nYou're looking as full of energy as ever today.",
+      "status": "translated",
+      "source_hash": 2104437041,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_003",
+      "source": "もっちろん！　きらりん、ルミナスのメンバーに\n選ばれて、気合ばっちしでおっすおっす！",
+      "target": "You betcha! Since Kirarin got picked for\nLUMINOUS, I'm all fired up and ready to roll!",
+      "status": "translated",
+      "source_hash": 1735700293,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_004",
+      "source": "やる気十分って感じだな。\nきらりならメンバーともすぐ打ち解けられそうだ",
+      "target": "You sure sound motivated. I bet you'll\nfit right in with the others in no time.",
+      "status": "translated",
+      "source_hash": 1021858419,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_005",
+      "source": "うぇへへ、もうみんなとは仲良しだよぉ♪\nおかげさまで、毎日ハピハピだにぃ♪",
+      "target": "Hehe, I'm already super close with everyone♪\nEvery single day is total hapihapi!♪",
+      "status": "translated",
+      "source_hash": 2806120973,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_006",
+      "source": "仲良くやれているならなによりだ。メンバー同士の\n仲が良いほど、パフォーマンスも向上するからな",
+      "target": "I'm glad to hear you're getting along. Closer\nteammates make for a better performance, too.",
+      "status": "translated",
+      "source_hash": 3233508340,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_007",
+      "source": "にょわっ！　そうなんだぁ～！　だったら、\nきらりん、も～っとみんなと仲良くすりゅ！",
+      "target": "Nyowa?! Really?! Then Kirarin's gonna\nget super-duper close with everyone!",
+      "status": "translated",
+      "source_hash": 920860616,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_008",
+      "source": "にょわ……。すりゅ……。\nきらりの言葉は独特だよな",
+      "target": "Nyowa… Super-duper… You really have\nyour own unique way of talking, Kirari.",
+      "status": "translated",
+      "source_hash": 1642223118,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_009",
+      "source": "うにゅ……きらりんのしゃべりかた、こーゆー\n感じなんだけど、Ｐちゃんはわかってくれる？",
+      "target": "Mmm… This is just how Kirarin talks, you know?\nDo you get what I mean, P-chan?",
+      "status": "translated",
+      "source_hash": 1596815442,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_010",
+      "source": "ああ、なんとなくな。\nきらりの話し方は、なんて言うか……",
+      "target": "Yeah, sort of. How should I put\nit… Your way of speaking is…",
+      "status": "translated",
+      "source_hash": 3329273709,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_011",
+      "source": "個性的だと思う",
+      "target": "Unique and charming",
+      "status": "translated",
+      "source_hash": 2130162241,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_012",
+      "source": "驚いただけ",
+      "target": "Just surprising",
+      "status": "translated",
+      "source_hash": 109565405,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_013",
+      "source": "困惑した",
+      "target": "A little confusing",
+      "status": "translated",
+      "source_hash": 336293674,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_014",
+      "source": "個性的ですごくいいと思うぞ。\nアイドルに個性は欠かせない素質だからな",
+      "target": "I think it's super unique and great.\nIndividuality is a huge asset for an idol.",
+      "status": "translated",
+      "source_hash": 1431052283,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_015",
+      "source": "うきゃっ☆　Ｐちゃんに褒められちゃったぁ♪\nきらりんハートがハピハピでい～っぱいだゆ！",
+      "target": "Yay!☆ P-chan complimented me♪ Kirarin's\nheart is bursting with happy-happy vibes!",
+      "status": "translated",
+      "source_hash": 3410413562,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_016",
+      "source": "これからも、きらりんの個性を\nきゅきゅっとみがいて、ピカピカにしちゃうにぃ！",
+      "target": "I'll keep polishing Kirarin's one-of-a-kind\ncharm until it shines extra bright!",
+      "status": "translated",
+      "source_hash": 357561487,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_017",
+      "source": "いや、驚いただけだ。\nきらりは独創的な言葉を使うんだな",
+      "target": "No, it just surprised me.\nYou sure use some inventive phrases, Kirari.",
+      "status": "translated",
+      "source_hash": 2661935782,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_018",
+      "source": "うぇへへ、驚かせちゃってごめんね♪\nでもでも、これがきらりんなんだよぉ！",
+      "target": "Ehehe, sorry for startling you♪\nStill, this is just who Kirarin is!",
+      "status": "translated",
+      "source_hash": 4211795003,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_019",
+      "source": "もっともっとＰちゃんを驚かせて、\nルミナスをハピハピなユニットにしちゃうにぃ♪",
+      "target": "I'll keep surprising you more and more, P-chan,\nand turn LUMINOUS into a happy-happy unit♪",
+      "status": "translated",
+      "source_hash": 1932627058,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_020",
+      "source": "ちょっと、困惑しただけだ……",
+      "target": "I was just a bit confused, honestly…",
+      "status": "translated",
+      "source_hash": 163624428,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_021",
+      "source": "そっかぁ。困らせちゃったんだ……。\nしゅーん。ごめんね、Ｐちゃん……",
+      "target": "Oh… I didn't mean to confuse you…\nAw, I'm sorry, P-chan…",
+      "status": "translated",
+      "source_hash": 37673098,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_022",
+      "source": "でもね、ルミナスに選ばれたことを思い出したら、\nうっきゃー☆　ってなっちゃったんだぁ！",
+      "target": "Still, when I remember getting picked for\nLUMINOUS, I go \"Yay!☆\" all over again!",
+      "status": "translated",
+      "source_hash": 1637031237,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_023",
+      "source": "まあ、元気なことはいいことだ。\nきらりの元気があればルミナスも盛り上がるだろうな",
+      "target": "Well, having energy is a good thing. With your\nspirit, LUMINOUS is sure to liven right up.",
+      "status": "translated",
+      "source_hash": 2902592161,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_024",
+      "source": "ほんとにぃ～！？　Ｐちゃんに褒められちゃうと、\nきらりん、も～っと頑張ろうってなっちゃうゆ♪",
+      "target": "Really?! When you praise me like that, P-chan,\nKirarin wants to try even harder!♪",
+      "status": "translated",
+      "source_hash": 4172757737,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_025",
+      "source": "ああ、きらりがルミナスのみんなを、\nキラキラにしてくれることを期待しているぞ",
+      "target": "Yeah. I'm counting on you to help everyone\nin LUMINOUS sparkle even brighter.",
+      "status": "translated",
+      "source_hash": 3046121203,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_026",
+      "source": "おっすおっす！\nきらりんにおまかせあれっ！",
+      "target": "Aye-aye, cap'n!\nLeave it all to Kirarin!",
+      "status": "translated",
+      "source_hash": 4029204016,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_027",
+      "source": "あっ……。でもぉ、キラキラのみんなをもーっと\nキラキラにするの、きらりんにできるかなぁ……？",
+      "target": "Oh… Wait, everyone's already so sparkly! Can\nKirarin really make them sparkle even more…?",
+      "status": "translated",
+      "source_hash": 2675978912,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_028",
+      "source": "そんな重く受け止めなくてもいいぞ。自然体の\nきらりが、みんなの良い刺激になるんだからな",
+      "target": "Don't overthink it. Just being yourself will\nbe great inspiration for the rest of the team.",
+      "status": "translated",
+      "source_hash": 3597643984,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_029",
+      "source": "うきゅ？　自然体のきらりんでいいの？\nうぇへへ♪　それなら、ばっちしだゆ！",
+      "target": "Huh? Just being my natural Kirarin self is\nenough? Hehe♪ Well then, I've totally got this!",
+      "status": "translated",
+      "source_hash": 3440255281,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_030",
+      "source": "あっ、そうだ！\nナイスアイディア思いついちゃった♪",
+      "target": "Ooh, I know!\nI just had an awesome idea♪",
+      "status": "translated",
+      "source_hash": 2077338144,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_031",
+      "source": "そのためには～、Ｐちゃんにお手伝いしてほしい\nことがあるの……お願いしてもい～い？",
+      "target": "I'll need your help to pull it off, though,\nP-chan… Pretty please?",
+      "status": "translated",
+      "source_hash": 908484570,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_032",
+      "source": "きらりのお願い？\nああ、無茶なことじゃなければ、聞いてあげるぞ",
+      "target": "You need my help with something?\nSure, as long as it's nothing too outrageous.",
+      "status": "translated",
+      "source_hash": 3322545990,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_033",
+      "source": "それじゃ～あ、ルミナスのみんなを、\nキラキラにするためのヒントがほすぃなぁ～って♪",
+      "target": "Okay then, I'd love a hint on how to make\neveryone in LUMINOUS shine even brighter♪",
+      "status": "translated",
+      "source_hash": 2318515391,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_034",
+      "source": "キラキラにするためのヒント？",
+      "target": "A hint to make them shine brighter?",
+      "status": "translated",
+      "source_hash": 3938539239,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_035",
+      "source": "うん♪　Ｐちゃんなら一緒に探してくれるよね！\nすばらしいヒントをひとつ、おにゃーしゃー！",
+      "target": "Yep♪ You'll help me look for one, right, P-chan?\nOne amazing hint, pretty please!",
+      "status": "translated",
+      "source_hash": 1544300100,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_01_00_036",
+      "source": "（きらりの個性を呼び覚ますようなもの……か。\nよしっ、ひとまず何か目星をつけてみるか！）",
+      "target": "(Something to awaken Kirari's unique spark…\nAll right, let's start by finding a good lead!)",
+      "status": "translated",
+      "source_hash": 1307095030,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_001",
+      "source": "（ルミナス内できらりのセンスが評判となり、\n噂を聞きつけた雑誌社から早速、仕事がきた……）",
+      "target": "(Word of Kirari's style spread in LUMINOUS,\nand a magazine heard and offered her a job…)",
+      "status": "translated",
+      "source_hash": 2596877655,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_002",
+      "source": "Ｐちゃん、おっつおっつ♪\n今日のお仕事、よろしくおにゃーしゃー！",
+      "target": "Heya, P-chan!♪\nLet's rock today's job together!",
+      "status": "translated",
+      "source_hash": 3066402187,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_003",
+      "source": "お、今日もきらりはやる気いっぱいだな。\n仕事場の雰囲気も盛り上げてくれよ",
+      "target": "Whoa, you're full of pep again today, Kirari.\nHelp keep the mood upbeat on set, okay?",
+      "status": "translated",
+      "source_hash": 2909006387,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_004",
+      "source": "びしぃっ☆　きらりんに、おまかせっ♪",
+      "target": "Roger that!☆ Leave it to Kirarin♪",
+      "status": "translated",
+      "source_hash": 2176066108,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_005",
+      "source": "ところで、Ｐちゃん。\n今日はモデルさんのお仕事かにぃ？",
+      "target": "By the way, P-chan,\nis today's gig a modeling shoot?",
+      "status": "translated",
+      "source_hash": 2978024733,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_006",
+      "source": "素敵なお洋服が、たぁ～くさんあるけど、\nもしかして、きらりんがぜぇ～んぶ着ていいの！？",
+      "target": "There are so many gorgeous outfits here!\nWait, does Kirarin get to wear ALL of them?!",
+      "status": "translated",
+      "source_hash": 3244049884,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_007",
+      "source": "全部ではないけど……。ああ、モデルの仕事だ。\n何着も着替えて撮影して、大変だけどしっかり頼むぞ",
+      "target": "Not all of them, but yes, it's a modeling job.\nLots of outfit changes, so hang in there.",
+      "status": "translated",
+      "source_hash": 1877530789,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_008",
+      "source": "にゃっほーい♪　モデルさんのお仕事～♪\nきらりん、うっきうき☆",
+      "target": "Woohoo!♪ A modeling shoot!♪\nKirarin is super pumped!☆",
+      "status": "translated",
+      "source_hash": 3377508638,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_009",
+      "source": "背の高い子向けのコーデ特集をするらしい。\nきらりにはもってこいの仕事だな",
+      "target": "It's a fashion feature for tall girls.\nSounds like the perfect gig for you, Kirari.",
+      "status": "translated",
+      "source_hash": 1638673542,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_010",
+      "source": "背の高い女の子……。\nうん、きらりにばっちしのお仕事だゆ！",
+      "target": "Tall girls, huh…\nYep, it's a total match for me!",
+      "status": "translated",
+      "source_hash": 2373819588,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_011",
+      "source": "（ん？　一瞬、\nきらりの表情が曇った気がしたけど……）",
+      "target": "(Hm? Just for a split second,\nKirari's expression clouded over…)",
+      "status": "translated",
+      "source_hash": 3179444591,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_012",
+      "source": "ごめん、\n何かきらりが気にするようなことを言ったかな？",
+      "target": "Sorry—did I say something\nthat bothered you, Kirari?",
+      "status": "translated",
+      "source_hash": 404891995,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_013",
+      "source": "うーんうん！　なんでもないよぉ♪\nＰちゃんが謝ることなんて、ぜーんぜんないにぃ☆",
+      "target": "Nuh-uh, not at all!♪\nYou didn't do anything to apologize for, P-chan☆",
+      "status": "translated",
+      "source_hash": 1337754382,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_014",
+      "source": "それならよかった……。\nモデルの仕事、バッチリ頼むぞ",
+      "target": "That's a relief…\nWell, do your best with the shoot today.",
+      "status": "translated",
+      "source_hash": 3051953293,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_015",
+      "source": "うぇへへ～☆　きゃわいいお洋服に、\nい～っぱい囲まれて、きらりんしゃーわせ♪",
+      "target": "Hehe～☆ Being surrounded by so many super-cute\noutfits makes Kirarin so happy♪",
+      "status": "translated",
+      "source_hash": 1949402804,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_016",
+      "source": "ねぇ、Ｐちゃん。\nきらりんには、どんなお洋服が似合うかなぁ？",
+      "target": "Hey, P-chan, what kind of outfit\ndo you think would suit Kirarin?",
+      "status": "translated",
+      "source_hash": 163242370,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_017",
+      "source": "きらりに似合いそうな衣装か……。\nそうだな……",
+      "target": "An outfit that suits Kirari, huh…\nLet's see…",
+      "status": "translated",
+      "source_hash": 2982481882,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_018",
+      "source": "どれも似合いそう",
+      "target": "Anything would look good",
+      "status": "translated",
+      "source_hash": 3201928092,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_019",
+      "source": "いつもの雰囲気",
+      "target": "Your usual vibe",
+      "status": "translated",
+      "source_hash": 4263825406,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_020",
+      "source": "コスプレ",
+      "target": "Cosplay",
+      "status": "translated",
+      "source_hash": 2036670287,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_021",
+      "source": "どれも似合いそうだな。\nきらりなら全部、可愛く着こなせると思うぞ",
+      "target": "Honestly, anything would look great on you.\nYou can pull off all of them adorably.",
+      "status": "translated",
+      "source_hash": 3527335125,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_022",
+      "source": "うぇへへ～☆　ほんとにぃ～！\nＰちゃんに褒められちゃうと、とってもうれすぃ♪",
+      "target": "Hehe～☆ Really?!\nHearing that from you makes me super happy♪",
+      "status": "translated",
+      "source_hash": 1440856253,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_023",
+      "source": "Ｐちゃんがそういうなら、やっぱりきらりん、\nお店のお洋服、ぜぇ～んぶ着たいにぃ♪",
+      "target": "If P-chan says so, then Kirarin really DOES\nwant to try on every single outfit in the shop♪",
+      "status": "translated",
+      "source_hash": 629546011,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_024",
+      "source": "いつもの雰囲気の洋服が似合うと思うぞ",
+      "target": "I think outfits with your\nusual vibe suit you best.",
+      "status": "translated",
+      "source_hash": 1576626874,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_025",
+      "source": "なるほど～♪　いつものきらりんっぽくすれば、\nきゃわゆくなれるってこと……",
+      "target": "Ooh, gotcha～♪ So if I stick to my usual Kirarin\nstyle, I'll look super cute…",
+      "status": "translated",
+      "source_hash": 110968402,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_026",
+      "source": "はっ！　それってつまり、Ｐちゃんはいつもの\nきらりんがきゃわいいってこと？　照れちゃう！",
+      "target": "Wait! Does that mean you think the usual Kirarin\nis cute, P-chan? Aww, you're making me blush!",
+      "status": "translated",
+      "source_hash": 1609077554,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_027",
+      "source": "コスプレ……とかいいかもしれないな",
+      "target": "Maybe… something like cosplay would be fun.",
+      "status": "translated",
+      "source_hash": 2980967815,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_028",
+      "source": "うんうん♪　おしゃれなお洋服もステキだけどぉ、\nきゃわいいコスプレ衣装も、きらりん大好きだゆ♪",
+      "target": "Ooh, yeah♪ Stylish clothes are awesome too, but\nKirarin loves cute cosplay outfits just as much♪",
+      "status": "translated",
+      "source_hash": 1131949339,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_029",
+      "source": "でも、このお店にコスプレっぽい衣装は、\nおいてないかも……。残念だけど、また今度かなぁ",
+      "target": "They might not carry cosplay stuff in this shop,\nthough… Too bad! Maybe next time!",
+      "status": "translated",
+      "source_hash": 960845031,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_030",
+      "source": "きらりさん、\nそろそろ撮影のほう、よろしいですかー？",
+      "target": "Kirari-san,\nare you ready to start the shoot?",
+      "status": "translated",
+      "source_hash": 1985768146,
+      "speaker": "スタッフ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_031",
+      "source": "はいはーい♪　今いきまーしゅ！\nじゃあＰちゃん、行ってくるにぃ♪",
+      "target": "Yes, ma'am!♪ Coming right over!\nSee you in a bit, P-chan♪",
+      "status": "translated",
+      "source_hash": 288721841,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_032",
+      "source": "（それから、きらりのモデル撮影は順調に進み……）",
+      "target": "(After that, Kirari's modeling\nshoot went smoothly…)",
+      "status": "translated",
+      "source_hash": 3910611089,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_033",
+      "source": "お疲れ様です。これで撮影、オッケーです！",
+      "target": "Great work today. That's a wrap on the shoot!",
+      "status": "translated",
+      "source_hash": 349170660,
+      "speaker": "スタッフ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_034",
+      "source": "おっつおっつ☆\nスタッフのみなさん、ありがとうございましたぁ♪",
+      "target": "Awesome job!☆\nThank you so much to all the staff!♪",
+      "status": "translated",
+      "source_hash": 1179323490,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_035",
+      "source": "お疲れ様、きらり。\n仕事が順調に進んでよかったよ",
+      "target": "Good work, Kirari.\nI'm glad the shoot went so smoothly.",
+      "status": "translated",
+      "source_hash": 2801514546,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_036",
+      "source": "Ｐちゃんもおっつおっつ☆\n今日はとーっても楽しかったにぃ☆",
+      "target": "Great work to you too, P-chan!☆\nToday was suuuper fun!☆",
+      "status": "translated",
+      "source_hash": 833603182,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_037",
+      "source": "そうか。きらりが喜んでくれてなによりだ",
+      "target": "Yeah. Seeing you enjoy\nyourself makes me glad, too.",
+      "status": "translated",
+      "source_hash": 1169055485,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_038",
+      "source": "うっきゃー☆　お洋服はきゃわいかったし、\nお仕事も楽しかったし、ハピハピまーっくしゅ♪",
+      "target": "Yay!☆ The clothes were adorable, the shoot was\na blast, and my hapihapi meter is maxed out!♪",
+      "status": "translated",
+      "source_hash": 3608109775,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_039",
+      "source": "Ｐちゃん。こんなにハピハピな時間を\nきらりんにプレゼントしてくれて、ありがとにぃ♪",
+      "target": "Thanks for giving Kirarin such\na happy-happy time, P-chan!♪",
+      "status": "translated",
+      "source_hash": 275283503,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_040",
+      "source": "あ、ああ……。きらりが頑張った結果だよ",
+      "target": "Y-Yeah… That's all thanks to your hard work.",
+      "status": "translated",
+      "source_hash": 3761547843,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_02_00_041",
+      "source": "（仕事も上手くいき、きらりもご機嫌だが……。\nでもやっぱり、何かが引っかかる気がするな……）",
+      "target": "(The shoot went great and Kirari's happy…\nYet I still can't shake a nagging feeling.)",
+      "status": "translated",
+      "source_hash": 560975435,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_001",
+      "source": "（きらりをカフェに誘い、先日の\nモデルの仕事について話をすることにした……）",
+      "target": "(I invited Kirari to a cafe to talk about\nher recent modeling job…)",
+      "status": "translated",
+      "source_hash": 1890991655,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_002",
+      "source": "Ｐちゃん、おっつおっつ☆",
+      "target": "P-chan, good work today!☆",
+      "status": "translated",
+      "source_hash": 3311645325,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_003",
+      "source": "お疲れ様、きらり。\nこの前の仕事のことなんだけど……",
+      "target": "Good work, Kirari.\nAbout that job we did the other day…",
+      "status": "translated",
+      "source_hash": 553446312,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_004",
+      "source": "この前のお仕事ぉ？\nうん、いろんなお洋服が着れて楽しかったよぉ♪",
+      "target": "The other day's job? Yeah, trying on\nall those outfits was so much fun♪",
+      "status": "translated",
+      "source_hash": 188227737,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_005",
+      "source": "うきゃ☆　もしかしてきらりんに、\nまたモデルさんのお仕事かなぁ！？",
+      "target": "Ooh!☆ Wait, did Kirarin get\nanother modeling offer?!",
+      "status": "translated",
+      "source_hash": 827375725,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_006",
+      "source": "いや、そうじゃないんだ。\n今日は新しい仕事の相談をしたいんじゃなくて……",
+      "target": "No, that's not it.\nI didn't ask you here to talk about new work…",
+      "status": "translated",
+      "source_hash": 2572210256,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_007",
+      "source": "あ、ごめんねＰちゃん。\nお話のジャマしちゃった！",
+      "target": "Oops, sorry, P-chan!\nI interrupted you, didn't I!",
+      "status": "translated",
+      "source_hash": 4070561605,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_008",
+      "source": "いや、いいんだ。きらりがモデルの仕事を、楽しんで\nもらえたのなら、心配いらないんだけど……",
+      "target": "No, it's fine. If you had fun modeling,\nthen there's nothing to worry about, but…",
+      "status": "translated",
+      "source_hash": 3270334980,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_009",
+      "source": "実はひとつだけ、気になっていることがあるんだ",
+      "target": "Actually, there's just one thing\nthat's been on my mind.",
+      "status": "translated",
+      "source_hash": 3741394674,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_010",
+      "source": "気になることぉ？　きらりんが知っていることなら、\nなんだっておこたえしちゃうよぉ♪",
+      "target": "On your mind? If it's something Kirarin knows,\nI'll answer anything you ask♪",
+      "status": "translated",
+      "source_hash": 3972575470,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_011",
+      "source": "この前の仕事中、俺のひと言できらりのことを、\n傷つけたんじゃないかって思っていて……",
+      "target": "During that last shoot, I wondered if something\nI said might have hurt your feelings…",
+      "status": "translated",
+      "source_hash": 3918976891,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_012",
+      "source": "……んーっと。Ｐちゃんは、\nどうしてそんなことを思ったの？",
+      "target": "…Hmm. P-chan,\nwhy would you think that?",
+      "status": "translated",
+      "source_hash": 1224221653,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_013",
+      "source": "一瞬、きらりの表情が曇ったからな。何かきらりが\n気にすることを、言ってしまったって気づいたんだ",
+      "target": "Your smile faded for a second. It made me\nrealize I might've hit a sensitive spot.",
+      "status": "translated",
+      "source_hash": 2716920717,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_014",
+      "source": "そっかぁ～……うぇへへ♪　Ｐちゃんには、\nきらりんのこと、ぜ～んぶお見通しみたいだにぃ♪",
+      "target": "Ohh～… Hehe♪ P-chan,\nyou really see right through Kirarin, huh♪",
+      "status": "translated",
+      "source_hash": 1236766516,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_015",
+      "source": "ということは、やっぱり俺はきらりが、\n傷つくようなことを言ったのか……。ごめんな",
+      "target": "So I really did say something hurtful…\nI'm sorry, Kirari.",
+      "status": "translated",
+      "source_hash": 3677998710,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_016",
+      "source": "そ、そんなＰちゃんが謝ることじゃないゆ！\nきらりん、ピキーンってキョーシュクしちゃう！",
+      "target": "N-No, you have nothing to apologize for!\nYou're gonna make Kirarin feel super bad!",
+      "status": "translated",
+      "source_hash": 915335961,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_017",
+      "source": "きらりんは傷ついてなんかないから、\nＰちゃんはしょんぼりしなくていいんだよぉ！",
+      "target": "Kirarin isn't hurt at all, okay?\nSo don't look all gloomy, P-chan!",
+      "status": "translated",
+      "source_hash": 3660763157,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_018",
+      "source": "……きらりんって、みんなと比べておおきいでしょ？\nそのことを、気にしていた時があったんだぁ",
+      "target": "…You know how Kirarin is way bigger than\neveryone? That really bothered me back then.",
+      "status": "translated",
+      "source_hash": 623339587,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_019",
+      "source": "おっきい女の子のためのコーデ特集って聞いて、\nその頃をちょっぴり思い出しちゃっただけ♪",
+      "target": "Hearing it was a fashion feature for tall\ngirls just reminded me of those days for a sec♪",
+      "status": "translated",
+      "source_hash": 4067341866,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_020",
+      "source": "そうだったのか。\nありがとう、大切な話をしてくれて",
+      "target": "I see…\nThank you for telling me something so personal.",
+      "status": "translated",
+      "source_hash": 337607740,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_021",
+      "source": "Ｐちゃんも、きらりんのお話を聞いてくれて\nありがとにぃ☆",
+      "target": "Thank you for listening to Kirarin's story too,\nP-chan☆",
+      "status": "translated",
+      "source_hash": 2644647804,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_022",
+      "source": "Ｐちゃんは心配しなくて大丈夫だよぉ。\nきらりのこと、いっぱい考えてくれてありがとにぃ♪",
+      "target": "You don't need to worry at all, okay?\nThanks for caring about me so much♪",
+      "status": "translated",
+      "source_hash": 1015409668,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_023",
+      "source": "今はね、おっきぃことも言葉づかいも、\nぜぇ～んぶが、きらりんだってわかったんだ♪",
+      "target": "Now I know that being tall and talking the\nway I do are all part of who Kirarin is♪",
+      "status": "translated",
+      "source_hash": 3743952067,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_024",
+      "source": "全部ひっくるめて、アイドルのきらりか……。\nああ、その通りだ。きらりはしっかりしているな",
+      "target": "All of it makes you the idol Kirari, huh…\nYeah, you're right. You're so level-headed.",
+      "status": "translated",
+      "source_hash": 4010741612,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_025",
+      "source": "うぇへへ～。そんなこと言われちゃうと、\nきらりん、照れちゃうにぃ～♪",
+      "target": "Ehehe～ Saying stuff like that\nis gonna make Kirarin blush～♪",
+      "status": "translated",
+      "source_hash": 2065311027,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_026",
+      "source": "あ、それじゃあきらりんからも、\nＰちゃんにひとつ聞いていーい？",
+      "target": "Oh! Then can Kirarin ask you\na question too, P-chan?",
+      "status": "translated",
+      "source_hash": 1521693608,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_027",
+      "source": "Ｐちゃんもいろんなことぜぇ～んぶがあって、\n今のＰちゃんなのかなぁ？",
+      "target": "Did all the different things you've been through\nmake you who you are today too, P-chan?",
+      "status": "translated",
+      "source_hash": 953585261,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_028",
+      "source": "……難しい質問だな。そうだな、今の俺は……",
+      "target": "…That's a tough question.\nLet's see, right now I…",
+      "status": "translated",
+      "source_hash": 2413989500,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_029",
+      "source": "まだ分からない",
+      "target": "I'm not sure yet",
+      "status": "translated",
+      "source_hash": 3950168765,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_030",
+      "source": "その通りかも",
+      "target": "Maybe you're right",
+      "status": "translated",
+      "source_hash": 3316724684,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_031",
+      "source": "俺は……俺だ",
+      "target": "I am… who I am",
+      "status": "translated",
+      "source_hash": 702970330,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_032",
+      "source": "正直に言って、まだ分からないな",
+      "target": "To be honest, I'm not sure yet.",
+      "status": "translated",
+      "source_hash": 620100363,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_033",
+      "source": "そっかぁ。\nＰちゃんにもいろんな悩みがあるんだにぃ……",
+      "target": "I see…\nYou've got your own worries too, P-chan…",
+      "status": "translated",
+      "source_hash": 1678814345,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_034",
+      "source": "でも、きらりやみんなと活動していく中で、\n俺が目指すプロデューサーに近づいてると思うんだ",
+      "target": "Still, working with you and the others brings me\ncloser to the kind of Producer I want to be.",
+      "status": "translated",
+      "source_hash": 2019570903,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_035",
+      "source": "うぇへへ♪　それって、きらりんが\nＰちゃんの役に立ててるってことかなぁ！？",
+      "target": "Hehe♪ Does that mean Kirarin's\nactually helping you out, P-chan?!",
+      "status": "translated",
+      "source_hash": 3426175052,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_036",
+      "source": "Ｐちゃんがハピハピになれるなら、\nきらりんルミナスの活動、い～っぱい頑張るにぃ♪",
+      "target": "If it makes you happy-happy, P-chan,\nKirarin will give LUMINOUS everything she's got♪",
+      "status": "translated",
+      "source_hash": 651692382,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_037",
+      "source": "その通りかもしれないな。\nいろんな経験があって、今の俺がいると思う",
+      "target": "Maybe you're right. All those experiences\nare what made me who I am now.",
+      "status": "translated",
+      "source_hash": 2140323048,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_038",
+      "source": "うんっ♪　Ｐちゃんはアメリカに研修に行ったり、\nいろんなことをい～っぱい勉強してるもんね！",
+      "target": "Yep♪ You even went to America for training\nand studied all kinds of stuff, P-chan!",
+      "status": "translated",
+      "source_hash": 2165590739,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_039",
+      "source": "これからもＰちゃんのご指導、おにゃーしゃー！",
+      "target": "Keep showing me the ropes, P-chan!",
+      "status": "translated",
+      "source_hash": 3795950863,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_040",
+      "source": "俺は……俺だ。\nどんなことが起きようと、俺は俺だ！",
+      "target": "I am… who I am.\nNo matter what happens, I'm still me!",
+      "status": "translated",
+      "source_hash": 99361044,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_041",
+      "source": "にょわわっ！　\nＰちゃん、なんだかパワフルだにぃ！？",
+      "target": "Nyowa?! P-chan, you sound super\nintense all of a sudden?!",
+      "status": "translated",
+      "source_hash": 3398911173,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_042",
+      "source": "きらりんもＰちゃんみたいに、\nも～っと自信たっぷりで活動していくにぃ！",
+      "target": "Kirarin's gonna be super confident just like you\nas we keep on working together!",
+      "status": "translated",
+      "source_hash": 2831632526,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_043",
+      "source": "ああ、そうだな。これからも一緒に頑張っていこう",
+      "target": "Yeah, sounds good. Let's keep giving it our all.",
+      "status": "translated",
+      "source_hash": 3461867259,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_044",
+      "source": "ねぇ、Ｐちゃん。お話に夢中になっちゃったけど、\nそろそろなにか注文しよっか♪",
+      "target": "Hey, P-chan, we got so into talking,\nmaybe we should actually order something now♪",
+      "status": "translated",
+      "source_hash": 3856614653,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_045",
+      "source": "ああ、すまない。好きなものを頼んでくれ",
+      "target": "Oh, right, sorry. Go ahead\nand order whatever you like.",
+      "status": "translated",
+      "source_hash": 3876752956,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_046",
+      "source": "ほんとにぃ～、ありがとＰちゃん☆\nうぇへへ、どれもおいしそうで迷っちゃう！",
+      "target": "Really?! Thanks, P-chan!☆\nHehe, everything looks so yummy I can't pick!",
+      "status": "translated",
+      "source_hash": 3229323314,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_047",
+      "source": "よしっ☆　きらりんはケーキセットにき～まりん♪\nＰちゃんはなににすりゅ？",
+      "target": "Okay!☆ Kirarin decides on the cake set♪\nWhat're you getting, P-chan?",
+      "status": "translated",
+      "source_hash": 37669792,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_048",
+      "source": "俺はコーヒーにしようかな",
+      "target": "I think I'll go with a coffee.",
+      "status": "translated",
+      "source_hash": 952016851,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_049",
+      "source": "りょーかい！　あっ、店員さんすみませーん！\n注文をおにゃーしゃー☆",
+      "target": "Gotcha! Oh, excuse me! Over here!\nWe're ready to order, please!☆",
+      "status": "translated",
+      "source_hash": 644583197,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_050",
+      "source": "（いつも明るく振舞っているきらりだけど、\n乗り越えてきたものがいくつもあったんだな……）",
+      "target": "(Kirari always puts on a bright smile, but\nshe's overcome plenty of hurdles to get here.)",
+      "status": "translated",
+      "source_hash": 423846135,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_03_00_051",
+      "source": "（俺もきらりを見習って、\nいつも前向きに頑張っていくとしよう！）",
+      "target": "(I ought to take a page from her book\nand stay positive as I push forward too!)",
+      "status": "translated",
+      "source_hash": 2902623620,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_001",
+      "source": "（仕事帰り、気分転換に公園で\nひと休みしていたのだが……）",
+      "target": "(On the way back from a job, we stopped\nat a park to take a breather, when…)",
+      "status": "translated",
+      "source_hash": 460236601,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_002",
+      "source": "そろそろ、事務所に戻ろうか、きらり……",
+      "target": "Should we head back to the\noffice soon, Kirari…?",
+      "status": "translated",
+      "source_hash": 1678514902,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_003",
+      "source": "あっ、Ｐちゃん！　ちょっと待って！\nスーツのボタンが取れかかってるゆ？",
+      "target": "Oh, P-chan! Hold on a sec!\nA button on your suit is about to fall off!",
+      "status": "translated",
+      "source_hash": 2951208639,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_004",
+      "source": "ボタン……？　ああ、ほんとだ。\n事務所に戻ったら、音無さんにお願いするか",
+      "target": "A button…? Oh, you're right. I'll ask\nOtonashi-san to fix it back at the office.",
+      "status": "translated",
+      "source_hash": 2980294502,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_005",
+      "source": "ううん、今ここで\nきらりが、ちゃちゃっと、縫い縫いしてあげゆ☆",
+      "target": "No need! Kirari can sew it right back on\nin a flash right here☆",
+      "status": "translated",
+      "source_hash": 2999912762,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_006",
+      "source": "はい、スーツ貸して♪\nすぐできるから、Ｐちゃんはベンチで待っててにぃ☆",
+      "target": "Here, hand over the jacket♪\nSit tight on the bench, P-chan—it'll be quick☆",
+      "status": "translated",
+      "source_hash": 1414557575,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_007",
+      "source": "そ、そうか。\nそれじゃあ、お願いするよ",
+      "target": "O-Oh, sure.\nThanks, I'll leave it to you.",
+      "status": "translated",
+      "source_hash": 958006417,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_008",
+      "source": "おっすおっす！　きらりんポケットから、\nお裁縫セットを取り出して……っと♪",
+      "target": "Here we go! Out comes the sewing kit\nfrom Kirarin's pocket…♪",
+      "status": "translated",
+      "source_hash": 3822043950,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_009",
+      "source": "にょ～、と糸を通して……。ボタンをくるくるくる♪\n糸をキュキュキュッ♪",
+      "target": "Thread the needle～… Round and round\nthe button♪ Pull it nice and tight!♪",
+      "status": "translated",
+      "source_hash": 141380837,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_010",
+      "source": "……すごいな、きらり。\nかなり慣れた手つきをしているな",
+      "target": "…Whoa, Kirari.\nYour hands are really practiced at that.",
+      "status": "translated",
+      "source_hash": 1316962941,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_011",
+      "source": "うぇへへ♪　お裁縫、だーい好きだからにぃ♪\n最後に糸をチョッキン……はい、かんせ～い！",
+      "target": "Hehe♪ That's 'cause I loooove sewing!♪\nOne last snip of the thread… and all done!",
+      "status": "translated",
+      "source_hash": 2440868027,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_012",
+      "source": "もうできたのか。\nうん……ボタン、しっかり付いてるな",
+      "target": "You finished already?\nYeah… that button's on there good and solid.",
+      "status": "translated",
+      "source_hash": 2015889557,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_013",
+      "source": "ありがとう。\nそれにしても、きらりは器用なんだな",
+      "target": "Thanks.\nStill, you're really handy with your fingers.",
+      "status": "translated",
+      "source_hash": 3885243335,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_014",
+      "source": "うぇへへ～♪　このくらいだったら、\nしゃしゃっとしゅしゅっとできちゃうよぉ☆",
+      "target": "Hehe～♪ Something this easy,\nI can whip up in two shakes☆",
+      "status": "translated",
+      "source_hash": 3232628829,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_015",
+      "source": "お裁縫だったら、きらりんにおまかせ☆\nお洋服だって自分で縫い縫いするんだよ～",
+      "target": "When it comes to sewing, leave it to Kirarin☆\nI even stitch up my own clothes sometimes～",
+      "status": "translated",
+      "source_hash": 248224844,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_016",
+      "source": "自分で洋服を作るのはすごいな。\nきらりには裁縫の才能もあるのか",
+      "target": "Making your own clothes is impressive.\nYou've got real talent for sewing, Kirari.",
+      "status": "translated",
+      "source_hash": 2982794670,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_017",
+      "source": "才能！？　うっきゃー☆\nそんな褒められちゃうと照れちゃうにぃ♪",
+      "target": "Talent?! Yay!☆\nPraise like that makes me blush♪",
+      "status": "translated",
+      "source_hash": 2441637038,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_018",
+      "source": "でも、縫い縫いするだけじゃなくて、なんでも\nきゃわいくアレンジするのも好きだよぉ♪",
+      "target": "I don't just sew, though—I love giving\neverything a super-cute makeover, too♪",
+      "status": "translated",
+      "source_hash": 1039976387,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_019",
+      "source": "あ、今度Ｐちゃんの持っているものも、\nきゃわいくデコデコしてあげりゅ♪　何がいーい？",
+      "target": "Oh! Next time, let me deck out something\nof yours, P-chan♪ What should I do?",
+      "status": "translated",
+      "source_hash": 3050216243,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_020",
+      "source": "俺に可愛いもの……？\nなんだか似合わないような気がするけど……",
+      "target": "Something cute for me…?\nI'm not sure that really fits my style…",
+      "status": "translated",
+      "source_hash": 2625334641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_021",
+      "source": "考えておく",
+      "target": "I'll think about it",
+      "status": "translated",
+      "source_hash": 3011547659,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_022",
+      "source": "きらりに任せる",
+      "target": "I'll leave it to you",
+      "status": "translated",
+      "source_hash": 2977646220,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_023",
+      "source": "何もいらない",
+      "target": "I don't need anything",
+      "status": "translated",
+      "source_hash": 3487513548,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_024",
+      "source": "そ、そうだな。考えておくよ",
+      "target": "W-Well, let me think about it.",
+      "status": "translated",
+      "source_hash": 1721390303,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_025",
+      "source": "なにかななにかなぁ～？　うぷぷ♪　Ｐちゃんの\nリクエストなら、きらりんなんだって作っちゃう！",
+      "target": "Ooh, what'll it be? Teehee♪ If you ask for it,\nP-chan, Kirarin'll make anything!",
+      "status": "translated",
+      "source_hash": 470197392,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_026",
+      "source": "きらりに任せるよ。気持ちだけでも嬉しい",
+      "target": "I'll leave it up to you. Just\nthe thought makes me happy.",
+      "status": "translated",
+      "source_hash": 2832704797,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_027",
+      "source": "にょわー！　きらり責任重大だにぃ～。\nＰちゃんに喜んでもらえるもの、考えておくね♪",
+      "target": "Nyowa～! The pressure's on now～ I'll think\nup something you'll really love, P-chan♪",
+      "status": "translated",
+      "source_hash": 1117002209,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_028",
+      "source": "俺は何もいらないよ",
+      "target": "I really don't need anything.",
+      "status": "translated",
+      "source_hash": 591398585,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_029",
+      "source": "そっかぁ～……残念だにぃ。Ｐちゃんを\nきゃわゆくコーデしてみたかったのに",
+      "target": "Aw～… What a shame.\nAnd I wanted to give you a cute makeover too.",
+      "status": "translated",
+      "source_hash": 2100754324,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_030",
+      "source": "俺をデコってくれるのも嬉しいけど、ルミナスの\nみんなをデコってあげたら、もっと喜ぶと思うぞ",
+      "target": "Nice of you to offer, though LUMINOUS would\nlove it even more if you dolled them up.",
+      "status": "translated",
+      "source_hash": 171025542,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_031",
+      "source": "ルミナスのみんなにぃ！？\nうっきゃー☆　それ、いいアイディアだにぃ♪",
+      "target": "Everyone in LUMINOUS?!\nYay!☆ Now THAT'S a great idea!♪",
+      "status": "translated",
+      "source_hash": 1524837427,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_032",
+      "source": "みんなのレッスン着をデコデコしちゃおうかな！\nみんなどんなのが好きかなぁ……？",
+      "target": "Maybe I'll jazz up everyone's lesson outfits!\nI wonder what kind of styles they'd all like…?",
+      "status": "translated",
+      "source_hash": 1382681486,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_033",
+      "source": "ルミナス用のきゃわゆい小物も作ってみたいしぃ、\nみんなでおそろいにするのもハピハピだにぃ☆",
+      "target": "I wanna make cute LUMINOUS accessories too!\nHaving matching stuff would be total hapihapi☆",
+      "status": "translated",
+      "source_hash": 1344272251,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_034",
+      "source": "こういうセンスはきらりが一番だからな。\nみんなが明るくなれるように、ひとつ頼むぞ",
+      "target": "You're the best when it comes to that flair.\nHelp brighten up the whole crew for me, okay?",
+      "status": "translated",
+      "source_hash": 3243005227,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_035",
+      "source": "うきゃ！？　ほんとにぃ～♪　Ｐちゃんに\n頼まれたら、きらりんい～っぱいデコデコすゆ！",
+      "target": "Whoa, really?!♪ If P-chan's asking,\nKirarin's gonna decorate everything in sight!",
+      "status": "translated",
+      "source_hash": 2652148044,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_036",
+      "source": "み～んなで使ってるソファもテーブルも、\nぜ～んぶ、まるっと事務所をデコっちゃうにぃ！",
+      "target": "The couch everyone uses, the table—I'll\ngive the whole office a super-cute makeover!",
+      "status": "translated",
+      "source_hash": 3097090544,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_037",
+      "source": "……可愛くしてもらうのは嬉しいが、\nさすがに事務所をデコるのはちょっと……",
+      "target": "…I appreciate the enthusiasm, really, but\nmaybe let's hold off on bedazzling the office…",
+      "status": "translated",
+      "source_hash": 1841110413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_038",
+      "source": "うぇへへ♪　そっかぁ。でも、みんなを\nデコデコのハピハピにするのは、おまかせあれ～！",
+      "target": "Hehe♪ Okay! Still, you can count on me\nto get everyone decked out and happy-happy～!",
+      "status": "translated",
+      "source_hash": 1497605934,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_039",
+      "source": "（きらりの才能……本人も楽しそうだし、\nユニットにも活かせないだろうか）",
+      "target": "(Kirari's talent… She loves doing it, and\nmaybe we can put it to work for the unit too.)",
+      "status": "translated",
+      "source_hash": 1551486064,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_04_00_040",
+      "source": "（そのためにはステージ衣装が多いほど、\nきらりにはいい刺激になりそうだな……）",
+      "target": "(The more stage outfits she gets to see,\nthe more inspiration it'll spark in her…)",
+      "status": "translated",
+      "source_hash": 1487594860,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_001",
+      "source": "ねえねえ、Ｐちゃん。\nちょっと相談しても、いーい？",
+      "target": "Hey, hey, P-chan.\nCan I ask your advice on something?",
+      "status": "translated",
+      "source_hash": 1761897176,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_002",
+      "source": "ああ、大丈夫だけど……どうかしたか？",
+      "target": "Sure, I don't mind… What's up?",
+      "status": "translated",
+      "source_hash": 2815343045,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_003",
+      "source": "きらり、みんなでお揃いのデコデコした衣装を\n着たいなーって、考えてたんだぁ♪",
+      "target": "Kirari was thinking how fun it'd be if we all\nwore matching, decked-out outfits together♪",
+      "status": "translated",
+      "source_hash": 2233748501,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_004",
+      "source": "みんなの衣装をデコりたいとは言っていたけど……。\n本当にやるのなら、全員分は大変じゃないか？",
+      "target": "I know you want to decorate everyone's clothes,\nbut making enough for all of us seems tough.",
+      "status": "translated",
+      "source_hash": 62879431,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_005",
+      "source": "えへへ、やっぱり大変だよねぇ。\nでも、全員分はできなくても挑戦してみたいなって！",
+      "target": "Ehehe, yeah, it probably would be. Even if\nI can't do everyone's, I still wanna try!",
+      "status": "translated",
+      "source_hash": 3803144465,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_006",
+      "source": "にゅふふ～♪　きらりん風にデコデコにして、\nガラッと衣装の雰囲気を変えるのも面白そうだにぃ♪",
+      "target": "Teehee～♪ Giving an outfit a Kirarin makeover\nto totally change its vibe sounds super fun too♪",
+      "status": "translated",
+      "source_hash": 3558549680,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_007",
+      "source": "なるほど、きらりらしいな。\nそれで、構想はもうできてるのか？",
+      "target": "That sounds very like you, Kirari.\nSo, do you already have a design in mind?",
+      "status": "translated",
+      "source_hash": 178308097,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_008",
+      "source": "きらりが作りたいのは、みんながキラキラ～で、\nハピハピ～な感じ！　Ｐちゃんはどう思う？",
+      "target": "What Kirari wants is something super sparkly\nand happy-happy for everyone! Whaddaya think?",
+      "status": "translated",
+      "source_hash": 1318613332,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_009",
+      "source": "そうだな……。\nキラキラでハピハピ……",
+      "target": "Let's see…\nSparkly and happy-happy, huh…",
+      "status": "translated",
+      "source_hash": 1035853454,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_010",
+      "source": "良いと思う",
+      "target": "Sounds great",
+      "status": "translated",
+      "source_hash": 1948976440,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_011",
+      "source": "具体的には？",
+      "target": "Anything specific?",
+      "status": "translated",
+      "source_hash": 351897412,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_012",
+      "source": "よくわからない",
+      "target": "I can't picture it",
+      "status": "translated",
+      "source_hash": 3843668965,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_013",
+      "source": "うん、良いと思うぞ！",
+      "target": "Yeah, I think that sounds great!",
+      "status": "translated",
+      "source_hash": 3387461530,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_014",
+      "source": "ホントにぃ！？\nＰちゃん、ホントにホントにそう思う？",
+      "target": "Really?!\nDo you really, really think so, P-chan?",
+      "status": "translated",
+      "source_hash": 3826413382,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_015",
+      "source": "ああ、きらりのセンスなら問題ないって\nわかってるからな",
+      "target": "Of course. I know we can trust your\nsense of style without a second thought.",
+      "status": "translated",
+      "source_hash": 4019557875,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_016",
+      "source": "うっきゃー☆　Ｐちゃんときらり、\nもしかして『以心伝心』できちゃってりゅ♪",
+      "target": "Yay!☆ Maybe P-chan and Kirari\nare totally reading each other's minds♪",
+      "status": "translated",
+      "source_hash": 3174812168,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_017",
+      "source": "具体的なイメージはあるのか？",
+      "target": "Do you have a specific look in mind?",
+      "status": "translated",
+      "source_hash": 3647825940,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_018",
+      "source": "うん！　いーっぱいいっぱい考えて、\nこれだ！　っていうのを思いついたんだぁ♪",
+      "target": "Yep! I thought super-duper hard,\nand I finally hit on the perfect idea♪",
+      "status": "translated",
+      "source_hash": 1789328286,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_019",
+      "source": "だからね、Ｐちゃんにどうしたら実現できるのか\n相談してみようと思ったんだゆ",
+      "target": "That's why I wanted to ask you how we could\nactually make it happen, P-chan!",
+      "status": "translated",
+      "source_hash": 2909305723,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_020",
+      "source": "よくわからないな……ごめん、イメージが湧かない",
+      "target": "I'm not really sure…\nSorry, I can't picture it.",
+      "status": "translated",
+      "source_hash": 176589762,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_021",
+      "source": "うみゅ……そっかぁ。きらりの頭の中、\nＰちゃんに見せられたらいいのに～……",
+      "target": "Aww… Too bad. If only I could show you\nwhat's inside Kirari's head, P-chan～…",
+      "status": "translated",
+      "source_hash": 3898442284,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_022",
+      "source": "こうやって目を閉じて、Ｐちゃんに伝われ～！\nって、きらりんテレパシー、届かないよね……",
+      "target": "I'll close my eyes like this and beam it over—\nguess Kirarin telepathy doesn't work, huh…",
+      "status": "translated",
+      "source_hash": 4026963536,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_023",
+      "source": "とりあえず、きらりが挑戦したいことは分かった。\n衣装に何か共通の要素が詰まっているのか？",
+      "target": "Anyway, I get what you want to try. Is there\na shared theme tying the outfits together?",
+      "status": "translated",
+      "source_hash": 4139460275,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_024",
+      "source": "うん☆　ハピハピでキラキラっていったら、\nきらりはスイーツだと思うんだぁ♪",
+      "target": "Yep☆ When you say hapihapi and sparkly,\nKirari thinks of sweets right away♪",
+      "status": "translated",
+      "source_hash": 3013201529,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_025",
+      "source": "なるほど。確かにスイーツを食べてる時のきらりは、\nキラキラでハピハピだな",
+      "target": "Makes sense. You definitely look sparkly and\nhappy-happy whenever you're eating sweets.",
+      "status": "translated",
+      "source_hash": 1667086270,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_026",
+      "source": "うぷぷ♪　きらりんだけじゃなくてルミナスの\nみんな、スイーツが好きなはずだよぉ！",
+      "target": "Teehee♪ Not just Kirarin—everyone in LUMINOUS\nhas gotta love sweets too!",
+      "status": "translated",
+      "source_hash": 3140324889,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_027",
+      "source": "だから、みんなに似合うスイーツモチーフを、\nい～っぱいデコデコしたいんだぁ☆",
+      "target": "So I wanna load them up with sweets motifs\nthat suit each girl's style☆",
+      "status": "translated",
+      "source_hash": 2302951763,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_028",
+      "source": "パステルカラーのカラフルマカロン風にしてみたり、\nモコモコをたくさんつけて、スフレ風にしてみたり！",
+      "target": "Like colorful pastel macarons,\nor tons of fluff for a souffle look!",
+      "status": "translated",
+      "source_hash": 590058966,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_029",
+      "source": "あっ、キラキラキャンディーっていうのもいいかも！\nそれに、えっとえっと……♪",
+      "target": "Oh, and sparkling candy would be cute too!\nAnd then, um, um…♪",
+      "status": "translated",
+      "source_hash": 2684587725,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_030",
+      "source": "ちょっ、ちょっと待った。アイディアが浮かぶのは\nいいけど、実現させるための時間が厳しいかもな……",
+      "target": "W-Wait a second. The ideas are great, but\nfinding time to make them might be tough…",
+      "status": "translated",
+      "source_hash": 3732894175,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_031",
+      "source": "ありゃ！　そっかぁ。デコデコしたいけど、\nレッスンやお仕事はお休みできないにぃ",
+      "target": "Oh, right! I really wanna make them,\nbut we can't skip lessons or jobs for it.",
+      "status": "translated",
+      "source_hash": 3627703633,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_032",
+      "source": "でも、きらりの意見は関係者にも話して、\nステージ衣装に採用できないか聞いてみるよ",
+      "target": "Still, I'll pitch your idea to the staff and see\nif we can work it into our stage outfits.",
+      "status": "translated",
+      "source_hash": 796860775,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_033",
+      "source": "ほんとにぃ～☆　ありがとＰちゃん♪\nＰちゃんをデコデコするイメージも考えとくね！",
+      "target": "Really?!☆ Thanks, P-chan♪\nI'll think up a cute makeover for you too!",
+      "status": "translated",
+      "source_hash": 410183574,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_05_00_034",
+      "source": "いや、せっかくだが俺のはいらないからな……",
+      "target": "Uh, thanks for the offer,\nbut I'll pass on mine…",
+      "status": "translated",
+      "source_hash": 3655136182,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_001",
+      "source": "（レッスンが終わる頃を見計らって、\nスタジオに来てみたのだが……）",
+      "target": "(I timed my visit to the studio for right when\nlessons were wrapping up, when…)",
+      "status": "translated",
+      "source_hash": 1783846509,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_002",
+      "source": "きらり、どうしたんだ。\nちょっと、疲れているんじゃないか？",
+      "target": "What's wrong, Kirari?\nYou look a little worn out.",
+      "status": "translated",
+      "source_hash": 4036945673,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_003",
+      "source": "にょわっ、Ｐちゃん！　おっつおっつ！\nきらり、ぜぇ～んぜん疲れてないよぉ！　ぱわふる☆",
+      "target": "Nyowa?! P-chan! Good work today!\nKirari isn't tired one bit! Full power!☆",
+      "status": "translated",
+      "source_hash": 1204924348,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_004",
+      "source": "……って、ほんとは言いたいけど、\n今日のレッスン、ちょっぴり大変だったにぃ",
+      "target": "…is what I wish I could say, honestly,\nbut today's lesson was a little rough.",
+      "status": "translated",
+      "source_hash": 41462230,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_005",
+      "source": "そうか。レッスンを頑張るのはいいことだけど、\nあまり無理をしないようにな",
+      "target": "I see. Giving lessons your all is great,\nbut make sure you don't push yourself too hard.",
+      "status": "translated",
+      "source_hash": 3804115879,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_006",
+      "source": "はぁ～い！\n心配してくれて、ありがと♪　Ｐちゃん♪",
+      "target": "Okay～! Thanks for worrying about me,\nP-chan♪",
+      "status": "translated",
+      "source_hash": 67440436,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_007",
+      "source": "それと、疲れが残るといけないから、\n事務所に戻ったら、マッサージした方がいいぞ",
+      "target": "Also, so the fatigue doesn't linger, you should\nget a massage once we're back at the office.",
+      "status": "translated",
+      "source_hash": 3839165109,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_008",
+      "source": "マッサージ？　わかったぁ☆\nでも、どこをモミモミしたらいいのかなぁ？",
+      "target": "A massage? Gotcha☆\nWait, where should I knead first?",
+      "status": "translated",
+      "source_hash": 1248395666,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_009",
+      "source": "そうだな、まずは……",
+      "target": "Let's see, first off…",
+      "status": "translated",
+      "source_hash": 3163743088,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_010",
+      "source": "手をタッチ",
+      "target": "Touch hand",
+      "status": "translated",
+      "source_hash": 2121953034,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_011",
+      "source": "肩をタッチ",
+      "target": "Touch shoulder",
+      "status": "translated",
+      "source_hash": 1969810730,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_012",
+      "source": "その他をタッチ",
+      "target": "Touch elsewhere",
+      "status": "translated",
+      "source_hash": 757686946,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_013",
+      "source": "その他・時間切れ",
+      "target": "Elsewhere / Time out",
+      "status": "translated",
+      "source_hash": 3803402422,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_014",
+      "source": "最初は手だな。\n末端からほぐしていくのが大事なんだ",
+      "target": "Start with your hands.\nLoosening up from the extremities is important.",
+      "status": "translated",
+      "source_hash": 3984143183,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_015",
+      "source": "ふみゅふみゅ……。手のひらと指先を、もみもみ、\nうぇへへ、なんだか気持ちよくなってきたにぃ♪",
+      "target": "Mmm… Rubbing my palms and fingertips…\nHehe, that's starting to feel real nice♪",
+      "status": "translated",
+      "source_hash": 2403883168,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_016",
+      "source": "もう少し力を入れてもいいかもな。\nこんな風に……",
+      "target": "You can press a little firmer, too.\nLike this…",
+      "status": "translated",
+      "source_hash": 345692158,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_017",
+      "source": "うぴゃ！　びっくりしたぁ！\nでもなんだか、体がほっこりポカポカ♪",
+      "target": "Eek! You startled me!\nFeels all cozy and toasty warm now, though♪",
+      "status": "translated",
+      "source_hash": 3742478600,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_018",
+      "source": "Ｐちゃん、マッサージ上手だにぃ♪\nそうだ、今度はきらりんがやってあげゆ♪",
+      "target": "You're great at massages, P-chan♪\nI know—next time Kirarin will give YOU one♪",
+      "status": "translated",
+      "source_hash": 583465602,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_019",
+      "source": "マッサージといえば、やっぱり肩だよな",
+      "target": "When it comes to massages,\nit's gotta be the shoulders.",
+      "status": "translated",
+      "source_hash": 3366815870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_020",
+      "source": "にょわー！　Ｐちゃん、いたい～っ！\nぐりぐりしちゃ、めっ！",
+      "target": "Nyowa! P-chan, ouchie～!\nDon't dig in so hard, stop it!",
+      "status": "translated",
+      "source_hash": 3902278123,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_021",
+      "source": "ごめん、少し強すぎたか？\nこれくらいならどうだ？",
+      "target": "Sorry, was that a bit too rough?\nHow about this much pressure?",
+      "status": "translated",
+      "source_hash": 3269881464,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_022",
+      "source": "ん～……ちょうどいいみたい♪\nうぴゃ～……。気持ちいいにぃ～",
+      "target": "Mmh～… That hits the spot♪\nOoh～… That feels so good～",
+      "status": "translated",
+      "source_hash": 3074977468,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_023",
+      "source": "Ｐちゃん……？\nいったいなにをしてるのぉ？",
+      "target": "P-chan…?\nWhat on earth are you doing?",
+      "status": "translated",
+      "source_hash": 1901744828,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_024",
+      "source": "こうやって、体に『気』を送れば、血行が\n良くなってマッサージ効果があるかと……",
+      "target": "If I send \"ki\" into your body like this,\nit boosts circulation like a massage…",
+      "status": "translated",
+      "source_hash": 1470208202,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_025",
+      "source": "にょわ！？　Ｐちゃんにそんな能力が……！？\nなんとなく、体があったかくなってきたかも……！？",
+      "target": "Nyowa?! You have powers like that, P-chan?!\nWait, my body actually IS warming up…?!",
+      "status": "translated",
+      "source_hash": 2065085828,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_026",
+      "source": "Ｐちゃん、ぼんやりしてだいじょぶ？\nマッサージはどうするの？",
+      "target": "P-chan, are you okay? You spaced out.\nWhat about that massage?",
+      "status": "translated",
+      "source_hash": 3904654094,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_027",
+      "source": "えっ、俺がやるとは一言も……",
+      "target": "Wait, I never said I'd be the one giving it…",
+      "status": "translated",
+      "source_hash": 3766787059,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_028",
+      "source": "しゅーん……。\nきらりんはマッサージ、楽しみだったのになぁ……",
+      "target": "Aww… And Kirarin was so\nlooking forward to a massage…",
+      "status": "translated",
+      "source_hash": 869942568,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_029",
+      "source": "きらりー、ささっと事務所寄って、\n早く帰ろう……",
+      "target": "Kirari, let's make a quick stop at the office\nand head home early…",
+      "status": "translated",
+      "source_hash": 3516359973,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_030",
+      "source": "あれ、プロデューサー。\nきらりに何かしてるの？",
+      "target": "Huh, Producer.\nWhat are you doing to Kirari?",
+      "status": "translated",
+      "source_hash": 1122346313,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_031",
+      "source": "杏……！？\nい、今のはきらりにマッサージを……",
+      "target": "Anzu…?!\nI-I was just giving Kirari a massage…",
+      "status": "translated",
+      "source_hash": 2783876770,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_032",
+      "source": "え、なに慌ててるの……ねぇ、それより\nきらり、早く戻ろう。レッスンでクタクタだよ〜",
+      "target": "Uh, why so flustered…? Forget that, Kirari—\nlet's get back. That lesson wiped me out～",
+      "status": "translated",
+      "source_hash": 4272847854,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_033",
+      "source": "あれれ？　杏ちゃんもお疲れモードなのかなぁ？\n……うぇへへ♪",
+      "target": "Oh? Are you in tired mode too, Anzu-chan?\n…Hehe♪",
+      "status": "translated",
+      "source_hash": 2135599871,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_034",
+      "source": "……な、何？\n嫌な予感がするんだけど……",
+      "target": "…Wh-What?\nI've got a really bad feeling about this…",
+      "status": "translated",
+      "source_hash": 490833538,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_035",
+      "source": "杏ちゃんも一緒に、Ｐちゃんにマッサージ\nしてもらおうよぉ！",
+      "target": "Let's have P-chan give you\na massage too, Anzu-chan!",
+      "status": "translated",
+      "source_hash": 1237685274,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_036",
+      "source": "え〜。やだよ、こんな公衆の面前で",
+      "target": "Ugh～. No way, not out here in public.",
+      "status": "translated",
+      "source_hash": 170475401,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_037",
+      "source": "え～、杏ちゃんもＰちゃんのモミモミマッサージで、\n疲れを取ってハピハピになろうよぉ♪",
+      "target": "Aw, come on! Let P-chan rub away\nyour tiredness and make you happy-happy too♪",
+      "status": "translated",
+      "source_hash": 872523729,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_038",
+      "source": "それはいいけどさぁ……。\nせめて事務所とかがいいんだけど",
+      "target": "I don't mind the massage part, just…\nDo it back at the office at least.",
+      "status": "translated",
+      "source_hash": 4204081845,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_039",
+      "source": "外でこんなことしてると、\nなんか注目されそうだし",
+      "target": "If we do something like that out here,\npeople are gonna stare.",
+      "status": "translated",
+      "source_hash": 429938315,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_040",
+      "source": "あっ、そっかぁ！　じゃあ、Ｐちゃん！\n杏ちゃんを連れて事務所へれっつごー！",
+      "target": "Oh, good point! Then P-chan,\nlet's take Anzu-chan and head for the office!",
+      "status": "translated",
+      "source_hash": 8087754,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_041",
+      "source": "ああ。それにしてもきらり、杏が疲れてることに\nすぐ気付くなんて、よく見てるんだな",
+      "target": "Sure. Still, Kirari, you noticed right away that\nAnzu was tired. You really look out for her.",
+      "status": "translated",
+      "source_hash": 3187591745,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_042",
+      "source": "杏ちゃんは大事なお友達だもん♪",
+      "target": "Anzu-chan's my precious friend, after all♪",
+      "status": "translated",
+      "source_hash": 3421843332,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_043",
+      "source": "それに、杏ちゃんだっていつもきらりのこと、\n気にしてくれてるゆ♪",
+      "target": "Besides, Anzu-chan always keeps\nan eye out for Kirari too♪",
+      "status": "translated",
+      "source_hash": 2164658570,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_044",
+      "source": "だからさっきも注意してくれたんだよね、\n杏ちゃん？",
+      "target": "That's why you spoke up just now,\nright, Anzu-chan?",
+      "status": "translated",
+      "source_hash": 2934514231,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_045",
+      "source": "まあね、そういうことだよ",
+      "target": "Yeah, well, something like that.",
+      "status": "translated",
+      "source_hash": 3083585973,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_046",
+      "source": "うん♪　じゃあ杏ちゃん、\nＰちゃんにマッサージしてもらお♪",
+      "target": "Yep♪ Then Anzu-chan,\nlet's get our massages from P-chan♪",
+      "status": "translated",
+      "source_hash": 2561715183,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_047",
+      "source": "Ｐちゃん、よろしくおにゃーしゃー！",
+      "target": "We're counting on you, P-chan!",
+      "status": "translated",
+      "source_hash": 93520179,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_048",
+      "source": "わかったよ、まずは事務所に移動だ",
+      "target": "Got it, got it. First, let's get to the office.",
+      "status": "translated",
+      "source_hash": 3130126991,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_06_00_049",
+      "source": "（ふたりはお互いを大事に思っているようだな……。\nまるっきり正反対の性格だけど、いいコンビだ）",
+      "target": "(Those two really care about each other…\nComplete opposites, yet such a great duo.)",
+      "status": "translated",
+      "source_hash": 1250500439,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_001",
+      "source": "にょわーっ！　そ、そんなことしたら……！\nうっきゃー！　だ、だめだめーっ！　",
+      "target": "Nyowa～! If you do something like that…!\nEek! N-No, stop it～!",
+      "status": "translated",
+      "source_hash": 691805404,
+      "speaker": "きらりの声"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_002",
+      "source": "（な、なんだ！？　きらりが叫んでる……？）",
+      "target": "(Wh-What was that?! Was Kirari screaming…?)",
+      "status": "translated",
+      "source_hash": 3188443858,
+      "speaker": "　P"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_003",
+      "source": "うぴゃ～……！\nそ、そんな……にょ、にょわー！",
+      "target": "Whoa～…!\nN-No way… Ny-Nyowa～!",
+      "status": "translated",
+      "source_hash": 1925414477,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_004",
+      "source": "きらり、どうした？　そんなに叫んで、大丈夫か？",
+      "target": "Kirari, what's wrong?! Are you okay?!",
+      "status": "translated",
+      "source_hash": 1319756656,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_005",
+      "source": "あっ、Ｐちゃん！　大きな声出しちゃって、\nごめんね。この本がドッキドキでつい……",
+      "target": "Oh, P-chan! Sorry for yelling so loud. This book\nwas just so thrilling, I couldn't help it…",
+      "status": "translated",
+      "source_hash": 1960376947,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_006",
+      "source": "何事かと思ったよ。本を読んでたのか",
+      "target": "You scared me. You were just reading a book?",
+      "status": "translated",
+      "source_hash": 3625704090,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_007",
+      "source": "うん！　翼ちゃんに借りた少女漫画だゆ☆",
+      "target": "Yep! It's a shoujo manga I\nborrowed from Tsubasa-chan☆",
+      "status": "translated",
+      "source_hash": 2187644725,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_008",
+      "source": "甘くってキュンキュンの展開で、きらりん、\n思わず、うっきゃー！　ってなっちゃって～",
+      "target": "The story's so sweet and heart-pounding,\nKirarin just couldn't stop squealing～!",
+      "status": "translated",
+      "source_hash": 2378703707,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_009",
+      "source": "きらりん、うるさかったよね……。\nＰちゃんのお仕事、邪魔しちゃってごめんねぇ",
+      "target": "Kirarin was being super noisy, huh…\nSorry for interrupting your work, P-chan.",
+      "status": "translated",
+      "source_hash": 1685749498,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_010",
+      "source": "そこまで謝らなくてもいいぞ……。\nただ、なんていうか。う～ん……",
+      "target": "You don't have to apologize that much…\nIt's just, well… hmm…",
+      "status": "translated",
+      "source_hash": 2428191495,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_011",
+      "source": "大丈夫",
+      "target": "It's fine",
+      "status": "translated",
+      "source_hash": 3338682152,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_012",
+      "source": "もう少し抑えて",
+      "target": "Tone it down a little",
+      "status": "translated",
+      "source_hash": 2077543092,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_013",
+      "source": "うるさかった",
+      "target": "You were loud",
+      "status": "translated",
+      "source_hash": 214723188,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_014",
+      "source": "大丈夫、気にしなくていいよ。\nそれよりその漫画、よっぽど面白いみたいだな",
+      "target": "It's fine, don't worry about it.\nMust be a really good manga, huh?",
+      "status": "translated",
+      "source_hash": 3858694724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_015",
+      "source": "うん！　すっごくキュンキュンの\nキラッキラでドッキンドッキンコなんだゆ☆",
+      "target": "Yep! It's super sweet, super sparkly,\nand makes my heart go thump-thump☆",
+      "status": "translated",
+      "source_hash": 4209933989,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_016",
+      "source": "それじゃあ、きらりも少女漫画みたいな、\nシチュエーションに憧れたりするのか？",
+      "target": "So do you ever dream about scenarios\nstraight out of a shoujo manga, Kirari?",
+      "status": "translated",
+      "source_hash": 3147685319,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_017",
+      "source": "それって、きらりんが少女漫画の主人公だったら、\nってこと……？　ぽわぽわ～ん……",
+      "target": "You mean, like, what if Kirarin were the\nheroine of a shoujo manga…? Aww, dreamy～…",
+      "status": "translated",
+      "source_hash": 489003360,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_018",
+      "source": "ぴゃうー！　そんなの、想像しただけで\n顔があちあちだにぃ！",
+      "target": "Whoa～! Just imagining it makes my face\nfeel all hot and toasty!",
+      "status": "translated",
+      "source_hash": 131155650,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_019",
+      "source": "もう少し抑えてくれると助かるよ。\nちょっとびっくりするから",
+      "target": "If you could tone it down a bit, that'd help.\nIt gave me quite a start.",
+      "status": "translated",
+      "source_hash": 541900605,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_020",
+      "source": "はいっ、りょーかいです！　びしぃ！\nＰちゃんのお邪魔しないように、気を付けゆ！",
+      "target": "Yes, sir! Roger that!\nI'll be careful not to disturb you, P-chan!",
+      "status": "translated",
+      "source_hash": 168629503,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_021",
+      "source": "でも、キュンキュンすると、つい声が\nおっきくなっちゃうんだぁ……",
+      "target": "When my heart gets racing though,\nmy voice just gets loud all on its own…",
+      "status": "translated",
+      "source_hash": 2898792780,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_022",
+      "source": "そうだな……少しうるさかった、かな",
+      "target": "Well… You were a little loud, yeah.",
+      "status": "translated",
+      "source_hash": 594961822,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_023",
+      "source": "うぅ……Ｐちゃんお仕事してるのに、\nごめんね……",
+      "target": "Aww… P-chan's trying to work, and I'm\nbeing a bother… Sorry…",
+      "status": "translated",
+      "source_hash": 3744196929,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_024",
+      "source": "お口チャックして、静かに読むね！　ちょっとは、\nうぴゃーってなっちゃうかもだけど……",
+      "target": "I'll zip my lips and read super quietly! Though\nI might still let out a tiny squeal or two…",
+      "status": "translated",
+      "source_hash": 1056801275,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_025",
+      "source": "まあ、きらりが大声を上げている、理由がわかって\nスッキリしたけど……ほどほどにな",
+      "target": "At least knowing why you yelled puts my mind\nat ease… Just keep it in moderation, okay?",
+      "status": "translated",
+      "source_hash": 1925996681,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_026",
+      "source": "はぁ～い！　了解だゆ！",
+      "target": "Oka～y! Roger that!",
+      "status": "translated",
+      "source_hash": 2012726309,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_027",
+      "source": "ぴゃうー！　そ、そんなこと言われたら……！",
+      "target": "Eeek! I-If he says something\nlike that to her…!",
+      "status": "translated",
+      "source_hash": 2897472391,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_028",
+      "source": "きらりん、きゅんきゅんでバクハツしちゃうー！",
+      "target": "Kirarin's heart is gonna explode from the feels!",
+      "status": "translated",
+      "source_hash": 3462834679,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_029",
+      "source": "（また叫んでる……。\nそんなに刺激的な漫画なのかな？）",
+      "target": "(She's yelling again…\nIs that manga really that intense?)",
+      "status": "translated",
+      "source_hash": 1876173627,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_030",
+      "source": "はっ……！　ぴ、Ｐちゃん、ごめんね……。\nきらり、またうるさくしちゃったよね……",
+      "target": "Gasp…! P-P-chan, I'm sorry… Kirari\nwent and got super loud again, didn't I…",
+      "status": "translated",
+      "source_hash": 2625142680,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_031",
+      "source": "いいよ、大丈夫。それより、\nきらりがそんなに夢中になる漫画、俺も気になるな",
+      "target": "It's fine, don't worry. Actually, I'm curious\nabout this manga that has you so hooked.",
+      "status": "translated",
+      "source_hash": 2193657652,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_032",
+      "source": "Ｐちゃんも一緒に読む？　胸がきゅんきゅーんって、\nドッキドキでハピハピになっちゃうゆ♪",
+      "target": "Wanna read it together, P-chan? It'll make your\nheart go thump-thump and feel all happy-happy♪",
+      "status": "translated",
+      "source_hash": 2626662007,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_033",
+      "source": "そうか。\nだったら俺も一緒に読んでもいいか？",
+      "target": "Oh yeah?\nThen mind if I read along with you?",
+      "status": "translated",
+      "source_hash": 2715168965,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_034",
+      "source": "もっちろん！　じゃあＰちゃん、お隣にどうぞ♪\n一緒にきゅんきゅん、しようにぃ♪",
+      "target": "Of course! Right this way, P-chan—sit next\nto me♪ Let's get all fluttery together♪",
+      "status": "translated",
+      "source_hash": 3713928687,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_07_00_035",
+      "source": "（……ページを捲るたびにきらりは声を上げている。\n無事に１冊読み終えることができるのだろうか）",
+      "target": "(…Kirari gasps every time we turn a page.\nWill we actually finish even one volume?)",
+      "status": "translated",
+      "source_hash": 3411305615,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_001",
+      "source": "（ソファの方から寝息が聞こえてくるな。\nよく眠ってるみたいだけど……）",
+      "target": "(I can hear soft breathing coming from the sofa.\nWhoever's over there seems fast asleep…)",
+      "status": "translated",
+      "source_hash": 103310463,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_002",
+      "source": "むむむぅ……まーた杏ちゃん、\nレッスンをさぼってるにぃ！",
+      "target": "Hmmph…! Anzu-chan is skipping out on her\nlesson again!",
+      "status": "translated",
+      "source_hash": 2257898035,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_003",
+      "source": "そんな杏ちゃんには……こっそり近づいて、\nびっくりさせちゃうんだから☆",
+      "target": "For a naughty Anzu-chan like that… I'm gonna\nsneak right up and give her a big surprise☆",
+      "status": "translated",
+      "source_hash": 2556201026,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_004",
+      "source": "そーっと、そーっと……からの、\nきらりんアターック☆",
+      "target": "Tip-toe, tip-toe… and now—\nKirarin Attaaack☆",
+      "status": "translated",
+      "source_hash": 754633445,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_005",
+      "source": "…………っ！",
+      "target": "……!",
+      "status": "translated",
+      "source_hash": 441212178,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_006",
+      "source": "あふぅ、どうしたの……？\nミキ、まだ眠いの～",
+      "target": "Yaaawn… What's going on…?\nMiki's still sleepy～",
+      "status": "translated",
+      "source_hash": 946988125,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_007",
+      "source": "にょわー！！！　甜花ちゃん！　美希ちゃん！",
+      "target": "Nyowa?! Tenka-chan! Miki-chan!",
+      "status": "translated",
+      "source_hash": 534537290,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_008",
+      "source": "てっきり、杏ちゃんかと思って……。\nびっくりさせちゃって、ごめんねぇ",
+      "target": "I totally thought you were Anzu-chan…\nI'm so sorry for startling you two!",
+      "status": "translated",
+      "source_hash": 1668936857,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_009",
+      "source": "甜花……心臓、バクバク……",
+      "target": "Tenka's… heart is pounding…",
+      "status": "translated",
+      "source_hash": 3387737058,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_010",
+      "source": "そーゆーことだったんだね……。\nそれじゃミキはお昼寝にもどるの",
+      "target": "Oh, so that's what happened…\nWell then, Miki's going back to her nap.",
+      "status": "translated",
+      "source_hash": 458832085,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_011",
+      "source": "しゅ～ん。きらり、失敗しちゃった……。\nＰちゃんは杏ちゃんじゃないって知ってたの？",
+      "target": "Aww… Kirari messed up big time…\nP-chan, did you know it wasn't Anzu-chan?",
+      "status": "translated",
+      "source_hash": 3066596032,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_012",
+      "source": "えっ、俺は……",
+      "target": "Huh? Well, I…",
+      "status": "translated",
+      "source_hash": 123237598,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_013",
+      "source": "知らなかった",
+      "target": "I didn't know",
+      "status": "translated",
+      "source_hash": 569515399,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_014",
+      "source": "知ってた",
+      "target": "I knew",
+      "status": "translated",
+      "source_hash": 273096808,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_015",
+      "source": "知らなかったよ。仕事してたから",
+      "target": "I didn't know. I was focused on work.",
+      "status": "translated",
+      "source_hash": 1841385617,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_016",
+      "source": "プロデューサー、ミキたちがいたのも\n気付いてなかったでしょ？",
+      "target": "Producer, you didn't even notice Miki and Tenka\nwere here either, did you?",
+      "status": "translated",
+      "source_hash": 1361825689,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_017",
+      "source": "そ、そうなの？\nＰちゃん、お仕事に集中してたんだね",
+      "target": "R-really? You were super focused on your work,\nP-chan!",
+      "status": "translated",
+      "source_hash": 2577631271,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_018",
+      "source": "……ってことは、\nきらりん、Ｐちゃんのお仕事も邪魔しちゃったのかな",
+      "target": "…Wait, does that mean Kirarin interrupted\nP-chan's work too?",
+      "status": "translated",
+      "source_hash": 4070713961,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_019",
+      "source": "ごめん、知ってた",
+      "target": "Sorry, I knew.",
+      "status": "translated",
+      "source_hash": 362688791,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_020",
+      "source": "にょわ！　Ｐちゃんのいじわる～。\nどうして教えてくれなかったのぉ",
+      "target": "Nyowa! P-chan, you meanie～!\nWhy didn't you tell me?!",
+      "status": "translated",
+      "source_hash": 515799616,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_021",
+      "source": "でも、Ｐちゃんお仕事忙しいから\nきらりのことばっかり気にしてられないよねぇ……",
+      "target": "Then again, P-chan's super busy with work,\nso you can't just watch Kirari all the time…",
+      "status": "translated",
+      "source_hash": 3778187884,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_022",
+      "source": "い、いや、そんなことは……",
+      "target": "N-no, that's not true…",
+      "status": "translated",
+      "source_hash": 2427992229,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_023",
+      "source": "……えっと、甜花、寝るね……",
+      "target": "…Um, Tenka's going back to sleep…",
+      "status": "translated",
+      "source_hash": 3461407378,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_024",
+      "source": "むにゃむにゃ……",
+      "target": "Mmph, mmm…",
+      "status": "translated",
+      "source_hash": 967215944,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_025",
+      "source": "にょわわ……。\nそれじゃあ、せめてものお詫びに……コホン！",
+      "target": "Oh dear…\nWell then, at least to make up for it… Ahem!",
+      "status": "translated",
+      "source_hash": 1407012080,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_026",
+      "source": "眠れ～眠れ～♪\nすやすやハピハピな夢がみれますようにぃ～♪",
+      "target": "Go to sleep, go to sleep～♪\nMay you have sweet, cozy, happy-happy dreams～♪",
+      "status": "translated",
+      "source_hash": 192619965,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_027",
+      "source": "……なんのつもりだ、きらり？",
+      "target": "…What are you doing, Kirari?",
+      "status": "translated",
+      "source_hash": 2554036206,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_028",
+      "source": "うん？　ふたりを起こしちゃったから、きらりんの\n子守歌でスヤスヤしてもらおうかなって♪",
+      "target": "Hm? Since I woke them up, I thought Kirarin's\nlullaby could help them drift back off to sleep♪",
+      "status": "translated",
+      "source_hash": 2591840356,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_029",
+      "source": "こ、子守歌……甜花、大丈夫……",
+      "target": "A-a lullaby…? Tenka's… fine, really…",
+      "status": "translated",
+      "source_hash": 2803710065,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_030",
+      "source": "にょにょにょわ～♪　にょにょにょわ～♪\nねんねん、にょにょわ～ん♪",
+      "target": "Nyo-nyo-nyowa～♪ Nyo-nyo-nyowa～♪\nSleepy-bye, nyo-nyo-nyowa～n♪",
+      "status": "translated",
+      "source_hash": 2426710209,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_031",
+      "source": "……ヘンテコな歌が聞こえてきたの",
+      "target": "…I'm hearing a super weird song.",
+      "status": "translated",
+      "source_hash": 948076739,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_032",
+      "source": "……歌詞、気になって……眠れない……",
+      "target": "…The lyrics are stuck in\nmy head… Can't sleep…",
+      "status": "translated",
+      "source_hash": 1565367080,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_033",
+      "source": "にょわー！　じゃ、じゃあ別の子守唄にするにぃ！\nえーっと、えーっと……",
+      "target": "Nyowa?! O-okay, I'll sing a different lullaby!\nLet's see, umm…",
+      "status": "translated",
+      "source_hash": 1187805701,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_034",
+      "source": "きらり、そのふたりは放っておけば、\nいつの間にか眠ってるから大丈夫だぞ",
+      "target": "Kirari, if you just leave those two alone,\nthey'll be fast asleep before you know it.",
+      "status": "translated",
+      "source_hash": 2833786641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_035",
+      "source": "むぅ……！　なんだかテキトーな\n扱いをされている気がするの",
+      "target": "Mmph…! Miki feels like she's being brushed off\nhere, you know.",
+      "status": "translated",
+      "source_hash": 2710926816,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_036",
+      "source": "うにゅ。甜花ちゃん、美希ちゃん。\nお昼寝の邪魔をして、ほんとにごめんねぇ……",
+      "target": "Aww… Tenka-chan, Miki-chan.\nI'm really sorry for interrupting your nap…",
+      "status": "translated",
+      "source_hash": 910349594,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_037",
+      "source": "ううん……もう、大丈夫……\nドキドキ、おさまったから……",
+      "target": "No, it's okay… I'm fine now…\nMy heart stopped racing…",
+      "status": "translated",
+      "source_hash": 1877389924,
+      "speaker": "甜花"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_038",
+      "source": "そうなの！　次は仕事をサボってお昼寝をしている\nプロデューサーに、きらりんアタックをするの♪",
+      "target": "Right! Next time, you should do a Kirarin Attack\non Producer when he's slacking off for a nap♪",
+      "status": "translated",
+      "source_hash": 751915485,
+      "speaker": "美希"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_039",
+      "source": "うきゃっ☆　それは名案だゆ！\n居眠りしているＰちゃんを見かけたら教えてにぃ！",
+      "target": "Ooh☆ Now that's a genius idea! Let me know\nif you ever spot P-chan dozing off!",
+      "status": "translated",
+      "source_hash": 2348326467,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_08_00_040",
+      "source": "……なんでそうなるんだ？",
+      "target": "…How did we end up there?",
+      "status": "translated",
+      "source_hash": 1898815894,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_001",
+      "source": "（今回の仕事はかなりいい手応えを感じた。\nきらりも晴れやかな表情だ）",
+      "target": "(That job went remarkably well.\nKirari's beaming with a bright smile, too.)",
+      "status": "translated",
+      "source_hash": 2048394313,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_002",
+      "source": "Ｐちゃん！\n今日のお仕事、すっごくハピハピだったよね♪",
+      "target": "P-chan!\nToday's job was super happy-happy, wasn't it?♪",
+      "status": "translated",
+      "source_hash": 2769769743,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_003",
+      "source": "そうだな、元気いっぱいで、\nきらりらしい魅力が伝わったと思う",
+      "target": "Yeah. You were full of energy, and your own\nunique charm really shone through.",
+      "status": "translated",
+      "source_hash": 3871515711,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_004",
+      "source": "うぇへへー♪　きらりね、ルミナスのみんなと\n一緒に頑張ってきて、いっぱい刺激をもらったんだ",
+      "target": "Hehehe♪ Working hard alongside everyone in\nLUMINOUS has inspired Kirari so, so much!",
+      "status": "translated",
+      "source_hash": 2844221150,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_005",
+      "source": "いろいろあったけど、みんな一生懸命で、\nもっとルミナスをおっきくしようって頑張ってるの",
+      "target": "We've been through a lot, but everyone gives\ntheir all to help LUMINOUS grow even bigger!",
+      "status": "translated",
+      "source_hash": 2197029324,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_006",
+      "source": "だから、みんなといると\nきらりもがんばるにぃ！　って、気合が入るんだゆ☆",
+      "target": "So whenever I'm with them, I get all fired up\nlike, \"Kirari's gonna give it her all too!\"☆",
+      "status": "translated",
+      "source_hash": 279704710,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_007",
+      "source": "きらりと仲良くしてくれたみんなと、\n一緒にいられるのが、すっごく嬉しいんだぁ♪",
+      "target": "Being able to spend time with everyone who's\nbeen so sweet to Kirari makes me super happy♪",
+      "status": "translated",
+      "source_hash": 2850786977,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_008",
+      "source": "……そうか。ルミナスがきらりの\n支えになっているのなら、良かったよ",
+      "target": "…I see. I'm glad that LUMINOUS has become\nsuch a strong source of support for you.",
+      "status": "translated",
+      "source_hash": 3235326825,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_009",
+      "source": "うん♪　合宿に行ったり、おしゃべりしたり♪\nみんなといろんな活動をして、毎日ハピハピだよぉ♪",
+      "target": "Yep♪ Going to camp, chatting together♪ Doing\nall kinds of things makes every day happy-happy♪",
+      "status": "translated",
+      "source_hash": 1598204091,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_010",
+      "source": "ルミナスのみんなも、きらりと一緒に\n活動できて楽しんでいると思うぞ",
+      "target": "I'm sure everyone in LUMINOUS enjoys working\nalongside you just as much, Kirari.",
+      "status": "translated",
+      "source_hash": 3984825400,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_011",
+      "source": "にょわ～♪　みんなも同じ気持ちなら、\nとーってもハピハピだにぃ☆",
+      "target": "Ooh～♪ If everyone feels the same way,\nthat makes me ultra happy-happy☆",
+      "status": "translated",
+      "source_hash": 358721668,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_012",
+      "source": "うぇへへ。Ｐちゃんは～、スイーツみたい♪\nいっつもきらりをハピハピにしてくれて",
+      "target": "Hehe. You know, P-chan is just like\nsweets♪ Always making Kirari feel happy-happy!",
+      "status": "translated",
+      "source_hash": 154475578,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_013",
+      "source": "スイーツに例えられたのは初めてだな。\nでも、きらりの好きなものに例えてくれて光栄だ",
+      "target": "First time I've been compared to sweets.\nStill, I'm honored to match your favorite.",
+      "status": "translated",
+      "source_hash": 3065938878,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_014",
+      "source": "きらりもスイーツみたいになりたいなぁ☆\nみんなをあまあまハピハピにしちゃうの♪",
+      "target": "Kirari wants to become just like sweets too☆\nMaking everyone feel all sweet and happy-happy♪",
+      "status": "translated",
+      "source_hash": 3340391377,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_015",
+      "source": "きらりは十分、スイーツみたいだよ",
+      "target": "You're already plenty like sweets, Kirari.",
+      "status": "translated",
+      "source_hash": 580783447,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_016",
+      "source": "うっきゃー☆　うれすぃ～☆\nじゃあじゃあ、きらりはどんなスイーツみたい？",
+      "target": "Yay☆ I'm so happy☆\nThen tell me—what kind of sweet is Kirari like?!",
+      "status": "translated",
+      "source_hash": 568449183,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_017",
+      "source": "そうだなぁ。きらりをスイーツで例えるなら、\nキラキラしているものだろうから……",
+      "target": "Let's see… If I had to pick a sweet for you,\nit'd definitely be something sparkling, so…",
+      "status": "translated",
+      "source_hash": 2202887005,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_018",
+      "source": "コットンキャンディ",
+      "target": "Cotton candy",
+      "status": "translated",
+      "source_hash": 3707857693,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_019",
+      "source": "パフェ",
+      "target": "A parfait",
+      "status": "translated",
+      "source_hash": 2263870966,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_020",
+      "source": "板チョコ",
+      "target": "A chocolate bar",
+      "status": "translated",
+      "source_hash": 2377746210,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_021",
+      "source": "スパンコール",
+      "target": "Sequins",
+      "status": "translated",
+      "source_hash": 3108527167,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_022",
+      "source": "コットンキャンディ……だっけ？\nカラフルで優しい雰囲気がきらりみたいだな",
+      "target": "Cotton candy, I think it's called?\nIts colorful, gentle vibe feels just like you.",
+      "status": "translated",
+      "source_hash": 2532838611,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_023",
+      "source": "うぴゃー！　きらりんがコットンキャンディ！？\nふわふわできゃわきゃわなアイドルってことかにぃ♪",
+      "target": "Ooh! Kirarin is cotton candy?! Does that mean\nI'm a super fluffy, adorable idol?!♪",
+      "status": "translated",
+      "source_hash": 867294973,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_024",
+      "source": "さすがＰちゃん、いろんなスイーツを知ってるにぃ☆\nうぇへへ♪　Ｐちゃんに褒められてテレテレだゆ！",
+      "target": "You sure know your sweets, P-chan☆ Hehe♪\nGetting praised by you makes me all bashful!",
+      "status": "translated",
+      "source_hash": 2313993592,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_025",
+      "source": "パフェなんて、きらりっぽいと思うぞ。\n賑やかで楽しい気分になるからな",
+      "target": "A parfait seems very you, I'd say. Just\nlooking at one puts me in a lively, fun mood.",
+      "status": "translated",
+      "source_hash": 1202113241,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_026",
+      "source": "いろいろ乗ってて、ひと口ごとに違う味が楽しめて。\nうん、きらりんも飽きさせないアイドルになるゆ☆",
+      "target": "Lots of toppings, a new flavor in every bite!\nYep, Kirarin will never let you get tired of me☆",
+      "status": "translated",
+      "source_hash": 2603769212,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_027",
+      "source": "板チョコ……とか？\nごめん、スイーツはよく分からなくて……",
+      "target": "A chocolate bar… maybe?\nSorry, I don't really know much about sweets…",
+      "status": "translated",
+      "source_hash": 1831595118,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_028",
+      "source": "板チョコもお手軽でおいすぃスイーツだけど……。\n板チョコっぽいアイドルってどーゆー感じかなぁ？",
+      "target": "Chocolate bars are super yummy and convenient,\nbut… what's a chocolate-bar idol even like?",
+      "status": "translated",
+      "source_hash": 2315239274,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_029",
+      "source": "きらりでキラキラっていったら、\nスパンコールだろうな……",
+      "target": "When I think of you sparkling…\nsequins come to mind first.",
+      "status": "translated",
+      "source_hash": 568043843,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_030",
+      "source": "スパンコールもキラキラできゃわいいけど……。\nデコデコする材料でスイーツじゃないよぉ？",
+      "target": "Sequins are sparkly and super cute too, but…\nthose are craft supplies, not sweets, you know?",
+      "status": "translated",
+      "source_hash": 219645106,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_031",
+      "source": "まあ、例えが的確かどうかはさておき、\nきらりはきらりのままでいいってことだ",
+      "target": "Well, whether the metaphor fits or not,\nwhat matters is that you stay true to yourself.",
+      "status": "translated",
+      "source_hash": 2156672807,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_032",
+      "source": "きらりはそのままで十分、\n魅力的なアイドルなんだからな",
+      "target": "You're already more than charming enough\nas an idol just the way you are.",
+      "status": "translated",
+      "source_hash": 1930378540,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_033",
+      "source": "うぇへへ♪　Ｐちゃん、いつもありがと☆",
+      "target": "Hehe♪ P-chan, thank you as always☆",
+      "status": "translated",
+      "source_hash": 1429637435,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_034",
+      "source": "Ｐちゃんがそう言ってくれるから、\nきらりはもーっと頑張れちゃうゆ♪",
+      "target": "Hearing you say that makes Kirari wanna\ntry even harder!♪",
+      "status": "translated",
+      "source_hash": 2388045473,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_035",
+      "source": "ああ、きらりにしかできないことがあるからな。\nそれを大切にして、きらりには活動していってほしい",
+      "target": "Yeah, there are things only you can do.\nTreasure that, and keep shining in your own way.",
+      "status": "translated",
+      "source_hash": 2431279904,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_036",
+      "source": "うぇへへ♪　きらりんにしかできないことかぁ～\nうん！　きらりんらしく活動していくにぃ♪",
+      "target": "Hehe♪ Things only Kirarin can do, huh～\nYep! I'll keep doing things the Kirarin way♪",
+      "status": "translated",
+      "source_hash": 349079462,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_037",
+      "source": "だからＰちゃん、一緒に頑張ってほしいの。\nよろしくおにゃーしゃー！　びしぃ！",
+      "target": "So P-chan, let's keep giving it our all\ntogether! Take good care of me, pretty please!☆",
+      "status": "translated",
+      "source_hash": 3134793354,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_09_00_038",
+      "source": "こちらこそ、改めてよろしく。\nこれからも一緒に頑張っていこうな",
+      "target": "Same here—let's keep working hard together\nfrom here on out.",
+      "status": "translated",
+      "source_hash": 1134000886,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_001",
+      "source": "すぅ……すぅ……うみゅ…………",
+      "target": "Zzz… zzz… mmph……",
+      "status": "translated",
+      "source_hash": 3017665787,
+      "speaker": "きらりの声"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_002",
+      "source": "（きらりが昼寝してる？　珍しいな。\n杏と一緒に寝てるのかな）",
+      "target": "(Kirari's taking a nap? That's rare.\nIs she napping together with Anzu?)",
+      "status": "translated",
+      "source_hash": 3784994071,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_003",
+      "source": "うみゅ～……すぅ……",
+      "target": "Mmm～… zzz…",
+      "status": "translated",
+      "source_hash": 1773459854,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_004",
+      "source": "（ひとりで寝てるのか。最近張り切ってるから、\n疲れたんだろうな。そっとしておこう）",
+      "target": "(She's sleeping alone. She's been going all\nout lately, so she's beat. Let's leave her be.)",
+      "status": "translated",
+      "source_hash": 220586912,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_005",
+      "source": "ふみゅ……。\nどらたたたたたたたたたたたたたたっ！",
+      "target": "Mmph…\nBrrrrrr-rat-tat-tat-tat-tat-tat!",
+      "status": "translated",
+      "source_hash": 2041068033,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_006",
+      "source": "な、何だ！？",
+      "target": "Wh-what was that?!",
+      "status": "translated",
+      "source_hash": 3892212190,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_007",
+      "source": "ふぁ……ありゃりゃ、夢？\nきらりん、今ミシンをかけてたんだけど……",
+      "target": "Yawn… Oh, huh? Was that a dream?\nKirarin was just using her sewing machine…",
+      "status": "translated",
+      "source_hash": 1448009752,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_008",
+      "source": "もしかして、今の、ミシンの音だったのか？\n夢でまで裁縫するなんて、本当に好きなんだな",
+      "target": "Wait, was that noise just now a sewing\nmachine? Sewing in your sleep—you love it, huh?",
+      "status": "translated",
+      "source_hash": 4246408417,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_009",
+      "source": "うん！　イメージしたお洋服ができていくのって、\nすっごーく、たのすぃーんだよぉ☆",
+      "target": "Yep! Watching an outfit I pictured come to life\nis just so, so much fun☆",
+      "status": "translated",
+      "source_hash": 2231403391,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_010",
+      "source": "でも、夢中になっちゃって、ついつい、\n夜更かししちゃうにぃ……",
+      "target": "Though I get so into it that I end up\nstaying up way too late…",
+      "status": "translated",
+      "source_hash": 1132700823,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_011",
+      "source": "きゃわゆい杏ちゃんに、きゃわゆいお洋服を\n着てほしくって、きらり張り切っちゃうの☆",
+      "target": "I want super-cute Anzu-chan to wear super-cute\noutfits, so Kirari gets carried away☆",
+      "status": "translated",
+      "source_hash": 2160432619,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_012",
+      "source": "それで、夢の中でまで杏の衣装を作ってたのか？",
+      "target": "So you were even making a costume for Anzu\nin your dreams?",
+      "status": "translated",
+      "source_hash": 3895985506,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_013",
+      "source": "うん！\n杏ちゃんの衣装を縫い縫いしてたんだよぉ！",
+      "target": "Uh-huh!\nI was stitching up an outfit for Anzu-chan!",
+      "status": "translated",
+      "source_hash": 2086482867,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_014",
+      "source": "上手にできたって思ったんだけど、\n夢だったのかぁ……しょんぼり～",
+      "target": "I thought it turned out super good, too,\nand it was just a dream… Aww, bummer～",
+      "status": "translated",
+      "source_hash": 3731049412,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_015",
+      "source": "でも、夜更かしはよくないぞ。無理はしないこと。\n顔にも疲れが出てるじゃないか",
+      "target": "Still, staying up late isn't good. Don't push\nyourself—it's even showing on your face.",
+      "status": "translated",
+      "source_hash": 3933093542,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_016",
+      "source": "ふみゅ～。そうだにぃ……。\nみんなにも迷惑かけちゃうし。きらり、反省……",
+      "target": "Mmm～… You're right…\nIt'd trouble everyone too. Kirari's sorry…",
+      "status": "translated",
+      "source_hash": 2146932369,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_017",
+      "source": "ねえ、Ｐちゃん。\n今のきらり、そんなに疲れた顔してる？",
+      "target": "Hey, P-chan.\nDo I really look that tired right now?",
+      "status": "translated",
+      "source_hash": 2657746350,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_018",
+      "source": "ああ、パッと見ただけでも……",
+      "target": "Yeah, even at a single glance…",
+      "status": "translated",
+      "source_hash": 1989093662,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_019",
+      "source": "眠そうな顔してる",
+      "target": "You look sleepy",
+      "status": "translated",
+      "source_hash": 2993490386,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_020",
+      "source": "隈ができてる",
+      "target": "You have dark circles",
+      "status": "translated",
+      "source_hash": 641524900,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_021",
+      "source": "肌が荒れてる",
+      "target": "Your skin looks rough",
+      "status": "translated",
+      "source_hash": 1889515860,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_022",
+      "source": "ヨダレのあとがある",
+      "target": "You've got drool marks",
+      "status": "translated",
+      "source_hash": 2886178874,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_023",
+      "source": "眠そうな顔してるぞ。\nまだぼーっとしている感じがするな",
+      "target": "You look pretty sleepy.\nLike you're still half out of it.",
+      "status": "translated",
+      "source_hash": 2219464474,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_024",
+      "source": "うぴゃ……。Ｐちゃんにはお見通しだにぃ～",
+      "target": "Aww… P-chan sees right through me～",
+      "status": "translated",
+      "source_hash": 713045187,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_025",
+      "source": "うぇへへ♪　Ｐちゃんって、きらりんのこと\nすっごくよく見てくれてるんだにぃ☆",
+      "target": "Hehe♪ P-chan really pays super close\nattention to Kirarin, huh☆",
+      "status": "translated",
+      "source_hash": 2997754117,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_026",
+      "source": "うっすら隈ができてるぞ",
+      "target": "You've got faint dark circles under your eyes.",
+      "status": "translated",
+      "source_hash": 1821812199,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_027",
+      "source": "うぴゃ、ほんとにぃ！？　お昼寝をしたら\n取れるかなぁ……っと、その前に鏡、鏡～",
+      "target": "Eek, really?! Think taking a nap will fix\n'em…? Wait—mirror, mirror, where's my mirror～!",
+      "status": "translated",
+      "source_hash": 3664356546,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_028",
+      "source": "ん～……？　これくらいなら大丈夫！\n……って、Ｐちゃんよく気付いたにぃ～",
+      "target": "Hmm…? Oh, this tiny bit is totally fine!\n…Wait, how did you notice that, P-chan～?",
+      "status": "translated",
+      "source_hash": 2747760460,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_029",
+      "source": "肌が荒れてる気がするぞ",
+      "target": "Your skin looks a bit rough to me.",
+      "status": "translated",
+      "source_hash": 413018790,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_030",
+      "source": "ええっ、お肌が……？\nき、気を付けなくちゃ……ふにゅ……",
+      "target": "Whaat, my skin…?!\nI-I gotta be more careful… Oh no…",
+      "status": "translated",
+      "source_hash": 3363932850,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_031",
+      "source": "Ｐちゃんは、きらりんが気付かないところまで\nちゃんと見てるんだね",
+      "target": "P-chan notices even the little things\nthat Kirarin misses about herself, huh?",
+      "status": "translated",
+      "source_hash": 4255321457,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_032",
+      "source": "さっきの昼寝をしていたときの、\nヨダレのあとがついてるぞ",
+      "target": "You've still got a drool mark on your cheek\nfrom your nap just now.",
+      "status": "translated",
+      "source_hash": 4012497776,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_033",
+      "source": "うきゅ！？　は、早く教えてよぉ～！\nきらりん、恥ずかしい～！",
+      "target": "Eek?! T-tell me sooner next time～!\nKirarin is so embarrassed～!",
+      "status": "translated",
+      "source_hash": 2261709716,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_034",
+      "source": "あ～、きらりんのふちゅーいだけど、\nＰちゃん、教えてくれてありがとにぃ……",
+      "target": "Aww, that was super careless of Kirarin,\nbut thanks for telling me, P-chan…",
+      "status": "translated",
+      "source_hash": 2009494191,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_035",
+      "source": "俺はきらりのプロデューサーだからな。\nアイドルをよく見ておくのは当然だ",
+      "target": "I am your Producer, after all. Keeping a\nclose eye on my idols is part of the job.",
+      "status": "translated",
+      "source_hash": 355945661,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_036",
+      "source": "だから、きらりが杏を大切に思ってるのも\nよくわかるよ",
+      "target": "So I can tell very well how much\nyou care about Anzu, too.",
+      "status": "translated",
+      "source_hash": 2109101190,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_037",
+      "source": "うぇへへ☆\n杏ちゃんは、きらりのお友だちだから♪",
+      "target": "Hehe☆\n'Cause Anzu-chan is Kirari's dear friend♪",
+      "status": "translated",
+      "source_hash": 547291186,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_038",
+      "source": "きらりに服を作ってもらえる杏は幸せだと思うぞ",
+      "target": "I think Anzu's lucky to have you\nmaking outfits for her.",
+      "status": "translated",
+      "source_hash": 3942684136,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_039",
+      "source": "そうだといいなぁ☆　……あっ、\nＰちゃんのスーツ、ちょっとほつれちゃってるゆ",
+      "target": "I hope so☆ …Oh! Hey, P-chan,\nyour suit's fraying a tiny bit right there!",
+      "status": "translated",
+      "source_hash": 3362865241,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_040",
+      "source": "えっ？　……本当だ、新調しないとな",
+      "target": "Huh? …You're right. Guess I need a new one.",
+      "status": "translated",
+      "source_hash": 3049752012,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_041",
+      "source": "ふみゅふみゅ……あ、きらりーん☆\nいいこと、ひらめいちゃったゆー♪",
+      "target": "Hmm-hmm… Oh! Ding-ding☆\nKirarin just had the best idea ever♪",
+      "status": "translated",
+      "source_hash": 3188541771,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_10_00_042",
+      "source": "（きらりは何かを閃いた様子だが……。\nまあ、本人が言うように『いいこと』だと信じよう）",
+      "target": "(Looks like Kirari just had a brainwave… Well,\nshe says it's a \"good idea,\" so I'll trust her.)",
+      "status": "translated",
+      "source_hash": 727403070,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_001",
+      "source": "ふわわぁ～。あふっ……。\nご、ごめんなさいにぃ～",
+      "target": "Fwaaaah～… Mmh…\nS-sorry about that～",
+      "status": "translated",
+      "source_hash": 4158888211,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_002",
+      "source": "気にしなくてもいいけど、大きなあくびだったな",
+      "target": "Don't worry about it,\nthough that was a huge yawn.",
+      "status": "translated",
+      "source_hash": 612541290,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_003",
+      "source": "きらりもスケジュールがびっしりで、忙しいからな。\n無理をしないで、活動が大変な時は相談してくれ",
+      "target": "Your schedule's been jam-packed lately, too.\nDon't overdo it—talk to me if work gets tough.",
+      "status": "translated",
+      "source_hash": 2826141216,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_004",
+      "source": "……えっ？　あっ、うん！\nいつも心配してくれて、ありがと☆　Ｐちゃん♪",
+      "target": "…Huh? Oh, right! Thanks for always\nlooking out for me, P-chan☆♪",
+      "status": "translated",
+      "source_hash": 3263107230,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_005",
+      "source": "ん？　ぎこちない返事だったけど、\n活動で不安なことでもあるのか？",
+      "target": "Hm? That sounded a little stiff.\nIs something worrying you about your idol work?",
+      "status": "translated",
+      "source_hash": 243355491,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_006",
+      "source": "うぴゃ！　そ、そうじゃなくてぇ……",
+      "target": "Eek! N-no, it's not that…",
+      "status": "translated",
+      "source_hash": 2298186055,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_007",
+      "source": "えっとね、前にＰちゃんに夜更かしは『めっ！』\nって、怒られちゃったことがあったけど……",
+      "target": "Umm, remember how P-chan told me off\nbefore for staying up late…?",
+      "status": "translated",
+      "source_hash": 3129060484,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_008",
+      "source": "実は、Ｐちゃんに怒られるって分かっていたけど、\nきらりん、今お洋服を作ってるの",
+      "target": "Truth is, even though I knew you'd scold me,\nKirarin's been making an outfit right now…",
+      "status": "translated",
+      "source_hash": 3832342373,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_009",
+      "source": "……それは褒められたことじゃないな",
+      "target": "…That's hardly something I can praise you for.",
+      "status": "translated",
+      "source_hash": 1975595678,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_010",
+      "source": "だけど、杏にそこまで洋服が必要か？\nいつもＴシャツしか着ていないイメージだけど",
+      "target": "Wait—does Anzu really need that many clothes? I\nalways picture her wearing nothing but T-shirts.",
+      "status": "translated",
+      "source_hash": 3857181568,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_011",
+      "source": "うぇっ！？　えっ、そ、そうだにぃ！\nあ、杏ちゃん、すぐにお洋服を汚しちゃうから！",
+      "target": "Eep?! Y-y-yeah, totally!\nA-Anzu-chan gets her clothes messy all the time!",
+      "status": "translated",
+      "source_hash": 537924918,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_012",
+      "source": "汚れただけで、新しい洋服を作るのか？",
+      "target": "You make a brand-new outfit just because hers\ngot dirty?",
+      "status": "translated",
+      "source_hash": 925904781,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_013",
+      "source": "うきゃっ！　えっとえ～っと……。ステージ衣装とか\nすぐに破けちゃったりするから！",
+      "target": "Ack! U-umm, well… Her stage costumes and stuff\nget torn up super easily, too!",
+      "status": "translated",
+      "source_hash": 2458543422,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_014",
+      "source": "ああ、なるほどね。杏、ステージ衣装でも、\n雑に扱いそうな感じがするもんな",
+      "target": "Ah, gotcha. Anzu does seem like the type\nto treat even stage costumes a bit roughly.",
+      "status": "translated",
+      "source_hash": 2488727668,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_015",
+      "source": "そんなことないにぃ！　杏ちゃんは、きらりんが\n作った衣装、すっごく大事にしてくれるよ！",
+      "target": "That's not true! Anzu-chan takes super good\ncare of the outfits Kirarin makes for her!",
+      "status": "translated",
+      "source_hash": 452727243,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_016",
+      "source": "そうだったのか。ごめんな、イメージだけで\n杏のことを悪く言ったりして",
+      "target": "Oh, really? Sorry about that—shouldn't have\njudged Anzu based on an assumption.",
+      "status": "translated",
+      "source_hash": 1467763760,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_017",
+      "source": "だとしたら、なおさら杏に新しい衣装を\n作る必要もないんじゃないのか？",
+      "target": "Wait… if she takes good care of them, then why\ndo you need to make her another new outfit?",
+      "status": "translated",
+      "source_hash": 2732481897,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_018",
+      "source": "にょわー！　ぴ、Ｐちゃん、鋭いにぃ……。\nでもね、ど～しても作りたいお洋服があるの！",
+      "target": "Nyowa?! P-P-chan, you're too sharp…!\nBut there's an outfit I just HAVE to make!",
+      "status": "translated",
+      "source_hash": 3305091797,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_019",
+      "source": "じつは、新しいチャレンジをしているんだけど、\nなかなかうまくいかなくて……",
+      "target": "Actually, I'm trying out a brand-new challenge,\nand it's just not coming together…",
+      "status": "translated",
+      "source_hash": 1364420124,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_020",
+      "source": "きらり～ん☆　って、いんすぴれーしょんが\nわかなくて、針がチクチク進まないんだゆ……",
+      "target": "That sparkly☆ inspiration won't pop up,\nso my needle just won't move forward…",
+      "status": "translated",
+      "source_hash": 1796731674,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_021",
+      "source": "挑戦したいことは見つかったけれど、\nどこから手をつけたらいいか分からない感じか……",
+      "target": "So you know what you want to challenge yourself\nwith, just not where to start…",
+      "status": "translated",
+      "source_hash": 252439612,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_022",
+      "source": "力になるぞ",
+      "target": "I'll help you out",
+      "status": "translated",
+      "source_hash": 1893159790,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_023",
+      "source": "思い詰めるな",
+      "target": "Don't stress over it",
+      "status": "translated",
+      "source_hash": 1549596972,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_024",
+      "source": "諦めよう",
+      "target": "Maybe give up on it",
+      "status": "translated",
+      "source_hash": 2462023344,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_025",
+      "source": "よければ力になるぞ。俺がきらりに\nできることがあったら、なんだって言ってくれ",
+      "target": "I'll gladly help out. If there's anything I can\ndo for you, Kirari, just say the word.",
+      "status": "translated",
+      "source_hash": 3629280931,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_026",
+      "source": "ほんとにー！？　うっきゃー！\nやっぱりＰちゃんは優しくて、頼りになるにぃ♪",
+      "target": "Really?! Yay!! P-chan really is\nso kind and super dependable♪",
+      "status": "translated",
+      "source_hash": 2885362312,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_027",
+      "source": "うんうん！　Ｐちゃんが背中を押してくれるなら、\nきらりん、最後まで諦めずに頑張れりゅ！",
+      "target": "Uh-huh! With P-chan cheering me on,\nKirarin won't give up till the very end!",
+      "status": "translated",
+      "source_hash": 170618920,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_028",
+      "source": "あんまり思い詰めないようにな。そういう時は、\n気を楽にしたときに解決策が見つかるもんさ",
+      "target": "Don't stress too hard. Usually, the answer\ncomes once you take a breather and relax.",
+      "status": "translated",
+      "source_hash": 2922180794,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_029",
+      "source": "うん、わかったにぃ。Ｐちゃんに心配させない\nためにも、夜更かしは今日でおしまいにするにぃ！",
+      "target": "Okay, got it! I'm done staying up late starting\ntoday so P-chan won't have to worry!",
+      "status": "translated",
+      "source_hash": 965823574,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_030",
+      "source": "それに、みんなに迷惑をかけないように、\n少しずつチクチク～って、ガンバルことにすゆ！",
+      "target": "Plus, so I don't trouble anyone, I'll take it\nslow and stitch a little bit at a time!",
+      "status": "translated",
+      "source_hash": 3403553129,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_031",
+      "source": "そういう時は、きっぱりと諦めたほうがいいぞ。\n他の活動にも影響を与えかねないからな",
+      "target": "At times like that, it's better to quit.\nIt could end up affecting your other work.",
+      "status": "translated",
+      "source_hash": 3002721761,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_032",
+      "source": "うう……Ｐちゃんがそう言っても、\n諦めることは、どぉ～してもできないよぉ",
+      "target": "Aww… Even if P-chan says so,\nthis is one thing I just can't give up on…",
+      "status": "translated",
+      "source_hash": 3146793674,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_033",
+      "source": "夜更かしはおしまいにするから、今チクチクしている\nお洋服だけは……絶対に完成させたいの！",
+      "target": "I promise I'll stop staying up late, so just\nthis outfit I'm sewing… I HAVE to finish it!",
+      "status": "translated",
+      "source_hash": 2780775429,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_034",
+      "source": "そうか。きらりの意思は伝わったぞ……。\nそういうことなら、俺も手伝おう",
+      "target": "All right, I can see how determined you are…\nIn that case, I'll lend a hand too.",
+      "status": "translated",
+      "source_hash": 1320055873,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_035",
+      "source": "えっとね～。新しいお洋服のイメージが、\nきらりんの頭の中にもやもや～ってあるんだけどぉ",
+      "target": "Well, see～ I've got this fuzzy picture of the\nnew outfit floating around in Kirarin's head…",
+      "status": "translated",
+      "source_hash": 66757379,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_036",
+      "source": "それが、きらり～ん☆　ってなって、びしぃ！　っと\nハピハピになれる、なにかが見つからないにぃ～",
+      "target": "I just can't find that one thing to make it go\nsparkle☆ and bam—totally happy-happy!",
+      "status": "translated",
+      "source_hash": 3555798100,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_037",
+      "source": "……つまりは、きらりの想像力が高まるような\n洋服のサンプルがあれば……ってことか",
+      "target": "…In other words, you need some clothing\nsamples to help spark your imagination, right?",
+      "status": "translated",
+      "source_hash": 2107526867,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_038",
+      "source": "にょっわ～！　さっすが、Ｐちゃん！　そうだよね、\nいろんなお洋服を見て勉強するのがイチバンだにぃ！",
+      "target": "Ooh～! Way to go, P-chan! Studying all kinds\nof outfits up close is totally the best way!",
+      "status": "translated",
+      "source_hash": 3341207761,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_039",
+      "source": "きらりがどうしても作ってみたい洋服か……。\nそれは俺も、ぜひ見てみたいもんだな",
+      "target": "An outfit you want to make that badly, huh…\nNow I really want to see how it turns out too.",
+      "status": "translated",
+      "source_hash": 3519376932,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_040",
+      "source": "ぴやぁ！　ホントぉ～！？\nＰちゃんのためにも、きらりん頑張っちゃうにぃ！",
+      "target": "Eee! Really?!\nFor P-chan too, Kirarin will do her best!",
+      "status": "translated",
+      "source_hash": 1984999644,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_00_041",
+      "source": "きゃわゆくてハピハピなお洋服が作れるように、\nお洋服のサンプルをおにゃーしゃー！　Ｐちゃん♪",
+      "target": "Pretty please bring me some outfit samples so I\ncan make something cute and happy-happy, P-chan♪",
+      "status": "translated",
+      "source_hash": 4235154044,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_001",
+      "source": "きらり、約束の衣装を持ってきたぞ。\nこれがあれば、新しい洋服の参考になるだろう",
+      "target": "Kirari, I brought the outfits I promised.\nThese should give you plenty of reference.",
+      "status": "translated",
+      "source_hash": 3605275698,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_002",
+      "source": "にょわわー！　ステキなお洋服だにぃ～！\nＰちゃん、ありがとぉー☆",
+      "target": "Whoa! What gorgeous outfits～!\nThank you so much, P-chan☆",
+      "status": "translated",
+      "source_hash": 1276068916,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_003",
+      "source": "にゅふふっ♪　新しいお洋服を見ていると、\nキュピーン☆　って、イメージが湧いてくりゅ～！",
+      "target": "Hehe♪ Just looking at these new outfits makes\nideas go ping☆ right into my head～!",
+      "status": "translated",
+      "source_hash": 2880770694,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_004",
+      "source": "役に立てたのならなによりだ。きらりなら、\nきっと素敵な洋服を作れると思うぞ",
+      "target": "I'm glad I could help. With your talent,\nI'm sure you'll make an amazing outfit.",
+      "status": "translated",
+      "source_hash": 4272863958,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_005",
+      "source": "うん♪　ハピハピなＰちゃんのスーツを、\n作ってあげるからね♪",
+      "target": "Yep♪ I'm gonna make P-chan\na super happy-happy suit♪",
+      "status": "translated",
+      "source_hash": 623140240,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_006",
+      "source": "俺のスーツ？　杏の洋服じゃなくて？",
+      "target": "A suit for me? Wait—not clothes for Anzu?",
+      "status": "translated",
+      "source_hash": 3934763768,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_007",
+      "source": "にょわっ！！",
+      "target": "Nyowa?!",
+      "status": "translated",
+      "source_hash": 2089991633,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_008",
+      "source": "え～っと。ぴ、Ｐちゃんのスーツじゃなくて……！\nピーコート……！　じゃなくて～、え～っと……",
+      "target": "U-umm! Not a P-chan suit…!\nA pea coat…! No, wait—umm…",
+      "status": "translated",
+      "source_hash": 2486153328,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_009",
+      "source": "あ～、にょわにょわ～。口がすべっちゃったぁ……。\nＰちゃんには、秘密にしておきたかったのにぃ～",
+      "target": "Aww, oh no～ My tongue slipped…\nI wanted to keep it a secret from P-chan～",
+      "status": "translated",
+      "source_hash": 27877561,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_010",
+      "source": "そうだったのか。俺のスーツを……。\nありがとうな、きらり",
+      "target": "So that's what it was. A suit for me…\nThank you, Kirari.",
+      "status": "translated",
+      "source_hash": 1890565560,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_011",
+      "source": "ん～ん、どういたしまして☆",
+      "target": "Mm-mm, you're very welcome☆",
+      "status": "translated",
+      "source_hash": 4089434083,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_012",
+      "source": "うぇへへ♪　Ｐちゃんには、\nいつも助けてもらってるからにぃ♪",
+      "target": "Hehe♪ P-chan is always helping me out,\nafter all♪",
+      "status": "translated",
+      "source_hash": 767535432,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_013",
+      "source": "きらりにしかできないことで、\nいつかお礼がしたいなって思ってたんだぁ☆",
+      "target": "I've been wanting to thank you in a way that\nonly Kirari can☆",
+      "status": "translated",
+      "source_hash": 1653865310,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_014",
+      "source": "すっごくきゃわゆくって、\nハピハピなスーツを作っちゃうからにぃ！",
+      "target": "I'm gonna make you the cutest,\nmost happy-happy suit ever!",
+      "status": "translated",
+      "source_hash": 3052029970,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_015",
+      "source": "……それはそうと、色んな生地を用意している\nみたいだけど、どんなスーツを作る気なんだ？",
+      "target": "…By the way, you've got all sorts of fabric\nlaid out here. What kind of suit are you making?",
+      "status": "translated",
+      "source_hash": 1753828499,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_016",
+      "source": "にゅふふ♪\nそれはできてからのお楽しみ～♪",
+      "target": "Hehe♪\nThat's a surprise until it's finished～♪",
+      "status": "translated",
+      "source_hash": 2736923513,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_017",
+      "source": "よーし☆　Ｐちゃんが用意してくれた衣装を\n参考にして、スーツのデザインを考えるにぃ♪",
+      "target": "All right☆ Time to use the outfits P-chan\nbrought to design the coolest suit ever♪",
+      "status": "translated",
+      "source_hash": 3910059378,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_11_01_018",
+      "source": "（きらりお手製のスーツか……。\nどんな仕上がりになるのか、楽しみだな）",
+      "target": "(A handmade suit from Kirari, huh…\nI can't wait to see how it turns out.)",
+      "status": "translated",
+      "source_hash": 318886680,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_001",
+      "source": "どたたたたっ！",
+      "target": "Thump-thump-thump-thump!",
+      "status": "translated",
+      "source_hash": 215455990
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_002",
+      "source": "（廊下を勢いよく走ってくる音が聞こえてくるが……\n誰だろう……？）",
+      "target": "(Someone's running down the hall in a\nhuge hurry… Who could that be…?)",
+      "status": "translated",
+      "source_hash": 3326592535,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_003",
+      "source": "Ｐちゃん、Ｐちゃん！\nようやく完成したにぃ！　はい、これっ！",
+      "target": "P-chan, P-chan!\nIt's finally finished! Here you go!",
+      "status": "translated",
+      "source_hash": 3992238998,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_004",
+      "source": "これは、プレゼントボックス……？\nおっ、前に言っていた手作りスーツだな",
+      "target": "Is this a gift box…?\nOh—the handmade suit you mentioned before!",
+      "status": "translated",
+      "source_hash": 3999674013,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_005",
+      "source": "うん♪　きらりからのお礼とー、これからも\nよろしくおにゃーしゃー！　の気持ちだゆ♪",
+      "target": "Yep♪ It's my thank-you gift, plus a \"let's keep\ndoing our best together, pretty please!\"♪",
+      "status": "translated",
+      "source_hash": 2441055817,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_006",
+      "source": "ああ、ありがとう。\nさっそく、開けさせてもらうよ",
+      "target": "Thanks a lot.\nLet me open it right now.",
+      "status": "translated",
+      "source_hash": 506797995,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_007",
+      "source": "ガサゴソ……ガサゴソ……",
+      "target": "Rustle, rustle…",
+      "status": "translated",
+      "source_hash": 4018918321
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_008",
+      "source": "こ、これは……！",
+      "target": "Th-this is…!",
+      "status": "translated",
+      "source_hash": 3251647495,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_009",
+      "source": "うぇへへー♪　Ｐちゃん専用、世界でひとつの\nカラフルハピハピスーツだゆ☆",
+      "target": "Hehe♪ It's a one-of-a-kind, colorful\nhappy-happy suit made just for P-chan☆",
+      "status": "translated",
+      "source_hash": 2337323870,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_010",
+      "source": "Ｐちゃんが用意してくれた衣装を参考にして、\n縫い縫いしたんだにぃ♪　気に入ってくれたかなぁ？",
+      "target": "I used the outfits you brought as reference and\nstitched it all up♪ Do you like it?",
+      "status": "translated",
+      "source_hash": 419992180,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_011",
+      "source": "そうだな、少し派手な気もするけど……",
+      "target": "Well, it's maybe a little flashy, but…",
+      "status": "translated",
+      "source_hash": 758606069,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_012",
+      "source": "最高にハピハピな\nスーツだな！",
+      "target": "Ultimate happy-happy suit!",
+      "status": "translated",
+      "source_hash": 3760419916,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_013",
+      "source": "俺に似合うかな？",
+      "target": "Will it suit me?",
+      "status": "translated",
+      "source_hash": 2027872466,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_014",
+      "source": "最高にハピハピなスーツだな！\n着ているだけで、ハピハピが舞い込んできそうだ！",
+      "target": "It's the ultimate happy-happy suit! Just wearing\nit feels like happiness will roll right in!",
+      "status": "translated",
+      "source_hash": 909888870,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_015",
+      "source": "うぇへへ～、ありがとにぃ♪　Ｐちゃんが毎日\nハピハピになるように、きらりんも縫い縫いしたゆ！",
+      "target": "Hehe～ Thanks♪ Kirarin stitched it with wishes\nthat P-chan feels happy-happy every single day!",
+      "status": "translated",
+      "source_hash": 2273032525,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_016",
+      "source": "それに、Ｐちゃんがハピハピになったら、\nきらりんもみんなもハピハピになれるにぃ♪",
+      "target": "Plus, when P-chan feels happy-happy,\nKirarin and everyone else feel happy-happy too♪",
+      "status": "translated",
+      "source_hash": 1456071378,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_017",
+      "source": "素敵なスーツだけど、俺に似合うかな？",
+      "target": "It's a wonderful suit, but do you think\nI can actually pull it off?",
+      "status": "translated",
+      "source_hash": 390626118,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_018",
+      "source": "もっちろん！　Ｐちゃんが着ている姿を想像して、\nきらりんが縫い縫いしたんだゆ！",
+      "target": "Of course! Kirarin stitched every piece while\npicturing P-chan wearing it!",
+      "status": "translated",
+      "source_hash": 1088197572,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_019",
+      "source": "Ｐちゃんのために作った、Ｐちゃんだけの\nスーツだからばっちしお似合いだよぉ♪",
+      "target": "I made it just for P-chan—it's your very own\nsuit, so it's gonna look totally awesome on you♪",
+      "status": "translated",
+      "source_hash": 3460672442,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_020",
+      "source": "それに、サイズもぴったんこに作ったから、\nＰちゃんにびしぃ！　っと決まるはずだゆ！",
+      "target": "And I tailored it to fit your exact size,\nso it'll look super sharp on P-chan!",
+      "status": "translated",
+      "source_hash": 2438996185,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_021",
+      "source": "確かに。いつも着ているスーツと同じ大きさだ。\nサイズなんて測ってなかったのに、よく分かったな",
+      "target": "You're right—it's the exact size of my usual\nsuit. How'd you know without measuring me?",
+      "status": "translated",
+      "source_hash": 2260717598,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_022",
+      "source": "にゅふふ、いつもＰちゃんのことを見てたから、\nそれくらいは簡単にわかっちゃうんだにぃー♪",
+      "target": "Hehe, 'cause I'm always watching P-chan,\nso figuring that out was easy-peasy♪",
+      "status": "translated",
+      "source_hash": 2592930842,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_023",
+      "source": "あっ……ぴゃあ！　い、いつも見てたっていうのは、\nそーゆー意味じゃにゃくてぇ～",
+      "target": "Oh… Eek! Wh-When I said \"always watching,\"\nI didn't mean it in a weird way～!",
+      "status": "translated",
+      "source_hash": 2694529574,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_024",
+      "source": "ありがとう、きらり。すごくうれしいよ。\n世界に１着しかない、俺だけのスーツだからな！",
+      "target": "Thank you, Kirari. I really appreciate it.\nIt's a one-of-a-kind suit made just for me!",
+      "status": "translated",
+      "source_hash": 240395587,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_025",
+      "source": "よかったぁ♪　あのね、きらり……。\nＰちゃんやみんなに認められて嬉しかったの",
+      "target": "Yay♪ You know, Kirari… was so happy\nwhen you and everyone believed in me.",
+      "status": "translated",
+      "source_hash": 380376902,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_026",
+      "source": "きらりにしかできないこと、\nきらりらしく活動していくこと……",
+      "target": "Doing the things only Kirari can do,\nand shining as an idol in my own Kirari way…",
+      "status": "translated",
+      "source_hash": 1423463681,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_027",
+      "source": "すっごく大事なことを、\nＰちゃんに教えてもらったんだぁ",
+      "target": "P-chan taught me something\nso, so important.",
+      "status": "translated",
+      "source_hash": 2414655338,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_028",
+      "source": "だから、きらりにしかできないことを、まずは\n一番大切なＰちゃんに、やってあげたいなって♪",
+      "target": "So first, I wanted to use what only Kirari can\ndo for the person most precious to me—P-chan♪",
+      "status": "translated",
+      "source_hash": 2181168422,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_029",
+      "source": "そうか。このスーツには、\nきらりの気持ちがいっぱい詰まってるんだな",
+      "target": "I see. This suit really is packed full\nof all your feelings, Kirari.",
+      "status": "translated",
+      "source_hash": 3128567510,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_030",
+      "source": "うん♪　Ｐちゃんへいろんな気持ちを込めて、\n縫い縫いしたゆ☆",
+      "target": "Yep♪ I poured all kinds of feelings for\nP-chan into every stitch☆",
+      "status": "translated",
+      "source_hash": 1147683381,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_031",
+      "source": "こうして、きらりにしかできないことに挑戦して、\nきらりが一番やりたいことに、近づきたいなって☆",
+      "target": "By taking on what only Kirari can do like this,\nI wanna get closer to my biggest dream☆",
+      "status": "translated",
+      "source_hash": 4263316643,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_032",
+      "source": "ああ、目標を持つことは良いことだな。\n俺もきらりのやりたいことを応援するぞ",
+      "target": "Yeah, having a goal is a great thing. I'll\nsupport whatever you want to pursue, Kirari.",
+      "status": "translated",
+      "source_hash": 930715848,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_033",
+      "source": "うぇへへ☆　ありがとＰちゃん♪",
+      "target": "Hehe☆ Thanks, P-chan♪",
+      "status": "translated",
+      "source_hash": 3122347969,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_034",
+      "source": "ところで、一番やりたいことって何なんだ？",
+      "target": "By the way, what is this biggest dream of yours?",
+      "status": "translated",
+      "source_hash": 3137346704,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_A_12_00_035",
+      "source": "そ、それは……！\nうっきゃーっ☆　おとめのひみつだゆ！",
+      "target": "Th-that's…! Eee☆\nThat's a maiden's secret!",
+      "status": "translated",
+      "source_hash": 3940821661,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_001",
+      "source": "（あれから、俺ときらりは互いに活動の幅を広げ、\n多忙な日々を送っていた……）",
+      "target": "(Since then, Kirari and I expanded our work,\nspending each day busier than the last…)",
+      "status": "translated",
+      "source_hash": 4037533341,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_002",
+      "source": "あっ、Ｐちゃん、おっつおっつ！\n今、撮影が終わったところなんだぁ～♪",
+      "target": "Oh, P-chan, good work today!\nI just wrapped up my photo shoot～♪",
+      "status": "translated",
+      "source_hash": 3473946850,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_003",
+      "source": "お疲れ様、きらり。\n俺も今、打ち合わせが終わったところだ",
+      "target": "Good work, Kirari.\nI just finished up a meeting myself.",
+      "status": "translated",
+      "source_hash": 1951068030,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_004",
+      "source": "ほんとぉ？\nそれじゃあ、途中まで一緒に帰ろう♪",
+      "target": "Really?\nThen let's walk part of the way home together♪",
+      "status": "translated",
+      "source_hash": 2192415732,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_005",
+      "source": "ああ、そうしようか",
+      "target": "Sure, sounds good.",
+      "status": "translated",
+      "source_hash": 1139760290,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_006",
+      "source": "ほんとは寄り道して帰りたいけどぉ、\n今日は遅いから、また今度にしようにぃ♪",
+      "target": "I'd love a fun detour on the way back, but\nit's late today, so let's save it for next time♪",
+      "status": "translated",
+      "source_hash": 1913416119,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_007",
+      "source": "そうだな。お互い明日も早いだろうからな",
+      "target": "True. We both have an early morning tomorrow.",
+      "status": "translated",
+      "source_hash": 3809755248,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_008",
+      "source": "うん、そうするにぃ♪\nにゅふふっ……♪",
+      "target": "Yep, sounds like a plan♪\nHehe…♪",
+      "status": "translated",
+      "source_hash": 1079882678,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_009",
+      "source": "……どうしたんだ。急に笑ったりして",
+      "target": "…What's up? Why the sudden smile?",
+      "status": "translated",
+      "source_hash": 4036904167,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_010",
+      "source": "ん～ん。Ｐちゃんが、きらりんお手製の\nスーツを着てくれていることがうれしくって♪",
+      "target": "Oh, nothing～ It just makes me so happy seeing\nP-chan wearing the suit Kirarin made♪",
+      "status": "translated",
+      "source_hash": 73141761,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_011",
+      "source": "ああ、今日は大事な打ち合わせだったからな。\nここぞって時には、このスーツを着てるんだ",
+      "target": "Well, today was an important meeting.\nWhenever it counts, this is the suit I put on.",
+      "status": "translated",
+      "source_hash": 2134942315,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_012",
+      "source": "うぷぷ♪\nすっかりＰちゃんのトレードマークだにぃ♪",
+      "target": "Hehe♪\nIt's totally become P-chan's trademark!",
+      "status": "translated",
+      "source_hash": 734686953,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_013",
+      "source": "ああ、『派手なスーツの有能プロデューサー』って\n親しまれて、仕事も増えてきたしな",
+      "target": "Yeah, I'm known as \"that capable Producer in the\nflashy suit,\" and offers have been pouring in.",
+      "status": "translated",
+      "source_hash": 3677869148,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_014",
+      "source": "お仕事が増えたのは、スーツじゃなくて\nＰちゃんがゆーしゅーだからだゆ！",
+      "target": "You're getting more work 'cause P-chan is\nsuper talented, not just 'cause of the suit!",
+      "status": "translated",
+      "source_hash": 2558290857,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_015",
+      "source": "でも、このスーツを着るようになってから、\nハピハピが舞い込んでくるような気がしてな",
+      "target": "Even so, ever since I started wearing this suit,\nI feel like happy-happy luck keeps finding me.",
+      "status": "translated",
+      "source_hash": 3875911269,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_016",
+      "source": "それはきっと、Ｐちゃんがハピハピをつかもうと、\n一生懸命、お仕事を頑張ってるからだよぉ♪",
+      "target": "That's definitely 'cause P-chan works so\nhard to grab that happy-happy spirit himself♪",
+      "status": "translated",
+      "source_hash": 1471324523,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_017",
+      "source": "……そうか。そういう考え方もできるな",
+      "target": "…I see. That's certainly\none way to look at it.",
+      "status": "translated",
+      "source_hash": 1802423418,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_018",
+      "source": "うんうん、そーゆーこと♪\nほらほら、Ｐちゃん遅くなる前に帰ろっ♪",
+      "target": "Mm-hmm, that's right♪ Come on, P-chan,\nlet's head home before it gets too late♪",
+      "status": "translated",
+      "source_hash": 293226395,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_019",
+      "source": "（……ともかく、俺ときらりはお互い、\n順調に仕事をこなし、確かに成長していった）",
+      "target": "(…At any rate, Kirari and I kept knocking out\njobs smoothly and genuinely growing together.)",
+      "status": "translated",
+      "source_hash": 1961574667,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_020",
+      "source": "Ｐちゃん、Ｐちゃん！　また、Ｐちゃんと一緒に\nお仕事ができるってホント！？",
+      "target": "P-chan, P-chan! Is it true we get\nto take on another new job together?!",
+      "status": "translated",
+      "source_hash": 822818867,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_021",
+      "source": "ああ、本当だ。昨日、とあるディレクターから\n相談があってな……",
+      "target": "Yeah, it's true. Yesterday, a certain director\nreached out to me with an offer…",
+      "status": "translated",
+      "source_hash": 2785601426,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_022",
+      "source": "ただ、きらりをアイドルとしてではなくて、\n洋服のデザイナーとして起用したいって話なんだ",
+      "target": "Thing is, they want to bring you on not as an\nidol, but as a clothing designer.",
+      "status": "translated",
+      "source_hash": 3365752242,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_023",
+      "source": "うぴゃ！？　きらりんがデザイナーさんに！？\nうっきゃー、おもしろそうなお仕事だにぃ～！",
+      "target": "Whoa?! Kirarin, a real designer?!\nOoh, that sounds like such a fun job～!",
+      "status": "translated",
+      "source_hash": 3522877036,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_024",
+      "source": "このスーツを見た、有名デザイナーがきらりのことを\n調べたそうで、一緒にブランドを設立したいって話だ",
+      "target": "A famous designer saw my suit, looked you up,\nand wants to launch a brand together with you.",
+      "status": "translated",
+      "source_hash": 4041113157,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_025",
+      "source": "ただ、そのデザイナーは、\nきらりと洋服の仕事をしたいって話なんだ",
+      "target": "However, that designer specifically wants you\nto focus on working in fashion with them.",
+      "status": "translated",
+      "source_hash": 1115502244,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_026",
+      "source": "お洋服のお仕事……？\nうにゅ、アイドルのお仕事とは違うんだぁ",
+      "target": "A fashion job…?\nHmm, so it's separate from being an idol…",
+      "status": "translated",
+      "source_hash": 1363721480,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_027",
+      "source": "そうなるな。俺も一緒になって取り組むけど、\nアイドルの活動は一時休止になるだろう",
+      "target": "Pretty much. I'd be working on it with you too,\nbut your idol work would have to go on hiatus.",
+      "status": "translated",
+      "source_hash": 1700291136,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_028",
+      "source": "アイドルはお休み……？",
+      "target": "Take a break from being an idol…?",
+      "status": "translated",
+      "source_hash": 3171424964,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_029",
+      "source": "ああ……すまない、急な相談をして",
+      "target": "Yeah… Sorry to drop this on you so suddenly.",
+      "status": "translated",
+      "source_hash": 441389909,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_030",
+      "source": "う、ううん！　大好きなお裁縫が、こんなに\nおっきなお話になるなんて、きらりんビックリ♪",
+      "target": "N-no, it's fine! Kirarin's just amazed my hobby\nof sewing turned into such a huge offer♪",
+      "status": "translated",
+      "source_hash": 3555267549,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_031",
+      "source": "それに、またＰちゃんと一緒にお仕事ができるのは、\nすっごく楽しそうだけどぉ……",
+      "target": "And getting to team up with P-chan on a\nnew project sounds super fun too, but…",
+      "status": "translated",
+      "source_hash": 1390308065,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_032",
+      "source": "……アイドルを休むわけにはいかないよな",
+      "target": "…You can't just put being\nan idol on hold, right?",
+      "status": "translated",
+      "source_hash": 3545416890,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_033",
+      "source": "うん……お洋服のお仕事もやってみたいけど、\nアイドルのお仕事もやりたいことでい～っぱいなの",
+      "target": "Yeah… I'd love to try designing clothes, but I\nstill have tons of things to do as an idol too.",
+      "status": "translated",
+      "source_hash": 1281485061,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_034",
+      "source": "そうだよな。どちらかを選んでほしいって\n言われても、急には決められないよな……",
+      "target": "Of course. Even if they ask you to pick one,\nit's not something you can decide on the spot…",
+      "status": "translated",
+      "source_hash": 673121582,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_035",
+      "source": "……よしっ！　それなら、デザイナーと一緒に、\nきらりのステージ衣装を作るっていうのはどうだ！？",
+      "target": "…Got it! Then how about teaming up with that\ndesigner to create your own stage costumes?!",
+      "status": "translated",
+      "source_hash": 2946342941,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_036",
+      "source": "うにゅ……？　きらりんのステージ衣装？",
+      "target": "Hmm…? Kirarin's own stage costumes?",
+      "status": "translated",
+      "source_hash": 2932462856,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_037",
+      "source": "そう。デザイナーと打ち合わせをして、\nデザイン、裁縫とふたりで一緒に作っていくんだ！",
+      "target": "Yeah! You meet with the designer, plan designs,\nand stitch them together as a duo!",
+      "status": "translated",
+      "source_hash": 556804554,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_038",
+      "source": "うっきゃー！　Ｐちゃん、ナイスアイディアだゆ☆",
+      "target": "Yay!! P-chan, what an awesome idea☆",
+      "status": "translated",
+      "source_hash": 1040605115,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_039",
+      "source": "いろんな衣装をい～っぱいデザインして、\nい～っぱい縫い縫いしたいにぃ♪",
+      "target": "I wanna design tons and tons of outfits\nand stitch them all up♪",
+      "status": "translated",
+      "source_hash": 3470904720,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_040",
+      "source": "よし。それじゃ、デザイナーに事情を説明して、\nライブ衣装に協力してもらえるように話をしよう",
+      "target": "All right. I'll explain the situation and ask\nthem to collaborate on your live show costumes.",
+      "status": "translated",
+      "source_hash": 65974086,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_041",
+      "source": "おっすおっす！　よろしくおにゃーしゃー！",
+      "target": "Aye-aye! Let's make it awesome, pretty please!",
+      "status": "translated",
+      "source_hash": 2100860760,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_042",
+      "source": "ねぇ、Ｐちゃん。\nこれからも、いっぱいハピハピを作っていこうにぃ♪",
+      "target": "Hey, P-chan. Let's keep making tons of\nhappy-happy memories together from now on♪",
+      "status": "translated",
+      "source_hash": 2879249810,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_043",
+      "source": "ん？\nああ、ハピハピなライブにしような",
+      "target": "Hm?\nYeah—let's make it a happy-happy live show.",
+      "status": "translated",
+      "source_hash": 957066306,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_044",
+      "source": "ん～ん。ライブだけじゃなくて、いろんなこと\nぜ～んぶハピハピにしたいなって思ったんだゆ♪",
+      "target": "Mm-mm! Not just the live show—I want to make\nevery single thing we do happy-happy♪",
+      "status": "translated",
+      "source_hash": 2685629335,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_045",
+      "source": "全部をハピハピか……。\nこれはまた、難しいことを言いだしたな",
+      "target": "Make everything happy-happy, huh… Now that's\nquite the tall order you're asking for.",
+      "status": "translated",
+      "source_hash": 1880448529,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_046",
+      "source": "ぜんぜん難しいことなんてないゆ！　きらりんは\nＰちゃんと一緒にいるだけでいつもハピハピだにぃ♪",
+      "target": "It's not hard at all! Just being with\nP-chan always makes Kirarin happy-happy♪",
+      "status": "translated",
+      "source_hash": 2322414866,
+      "speaker": "きらり"
+    },
+    {
+      "namespace": "CML_idolchr_0204_A",
+      "key": "Idolchr_0204_Z_01_00_047",
+      "source": "だから、Ｐちゃん♪　これからも、\nいっぱい、い～っぱいハピハピを届けていこうね♪",
+      "target": "So, P-chan♪ Let's keep spreading lots\nand lots of happy-happy smiles together, okay?♪",
+      "status": "translated",
+      "source_hash": 4204159949,
+      "speaker": "きらり"
+    }
+  ]
+}

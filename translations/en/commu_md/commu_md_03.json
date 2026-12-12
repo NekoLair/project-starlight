@@ -1,0 +1,1456 @@
+{
+  "schema_version": 1,
+  "category": "commu_md_03",
+  "description": "Commu_MD.locres part 3/10 (Title_Unity_02_0202_00 .. Title_idolchr_0106_B_20_04, 181 JP).",
+  "locres_target": "Commu_MD",
+  "entries": [
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0202_00",
+      "source": "ＶＲ体験をしよう！",
+      "target": "Let's Try Out VR!",
+      "status": "translated",
+      "source_hash": 2290487461
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0203_00",
+      "source": "遊園地に行こう！",
+      "target": "Let's Go to the Amusement Park!",
+      "status": "translated",
+      "source_hash": 653164852
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0204_00",
+      "source": "アクセサリーを見に行こう！",
+      "target": "Let's Go Look at Accessories!",
+      "status": "translated",
+      "source_hash": 3675748673
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0205_00",
+      "source": "メイド喫茶に行こう！",
+      "target": "Let's Go to the Maid Cafe!",
+      "status": "translated",
+      "source_hash": 1971316944
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0301_00",
+      "source": "カラオケに行こう！",
+      "target": "Let's Go to Karaoke!",
+      "status": "translated",
+      "source_hash": 543932784
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0302_00",
+      "source": "室内スポーツをしよう！",
+      "target": "Let's Play Indoor Sports!",
+      "status": "translated",
+      "source_hash": 161707394
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0303_00",
+      "source": "ハンバーガーを食べに行こう！",
+      "target": "Let's Go Get Burgers!",
+      "status": "translated",
+      "source_hash": 2815157267
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0304_00",
+      "source": "散策に出かけよう！",
+      "target": "Let's Go for a Stroll!",
+      "status": "translated",
+      "source_hash": 1513233510
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0305_00",
+      "source": "ビュッフェに行こう！",
+      "target": "Let's Go to the Buffet!",
+      "status": "translated",
+      "source_hash": 4099575287
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0401_00",
+      "source": "グッズを買いに行こう！",
+      "target": "Let's Go Shopping for Merch!",
+      "status": "translated",
+      "source_hash": 292812295
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0402_00",
+      "source": "美術館に行こう！",
+      "target": "Let's Go to the Art Museum!",
+      "status": "translated",
+      "source_hash": 951796469
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0403_00",
+      "source": "事務所の周りを探検しよう！",
+      "target": "Let's Explore Around the Office!",
+      "status": "translated",
+      "source_hash": 2530464612
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0404_00",
+      "source": "プールで遊ぼう！",
+      "target": "Let's Play at the Pool!",
+      "status": "translated",
+      "source_hash": 1797925649
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0405_00",
+      "source": "図書館に行こう！",
+      "target": "Let's Go to the Library!",
+      "status": "translated",
+      "source_hash": 3309484672
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0601_00",
+      "source": "新しい服を見に行こう！",
+      "target": "Let's Go Look at New Clothes!",
+      "status": "translated",
+      "source_hash": 3360176648
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_01",
+      "source": "いよいよデビュー！",
+      "target": "At Last, Our Debut!",
+      "status": "translated",
+      "source_hash": 552749326
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_02",
+      "source": "ひねもす５月の、のたりかな",
+      "target": "All Day Long, Loafing in May",
+      "status": "translated",
+      "source_hash": 843572960
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_03",
+      "source": "水無月の発見",
+      "target": "A Discovery in June",
+      "status": "translated",
+      "source_hash": 2331738501
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_04",
+      "source": "夏を盛り上げよう！",
+      "target": "Let's Make This Summer a Blast!",
+      "status": "translated",
+      "source_hash": 388806972
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_05",
+      "source": "真夏の昼下がり",
+      "target": "A Midsummer Afternoon",
+      "status": "translated",
+      "source_hash": 2945506905
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_06",
+      "source": "再起……これからが本番！",
+      "target": "A Comeback… and the Real Thing Begins Now!",
+      "status": "translated",
+      "source_hash": 3173347767
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_07",
+      "source": "ハロウィンって楽しい",
+      "target": "Halloween Is So Much Fun",
+      "status": "translated",
+      "source_hash": 93918930
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_08",
+      "source": "いよいよ最終選考会",
+      "target": "The Final Selection at Last",
+      "status": "translated",
+      "source_hash": 1576666756
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_09",
+      "source": "わたしたちの願い",
+      "target": "Our Wish",
+      "status": "translated",
+      "source_hash": 3846595041
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_10",
+      "source": "自然な関係",
+      "target": "A Natural Relationship",
+      "status": "translated",
+      "source_hash": 1424240373
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_11",
+      "source": "お昼寝タイム",
+      "target": "Nap Time",
+      "status": "translated",
+      "source_hash": 3965208976
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_12",
+      "source": "新しい事務所",
+      "target": "Our New Office",
+      "status": "translated",
+      "source_hash": 4277003902
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_13",
+      "source": "お土産の牛乳",
+      "target": "The Souvenir Milk",
+      "status": "translated",
+      "source_hash": 1179746587
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_14",
+      "source": "大人の女性の魅力",
+      "target": "The Allure of a Grown Woman",
+      "status": "translated",
+      "source_hash": 3683039650
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_15",
+      "source": "ウサミン講座",
+      "target": "Usamin's Lecture",
+      "status": "translated",
+      "source_hash": 1664802503
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_16",
+      "source": "１４歳のアイドルたち",
+      "target": "The 14-Year-Old Idols",
+      "status": "translated",
+      "source_hash": 1905226025
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_17",
+      "source": "誰にみてもらいたい？",
+      "target": "Who Do You Want Watching You?",
+      "status": "translated",
+      "source_hash": 3375568460
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_18",
+      "source": "メイドレッスン",
+      "target": "Maid Lesson",
+      "status": "translated",
+      "source_hash": 2437940762
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_19",
+      "source": "のんびりタイム",
+      "target": "A Leisurely Break",
+      "status": "translated",
+      "source_hash": 703357311
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_20",
+      "source": "ウワサのあんみつ",
+      "target": "The Rumored Anmitsu",
+      "status": "translated",
+      "source_hash": 3664455958
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_21",
+      "source": "カリスマＪＫ講座",
+      "target": "The Charisma High Schooler Lecture",
+      "status": "translated",
+      "source_hash": 1658277491
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_22",
+      "source": "ウサミン星探索ツアー",
+      "target": "The Planet Usamin Exploration Tour",
+      "status": "translated",
+      "source_hash": 1885528477
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_23",
+      "source": "みんなでお茶を",
+      "target": "Tea for Everyone",
+      "status": "translated",
+      "source_hash": 3370026744
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_24",
+      "source": "きらり流あいさつの魅力",
+      "target": "The Charm of Kirari-Style Greetings",
+      "status": "translated",
+      "source_hash": 1426701889
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_25",
+      "source": "あずさ捜索隊",
+      "target": "The Azusa Search Party",
+      "status": "translated",
+      "source_hash": 3988117796
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_26",
+      "source": "少女漫画のある風景",
+      "target": "A Scene Straight Out of Shoujo Manga",
+      "status": "translated",
+      "source_hash": 4278220490
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_27",
+      "source": "ＳＮＳ映えの自撮りとは？",
+      "target": "What Makes a Social-Media-Worthy Selfie?",
+      "status": "translated",
+      "source_hash": 1203507631
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_28",
+      "source": "旅行の計画",
+      "target": "Planning a Trip",
+      "status": "translated",
+      "source_hash": 534708729
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_29",
+      "source": "亜美と真美の新衣装計画",
+      "target": "Ami and Mami's New Outfit Plans",
+      "status": "translated",
+      "source_hash": 2808309404
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_30",
+      "source": "お祭りっていいですね",
+      "target": "Festivals Are the Best, Aren't They?",
+      "status": "translated",
+      "source_hash": 381757832
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_31",
+      "source": "和服パーティー",
+      "target": "Kimono Party",
+      "status": "translated",
+      "source_hash": 2927447789
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_32",
+      "source": "四字熟語マスター登場！",
+      "target": "The Four-Character Idiom Master Arrives!",
+      "status": "translated",
+      "source_hash": 3167281411
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_33",
+      "source": "激辛料理とアイドルたち",
+      "target": "Super-Spicy Food and the Idols",
+      "status": "translated",
+      "source_hash": 74745446
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_34",
+      "source": "双海姉妹と大崎姉妹",
+      "target": "The Futami Sisters and the Osaki Sisters",
+      "status": "translated",
+      "source_hash": 2577645279
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_35",
+      "source": "助けて、律子さん！",
+      "target": "Help Me, Ritsuko-san!",
+      "status": "translated",
+      "source_hash": 555735482
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_36",
+      "source": "アイドルモノマネチャレンジ",
+      "target": "Idol Impersonation Challenge",
+      "status": "translated",
+      "source_hash": 866809428
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_37",
+      "source": "ゲーム四方山トーク",
+      "target": "All Kinds of Game Talk",
+      "status": "translated",
+      "source_hash": 2333479217
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_38",
+      "source": "蘭子の魅力",
+      "target": "Ranko's Allure",
+      "status": "translated",
+      "source_hash": 3547660647
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_39",
+      "source": "高槻家の家庭菜園",
+      "target": "The Takatsuki Family's Home Garden",
+      "status": "translated",
+      "source_hash": 1808360962
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_40",
+      "source": "家族とおそろい♪",
+      "target": "Matching with the Family♪",
+      "status": "translated",
+      "source_hash": 470032529
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_41",
+      "source": "３分間",
+      "target": "Three Minutes",
+      "status": "translated",
+      "source_hash": 2763540468
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_42",
+      "source": "お土産パーティー",
+      "target": "Souvenir Party",
+      "status": "translated",
+      "source_hash": 3054364698
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_43",
+      "source": "好きな飲み物トーク",
+      "target": "Talking About Our Favorite Drinks",
+      "status": "translated",
+      "source_hash": 246517631
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_44",
+      "source": "みんなとおそろい♪",
+      "target": "Matching with Everyone♪",
+      "status": "translated",
+      "source_hash": 2472982470
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_45",
+      "source": "合間にできる趣味",
+      "target": "Hobbies for the Downtime",
+      "status": "translated",
+      "source_hash": 735760547
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_46",
+      "source": "ライバル",
+      "target": "Rivals",
+      "status": "translated",
+      "source_hash": 963608397
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_47",
+      "source": "盆栽最高！",
+      "target": "Bonsai Is the Best!",
+      "status": "translated",
+      "source_hash": 2178095144
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_48",
+      "source": "みんなでお掃除？",
+      "target": "Group Clean-Up?",
+      "status": "translated",
+      "source_hash": 3652192382
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_crossover_0001_A_00_49",
+      "source": "アイドル流レッスン",
+      "target": "Idol-Style Lessons",
+      "status": "translated",
+      "source_hash": 1628204827
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_03_00",
+      "source": "懐かしいやり取り",
+      "target": "Nostalgic Banter",
+      "status": "translated",
+      "source_hash": 3875341821
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_04_00",
+      "source": "全力サポート！",
+      "target": "All-Out Support!",
+      "status": "translated",
+      "source_hash": 453311880
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_05_00",
+      "source": "魅力はどこ？",
+      "target": "What's Your Charm?",
+      "status": "translated",
+      "source_hash": 3043781657
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_06_00",
+      "source": "春香の手作りクッキー♪",
+      "target": "Haruka's Homemade Cookies♪",
+      "status": "translated",
+      "source_hash": 2628049131
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_07_00",
+      "source": "今も昔も、見守っていて",
+      "target": "Watching Over Me, Now and Always",
+      "status": "translated",
+      "source_hash": 852248954
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_08_00",
+      "source": "みんなの個性を活かして",
+      "target": "Bringing Out Everyone's Strengths",
+      "status": "translated",
+      "source_hash": 3156618816
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_09_00",
+      "source": "成長と足りないところ",
+      "target": "Growth and What's Still Missing",
+      "status": "translated",
+      "source_hash": 307150801
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_10_00",
+      "source": "わがままの日",
+      "target": "A Selfish Day",
+      "status": "translated",
+      "source_hash": 2857536073
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_11_00",
+      "source": "みんなの人気者",
+      "target": "Everyone's Favorite",
+      "status": "translated",
+      "source_hash": 70917080
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_A_12_00",
+      "source": "頼れるあなた",
+      "target": "You're Someone I Can Count On",
+      "status": "translated",
+      "source_hash": 770879274
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_01",
+      "source": "ふれあい　プロデューサーの英語力",
+      "target": "Interaction: Producer's English Skills",
+      "status": "translated",
+      "source_hash": 3214518209
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_02",
+      "source": "ふれあい　どのお菓子を作ろう？",
+      "target": "Interaction: Which Sweets Should We Make?",
+      "status": "translated",
+      "source_hash": 2905344047
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_03",
+      "source": "ふれあい　ミニライブについて",
+      "target": "Interaction: About the Mini Live",
+      "status": "translated",
+      "source_hash": 361787210
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_04",
+      "source": "ふれあい　カラオケに行く人",
+      "target": "Interaction: Who's Going to Karaoke?",
+      "status": "translated",
+      "source_hash": 2286376947
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_05",
+      "source": "ふれあい　お裁縫のコツ",
+      "target": "Interaction: Sewing Tips",
+      "status": "translated",
+      "source_hash": 821768342
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_06",
+      "source": "ふれあい　コンビニでお買い物",
+      "target": "Interaction: Convenience Store Shopping",
+      "status": "translated",
+      "source_hash": 575577976
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_07",
+      "source": "ふれあい　じゃんけんで勝負",
+      "target": "Interaction: Rock-Paper-Scissors Match",
+      "status": "translated",
+      "source_hash": 2599614493
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_B_20_08",
+      "source": "ふれあい　クイズに挑戦！",
+      "target": "Interaction: Quiz Challenge!",
+      "status": "translated",
+      "source_hash": 3264342091
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0101_C_30_01",
+      "source": "ふれあい　出かけるなら？",
+      "target": "Interaction: Where Should We Go?",
+      "status": "translated",
+      "source_hash": 3679150490
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_05_00",
+      "source": "大切なこと",
+      "target": "What Matters Most",
+      "status": "translated",
+      "source_hash": 3515619303
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_06_00",
+      "source": "楽しいことたくさん",
+      "target": "So Many Fun Things",
+      "status": "translated",
+      "source_hash": 4165247765
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_07_00",
+      "source": "ゴホウビデート☆",
+      "target": "A Reward Date☆",
+      "status": "translated",
+      "source_hash": 1445737092
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_08_00",
+      "source": "ふたりと子猫",
+      "target": "The Two of Us and a Kitten",
+      "status": "translated",
+      "source_hash": 3636876734
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_09_00",
+      "source": "ルミナスのお母さん……？",
+      "target": "LUMINOUS's Mom…?",
+      "status": "translated",
+      "source_hash": 1991164975
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_10_00",
+      "source": "素敵な差し入れ",
+      "target": "A Wonderful Care Package",
+      "status": "translated",
+      "source_hash": 3467833783
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_11_00",
+      "source": "最高の自分",
+      "target": "My Best Self",
+      "status": "translated",
+      "source_hash": 1624924198
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_11_01",
+      "source": "サイコーのステージ♪",
+      "target": "The Greatest Stage♪",
+      "status": "translated",
+      "source_hash": 3630565187
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_A_12_00",
+      "source": "変わるもの、変わらないもの",
+      "target": "What Changes, What Stays the Same",
+      "status": "translated",
+      "source_hash": 1225970900
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_01",
+      "source": "ふれあい　美希にゾッコン……？",
+      "target": "Interaction: Head Over Heels for Miki…?",
+      "status": "translated",
+      "source_hash": 3682196543
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_02",
+      "source": "ふれあい　みんなのすごいところ",
+      "target": "Interaction: Everyone's Amazing Qualities",
+      "status": "translated",
+      "source_hash": 3385619409
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_03",
+      "source": "ふれあい　鍛えるなら？",
+      "target": "Interaction: What Should We Train?",
+      "status": "translated",
+      "source_hash": 1903170740
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_04",
+      "source": "ふれあい　おにぎりに大事なのは",
+      "target": "Interaction: What Matters Most in a Rice Ball",
+      "status": "translated",
+      "source_hash": 3970378765
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_05",
+      "source": "ふれあい　ねぇ、ハニー？",
+      "target": "Interaction: Hey, Honey?",
+      "status": "translated",
+      "source_hash": 1411074920
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_06",
+      "source": "ふれあい　コンビニでお買い物",
+      "target": "Interaction: Convenience Store Shopping",
+      "status": "translated",
+      "source_hash": 1185866886
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_07",
+      "source": "ふれあい　どのゲームで遊ぼう？",
+      "target": "Interaction: Which Game Should We Play?",
+      "status": "translated",
+      "source_hash": 4262626275
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0102_B_20_08",
+      "source": "ふれあい　行きたいところ",
+      "target": "Interaction: Places to Visit",
+      "status": "translated",
+      "source_hash": 2792461237
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_01_00",
+      "source": "新しい活動への意気込み",
+      "target": "Ready for Our New Activities",
+      "status": "translated",
+      "source_hash": 2429390837
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_02_00",
+      "source": "仲良くなる方法",
+      "target": "How to Get Closer",
+      "status": "translated",
+      "source_hash": 3104127751
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_03_00",
+      "source": "仲間の意味",
+      "target": "The Meaning of Friendship",
+      "status": "translated",
+      "source_hash": 393063062
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_04_00",
+      "source": "自分にできること",
+      "target": "What I Can Do",
+      "status": "translated",
+      "source_hash": 3935589091
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_05_00",
+      "source": "話題作りのために",
+      "target": "Starting a Conversation",
+      "status": "translated",
+      "source_hash": 1157415794
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_06_00",
+      "source": "ショッピング中に見つけたもの",
+      "target": "What We Found While Shopping",
+      "status": "translated",
+      "source_hash": 1832155008
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_07_00",
+      "source": "仲間との交流",
+      "target": "Time with Friends",
+      "status": "translated",
+      "source_hash": 3277645329
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_08_00",
+      "source": "刺激し合う関係",
+      "target": "Pushing Each Other Further",
+      "status": "translated",
+      "source_hash": 1303806251
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_09_00",
+      "source": "みんなでゲーム！",
+      "target": "Games with Everyone!",
+      "status": "translated",
+      "source_hash": 3822981306
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_10_00",
+      "source": "新しい挑戦",
+      "target": "A New Challenge",
+      "status": "translated",
+      "source_hash": 1539450146
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_11_00",
+      "source": "仲間のためにできること",
+      "target": "What I Can Do for My Friends",
+      "status": "translated",
+      "source_hash": 4121605299
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_A_12_00",
+      "source": "みんなと一緒に",
+      "target": "Together with Everyone",
+      "status": "translated",
+      "source_hash": 3697410113
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_01",
+      "source": "ふれあい　歌への想い",
+      "target": "Interaction: Feelings About Singing",
+      "status": "translated",
+      "source_hash": 1309214890
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_02",
+      "source": "ふれあい　次のレッスンは？",
+      "target": "Interaction: What's the Next Lesson?",
+      "status": "translated",
+      "source_hash": 1555867460
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_03",
+      "source": "ふれあい　尊敬している人",
+      "target": "Interaction: Someone I Look Up To",
+      "status": "translated",
+      "source_hash": 3825254433
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_04",
+      "source": "ふれあい　オフは大切",
+      "target": "Interaction: Days Off Matter",
+      "status": "translated",
+      "source_hash": 2044197016
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_05",
+      "source": "ふれあい　アイドルに必要なこと",
+      "target": "Interaction: What an Idol Needs",
+      "status": "translated",
+      "source_hash": 3245055997
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_06",
+      "source": "ふれあい　おすすめのメニューは？",
+      "target": "Interaction: Any Recommendations?",
+      "status": "translated",
+      "source_hash": 3554553875
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_07",
+      "source": "ふれあい　どのゲームで遊ぼう？",
+      "target": "Interaction: Which Game Should We Play?",
+      "status": "translated",
+      "source_hash": 1801607030
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_B_20_08",
+      "source": "ふれあい　誰のモノマネ？",
+      "target": "Interaction: Whose Impression?",
+      "status": "translated",
+      "source_hash": 855721760
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0103_C_30_01",
+      "source": "ふれあい　出かけるなら？",
+      "target": "Interaction: Where Should We Go?",
+      "status": "translated",
+      "source_hash": 719048433
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_01_00",
+      "source": "ご褒美♪",
+      "target": "A Special Treat♪",
+      "status": "translated",
+      "source_hash": 3430788252
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_02_00",
+      "source": "ピカピカお掃除",
+      "target": "Sparkling Clean",
+      "status": "translated",
+      "source_hash": 3853850734
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_03_00",
+      "source": "今日の夕ご飯",
+      "target": "Tonight's Dinner",
+      "status": "translated",
+      "source_hash": 1272809983
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_04_00",
+      "source": "すごいところは？",
+      "target": "What Makes You Amazing?",
+      "status": "translated",
+      "source_hash": 3055841674
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_05_00",
+      "source": "『もやし栽培キット』",
+      "target": "\"Bean Sprout Growing Kit\"",
+      "status": "translated",
+      "source_hash": 407691291
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_06_00",
+      "source": "『せんぱい』を目指して",
+      "target": "Aiming to Be a \"Senpai\"",
+      "status": "translated",
+      "source_hash": 830756073
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_07_00",
+      "source": "突然の訪問",
+      "target": "An Unexpected Visit",
+      "status": "translated",
+      "source_hash": 2683094392
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_08_00",
+      "source": "みんなに差し入れ",
+      "target": "Treats for Everyone",
+      "status": "translated",
+      "source_hash": 285647426
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_09_00",
+      "source": "もっと『せんぱい』になるために",
+      "target": "To Become an Even Better \"Senpai\"",
+      "status": "translated",
+      "source_hash": 3211670483
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_10_00",
+      "source": "私にしか出来ないこと",
+      "target": "What Only I Can Do",
+      "status": "translated",
+      "source_hash": 124913227
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_11_00",
+      "source": "みんなでもやし祭り♪",
+      "target": "A Bean Sprout Festival for Everyone♪",
+      "status": "translated",
+      "source_hash": 2837092314
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_A_12_00",
+      "source": "私なりの『せんぱい』",
+      "target": "My Own Kind of \"Senpai\"",
+      "status": "translated",
+      "source_hash": 2161255208
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_01",
+      "source": "ふれあい　年下の気になるあの子",
+      "target": "Interaction: That Younger Girl on My Mind",
+      "status": "translated",
+      "source_hash": 314125251
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_02",
+      "source": "ふれあい　挑戦したいお仕事",
+      "target": "Interaction: A Job I Want to Try",
+      "status": "translated",
+      "source_hash": 820269
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_03",
+      "source": "ふれあい　夕飯のお買いもの",
+      "target": "Interaction: Shopping for Dinner",
+      "status": "translated",
+      "source_hash": 3098600264
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_04",
+      "source": "ふれあい　家族へのお土産",
+      "target": "Interaction: Souvenirs for the Family",
+      "status": "translated",
+      "source_hash": 627563505
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_05",
+      "source": "ふれあい　事務所のお掃除",
+      "target": "Interaction: Cleaning the Office",
+      "status": "translated",
+      "source_hash": 2648423572
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_06",
+      "source": "ふれあい　おすすめのメニューは？",
+      "target": "Interaction: Any Recommendations?",
+      "status": "translated",
+      "source_hash": 2406355834
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_07",
+      "source": "ふれあい　じゃんけんで勝負",
+      "target": "Interaction: Rock-Paper-Scissors Match",
+      "status": "translated",
+      "source_hash": 936539167
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_B_20_08",
+      "source": "ふれあい　誰のモノマネ？",
+      "target": "Interaction: Whose Impression?",
+      "status": "translated",
+      "source_hash": 1873896521
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0104_C_30_01",
+      "source": "ふれあい　出かけるなら？",
+      "target": "Interaction: Where Should We Go?",
+      "status": "translated",
+      "source_hash": 1986784664
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_01_00",
+      "source": "１年間の距離",
+      "target": "A Year's Distance",
+      "status": "translated",
+      "source_hash": 1494054921
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_02_00",
+      "source": "コラム『天使の小部屋』",
+      "target": "The \"Angel's Little Room\" Column",
+      "status": "translated",
+      "source_hash": 1892011259
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_03_00",
+      "source": "ダメダメな私",
+      "target": "Good-for-Nothing Me",
+      "status": "translated",
+      "source_hash": 3735903594
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_04_00",
+      "source": "マイスコップ、大捜索",
+      "target": "The Great Shovel Search",
+      "status": "translated",
+      "source_hash": 592749855
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_05_00",
+      "source": "ワンワン・パニック！",
+      "target": "Puppy Panic!",
+      "status": "translated",
+      "source_hash": 2369533070
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_06_00",
+      "source": "やっぱりダメダメな私……",
+      "target": "Sure Enough, I'm Still a Mess…",
+      "status": "translated",
+      "source_hash": 2767487100
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_07_00",
+      "source": "一人前になるため",
+      "target": "To Become a Real Idol",
+      "status": "translated",
+      "source_hash": 178000365
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_08_00",
+      "source": "みんながいるから",
+      "target": "Because Everyone Is Here",
+      "status": "translated",
+      "source_hash": 2222356183
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_09_00",
+      "source": "ふたりの王子様",
+      "target": "Our Two Princes",
+      "status": "translated",
+      "source_hash": 706668358
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_10_00",
+      "source": "コラムの危機",
+      "target": "A Crisis for the Column",
+      "status": "translated",
+      "source_hash": 2449658590
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_11_00",
+      "source": "ひとりじゃないから",
+      "target": "Because I'm Not Alone",
+      "status": "translated",
+      "source_hash": 1013597007
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_A_12_00",
+      "source": "届けたかった思い",
+      "target": "The Feelings I Wanted to Convey",
+      "status": "translated",
+      "source_hash": 363001789
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_01",
+      "source": "ふれあい　気になるあの子は……",
+      "target": "Interaction: That Girl on My Mind…",
+      "status": "translated",
+      "source_hash": 2278162262
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_02",
+      "source": "ふれあい　苦手を克服したい！",
+      "target": "Interaction: I Want to Overcome My Weakness!",
+      "status": "translated",
+      "source_hash": 2507952312
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_03",
+      "source": "ふれあい　トークを披露するなら",
+      "target": "Interaction: Showing Off My Talk Skills",
+      "status": "translated",
+      "source_hash": 767571933
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_04",
+      "source": "ふれあい　海外で暮らしたら？",
+      "target": "Interaction: What If We Lived Abroad?",
+      "status": "translated",
+      "source_hash": 2954301284
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_05",
+      "source": "ふれあい　今飲みたいもの",
+      "target": "Interaction: What I Want to Drink Right Now",
+      "status": "translated",
+      "source_hash": 145451009
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_06",
+      "source": "ふれあい　お好みの飲み物は？",
+      "target": "Interaction: What's Your Favorite Drink?",
+      "status": "translated",
+      "source_hash": 438224879
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_07",
+      "source": "ふれあい　どのゲームで遊ぼう？",
+      "target": "Interaction: Which Game Should We Play?",
+      "status": "translated",
+      "source_hash": 2728566922
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_B_20_08",
+      "source": "ふれあい　誰のモノマネ？",
+      "target": "Interaction: Whose Impression?",
+      "status": "translated",
+      "source_hash": 4206997724
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_C_30_01",
+      "source": "ふれあい　出かけるなら？",
+      "target": "Interaction: Where Should We Go?",
+      "status": "translated",
+      "source_hash": 3810212109
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0105_Z_01_00",
+      "source": "思い出の一冊",
+      "target": "A Book Full of Memories",
+      "status": "translated",
+      "source_hash": 1294157334
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_01_00",
+      "source": "かわいい？かっこいい？",
+      "target": "Cute? Or Cool?",
+      "status": "translated",
+      "source_hash": 1038943223
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_02_00",
+      "source": "アイドルとしての華",
+      "target": "An Idol's Flair",
+      "status": "translated",
+      "source_hash": 338016005
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_03_00",
+      "source": "お姫様になりたい！",
+      "target": "I Want to Be a Princess!",
+      "status": "translated",
+      "source_hash": 3125618324
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_04_00",
+      "source": "お似合いの衣装は？",
+      "target": "Which Costume Suits Me?",
+      "status": "translated",
+      "source_hash": 1203035873
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_05_00",
+      "source": "あれ、見てください！",
+      "target": "Hey, Look Over There!",
+      "status": "translated",
+      "source_hash": 3923529584
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_06_00",
+      "source": "これが女子会だ！",
+      "target": "This Is a Girls' Night!",
+      "status": "translated",
+      "source_hash": 3222600578
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_07_00",
+      "source": "『女の子』っぽくなりたいんです！",
+      "target": "I Want to Be More Like a \"Girl\"!",
+      "status": "translated",
+      "source_hash": 1853647379
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_08_00",
+      "source": "お姫様への一歩",
+      "target": "One Step Closer to Being a Princess",
+      "status": "translated",
+      "source_hash": 3767930153
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_09_00",
+      "source": "選ばれたのは……",
+      "target": "And the One Chosen Is…",
+      "status": "translated",
+      "source_hash": 1325309112
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_10_00",
+      "source": "やっぱり王子様",
+      "target": "A Prince After All",
+      "status": "translated",
+      "source_hash": 4142049568
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_11_00",
+      "source": "ヒロインは、誰？",
+      "target": "Who's the Heroine?",
+      "status": "translated",
+      "source_hash": 1485453489
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_11_01",
+      "source": "プリンセス",
+      "target": "Princess",
+      "status": "translated",
+      "source_hash": 3761659860
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_A_12_00",
+      "source": "エスコートは貴方に",
+      "target": "Allow Me to Escort You",
+      "status": "translated",
+      "source_hash": 1900186691
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_B_20_01",
+      "source": "ふれあい　苦手な『アレ』",
+      "target": "Interaction: That \"Thing\" I Struggle With",
+      "status": "translated",
+      "source_hash": 3811148968
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_B_20_02",
+      "source": "ふれあい　どんな洋服を着よう？",
+      "target": "Interaction: What Clothes Should I Wear?",
+      "status": "translated",
+      "source_hash": 4053543750
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_B_20_03",
+      "source": "ふれあい　見習いたいあの子",
+      "target": "Interaction: The Girl I Want to Emulate",
+      "status": "translated",
+      "source_hash": 1226853411
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_idolchr_0106_B_20_04",
+      "source": "ふれあい　一緒にトレーニング！",
+      "target": "Interaction: Let's Train Together!",
+      "status": "translated",
+      "source_hash": 3572987034
+    }
+  ]
+}

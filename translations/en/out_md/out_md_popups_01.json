@@ -1,0 +1,1288 @@
+{
+  "schema_version": 1,
+  "category": "out_md_popups_01",
+  "description": "Out_MD.locres [popups] part 1/2 (160 entries, 146 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_MENU_POP_UP_000",
+      "source": "コミュをスキップしますか？",
+      "target": "Skip this Commu?",
+      "status": "translated",
+      "source_hash": 810475853
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_MENU_POP_UP_001",
+      "source": "このコミュは、まだ観ていません",
+      "target": "You haven't watched this Commu yet.",
+      "status": "translated",
+      "source_hash": 2297595432
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_000",
+      "source": "「スターリットシーズン」大会ルールに関して",
+      "target": "About the Starlit Season Tournament Rules",
+      "status": "translated",
+      "source_hash": 2276977173
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_001",
+      "source": "審査は毎月行われます。\r\nその基準となる目標を運営本部より送らせていただきます。",
+      "target": "Judging takes place every month.\r\nThe committee will send you the goals to meet.",
+      "status": "translated",
+      "source_hash": 1057721712
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_002",
+      "source": "月次目標",
+      "target": "Monthly Goal",
+      "status": "translated",
+      "source_hash": 767435422
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_003",
+      "source": "スターリットオーダー",
+      "target": "Starlit Order",
+      "status": "translated",
+      "source_hash": 2499954171
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_004",
+      "source": "獲得ファン人数",
+      "target": "Fans Gained",
+      "status": "translated",
+      "source_hash": 148208962
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_005",
+      "source": "期日",
+      "target": "Deadline",
+      "status": "translated",
+      "source_hash": 2959677991
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_006",
+      "source": "毎月設定される「獲得ファン人数」を「期日」までに達成してください。\r\n未達成の場合は、翌月に進むことは出来ません。",
+      "target": "Reach the monthly Fans Gained target by the deadline.\r\nIf you fail, you cannot advance to the next month.",
+      "status": "translated",
+      "source_hash": 2732373449
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_007",
+      "source": "スターリットシーズン運営本部",
+      "target": "Starlit Season Organizing Committee",
+      "status": "translated",
+      "source_hash": 442553004
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_008",
+      "source": "「スターリットシーズン」選考方法①",
+      "target": "Starlit Season Selection Method 1",
+      "status": "translated",
+      "source_hash": 1107542778
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_009",
+      "source": "「スターリットシーズン」選考方法②",
+      "target": "Starlit Season Selection Method 2",
+      "status": "translated",
+      "source_hash": 4206863775
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_010",
+      "source": "「スターリットシーズン」選考方法③",
+      "target": "Starlit Season Selection Method 3",
+      "status": "translated",
+      "source_hash": 1260251787
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_011",
+      "source": "大会運営主催の選考ステージは４つ。",
+      "target": "There are four official Selection Stages.",
+      "status": "translated",
+      "source_hash": 4087451118
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_012",
+      "source": "最終",
+      "target": "Final",
+      "status": "translated",
+      "source_hash": 3776193024
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_013",
+      "source": "選考",
+      "target": "Stage",
+      "status": "translated",
+      "source_hash": 1504200037
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_014",
+      "source": "12月開催",
+      "target": "In December",
+      "status": "translated",
+      "source_hash": 3296689628
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_015",
+      "source": "クリスタルウィンター",
+      "target": "Crystal Winter",
+      "status": "translated",
+      "source_hash": 2093161145
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_016",
+      "source": "11月開催",
+      "target": "In November",
+      "status": "translated",
+      "source_hash": 1853273431
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_017",
+      "source": "最終選考会",
+      "target": "Final Selection",
+      "status": "translated",
+      "source_hash": 3603616306
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_018",
+      "source": "10月開催",
+      "target": "In October",
+      "status": "translated",
+      "source_hash": 2393490020
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_019",
+      "source": "ハロウィンオータム",
+      "target": "Halloween Autumn",
+      "status": "translated",
+      "source_hash": 907388161
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_020",
+      "source": "7月開催",
+      "target": "In July",
+      "status": "translated",
+      "source_hash": 3314740584
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_021",
+      "source": "サマードルフィン",
+      "target": "Summer Dolphin",
+      "status": "translated",
+      "source_hash": 2100201997
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_022",
+      "source": "4月開催",
+      "target": "In April",
+      "status": "translated",
+      "source_hash": 1872438755
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_023",
+      "source": "スプリングナイト",
+      "target": "Spring Night",
+      "status": "translated",
+      "source_hash": 3609674374
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_024",
+      "source": "選考ステージを通過すると、翌月へと進むことができます。",
+      "target": "Pass a Selection Stage to advance to the next month.",
+      "status": "translated",
+      "source_hash": 1257273919
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_025",
+      "source": "４つの選考ステージに出演するためには\r\n『スターリットオーダー』をクリアしてください。",
+      "target": "To perform in the four Selection Stages,\r\nclear the Starlit Order.",
+      "status": "translated",
+      "source_hash": 4065074522
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_026",
+      "source": "選考ステージ",
+      "target": "Selection Stage",
+      "status": "translated",
+      "source_hash": 3774460596
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_027",
+      "source": "次月へ",
+      "target": "To Next Month",
+      "status": "translated",
+      "source_hash": 1480971729
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_028",
+      "source": "クリア",
+      "target": "Clear",
+      "status": "translated",
+      "source_hash": 2540935
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_029",
+      "source": "月末の手前",
+      "target": "Just Before Month-End",
+      "status": "translated",
+      "source_hash": 3097141986
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_030",
+      "source": "月末",
+      "target": "Month-End",
+      "status": "translated",
+      "source_hash": 154725878
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_031",
+      "source": "月末の手前に設定された「期日」までに「獲得ファン人数」を達成してください。",
+      "target": "Reach the Fans Gained goal by the deadline before month-end.",
+      "status": "translated",
+      "source_hash": 2978253459
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_032",
+      "source": "選考ステージの無い月は、",
+      "target": "In months with no Selection Stage,",
+      "status": "translated",
+      "source_hash": 2737907069
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_033",
+      "source": "月末ステージ",
+      "target": "Month-End Stage",
+      "status": "translated",
+      "source_hash": 462242328
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_034",
+      "source": "『月末ステージ』は各ユニット自ら選択する、より多くのファンを獲得するためのステージです。\r\n月末の手前に設定された「期日」 までに「獲得ファン人数」を達成してください。",
+      "target": "The Month-End Stage is chosen by each unit to win even more fans.\r\nReach the Fans Gained goal by the deadline before month-end.",
+      "status": "translated",
+      "source_hash": 2254076577
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_035",
+      "source": "「スターリットシーズン」に参加する皆様へ",
+      "target": "To All Starlit Season Participants",
+      "status": "translated",
+      "source_hash": 1055268292
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_036",
+      "source": "『スターリットシーズン』は４つの季節を越える大会です。",
+      "target": "Starlit Season is a tournament spanning four seasons.",
+      "status": "translated",
+      "source_hash": 743682602
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_037",
+      "source": "季節を通し、多くのファンを獲得して\r\n11月の『最終選考会』通過を目指してください。",
+      "target": "Gain fans throughout the seasons,\r\nand aim to pass November's Final Selection.",
+      "status": "translated",
+      "source_hash": 2498745679
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_038",
+      "source": "アイドルユニットの頂点が決定する場、\r\n『スターリットドーム』にてお待ちしております。",
+      "target": "We await you at the Starlit Dome,\r\nwhere the top idol unit will be crowned.",
+      "status": "translated",
+      "source_hash": 3431777561
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_039",
+      "source": "プロデューサー心得",
+      "target": "Producer's Tips",
+      "status": "translated",
+      "source_hash": 1949344380
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_040",
+      "source": "成　功\r\nの秘訣",
+      "target": "Key to\r\nSuccess",
+      "status": "translated",
+      "source_hash": 66970863
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_041",
+      "source": "ファン人数を増やしていくこと",
+      "target": "Growing your fan count",
+      "status": "translated",
+      "source_hash": 3141632906
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_042",
+      "source": "営業やステージなど、\r\n日々の活動でファンを魅了することで\r\nファン人数は増えていく",
+      "target": "Through Work, Stages, and daily\r\nactivities that captivate fans,\r\nyour fan count will grow.",
+      "status": "translated",
+      "source_hash": 2851351652
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_043",
+      "source": "心得①『ステージ』",
+      "target": "Tip 1: Stage",
+      "status": "translated",
+      "source_hash": 289950465
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_044",
+      "source": "『ステージ』はファン人数を大きく増やしていく活動",
+      "target": "Stages let you greatly grow your fan count.",
+      "status": "translated",
+      "source_hash": 2359260088
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_045",
+      "source": "『ステージ』を成功に導くのはアイドルのパフォーマンス",
+      "target": "Your idols' performance is the key to Stage success.",
+      "status": "translated",
+      "source_hash": 874714333
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_046",
+      "source": "心得②『レッスン』",
+      "target": "Tip 2: Lesson",
+      "status": "translated",
+      "source_hash": 647412531
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_047",
+      "source": "『レッスン』はアイドルのパフォーマンスを成長させていく活動",
+      "target": "Lessons improve your idols' performance.",
+      "status": "translated",
+      "source_hash": 2653609046
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_048",
+      "source": "『レッスン』を受け『ステージ』に出演するには『マニー』が必要",
+      "target": "You need Money to take Lessons and perform on Stages.",
+      "status": "translated",
+      "source_hash": 3326725120
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_049",
+      "source": "心得③『営業』",
+      "target": "Tip 3: Work",
+      "status": "translated",
+      "source_hash": 2130029413
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_050",
+      "source": "『営業』は『マニー』を受け取ることが出来る活動",
+      "target": "Work is an activity that earns you Money.",
+      "status": "translated",
+      "source_hash": 3478643825
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_051",
+      "source": "『マニー』は、サポートアイテム・衣装購入など様々なことに使用",
+      "target": "Money can be used for support items, costumes, and more.",
+      "status": "translated",
+      "source_hash": 2011923220
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_052",
+      "source": "アイドルを育てることで、ファンは増えていく。\r\nそのためにはマニーが大切",
+      "target": "Raise your idols to win more fans—\r\nand Money is essential for that.",
+      "status": "translated",
+      "source_hash": 1700670714
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_053",
+      "source": "＋α",
+      "target": "＋α",
+      "status": "translated",
+      "source_hash": 3722595231
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_054",
+      "source": "アイドルを育てるためには、\r\n自分も成長していこう",
+      "target": "To raise your idols,\r\nyou need to grow yourself, too.",
+      "status": "translated",
+      "source_hash": 1077244710
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_055",
+      "source": "さまざまな活動のなかで、\r\nプロデューサーとしての経験値を積み\r\nプロデューサーLvをあげていくことが力になる",
+      "target": "Through all kinds of activities, gain\r\nexperience as a Producer and raise your\r\nProducer Lv to grow stronger.",
+      "status": "translated",
+      "source_hash": 4169733187
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_056",
+      "source": "プロジェクトルミナスに役立てていこう",
+      "target": "Put that strength to work for Project LUMINOUS.",
+      "status": "translated",
+      "source_hash": 3929848749
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_100",
+      "source": "全てを通過したアイドルユニットが、「クリスタルウィンター」の舞台へ。",
+      "target": "Units that clear them all head to the Crystal Winter stage.",
+      "status": "translated",
+      "source_hash": 470984314
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_101",
+      "source": "そして12月に開催される『クリスタルウィンター』では\r\n選ばれた2組が頂点を競うこととなります。",
+      "target": "At Crystal Winter, held in December,\r\ntwo chosen units will vie for the top spot.",
+      "status": "translated",
+      "source_hash": 2762916127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_102",
+      "source": "独自のステージ活動で",
+      "target": "Through your unit's own Stage activities,",
+      "status": "translated",
+      "source_hash": 3055251185
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_103",
+      "source": "『スターリットオーダー』をクリアしてください。",
+      "target": "Clear the Starlit Order.",
+      "status": "translated",
+      "source_hash": 245827988
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "COMMU_ORDER_UI_104",
+      "source": "通過",
+      "target": "Pass",
+      "status": "translated",
+      "source_hash": 2473603373
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_01_001",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 2348926656
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_01_002",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 2662623534
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_01_003",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 638062155
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_01_004",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3151967986
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_02_001",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 598248202
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_02_002",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 823993572
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_02_003",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 2309047169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_02_004",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 343309112
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_03_001",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1188016204
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_03_002",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1417289634
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_03_003",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3972430023
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_AUTO_FLAVOR_03_004",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1896956030
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_COOLTIMETEXT",
+      "source": "レッスン可能まであと{0}日",
+      "target": "Lessons available in {0} day(s)",
+      "status": "translated",
+      "source_hash": 1598537935
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_001",
+      "source": "音程と肺活量を鍛える発声！\r\n難易度BEGINNERのレッスン",
+      "target": "Vocal drills for pitch & breath!\r\nBEGINNER Lesson",
+      "status": "translated",
+      "source_hash": 1166948169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_002",
+      "source": "音程と肺活量を鍛える発声！\r\n難易度REGULARのレッスン",
+      "target": "Vocal drills for pitch & breath!\r\nREGULAR Lesson",
+      "status": "translated",
+      "source_hash": 1463523495
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_003",
+      "source": "音程と肺活量を鍛える発声！\r\n難易度EXPERTのレッスン",
+      "target": "Vocal drills for pitch & breath!\r\nEXPERT Lesson",
+      "status": "translated",
+      "source_hash": 4018667458
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_004",
+      "source": "音程と肺活量を鍛える発声！\r\n難易度MASTERのレッスン",
+      "target": "Vocal drills for pitch & breath!\r\nMASTER Lesson",
+      "status": "translated",
+      "source_hash": 1917896571
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_005",
+      "source": "リズムに合わせてダンス！\r\n難易度BEGINNERのレッスン",
+      "target": "Dance to the rhythm!\r\nBEGINNER Lesson",
+      "status": "translated",
+      "source_hash": 3404505118
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_006",
+      "source": "リズムに合わせてダンス！\r\n難易度REGULARのレッスン",
+      "target": "Dance to the rhythm!\r\nREGULAR Lesson",
+      "status": "translated",
+      "source_hash": 3629715440
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_007",
+      "source": "リズムに合わせてダンス！\r\n難易度EXPERTのレッスン",
+      "target": "Dance to the rhythm!\r\nEXPERT Lesson",
+      "status": "translated",
+      "source_hash": 1625647253
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_008",
+      "source": "リズムに合わせてダンス！\r\n難易度MASTERのレッスン",
+      "target": "Dance to the rhythm!\r\nMASTER Lesson",
+      "status": "translated",
+      "source_hash": 948336835
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_009",
+      "source": "指示にそってポーズと表情を！\r\n難易度BEGINNERのレッスン",
+      "target": "Strike poses & expressions!\r\nBEGINNER Lesson",
+      "status": "translated",
+      "source_hash": 2151292838
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_010",
+      "source": "指示にそってポーズと表情を！\r\n難易度REGULARのレッスン",
+      "target": "Strike poses & expressions!\r\nREGULAR Lesson",
+      "status": "translated",
+      "source_hash": 832065714
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_011",
+      "source": "指示にそってポーズと表情を！\r\n難易度EXPERTのレッスン",
+      "target": "Strike poses & expressions!\r\nEXPERT Lesson",
+      "status": "translated",
+      "source_hash": 2300852183
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_01_012",
+      "source": "指示にそってポーズと表情を！\r\n難易度MASTERのレッスン",
+      "target": "Strike poses & expressions!\r\nMASTER Lesson",
+      "status": "translated",
+      "source_hash": 2610010169
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_001",
+      "source": "アイドルの自主性にお任せ！\r\n難易度BEGINNERのレッスン",
+      "target": "Let the idols take the lead!\r\nBEGINNER Lesson",
+      "status": "translated",
+      "source_hash": 3928455811
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_002",
+      "source": "アイドルの自主性にお任せ！\r\n難易度REGULARのレッスン",
+      "target": "Let the idols take the lead!\r\nREGULAR Lesson",
+      "status": "translated",
+      "source_hash": 4170372461
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_003",
+      "source": "アイドルの自主性にお任せ！\r\n難易度EXPERTのレッスン",
+      "target": "Let the idols take the lead!\r\nEXPERT Lesson",
+      "status": "translated",
+      "source_hash": 1076802056
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_004",
+      "source": "アイドルの自主性にお任せ！\r\n難易度MASTERのレッスン",
+      "target": "Let the idols take the lead!\r\nMASTER Lesson",
+      "status": "translated",
+      "source_hash": 3724118705
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_005",
+      "source": "アイドルの自主性にお任せ！\r\n難易度BEGINNERのレッスン",
+      "target": "Let the idols take the lead!\r\nBEGINNER Lesson",
+      "status": "translated",
+      "source_hash": 1699081684
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_006",
+      "source": "アイドルの自主性にお任せ！\r\n難易度REGULARのレッスン",
+      "target": "Let the idols take the lead!\r\nREGULAR Lesson",
+      "status": "translated",
+      "source_hash": 2012234298
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_007",
+      "source": "アイドルの自主性にお任せ！\r\n難易度EXPERTのレッスン",
+      "target": "Let the idols take the lead!\r\nEXPERT Lesson",
+      "status": "translated",
+      "source_hash": 3477874015
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_008",
+      "source": "アイドルの自主性にお任せ！\r\n難易度MASTERのレッスン",
+      "target": "Let the idols take the lead!\r\nMASTER Lesson",
+      "status": "translated",
+      "source_hash": 2536453385
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_009",
+      "source": "アイドルの自主性にお任せ！\r\n難易度BEGINNERのレッスン",
+      "target": "Let the idols take the lead!\r\nBEGINNER Lesson",
+      "status": "translated",
+      "source_hash": 798184044
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_010",
+      "source": "アイドルの自主性にお任せ！\r\n難易度REGULARのレッスン",
+      "target": "Let the idols take the lead!\r\nREGULAR Lesson",
+      "status": "translated",
+      "source_hash": 2654018936
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_011",
+      "source": "アイドルの自主性にお任せ！\r\n難易度EXPERTのレッスン",
+      "target": "Let the idols take the lead!\r\nEXPERT Lesson",
+      "status": "translated",
+      "source_hash": 646806045
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_FLAVOR_02_012",
+      "source": "アイドルの自主性にお任せ！\r\n難易度MASTERのレッスン",
+      "target": "Let the idols take the lead!\r\nMASTER Lesson",
+      "status": "translated",
+      "source_hash": 876140019
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_MUSIC_ERROR",
+      "source": "レッスンでは５人用楽曲以外は選択できません",
+      "target": "Lessons only allow songs for five idols.",
+      "status": "translated",
+      "source_hash": 334106356
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_POPUP_000",
+      "source": "難易度：REGULARが開放されました",
+      "target": "Difficulty: REGULAR unlocked",
+      "status": "translated",
+      "source_hash": 1915262306
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_POPUP_001",
+      "source": "難易度：EXPERTが開放されました",
+      "target": "Difficulty: EXPERT unlocked",
+      "status": "translated",
+      "source_hash": 3398758919
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_POPUP_002",
+      "source": "難易度：MASTERが開放されました",
+      "target": "Difficulty: MASTER unlocked",
+      "status": "translated",
+      "source_hash": 3626065385
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_POPUP_003",
+      "source": "難易度：REGULAR（オートレッスン）が\r\n開放されました",
+      "target": "Difficulty: REGULAR (Auto Lesson)\r\nunlocked",
+      "status": "translated",
+      "source_hash": 1620916876
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_POPUP_004",
+      "source": "難易度：EXPERT（オートレッスン）が\r\n開放されました",
+      "target": "Difficulty: EXPERT (Auto Lesson)\r\nunlocked",
+      "status": "translated",
+      "source_hash": 4249485877
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_POPUP_005",
+      "source": "難易度：MASTER（オートレッスン）が\r\n開放されました",
+      "target": "Difficulty: MASTER (Auto Lesson)\r\nunlocked",
+      "status": "translated",
+      "source_hash": 1173775696
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_001",
+      "source": "Vo.レッスン",
+      "target": "Vo. Lesson",
+      "status": "translated",
+      "source_hash": 1515394117
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_002",
+      "source": "Vo.レッスン",
+      "target": "Vo. Lesson",
+      "status": "translated",
+      "source_hash": 1223080875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_003",
+      "source": "Vo.レッスン",
+      "target": "Vo. Lesson",
+      "status": "translated",
+      "source_hash": 4032486606
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_004",
+      "source": "Vo.レッスン",
+      "target": "Vo. Lesson",
+      "status": "translated",
+      "source_hash": 1838015607
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_005",
+      "source": "Da.レッスン",
+      "target": "Da. Lesson",
+      "status": "translated",
+      "source_hash": 3576791826
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_006",
+      "source": "Da.レッスン",
+      "target": "Da. Lesson",
+      "status": "translated",
+      "source_hash": 3347328252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_007",
+      "source": "Da.レッスン",
+      "target": "Da. Lesson",
+      "status": "translated",
+      "source_hash": 2134395801
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_008",
+      "source": "Da.レッスン",
+      "target": "Da. Lesson",
+      "status": "translated",
+      "source_hash": 660298703
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_009",
+      "source": "Vi.レッスン",
+      "target": "Vi. Lesson",
+      "status": "translated",
+      "source_hash": 2682731690
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_010",
+      "source": "Vi.レッスン",
+      "target": "Vi. Lesson",
+      "status": "translated",
+      "source_hash": 776303550
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_011",
+      "source": "Vi.レッスン",
+      "target": "Vi. Lesson",
+      "status": "translated",
+      "source_hash": 2532906203
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LESSON_TITLE_012",
+      "source": "Vi.レッスン",
+      "target": "Vi. Lesson",
+      "status": "translated",
+      "source_hash": 2219621173
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_MENU_POP_UP_000",
+      "source": "フリータイムを『<pop_G>スキップ</>』しますか？\r\n\r\nスキップすると、\r\nアイドルの親愛度や絆Lvはアップしません\r\n　\r\n<col_Vo>絆Lvがアップしないと、ステージ活動での</>\r\n<col_Vo>思い出アピールの使用回数が増えず、</>\r\n<col_Vo>ステージのクリアが難しくなってしまいます</>",
+      "target": "<pop_G>Skip</> Free Time?\r\n\r\nIf you skip,\r\nyour idols' Affection and Kizuna Lv won't increase.\r\n　\r\n<col_Vo>Without raising Kizuna Lv, you won't gain</>\r\n<col_Vo>more Memory Appeal uses for Stages,</>\r\n<col_Vo>making them harder to clear.</>",
+      "status": "translated",
+      "source_hash": 4168621172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_MENU_POP_UP_001",
+      "source": "フリータイムを『<pop_G>スキップ</>』しますか？\r\n\r\nスキップすると、\r\n関係者の信頼Lvはアップしません\r\n\r\n<col_Vo>信頼Lvがアップしないと、</>\r\n<col_Vo>プロデューサーがＰスキルを習得できず、</>\r\n<col_Vo>各プロデュース活動成果への＋効果が得られません</>",
+      "target": "<pop_G>Skip</> Free Time?\r\n\r\nIf you skip,\r\nyour associates' Trust Lv won't increase.\r\n\r\n<col_Vo>Without raising Trust Lv, as Producer</>\r\n<col_Vo>you can't learn P Skills or gain bonus</>\r\n<col_Vo>effects on your Produce activity results.</>",
+      "status": "translated",
+      "source_hash": 1086618385
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_MENU_POP_UP_002",
+      "source": "これ以上、絆Lvは上がりません。\r\nそれでも会いに行きますか？",
+      "target": "Kizuna Lv cannot go any higher.\r\nGo meet them anyway?",
+      "status": "translated",
+      "source_hash": 1383191807
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_MENU_POP_UP_003",
+      "source": "『<pop_G>玲音・詩花・亜夜</>』の３名に対し、\r\nプロデュース協力活動ができるようになりました！",
+      "target": "Produce Support for <pop_G>Leon, Shika, and Aya</>\r\nis now available!",
+      "status": "translated",
+      "source_hash": 3939349402
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_ONSEN_001",
+      "source": "咲耶たち",
+      "target": "Sakuya and friends",
+      "status": "translated",
+      "source_hash": 1150752944
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_ONSEN_002",
+      "source": "春香たち",
+      "target": "Haruka and friends",
+      "status": "translated",
+      "source_hash": 1445115742
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_ONSEN_003",
+      "source": "菜々たち",
+      "target": "Nana and friends",
+      "status": "translated",
+      "source_hash": 4003385403
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_ONSEN_004",
+      "source": "未来たち",
+      "target": "Mirai and friends",
+      "status": "translated",
+      "source_hash": 1934223490
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_001",
+      "source": "ラッキーオーラ",
+      "target": "Lucky Aura",
+      "status": "translated",
+      "source_hash": 729286524
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_002",
+      "source": "ヴィーナスヒロイン",
+      "target": "Venus Heroine",
+      "status": "translated",
+      "source_hash": 969779346
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_003",
+      "source": "喫茶店",
+      "target": "Cafe",
+      "status": "translated",
+      "source_hash": 2171719671
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_004",
+      "source": "洋菓子店",
+      "target": "Pastry Shop",
+      "status": "translated",
+      "source_hash": 480704334
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_005",
+      "source": "グラウンド",
+      "target": "Sports Field",
+      "status": "translated",
+      "source_hash": 2753204267
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_006",
+      "source": "路地裏",
+      "target": "Back Alley",
+      "status": "translated",
+      "source_hash": 3064938437
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_007",
+      "source": "ゲームセンター",
+      "target": "Game Center",
+      "status": "translated",
+      "source_hash": 236148896
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_008",
+      "source": "ユニゾンアカデミー",
+      "target": "Unison Academy",
+      "status": "translated",
+      "source_hash": 1450199286
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_009",
+      "source": "UP & DOWN",
+      "target": "UP & DOWN",
+      "status": "translated",
+      "source_hash": 4006358931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_010",
+      "source": "ナイトラウンジ",
+      "target": "Night Lounge",
+      "status": "translated",
+      "source_hash": 1601069191
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_011",
+      "source": "TV局",
+      "target": "TV Station",
+      "status": "translated",
+      "source_hash": 3889301474
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_012",
+      "source": "トライアルゲート",
+      "target": "Trial Gate",
+      "status": "translated",
+      "source_hash": 4117211148
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_014",
+      "source": "ロウリュ・サウナ",
+      "target": "Loyly Sauna",
+      "status": "translated",
+      "source_hash": 3490510800
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_015",
+      "source": "ティーハウス",
+      "target": "Tea House",
+      "status": "translated",
+      "source_hash": 1756401845
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_016",
+      "source": "川原",
+      "target": "Riverbank",
+      "status": "translated",
+      "source_hash": 2047164251
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_017",
+      "source": "商店街",
+      "target": "Shopping District",
+      "status": "translated",
+      "source_hash": 3266926654
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_018",
+      "source": "ラジオ局",
+      "target": "Radio Station",
+      "status": "translated",
+      "source_hash": 2597996648
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_019",
+      "source": "ショッピングモール",
+      "target": "Shopping Mall",
+      "status": "translated",
+      "source_hash": 577122061
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_020",
+      "source": "噴水公園",
+      "target": "Fountain Park",
+      "status": "translated",
+      "source_hash": 3521210212
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_021",
+      "source": "レストラン",
+      "target": "Restaurant",
+      "status": "translated",
+      "source_hash": 1767702529
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_022",
+      "source": "スクランブル交差点",
+      "target": "Scramble Crossing",
+      "status": "translated",
+      "source_hash": 2078846959
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_023",
+      "source": "ふれあい公園",
+      "target": "Community Park",
+      "status": "translated",
+      "source_hash": 3277113482
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_025",
+      "source": "神社",
+      "target": "Shrine",
+      "status": "translated",
+      "source_hash": 3862927190
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_026",
+      "source": "ルミナス事務所",
+      "target": "LUMINOUS Office",
+      "status": "translated",
+      "source_hash": 4102699192
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_027",
+      "source": "海辺のレッスン場",
+      "target": "Seaside Lesson Studio",
+      "status": "translated",
+      "source_hash": 1278631901
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_028",
+      "source": "765プロ事務所",
+      "target": "765Pro Office",
+      "status": "translated",
+      "source_hash": 341135243
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_029",
+      "source": "都内のレッスン場",
+      "target": "Tokyo Lesson Studio",
+      "status": "translated",
+      "source_hash": 2900961518
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_030",
+      "source": "繁華街",
+      "target": "Downtown",
+      "status": "translated",
+      "source_hash": 491481082
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_031",
+      "source": "メインストリート",
+      "target": "Main Street",
+      "status": "translated",
+      "source_hash": 2784428191
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_032",
+      "source": "都内の駅前",
+      "target": "Tokyo Station Front",
+      "status": "translated",
+      "source_hash": 3074600817
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_033",
+      "source": "湾岸シティ",
+      "target": "Bay City",
+      "status": "translated",
+      "source_hash": 268355604
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_034",
+      "source": "都内近郊",
+      "target": "Greater Tokyo",
+      "status": "translated",
+      "source_hash": 2452222125
+    }
+  ]
+}

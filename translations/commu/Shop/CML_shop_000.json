@@ -1,0 +1,887 @@
+{
+  "schema_version": 1,
+  "category": "commu_shop_cml_shop_000",
+  "description": "Extracted from UE4 Commu DataTable CML_shop_000 (98 rows).",
+  "entries": [
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_001",
+      "source": "いらっしゃいませ～！\n癒しを求めるあなたへ『ラッキーオーラ』です♪",
+      "target": "Welcome～! This is Lucky Aura,\nfor all your soothing needs♪",
+      "status": "translated",
+      "source_hash": 3177986273,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_002",
+      "source": "あ、初めてのお客さんですね！\nでは、簡単にご説明させていただきま～す！",
+      "target": "Oh, a first-time customer!\nLet me give you a quick rundown～!",
+      "status": "translated",
+      "source_hash": 1480841613,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_003",
+      "source": "当店は心と体への癒しをメインとした、\n多くの商品を取り揃えております♪",
+      "target": "Our shop carries a wide range of goods\nfocused on soothing both mind and body♪",
+      "status": "translated",
+      "source_hash": 2311145516,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_004",
+      "source": "リラックスする事で、いつも以上に力が出ちゃう！\nな～んて事もあるようです！！",
+      "target": "When you relax, you can bring out more strength\nthan ever! Or so they say!!",
+      "status": "translated",
+      "source_hash": 1199738375,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_005",
+      "source": "お試しということで、今日は特別に、\nこちらをプレゼントしちゃいますね！",
+      "target": "As a little trial, I'll give you this\nas a special gift today!",
+      "status": "translated",
+      "source_hash": 2870636191,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_006",
+      "source": "そうそう、こちらもどうぞ～！\n当店のメンバーズカードです♪",
+      "target": "Oh, right—here, take this too～!\nIt's our shop's Member's Card♪",
+      "status": "translated",
+      "source_hash": 110819221,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_007",
+      "source": "『<pop_G>ラッキーオーラのメンバーズカード</>』を入手した！",
+      "target": "Obtained the \"<pop_G>Lucky Aura Member's Card</>\"!",
+      "status": "translated",
+      "source_hash": 3271338001
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_008",
+      "source": "お買い物をして頂くと特典が付きますので、\nぜひご利用くださいね♪",
+      "target": "Shopping with us earns you special perks,\nso please make good use of it♪",
+      "status": "translated",
+      "source_hash": 3753748431,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0000_009",
+      "source": "さ～て、今日はどのような商品をお探しです？",
+      "target": "Now then, what sort of item\nare you looking for today?",
+      "status": "translated",
+      "source_hash": 1478662277,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0001_001",
+      "source": "いらっしゃいませ～！\nどうぞお手にとってご覧ください♪",
+      "target": "Welcome～!\nFeel free to browse and take a look♪",
+      "status": "translated",
+      "source_hash": 3352087223,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0002_001",
+      "source": "あ、いらっしゃいませ～！\nいつもご来店ありがとうございます♪",
+      "target": "Oh, welcome～!\nThank you as always for stopping by♪",
+      "status": "translated",
+      "source_hash": 3053121321,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0100_001",
+      "source": "ありがとうございました～！\nまたのご利用をお待ちしております♪",
+      "target": "Thank you very much～!\nWe look forward to seeing you again♪",
+      "status": "translated",
+      "source_hash": 1112373325,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0101_001",
+      "source": "ありがとうございました～！\nお気をつけてお帰りくださいね♪",
+      "target": "Thank you very much～!\nPlease take care on your way home♪",
+      "status": "translated",
+      "source_hash": 3992150685,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0200_001",
+      "source": "おめでとうございま～す！　\nメンバーズクラスが上がりましたよ♪",
+      "target": "Congratulations～!\nYour Member's Class has gone up♪",
+      "status": "translated",
+      "source_hash": 2444433996,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0201_001",
+      "source": "これからも、どんどんよろしくお願いします！\nそれでは、またのご来店お待ちしておりま～す♪",
+      "target": "We hope to keep seeing lots of you!\nWe'll be waiting for your next visit～♪",
+      "status": "translated",
+      "source_hash": 3284268177,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0210_001",
+      "source": "こ、これは……おめでどうございま～す！！\nメンバーズカードのクラスが最高になりましたよ♪",
+      "target": "W-Whoa… Congratulations～!! Your\nMember's Card has reached the highest class♪",
+      "status": "translated",
+      "source_hash": 1860857031,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0211_001",
+      "source": "いつも当店をご利用いただき、\n本当に、本当にありがとうございます！！",
+      "target": "Thank you so, so much for always\nshopping with us!!",
+      "status": "translated",
+      "source_hash": 3662563742,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0211_002",
+      "source": "これからも、いっぱいよろしくお願いしますね！\nそれでは、またのご来店お待ちしておりま～す♪",
+      "target": "We're counting on your continued support!\nWe'll be waiting for your next visit～♪",
+      "status": "translated",
+      "source_hash": 178298276,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Healing_0300_001",
+      "source": "新しい商品を入荷しましたよ～！\nどうぞお手にとってご覧ください♪",
+      "target": "We just got some new items in stock～!\nFeel free to browse and take a look♪",
+      "status": "translated",
+      "source_hash": 1039193353,
+      "speaker": "安楽木 ユミ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0000_001",
+      "source": "おお？　ブラザーよく来たなぁ！\nウチは『ＵＰ & ＤＯＷＮ』だ！！",
+      "target": "Oh? Glad you dropped by, Bro!\nWelcome to \"UP & DOWN\"!!",
+      "status": "translated",
+      "source_hash": 2016444021,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0000_002",
+      "source": "色んな珍しい物を取り扱ってるぜぇ！？\nどれも他じゃ扱ってないような一級品だ！！",
+      "target": "Got all sorts of rare goods, y'know!?\nTop-shelf stuff you won't find anywhere else!!",
+      "status": "translated",
+      "source_hash": 1890554190,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0000_004",
+      "source": "よし、今日はブラザーの初来店ってことで、\nこいつをやろう！",
+      "target": "Alright, since it's your first visit, Bro,\ntake this on the house!",
+      "status": "translated",
+      "source_hash": 1207064801,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0000_005",
+      "source": "それと、こいつはウチのカードだ！",
+      "target": "And here—this is my shop's card!",
+      "status": "translated",
+      "source_hash": 2205167218,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0000_006",
+      "source": "『<pop_G>ＵＰ & DOWNのメンバーズカード</>』を入手した！",
+      "target": "Obtained the \"<pop_G>UP & DOWN Member's Card</>\"!",
+      "status": "translated",
+      "source_hash": 1866045330
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0000_007",
+      "source": "ウチの商品を買っていくと、\nそのうち特典が付くぜ！",
+      "target": "Keep buying stuff from my place,\nand you'll unlock perks before long!",
+      "status": "translated",
+      "source_hash": 3728196506,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0000_008",
+      "source": "それじゃあ、思う存分買っていってくれよなぁ！",
+      "target": "Well then, buy as much as your heart desires!",
+      "status": "translated",
+      "source_hash": 2214705191,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0001_001",
+      "source": "ブラザー、よく来たな！\n思う存分買っていってくれよなぁ！！",
+      "target": "Bro, good to see ya!\nBuy as much as your heart desires!!",
+      "status": "translated",
+      "source_hash": 2248142133,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0002_001",
+      "source": "おう、ブラザー！\n買ってけドロボー！！",
+      "target": "Yo, Bro!\nCome buy somethin', ya bandit!!",
+      "status": "translated",
+      "source_hash": 922997398,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0100_001",
+      "source": "おう、毎度ありぃ！",
+      "target": "Yeah, much obliged!",
+      "status": "translated",
+      "source_hash": 3071678322,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0101_001",
+      "source": "ええっ、もう帰んのかよ！？\nまぁいい、また来いよなぁ！！",
+      "target": "Whaat, leavin' already!?\nEh, alright—come back soon!!",
+      "status": "translated",
+      "source_hash": 1818453314,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0200_001",
+      "source": "おっ、ブラザーのクラスが上がったぜぇ！",
+      "target": "Oh! Your class just went up, Bro!",
+      "status": "translated",
+      "source_hash": 3981920919,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0201_001",
+      "source": "これからも、じゃんじゃん買ってくれよなぁ！",
+      "target": "Keep buyin' up a storm from me!",
+      "status": "translated",
+      "source_hash": 2083778563,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0210_001",
+      "source": "ブラザー！　ちょっと待ちなぁ！\n今日でアンタのクラスがＭＡＸになったぜぇ！",
+      "target": "Bro! Hold up a sec!\nYour class just hit MAX today!!",
+      "status": "translated",
+      "source_hash": 9382950,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0211_001",
+      "source": "ヒューッ！　やるじゃあねえか！\n今後ともウチをよろしく頼むぜぇ！！",
+      "target": "Whew! Look at you go!\nI'm countin' on your business from here on out!!",
+      "status": "translated",
+      "source_hash": 66454416,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_0300_001",
+      "source": "おう、新しい商品を仕入れたぜぇ！\nだから、じゃんじゃん買っていってくれよなぁ！！",
+      "target": "Yo, I just stocked some brand-new goods!\nSo go ahead and buy up a storm!!",
+      "status": "translated",
+      "source_hash": 4077747332,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1000_001",
+      "source": "よお、アンタか。\n元気そうじゃねえか",
+      "target": "Hey, it's you.\nLookin' pretty lively today.",
+      "status": "translated",
+      "source_hash": 4161492172,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1000_002",
+      "source": "あれ、今日はなんだか、\nいつもと雰囲気が違いますね？",
+      "target": "Huh? You seem to have a different vibe\ntoday than usual.",
+      "status": "translated",
+      "source_hash": 1130878849,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1000_003",
+      "source": "ん、そうか？\nまあそういう日なんだよ、今日は",
+      "target": "Hmm, you think so?\nWell, it's just one of those days.",
+      "status": "translated",
+      "source_hash": 1280651001,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1000_004",
+      "source": "こういう日には、値段を変えるのがルールでな。\nさぁ、今日は何を買っていくんだ？",
+      "target": "My rule on days like this is to switch up\nprices. So, what'll you be buying today?",
+      "status": "translated",
+      "source_hash": 97876086,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1001_001",
+      "source": "よお、よく来たな。\n今日は何を買っていくんだ？",
+      "target": "Hey, welcome.\nWhat are you buying today?",
+      "status": "translated",
+      "source_hash": 3687995935,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1002_001",
+      "source": "よお、元気そうで何よりだ。\n今日は何を買っていくんだ？",
+      "target": "Hey, glad to see you're doing well.\nWhat are you buying today?",
+      "status": "translated",
+      "source_hash": 3384561532,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1100_001",
+      "source": "毎度あり",
+      "target": "Much obliged.",
+      "status": "translated",
+      "source_hash": 4196888890,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1101_001",
+      "source": "もう帰るのか？\nじゃ、気をつけてな！",
+      "target": "Heading out already?\nAlright, take care out there!",
+      "status": "translated",
+      "source_hash": 3646296764,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1200_001",
+      "source": "おう、さっきの買い物で\nアンタのクラスが上がったぜ！",
+      "target": "Hey, that purchase just bumped\nyour class up a notch!",
+      "status": "translated",
+      "source_hash": 2176783120,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1201_0001",
+      "source": "また買いに来てくれよ",
+      "target": "Come back and shop again sometime.",
+      "status": "translated",
+      "source_hash": 2845497944,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1210_0001",
+      "source": "すげぇな！　さっきの買い物で\nクラスがＭＡＸになったぜ！",
+      "target": "Whoa, nice! That last purchase\nbrought your class to MAX!",
+      "status": "translated",
+      "source_hash": 3393503678,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1211_0001",
+      "source": "ヒュッー！　ブラザーのおかげで、\n一気にテンションが上がったぜぇ！！",
+      "target": "Whew! Thanks to you, Bro,\nmy mood just shot straight through the roof!!",
+      "status": "translated",
+      "source_hash": 3890561895,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1211_0002",
+      "source": "これからもよろしく頼むぜぇ！！",
+      "target": "Keep bringin' your business my way!!",
+      "status": "translated",
+      "source_hash": 3745085696,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_1300_0001",
+      "source": "お、ちょうどいいところに来たな。\n新しい商品が入ったらから、要チェックだぜ！",
+      "target": "Oh, good timing. New items just\narrived, so be sure to check 'em out!",
+      "status": "translated",
+      "source_hash": 120572158,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2000_0001",
+      "source": "よう……",
+      "target": "Hey…",
+      "status": "translated",
+      "source_hash": 3044418940,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2000_0002",
+      "source": "あ、あの……どうかされたんですか？\nなんだか元気が無いようですが？",
+      "target": "U-Um… Is something the matter?\nYou seem a little down today…",
+      "status": "translated",
+      "source_hash": 2367269499,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2000_0003",
+      "source": "今日はテンションが上がらねえんだ……。\n……こういう日は値段を変えるに限る……",
+      "target": "Just can't get my spirits up today… On days\nlike this, changing prices is the only way…",
+      "status": "translated",
+      "source_hash": 3835106336,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2000_0004",
+      "source": "で……なんか買っていくか？",
+      "target": "So… gonna buy anything?",
+      "status": "translated",
+      "source_hash": 1982199127,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2001_0001",
+      "source": "ああ……なんか買ってくか？",
+      "target": "Yeah… gonna buy something?",
+      "status": "translated",
+      "source_hash": 64939378,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2002_0001",
+      "source": "ああ……今日はどうする？",
+      "target": "Yeah… what'll it be today?",
+      "status": "translated",
+      "source_hash": 1304710842,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2100_0001",
+      "source": "毎度……",
+      "target": "Thanks…",
+      "status": "translated",
+      "source_hash": 3536012920,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2101_0001",
+      "source": "また来いよ……",
+      "target": "Come again…",
+      "status": "translated",
+      "source_hash": 2207367553,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2200_0001",
+      "source": "今日の買い物で、クラスが上がったぞ……",
+      "target": "Today's purchase raised your class…",
+      "status": "translated",
+      "source_hash": 1992566274,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2201_0001",
+      "source": "また買いに来い……",
+      "target": "Come buy more later…",
+      "status": "translated",
+      "source_hash": 1950706822,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2210_0001",
+      "source": "今日でクラスがＭＡＸになったぞ……",
+      "target": "Your class hit MAX today…",
+      "status": "translated",
+      "source_hash": 1426487004,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2211_0001",
+      "source": "ヒュッー！　ブラザーのおかげで、\n一気にテンションが上がったぜぇ！！",
+      "target": "Whew! Thanks to you, Bro,\nmy mood just shot straight through the roof!!",
+      "status": "translated",
+      "source_hash": 3890561895,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2211_0002",
+      "source": "これからもよろしく頼むぜぇ！！",
+      "target": "Keep bringin' your business my way!!",
+      "status": "translated",
+      "source_hash": 3745085696,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Duo_2300_0001",
+      "source": "新しい商品を入荷したぞ……\nで……なんか買ってくか？",
+      "target": "Got some new items in stock…\nSo… gonna buy anything?",
+      "status": "translated",
+      "source_hash": 494372178,
+      "speaker": "Mr.木間暮"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0000_001",
+      "source": "いらっしゃいませ。\n初めてのお客様でございますね？",
+      "target": "Welcome.\nIs this your first time visiting us?",
+      "status": "translated",
+      "source_hash": 1420310,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0000_002",
+      "source": "当方は『ヴィーナスヒロイン』と申します。\n主に服飾のオーダーメイドをお受け致しております",
+      "target": "We are Venus Heroine.\nWe specialize in custom-made apparel and attire.",
+      "status": "translated",
+      "source_hash": 163315651,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0000_003",
+      "source": "どうぞよろしくお願い致します。\nそれでは、本日はどういったご依頼でしょうか？",
+      "target": "It is a pleasure to serve you. Now then,\nwhat sort of request brings you here today?",
+      "status": "translated",
+      "source_hash": 2136889403,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0001_001",
+      "source": "いらっしゃいませ。\n本日はどういったご依頼でしょうか？",
+      "target": "Welcome.\nWhat sort of request brings you here today?",
+      "status": "translated",
+      "source_hash": 93016514,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0002_001",
+      "source": "いらっしゃいませ。\nお客様のご依頼頂いた品が完成致しました",
+      "target": "Welcome.\nThe item you commissioned has been completed.",
+      "status": "translated",
+      "source_hash": 3005805185,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0002_002",
+      "source": "のちほど、お客様のもとへお届け致します。\nそれでは、本日はどういったご依頼でしょうか？",
+      "target": "We will deliver it to you shortly. Now then,\nwhat sort of request brings you here today?",
+      "status": "translated",
+      "source_hash": 198251407,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0003_001",
+      "source": "いらっしゃいませ。\n本日はお客様に、大事なお知らせがございます",
+      "target": "Welcome.\nToday, we have an important notice for you.",
+      "status": "translated",
+      "source_hash": 1438408535,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0003_002",
+      "source": "現在、クリスマスや年末年始に向けて\n様々なご依頼が殺到しております",
+      "target": "We are currently receiving a surge of orders\nfor Christmas and the year-end holidays.",
+      "status": "translated",
+      "source_hash": 2528343028,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0003_003",
+      "source": "そのため、ご依頼をお受けできるのは\n『12/19』までとなりますので、ご了承下さい",
+      "target": "As a result, we can only accept new orders\nuntil \"12/19.\" Thank you for understanding.",
+      "status": "translated",
+      "source_hash": 730268700,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0003_004",
+      "source": "それでは改めまして、いらっしゃいませ。\n本日はどういったご依頼でしょうか？",
+      "target": "Once again, welcome.\nWhat sort of request brings you here today?",
+      "status": "translated",
+      "source_hash": 299612975,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0100_001",
+      "source": "ありがとうございました。\nまたのお越し、心よりお待ちしております",
+      "target": "Thank you very much.\nWe sincerely look forward to your next visit.",
+      "status": "translated",
+      "source_hash": 2528108641,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0101_001",
+      "source": "いらっしゃいませ。\nあの……お客様、誠に申し訳ありません",
+      "target": "Welcome.\nUm… I am terribly sorry, dear customer.",
+      "status": "translated",
+      "source_hash": 3140971609,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0101_002",
+      "source": "現在、ご依頼頂ける品がございません。\nまたの機会によろしくお願い致します",
+      "target": "At the moment, there are no items available to\norder. Please check back with us another time.",
+      "status": "translated",
+      "source_hash": 1573111331,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0200_001",
+      "source": "いらっしゃいませ。\nこの度、新しい品のご提案を用意致しました",
+      "target": "Welcome. We have prepared a new\nselection of items for you.",
+      "status": "translated",
+      "source_hash": 2090319231,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Dress_0200_002",
+      "source": "ぜひご覧くださいませ。\nそれでは、本日はどういったご依頼でしょうか？",
+      "target": "Please do take a look. Now then, what\nsort of request brings you here today?",
+      "status": "translated",
+      "source_hash": 4125794102,
+      "speaker": "織田 芽衣"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Skill_0000_001",
+      "source": "あら～いらっしゃい！　アナタ初見さんね？\n『ユニゾンアカデミー』へようこそ～！",
+      "target": "Oh my～ Welcome! First time here, aren't you?\nWelcome to Unison Academy～!",
+      "status": "translated",
+      "source_hash": 203026226,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Skill_0000_002",
+      "source": "ここは、可愛いプリンセスちゃん達に、\nアピールの初歩を教えてあげてるの～！",
+      "target": "Here, I teach your darling little princesses\nthe ABCs of Appeals～!",
+      "status": "translated",
+      "source_hash": 1398807812,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Skill_0000_003",
+      "source": "さ、今日は何を教えて欲しいのかしらん？",
+      "target": "Now, what would you like me to teach today, hmm?",
+      "status": "translated",
+      "source_hash": 1041222398,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Skill_0001_001",
+      "source": "やだ～！　いらっしゃ～い！\n今日は何を教えて欲しいのかしらん？",
+      "target": "Oh, stop it～! Welco～me!\nWhat would you like me to teach today, hmm?",
+      "status": "translated",
+      "source_hash": 310737881,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Skill_0100_001",
+      "source": "あらやだ、もうお帰り？\nまたいつでも歓迎してあ・げ・る☆",
+      "target": "Oh my, leaving already?\nI'll gladly welcome you back a-ny-time☆",
+      "status": "translated",
+      "source_hash": 3624474810,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Skill_0300_001",
+      "source": "あら～、いいタイミングね！\n今日から、新しいアピールを教えてア・ゲ・ル☆",
+      "target": "Oh my～, what fabulous timing! Starting\ntoday, I'll teach you brand-new Appeals☆",
+      "status": "translated",
+      "source_hash": 629794770,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Skill_0300_002",
+      "source": "さぁ、今日は何を教えて欲しいのかしらん？",
+      "target": "Now then, what would you\nlike me to teach today, hmm?",
+      "status": "translated",
+      "source_hash": 836452793,
+      "speaker": "トゥインクル・巌"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0000_001",
+      "source": "Ｗｅｌｃｏｍｅ！\nここは『トライアルゲート』です！",
+      "target": "Welcome!\nThis is the Trial Gate!",
+      "status": "translated",
+      "source_hash": 2386014751,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0000_002",
+      "source": "Ｏｈ、初めて来たんですね！\nそれでは軽く、レクチャーしちゃいます！",
+      "target": "Oh, your first time here, huh!\nLet me give you a quick rundown on how it works!",
+      "status": "translated",
+      "source_hash": 694059817,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0000_003",
+      "source": "ここは特別なステージにＴｒｙできます！\nクリアすると、貴重な報酬をあげちゃいます！",
+      "target": "Here, you can TRY special stages! Clear them,\nand I'll hook you up with rare rewards!",
+      "status": "translated",
+      "source_hash": 101315502,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0000_004",
+      "source": "Ａｈ、『チケット』は持ってますか？\nＴｒｙするならチケットでよろしくです！",
+      "target": "Ah, do you have a Ticket on you?\nYou'll need one if you wanna TRY!",
+      "status": "translated",
+      "source_hash": 1084008294,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0000_005",
+      "source": "さぁ、今日はどのステージにＴｒｙしちゃいますか？",
+      "target": "Now then, which stage will you TRY today?",
+      "status": "translated",
+      "source_hash": 1498619079,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0001_001",
+      "source": "Ｗｅｌｃｏｍｅ！\nさぁ、今日はどのステージにＴｒｙしちゃいますか？",
+      "target": "Welcome!\nNow then, which stage will you TRY today?",
+      "status": "translated",
+      "source_hash": 3412674569,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0100_001",
+      "source": "Ｔｈａｎｋ Ｙｏｕ！\nまたいつでもＴｒｙしちゃってくださいね～！",
+      "target": "Thank You!\nCome back and TRY again anytime～!",
+      "status": "translated",
+      "source_hash": 298610148,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0200_001",
+      "source": "それでは、Ｉｔ'ｓ Ｓｈｏｗｔｉｍｅ！",
+      "target": "Well then—It's Showtime!",
+      "status": "translated",
+      "source_hash": 1991154342,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0201_001",
+      "source": "Ｙｅａｈ！！！！！！！\nさぁ、もっとＴｒｙしちゃいますか？",
+      "target": "Yeah!!!!!!!\nCome on, ready to TRY even more?",
+      "status": "translated",
+      "source_hash": 2183680025,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0300_001",
+      "source": "Ｗｅｌｃｏｍｅ！\n今回からステージをＰｌｕｓ！",
+      "target": "Welcome!\nWe've got brand-new Plus stages in the lineup!",
+      "status": "translated",
+      "source_hash": 3940216089,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Trial_0300_002",
+      "source": "より高みにＳｔｅｐ Ｕｐ！\nさぁ、今日はどのステージにＴｒｙしちゃいますか？",
+      "target": "Time to Step Up to greater heights!\nNow then, which stage will you TRY today?",
+      "status": "translated",
+      "source_hash": 551749720,
+      "speaker": "将太・イムラ"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Diamant_0000_001",
+      "source": "ヨウコソ",
+      "target": "Welcome.",
+      "status": "translated",
+      "source_hash": 2994423965,
+      "speaker": "？？？"
+    },
+    {
+      "namespace": "CML_shop_000",
+      "key": "Diamant_0100_001",
+      "source": "マタ、オコシクダサイ",
+      "target": "Please come again.",
+      "status": "translated",
+      "source_hash": 3248053114,
+      "speaker": "？？？"
+    }
+  ]
+}

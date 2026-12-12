@@ -1,0 +1,1216 @@
+{
+  "schema_version": 1,
+  "category": "out_ui_06",
+  "description": "Out-of-Stage Menus & Office UI part 6/6 (V_SYS_0101_0053_00 .. WORK_TYPE_001) from Out_UI.locres.",
+  "locres_target": "Out_UI",
+  "entries": [
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0101_0053_00",
+      "source": "えへへ♪",
+      "target": "Ehehe♪",
+      "status": "translated",
+      "source_hash": 774147567
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0102_0048_00",
+      "source": "わぁ～☆",
+      "target": "Waa～☆",
+      "status": "translated",
+      "source_hash": 1970857706
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0102_0049_00",
+      "source": "ミキ、二人一緒ならこれからも頑張れるの！\r\nだから、ミキから目を離さないでね、ハニー☆",
+      "target": "Miki can keep doing her best as long as the two of us are together!\r\nSo don't take your eyes off Miki, Honey☆",
+      "status": "translated",
+      "source_hash": 3675289467
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0102_0052_00",
+      "source": "すごいの！",
+      "target": "Amazing!",
+      "status": "translated",
+      "source_hash": 3836503936
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0102_0053_00",
+      "source": "あはっ☆",
+      "target": "Ahaha☆",
+      "status": "translated",
+      "source_hash": 1254422033
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0103_0048_00",
+      "source": "嬉しいです",
+      "target": "I'm so happy.",
+      "status": "translated",
+      "source_hash": 3758633599
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0103_0049_00",
+      "source": "沢山の助言をいただき、感謝しています。\r\n今後も、どうかよろしくお願いします！",
+      "target": "Thank you so much for all the advice you've given me.\r\nPlease keep guiding me from here on, too!",
+      "status": "translated",
+      "source_hash": 1314956270
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0103_0052_00",
+      "source": "凄いですね",
+      "target": "That's impressive.",
+      "status": "translated",
+      "source_hash": 1910289173
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0103_0053_00",
+      "source": "ふふ……",
+      "target": "Fufu…",
+      "status": "translated",
+      "source_hash": 3753124484
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0104_0048_00",
+      "source": "わぁい！",
+      "target": "Yay!",
+      "status": "translated",
+      "source_hash": 3166179606
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0104_0049_00",
+      "source": "私、プロデューサーがいたから頑張れましたっ！\r\nだから、これからもよろしくお願いしまーすっ！",
+      "target": "I could only give it my all because you were there, Producer!\r\nLet's keep doing our best together!",
+      "status": "translated",
+      "source_hash": 315654279
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0104_0052_00",
+      "source": "すごいですー！",
+      "target": "Amazing!",
+      "status": "translated",
+      "source_hash": 762089596
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0104_0053_00",
+      "source": "うっうー！",
+      "target": "Woohoo!",
+      "status": "translated",
+      "source_hash": 2198077933
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0105_0048_00",
+      "source": "わぁ……♪",
+      "target": "Waa…♪",
+      "status": "translated",
+      "source_hash": 701023619
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0105_0049_00",
+      "source": "ダメダメな私を見捨てないでいてくれたから……\r\nこれからは、私にもお返し、させて欲しいですぅ",
+      "target": "You never gave up on clumsy little me…\r\nSo from now on, please let me repay the favor!",
+      "status": "translated",
+      "source_hash": 2275431442
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0105_0052_00",
+      "source": "すごいですぅ！",
+      "target": "Amazing!",
+      "status": "translated",
+      "source_hash": 3088860393
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0105_0053_00",
+      "source": "えへへっ",
+      "target": "Ehehe!",
+      "status": "translated",
+      "source_hash": 376755576
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0106_0048_00",
+      "source": "わぁー！",
+      "target": "Waaah!",
+      "status": "translated",
+      "source_hash": 1294515837
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0106_0049_00",
+      "source": "色々ワガママに付き合ってくれて、嬉しかったです！\r\nこれからも頑張りますから、傍で見ていて下さいね！",
+      "target": "Thanks for putting up with all my whims!\r\nI'll keep doing my best, so please stay right by my side!",
+      "status": "translated",
+      "source_hash": 3812634604
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0106_0052_00",
+      "source": "凄いです！",
+      "target": "Incredible!",
+      "status": "translated",
+      "source_hash": 3707518743
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0106_0053_00",
+      "source": "へへっ！",
+      "target": "Hehe!",
+      "status": "translated",
+      "source_hash": 1922346630
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0107_0048_00",
+      "source": "わぉ！",
+      "target": "Whoa!",
+      "status": "translated",
+      "source_hash": 3629673192
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0107_0049_00",
+      "source": "やっぱり兄ちゃんと真美は、最高の相棒ですなあ！\r\nこれからも真美と、いーっぱい遊ぼうね！",
+      "target": "Nii-chan and Mami really are the best duo, aren't we!\r\nLet's keep playing together lots and lots!",
+      "status": "translated",
+      "source_hash": 1982921593
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0107_0052_00",
+      "source": "やるねー！",
+      "target": "Way to go!",
+      "status": "translated",
+      "source_hash": 1233972098
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0107_0053_00",
+      "source": "んっふっふー",
+      "target": "Mm, hehehe～",
+      "status": "translated",
+      "source_hash": 3890510355
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0108_0048_00",
+      "source": "まあ……",
+      "target": "My, my…",
+      "status": "translated",
+      "source_hash": 4098422959
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0108_0049_00",
+      "source": "プロデューサー、これまでの事、感謝しております\r\nこれからも、私を導いてくださいね……",
+      "target": "Producer, I am truly grateful for everything thus far.\r\nPlease continue to guide me onward…",
+      "status": "translated",
+      "source_hash": 1512073534
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0108_0052_00",
+      "source": "素晴らしいですね",
+      "target": "How splendid.",
+      "status": "translated",
+      "source_hash": 1704753605
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0108_0053_00",
+      "source": "ふふっ……",
+      "target": "Fufu…",
+      "status": "translated",
+      "source_hash": 3421825108
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0109_0048_00",
+      "source": "わぁ！",
+      "target": "Waa!",
+      "status": "translated",
+      "source_hash": 1631071290
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0109_0049_00",
+      "source": "自分、もっともっと上を目指していきたいぞ！\r\nだからこれからも自分のこと、見守っててよね！",
+      "target": "I wanna aim even higher from here!\r\nSo keep watching over me, okay!",
+      "status": "translated",
+      "source_hash": 3478175147
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0109_0052_00",
+      "source": "凄いぞー！",
+      "target": "Incredible!",
+      "status": "translated",
+      "source_hash": 4042042704
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0109_0053_00",
+      "source": "あははっ！",
+      "target": "Ahahaha!",
+      "status": "translated",
+      "source_hash": 1585724609
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0110_0048_00",
+      "source": "わぁ……",
+      "target": "Waa…",
+      "status": "translated",
+      "source_hash": 732748742
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0110_0049_00",
+      "source": "まぁ、そこそこ頑張ったことだし、感謝してあげる！\r\nまだまだアンタと二人で、これからも突き進むわよ！",
+      "target": "Well, you did try pretty hard, so I suppose I'll thank you!\r\nWe're not done yet—let's keep charging ahead together!",
+      "status": "translated",
+      "source_hash": 2244233815
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0110_0052_00",
+      "source": "やるじゃない！",
+      "target": "Not bad at all!",
+      "status": "translated",
+      "source_hash": 3128449708
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0110_0053_00",
+      "source": "にひひっ♪",
+      "target": "Nihihi♪",
+      "status": "translated",
+      "source_hash": 336644925
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0111_0048_00",
+      "source": "わぉ！",
+      "target": "Whoa!",
+      "status": "translated",
+      "source_hash": 3202092883
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0111_0049_00",
+      "source": "やっぱり兄ちゃんといると、毎日シゲキテキだね～！\r\nそんなわけでこれからもずっと、亜美と遊んでね☆",
+      "target": "Being with Nii-chan makes every day so exciting!\r\nSo keep playing with Ami forever and ever, okay?☆",
+      "status": "translated",
+      "source_hash": 280272578
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0111_0052_00",
+      "source": "すごいねー！",
+      "target": "Amazing, isn't it!",
+      "status": "translated",
+      "source_hash": 789089849
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0111_0053_00",
+      "source": "んっふっふー",
+      "target": "Mm, hehehe～",
+      "status": "translated",
+      "source_hash": 2170560424
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0112_0048_00",
+      "source": "まぁ～♪",
+      "target": "Mmm～♪",
+      "status": "translated",
+      "source_hash": 3661395117
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0112_0049_00",
+      "source": "プロデューサーさんのお陰で、とても充実しています\r\nこれからも色々な思い出、作りましょうね♪",
+      "target": "Thanks to you, Producer-san, every day feels so fulfilling.\r\nLet's keep making wonderful new memories together♪",
+      "status": "translated",
+      "source_hash": 1951720764
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0112_0052_00",
+      "source": "凄いですね～",
+      "target": "My, how wonderful～",
+      "status": "translated",
+      "source_hash": 1273558471
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0112_0053_00",
+      "source": "うふふっ♪",
+      "target": "Ufufu♪",
+      "status": "translated",
+      "source_hash": 3850396758
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0113_0048_00",
+      "source": "おぉ～",
+      "target": "Ooh～",
+      "status": "translated",
+      "source_hash": 1330421816
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0113_0049_00",
+      "source": "相変わらず、プロデュースの腕は落ちてませんね？\r\n今後も頼りにしてますからね、プロデューサー殿♪",
+      "target": "Your producing touch hasn't dulled one bit, has it?\r\nI'll keep counting on you, Producer♪",
+      "status": "translated",
+      "source_hash": 3777245609
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0113_0052_00",
+      "source": "凄いですね",
+      "target": "Impressive.",
+      "status": "translated",
+      "source_hash": 3734511954
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0113_0053_00",
+      "source": "ふふっ",
+      "target": "Fufu.",
+      "status": "translated",
+      "source_hash": 1894822083
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0201_0048_00",
+      "source": "わぁ……！",
+      "target": "Waa…!",
+      "status": "translated",
+      "source_hash": 1877005746
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0201_0049_00",
+      "source": "我が歩みは、まだ始まったばかり……\r\n悠久の時を、我と共に歩もうぞ！",
+      "target": "My journey has only just begun…\r\nWalk with me through the ages!",
+      "status": "translated",
+      "source_hash": 3246933027
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0201_0052_00",
+      "source": "このようなことが！",
+      "target": "Such a thing as this!",
+      "status": "translated",
+      "source_hash": 4264842456
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0201_0053_00",
+      "source": "ククク……",
+      "target": "Kukuku…",
+      "status": "translated",
+      "source_hash": 1348257097
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0202_0048_00",
+      "source": "おー",
+      "target": "Ooh",
+      "status": "translated",
+      "source_hash": 184593996
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0202_0049_00",
+      "source": "まぁ、結構いいパートナーだと思うよ、杏たち\r\nって訳でこれからも期待してるよ、プロデューサー♪",
+      "target": "Well, I'd say we make a pretty good team, you and Anzu.\r\nSo I'll be counting on you, Producer♪",
+      "status": "translated",
+      "source_hash": 2775072733
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0202_0052_00",
+      "source": "やるじゃん？",
+      "target": "Not bad, huh?",
+      "status": "translated",
+      "source_hash": 2597596966
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0202_0053_00",
+      "source": "ふっふっふ",
+      "target": "Fufufu.",
+      "status": "translated",
+      "source_hash": 884784823
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0203_0048_00",
+      "source": "うん☆",
+      "target": "Mm-hmm☆",
+      "status": "translated",
+      "source_hash": 2658171609
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0203_0049_00",
+      "source": "こんなに良くしてくれて、ありがとねっ♪\r\nこれからもアタシから、目を離しちゃダメだかんね★",
+      "target": "Thanks for treating me so well♪\r\nDon't you dare take your eyes off me, got it?★",
+      "status": "translated",
+      "source_hash": 806939464
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0203_0052_00",
+      "source": "すごいじゃん！",
+      "target": "Awesome, right?!",
+      "status": "translated",
+      "source_hash": 262470579
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0203_0053_00",
+      "source": "あはは♪",
+      "target": "Ahaha♪",
+      "status": "translated",
+      "source_hash": 2714528290
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0204_0048_00",
+      "source": "うっきゃー☆",
+      "target": "Wheee☆",
+      "status": "translated",
+      "source_hash": 3267385776
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0204_0049_00",
+      "source": "Ｐちゃんといると、きらりとーってもはぴはぴ♪\r\nこの先も、Ｐちゃんとアイドルがんばゆ☆",
+      "target": "Being with P-chan makes Kirari suuuper happy-happy♪\r\nI'll keep doing my best as an idol with P-chan☆",
+      "status": "translated",
+      "source_hash": 1823000609
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0204_0052_00",
+      "source": "すごいすごぉーい！",
+      "target": "Amazing, amaziiing!",
+      "status": "translated",
+      "source_hash": 1393875162
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0204_0053_00",
+      "source": "えへへ♪",
+      "target": "Ehehe♪",
+      "status": "translated",
+      "source_hash": 4252780875
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0205_0048_00",
+      "source": "わぁー！",
+      "target": "Waaah!",
+      "status": "translated",
+      "source_hash": 1471188261
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0205_0049_00",
+      "source": "ナナをこんなにも立派にしてくれて……うぅ……！\r\nこれからもナナ、一緒に頑張りますからっ！",
+      "target": "You helped Nana become such a wonderful idol… sniff…!\r\nNana will keep giving it her all right beside you!",
+      "status": "translated",
+      "source_hash": 4191689908
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0205_0052_00",
+      "source": "凄いですね！",
+      "target": "That's amazing!",
+      "status": "translated",
+      "source_hash": 3328445519
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0205_0053_00",
+      "source": "えへへ",
+      "target": "Ehehe.",
+      "status": "translated",
+      "source_hash": 1745657310
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0206_0048_00",
+      "source": "まぁ……",
+      "target": "My, my…",
+      "status": "translated",
+      "source_hash": 860944091
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0206_0049_00",
+      "source": "貴方となら、どこまでも飛んでいける気がするんです\r\n私をこの先へと、連れて行ってくださいね？",
+      "target": "With you by my side, I feel like I can fly anywhere.\r\nKeep taking me onward from here, won't you?",
+      "status": "translated",
+      "source_hash": 2637719370
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0206_0052_00",
+      "source": "凄いですね",
+      "target": "How impressive.",
+      "status": "translated",
+      "source_hash": 2726590385
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0206_0053_00",
+      "source": "ふふっ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 216852000
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0301_0048_00",
+      "source": "わぁー！",
+      "target": "Waaah!",
+      "status": "translated",
+      "source_hash": 1170795984
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0301_0049_00",
+      "source": "これまで支えてくれて、ありがとうございます！\r\n私の成長、これからも見ていてくださいね！",
+      "target": "Thank you for supporting me all this time!\r\nPlease keep watching me grow!",
+      "status": "translated",
+      "source_hash": 3953163329
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0301_0052_00",
+      "source": "すごいですね！",
+      "target": "That's awesome!",
+      "status": "translated",
+      "source_hash": 3558632634
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0301_0053_00",
+      "source": "でへへ～♪",
+      "target": "Ehehe～♪",
+      "status": "translated",
+      "source_hash": 2054487339
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0302_0048_00",
+      "source": "感心しました……",
+      "target": "I'm impressed…",
+      "status": "translated",
+      "source_hash": 556308014
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0302_0049_00",
+      "source": "私を認めてくれて、ありがとうございました。\r\n私も、その想いに応えるべく、精進します！",
+      "target": "Thank you for believing in me.\r\nI'll keep striving my hardest to live up to your expectations!",
+      "status": "translated",
+      "source_hash": 2403338175
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0302_0052_00",
+      "source": "凄いですね",
+      "target": "That's impressive.",
+      "status": "translated",
+      "source_hash": 2969311044
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0302_0053_00",
+      "source": "ふふっ",
+      "target": "Fufu.",
+      "status": "translated",
+      "source_hash": 513050325
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0303_0048_00",
+      "source": "わ～い♪",
+      "target": "Yay♪",
+      "status": "translated",
+      "source_hash": 3025683131
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0303_0049_00",
+      "source": "これからもわたしと、ずっと一緒にいて下さいね♪\r\nまずは……デートとか！　ダメぇ？",
+      "target": "Please stay with me forever, okay♪\r\nFirst up… how about a date! No?",
+      "status": "translated",
+      "source_hash": 439407402
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0303_0052_00",
+      "source": "すごいですねー☆",
+      "target": "So awesome～☆",
+      "status": "translated",
+      "source_hash": 629982161
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0303_0053_00",
+      "source": "えへへ♪",
+      "target": "Ehehe♪",
+      "status": "translated",
+      "source_hash": 2346996288
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0304_0048_00",
+      "source": "わぁ……",
+      "target": "Waa…",
+      "status": "translated",
+      "source_hash": 3907543506
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0304_0049_00",
+      "source": "いつも、その……いや、ちゃんと言わんと……\r\nうちを見てくれて、あ、あんやとっ！",
+      "target": "Always, um… no, I have to say it properly…\r\nFor watching over me… th-thank you!",
+      "status": "translated",
+      "source_hash": 1182855235
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0304_0052_00",
+      "source": "な、中々ですね",
+      "target": "W-Well, not bad at all.",
+      "status": "translated",
+      "source_hash": 2034032824
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0304_0053_00",
+      "source": "……ふふっ！",
+      "target": "…Fufu!",
+      "status": "translated",
+      "source_hash": 3612635433
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0305_0048_00",
+      "source": "まぁ♪",
+      "target": "Mmm♪",
+      "status": "translated",
+      "source_hash": 2107159879
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0305_0049_00",
+      "source": "プロデューサーさんのお陰で、ここまで来れました♪\r\nですから、この先も、見守っていてくださいね……",
+      "target": "Thanks to you, Producer-san, I've made it this far♪\r\nPlease keep watching over me from here on, too…",
+      "status": "translated",
+      "source_hash": 3555730646
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0305_0052_00",
+      "source": "すごい……！",
+      "target": "Incredible…!",
+      "status": "translated",
+      "source_hash": 3964417069
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0305_0053_00",
+      "source": "うふふ♪",
+      "target": "Ufufu♪",
+      "status": "translated",
+      "source_hash": 1109697980
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0306_0048_00",
+      "source": "わぁ……！",
+      "target": "Waa…!",
+      "status": "translated",
+      "source_hash": 427347641
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0306_0049_00",
+      "source": "私をしっかりと育ててくれて、ありがとうございます\r\nこれからも、一緒に頑張っていきましょうね",
+      "target": "Thank you for guiding my growth so carefully.\r\nLet's keep giving it our all together!",
+      "status": "translated",
+      "source_hash": 3071303464
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0306_0052_00",
+      "source": "凄いです！",
+      "target": "Incredible!",
+      "status": "translated",
+      "source_hash": 2292994003
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0306_0053_00",
+      "source": "ふふっ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 650436162
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0401_0048_00",
+      "source": "わぁ……！",
+      "target": "Waa…!",
+      "status": "translated",
+      "source_hash": 2467316990
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0401_0049_00",
+      "source": "甜花、今まで、いっぱい楽しかったから……\r\nこれからも、甜花と一緒に居てほしい、な……♪",
+      "target": "Tenka's had so much fun with you…\r\nPlease stay by Tenka's side from now on, too…♪",
+      "status": "translated",
+      "source_hash": 1031329135
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0401_0052_00",
+      "source": "す、すごい……！",
+      "target": "A-Amazing…!",
+      "status": "translated",
+      "source_hash": 46450068
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0401_0053_00",
+      "source": "にへへ……",
+      "target": "Nihehe…",
+      "status": "translated",
+      "source_hash": 2896974853
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0402_0048_00",
+      "source": "おぉ……",
+      "target": "Ooh…",
+      "status": "translated",
+      "source_hash": 4159717120
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0402_0049_00",
+      "source": "アナタの力で私はここまでたどり着けた気がするよ\r\nもっと高い景色も、一緒に見たいものだね",
+      "target": "I feel it's thanks to your strength that I've come this far.\r\nLet us gaze upon even higher horizons together.",
+      "status": "translated",
+      "source_hash": 1503178385
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0402_0052_00",
+      "source": "凄いね！",
+      "target": "Magnificent!",
+      "status": "translated",
+      "source_hash": 1713684074
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0402_0053_00",
+      "source": "フフッ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 3360436219
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0403_0048_00",
+      "source": "わぁっ！",
+      "target": "Waaah!",
+      "status": "translated",
+      "source_hash": 1652616085
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0403_0049_00",
+      "source": "プロデューサーさん、いつもありがとうございます！\r\nこれからも一緒に戦ってください！",
+      "target": "Producer-san, thank you as always!\r\nPlease keep fighting alongside me!",
+      "status": "translated",
+      "source_hash": 3437787652
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0403_0052_00",
+      "source": "スゴいですっ！",
+      "target": "Amazing!",
+      "status": "translated",
+      "source_hash": 4082395903
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0403_0053_00",
+      "source": "えへへっ",
+      "target": "Ehehe!",
+      "status": "translated",
+      "source_hash": 1564277614
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0404_0048_00",
+      "source": "わぁー☆",
+      "target": "Waaah☆",
+      "status": "translated",
+      "source_hash": 1043384572
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0404_0049_00",
+      "source": "甘奈のこと、大事にしてくれてありがと！\r\nこれからもずーっと、よろしくお願いします☆",
+      "target": "Thank you for always treasuring Amana!\r\nLet's keep going strong forever and ever☆",
+      "status": "translated",
+      "source_hash": 2421709165
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0404_0052_00",
+      "source": "すごーい！",
+      "target": "So amazing!",
+      "status": "translated",
+      "source_hash": 2950973846
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0404_0053_00",
+      "source": "えへへ",
+      "target": "Ehehe.",
+      "status": "translated",
+      "source_hash": 26007559
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0405_0048_00",
+      "source": "はい……",
+      "target": "Yes…",
+      "status": "translated",
+      "source_hash": 2873105513
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0405_0049_00",
+      "source": "かけがえのない時を……\r\nプロデューサーさまと……これからも……",
+      "target": "These irreplaceable moments…\r\nWith Producer-sama… always…",
+      "status": "translated",
+      "source_hash": 86543864
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0405_0052_00",
+      "source": "僥倖でございます……",
+      "target": "How deeply fortunate…",
+      "status": "translated",
+      "source_hash": 982818051
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0405_0053_00",
+      "source": "……ふふ",
+      "target": "…Fufu.",
+      "status": "translated",
+      "source_hash": 2499546258
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0406_0048_00",
+      "source": "……ふーん",
+      "target": "…Hmmph.",
+      "status": "translated",
+      "source_hash": 3483395991
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0406_0049_00",
+      "source": "まぁ、そこそこ楽しめてたみたいなのでー\r\nこれからも……まみみの面倒見て下さいねー",
+      "target": "Well, I guess I had a pretty good time, so～\r\nKeep looking after Mamimi from now on, too, okay?",
+      "status": "translated",
+      "source_hash": 1640560134
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0406_0052_00",
+      "source": "すごいですねー",
+      "target": "Pretty amazing～",
+      "status": "translated",
+      "source_hash": 1584719613
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0406_0053_00",
+      "source": "ふふー",
+      "target": "Fufu～",
+      "status": "translated",
+      "source_hash": 4028397420
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0501_0048_00",
+      "source": "おぉ！",
+      "target": "Ooh!",
+      "status": "translated",
+      "source_hash": 3107486876
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0501_0049_00",
+      "source": "こんなに充実しているのは、キミの力なんだろうね\r\nこれからもアタシとキミの物語を、続けていこう！",
+      "target": "Everything feels this fulfilling because of your strength.\r\nLet's keep writing our story—yours and mine!",
+      "status": "translated",
+      "source_hash": 391179533
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0501_0052_00",
+      "source": "凄いな！",
+      "target": "Impressive!",
+      "status": "translated",
+      "source_hash": 686620150
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0501_0053_00",
+      "source": "フフッ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 2256825447
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0502_0048_00",
+      "source": "わぁ！",
+      "target": "Waa!",
+      "status": "translated",
+      "source_hash": 3721922402
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0502_0049_00",
+      "source": "いつも私のことを助けてくれて、ありがとう\r\nございます。これからも、よろしくお願いしますね♪",
+      "target": "Thank you for always helping me out.\r\nLet's keep working together from here on, too♪",
+      "status": "translated",
+      "source_hash": 1940952819
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0502_0052_00",
+      "source": "凄いですね♪",
+      "target": "How wonderful♪",
+      "status": "translated",
+      "source_hash": 1275889160
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0502_0053_00",
+      "source": "ふふ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 3798210457
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0601_0048_00",
+      "source": "わぁ♪",
+      "target": "Waa♪",
+      "status": "translated",
+      "source_hash": 3342873658
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0601_0049_00",
+      "source": "私をアイドルにしてくれて、ありがとうございます！\r\nこの先も私のプロデュース、していただけますか？",
+      "target": "Thank you for making me an idol!\r\nWill you continue to Produce me from here on?",
+      "status": "translated",
+      "source_hash": 1764271531
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0601_0052_00",
+      "source": "すごいです！",
+      "target": "Incredible!",
+      "status": "translated",
+      "source_hash": 1452586320
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0601_0053_00",
+      "source": "ふふっ♪",
+      "target": "Fufu♪",
+      "status": "translated",
+      "source_hash": 4177274049
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0602_0048_00",
+      "source": "ふ、ふーん",
+      "target": "Hm, hmmph.",
+      "status": "translated",
+      "source_hash": 2745192388
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0602_0049_00",
+      "source": "あなたにはいろいろ手助けしてもらったし……\r\n一応、感謝してるわ。これからも……よろしくね！",
+      "target": "You've helped me out plenty of times, so…\r\nI'm grateful, I guess. Keep it up from here on… okay?",
+      "status": "translated",
+      "source_hash": 231267925
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0602_0052_00",
+      "source": "そこそこやるわね！",
+      "target": "You're not half bad!",
+      "status": "translated",
+      "source_hash": 846515886
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "V_SYS_0602_0053_00",
+      "source": "……ふふっ♪",
+      "target": "…Fufu♪",
+      "status": "translated",
+      "source_hash": 2619105087
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_IMPOSSIBLE_001",
+      "source": "活動制限",
+      "target": "Activity Restricted",
+      "status": "translated",
+      "source_hash": 2343529417
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_001",
+      "source": "必要パラメータ合計値",
+      "target": "Total Required Parameters",
+      "status": "translated",
+      "source_hash": 4221713327
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_002",
+      "source": "条件",
+      "target": "Requirements",
+      "status": "translated",
+      "source_hash": 3910636609
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_003",
+      "source": "効果",
+      "target": "Effects",
+      "status": "translated",
+      "source_hash": 1370223396
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_004",
+      "source": "IDOL BONUS",
+      "target": "IDOL BONUS",
+      "status": "translated",
+      "source_hash": 3430730653
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_005",
+      "source": "指名条件",
+      "target": "Nomination Requirements",
+      "status": "translated",
+      "source_hash": 1958784248
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_006",
+      "source": "現在、行える営業がありません",
+      "target": "No work available right now.",
+      "status": "translated",
+      "source_hash": 1718944534
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_007",
+      "source": "活動条件",
+      "target": "Activity Requirements",
+      "status": "translated",
+      "source_hash": 3737740403
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_INFO_008",
+      "source": "オールメンバー活動日に可能",
+      "target": "Available on All-Member Days",
+      "status": "translated",
+      "source_hash": 2259317797
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_MEMBER_000",
+      "source": "自由選択5名",
+      "target": "Select Any 5",
+      "status": "translated",
+      "source_hash": 4217592382
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_TAB_003",
+      "source": "KIZUNA",
+      "target": "KIZUNA",
+      "status": "translated",
+      "source_hash": 2283900058
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_TEXT_000",
+      "source": "WORK SELECT",
+      "target": "WORK SELECT",
+      "status": "translated",
+      "source_hash": 4254980022
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_TYPE_000",
+      "source": "チーム",
+      "target": "Team",
+      "status": "translated",
+      "source_hash": 3122050599
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "WORK_TYPE_001",
+      "source": "指名",
+      "target": "Nomination",
+      "status": "translated",
+      "source_hash": 44749122
+    }
+  ]
+}

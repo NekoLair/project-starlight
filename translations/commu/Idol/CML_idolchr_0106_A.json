@@ -1,0 +1,5280 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idolchr_0106_a",
+  "description": "Extracted from UE4 Commu DataTable CML_idolchr_0106_A (586 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_001",
+      "source": "（真がトレーニングをしていると\n音無さんから聞いて、公園にやってきた）",
+      "target": "(Otonashi-san told me Makoto was training here,\nso I came by the park.)",
+      "status": "translated",
+      "source_hash": 3922167051,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_002",
+      "source": "ここが真のランニングコースだけど……\n姿が見えないな",
+      "target": "This is Makoto's running course, all right…\nbut I don't see her anywhere.",
+      "status": "translated",
+      "source_hash": 3516284105,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_003",
+      "source": "きゃーっ！　かっこいいっ！",
+      "target": "Eeeek! So cool!",
+      "status": "translated",
+      "source_hash": 2819549274,
+      "speaker": "女性ファン１"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_004",
+      "source": "キラキラ光る汗……まるで王子様！",
+      "target": "Look at that glistening sweat…\nShe's just like a prince!",
+      "status": "translated",
+      "source_hash": 287191465,
+      "speaker": "女性ファン２"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_005",
+      "source": "（向こうから黄色い声援が……？　もしかして……）",
+      "target": "(High-pitched cheering over there…?\nCould that be…)",
+      "status": "translated",
+      "source_hash": 3444895004,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_006",
+      "source": "あ、プロデューサー！　お疲れ様です！",
+      "target": "Oh, Producer! Good work today!",
+      "status": "translated",
+      "source_hash": 4108234854,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_007",
+      "source": "プロデューサーもボクと一緒に\nトレーニング、どうですか？",
+      "target": "Producer, want to join me\nfor some training?",
+      "status": "translated",
+      "source_hash": 3962067986,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_008",
+      "source": "いや、俺はトレーニングに来たわけじゃないぞ",
+      "target": "No, I didn't come here to train.",
+      "status": "translated",
+      "source_hash": 3983805880,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_009",
+      "source": "まあ……確かにプロデューサーはスーツ姿ですし、\nスーツでトレーニングはしないか……",
+      "target": "Well… I guess you are wearing a suit,\nProducer. Nobody really trains in a suit, huh…",
+      "status": "translated",
+      "source_hash": 2475463153,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_010",
+      "source": "へへ、勘違いしちゃいました。\nそれで、プロデューサーはどうしてここに？",
+      "target": "Hehe, my bad—I jumped to conclusions.\nSo what brings you out here, Producer?",
+      "status": "translated",
+      "source_hash": 3316629205,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_011",
+      "source": "ん、俺か？\nちょっと用事があって……",
+      "target": "Hm, me?\nJust had something to take care of…",
+      "status": "translated",
+      "source_hash": 1645414217,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_012",
+      "source": "真に会いに来た",
+      "target": "Came to see Makoto",
+      "status": "translated",
+      "source_hash": 3472194040,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_013",
+      "source": "様子を見に来た",
+      "target": "Came to check on you",
+      "status": "translated",
+      "source_hash": 3796861766,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_014",
+      "source": "気晴らしに来た",
+      "target": "Came for a breather",
+      "status": "translated",
+      "source_hash": 1226064809,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_015",
+      "source": "真に会いに来たんだ。\nここでトレーニングしてるだろうと思って",
+      "target": "I came to see you, Makoto.\nI figured you'd be training out here.",
+      "status": "translated",
+      "source_hash": 4878409,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_016",
+      "source": "えっ、ボクに会いに……ですか！？\nへへっ♪　嬉しいです！",
+      "target": "Whoa, you came to see me…?!\nHehe♪ That makes me so happy!",
+      "status": "translated",
+      "source_hash": 3243908533,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_017",
+      "source": "プロデューサーに会うの、久しぶりですけど……。\n全然変わってないですね！",
+      "target": "It's been a while since we last saw each other,\nProducer… but you haven't changed a bit!",
+      "status": "translated",
+      "source_hash": 2930174925,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_018",
+      "source": "元気そうで安心しました！\nあっ、ボクも見ての通り、元気バリバリですよ！",
+      "target": "I'm glad you're doing well! And as you\ncan see, I'm totally bursting with energy!",
+      "status": "translated",
+      "source_hash": 2842795539,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_019",
+      "source": "このあたりの様子を見に来たんだ。\nうん、そんなに変わってないな……",
+      "target": "I came to check how things look around here.\nYeah, it hasn't changed all that much…",
+      "status": "translated",
+      "source_hash": 2037989418,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_020",
+      "source": "そういえばプロデューサー、\n海外に行ってたんでしたよね！",
+      "target": "Oh, right—Producer, you were\noverseas for a while, weren't you?",
+      "status": "translated",
+      "source_hash": 1967349078,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_021",
+      "source": "へへっ、このあたりの風景は変わってなくても、\nボクは変わりましたよ！　成長したんです！",
+      "target": "Hehe, the scenery around here might be the same,\nbut I've changed! I've grown a whole lot!",
+      "status": "translated",
+      "source_hash": 3564099333,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_022",
+      "source": "気晴らしに散歩に来たんだけど、\n黄色い声援が聞こえてきて何事かと思って……",
+      "target": "I came for a walk to clear my head,\nthen heard fangirls screaming…",
+      "status": "translated",
+      "source_hash": 3742847929,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_023",
+      "source": "はは……トレーニングしてたら、\nファンの子たちが集まってきちゃって",
+      "target": "Haha… While I was out training,\nsome fans gathered around.",
+      "status": "translated",
+      "source_hash": 2194996403,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_024",
+      "source": "でも、ステージでもトレーニングでも、\n声援はありがたいですよね。力になります",
+      "target": "Onstage or training, I'm grateful\nfor cheers. They give me strength.",
+      "status": "translated",
+      "source_hash": 3706503365,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_025",
+      "source": "そうか。\n……それにしても、相変わらずの人気だな",
+      "target": "I see.\n…Even so, you're just as popular as ever.",
+      "status": "translated",
+      "source_hash": 32117100,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_026",
+      "source": "そうなんですよ！　『かっこいい』って\n言ってもらえるのは、すっごく励みになるんです！",
+      "target": "Right?! Hearing people call me \"cool\"\nreally keeps me motivated!",
+      "status": "translated",
+      "source_hash": 2068864447,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_027",
+      "source": "でも、もっとこう……ファンからの熱い声援とか、\n『かわいい！　真ちゃん！』とか……",
+      "target": "Still, I'd love passionate cheers like,\n\"So cute! Makoto-chan!\" for a change…",
+      "status": "translated",
+      "source_hash": 2765619897,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_028",
+      "source": "ファンのみんなの応援は嬉しいんですけど、\nもう少し、別のバリエーションもあると嬉しいなって",
+      "target": "I love everyone cheering me on, really,\njust… a little more variety would be nice.",
+      "status": "translated",
+      "source_hash": 1180319209,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_029",
+      "source": "まあ、言いたいことは分かるぞ。真がどんな\nアイドルを目指しているか、分かっているからな",
+      "target": "Yeah, I get what you mean. I know what kind of\nidol you're aiming to become, after all.",
+      "status": "translated",
+      "source_hash": 626412871,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_030",
+      "source": "真がなりたい自分になれるように、\nこれからまた、新たに頑張っていこう！",
+      "target": "Let's give it our all together starting fresh,\nso you can become the idol you want to be!",
+      "status": "translated",
+      "source_hash": 2930774406,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_031",
+      "source": "ありがとうございます、プロデューサー！\nこれからも、よろしくお願いします！",
+      "target": "Thank you, Producer!\nLet's keep working hard together!",
+      "status": "translated",
+      "source_hash": 3662285531,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_032",
+      "source": "ボクの成長したところ、\nどんどん見せていきますからね！",
+      "target": "Just watch—I'm gonna show you more\nand more of how much I've grown!",
+      "status": "translated",
+      "source_hash": 242417226,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_033",
+      "source": "もっといろんなファンから応援してもらえるように、\nガンガン頑張っていきますから！",
+      "target": "I'll push forward at full speed so I can win\nsupport from all kinds of new fans!",
+      "status": "translated",
+      "source_hash": 805241238,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_034",
+      "source": "ガンガン……か。そうだな、真らしく活動をして、\n新しいファン層の獲得を目標にしてみるか",
+      "target": "Full speed, huh. Right—let's stay true to\nyou and aim to win a whole new fanbase.",
+      "status": "translated",
+      "source_hash": 3909616177,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_035",
+      "source": "へへっ♪　さすが、プロデューサー！\nボクのこと、よくわかってくれますね♪",
+      "target": "Hehe♪ That's my Producer!\nYou really understand me♪",
+      "status": "translated",
+      "source_hash": 1252467569,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_036",
+      "source": "あっ、そういえば！\nまだ言ってませんでしたよね？",
+      "target": "Oh, that reminds me!\nI haven't said it yet, have I?",
+      "status": "translated",
+      "source_hash": 2704398422,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_037",
+      "source": "おかえりなさい、プロデューサー！\nまた一緒に頑張りましょう！",
+      "target": "Welcome back, Producer!\nLet's give it our best together again!",
+      "status": "translated",
+      "source_hash": 283397149,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_038",
+      "source": "ああ、ただいま、真",
+      "target": "Yeah, it's good to be back, Makoto.",
+      "status": "translated",
+      "source_hash": 1924551855,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_039",
+      "source": "じゃあ、ボクはもう少し走ってきますね！",
+      "target": "Alright, I'm gonna go run a few more laps!",
+      "status": "translated",
+      "source_hash": 676732966,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_01_00_040",
+      "source": "（颯爽と走っていく姿は以前より頼もしい。\n俺も負けずに成長したところを見せていかないとな）",
+      "target": "(She looks so dependable sprinting off.\nI've gotta show how much I've grown too.)",
+      "status": "translated",
+      "source_hash": 3739367777,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_001",
+      "source": "そうそうその調子！　すごく良くなってる！\nあっ、そこの振り付けは……",
+      "target": "Yeah, yeah, just like that! You're getting way\nbetter! Oh, for the choreography right there…",
+      "status": "translated",
+      "source_hash": 1677968099,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_002",
+      "source": "ボクが踊ってみるから、みんなよく見てて！\nここは、こうして……。ババーンって感じで……！",
+      "target": "I'll show you, so watch closely!\nGo like this… then bam, big flourish!",
+      "status": "translated",
+      "source_hash": 3428241431,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_003",
+      "source": "こうすれば、綺麗に決まると思うよ！\nもう１回みんなでやってみよう！",
+      "target": "Do it like that, and you'll nail the pose\ncleanly! Let's try it together one more time!",
+      "status": "translated",
+      "source_hash": 3928259813,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_004",
+      "source": "（真は持ち前のバイタリティで、\n練習を引っ張ってくれている……）",
+      "target": "(Makoto is leading the practice with all\nher natural energy and drive…)",
+      "status": "translated",
+      "source_hash": 3410547776,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_005",
+      "source": "（それに、周りのメンバーにも気を配って……。\n１年でこんなに成長してたんだな）",
+      "target": "(And she's looking out for everyone too…\nShe's grown so much in just one year.)",
+      "status": "translated",
+      "source_hash": 554950748,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_006",
+      "source": "お疲れ様、真。レッスンでみんなを\n引っ張ってくれて、ありがとうな",
+      "target": "Good work, Makoto. Thanks for leading\neveryone through the lesson.",
+      "status": "translated",
+      "source_hash": 844815049,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_007",
+      "source": "お疲れ様です、プロデューサー！\nみんな真剣なんで、ボクもやりがいがありました！",
+      "target": "Good work, Producer! Everyone's taking it so\nseriously, it made coaching really rewarding!",
+      "status": "translated",
+      "source_hash": 502789228,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_008",
+      "source": "ボクなりに、手応えのあるレッスンが\nできたと思うんですけど……",
+      "target": "I feel like it was a pretty productive lesson\nin my own way, though…",
+      "status": "translated",
+      "source_hash": 1758455849,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_009",
+      "source": "プロデューサーから見て、ルミナスのみんなに\n上手く教えられていたと思いますか？",
+      "target": "From your perspective, Producer, do you think\nI taught everyone in LUMINOUS well?",
+      "status": "translated",
+      "source_hash": 1242166157,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_010",
+      "source": "そうだな。\n上手に教えられていたかと言われたら……",
+      "target": "Let's see.\nIf you're asking whether you taught them well…",
+      "status": "translated",
+      "source_hash": 3408040760,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_011",
+      "source": "まだまだこれからだ",
+      "target": "Still a long way to go",
+      "status": "translated",
+      "source_hash": 4123832096,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_012",
+      "source": "良かったぞ",
+      "target": "You did great",
+      "status": "translated",
+      "source_hash": 1452512603,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_013",
+      "source": "何かが足りないな",
+      "target": "Something's missing",
+      "status": "translated",
+      "source_hash": 3621773444,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_014",
+      "source": "まだまだこれからかな……いや、真は熱心に\n教えてくれたけど、まだルミナスには可能性がある",
+      "target": "Still a ways to go… You taught great,\nMakoto, and LUMINOUS has even more in them.",
+      "status": "translated",
+      "source_hash": 2772839217,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_015",
+      "source": "あ、やっぱり……でもこれからもっと良くなるって\nことですよね？　ボク、やる気、出てきました！",
+      "target": "Oh, I knew it… That just means we can\nget even better, right? Now I'm fired up!",
+      "status": "translated",
+      "source_hash": 4161946190,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_016",
+      "source": "それにしてもプロデューサー、ホントに\nさっきのレッスン、良く見ててくれたんですね",
+      "target": "Still, Producer, you really were watching\nthat lesson closely, weren't you?",
+      "status": "translated",
+      "source_hash": 51181138,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_017",
+      "source": "これからも、思ったことはバシーンと\nボクに伝えてください！　遠慮はいりませんから！",
+      "target": "From now on, whenever you notice something,\nhit me with it straight! No need to hold back!",
+      "status": "translated",
+      "source_hash": 2018507119,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_018",
+      "source": "なかなか良かったぞ。\n真が引っ張ってくれて助かったよ",
+      "target": "You did really well. Having you lead\nthe group was a huge help, Makoto.",
+      "status": "translated",
+      "source_hash": 3173900357,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_019",
+      "source": "本当ですか！　ありがとうございます！",
+      "target": "Really?! Thank you so much!",
+      "status": "translated",
+      "source_hash": 2582671787,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_020",
+      "source": "……でも正直に言って、もう少し効果的な\nレッスンが出来たんじゃないかって思うんですよね",
+      "target": "…Still, to be honest, I feel like I could have\nrun an even more effective lesson.",
+      "status": "translated",
+      "source_hash": 3588796349,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_021",
+      "source": "新しい仲間が増えたことで、ボク自身、\nもっと成長しないといけないって感じました",
+      "target": "With so many new teammates around, I\nrealized I need to grow even more myself.",
+      "status": "translated",
+      "source_hash": 2878089634,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_022",
+      "source": "う～ん。なんていうか、\n何かが足りない気がするんだよな",
+      "target": "Hmm… How should I put it…\nIt feels like something's missing.",
+      "status": "translated",
+      "source_hash": 101959393,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_023",
+      "source": "何かが足りない……って、ことは\nまだまだボク達は成長できるってことですね！",
+      "target": "Something's missing… Which means\nwe still have tons of room to grow!",
+      "status": "translated",
+      "source_hash": 490648883,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_024",
+      "source": "ああ。しかし……すごいな、真は",
+      "target": "Yeah. Still… you really are amazing, Makoto.",
+      "status": "translated",
+      "source_hash": 1506751598,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_025",
+      "source": "ボクがすごい……？\nどういうことですか、プロデューサー？",
+      "target": "I'm amazing…?\nWhat do you mean by that, Producer?",
+      "status": "translated",
+      "source_hash": 230753920,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_026",
+      "source": "レッスンをしてくれた時にも思ったけど、\n真には人を惹きつける力というか……",
+      "target": "I noticed during the lesson too—you've\ngot this magnetic pull on people…",
+      "status": "translated",
+      "source_hash": 2525624443,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_027",
+      "source": "そうだな……パッと目を奪われるような、\n真ならではのアイドルとしての華がある",
+      "target": "You've got an idol's star power all your\nown—it catches everyone's eye instantly.",
+      "status": "translated",
+      "source_hash": 3905901443,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_028",
+      "source": "アイドルとしての華……。\nそれって、ボクが『かっこいい』ってことですか？",
+      "target": "Idol star power…\nDoes that mean I look \"cool\"?",
+      "status": "translated",
+      "source_hash": 2096106583,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_029",
+      "source": "ああ、もちろん。かっこいいだけじゃない。\nかわいさもじゅうぶん伝わってきた",
+      "target": "Yeah, of course. And not just cool.\nYour cuteness came through loud and clear too.",
+      "status": "translated",
+      "source_hash": 228265596,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_030",
+      "source": "か、かわいさも！？",
+      "target": "M-My cuteness too?!",
+      "status": "translated",
+      "source_hash": 3557012973,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_031",
+      "source": "だって……かわいいのも、\nかっこいいのも、同じ真だろう？",
+      "target": "Well, yeah… Cute or cool,\nthey're both you, aren't they, Makoto?",
+      "status": "translated",
+      "source_hash": 242004992,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_032",
+      "source": "へへっ♪　改めてプロデューサーからそんな風に\n言ってもらえると、なんか照れますね……",
+      "target": "Hehe♪ Hearing you say that out loud like that\nmakes me kinda bashful, Producer…",
+      "status": "translated",
+      "source_hash": 1675330577,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_033",
+      "source": "あっ！　そろそろ、事務所に戻らないと……！\nトレーニングがてら、走って帰りますね！",
+      "target": "Oh! I'd better head back to the office soon…!\nI'll jog back so it counts as training!",
+      "status": "translated",
+      "source_hash": 3850239301,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_034",
+      "source": "お、お疲れ様！　気を付けて帰るんだぞ！",
+      "target": "G-Good work! Be careful on your way back!",
+      "status": "translated",
+      "source_hash": 2496725514,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_02_00_035",
+      "source": "（変わらないところもあるけれど、\n真なりに成長しているみたいだな……！）",
+      "target": "(Some things about her haven't changed, yet\nshe's definitely growing in her own way…!)",
+      "status": "translated",
+      "source_hash": 3907878373,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_001",
+      "source": "（ユニットとしての仕事に、\nそれぞれのソロ案件……着実に増えてるな）",
+      "target": "(Both unit jobs and solo offers for everyone…\nWork is steadily picking up.)",
+      "status": "translated",
+      "source_hash": 3666540384,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_002",
+      "source": "お疲れ様です、プロデューサー！\nボクにもお仕事、ドサーッと来てますか？",
+      "target": "Good work, Producer! Did a giant stack\nof job offers come in for me too?",
+      "status": "translated",
+      "source_hash": 4052060418,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_003",
+      "source": "お、真か。\nもちろん、沢山来ているぞ",
+      "target": "Oh, hey, Makoto.\nOf course—there's a ton waiting for you.",
+      "status": "translated",
+      "source_hash": 360146051,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_004",
+      "source": "ホントですか！？　うれしいです！\nで、どんなお仕事が来てるんですか？",
+      "target": "Really?! Awesome!\nSo what kind of jobs are they?",
+      "status": "translated",
+      "source_hash": 290535537,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_005",
+      "source": "これと、これと……。\nあとこのへんが真に来てる案件だな",
+      "target": "This one, and this one…\nAnd all of these here are offers for you.",
+      "status": "translated",
+      "source_hash": 1588719404,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_006",
+      "source": "うわー、こんなに！\nえーっと、これはスポーツ用品のＣＭ？",
+      "target": "Whoa, so many!\nLet's see… a sporting goods commercial?",
+      "status": "translated",
+      "source_hash": 720373700,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_007",
+      "source": "『爽やかでかっこいい、ボーイッシュな魅力が\nブランドイメージにぴったり』ですか……",
+      "target": "\"Her refreshing, cool, boyish charm\nfits our brand image to a tee\"…",
+      "status": "translated",
+      "source_hash": 3700269557,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_008",
+      "source": "ああ、爽やかなスポーツのイメージは、\n真にピッタリだからな",
+      "target": "Yeah, a crisp, sporty image\nis a perfect match for you.",
+      "status": "translated",
+      "source_hash": 831925518,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_009",
+      "source": "そう言ってもらえるのは、嬉しいですけど……。\n次の雑誌は……『ボーイッシュ特集』",
+      "target": "I'm glad they think so, I really am, but…\nThe next magazine is a \"Boyish Special\"…",
+      "status": "translated",
+      "source_hash": 2939319917,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_010",
+      "source": "これも、かっこいい系の役……。\nこっちも『王子様のような女の子』……",
+      "target": "This one's a cool-type role too… And this\none says \"a girl like a dashing prince\"…",
+      "status": "translated",
+      "source_hash": 1888652014,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_011",
+      "source": "『王子様』のお仕事も嬉しいけど、\n『お姫様』になれるようなお仕事がほしいなぁ……",
+      "target": "Playing the \"prince\" is nice, but I\nwant a \"princess\" role for once…",
+      "status": "translated",
+      "source_hash": 3167062046,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_012",
+      "source": "ボクの女の子らしさも、\nアップしていると思うんだけどなぁ",
+      "target": "I really think I've gotten way more\ngirly lately, too…",
+      "status": "translated",
+      "source_hash": 1930474537,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_013",
+      "source": "（確かに、真は仕事先からの要望では\n『かっこよさ』を求められがちだ）",
+      "target": "(True, clients do tend to ask for Makoto's\n\"cool\" side in most of her offers.)",
+      "status": "translated",
+      "source_hash": 120709557,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_014",
+      "source": "（もっと、真本人の『かわいい』希望に\n合う仕事も、今後は増やしていきたいが……）",
+      "target": "(I'd like to land more \"cute\" jobs\nthat match what Makoto wants too…)",
+      "status": "translated",
+      "source_hash": 1165307596,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_015",
+      "source": "プロデューサー！　ボク、女の子らしさも\n前よりずーっとアップしてますよね？",
+      "target": "Producer! Don't you think I'm way more girly\nthan I used to be?",
+      "status": "translated",
+      "source_hash": 2995156594,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_016",
+      "source": "ああ、そう思うよ",
+      "target": "Yeah, I think so.",
+      "status": "translated",
+      "source_hash": 3723938818,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_017",
+      "source": "えへへ……♪　プロデューサーは、\nボクのどういうところがかわいいと思います？",
+      "target": "Hehe…♪ Producer, what part of me\ndo you think is the cutest?",
+      "status": "translated",
+      "source_hash": 643914536,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_018",
+      "source": "真の可愛さは……",
+      "target": "What makes Makoto cute is…",
+      "status": "translated",
+      "source_hash": 190533413,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_019",
+      "source": "ひたむきさ",
+      "target": "Your earnestness",
+      "status": "translated",
+      "source_hash": 1072019770,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_020",
+      "source": "笑顔",
+      "target": "Your smile",
+      "status": "translated",
+      "source_hash": 2352159664,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_021",
+      "source": "元気さ",
+      "target": "Your energy",
+      "status": "translated",
+      "source_hash": 1741202728,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_022",
+      "source": "ひたむきなところだな。\nまっすぐで一途で、見ていて気持ちがいい",
+      "target": "Your earnestness. You're straightforward and\ndevoted, and it's a joy to watch.",
+      "status": "translated",
+      "source_hash": 2990214645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_023",
+      "source": "へへっ、なーんか照れるけど……\n一生懸命頑張ってて良かったなぁ……！",
+      "target": "Hehe, that's kinda embarrassing, but… I'm glad\nI've been giving it everything I've got…!",
+      "status": "translated",
+      "source_hash": 4037903994,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_024",
+      "source": "ボク、これからもひたむきにアイドル、\nビシッバシッと頑張りますね！",
+      "target": "I'll keep tackling idol work head-on,\nwith everything I've got!",
+      "status": "translated",
+      "source_hash": 492392191,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_025",
+      "source": "ああ、そういう姿勢が真の良いところで、\n可愛いところだな",
+      "target": "Yeah. That attitude of yours is one of your best\nqualities—and part of what makes you cute.",
+      "status": "translated",
+      "source_hash": 3656244984,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_026",
+      "source": "やっぱり笑顔だな。\nアイドルは笑顔！",
+      "target": "It's gotta be your smile.\nSmiling is what makes an idol!",
+      "status": "translated",
+      "source_hash": 2354683176,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_027",
+      "source": "ぼ、ボクの笑顔、かわいいですか！？\nへへっ、やーりぃ！",
+      "target": "M-My smile is cute?!\nHehe, awesome!",
+      "status": "translated",
+      "source_hash": 2173462096,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_028",
+      "source": "これからは笑顔の練習を、もっとしなくちゃですね！\nよーし、頑張るぞー！",
+      "target": "I'll have to practice my smile even more from\nnow on! Alright, time to give it my all!",
+      "status": "translated",
+      "source_hash": 4245422776,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_029",
+      "source": "元気なところじゃないかな",
+      "target": "I'd say how energetic you are.",
+      "status": "translated",
+      "source_hash": 377801076,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_030",
+      "source": "元気なところかぁ……。でも、元気で活発で、\nかっこいいって言われちゃうんですよね",
+      "target": "My energy, huh… But whenever I'm lively and\nactive, people just end up calling me \"cool.\"",
+      "status": "translated",
+      "source_hash": 2770507307,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_031",
+      "source": "元気でかわいい、と元気でかっこいい……。\nどうしたら『かわいい』になれるんだろう？",
+      "target": "Energetic and cute versus energetic and cool…\nHow do I land on the \"cute\" side?",
+      "status": "translated",
+      "source_hash": 2691312284,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_032",
+      "source": "真の魅力をアピールしていけば、\nそのうちやりたい仕事も増えていくと思うぞ",
+      "target": "If we keep showing off your appeal, I'm sure\nyou'll start getting more of the jobs you want.",
+      "status": "translated",
+      "source_hash": 4075207335,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_033",
+      "source": "ボクの魅力をアピール、ですか？",
+      "target": "Showing off my appeal, huh?",
+      "status": "translated",
+      "source_hash": 575127352,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_034",
+      "source": "ああ。真の良さを知ってもらえるよう、\n俺も頑張るから、真も頑張れるか？",
+      "target": "Yeah. I'll do my part to show off your best\nsides—think you can give it your all too?",
+      "status": "translated",
+      "source_hash": 1492399665,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_035",
+      "source": "わかりました、見ててくださいよ！ \nレッスンもっともっと頑張って……",
+      "target": "Got it—just watch me!\nI'll work way, way harder in my lessons…",
+      "status": "translated",
+      "source_hash": 4017653778,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_036",
+      "source": "プロデューサーがかわいいって言ってくれた\nボクの魅力、磨いてみせますから！",
+      "target": "You said I was cute, Producer, so I'm gonna\npolish that charm until it shines!",
+      "status": "translated",
+      "source_hash": 1080243601,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_037",
+      "source": "期待しててくださいね、プロデューサー！\nそれじゃあ、レッスン、行ってきます！",
+      "target": "Count on me, Producer!\nAlright then, I'm off to my lesson!",
+      "status": "translated",
+      "source_hash": 20696758,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_038",
+      "source": "気をつけて行ってくるんだぞ！",
+      "target": "Have a good one, and stay safe!",
+      "status": "translated",
+      "source_hash": 2927540266,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_039",
+      "source": "はい！　ありがとうございます！",
+      "target": "Yes! Thank you!",
+      "status": "translated",
+      "source_hash": 3340026498,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_040",
+      "source": "（ああいうところは、\nやっぱり、かっこいいと思ってしまうな）",
+      "target": "(Still, seeing her charge off like that…\nI can't help thinking she's cool.)",
+      "status": "translated",
+      "source_hash": 3041172071,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_03_00_041",
+      "source": "（真が望む姿になるためには、それに合った\nレッスンが必要だな……考えておこう）",
+      "target": "(If Makoto wants to reach her dream, she'll\nneed the right lessons… I'll plan some.)",
+      "status": "translated",
+      "source_hash": 2010218335,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_001",
+      "source": "（思った通り、レッスンの効果はてきめんだった）",
+      "target": "(Just as I thought—\nthe lessons paid off right away.)",
+      "status": "translated",
+      "source_hash": 1558724526,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_002",
+      "source": "プロデューサー！　どうですか？\nレッスンの効果はでてますか？",
+      "target": "Producer! How's it looking?\nAre the lessons paying off?",
+      "status": "translated",
+      "source_hash": 3535645675,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_003",
+      "source": "ああ！\nすごいな、着実にレッスンの成果がでてるぞ",
+      "target": "Yeah! It's amazing—the results of your lessons\nare definitely showing.",
+      "status": "translated",
+      "source_hash": 1421097045,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_004",
+      "source": "やーりぃ！　自分でも結構手応え感じてるんですよ！\n女子力も上がったんじゃないかな～って",
+      "target": "Awesome! I can really feel it myself too!\nLike my girly power leveled way up～!",
+      "status": "translated",
+      "source_hash": 1793099492,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_005",
+      "source": "今のボクなら、フリフリキラーンなドレスも\n着こなせちゃいそうですよね！",
+      "target": "The way I am now, I bet I could totally rock\na super-frilly, sparkly dress!",
+      "status": "translated",
+      "source_hash": 391289210,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_006",
+      "source": "そうだな。\n……全体的に『魅力』は上がってると思うぞ",
+      "target": "Yeah.\n…I think your overall \"charm\" has gone up.",
+      "status": "translated",
+      "source_hash": 2614774187,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_007",
+      "source": "かわいさが上がったし、\nかっこよさも上がってる",
+      "target": "You've gotten cuter,\nand you've gotten cooler too.",
+      "status": "translated",
+      "source_hash": 4049589008,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_008",
+      "source": "へへ～♪　かわいさが上がったか～♪\nそうですよね、そうですよね～！",
+      "target": "Hehe～♪ So I really got cuter～♪\nI knew it, I totally did～!",
+      "status": "translated",
+      "source_hash": 866755697,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_009",
+      "source": "ボクのキャピるんパワー、\n今までで一番高まってるって感じです！",
+      "target": "I feel like my bubbly, sparkly-cute power\nis at an all-time high right now!",
+      "status": "translated",
+      "source_hash": 1395215210,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_010",
+      "source": "早くかわいい衣装でステージに立ちたいなぁ。\nプロデューサーは、どんな衣装がいいと思います？",
+      "target": "I can't wait to hit the stage in a cute\noutfit! What kind should I wear, Producer?",
+      "status": "translated",
+      "source_hash": 3149182908,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_011",
+      "source": "やっぱりお姫様みたいなフリフリでキャピるん♪\nって感じの……ピンクのドレスとか？",
+      "target": "Maybe something frilly and princessy, all bubbly\nand adorable♪… Like a pink dress?",
+      "status": "translated",
+      "source_hash": 3042614425,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_012",
+      "source": "白いレースのワンピースとか、\n清楚系っていうのもいいですよね！",
+      "target": "Or a neat, pure-looking white lace dress!\nThat'd be super cute too!",
+      "status": "translated",
+      "source_hash": 3727336733,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_013",
+      "source": "ちょっと大人っぽいドレスで、『大人かわいい』路線\nっていうのも……。へへっ♪　夢が広がるなぁ",
+      "target": "Or a sleeker dress for a \"grown-up cute\"\nvibe… Hehe♪ My imagination's running wild!",
+      "status": "translated",
+      "source_hash": 3922090826,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_014",
+      "source": "そうだな。真ならどれも似合うと思うぞ",
+      "target": "Yeah. I bet you'd look great\nin any of those, Makoto.",
+      "status": "translated",
+      "source_hash": 290882431,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_015",
+      "source": "じゃあ、プロデューサーだったらボクの\nソロステージ、どんな衣装がいいと思いますか？",
+      "target": "Then, Producer, if you picked the outfit for\nmy solo stage, which one would you go with?",
+      "status": "translated",
+      "source_hash": 2424027448,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_016",
+      "source": "真のソロステージなら……",
+      "target": "For your solo stage…",
+      "status": "translated",
+      "source_hash": 775990750,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_017",
+      "source": "いっそ全部",
+      "target": "All of them",
+      "status": "translated",
+      "source_hash": 2145557932,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_018",
+      "source": "セクシー系",
+      "target": "Something sexy",
+      "status": "translated",
+      "source_hash": 3021142329,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_019",
+      "source": "お姫様系",
+      "target": "Princess style",
+      "status": "translated",
+      "source_hash": 125797912,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_020",
+      "source": "いっそ全部詰め込んで、早着替えはどうだ？",
+      "target": "Why not pack them all in and do quick-changes?",
+      "status": "translated",
+      "source_hash": 2454326392,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_021",
+      "source": "わあ、全部ですか！？\nファッションショーみたいで楽しそうですね～♪",
+      "target": "Whoa, all of them?!\nThat sounds like a fashion show—so much fun～♪",
+      "status": "translated",
+      "source_hash": 532199662,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_022",
+      "source": "へへっ！　プロデューサー、いつか本当にぜーんぶ\n着せてくださいね！　ボクも頑張りますから！",
+      "target": "Hehe! Promise you'll put me in every single\none someday, Producer! I'll work hard for it!",
+      "status": "translated",
+      "source_hash": 4159107836,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_023",
+      "source": "ああ。実現したら、すごく盛り上がりそうだ",
+      "target": "Yeah. If we pull that off,\nthe crowd will go wild.",
+      "status": "translated",
+      "source_hash": 442086698,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_024",
+      "source": "意外性を狙って……セクシー系とか、どうだろう？",
+      "target": "To surprise everyone…\nhow about something sexy?",
+      "status": "translated",
+      "source_hash": 329281484,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_025",
+      "source": "せ、セクシー系ですか！？　ボクが！！\nわあ……プロデューサー、結構攻めの姿勢ですね！",
+      "target": "S-Something sexy?! On me?!\nWhoa… You're pretty bold, Producer!",
+      "status": "translated",
+      "source_hash": 2921732834,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_026",
+      "source": "ただ、オトナのセクシーをアピールするには\nまだ気が早いかもしれないですけど……",
+      "target": "Though it might still be a little too early\nfor me to pull off grown-up sex appeal…",
+      "status": "translated",
+      "source_hash": 1003168166,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_027",
+      "source": "お姫様系だな。\n今までと演出もガラッと変えて、ファンシーに！",
+      "target": "Princess style, definitely. Flip your usual\nstaging on its head and go full fairy-tale!",
+      "status": "translated",
+      "source_hash": 3963600302,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_028",
+      "source": "お姫様……そ、想像したら、ちょっと照れますね。\nでも、そんなステージもやってみたいです",
+      "target": "A princess… J-Just picturing it makes me\nblush. Still, I'd love to try a stage like that!",
+      "status": "translated",
+      "source_hash": 3748647034,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_029",
+      "source": "へへっ……。ボクがお姫様かぁ……。\nもっともっと女の子らしさ、磨かなきゃですね！",
+      "target": "Hehe… Me, a princess…\nI've gotta polish my girlish charm even more!",
+      "status": "translated",
+      "source_hash": 2923440303,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_030",
+      "source": "どんな方向性にしろ、真のやりたい仕事のために\n俺ももっと動かないとな",
+      "target": "Whichever way we go, I'll hustle\nharder to land the jobs you want.",
+      "status": "translated",
+      "source_hash": 3337708186,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_031",
+      "source": "ありがとうございます、プロデューサー！\nボクもこれだけ頑張ったんだから！",
+      "target": "Thank you, Producer!\nI've been working this hard for it, after all!",
+      "status": "translated",
+      "source_hash": 2785496885,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_032",
+      "source": "プロデューサーもボクのやりたいお仕事、\nちゃんと、取ってきてくださいよ！",
+      "target": "So make sure you bring in the jobs I've been\ndreaming of too, Producer!",
+      "status": "translated",
+      "source_hash": 1362068127,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_033",
+      "source": "ああ、頑張るよ",
+      "target": "Yeah, I'll do my best.",
+      "status": "translated",
+      "source_hash": 3765689930,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_034",
+      "source": "へへっ♪\n頼りにしていますよ、プロデューサー！",
+      "target": "Hehe♪\nI'm counting on you, Producer!",
+      "status": "translated",
+      "source_hash": 791515412,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_04_00_035",
+      "source": "（真が興味を持ってくれるような仕事……\nしっかり探さないとな）",
+      "target": "(A job Makoto will really get excited about…\nI'd better keep my eyes peeled for a good one.)",
+      "status": "translated",
+      "source_hash": 2878043241,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_001",
+      "source": "（真の仕事でブライダル会場に来ているが……）",
+      "target": "(We're at a bridal venue\nfor Makoto's job, but…)",
+      "status": "translated",
+      "source_hash": 3634662834,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_002",
+      "source": "なんで新郎役なんですかぁ～！",
+      "target": "Why am I playing the groom～?!",
+      "status": "translated",
+      "source_hash": 3940115381,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_003",
+      "source": "プロデューサー！　ボクがやりたいのは\n『お姫様』って、ずっと言ってるじゃないですか～！",
+      "target": "Producer! I've been telling you forever that\nI want to be the \"princess\"～!",
+      "status": "translated",
+      "source_hash": 1477853914,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_004",
+      "source": "ブライダルのモデルの仕事っていうから……\nウェディングドレスとか、期待したんですよ！",
+      "target": "When you said it was a bridal modeling gig…\nI was totally hoping for a wedding dress!",
+      "status": "translated",
+      "source_hash": 934951427,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_005",
+      "source": "それなのに……それなのに……！",
+      "target": "And yet… And yet…!!",
+      "status": "translated",
+      "source_hash": 58732622,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_006",
+      "source": "ごめん！\nクライアントからの希望なんだ",
+      "target": "Sorry!\nIt's what the client specifically requested.",
+      "status": "translated",
+      "source_hash": 3991284563,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_007",
+      "source": "それは分かってますけど……。\nでも、プロデューサーの言い方も悪いんですからね！",
+      "target": "I know that, okay, Producer, but…\nIt's your fault for how you phrased it!",
+      "status": "translated",
+      "source_hash": 1165540715,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_008",
+      "source": "『ブライダルの仕事だぞ！』って、\n期待させるような言い方しましたよね！？",
+      "target": "\"It's a bridal shoot!\" You totally said it\nin a way that got my hopes up, didn't you?!",
+      "status": "translated",
+      "source_hash": 88382502,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_009",
+      "source": "す、すまん。ブライダルのパンフレット用の\n撮影だって、ちゃんと伝えればよかったな……",
+      "target": "M-My bad. I should've explained clearly that\nit was a bridal brochure shoot…",
+      "status": "translated",
+      "source_hash": 257995951,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_010",
+      "source": "まあ、ボクもフワフワ～って舞い上がっちゃって、\nちゃんと聞いてなかったかもですけど……",
+      "target": "Well, my head was in the clouds,\nso maybe I didn't listen either…",
+      "status": "translated",
+      "source_hash": 3668978066,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_011",
+      "source": "準備できましたので、\n真さん、衣装合わせをお願いします！",
+      "target": "We're all set now, Makoto-san.\nPlease come in for your wardrobe fitting!",
+      "status": "translated",
+      "source_hash": 1216763758,
+      "speaker": "スタッフ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_012",
+      "source": "はい！　今行きます！",
+      "target": "Yes! Be right there!",
+      "status": "translated",
+      "source_hash": 304925720,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_013",
+      "source": "準備できたみたいなんで、行ってきますね",
+      "target": "Sounds like they're ready, so I'll head in.",
+      "status": "translated",
+      "source_hash": 3428641655,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_014",
+      "source": "ああ、宜しく頼むよ",
+      "target": "Yeah, give it your best out there.",
+      "status": "translated",
+      "source_hash": 741236373,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_053",
+      "source": "分かりました。かわいい花嫁さんを、\nしっかりエスコートしてきます！",
+      "target": "Got it. I'll make sure to escort\nthe cute bride like a true gentleman!",
+      "status": "translated",
+      "source_hash": 3235781893,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_015",
+      "source": "（俺としてはドレス姿も見てみたいんだが、\nタキシードもよく似合うんだろうな）",
+      "target": "(Personally I'd love to see her in a dress too,\nthough I'm sure she'll rock the tuxedo as well.)",
+      "status": "translated",
+      "source_hash": 2600504999,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_016",
+      "source": "（それに、なんだかんだ言いながら、\n真はカメラの前ではばっちり決めてくれるんだ）",
+      "target": "(Whatever she gripes about before,\nMakoto nails it on camera.)",
+      "status": "translated",
+      "source_hash": 1796397604,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_017",
+      "source": "どうでした、プロデューサー？",
+      "target": "How did it look, Producer?",
+      "status": "translated",
+      "source_hash": 829435727,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_018",
+      "source": "すごく良かったよ、お疲れ様",
+      "target": "It was fantastic. Great work today.",
+      "status": "translated",
+      "source_hash": 1268927841,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_019",
+      "source": "『王子様みたい』って、また言われちゃいました。\n褒めてもらえるのは嬉しいですけど……",
+      "target": "They called me \"just like a prince\" again.\nI mean, I'm happy for the compliment, though…",
+      "status": "translated",
+      "source_hash": 18507664,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_020",
+      "source": "ああ……あのキラキラの白いドレス……\nボクも着てみたかったなぁ～",
+      "target": "Ahhh… That sparkling white dress…\nI really wanted to try wearing it too～",
+      "status": "translated",
+      "source_hash": 4207234736,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_021",
+      "source": "（撮影が終わっても、\n気持ちを引きずっているようだな……）",
+      "target": "(Even after wrapping the shoot,\nshe's still hung up on it, huh…)",
+      "status": "translated",
+      "source_hash": 3156396073,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_022",
+      "source": "すごくいい写真が撮れたってクライアントも\n喜んでくれたから、今回は許してくれ……！",
+      "target": "The client's thrilled with how great the photos\nturned out, so forgive me just this once…!",
+      "status": "translated",
+      "source_hash": 3703663819,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_023",
+      "source": "許しません！　まあ、かわいいドレスとか\nブーケとか見られたのは……良かったですけど",
+      "target": "Not a chance! …Well, getting to see all\nthe cute dresses and bouquets was nice, though.",
+      "status": "translated",
+      "source_hash": 1448029696,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_024",
+      "source": "それにしても、式場って女の子の夢が\nぎゅーっと詰まってるって感じがしますよね",
+      "target": "Still, a wedding hall really feels like it's\npacked full of every girl's dreams, doesn't it?",
+      "status": "translated",
+      "source_hash": 3620325530,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_025",
+      "source": "お花がいっぱいで、キラキラで。\nあのアーチもかわいいなぁ……",
+      "target": "Flowers everywhere, everything sparkling…\nEven that arch over there is so cute…",
+      "status": "translated",
+      "source_hash": 537817096,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_026",
+      "source": "あ、あれ……！　\nプロデューサー！　あれ、見てください！",
+      "target": "O-Oh…!\nProducer! Look over there!",
+      "status": "translated",
+      "source_hash": 350664408,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_027",
+      "source": "あれ？　あれっていうのは……",
+      "target": "Huh? You mean that…",
+      "status": "translated",
+      "source_hash": 2107904369,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_028",
+      "source": "ぬいぐるみ",
+      "target": "The plushie",
+      "status": "translated",
+      "source_hash": 1440577629,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_029",
+      "source": "テーブルフラワー",
+      "target": "The table flowers",
+      "status": "translated",
+      "source_hash": 1950121679,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_030",
+      "source": "椅子",
+      "target": "The chair",
+      "status": "translated",
+      "source_hash": 2550666952,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_031",
+      "source": "あのくまのぬいぐるみか？",
+      "target": "You mean that teddy bear plushie?",
+      "status": "translated",
+      "source_hash": 3306160724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_032",
+      "source": "はい！　すっごくかわいいと思いませんか？\nフリフリの衣装も着てて……いいなぁ！",
+      "target": "Yes! Don't you think it's super cute? It's even\nwearing a frilly outfit… I'm so jealous!",
+      "status": "translated",
+      "source_hash": 1324892899,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_033",
+      "source": "確かにかわいいな。\nリボンもついてて、真が好きそうなドレスだ",
+      "target": "It really is cute. It's got ribbons\nand the exact kind of dress you love.",
+      "status": "translated",
+      "source_hash": 1093611442,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_034",
+      "source": "へへっ、プロデューサーはボクの好きなもの、\n分かってくれてるんですね♪",
+      "target": "Hehe, you really know all the things I like,\ndon't you, Producer♪",
+      "status": "translated",
+      "source_hash": 2228842620,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_035",
+      "source": "テーブルフラワーか？",
+      "target": "The table flowers?",
+      "status": "translated",
+      "source_hash": 1869588624,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_036",
+      "source": "テーブルフラワー？　あっ、あのお花ですか？\nホントだ、かわいいですね……！",
+      "target": "Table flowers? Oh, those arrangements?\nYou're right, those are cute too…!",
+      "status": "translated",
+      "source_hash": 3914007704,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_037",
+      "source": "って、いやいや、違いますよ！\nその奥のくまのぬいぐるみですよ～",
+      "target": "Wait—no, no, not those!\nI mean the teddy bear right behind them～!",
+      "status": "translated",
+      "source_hash": 48065609,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_038",
+      "source": "あの椅子のことか……？\n確かにきれいだけど……",
+      "target": "That chair over there…?\nIt is pretty, I guess, but…",
+      "status": "translated",
+      "source_hash": 495779533,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_039",
+      "source": "え？　椅子ですか？　椅子じゃなくて……\nその上にかわいいぬいぐるみがあるじゃないですか！",
+      "target": "Huh? The chair? Not the chair—there's a\nsuper cute plushie sitting right on top of it!",
+      "status": "translated",
+      "source_hash": 1692230773,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_040",
+      "source": "くまのぬいぐるみか……ああいうの、\n披露宴でよく見かける気がする",
+      "target": "A teddy bear plushie, huh… I feel like I see\nthose a lot at wedding receptions.",
+      "status": "translated",
+      "source_hash": 3555839724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_041",
+      "source": "はい。ウェルカムボードと一緒に飾ったり、\n新郎新婦の席に飾ったりするんです",
+      "target": "Yeah! People put them next to the welcome board,\nor on the bride and groom's seats.",
+      "status": "translated",
+      "source_hash": 2249886637,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_042",
+      "source": "なるほど……衣装もかわいいし、\n華やかでお祝いにぴったりだな",
+      "target": "I see… The outfit is cute, and it's festive—\na great touch for a celebration.",
+      "status": "translated",
+      "source_hash": 347912746,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_043",
+      "source": "あの……そちら、よろしければ差し上げますよ",
+      "target": "Excuse me… If you'd like,\nyou're welcome to have it.",
+      "status": "translated",
+      "source_hash": 3399084307,
+      "speaker": "クライアント"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_044",
+      "source": "え！？　あ、ありがとうございます！\n本当にもらっちゃっていいんですか！？",
+      "target": "Huh?! Th-Thank you so much!\nCan I really take it home?!",
+      "status": "translated",
+      "source_hash": 3294824507,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_045",
+      "source": "はい。今回の写真、すごく素敵だったので。\nお礼と言っては何ですが……",
+      "target": "Of course. Today's photos came out\nwonderfully. A small token of thanks.",
+      "status": "translated",
+      "source_hash": 1125673986,
+      "speaker": "クライアント"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_046",
+      "source": "わあ～嬉しい……！\nありがとうございます！",
+      "target": "Whoa～ I'm so happy…!\nThank you so much!",
+      "status": "translated",
+      "source_hash": 1509473053,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_047",
+      "source": "良かったじゃないか、真",
+      "target": "Good for you, Makoto.",
+      "status": "translated",
+      "source_hash": 1272169275,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_048",
+      "source": "はい！　すっごく嬉しいです！\nこの子、事務所に置いてもいいですか？",
+      "target": "Yeah! I'm thrilled!\nCan I keep this little guy at the office?",
+      "status": "translated",
+      "source_hash": 1624533599,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_049",
+      "source": "ああ、もちろん構わないよ",
+      "target": "Sure, I don't mind at all.",
+      "status": "translated",
+      "source_hash": 3897564565,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_050",
+      "source": "やーりぃ！\nくまちゃん、ボクと一緒に帰りましょうね～♪",
+      "target": "Awesome!\nLet's go home together, little bear～♪",
+      "status": "translated",
+      "source_hash": 187442616,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_051",
+      "source": "（ぬいぐるみを手にした真は、本当に嬉しそうだ）",
+      "target": "(Holding that plushie,\nMakoto looks genuinely overjoyed.)",
+      "status": "translated",
+      "source_hash": 4033571014,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_05_00_052",
+      "source": "（かっこよくてかわいい、\nくまのぬいぐるみに感謝だな……）",
+      "target": "(I owe a big thanks to that cool-yet-cute\nteddy bear plushie…)",
+      "status": "translated",
+      "source_hash": 810779097,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_001",
+      "source": "（オフの日に空手の稽古をすると聞いて来てみたが、\n珍しいメンバーだな……）",
+      "target": "(I came to watch Makoto's day-off karate\npractice, and… what an unexpected lineup.)",
+      "status": "translated",
+      "source_hash": 2866676384,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_002",
+      "source": "もっと腰を落として！\n型が大事だから！",
+      "target": "Drop your hips lower!\nYour form is what matters!",
+      "status": "translated",
+      "source_hash": 2436511745,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_003",
+      "source": "脇を締めて、鋭く……！\nたあっ！",
+      "target": "Keep your elbows tucked, and strike sharp…!\nHaah!",
+      "status": "translated",
+      "source_hash": 644283087,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_004",
+      "source": "こう、ですかね？\nやあ、たあっ！",
+      "target": "Like this, maybe?\nYah, haah!",
+      "status": "translated",
+      "source_hash": 1848284839,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_005",
+      "source": "そうそう、その調子！　セイッ！",
+      "target": "Yes, yes, just like that! Hah!",
+      "status": "translated",
+      "source_hash": 2340725413,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_006",
+      "source": "せいっ！　あ、今の結構よかったかも！\nねえプロデューサーさん、甘奈、どうだった？",
+      "target": "Hah! Ooh, that one felt pretty good!\nHey, Producer-san, how did Amana look?",
+      "status": "translated",
+      "source_hash": 3715857806,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_007",
+      "source": "ああ。\n今の甘奈、かっこよかったぞ",
+      "target": "Yeah.\nYou looked really cool just now, Amana.",
+      "status": "translated",
+      "source_hash": 595001400,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_008",
+      "source": "えへへ☆\n甘奈、もっと頑張るね！",
+      "target": "Ehehe☆\nAmana's gonna try even harder!",
+      "status": "translated",
+      "source_hash": 3779917270,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_009",
+      "source": "あ、いいな～甘奈さん。\nプロデューサーさん、わたしも見ててください～",
+      "target": "Ooh, no fair, Amana-san～\nProducer-san, watch me too～",
+      "status": "translated",
+      "source_hash": 598603419,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_010",
+      "source": "あ、ああ。\nもちろん、翼の型も見ているよ",
+      "target": "O-Oh, sure.\nOf course I'm watching your form too, Tsubasa.",
+      "status": "translated",
+      "source_hash": 268476127,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_011",
+      "source": "やったぁ♪　せーいっ！\n……ってこれでわたし、ホントにモテるのかな～？",
+      "target": "Yay♪ Haaah!\n…Wait, is this really gonna make me popular～?",
+      "status": "translated",
+      "source_hash": 2177036185,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_012",
+      "source": "うん、きっとね！\nでもふたりとも、今は余計なこと考えないように！",
+      "target": "Yeah, I bet it will!\nBut hey, you two—don't get distracted right now!",
+      "status": "translated",
+      "source_hash": 3765899211,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_013",
+      "source": "ほら、集中して、もう一度……！\n……構えて……拳を突き出す！　セイヤッ！",
+      "target": "Come on, focus and try again…! …Get in\nstance… and punch straight out! Hii-yah!",
+      "status": "translated",
+      "source_hash": 4223579419,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_014",
+      "source": "なんか違う気がするんですけど～？\nもー！　せいやーっ！",
+      "target": "Wait, isn't that kinda off-topic～?\nCome ooon! Hii-yah!",
+      "status": "translated",
+      "source_hash": 1874197617,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_015",
+      "source": "（ど、どういう目的で集まったメンバーなんだ……？\nそれにしても、真の型はさすがに綺麗だな）",
+      "target": "(W-What even brought this group together…?\nStill, Makoto's forms really are crisp as ever.)",
+      "status": "translated",
+      "source_hash": 1470974723,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_016",
+      "source": "それじゃあ、今日の稽古はここまで！\nみんな、お疲れさまでした！",
+      "target": "Alright, that's a wrap for today's training!\nGood work, everyone!",
+      "status": "translated",
+      "source_hash": 530713948,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_017",
+      "source": "お疲れさまでした～！\n空手って、けっこう楽しいんですね～♪",
+      "target": "Good work today～!\nKarate is actually pretty fun～♪",
+      "status": "translated",
+      "source_hash": 2070201421,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_018",
+      "source": "思いっきり身体動かせて、気持ちよかった～！",
+      "target": "Moving my whole body like\nthat felt so refreshing～!",
+      "status": "translated",
+      "source_hash": 505868753,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_019",
+      "source": "真ちゃん、空手の稽古に\n誘ってくれてありがとうございました☆",
+      "target": "Makoto-chan, thank you so much for inviting\nme to karate practice☆",
+      "status": "translated",
+      "source_hash": 1104693190,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_020",
+      "source": "ん？　今日の稽古って、\n真がみんなを集めたのか？",
+      "target": "Hm? Wait, Makoto, were you the one\nwho got everyone together today?",
+      "status": "translated",
+      "source_hash": 413970842,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_021",
+      "source": "はいっ！　真ちゃんが稽古をしてみないかって、\n声をかけてくれたんですよ☆",
+      "target": "Yes! Makoto-chan reached out and asked\nif we'd like to try practicing together☆",
+      "status": "translated",
+      "source_hash": 1402775142,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_022",
+      "source": "いや、ボクもみんなに教えなきゃって思って、\n久々にきちんと型をやってみました",
+      "target": "Well, I figured if I'm teaching everyone,\nI should run through the forms properly too.",
+      "status": "translated",
+      "source_hash": 1515742048,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_023",
+      "source": "アイドルは体力勝負の面もありますからね！\n鍛錬、大事ですよ！　サボれば勘も鈍りますし！",
+      "target": "Idol work takes stamina, after all! Training\nmatters—slack off and your instincts go dull!",
+      "status": "translated",
+      "source_hash": 4228628638,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_024",
+      "source": "確かにな……真、いい感じの指導だったぞ。\n俺も空手をやってみたくなったくらいだ",
+      "target": "True enough… You were a great coach, Makoto.\nYou even made me want to try karate myself.",
+      "status": "translated",
+      "source_hash": 4194177161,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_025",
+      "source": "そ、そうですか？　えへへ……\nプロデューサーに褒められちゃった♪",
+      "target": "R-Really? Ehehe…\nProducer just praised me♪",
+      "status": "translated",
+      "source_hash": 3516618715,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_026",
+      "source": "というわけで、稽古も済んだし……？",
+      "target": "And now that training's all done…?",
+      "status": "translated",
+      "source_hash": 2341025089,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_027",
+      "source": "今から女子会、始めましょう～♪\nあ、プロデューサーさんも参加しますか？",
+      "target": "Let's start our girls' party～♪\nOh, wanna join us, Producer-san?",
+      "status": "translated",
+      "source_hash": 831669474,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_028",
+      "source": "えっ、女子会？　今から、ここで？\nっていうか、俺は参加していいのか……？",
+      "target": "Huh, a girls' party? Right now, right here?\nWait—am I even allowed to join…?",
+      "status": "translated",
+      "source_hash": 2443012418,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_029",
+      "source": "はい！　プロデューサーさんも女子会が\n気になるなら、参加しても大丈夫ですよ☆",
+      "target": "Yes! If you're curious about our girls'\nparty, Producer-san, you're welcome to join☆",
+      "status": "translated",
+      "source_hash": 130847389,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_030",
+      "source": "かわいー魅力の出し方を考えるんだよ☆\n楽しそうでしょ？",
+      "target": "We're gonna share tips on how to bring\nout our cute charm☆ Sounds fun, right?",
+      "status": "translated",
+      "source_hash": 165436950,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_031",
+      "source": "あ、ああ、えーっと……",
+      "target": "O-Oh, uhh…",
+      "status": "translated",
+      "source_hash": 4097640937,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_032",
+      "source": "プロデューサー？\n何か気になるんですか？",
+      "target": "Producer?\nIs something on your mind?",
+      "status": "translated",
+      "source_hash": 2955030832,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_033",
+      "source": "この女子会って……",
+      "target": "About this girls' party…",
+      "status": "translated",
+      "source_hash": 4271122085,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_034",
+      "source": "どういう内容？",
+      "target": "What are you doing?",
+      "status": "translated",
+      "source_hash": 1074231389,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_035",
+      "source": "どういうメンバー？",
+      "target": "Why this lineup?",
+      "status": "translated",
+      "source_hash": 215230860,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_036",
+      "source": "どういう場所？",
+      "target": "Why in a dojo?",
+      "status": "translated",
+      "source_hash": 165592243,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_037",
+      "source": "どういう内容なんだ？",
+      "target": "What are you even planning to do?",
+      "status": "translated",
+      "source_hash": 690257196,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_038",
+      "source": "それは翼達、３人にお任せなので、\nボクも知らないんですけど……",
+      "target": "I left all that up to Tsubasa and the others,\nso I don't actually know either, but…",
+      "status": "translated",
+      "source_hash": 2079148614,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_039",
+      "source": "３人ともすっごくかわいいから、\nボクももっと女の子らしくなれるかなーって！",
+      "target": "All three of them are super cute, so I thought\nmaybe I could get a little more girly too!",
+      "status": "translated",
+      "source_hash": 1026426027,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_040",
+      "source": "ま、真ちゃん、褒めすぎです～！\nそう言われたからには、ナナ、張り切っちゃいます☆",
+      "target": "M-Makoto-chan, you're too sweet～!\nHearing that fires Nana right up☆",
+      "status": "translated",
+      "source_hash": 1152372519,
+      "speaker": "菜々"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_041",
+      "source": "これ、どういうメンバーなんだ？\n珍しい組み合わせかなと思って",
+      "target": "How'd you pick this group?\nJust seemed like an unusual combination.",
+      "status": "translated",
+      "source_hash": 2074647715,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_042",
+      "source": "メンバーですか？\nオフが重なったからっていうのもあるんですけど……",
+      "target": "The members? Well, part of it is just that\nour days off happened to line up, plus…",
+      "status": "translated",
+      "source_hash": 2534683563,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_043",
+      "source": "みんな自分のかわいさを引き出すのが上手だなって\nずっと思ってたから、ボクからお願いしたんです！",
+      "target": "I've always admired how great they are at\nshowing off their cuteness, so I asked them!",
+      "status": "translated",
+      "source_hash": 298529964,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_044",
+      "source": "真さんにそんな風に思ってもらえるなんて、\n嬉しい～♪",
+      "target": "Hearing you say that about us makes me\nso happy, Makoto-san～♪",
+      "status": "translated",
+      "source_hash": 224777707,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_045",
+      "source": "場所がこの道場なのが気になって……",
+      "target": "I was just wondering why\nyou're holding it in a dojo…",
+      "status": "translated",
+      "source_hash": 1619575603,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_046",
+      "source": "えへへ～、これはこれで楽しいよっ！",
+      "target": "Ehehe～, it's fun in its own way!",
+      "status": "translated",
+      "source_hash": 3885072279,
+      "speaker": "甘奈"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_047",
+      "source": "プロデューサー、そんなこと気にしてたんですか？",
+      "target": "Wait, that's what was bothering you, Producer?",
+      "status": "translated",
+      "source_hash": 1811859819,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_048",
+      "source": "空手の後なんだから、そのまま道場で\n女子会って流れ、おかしくないですよ！",
+      "target": "We just finished karate, so having a girls'\nparty right here in the dojo makes total sense!",
+      "status": "translated",
+      "source_hash": 3912489787,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_049",
+      "source": "そうかも……しれない……？",
+      "target": "Maybe… not…?",
+      "status": "translated",
+      "source_hash": 1279709176,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_050",
+      "source": "えっと……悪いけど俺は急な仕事があってな……\nみんなは、どうぞごゆっくり……",
+      "target": "Uhh… Sorry, something urgent came up\nat work… You girls take your time…",
+      "status": "translated",
+      "source_hash": 1926737784,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_051",
+      "source": "はい！　安心してください、プロデューサー！\nしっかりみんなに教えてもらいますから！",
+      "target": "Got it! Don't worry, Producer!\nI'll learn everything they have to teach me!",
+      "status": "translated",
+      "source_hash": 1984000415,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_052",
+      "source": "次に会った時にはボクのかわいさに\nびっくりしちゃうかもしれませんよー！",
+      "target": "Next time you see me, my cuteness might\njust knock your socks off!",
+      "status": "translated",
+      "source_hash": 2770944852,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_053",
+      "source": "次に、って……またすぐ会うけど、\n楽しみにしてるよ",
+      "target": "\"Next time\"… I mean, we'll see each\nother soon, but I'm looking forward to it.",
+      "status": "translated",
+      "source_hash": 3468570810,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_054",
+      "source": "（アイドル同士、お互いの魅力を高め合うのは\nいいことだよな……）",
+      "target": "(Idols helping each other bring out their best\ncharm is a great thing, really…)",
+      "status": "translated",
+      "source_hash": 2393589861,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_055",
+      "source": "なるほど、ここで関節を曲げるのか……。\nこ、こういう感じ？",
+      "target": "I see, so you bend the joint right here…\nL-Like this?",
+      "status": "translated",
+      "source_hash": 1026667292,
+      "speaker": "真の声"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_056",
+      "source": "そうそう、いい感じですっ♪\n真ちゃん、才能ありますよー☆",
+      "target": "Yes, yes, looking great♪\nMakoto-chan, you're a natural☆",
+      "status": "translated",
+      "source_hash": 3461216376,
+      "speaker": "菜々の声"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_057",
+      "source": "うんっ♪　真さん、すっごくかわいいです！",
+      "target": "Mhm♪ Makoto-san, you look super cute!",
+      "status": "translated",
+      "source_hash": 3636542783,
+      "speaker": "翼の声"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_058",
+      "source": "（聞こえてくる限り、平和そうだな。\nそこまで心配しなくても……）",
+      "target": "(From the sound of it, things seem peaceful\nenough. Guess I don't need to worry…)",
+      "status": "translated",
+      "source_hash": 2517358602,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_059",
+      "source": "それじゃあ、さっきの全部\n合わせてやってみたらどうかな～？",
+      "target": "Okay then, how about putting everything\nwe just practiced together～?",
+      "status": "translated",
+      "source_hash": 3203559360,
+      "speaker": "甘奈の声"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_060",
+      "source": "分かった！　やってみるよ！\n右手はここで……足はこの角度で……",
+      "target": "Got it! Here goes!\nRight hand here… leg at this angle…",
+      "status": "translated",
+      "source_hash": 3379231579,
+      "speaker": "真の声"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_061",
+      "source": "できるだけ高い声で……ゴホン！\n……『キャハッ☆』",
+      "target": "Highest voice I can manage… Ahem!\n…\"Teehee☆\"",
+      "status": "translated",
+      "source_hash": 3496323525,
+      "speaker": "真の声"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_06_00_062",
+      "source": "（い、今の声は……。\nまあでも、みんなの仲がいいのは良しとするか）",
+      "target": "(W-What was that voice…? Well, as long\nas everyone's getting along, I guess.)",
+      "status": "translated",
+      "source_hash": 2480309327,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_001",
+      "source": "(真に呼ばれて喫茶店に来た。\n何か相談したいことがあるらしい）",
+      "target": "(Makoto asked me to meet her at a café.\nSounds like she wants my advice on something.)",
+      "status": "translated",
+      "source_hash": 14455677,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_002",
+      "source": "それで真、どうしたんだ？\nなにかあったのか？",
+      "target": "So, Makoto, what's up?\nDid something happen?",
+      "status": "translated",
+      "source_hash": 3325805375,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_003",
+      "source": "あの、相談といいますか……。\nボクのお願いを聞いてもらいたくて……！",
+      "target": "Um, it's less of a problem and more… I was\nhoping you'd hear out a request of mine…!",
+      "status": "translated",
+      "source_hash": 1694027678,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_004",
+      "source": "あの、プロデューサー……ボク、今よりもっと\n『女の子』っぽくなりたいんです！",
+      "target": "Um, Producer… I want to become\neven more \"girly\" than I am right now!",
+      "status": "translated",
+      "source_hash": 3091380876,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_005",
+      "source": "今よりもっと？　最近の真を見ていると、\n十分だと思うけど……",
+      "target": "Even more? From what I've seen lately,\nI think you're already plenty girly…",
+      "status": "translated",
+      "source_hash": 2196218905,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_006",
+      "source": "ええっ、本当ですか！？",
+      "target": "Whaaat, really?!",
+      "status": "translated",
+      "source_hash": 1246065366,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_007",
+      "source": "でも……ルミナスの活動をするようになって、\nかわいいメンバーを近くで見て……",
+      "target": "Still… ever since starting with LUMINOUS,\nseeing all these cute members up close…",
+      "status": "translated",
+      "source_hash": 3122268654,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_008",
+      "source": "ボクもあんな風に、自分なりのかわいい魅力を\nもっとアピールできるお仕事がしたいんです！",
+      "target": "I want jobs where I can show off my own brand\nof cute charm just like them!",
+      "status": "translated",
+      "source_hash": 800496154,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_009",
+      "source": "なるほど……。真が特にルミナスで\n気になってるのは、どのメンバーなんだ？",
+      "target": "I see… Which members in LUMINOUS\nhave caught your eye in particular?",
+      "status": "translated",
+      "source_hash": 3379120091,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_010",
+      "source": "そうですね……、甘奈や甜花とか……。\n菜々もきらりも個性的でかわいいですよね！",
+      "target": "Let's see… Amana and Tenka, for starters…\nNana and Kirari are super unique and cute too!",
+      "status": "translated",
+      "source_hash": 4285343692,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_011",
+      "source": "自分のかわいさをしっかり持ってるって感じで、\nすごく憧れます！",
+      "target": "They've each totally nailed their own kind of\ncuteness—I really look up to that!",
+      "status": "translated",
+      "source_hash": 3742556821,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_012",
+      "source": "真がかわいくなりたいのはわかったけど、\n具体的にはどうするんだ？",
+      "target": "I get that you want to be cuter,\nbut what's your actual plan?",
+      "status": "translated",
+      "source_hash": 3519954884,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_013",
+      "source": "甘奈たちと同じになりたいってわけじゃないだろう？",
+      "target": "You're not trying to become an exact copy\nof Amana and the others, right?",
+      "status": "translated",
+      "source_hash": 481151886,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_014",
+      "source": "そうなんです……。菜々やきらりの真似をしても\nボクらしくはならないから……",
+      "target": "Right… Copying Nana or Kirari\nwouldn't really feel like me…",
+      "status": "translated",
+      "source_hash": 1671120093,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_015",
+      "source": "菜々たちと被らない、新しい仕草とか、\nしゃべり方とかでしょうか？　……難しいですよね",
+      "target": "Maybe new gestures or a way of talking\nthat doesn't copy Nana and the others? Tough…",
+      "status": "translated",
+      "source_hash": 3073577429,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_016",
+      "source": "うーん……。あ、決め台詞みたいなのは、\n真も前に考えてなかったか？",
+      "target": "Hmm… Oh, didn't you come up with\na signature catchphrase a while back?",
+      "status": "translated",
+      "source_hash": 631519352,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_017",
+      "source": "でも、『きゃぴぴぴぴ～ん』って、なんとなく\nイマドキじゃない気がして……",
+      "target": "Yeah, but \"super-cutesy-wutesy～!\" just kinda\nfeels outdated these days…",
+      "status": "translated",
+      "source_hash": 984654033,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_018",
+      "source": "それに、ボクらしいかどうかって考えてたら、\nよくわからなくなってきちゃったんです……",
+      "target": "And the more I wondered if it even fits me,\nthe more lost I got…",
+      "status": "translated",
+      "source_hash": 3345987846,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_019",
+      "source": "なるほどな。\nそれで今日、俺に相談を持ちかけたのか",
+      "target": "Gotcha.\nSo that's why you asked to talk today.",
+      "status": "translated",
+      "source_hash": 4016314275,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_020",
+      "source": "はい……そうなんです……。\nプロデューサー、何かいいアイディアありませんか？",
+      "target": "Yeah… that's it…\nProducer, do you have any good ideas?",
+      "status": "translated",
+      "source_hash": 2368818554,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_021",
+      "source": "新しい仕草やしゃべり方のアイディアか……",
+      "target": "Ideas for new gestures or\na new way of speaking…",
+      "status": "translated",
+      "source_hash": 3462790875,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_022",
+      "source": "探っていこう",
+      "target": "Let's figure it out",
+      "status": "translated",
+      "source_hash": 1502797892,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_023",
+      "source": "そのままでいい",
+      "target": "Just be yourself",
+      "status": "translated",
+      "source_hash": 907749876,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_024",
+      "source": "語尾を変える",
+      "target": "Add a sentence-ender",
+      "status": "translated",
+      "source_hash": 1802952050,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_025",
+      "source": "決め台詞を言う",
+      "target": "Use a catchphrase",
+      "status": "translated",
+      "source_hash": 975827789,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_026",
+      "source": "ここですぐに決めなくても……\n焦らず、じっくり探っていこう",
+      "target": "We don't have to decide right this second…\nNo rush—let's take our time and figure it out.",
+      "status": "translated",
+      "source_hash": 880615520,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_027",
+      "source": "焦る必要はないって分かってるんですが……。\nでも、やっぱり憧れに早く近づきたくて……",
+      "target": "I know I don't need to rush, I really do…\nI just want to get closer to my dream sooner…",
+      "status": "translated",
+      "source_hash": 3613736141,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_028",
+      "source": "気持ちはわかるけど……真の憧れる『女の子』は\n『焦った女の子』じゃないだろ？",
+      "target": "I get how you feel, though… A \"frantic girl\"\nisn't the kind of girl you admire, right?",
+      "status": "translated",
+      "source_hash": 3208206540,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_029",
+      "source": "あっ！　……ホントだ。あんまり焦っても\n別にそういうの、かわいくないですよね",
+      "target": "Oh! …You're right. Getting all worked up\nlike that isn't cute at all, is it?",
+      "status": "translated",
+      "source_hash": 1031301246,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_030",
+      "source": "もっと落ち着いて、考えてみます。\nボクならではのかわいさって、なんなのか",
+      "target": "I'll calm down and think it through—\nwhat kind of cuteness is uniquely mine.",
+      "status": "translated",
+      "source_hash": 2779080970,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_031",
+      "source": "真はそのままでいいと思うけどなぁ",
+      "target": "Honestly, I think you're\nfine just the way you are.",
+      "status": "translated",
+      "source_hash": 900755462,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_032",
+      "source": "現状維持……ってことですよね。\nそれって、かっこいいボクがいいってことですか？",
+      "target": "Stay as I am… That means you'd rather\nI stick to being cool, right?",
+      "status": "translated",
+      "source_hash": 3020555227,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_033",
+      "source": "あっ、それとも、そのままのボクでもかわいいって\nことですか？　そういうことですよね！？",
+      "target": "Wait, or do you mean I'm already cute as I am?!\nThat's what you meant, right?!",
+      "status": "translated",
+      "source_hash": 3740659710,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_034",
+      "source": "……語尾を変えてみるとか？",
+      "target": "…What about trying a cute catchphrase\nat the end of your sentences?",
+      "status": "translated",
+      "source_hash": 4240985359,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_035",
+      "source": "なるほど、語尾を変えるんですね、やってみます！\nえーっと……",
+      "target": "Oh, change how I end my lines! I'll try it!\nLet's see…",
+      "status": "translated",
+      "source_hash": 1827333101,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_036",
+      "source": "プロデューサー、お疲れ様です……ニャ～ン♪",
+      "target": "Producer, thanks for all your\nhard work today… meow～♪",
+      "status": "translated",
+      "source_hash": 78374068,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_037",
+      "source": "…………な、なんか、違わないですか？\nボクらしさも行方不明ですよね……？",
+      "target": "……Uh, doesn't that feel totally wrong?\nLike the real me just went missing…?",
+      "status": "translated",
+      "source_hash": 1034224013,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_038",
+      "source": "決め台詞はどうだ？\n真らしく凛として元気な感じの……",
+      "target": "How about a signature line?\nSomething crisp and upbeat, true to you…",
+      "status": "translated",
+      "source_hash": 2093697177,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_039",
+      "source": "凛として元気な感じの決め台詞……。\nなんかそれって、必殺技みたいじゃないですか？",
+      "target": "A crisp and upbeat signature line…\nDoesn't that sound more like a special move?",
+      "status": "translated",
+      "source_hash": 1727242387,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_040",
+      "source": "ボクが目指すものと、全然違うんですけど……",
+      "target": "That's the complete opposite of what\nI'm aiming for, though…",
+      "status": "translated",
+      "source_hash": 612081734,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_041",
+      "source": "た、たしかに……。これは違ったな",
+      "target": "Y-Yeah, good point… Guess that's not it.",
+      "status": "translated",
+      "source_hash": 2381547801,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_042",
+      "source": "う～ん……。俺としては、\n真はもう十分、かわいいと思ってるけど",
+      "target": "Hmm… Personally, I already think you're\nmore than cute enough, Makoto.",
+      "status": "translated",
+      "source_hash": 3036371858,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_043",
+      "source": "でも自分を磨くのはいいことだし、その辺も含めて\n真に合いそうな仕事を探してくるよ",
+      "target": "Still, polishing yourself is a great thing. I'll\nlook for work that fits what you're going for.",
+      "status": "translated",
+      "source_hash": 3094361915,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_044",
+      "source": "ありがとうございます！　じゃあボクも、\nかわいい仕草の研究、しておきますね！",
+      "target": "Thank you! In the meantime, I'll study up\non cute gestures and mannerisms!",
+      "status": "translated",
+      "source_hash": 834104755,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_045",
+      "source": "ああ。その前に、頼んでたケーキが来たぞ。\n食べてから考えよう",
+      "target": "Sounds good. First, the cake we ordered is here.\nLet's eat, then think it over.",
+      "status": "translated",
+      "source_hash": 3896461752,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_046",
+      "source": "うわぁ、美味しそう！　いただきま～す！\n……ん、ん～！　おーいしーい！！",
+      "target": "Whoa, it looks amazing! Digging in!\n…Mmm, mm～! So gooood!!",
+      "status": "translated",
+      "source_hash": 550423969,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_07_00_047",
+      "source": "（こういう自然なかわいらしさをもっと\nアピールできる仕事、探してみよう）",
+      "target": "(I should find work where she can really\nshow off this natural cuteness of hers.)",
+      "status": "translated",
+      "source_hash": 3418139760,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_001",
+      "source": "（ようやく真が『お姫様役』ができそうな作品の\nオーディションの仕事を取ってこれたぞ！）",
+      "target": "(I finally landed Makoto an audition\nfor a project with a princess role!)",
+      "status": "translated",
+      "source_hash": 3276088223,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_002",
+      "source": "うーん……やっぱり緊張するなぁ。\nお姫様っぽくできるかな？",
+      "target": "Hmm… I'm still pretty nervous after all.\nWonder if I can pull off acting like a princess?",
+      "status": "translated",
+      "source_hash": 3242522890,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_003",
+      "source": "どうすれば、ボクらしくてかわいい\n演技になるんだろう……",
+      "target": "How do I make my performance cute\nwhile still staying true to myself…?",
+      "status": "translated",
+      "source_hash": 262683780,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_004",
+      "source": "でも、演技の練習はしっかりやったし、\nお姫様の仕草だって研究したし！",
+      "target": "Still, I practiced my acting plenty,\nand I studied princess mannerisms too!",
+      "status": "translated",
+      "source_hash": 1314711739,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_005",
+      "source": "大丈夫、大丈夫！\nね、プロデューサー！",
+      "target": "I've got this! I'll be fine!\nRight, Producer?",
+      "status": "translated",
+      "source_hash": 3834639753,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_006",
+      "source": "ああ。でも、オーディションだから、\nもし選ばれなくても落ち込むなよ",
+      "target": "Yeah. Still, it's an audition, so don't get\ntoo down if you don't get picked, okay?",
+      "status": "translated",
+      "source_hash": 3945603032,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_007",
+      "source": "へへっ、大丈夫ですよ！　ボクのかわいさを\nめいっぱい見せつけてやりますから！",
+      "target": "Hehe, don't worry! I'm gonna show them\nevery ounce of my cuteness!",
+      "status": "translated",
+      "source_hash": 1447361809,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_008",
+      "source": "そうか……うん、ほどほどにな",
+      "target": "Right… Sure, just don't overdo it.",
+      "status": "translated",
+      "source_hash": 2854331529,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_009",
+      "source": "あれ、プロデューサー、\nもしかしてボクが失敗するって思ってます？",
+      "target": "Huh? Producer, wait—do you actually think\nI'm going to blow this?",
+      "status": "translated",
+      "source_hash": 1812529261,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_010",
+      "source": "え、俺は……",
+      "target": "Huh? Me? Well, I…",
+      "status": "translated",
+      "source_hash": 3529633964,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_011",
+      "source": "成功する",
+      "target": "You'll nail it",
+      "status": "translated",
+      "source_hash": 579100964,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_012",
+      "source": "失敗する",
+      "target": "You might blow it",
+      "status": "translated",
+      "source_hash": 3732503702,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_013",
+      "source": "成功するって信じてるよ。\n真なら絶対やれるって信じてる",
+      "target": "I believe you'll nail it. I know for sure\nyou can pull this off, Makoto.",
+      "status": "translated",
+      "source_hash": 2858158095,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_014",
+      "source": "でも、お姫様役のオーディションだからな……\nなんだか、俺のほうが緊張してきちゃって",
+      "target": "It's just, since it's a princess audition…\nI think I'm getting even more nervous than you.",
+      "status": "translated",
+      "source_hash": 3488845774,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_015",
+      "source": "あははっ、ボクよりプロデューサーが緊張して\nどうするんですか！",
+      "target": "Ahaha, why are you more nervous than me,\nProducer?!",
+      "status": "translated",
+      "source_hash": 519986632,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_016",
+      "source": "でも、信じてるって言ってくれて……嬉しいです！\n背中を押してもらって、自信がつきました！",
+      "target": "Still, hearing you believe in me makes me\nso happy! You gave me the push I needed!",
+      "status": "translated",
+      "source_hash": 292292240,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_017",
+      "source": "ボク、絶対にこのお姫様役を\n勝ち取ってみせますからね！",
+      "target": "I'm definitely going to win\nthis princess role, just watch!",
+      "status": "translated",
+      "source_hash": 2288646388,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_018",
+      "source": "へへっ。プロデューサー、期待しててください！\n今までで一番かわいいボクを見せてあげますよ！",
+      "target": "Hehe. Just wait and see, Producer!\nI'll show you the cutest me you've ever seen!",
+      "status": "translated",
+      "source_hash": 1633744873,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_019",
+      "source": "……うん、そうだな",
+      "target": "…Yeah, maybe.",
+      "status": "translated",
+      "source_hash": 274478902,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_020",
+      "source": "ううっ……ひどいなぁ、プロデューサー。\nボクだってボクなりにいろいろ考えてるのに",
+      "target": "Ugh… That's mean, Producer. I've been\nthinking this through in my own way too.",
+      "status": "translated",
+      "source_hash": 1130594321,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_021",
+      "source": "オーディションの練習にも付き合ってくれたのに、\nそんな風に思ってたんですね……",
+      "target": "Even after you helped me practice for the\naudition, that's really what you thought…?",
+      "status": "translated",
+      "source_hash": 1973592130,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_022",
+      "source": "やっぱり、プロデューサーも\nボクにお姫様役は似合わないと思ってるんですか？",
+      "target": "Do you really think a princess role\ndoesn't suit me either, Producer?",
+      "status": "translated",
+      "source_hash": 3959577703,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_023",
+      "source": "そうは思ってないよ！\nただ、俺も緊張してて……",
+      "target": "I don't think that at all!\nI'm just nervous myself, and…",
+      "status": "translated",
+      "source_hash": 2639577251,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_024",
+      "source": "うまく行くと信じたいけど……\n俺が信じ切れてないと、真もうまく行かないよな？",
+      "target": "I want to believe it'll go well, and… if I\ndon't believe in you, you can't shine, right?",
+      "status": "translated",
+      "source_hash": 2405061138,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_025",
+      "source": "もう、プロデューサー、しっかりしてくださいよ！",
+      "target": "Come on, Producer, pull yourself together!",
+      "status": "translated",
+      "source_hash": 1966209925,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_026",
+      "source": "次の方お願いしまーす！",
+      "target": "Next contestant, please!",
+      "status": "translated",
+      "source_hash": 2642193829,
+      "speaker": "スタッフ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_027",
+      "source": "おっ、真の番だな！\n頑張ってこい！",
+      "target": "Oh, it's your turn, Makoto!\nGo give it your best!",
+      "status": "translated",
+      "source_hash": 1275379943,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_028",
+      "source": "はい、頑張ってきます！\n……あ、そうだ、その前に……。プロデューサー！",
+      "target": "Right, I'll give it everything I've got!\n…Oh, wait—before I go… Producer!",
+      "status": "translated",
+      "source_hash": 600189678,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_029",
+      "source": "『私のかわいい姿、\nちゃんと見てないと、ダメだからね』",
+      "target": "\"You'd better keep watching how cute I look,\nor else, okay?\"",
+      "status": "translated",
+      "source_hash": 2676978891,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_030",
+      "source": "えっ……",
+      "target": "Wha—",
+      "status": "translated",
+      "source_hash": 1197970074,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_031",
+      "source": "へへ～っ♪　びっくりしました？\nこれがボクなりの、研究の成果です！",
+      "target": "Hehe～♪ Did I surprise you?\nThat was the fruit of my research!",
+      "status": "translated",
+      "source_hash": 3895609956,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_032",
+      "source": "じゃあ、オーディション、行ってきますね！\n勝ち取って来ますよー！",
+      "target": "Alright, I'm off to the audition!\nI'm gonna win this role!",
+      "status": "translated",
+      "source_hash": 566160383,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_08_00_033",
+      "source": "（かわいくなるために一生懸命研究したんだな……。\nお姫様役、勝ち取れるといいな、真！）",
+      "target": "(She studied so hard to become cuter…\nI hope you land that princess role, Makoto!)",
+      "status": "translated",
+      "source_hash": 416070369,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_001",
+      "source": "（先日の『お姫様役』の\nオーディション結果がようやく届いたのだが……）",
+      "target": "(The results from the princess audition\nfinally came in, and…)",
+      "status": "translated",
+      "source_hash": 2272047013,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_002",
+      "source": "どうしてボクが……！",
+      "target": "How did I…!",
+      "status": "translated",
+      "source_hash": 3330221049,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_003",
+      "source": "どうして……王子様役で受かっちゃうんですかー！",
+      "target": "Why did I end up getting cast as the PRINCE?!",
+      "status": "translated",
+      "source_hash": 711858478,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_004",
+      "source": "あんなに練習したのに……。\n女の子っぽいかわいさも研究したのに……！",
+      "target": "Even though I practiced so hard…\nEven though I studied girly cuteness so much…!",
+      "status": "translated",
+      "source_hash": 2591967368,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_005",
+      "source": "プロデューサー、ボク、\nお姫様役のオーディション受けましたよね！？",
+      "target": "Producer, I auditioned for the PRINCESS role,\nright?!",
+      "status": "translated",
+      "source_hash": 810901582,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_006",
+      "source": "あ、ああ、そうだな。\nでも先方がどうしてもって……",
+      "target": "Y-Yeah, you did.\nIt's just that the production team insisted…",
+      "status": "translated",
+      "source_hash": 2993715915,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_007",
+      "source": "オーディションの後、真が転びそうになった女性を\n颯爽と助けたところを見ていたらしくてな……",
+      "target": "Apparently they saw you smoothly catch a woman\nwho nearly tripped right after your audition…",
+      "status": "translated",
+      "source_hash": 898552089,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_008",
+      "source": "あ、あの時の……！？　誰だって目の前で女の子が\n転びそうになったら、とっさに抱きとめますよ！",
+      "target": "W-Wait, that?! Anyone would catch a\ngirl falling right in front of them!",
+      "status": "translated",
+      "source_hash": 1941948098,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_009",
+      "source": "いやぁ……その仕草があんまりにも\nスマートだったものだから……",
+      "target": "Well… the way you did it was just\nso ridiculously suave…",
+      "status": "translated",
+      "source_hash": 3445113437,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_010",
+      "source": "まさに王子様役にふさわしいということで、\n審査員の意見が満場一致したらしいんだ",
+      "target": "The judges unanimously agreed you were\nthe absolute spitting image of their prince.",
+      "status": "translated",
+      "source_hash": 3547927842,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_011",
+      "source": "満場一致で王子様なんですか！？　ううっ……\n今度こそお姫様役ができると思ったのに……",
+      "target": "Unanimous?! For the prince?! Ugh…\nI thought I'd finally get to play a princess…",
+      "status": "translated",
+      "source_hash": 138495521,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_012",
+      "source": "でも映画に出演できるのはすごいことだし、\nファンタジー映画はボクも好きだし……",
+      "target": "Still, being in a movie is huge,\nand I do love fantasy films…",
+      "status": "translated",
+      "source_hash": 2214063098,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_013",
+      "source": "ああ、もう！　こうなったらボクが最高に\nかっこいい王子様、演じ切ってやりますよ！",
+      "target": "Gah, fine! If that's how it is, I'll play\nthe coolest prince anyone has ever seen!",
+      "status": "translated",
+      "source_hash": 4038779420,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_014",
+      "source": "おお！　引き受けてくれるか！\n良かった……！",
+      "target": "Whoa! You'll take the role?\nThank goodness…!",
+      "status": "translated",
+      "source_hash": 3300692218,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_015",
+      "source": "ボクだってプロのアイドルですからね。\n期待に応えないわけにはいきません！",
+      "target": "I'm a pro idol, after all.\nI can't let down people's expectations!",
+      "status": "translated",
+      "source_hash": 2536620077,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_016",
+      "source": "でもボク、今回は王子様じゃなくて、\nお姫様役がやりたかったんですからね！",
+      "target": "Just remember, I really wanted to play\nthe princess this time, not the prince!",
+      "status": "translated",
+      "source_hash": 2285822597,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_017",
+      "source": "プロデューサーはボクの気持ち、\n知っててくれてるって思ってたんですけど……",
+      "target": "I thought you of all people understood\nhow I felt about this, Producer…",
+      "status": "translated",
+      "source_hash": 3006380522,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_018",
+      "source": "もちろん、分かっているよ。でも、きっとこの仕事も\n真のやりたいことに役立つと思うぞ",
+      "target": "Of course I do. Still, I think this job will\nhelp with what you want to achieve too.",
+      "status": "translated",
+      "source_hash": 486199918,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_019",
+      "source": "役立つ……？　王子様役をこなせると、\nかわいくなれるってことですか？",
+      "target": "Help…? How does playing a prince\nhelp me become cuter?",
+      "status": "translated",
+      "source_hash": 99589584,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_020",
+      "source": "ああ、そうだ。\n王子様役に抜擢されたってことは……",
+      "target": "Well, think about it.\nBeing cast as the prince means…",
+      "status": "translated",
+      "source_hash": 2605032155,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_021",
+      "source": "お姫様を\n研究できる",
+      "target": "Study the princess",
+      "status": "translated",
+      "source_hash": 2846249549,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_022",
+      "source": "演技の\n経験を積める",
+      "target": "Gain acting experience",
+      "status": "translated",
+      "source_hash": 3289662748,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_023",
+      "source": "王子の気持ちが\n分かってる",
+      "target": "You understand the prince",
+      "status": "translated",
+      "source_hash": 3078017594,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_024",
+      "source": "王子様役は、お姫様を一番近くで見ることになる。\nお姫様をじっくり観察できるだろう？",
+      "target": "As the prince, you're right beside the\nprincess—you can study her up close, right?",
+      "status": "translated",
+      "source_hash": 1526194402,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_025",
+      "source": "一番お姫様の可愛さが味わえる立場だぞ！\n研究にもってこいじゃないか！",
+      "target": "You've got the best seat to soak in her charm!\nIt's the perfect chance for research, isn't it?",
+      "status": "translated",
+      "source_hash": 1262436562,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_026",
+      "source": "なるほど！　確かに、そうか……\nこれはチャンスってことですね！",
+      "target": "Oh, I see! You're right…\nThis really is a golden opportunity!",
+      "status": "translated",
+      "source_hash": 861625874,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_027",
+      "source": "それに王子様がかっこよければかっこいいほど\nお姫様もより一層かわいくなりますよね！",
+      "target": "Plus, the cooler the prince is,\nthe cuter the princess looks by contrast!",
+      "status": "translated",
+      "source_hash": 3907329466,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_028",
+      "source": "そう考えたら、ワクワクしてきました！\n王子役もお姫様の研究も頑張るぞー！",
+      "target": "Thinking about it like that gets me pumped!\nI'll ace the prince role AND study the princess!",
+      "status": "translated",
+      "source_hash": 1047316358,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_029",
+      "source": "演技の経験を積めば、王子だけじゃなく、いずれ姫の\n仕草や表情もできるようになるんじゃないか",
+      "target": "Build your acting chops, and soon you'll nail\nthe princess's expressions and gestures too.",
+      "status": "translated",
+      "source_hash": 77181526,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_030",
+      "source": "王子様の演技経験は確かに、そのうちどこかで\n役立ちそうですけど、そういう問題じゃなくて……",
+      "target": "Sure, prince experience might help someday,\nbut that's not really the point…",
+      "status": "translated",
+      "source_hash": 1827082830,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_031",
+      "source": "うーん、待てよ。どういうお姫様を\nやりたかったんだっけな、ボク……",
+      "target": "Wait a second… What kind of princess\nwas I even trying to play again…?",
+      "status": "translated",
+      "source_hash": 3269715198,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_032",
+      "source": "まあいいか。撮影ではかわいいドレスや小道具を\nたくさん見られそうですし♪",
+      "target": "Oh well! At least I'll get to see tons of cute\ndresses and props on set♪",
+      "status": "translated",
+      "source_hash": 950671251,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_033",
+      "source": "真は、王子様の気持ちを\nよく理解してる……ってことだよ",
+      "target": "It means you understand how a prince\nfeels better than anyone.",
+      "status": "translated",
+      "source_hash": 873750956,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_034",
+      "source": "いや、多少は分かりますけど、これだと\n結局ボクのかわいさには繋がってないような……",
+      "target": "I mean, kinda, yeah, but I feel like that still\ndoesn't help me get any cuter…",
+      "status": "translated",
+      "source_hash": 2124528326,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_035",
+      "source": "でも、かっこいい仕草について勉強したら、\nかわいい仕草ももっと分かるようになるかも……？",
+      "target": "Though, if I study cool gestures,\nmaybe I'll understand cute ones better too…?",
+      "status": "translated",
+      "source_hash": 468967658,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_036",
+      "source": "まあ、何にしても大きな仕事には違いない。\nしっかりサポートするから、一緒に頑張ろう！",
+      "target": "Either way, this is a huge gig.\nI'll support you all the way, so let's crush it!",
+      "status": "translated",
+      "source_hash": 510651395,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_037",
+      "source": "はい、任せてください、プロデューサー！\nやるからにはバシっとしっかりやりますよ！",
+      "target": "Right! Leave it to me, Producer!\nIf I'm doing this, I'm going all in!",
+      "status": "translated",
+      "source_hash": 612249394,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_038",
+      "source": "プロデューサーもうっかり見とれちゃうくらい、\nかっこいい王子様を、演じてみせますから！",
+      "target": "I'll play a prince so cool that even you'll\ncatch yourself staring, Producer!",
+      "status": "translated",
+      "source_hash": 3996877354,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_039",
+      "source": "ボクのかっこいいところも、見ててくださいね。\nプロデューサー！",
+      "target": "Keep your eyes on my cool side too,\nProducer!",
+      "status": "translated",
+      "source_hash": 1386441687,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_040",
+      "source": "ああ、楽しみにしているよ！",
+      "target": "You bet. I'm looking forward to it!",
+      "status": "translated",
+      "source_hash": 2006147007,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_09_00_041",
+      "source": "（最高の王子様になることを決意した真は……\nハッとするほどかっこよかった）",
+      "target": "(Once Makoto resolved to become the ultimate\nprince, she looked breathtakingly cool.)",
+      "status": "translated",
+      "source_hash": 837523022,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_001",
+      "source": "（真の出演したファンタジー映画の試写会。\n今、幕が上がる……）",
+      "target": "(The preview screening for Makoto's\nfantasy film. The curtain rises now…)",
+      "status": "translated",
+      "source_hash": 2264790176,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_002",
+      "source": "（上演が終わると同時に、\n割れんばかりの拍手が会場に巻き起こった……！）",
+      "target": "(The instant the film ends, thunderous\napplause erupts across the theater…!)",
+      "status": "translated",
+      "source_hash": 3504261440,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_003",
+      "source": "それでは出演者を代表して、王子役の\n菊地真さんからお話を頂きましょう",
+      "target": "Now, representing the cast, let's hear from\nthe star playing the prince, Makoto Kikuchi!",
+      "status": "translated",
+      "source_hash": 2345557187,
+      "speaker": "司会者"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_004",
+      "source": "映画を観てくださったみなさん、\n温かい拍手、ありがとうございます！",
+      "target": "Everyone who came to watch the movie,\nthank you so much for your warm applause!",
+      "status": "translated",
+      "source_hash": 3572731801,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_005",
+      "source": "この作品はボクにとっても大事な作品になりました。\n撮影中は大変なこともあったけど……",
+      "target": "This film has become truly special to me.\nFilming had its tough moments, sure, but…",
+      "status": "translated",
+      "source_hash": 1788941011,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_006",
+      "source": "スタッフのみなさんや共演者のみなさんに\nいろいろ教えてもらって、ボクも成長できました",
+      "target": "With everything the staff and cast taught me,\nI feel like I grew a lot too.",
+      "status": "translated",
+      "source_hash": 4249496212,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_007",
+      "source": "この映画で、みんなにドキドキワクワクして\nもらえたなら嬉しいです！",
+      "target": "If this movie made your hearts race with\nexcitement, that makes me happier than anything!",
+      "status": "translated",
+      "source_hash": 4223514402,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_008",
+      "source": "今日はご鑑賞いただき、\n本当にありがとうございました！",
+      "target": "Thank you all so much\nfor coming to see it today!",
+      "status": "translated",
+      "source_hash": 214489961,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_009",
+      "source": "真、お疲れ様！\n挨拶も堂々としていて、とても良かったよ",
+      "target": "Great work, Makoto!\nYour speech was confident and really well done.",
+      "status": "translated",
+      "source_hash": 1772737818,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_010",
+      "source": "へへっ、やーりぃ！\nいやぁー、嬉しいなぁ♪",
+      "target": "Hehe, nailed it!\nMan, that feels awesome♪",
+      "status": "translated",
+      "source_hash": 1300276683,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_011",
+      "source": "すごい拍手で迎えられて、緊張しましたけど…… \nでも、それだけ映画が好評だったってことですよね！",
+      "target": "That huge applause made me nervous, sure,\nbut it means everyone loved the movie, right?!",
+      "status": "translated",
+      "source_hash": 4140329094,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_012",
+      "source": "ボクもこの映画に出られて、楽しかった……\nいい作品に出会えて良かったです！",
+      "target": "I had such a blast being part of it too…\nI'm so glad I got to work on such a great film!",
+      "status": "translated",
+      "source_hash": 1006782769,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_013",
+      "source": "本当に、いい作品だったよ。\n真の演技も素晴らしかった！",
+      "target": "It really was a wonderful movie.\nYour acting was fantastic too, Makoto!",
+      "status": "translated",
+      "source_hash": 4177012008,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_014",
+      "source": "プロデューサー、ファンタジーが好きなんですか？\nいつもより興奮してるような……",
+      "target": "Producer, are you a big fantasy fan?\nYou seem even more hyped than usual…",
+      "status": "translated",
+      "source_hash": 426816214,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_015",
+      "source": "そりゃ、興奮もするよ。\nあのクライマックスシーンの迫真の演技！",
+      "target": "Of course I'm hyped!\nYour intense performance in that climax scene!",
+      "status": "translated",
+      "source_hash": 1692934366,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_016",
+      "source": "王子が奪われた姫を取り戻すために、\n悪の大司教と対決するところですね！",
+      "target": "Where the prince faces off against the evil\nArchbishop to rescue the kidnapped princess!",
+      "status": "translated",
+      "source_hash": 86377637,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_017",
+      "source": "そうそう、\n王子の怒りと焦燥がひしひしと伝わってきて……",
+      "target": "Yeah, that one! You could really feel the\nprince's fury and desperation coming through…",
+      "status": "translated",
+      "source_hash": 2085632217,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_018",
+      "source": "へへ、あのシーン、\nお客さんにも好評だったみたいです！",
+      "target": "Hehe, sounds like the audience really loved\nthat scene too!",
+      "status": "translated",
+      "source_hash": 3795006902,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_019",
+      "source": "ボクとしては、序盤の姫と妖精達が踊るシーンも\n好きなんですけどね",
+      "target": "Personally, I also loved the early scene where\nthe princess dances with the fairies.",
+      "status": "translated",
+      "source_hash": 3973406536,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_020",
+      "source": "プロデューサーは他に気に入ったシーンって\nありますか？",
+      "target": "Were there any other scenes you liked,\nProducer?",
+      "status": "translated",
+      "source_hash": 3264764321,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_021",
+      "source": "そうだな……。\n他に好きなシーンっていったら……",
+      "target": "Let's see…\nIf I had to pick another favorite scene…",
+      "status": "translated",
+      "source_hash": 2422136942,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_022",
+      "source": "アクションシーン",
+      "target": "The action scenes",
+      "status": "translated",
+      "source_hash": 2402644530,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_023",
+      "source": "姫とのロマンス",
+      "target": "The princess romance",
+      "status": "translated",
+      "source_hash": 4100720482,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_024",
+      "source": "全体的なことになるんだが、\nアクションシーンが総じて最高だった！！",
+      "target": "Honestly, the action scenes across the whole\nmovie were incredible!!",
+      "status": "translated",
+      "source_hash": 2278756284,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_025",
+      "source": "映像の迫力がすごかったですよね！\nボクも身体を張った甲斐がありました！",
+      "target": "The visuals packed such a punch!\nAll my stunts were totally worth it!",
+      "status": "translated",
+      "source_hash": 3383442468,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_026",
+      "source": "真のアクションには、ダンスと空手で鍛えたキレが\nあるからな！　めちゃくちゃかっこよかったぞ！",
+      "target": "Your moves had that crisp edge from dance\nand karate! You looked insanely cool out there!",
+      "status": "translated",
+      "source_hash": 3777636216,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_027",
+      "source": "『かっこいい』だけじゃなく『かわいい』も\nもっとやりたかったですけど……",
+      "target": "I kinda wish I got to be \"cute\" more too,\ninstead of just \"cool,\" though…",
+      "status": "translated",
+      "source_hash": 3389582925,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_028",
+      "source": "今回は王子様だから『かっこいい』が\n最高の褒め言葉です！",
+      "target": "Since I played the prince this time, \"cool\" is\nthe best compliment I could ask for!",
+      "status": "translated",
+      "source_hash": 2951791726,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_029",
+      "source": "姫とのロマンスシーンはドキドキしたな。\nあのシーンの姫が特に可愛かったぞ",
+      "target": "That romance scene with the princess was\nthrilling. She looked especially adorable there.",
+      "status": "translated",
+      "source_hash": 2831838527,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_030",
+      "source": "プロデューサー、それってボクじゃなくて\n姫の感想じゃないですか！",
+      "target": "Producer, that's a compliment for the princess,\nnot me!",
+      "status": "translated",
+      "source_hash": 689741163,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_031",
+      "source": "確かに姫はすっごくかわいかったですけど！\n今後の参考にしようって思いましたけど！",
+      "target": "Sure, she WAS super cute! And yeah, I took\nmental notes for later, okay?!",
+      "status": "translated",
+      "source_hash": 3780159702,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_032",
+      "source": "いや、真の演技が姫の可愛さを引き出してたんだ。\n本当に素晴らしい王子様だったぞ！",
+      "target": "No, your acting is what brought out her charm.\nYou were a truly amazing prince!",
+      "status": "translated",
+      "source_hash": 3392093118,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_033",
+      "source": "お姫様になれなかったのは、\nやっぱりちょっと悔しいですけど……",
+      "target": "Not getting to be the princess still stings\na little bit, sure, but…",
+      "status": "translated",
+      "source_hash": 646545185,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_034",
+      "source": "でも、こうやってプロデューサーや\nみんなが喜んでくれるのは嬉しいですね！",
+      "target": "Seeing you and everyone else so happy like this\nstill makes it all worth it, Producer!",
+      "status": "translated",
+      "source_hash": 1510085651,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_035",
+      "source": "ああ、この瞬間があるから、俺達は頑張れるんだ",
+      "target": "Yeah. Moments like this are why we keep pushing.",
+      "status": "translated",
+      "source_hash": 2713342159,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_036",
+      "source": "そうですね！　……さぁ、プロデューサー。\n遅くならないうちに、事務所に帰りましょうか！",
+      "target": "You bet! …Come on, Producer. Let's head\nback to the office before it gets late!",
+      "status": "translated",
+      "source_hash": 688986302,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_10_00_037",
+      "source": "（微笑んで、颯爽と歩き出す真の姿は\n美しく……本物の王子や姫のようだった）",
+      "target": "(Smiling as she strides off, Makoto looks\nradiant—like a true prince and princess both.)",
+      "status": "translated",
+      "source_hash": 3761952997,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_001",
+      "source": "（真の出演映画が賞にノミネートされ、\n授賞式に来ているのだが……）",
+      "target": "(Makoto's movie was nominated for an award,\nso we're at the ceremony, but…)",
+      "status": "translated",
+      "source_hash": 336765169,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_002",
+      "source": "（真がなかなかステージに出てこない……。\nなにかあったんだろうか？）",
+      "target": "(Makoto still hasn't come out onto the stage…\nDid something happen?)",
+      "status": "translated",
+      "source_hash": 3253589778,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_003",
+      "source": "う、うう……ボク、やっぱり別の服に着替えます。\nこの衣装はちょっと恥ずかしいというか……",
+      "target": "U-Ugh… I'm gonna change into something else.\nThis outfit is kinda embarrassing…",
+      "status": "translated",
+      "source_hash": 3930038986,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_004",
+      "source": "こんな、ヒラヒラな衣装、ライブ以外で着るのは……\nボクにはかわい過ぎるような気がします……",
+      "target": "Wearing something this frilly outside a live\nshow… I feel like it's way too cute for me…",
+      "status": "translated",
+      "source_hash": 4231094669,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_005",
+      "source": "こ、これじゃまるで……その……",
+      "target": "L-Like this, I look just like… um…",
+      "status": "translated",
+      "source_hash": 310811699,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_006",
+      "source": "とってもかわいくって素敵ですよ！\nそれに、今日はあなたがヒロインなんですから！",
+      "target": "It's super cute and looks wonderful on you!\nBesides, today, you're the leading lady!",
+      "status": "translated",
+      "source_hash": 1593859337,
+      "speaker": "姫役の女優"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_007",
+      "source": "ぼ、ボクが、ヒロイン……ですか？",
+      "target": "M-Me? The leading lady…?",
+      "status": "translated",
+      "source_hash": 4130103110,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_008",
+      "source": "そうです！\nほら、皆さんヒロインの登場をお待ちですよ！",
+      "target": "That's right!\nCome on, everyone's waiting for their heroine!",
+      "status": "translated",
+      "source_hash": 1317626053,
+      "speaker": "姫役の女優"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_009",
+      "source": "うん……今日のヒロインは、ボク……！\nはい、みなさんに挨拶をしてきます！",
+      "target": "Yeah… Today, I'm the heroine…!\nOkay! I'll go greet everyone!",
+      "status": "translated",
+      "source_hash": 4272309590,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_010",
+      "source": "菊地真さん、ご登場です！",
+      "target": "Please welcome Makoto Kikuchi to the stage!",
+      "status": "translated",
+      "source_hash": 275493941,
+      "speaker": "司会者"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_011",
+      "source": "（ステージに衣装を着用して登場した真は、\n凛と背筋を伸ばして……）",
+      "target": "(Stepping onto the stage in her dress,\nMakoto stands tall and poised…)",
+      "status": "translated",
+      "source_hash": 4141549151,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_012",
+      "source": "（とてもとても、きれいだった）",
+      "target": "(She looked truly, breathtakingly lovely.)",
+      "status": "translated",
+      "source_hash": 1376903107,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_013",
+      "source": "真、最高の受賞式だったな！\n……って、どうした？　落ち着かなさそうにして……",
+      "target": "What an amazing ceremony, Makoto!\n…Wait, what's wrong? You seem restless…",
+      "status": "translated",
+      "source_hash": 1485366308,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_014",
+      "source": "ぷ、プロデューサー！\nこの格好、ヘンじゃないですか",
+      "target": "P-Producer! Does this outfit look weird on me?!",
+      "status": "translated",
+      "source_hash": 1308172177,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_015",
+      "source": "うう、うまく着れてるのかな。\n似合ってなかったらどうしよう……",
+      "target": "Ugh, am I even pulling this off?\nWhat if it doesn't suit me at all…?",
+      "status": "translated",
+      "source_hash": 2468676756,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_016",
+      "source": "真はいつも着たがってたんじゃないのか？\nその衣装みたいなドレスっぽい服を",
+      "target": "Haven't you always wanted to wear\na fancy dress like this?",
+      "status": "translated",
+      "source_hash": 3192441197,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_017",
+      "source": "そ、そうですけど、ボク、\n王子様役だったじゃないですか！",
+      "target": "W-Well, yeah, but I played the PRINCE\nin the movie!",
+      "status": "translated",
+      "source_hash": 2636706910,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_018",
+      "source": "お姫様みたいな綺麗な女優さん達に囲まれて……\nボクだけ浮いてませんでしたか？",
+      "target": "Surrounded by all those gorgeous actresses…\ndidn't I stick out like a sore thumb?",
+      "status": "translated",
+      "source_hash": 2472670433,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_019",
+      "source": "真……",
+      "target": "Makoto…",
+      "status": "translated",
+      "source_hash": 2683312093,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_020",
+      "source": "大丈夫",
+      "target": "You're fine",
+      "status": "translated",
+      "source_hash": 3338682152,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_021",
+      "source": "心配しすぎ",
+      "target": "You're overthinking",
+      "status": "translated",
+      "source_hash": 2863204496,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_022",
+      "source": "着替えるか？",
+      "target": "Want to change?",
+      "status": "translated",
+      "source_hash": 428245406,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_023",
+      "source": "大丈夫だよ。とってもよく似合ってる。\n俺には真がかわいいお姫様に見えたよ",
+      "target": "You're fine. It looks amazing on you. To me,\nyou looked like a cute princess out there.",
+      "status": "translated",
+      "source_hash": 2161256585,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_024",
+      "source": "ほ、本当ですか……？\nプロデューサーがそう言ってくれるなら……",
+      "target": "R-Really…?\nIf you say so, Producer, then…",
+      "status": "translated",
+      "source_hash": 1712950483,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_025",
+      "source": "ボク、ちょっと自信、持ってもいいのかな……？\nへへ……っ！",
+      "target": "Maybe it's okay to feel a little confident…?\nHehe…!",
+      "status": "translated",
+      "source_hash": 180854219,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_026",
+      "source": "心配しすぎだ。真らしくないぞ",
+      "target": "You're overthinking it. That's not like you.",
+      "status": "translated",
+      "source_hash": 1787821939,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_027",
+      "source": "ボクらしくないって……やっぱりこんな衣装、\n似合わないってことですか！？",
+      "target": "\"Not like me\"?! So you DO think an outfit\nlike this doesn't suit me?!",
+      "status": "translated",
+      "source_hash": 704653722,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_028",
+      "source": "ちがうちがう、もっと自信を持って。\n背筋が伸びてる方が、真らしくてかわいいんだぞ？",
+      "target": "No, no, have some confidence! Standing tall is\nwhat's truly like you—and makes you look cutest.",
+      "status": "translated",
+      "source_hash": 1059386800,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_029",
+      "source": "あっ、そ、そうですよね。\nすみません、ちょっと自信をなくしていました……",
+      "target": "Oh, r-right, of course.\nSorry, I lost my nerve there for a second…",
+      "status": "translated",
+      "source_hash": 548540468,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_030",
+      "source": "じゃあ着替えるか？",
+      "target": "Want to go change, then?",
+      "status": "translated",
+      "source_hash": 3830893877,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_031",
+      "source": "やっぱり、着替えた方がいいと思いますよね……\nボク、変ですよね……",
+      "target": "So you think I should change after all…\nI do look weird, don't I…?",
+      "status": "translated",
+      "source_hash": 2623611075,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_032",
+      "source": "いや、そういうわけじゃないんだが……",
+      "target": "No, that's not what I meant…",
+      "status": "translated",
+      "source_hash": 2580780495,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_033",
+      "source": "衣装なんてステージで着慣れてるだろ、\nどうして今日はそんなに不安なんだ？",
+      "target": "You wear costumes onstage all the time.\nWhy are you so nervous about it today?",
+      "status": "translated",
+      "source_hash": 3139964892,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_034",
+      "source": "だって、ライブとか以外で\nこういう格好するってあんまりなくって……",
+      "target": "Because I almost never dress like this\noutside of live shows…",
+      "status": "translated",
+      "source_hash": 413179675,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_035",
+      "source": "すごく……見られてた気がするし……",
+      "target": "And it felt like…\neveryone was staring right at me…",
+      "status": "translated",
+      "source_hash": 2972034166,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_036",
+      "source": "似合っててきれいだから、注目を浴びたんだ。\n今日の真は、お姫様でヒロインだよ",
+      "target": "Everyone stared because you looked stunning.\nToday, you're the princess and the heroine.",
+      "status": "translated",
+      "source_hash": 550004427,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_037",
+      "source": "へへっ♪\nボクがお姫様でヒロイン……♪",
+      "target": "Hehe♪\nI'm the princess and the heroine…♪",
+      "status": "translated",
+      "source_hash": 3951173114,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_038",
+      "source": "嬉しいな……。\nここはひとつ、お姫様を演じてみようかな！",
+      "target": "That makes me so happy… Maybe I'll\nplay the part of a princess right now!",
+      "status": "translated",
+      "source_hash": 1870075973,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_039",
+      "source": "ああ、せっかくだから……このまま俺に\n真をエスコートさせてくれないか？",
+      "target": "Yeah, since we're here…\nwould you let me escort you, Makoto?",
+      "status": "translated",
+      "source_hash": 4261211334,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_040",
+      "source": "え、エスコート！？　わぁ……う、嬉しいです！\nプロデューサー、ボクの髪とか、変じゃないですか？",
+      "target": "E-Escort me?! Whoa… I'd love that!\nProducer, is my hair okay? Nothing looks weird?",
+      "status": "translated",
+      "source_hash": 2950389116,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_041",
+      "source": "大丈夫。おかしいところなんて、ひとつもないぞ。\nさあ、行こう、お姫様！",
+      "target": "You're fine. Not a single thing out of place.\nShall we go, Princess?",
+      "status": "translated",
+      "source_hash": 3367571344,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_042",
+      "source": "はい、プロデューサー！",
+      "target": "Yes, Producer!",
+      "status": "translated",
+      "source_hash": 36404566,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_043",
+      "source": "プロデューサー、今日はエスコートしてくれて\nありがとうございました！",
+      "target": "Producer, thank you so much for escorting me\ntoday!",
+      "status": "translated",
+      "source_hash": 1603170194,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_044",
+      "source": "本当にお姫様になったみたいで……。\nすごく、嬉しかったです。へへっ♪",
+      "target": "It really felt like I became a real princess…\nI was so happy. Hehe♪",
+      "status": "translated",
+      "source_hash": 3550612283,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_045",
+      "source": "しばらく機会はなさそうですけど、\nこういう衣装を、もっとたくさん着たいなぁ……",
+      "target": "I doubt I'll get another chance soon, but… I'd\nlove to wear outfits like this way more often…",
+      "status": "translated",
+      "source_hash": 3217181352,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_046",
+      "source": "そうだ、ボク、こんな感じの衣装で何か新しいことに\nズバっとチャレンジしてみたいです！",
+      "target": "Oh, I know! I wanna tackle something totally new\nin an outfit like this—and crush it!",
+      "status": "translated",
+      "source_hash": 2669749126,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_047",
+      "source": "そういう系統の衣装でさらなるチャレンジか……。\nうん、それも悪くないな",
+      "target": "A new challenge in a dress like this…\nYeah, that doesn't sound bad at all.",
+      "status": "translated",
+      "source_hash": 1531683733,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_048",
+      "source": "本当ですか！？　ありがとうございます！",
+      "target": "Really?! Thank you so much!",
+      "status": "translated",
+      "source_hash": 3385190459,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_049",
+      "source": "ボクの大人っぽい格好をファンのみんなに披露できる\n舞台……そんなステージに立ってみたいです！",
+      "target": "I want to stand on a stage where I can show\nall the fans this more mature side of me!",
+      "status": "translated",
+      "source_hash": 2219063081,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_050",
+      "source": "ああ、俺も真のそういう姿をみんなに見せつけて、\n大歓声に包まれる舞台が見てみたい……",
+      "target": "Yeah. I want to show everyone that side of you\nand see the stage erupt in cheers…",
+      "status": "translated",
+      "source_hash": 4257092536,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_051",
+      "source": "よし。\nさっそくフェスのスケジュールを組んでみるか！",
+      "target": "Alright.\nLet's get a Fes on the schedule right away!",
+      "status": "translated",
+      "source_hash": 1889542489,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_052",
+      "source": "へへっ、フェスですか！\nバッチリ、アピールしちゃいますから……ふふっ♪",
+      "target": "Hehe, a Fes, huh?\nI'll charm the whole crowd, just watch… Fufu♪",
+      "status": "translated",
+      "source_hash": 4206502790,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_053",
+      "source": "どうしたんだ、笑ったりして……？",
+      "target": "What's up? Why the sudden giggle…?",
+      "status": "translated",
+      "source_hash": 3333780643,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_054",
+      "source": "だって、プロデューサーが\n『みんなに見せつけて』なんて……♪",
+      "target": "Well, you did say \"show everyone,\"\nProducer…♪",
+      "status": "translated",
+      "source_hash": 1848463451,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_055",
+      "source": "プロデューサー、よっぽどボクの\nこの姿を気に入ったみたいですね♪",
+      "target": "Sounds like you really liked seeing me\nin this outfit, Producer♪",
+      "status": "translated",
+      "source_hash": 2033136865,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_056",
+      "source": "いや、俺がというより\nファンが喜んでもらえると思ってだな……",
+      "target": "N-No, it's less about me and more about\nhow happy the fans will be…",
+      "status": "translated",
+      "source_hash": 1514477007,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_057",
+      "source": "あははっ、またまた～。\nもっと素直になってもいいんですよ♪",
+      "target": "Ahaha, suuure～\nIt's okay to be a little more honest, you know♪",
+      "status": "translated",
+      "source_hash": 3666724023,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_058",
+      "source": "『姫をフェスの舞踏会へ招待してください……\n愛しの王子様……！』な～んてね♪",
+      "target": "\"Please invite this princess to the Fes ball,\nmy beloved prince…!\" Just kidding～♪",
+      "status": "translated",
+      "source_hash": 2033792835,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_059",
+      "source": "（調子に乗ると、すぐふざけるけれど、\n真のかっこよさも、かわいさも、本物だ）",
+      "target": "(She gets carried away and teases, sure,\nbut both her cool and cute sides are real.)",
+      "status": "translated",
+      "source_hash": 2476357630,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_00_060",
+      "source": "（きっとフェスでは良い結果を残せるはずだ！）",
+      "target": "(She's sure to put on a great\nshowing at the Fes!)",
+      "status": "translated",
+      "source_hash": 3387961451,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_001",
+      "source": "よくやったな、真！\n手強い相手だったが、よく頑張ったな！",
+      "target": "Way to go, Makoto!\nThose rivals were tough, and you crushed it!",
+      "status": "translated",
+      "source_hash": 2148105300,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_002",
+      "source": "へへっ♪　この衣装があったからですよ！",
+      "target": "Hehe♪ It was all thanks to this outfit!",
+      "status": "translated",
+      "source_hash": 507935783,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_003",
+      "source": "プロデューサー！　ボクのステージ、どうでしたか？\nもうすっかり着こなせてますよね？",
+      "target": "Producer! How was my performance?\nI totally owned the dress this time, right?",
+      "status": "translated",
+      "source_hash": 3542682524,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_004",
+      "source": "ああ、本当のお姫様かと思ったよ！\nステージのパフォーマンスも最高だった",
+      "target": "Yeah, I thought you were a real princess!\nYour stage performance was incredible too.",
+      "status": "translated",
+      "source_hash": 4042661950,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_005",
+      "source": "えっへぇ～。うっれしいな～！\nボク、もうホント、夢みたいで……楽しかったです！",
+      "target": "Ehehe～ That makes me so happy～!\nIt really felt like a dream… I had a blast!",
+      "status": "translated",
+      "source_hash": 3482792761,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_006",
+      "source": "プロデューサー、ボクのために、最高のステージを\n用意してくれて、ありがとうございました！",
+      "target": "Producer, thank you for setting up\nthe best stage ever just for me!",
+      "status": "translated",
+      "source_hash": 2472714386,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_007",
+      "source": "最高のステージにしたのは、真自身だ。\nあの歓声は全部、真へ向けたものだったんだぞ？",
+      "target": "You're the one who made it the best stage,\nMakoto. Every cheer in that crowd was for you.",
+      "status": "translated",
+      "source_hash": 1681305768,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_008",
+      "source": "ボク……いや、姫への歓声！\nみんなに姫のかわいさをお届けできたんだ……",
+      "target": "Cheers for me… no, for the princess! I really\ndelivered a princess's cuteness to everyone…",
+      "status": "translated",
+      "source_hash": 2600330610,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_009",
+      "source": "へへっ♪　あとは白馬の王子様と素敵なお城が\nあれば、もうカンペキなかわいいお姫様ですね♪",
+      "target": "Hehe♪ Add a prince on a white horse and a\ngorgeous castle, and I'm a complete princess♪",
+      "status": "translated",
+      "source_hash": 1565586693,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_010",
+      "source": "プリンセス真の誕生です！\nボクもついにお姫様ですよ～！",
+      "target": "Behold, Princess Makoto is born!\nI'm finally a real princess～!",
+      "status": "translated",
+      "source_hash": 617202378,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_011",
+      "source": "王子か……。\nあいにくここには俺しかいないからな",
+      "target": "A prince, huh…\nUnfortunately, I'm the only guy around here.",
+      "status": "translated",
+      "source_hash": 429311043,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_012",
+      "source": "えっ……。\nプロデューサーが王子役……？",
+      "target": "Huh…?\nYou mean you'd be the prince, Producer…?",
+      "status": "translated",
+      "source_hash": 252651582,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_013",
+      "source": "ぼ、ボクはそんなつもりで言ってませんから！\n本当に、そんな王子様になってほしいなんて……",
+      "target": "I-I didn't mean it like THAT!\nIt's not like I wanted you to be my prince…",
+      "status": "translated",
+      "source_hash": 2526695057,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_014",
+      "source": "ただ、お姫様と言えば白馬の王子かな～と\n思っただけで……",
+      "target": "I just thought, when you say princess, you think\nof a prince on a white horse, that's all…",
+      "status": "translated",
+      "source_hash": 3638769425,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_015",
+      "source": "プロデューサー、早く何か言ってくださいよ！\nボクの言いたかったこと、ちゃんと伝わってます！？",
+      "target": "Producer, say something already!\nYou get what I was trying to say, right?!",
+      "status": "translated",
+      "source_hash": 3917225819,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_016",
+      "source": "あ、ああ。わかってる、わかってる\nだから、まずは落ち着いてくれ……",
+      "target": "Y-Yeah, I got it, I got it!\nSo just calm down first…",
+      "status": "translated",
+      "source_hash": 3284161972,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_017",
+      "source": "あ……。でも、授賞式の時のエスコートは……\nちょっと王子様っぽかったかも……？",
+      "target": "Oh… Though when you escorted me at the\nawards… you were kinda prince-like, maybe?",
+      "status": "translated",
+      "source_hash": 2941039920,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_018",
+      "source": "えっ……？\nああ、あの時か。確かに言われてみれば……",
+      "target": "Huh…?\nOh, back then. Now that you mention it…",
+      "status": "translated",
+      "source_hash": 1235637590,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_019",
+      "source": "わ～！　なんでもないです！\nなんでもないんですから、もうこの話はおしまいっ！",
+      "target": "Wah～! Never mind, it's nothing! It was\nnothing at all, so this conversation is over!",
+      "status": "translated",
+      "source_hash": 1629674840,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_11_01_020",
+      "source": "プリンセスな真ちゃんは、また今度ですっ！",
+      "target": "Princess Makoto will have\nto wait until next time!",
+      "status": "translated",
+      "source_hash": 2691665763,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_001",
+      "source": "（以前のブライダルの仕事が好評で、\n真に再び、新郎役の仕事が舞い込んできた……）",
+      "target": "(Her previous bridal shoot was such a hit that\nMakoto landed another gig playing the groom…)",
+      "status": "translated",
+      "source_hash": 3122013410,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_002",
+      "source": "プロデューサー！　見ててくれましたか？\nボク、ババーンと新郎役をこなしてみせましたよ！",
+      "target": "Producer! Did you see me out there?\nI rocked that groom role from start to finish!",
+      "status": "translated",
+      "source_hash": 1114379423,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_003",
+      "source": "ああ、今回は前よりさらに\nかっこいい新郎だったな",
+      "target": "Yeah, you looked even cooler as a groom\nthan last time.",
+      "status": "translated",
+      "source_hash": 196423132,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_004",
+      "source": "へへっ、かっこいいところはかっこよくこなして、\nかわいい真ちゃんをアピールしなきゃ、ですからね！",
+      "target": "Hehe! I gotta nail the cool parts cleanly so\nI can show off cute Makoto too, after all!",
+      "status": "translated",
+      "source_hash": 2175162499,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_005",
+      "source": "あの映画の続編で、\nまた王子様役もやることになりましたし！",
+      "target": "Plus, I'm playing the prince again\nin the sequel to that movie!",
+      "status": "translated",
+      "source_hash": 3640825534,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_006",
+      "source": "かっこいいボクを応援してくれてる人がいること、\nやっぱり嬉しいなって思うんです！",
+      "target": "Knowing there are people cheering for my cool\nside still makes me really happy, you know!",
+      "status": "translated",
+      "source_hash": 3385965019,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_007",
+      "source": "それと、プロデューサーにエスコートしてもらった、\nあの時の気持ち……",
+      "target": "And also, how I felt back when you\nescorted me, Producer…",
+      "status": "translated",
+      "source_hash": 2558373380,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_008",
+      "source": "本物のお姫様みたいになれた気持ちも、\nまた味わってみたいです！",
+      "target": "I'd love to feel like a real princess\nall over again sometime!",
+      "status": "translated",
+      "source_hash": 2575235546,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_009",
+      "source": "王子様にお姫様に新郎か……",
+      "target": "A prince, a princess, and a groom…",
+      "status": "translated",
+      "source_hash": 2378772494,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_010",
+      "source": "かわいいと、かっこいい。両方の顔を持ってる、\nどっちもある、っていうのが真の一番の魅力だよな",
+      "target": "Cute and cool—having both sides to you\nis your biggest charm of all, Makoto.",
+      "status": "translated",
+      "source_hash": 2999265102,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_011",
+      "source": "ぷ、プロデューサー！\n急に何を言い出すんですか～！？",
+      "target": "P-Producer!\nWhat's gotten into you all of a sudden～?!",
+      "status": "translated",
+      "source_hash": 1336114711,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_012",
+      "source": "プロデューサーはいつもボクのこと\n褒めてくれますけど……",
+      "target": "I know you're always praising me,\nProducer, but…",
+      "status": "translated",
+      "source_hash": 2054889122,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_013",
+      "source": "やっぱり不意打ちはちょっと……\n恥ずかしいです",
+      "target": "Catching me off guard like that is still…\nkinda embarrassing.",
+      "status": "translated",
+      "source_hash": 2628899457,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_014",
+      "source": "はは、真はかっこいいのに、\nそういう反応、すごくかわいいと思うよ",
+      "target": "Haha, you're so cool, yet reactions like that\nare honestly super cute.",
+      "status": "translated",
+      "source_hash": 864122790,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_015",
+      "source": "もう～！　そうやってからかってません？",
+      "target": "Geez～! Are you teasing me right now?",
+      "status": "translated",
+      "source_hash": 2561664997,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_016",
+      "source": "ごめんごめん。でも、本当にそう思うんだ。\n真はかわいくてかっこいい、最高のアイドルだって",
+      "target": "Sorry, sorry. I really mean it, though.\nYou're cute, you're cool—the ultimate idol.",
+      "status": "translated",
+      "source_hash": 750000769,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_017",
+      "source": "う、うう……だから、\nもうその話はいいですってば～……",
+      "target": "U-Ugh… I told you,\nthat's enough of that already～…",
+      "status": "translated",
+      "source_hash": 1910046592,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_018",
+      "source": "あ、そ、そうだ！　ボク、まだ花嫁の役は\nやったことないんですよ！",
+      "target": "O-Oh, right! I still haven't gotten\nto play the bride yet!",
+      "status": "translated",
+      "source_hash": 1506189294,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_019",
+      "source": "せっかくのブライダルの取材なので、\nできればウェディングドレスも着てみたいな～☆",
+      "target": "Since we're at a bridal shoot, I'd love\nto try on a wedding dress too if I can～☆",
+      "status": "translated",
+      "source_hash": 3765919370,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_020",
+      "source": "前回もドレスは着られなかったし……\nね、お願いします、プロデューサー！",
+      "target": "I didn't get to wear a dress last time either…\nCome on, pretty please, Producer!",
+      "status": "translated",
+      "source_hash": 2526888991,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_021",
+      "source": "花嫁か、そうだな……。\n今日は無理だけど、いつか必ず",
+      "target": "A bride, huh… Well,\nnot today, but someday for sure.",
+      "status": "translated",
+      "source_hash": 3657633617,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_022",
+      "source": "絶対の絶対に約束ですよ！\n花嫁かぁ……へへっ！",
+      "target": "Promise? Cross your heart and hope to die!\nA bride, huh… Hehe!",
+      "status": "translated",
+      "source_hash": 600273169,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_023",
+      "source": "覚悟してくださいよ、プロデューサー！",
+      "target": "You'd better be ready for it, Producer!",
+      "status": "translated",
+      "source_hash": 2874236011,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_024",
+      "source": "え、覚悟……何を！？",
+      "target": "Huh? Ready for… what?!",
+      "status": "translated",
+      "source_hash": 3799304400,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_025",
+      "source": "ちゃんと約束してくださいねってことです。\nボクも頑張りますから！",
+      "target": "I mean ready to keep your promise!\nI'll work hard for it too!",
+      "status": "translated",
+      "source_hash": 3434744105,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_026",
+      "source": "（真が拳を突き出す。\nいつもなら拳を合わせるところだけど……）",
+      "target": "(Makoto holds out her fist.\nNormally I'd bump fists with her, but…)",
+      "status": "translated",
+      "source_hash": 3449747072,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_027",
+      "source": "頭を撫でる",
+      "target": "Pat her head",
+      "status": "translated",
+      "source_hash": 1463831002,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_028",
+      "source": "拳を合わせる",
+      "target": "Bump fists",
+      "status": "translated",
+      "source_hash": 2085798065,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_029",
+      "source": "その他(タッチ)",
+      "target": "Other (Touch)",
+      "status": "translated",
+      "source_hash": 2731435220,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_030",
+      "source": "（時間切れ）",
+      "target": "(Time's up)",
+      "status": "translated",
+      "source_hash": 2453585418,
+      "speaker": "タッチ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_031",
+      "source": "ぷ、プロデューサー……？",
+      "target": "P-Producer…?",
+      "status": "translated",
+      "source_hash": 3922930249,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_032",
+      "source": "真は本当によく頑張ってると思う。\n自分の魅力を、磨き続けること……",
+      "target": "I think you've been working really hard, Makoto.\nNever stopping, always polishing your charm…",
+      "status": "translated",
+      "source_hash": 1880115040,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_033",
+      "source": "ますます誰にも真似できない、\nアイドルになっていくんだろうな",
+      "target": "You're going to become an idol\nno one else could ever imitate.",
+      "status": "translated",
+      "source_hash": 389808950,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_034",
+      "source": "へへっ♪　プロデューサーがボクのこと\n見ててくれるおかげですよ！",
+      "target": "Hehe♪ That's all because you're always\nwatching over me, Producer!",
+      "status": "translated",
+      "source_hash": 3792798518,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_035",
+      "source": "へへっ♪　これをやると気合入りますね！\nプロデューサー、走って帰りましょうか？",
+      "target": "Hehe♪ That really fires me up!\nProducer, wanna race back to the office?",
+      "status": "translated",
+      "source_hash": 1440416499,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_036",
+      "source": "ええっ！？　い、今からか！？",
+      "target": "Wha—?! R-Right now?!",
+      "status": "translated",
+      "source_hash": 4136890506,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_037",
+      "source": "冗談ですよ♪　それくらいウェディングドレスの\n仕事に、気合いが入っているってことです！",
+      "target": "Just kidding♪ That's just how pumped I am\nfor that wedding dress shoot!",
+      "status": "translated",
+      "source_hash": 3025569138,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_038",
+      "source": "プロデューサー、そこじゃないですよー",
+      "target": "Hey, Producer, that's not my hand—",
+      "status": "translated",
+      "source_hash": 2568688144,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_039",
+      "source": "いや、真がどのくらいドキドキしてるか\n確認したくて",
+      "target": "Just wanted to check how fast\nyour heart is racing, that's all.",
+      "status": "translated",
+      "source_hash": 1350042367,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_040",
+      "source": "ボク、こんなに顔真っ赤なんだから\n見たらわかるじゃないですか！",
+      "target": "My face is bright red—you can tell\njust by looking at me!",
+      "status": "translated",
+      "source_hash": 3296887005,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_041",
+      "source": "プロデューサー！　ボクと話してるのに、\nどうしてよそ見してるんですか！",
+      "target": "Producer! I'm talking to you here!\nWhy are you looking away?!",
+      "status": "translated",
+      "source_hash": 4201804073,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_042",
+      "source": "あ、ああ、ごめん。\nあのドレスが気になって",
+      "target": "Oh, uh, sorry.\nThat dress over there caught my eye.",
+      "status": "translated",
+      "source_hash": 2138843833,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_043",
+      "source": "でも、真のウェディングドレス姿か……。\nきっと綺麗なんだろうな……",
+      "target": "Still, seeing you in a wedding dress…\nI bet you'd look gorgeous…",
+      "status": "translated",
+      "source_hash": 693643418,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_044",
+      "source": "ぷ、プロデューサー！？\nまたそういうことを言って……",
+      "target": "P-Producer?!\nSaying stuff like that again…",
+      "status": "translated",
+      "source_hash": 3944030010,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_045",
+      "source": "でも、そうですね……。\nその時はプロデューサー、ボクの隣にいてください",
+      "target": "Still, yeah… When that day comes,\nstay right beside me, Producer.",
+      "status": "translated",
+      "source_hash": 106949068,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_046",
+      "source": "え……？",
+      "target": "Huh…?",
+      "status": "translated",
+      "source_hash": 1252479895,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_047",
+      "source": "え？　……あ！　ち、違いますっ！　今のはそのっ！\n花嫁姿の仕事の時も、一緒に仕事したいって意味で！",
+      "target": "Huh? …Oh! N-No, wait! I meant…! I want\nus to work together on the bridal shoot too!",
+      "status": "translated",
+      "source_hash": 1945079211,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_048",
+      "source": "あ、うん。分かったぞ。\nとにかく……頑張ろうな！",
+      "target": "Oh, right. Got it.\nAnyway… let's give it our best!",
+      "status": "translated",
+      "source_hash": 3727886237,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_049",
+      "source": "あ～、もう！　絶対に分かってませんよね！？\n今のは、そういう意味とは違いますからー！！",
+      "target": "Augh, come on! You totally don't get it,\ndo you?! That wasn't what I meant at all!!",
+      "status": "translated",
+      "source_hash": 1252278852,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_A_12_00_050",
+      "source": "（その照れ顔も、最高にかわいくて、かっこいい。\nこれからもずっと、いつまでも大切にしていこう）",
+      "target": "(Even her blushing face is both super cute and\ncool. I'll cherish this forever and always.)",
+      "status": "translated",
+      "source_hash": 1404200237,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_001",
+      "source": "ふんふふーん♪　プロデューサー、\n次はどこに行きましょうか？",
+      "target": "Hmm-hm-hmm♪ Producer,\nwhere should we head next?",
+      "status": "translated",
+      "source_hash": 2739933126,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_002",
+      "source": "オフの日に、ふたりでお買い物って\nサイコーの休日だと思いませんか♪",
+      "target": "Going shopping together on our day off—\nisn't this just the best weekend ever♪",
+      "status": "translated",
+      "source_hash": 2566678683,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_003",
+      "source": "確かに、こうやってのんびりするのは\n久しぶりな感じがするな……",
+      "target": "Yeah, it feels like it's been ages since we\ntook it easy like this…",
+      "status": "translated",
+      "source_hash": 1116686990,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_030",
+      "source": "けど、次の仕事の下見も兼ねてるってことを\n忘れないようにな",
+      "target": "Don't forget we're also scouting locations\nfor your next job, though.",
+      "status": "translated",
+      "source_hash": 3153643983,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_031",
+      "source": "大丈夫ですよ。\nちゃんと覚えています！",
+      "target": "Don't worry.\nI remember loud and clear!",
+      "status": "translated",
+      "source_hash": 3285276129,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_004",
+      "source": "あっ、あそこの雑貨のお店に行きたかったんですよ！\n新しく出来たお店だから、たくさん人が来てるんです",
+      "target": "Oh, I wanted to check out that boutique!\nIt just opened, so it's packed with people!",
+      "status": "translated",
+      "source_hash": 2285452287,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_005",
+      "source": "新しく出来たお店……。ああ、前に牛丼屋さんが\nあった場所のところか。あれ、立ち食いソバだっけ？",
+      "target": "The new shop… Oh, where that beef bowl\nplace used to be? Wait, or was it soba?",
+      "status": "translated",
+      "source_hash": 937759770,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_006",
+      "source": "もう、プロデューサー！\nせっかく、ふたりっきりで出かけてるんですよ！",
+      "target": "Come on, Producer!\nWe're finally out here, just the two of us!",
+      "status": "translated",
+      "source_hash": 1559875806,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_007",
+      "source": "牛丼屋さんとか立ち食いソバとか……！\nムードってものがあってもいいんじゃないですか！？",
+      "target": "Beef bowls and standing soba…!\nCan't we have a little bit of mood here?!",
+      "status": "translated",
+      "source_hash": 4233782622,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_008",
+      "source": "お、俺は思ったことを言っただけで……。\nというより、なんでムードが必要になるんだ……？",
+      "target": "I-I was just saying what came to mind… Wait,\nwhy do we need \"mood\" in the first place…?",
+      "status": "translated",
+      "source_hash": 3611625815,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_009",
+      "source": "うう……どうせデート気分で浮かれてるのは\nボクだけなんですよね……",
+      "target": "Ugh… I guess I'm the only one getting all\nexcited thinking this feels like a date…",
+      "status": "translated",
+      "source_hash": 4027982011,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_010",
+      "source": "……ん？　デート気分……？",
+      "target": "…Huh? Like a date…?",
+      "status": "translated",
+      "source_hash": 3466729865,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_011",
+      "source": "プロデューサーはいつもの仕事帰りくらいの、\nそんなテンションじゃないですか……",
+      "target": "You're acting like we're just walking home\nafter work like any other day, Producer…",
+      "status": "translated",
+      "source_hash": 313794564,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_012",
+      "source": "今日はいつも以上に、\n女の子扱いしてほしいんです……",
+      "target": "Today, more than usual,\nI want you to treat me like a girl…",
+      "status": "translated",
+      "source_hash": 2418171249,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_013",
+      "source": "せっかくのデート気分なんですから……。\n今日はいつも以上に、女の子扱いして欲しいんです！",
+      "target": "Since it feels like a date and all…\nI want you to treat me extra girly today!",
+      "status": "translated",
+      "source_hash": 3994508641,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_014",
+      "source": "あ、そ、そうか……悪かった",
+      "target": "O-Oh, I see… My bad.",
+      "status": "translated",
+      "source_hash": 4005000279,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_015",
+      "source": "あのお店は、オモチャ屋さんですよ……？",
+      "target": "That shop over there is a toy store,\nyou know…?",
+      "status": "translated",
+      "source_hash": 2440926182,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_016",
+      "source": "それなら向こうの雑貨屋さんまで\n手をつないで行くとか……そういうのはどうだ？",
+      "target": "Then what if we hold hands all the way\nto that boutique over there… How about that?",
+      "status": "translated",
+      "source_hash": 3984387481,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_017",
+      "source": "て、て、て、手を……！？",
+      "target": "H-H-H-Hold hands…?!",
+      "status": "translated",
+      "source_hash": 3705201682,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_018",
+      "source": "プロデューサー！　ボクはそういうことが\n言いたいんじゃなくてっ……！",
+      "target": "Producer! That's not what I was trying\nto say at all…!",
+      "status": "translated",
+      "source_hash": 1761718990,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_019",
+      "source": "確かにいつも以上に女の子扱いしてほしい……とか、\nせっかくのデート……とか、言いましたけど",
+      "target": "Sure, I asked to be treated extra\ngirly, like a date and all, but…",
+      "status": "translated",
+      "source_hash": 1436651471,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_020",
+      "source": "もう！　プロデューサーは極端すぎるんですよ！\nもっと、こう、いろいろあるじゃないですか～！",
+      "target": "Geez! You go straight to extremes, Producer!\nThere are, like, other steps in between～!",
+      "status": "translated",
+      "source_hash": 1123470099,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_021",
+      "source": "ご、ごめん。\nそれじゃ、手をつなぐのはやめておこうか",
+      "target": "S-Sorry. Let's skip the hand-holding then,\nshall we?",
+      "status": "translated",
+      "source_hash": 1482185243,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_022",
+      "source": "……ううん。つなぎ、ます……！",
+      "target": "…No. I do want to… hold hands!",
+      "status": "translated",
+      "source_hash": 1098616464,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_023",
+      "source": "ギュッ……",
+      "target": "(Squeeze…)",
+      "status": "translated",
+      "source_hash": 3276027092
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_024",
+      "source": "えっ、真……！？",
+      "target": "Whoa, Makoto…?!",
+      "status": "translated",
+      "source_hash": 2761207772,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_025",
+      "source": "あの……ぷ、プロデューサー……",
+      "target": "Um… P-Producer…",
+      "status": "translated",
+      "source_hash": 3019737325,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_026",
+      "source": "雑貨屋さんまでじゃなくて……。\n今日は、ずっと……手をつないでいたいです……",
+      "target": "Not just to the boutique… Today, I want\nto hold your hand… the whole time…",
+      "status": "translated",
+      "source_hash": 1765668815,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_032",
+      "source": "その……せっかくのデート気分ですし……。\nダメ、ですか？",
+      "target": "I mean… since it feels like a date and all…\nIs that… not okay?",
+      "status": "translated",
+      "source_hash": 20430137,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_027",
+      "source": "えっ……ま、まあそれくらいなら……",
+      "target": "Huh…? W-Well, if that's all…",
+      "status": "translated",
+      "source_hash": 1846279550,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_028",
+      "source": "へへっ、やーりぃ♪　あっ、雑貨屋さんで何か\nプロデューサーとお揃いのものが欲しいですね♪",
+      "target": "Hehe, score♪ Oh, I wanna get matching trinkets\nwith you at the boutique, Producer♪",
+      "status": "translated",
+      "source_hash": 1792510138,
+      "speaker": "真"
+    },
+    {
+      "namespace": "CML_idolchr_0106_A",
+      "key": "Idolchr_0106_Z_01_00_029",
+      "source": "（真と手を繋いで過ごす１日は、なんだかいつもより\n早く時間が過ぎていくようだった）",
+      "target": "(Spending the day holding hands with Makoto,\ntime seemed to fly by faster than ever.)",
+      "status": "translated",
+      "source_hash": 3992215148,
+      "speaker": "Ｐ"
+    }
+  ]
+}

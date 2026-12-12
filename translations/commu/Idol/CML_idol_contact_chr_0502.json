@@ -1,0 +1,1906 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0502",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0502 (211 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_001",
+      "source": "（今日は遊園地で、\n詩花のパレードイベントを手伝うことになった）",
+      "target": "(Today I'm at the amusement park to help out\nwith Shika's parade event.)",
+      "status": "translated",
+      "source_hash": 3358565165,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_002",
+      "source": "プロデューサーさん。\n今日はありがとうございます！",
+      "target": "Producer-san.\nThank you so much for today!",
+      "status": "translated",
+      "source_hash": 930050988,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_003",
+      "source": "こちらこそ、勉強させてもらうよ。\nそれにしても、パレードイベントなんてめずらしいな",
+      "target": "I'm eager to learn from you too.\nStill, a parade event's pretty rare.",
+      "status": "translated",
+      "source_hash": 3230927624,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_004",
+      "source": "ふふっ、実はこの前のパレードを見て、\n思いついたんです",
+      "target": "Hehe, actually, the idea came to me\nafter watching a parade here the other day.",
+      "status": "translated",
+      "source_hash": 506258140,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_005",
+      "source": "遊園地のパレードって、\nとっても華やかで、賑やかで楽しいですよね！",
+      "target": "Amusement park parades are so vibrant,\nlively, and full of joy, aren't they?",
+      "status": "translated",
+      "source_hash": 946082149,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_006",
+      "source": "だから、その楽しさを……。より多くの人に\n知ってもらいたいなって思ったんです！",
+      "target": "So I wanted to share that joy…\nwith as many people as I possibly could!",
+      "status": "translated",
+      "source_hash": 3770562869,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_007",
+      "source": "……なるほどな。\n詩花らしい、素敵なイベントだと思うぞ！",
+      "target": "…I see. That sounds like a\nwonderful event—very you, Shika!",
+      "status": "translated",
+      "source_hash": 2298688997,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_008",
+      "source": "ありがとうございます！　……あ、ひとつ\n相談したいことがあるんですけど、いいですか？",
+      "target": "Thank you! …Oh, there's one thing I'd like\nto ask your advice on, if you don't mind.",
+      "status": "translated",
+      "source_hash": 1769313343,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_009",
+      "source": "ああ。俺ができる範囲で相談に乗るぞ。\nそれで、どういう内容なんだ？",
+      "target": "Sure, I'll help however I can.\nSo, what's on your mind?",
+      "status": "translated",
+      "source_hash": 2146507170,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_010",
+      "source": "はい。実は、イベントの途中で、\n私が色々な格好をする企画があるんですが",
+      "target": "Well, midway through the event, I'll\ndress up in different outfits…",
+      "status": "translated",
+      "source_hash": 622956889,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_011",
+      "source": "その企画で、どんなテーマの\n衣装にすればいいか、決めかねてて",
+      "target": "And I just can't decide what theme\nto go with for the costume in that segment.",
+      "status": "translated",
+      "source_hash": 713137774,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_012",
+      "source": "スタッフのみなさんとも相談して、\n天使と悪魔のどちらかまでは絞ったんですけど……",
+      "target": "After talking with the staff, we narrowed it\ndown to either an angel or a devil, but…",
+      "status": "translated",
+      "source_hash": 3298969705,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_013",
+      "source": "それで俺に意見を聞きたいってわけか。\n天使と悪魔、両極端なテーマだけど……",
+      "target": "And you want my opinion on which to pick?\nAngel and devil are polar opposites, so…",
+      "status": "translated",
+      "source_hash": 2127782827,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_014",
+      "source": "天使な詩花",
+      "target": "Angel Shika",
+      "status": "translated",
+      "source_hash": 3973129990,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_015",
+      "source": "悪魔な詩花",
+      "target": "Devil Shika",
+      "status": "translated",
+      "source_hash": 3297434377,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_016",
+      "source": "天使がいいと思うぞ。詩花にピッタリだ",
+      "target": "I think an angel's the way to go. It suits you.",
+      "status": "translated",
+      "source_hash": 2492520469,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_017",
+      "source": "ありがとうございます。\nよければ、理由を教えてもらってもいいですか？",
+      "target": "Thank you.\nIf you don't mind, could you tell me why?",
+      "status": "translated",
+      "source_hash": 172829535,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_018",
+      "source": "詩花は、多くの人にこのイベントを\n楽しんでもらいたいんだよな？",
+      "target": "You want as many people as possible\nto enjoy this event, right?",
+      "status": "translated",
+      "source_hash": 409832902,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_019",
+      "source": "はい。子どもも大人もお年寄りの方も……\nみんなが楽しめる……そんな夢の空間にしたいです！",
+      "target": "Yes. Children, adults, seniors—everyone…\nI want to make it a dreamlike space for all!",
+      "status": "translated",
+      "source_hash": 2005132476,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_020",
+      "source": "それなら、詩花の清楚な魅力をアピールすればいい。\n年齢に関係なくみんなが喜んでくれるはずだ",
+      "target": "Then lean into your pure, graceful\ncharm. Everyone's sure to love it.",
+      "status": "translated",
+      "source_hash": 2884233634,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_021",
+      "source": "俺も手伝うから、天使の衣装に合うイベント内容を、\n一緒に考えよう！",
+      "target": "I'll help too, so let's brainstorm some\nevent ideas that match the angel outfit!",
+      "status": "translated",
+      "source_hash": 1406466138,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_022",
+      "source": "分かりました！\nプロデューサーさん、よろしくお願いします！",
+      "target": "Understood!\nThank you for your help, Producer-san!",
+      "status": "translated",
+      "source_hash": 4126213364,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_023",
+      "source": "みなさん、楽しんでますか？\n私と一緒に、夢のような時間を過ごしましょう♪",
+      "target": "Is everyone having fun?\nCome spend a dreamlike moment with me♪",
+      "status": "translated",
+      "source_hash": 3171549169,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_024",
+      "source": "（天使の衣装を着た詩花。\nその姿は、老若男女問わず好評だった！）",
+      "target": "(Shika in her angel outfit.\nShe was a huge hit with guests of all ages!)",
+      "status": "translated",
+      "source_hash": 1100895343,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_025",
+      "source": "（結果、イベントは大成功。\nまさに、詩花が望んだ夢の空間だな！）",
+      "target": "(The event was a massive hit—truly\nthe dreamlike space Shika wished for!)",
+      "status": "translated",
+      "source_hash": 2201235503,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_026",
+      "source": "詩花の意外な一面を見せる意味で、\n悪魔にするのはどうだろう？",
+      "target": "How about going with a devil, to show off\na surprising new side of you?",
+      "status": "translated",
+      "source_hash": 1596444383,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_027",
+      "source": "遊園地のショーの悪役みたいなイメージかな。\nそれを、悪魔の格好をした詩花が演じるんだ",
+      "target": "Like a theme park show villain, with\nyou playing it dressed as a devil.",
+      "status": "translated",
+      "source_hash": 3378053124,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_028",
+      "source": "なるほど、分かりました。\n少し恥ずかしいですけど、その方向で考えてみますね",
+      "target": "I see, understood. It's a little\nembarrassing, but I'll give it a try.",
+      "status": "translated",
+      "source_hash": 4090086845,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_029",
+      "source": "よし、どうせなら、普段見れない詩花を\nお客さんたちに見せようか！　",
+      "target": "All right, let's show the crowd a side\nof Shika they don't normally see!",
+      "status": "translated",
+      "source_hash": 993602055,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_030",
+      "source": "ふふふふ……今日はみんなを、\n甘美な世界に招待してあげるわ～……",
+      "target": "Hehehe… Today, I'll invite you all\ninto a sweet, enchanting world…",
+      "status": "translated",
+      "source_hash": 4124008617,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_031",
+      "source": "（小悪魔風の演技をする詩花。しかし、老人や\n子どもには、あまり評判が良くなかった……）",
+      "target": "(Shika's little-devil act didn't go\nover well with seniors and kids…)",
+      "status": "translated",
+      "source_hash": 2077506353,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_032",
+      "source": "（うーん、ダメだったか……。\n詩花に申し訳ないことをしてしまった……）",
+      "target": "(Hmm, guess that missed the mark…\nI feel bad for steering Shika the wrong way…)",
+      "status": "translated",
+      "source_hash": 1048982518,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_033",
+      "source": "（今回の仕事は成功だ！）",
+      "target": "(This job was a success!)",
+      "status": "translated",
+      "source_hash": 562072755,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "spworkchr_0502_A_01_00_034",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job didn't go well. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_001",
+      "source": "ん？　詩花じゃないか。\nこんなところで奇遇だな",
+      "target": "Hm? Is that Shika?\nFancy running into you here.",
+      "status": "translated",
+      "source_hash": 1597040927,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_002",
+      "source": "あ、プロデューサーさん。グリュース・ゴット♪\nルミナスのみなさんはお元気ですか？",
+      "target": "Oh, Producer-san. Grüß Gott♪\nIs everyone in LUMINOUS doing well?",
+      "status": "translated",
+      "source_hash": 629151327,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_003",
+      "source": "ああ。みんな元気だよ。\nそっちはどうだ？",
+      "target": "Yeah, everyone's doing great.\nHow about on your end?",
+      "status": "translated",
+      "source_hash": 1971767547,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_004",
+      "source": "ふふっ♪　それは何よりです。\nこちらも元気ですよ",
+      "target": "Hehe♪ I'm glad to hear that.\nWe're all doing wonderfully too.",
+      "status": "translated",
+      "source_hash": 2813467342,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_005",
+      "source": "そうか。同じ世界で頑張っている者同士、\nお互い頑張ろうな",
+      "target": "Good to hear. Since we're in the same industry,\nlet's both keep giving it our all.",
+      "status": "translated",
+      "source_hash": 2038171007,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_006",
+      "source": "はい！　お仕事でご一緒できるのを、\n楽しみにしていますね♪",
+      "target": "Yes! I'm looking forward to the day\nwe get to work together♪",
+      "status": "translated",
+      "source_hash": 2771542979,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_007",
+      "source": "その時は、よろしく！\nいろいろと勉強させてもらうよ！",
+      "target": "Count me in when that day comes!\nI'll be sure to learn a lot from you!",
+      "status": "translated",
+      "source_hash": 3052198874,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_A_01_00_008",
+      "source": "はい、こちらこそっ♪\nそれでは、また！",
+      "target": "I look forward to it too♪\nWell then, until next time!",
+      "status": "translated",
+      "source_hash": 2232934586,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_B_02_00_001",
+      "source": "グリュース・ゴット、プロデューサーさん♪\n朝にお会いするなんて、めずらしいですね",
+      "target": "Grüß Gott, Producer-san♪\nIt's rare to run into you in the morning.",
+      "status": "translated",
+      "source_hash": 4084851719,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_B_02_00_002",
+      "source": "あ、おはよう。詩花。\n今日はプライベートなのか？",
+      "target": "Oh, morning, Shika.\nOut on your day off today?",
+      "status": "translated",
+      "source_hash": 3337819606,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_B_02_00_003",
+      "source": "いえ、今日はこれから、\n玲音さんと亜夜ちゃんと一緒にレッスンなんです",
+      "target": "No, I'm actually heading to a lesson\nwith Leon-san and Aya-chan now.",
+      "status": "translated",
+      "source_hash": 2192402608,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_B_02_00_004",
+      "source": "そうか。それはお疲れ様。\nディアマントのパフォーマンス、期待してるよ",
+      "target": "I see. Keep up the good work. I'm looking\nforward to Diamant's next performance.",
+      "status": "translated",
+      "source_hash": 1003600112,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_B_02_00_005",
+      "source": "ふふ、ありがとうございます。\n私もルミナスのみなさんの活躍、期待してますね♪",
+      "target": "Hehe, thank you.\nI'll be cheering on everyone in LUMINOUS too♪",
+      "status": "translated",
+      "source_hash": 744031647,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_B_02_00_006",
+      "source": "ああ、お互いに頑張ろうな。\nそれじゃ、また",
+      "target": "Yeah, let's both do our best.\nSee you around.",
+      "status": "translated",
+      "source_hash": 181292198,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_B_02_00_007",
+      "source": "はい、お互い頑張りましょう！\nそれでは、失礼します♪",
+      "target": "Yes, let's both give it our all!\nExcuse me, then♪",
+      "status": "translated",
+      "source_hash": 2151016831,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_D_01_00_001",
+      "source": "グリュース・ゴット♪\nプロデューサーさん、今日はいい天気ですね",
+      "target": "Grüß Gott♪ The weather is lovely\ntoday, isn't it, Producer-san?",
+      "status": "translated",
+      "source_hash": 1157334450,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_D_01_01_001",
+      "source": "奇遇ですね、プロデューサーさん。\nよかったら途中まで一緒に行きませんか？",
+      "target": "What a coincidence, Producer-san.\nIf you'd like, shall we walk together for a bit?",
+      "status": "translated",
+      "source_hash": 1577849741,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_E_02_00_001",
+      "source": "プロデューサーさん。今帰りなんですか？\nよかったら、車に乗っていきますか？",
+      "target": "Producer-san, are you heading home now?\nIf you'd like, would you care for a ride?",
+      "status": "translated",
+      "source_hash": 195924945,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_E_02_01_001",
+      "source": "こんばんは、プロデューサーさん。\n車から見かけたので……ご挨拶しようと思って",
+      "target": "Good evening, Producer-san. I spotted you\nfrom the car… so I wanted to say hello.",
+      "status": "translated",
+      "source_hash": 3031753686,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_001",
+      "source": "（収録も一段落したし、次の予定まで休憩するか。\nん？　あそこにいるのは……）",
+      "target": "(Recording's wrapped for now—time to rest\ntill the next job. Hm? Isn't that…?)",
+      "status": "translated",
+      "source_hash": 2396677941,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_002",
+      "source": "あっ、プロデューサーさん！\nグリュース・ゴット♪",
+      "target": "Oh, Producer-san!\nGrüß Gott♪",
+      "status": "translated",
+      "source_hash": 3251003613,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_003",
+      "source": "お疲れ様、詩花。\n今日は収録か？",
+      "target": "Good work today, Shika.\nHere for a recording?",
+      "status": "translated",
+      "source_hash": 1676881079,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_004",
+      "source": "はい、今は休憩中なんです",
+      "target": "Yes, I'm on a break right now.",
+      "status": "translated",
+      "source_hash": 3850741063,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_005",
+      "source": "そうだ、聞いてください！\nこの前、遊園地に行ってきたんです",
+      "target": "Oh, listen to this!\nI went to an amusement park the other day.",
+      "status": "translated",
+      "source_hash": 1783946591,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_006",
+      "source": "私、遊園地でとっても楽しみにしていることが\nあるんですけど……なにか分かりますか？",
+      "target": "There's something I always look forward to most\nat amusement parks… Can you guess what it is?",
+      "status": "translated",
+      "source_hash": 1224842863,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_007",
+      "source": "そうだな、遊園地といえば……",
+      "target": "Let's see… When it comes to amusement parks…",
+      "status": "translated",
+      "source_hash": 1011832715,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_008",
+      "source": "パレードを\n見ること",
+      "target": "Watching the parade",
+      "status": "translated",
+      "source_hash": 396916467,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_009",
+      "source": "アトラクションに\n乗ること",
+      "target": "Going on the rides",
+      "status": "translated",
+      "source_hash": 2895778578,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_010",
+      "source": "ポップコーンの\n食べ比べ",
+      "target": "Sampling popcorn",
+      "status": "translated",
+      "source_hash": 1427478027,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_011",
+      "source": "パレードを見ることか？\n詩花はそういうの好きそうだよな",
+      "target": "Watching the parade?\nYou seem like you'd really love those, Shika.",
+      "status": "translated",
+      "source_hash": 1347146076,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_012",
+      "source": "はい！　私、パレードが大好きなんです♪\n待っている間もワクワクしますよね",
+      "target": "Yes! I just adore parades♪\nEven waiting for one to start is so exciting!",
+      "status": "translated",
+      "source_hash": 3110384510,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_013",
+      "source": "アトラクションに乗ることか？\n定番といえば、ジェットコースターだよな",
+      "target": "Going on the rides?\nRoller coasters are the classic choice, right?",
+      "status": "translated",
+      "source_hash": 3049335252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_014",
+      "source": "アトラクションも楽しいですよね♪\nでも、私が一番楽しみなのはパレードなんです",
+      "target": "The rides are fun too, of course♪ Still,\nwhat I look forward to most is the parade.",
+      "status": "translated",
+      "source_hash": 369193197,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_015",
+      "source": "ポップコーンの食べ比べか？\nいろんな種類のフレーバーがあって楽しそうだ",
+      "target": "Sampling different popcorn flavors?\nThere are so many varieties, it sounds fun.",
+      "status": "translated",
+      "source_hash": 321737335,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_016",
+      "source": "あ、いえ、一番楽しみなのはパレードで……。\nでも、ポップコーンもおいしいですよね",
+      "target": "Well, I look forward to the parade\nmost… Though the popcorn's great!",
+      "status": "translated",
+      "source_hash": 838198539,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_017",
+      "source": "そうだ、プロデューサーさん。\n今度、一緒に遊園地に行きませんか？",
+      "target": "Oh, Producer-san. Would you go to\nan amusement park with me sometime?",
+      "status": "translated",
+      "source_hash": 654081743,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_018",
+      "source": "誘ってくれてありがとう。\nせっかくだけど、ちょっと予定が埋まっててな……",
+      "target": "Thanks for the invite. I appreciate\nit, but my schedule's pretty packed…",
+      "status": "translated",
+      "source_hash": 176921990,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_019",
+      "source": "そうですか……。残念です。\nいつか一緒に行けたら、うれしいです！",
+      "target": "I see… That's a shame. It would make\nme so happy if we could go someday!",
+      "status": "translated",
+      "source_hash": 3212523261,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_020",
+      "source": "ああ、そうだな。",
+      "target": "Yeah, definitely.",
+      "status": "translated",
+      "source_hash": 865120378,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_01_021",
+      "source": "（もし行けたとしても、\n黒井社長になにか言われそうだ……）",
+      "target": "(Even if I could go, President Kuroi\nwould probably have something to say…)",
+      "status": "translated",
+      "source_hash": 3358698839,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_001",
+      "source": "（ルミナスのみんなに差し入れを買うため、\nアップルパイで有名なお店にやって来た……）",
+      "target": "(I came to a shop famous for its apple pie\nto pick up treats for everyone in LUMINOUS…)",
+      "status": "translated",
+      "source_hash": 3851055465,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_002",
+      "source": "おっ、詩花じゃないか。こんな所で奇遇だな",
+      "target": "Oh, Shika? What a coincidence seeing you here.",
+      "status": "translated",
+      "source_hash": 3027915619,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_003",
+      "source": "あっ、プロデューサーさん。\nもしかして、アップルパイを買いに来たんですか？",
+      "target": "Oh, Producer-san.\nDid you come here for apple pie too?",
+      "status": "translated",
+      "source_hash": 1104301595,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_004",
+      "source": "私、ここのアップルパイが好きで、\nよく差し入れ用に買っているんです♪",
+      "target": "I love the apple pie here, so I often\nbuy some as treats for everyone♪",
+      "status": "translated",
+      "source_hash": 3522273880,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_005",
+      "source": "でも、そろそろ玲音さんや亜夜ちゃんに\n飽きられているかもって気になってて……",
+      "target": "Though lately I've been worried Leon-san and\nAya-chan might be getting tired of them…",
+      "status": "translated",
+      "source_hash": 351027757,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_006",
+      "source": "詩花の差し入れを、\nそんな風に受け取らないと思うが……。そうだな……",
+      "target": "I doubt they'd ever take a gift\nfrom you like that… Let's see…",
+      "status": "translated",
+      "source_hash": 1139943184,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_007",
+      "source": "アレンジを提案する",
+      "target": "Suggest adding toppings",
+      "status": "translated",
+      "source_hash": 524402839,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_008",
+      "source": "飽きていないと\n慰める",
+      "target": "Reassure her they love it",
+      "status": "translated",
+      "source_hash": 348081638,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_009",
+      "source": "他の差し入れを\n提案する",
+      "target": "Suggest other treats",
+      "status": "translated",
+      "source_hash": 41133613,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_010",
+      "source": "アイスやホイップクリームを足して、\nアレンジをしてみたらどうだ？",
+      "target": "How about switching it up by adding\nice cream or whipped cream?",
+      "status": "translated",
+      "source_hash": 1819568010,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_011",
+      "source": "わあ、いいですね！　みんなでいろんなアレンジを\n試してみるのも、楽しそうです♪",
+      "target": "Oh, what a lovely idea! Trying out different\ntoppings together sounds like so much fun♪",
+      "status": "translated",
+      "source_hash": 933841657,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_012",
+      "source": "飽きるなんてことはないだろう。\nなによりも、詩花の気持ちがこもっているんだからな",
+      "target": "I'm sure they'd never get tired of them. What\nmatters most is the heart you put into them.",
+      "status": "translated",
+      "source_hash": 1227563316,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_013",
+      "source": "ありがとうございます……。そうですよね、\nふたりともいつも喜んでくれますから♪",
+      "target": "Thank you… You're right.\nThey both always seem so happy to have them♪",
+      "status": "translated",
+      "source_hash": 3427115120,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_014",
+      "source": "甘くない差し入れはどうだ？　フライドチキンなんか\n食べ応えがあっていいんじゃないか",
+      "target": "How about something savory instead?\nFried chicken is nice and filling, isn't it?",
+      "status": "translated",
+      "source_hash": 1142337574,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_015",
+      "source": "スイーツ以外の差し入れもいいですね。\nあ、でも、レッスン前に揚げ物は重たいかも……",
+      "target": "Savory treats are a nice thought too. Oh, though\nfried food might be heavy before a lesson…",
+      "status": "translated",
+      "source_hash": 893352319,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_016",
+      "source": "相談に乗ってくださって、ありがとうございました。\n今度、ルミナスのみなさんとお茶でも♪",
+      "target": "Thank you so much for listening to my worries.\nLet's all have tea with LUMINOUS sometime♪",
+      "status": "translated",
+      "source_hash": 852181685,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_02_017",
+      "source": "ああ、そうだな。楽しみにしているよ",
+      "target": "Yeah, sounds great. I'll look forward to it.",
+      "status": "translated",
+      "source_hash": 1723041505,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_001",
+      "source": "（今日は事務所の備品を買いに、\nショッピングモールにやってきた）",
+      "target": "(Today I came to the shopping mall\nto pick up some office supplies.)",
+      "status": "translated",
+      "source_hash": 3225966520,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_002",
+      "source": "ええと、ボールペンにメモ用紙は買ったから、\nあと必要な物は……",
+      "target": "Let's see, I got pens and notepads,\nso next on the list is…",
+      "status": "translated",
+      "source_hash": 609180223,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_003",
+      "source": "あれ？　ホビー売り場にいるのは……詩花じゃないか",
+      "target": "Huh? Over in the hobby\naisle… isn't that Shika?",
+      "status": "translated",
+      "source_hash": 2261355547,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_004",
+      "source": "グリュース・ゴット♪\nプロデューサーさんもお買い物ですか？",
+      "target": "Grüß Gott♪\nAre you out shopping too, Producer-san?",
+      "status": "translated",
+      "source_hash": 1530034698,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_005",
+      "source": "ああ、備品の買い出しにな。\n詩花はどうしてここに？",
+      "target": "Yeah, picking up office supplies.\nWhat brings you here, Shika?",
+      "status": "translated",
+      "source_hash": 1489481906,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_006",
+      "source": "私の好きなアニメのグッズが新しく発売されたので、\n買いに来ちゃいました",
+      "target": "New merch from my favorite anime just came out,\nso I couldn't resist coming to buy some.",
+      "status": "translated",
+      "source_hash": 3807320300,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_007",
+      "source": "なるほどな。\n詩花が買いに来たのは……",
+      "target": "I see.\nSo what you came here to buy is…",
+      "status": "translated",
+      "source_hash": 3552637263,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_008",
+      "source": "ロボットの\nフィギュア",
+      "target": "A robot figure",
+      "status": "translated",
+      "source_hash": 3529769745,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_009",
+      "source": "魔法少女の\n変身ステッキ",
+      "target": "A magical girl wand",
+      "status": "translated",
+      "source_hash": 1362319132,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_010",
+      "source": "キャラの描かれた\nキーホルダー",
+      "target": "A character keychain",
+      "status": "translated",
+      "source_hash": 1378984993,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_011",
+      "source": "あの新商品コーナーの棚に置いてある、\nロボットのフィギュアか？",
+      "target": "Is it that robot figure over there\non the new arrivals shelf?",
+      "status": "translated",
+      "source_hash": 3813424271,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_012",
+      "source": "そうなんです！　前から好きなアニメなんですけど、\n作りが細かくてかっこいいですよね♪",
+      "target": "Yes, that's the one! I've loved this anime\nforever. The detailing is so intricate and cool♪",
+      "status": "translated",
+      "source_hash": 4083321427,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_013",
+      "source": "あの新商品コーナーの棚に置いてある、\n魔法少女の変身ステッキか？",
+      "target": "Is it that magical girl transformation wand\nover on the new arrivals shelf?",
+      "status": "translated",
+      "source_hash": 763640454,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_014",
+      "source": "今日は違うんですけど、ステッキもかわいい\nですよね♪　女の子の夢が詰まってるって感じで！",
+      "target": "Not today, though that wand is super cute too♪\nIt feels packed with every girl's dreams!",
+      "status": "translated",
+      "source_hash": 521067646,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_015",
+      "source": "キャラクターの描かれたキーホルダーか？\nあの新商品コーナーの棚にたくさん置いてあるぞ",
+      "target": "A character keychain?\nThere's a whole bunch on the new arrivals shelf.",
+      "status": "translated",
+      "source_hash": 1814183206,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_016",
+      "source": "キーホルダーも魅力的ですけど、\n私はやっぱりオモチャの方が好きで……",
+      "target": "Keychains are charming too, of course, but\nI still prefer toys more…",
+      "status": "translated",
+      "source_hash": 2999913235,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_017",
+      "source": "日本のオモチャって、どれもかわいかったり\nかっこよくて、素敵です！",
+      "target": "Japanese toys are all either so cute\nor so cool—they're truly wonderful!",
+      "status": "translated",
+      "source_hash": 3120948483,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_03_018",
+      "source": "（好きな物の話をする時の詩花は、\nこんな無邪気な笑顔を見せるんだな……）",
+      "target": "(Whenever Shika talks about the things she\nloves, she gets such an innocent smile…)",
+      "status": "translated",
+      "source_hash": 3066180238,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_001",
+      "source": "（ルミナスの打ち合わせが終わった。\nさてと、次の仕事は……）",
+      "target": "(Wrapped up the meeting for LUMINOUS.\nNow then, what's next on the schedule…)",
+      "status": "translated",
+      "source_hash": 3723634823,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_002",
+      "source": "プロデューサーさん！　グリュース・ゴット♪\nこんなところでお会いするなんて奇遇ですね",
+      "target": "Producer-san! Grüß Gott♪\nWhat a coincidence running into you here.",
+      "status": "translated",
+      "source_hash": 646524464,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_003",
+      "source": "おっ……！　詩花か。\nこんなところでめずらしいな",
+      "target": "Oh…! Shika?\nFancy seeing you around here.",
+      "status": "translated",
+      "source_hash": 368009724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_004",
+      "source": "クラシックを聴いてきたんです。久しぶりで\nとってもリラックスできました。ところで……",
+      "target": "I just came from a classical concert.\nReally helped me unwind. Say…",
+      "status": "translated",
+      "source_hash": 603086760,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_005",
+      "source": "ルミナスのみなさんはいつも元気そうですけど、\nなにか特別なリラックス方法があるんですか？",
+      "target": "Everyone in LUMINOUS always looks so energetic.\nDo they have any special ways of relaxing?",
+      "status": "translated",
+      "source_hash": 1383465464,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_006",
+      "source": "もし、いい方法があるのなら、\n私も試してみたいです",
+      "target": "If there's a good method they swear by,\nI'd love to try it myself.",
+      "status": "translated",
+      "source_hash": 2896446102,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_007",
+      "source": "そうだな。それぞれいろんなリラックス方法が\nあると思うけど、よさそうなのは……",
+      "target": "Let's see. They all have their own ways\nto unwind, though a good one might be…",
+      "status": "translated",
+      "source_hash": 3401520181,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_008",
+      "source": "お風呂に\nゆっくり入る",
+      "target": "Taking a long bath",
+      "status": "translated",
+      "source_hash": 4178128568,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_009",
+      "source": "とにかく寝る",
+      "target": "Just sleeping",
+      "status": "translated",
+      "source_hash": 4068953055,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_010",
+      "source": "甘い物を\nたくさんたべる",
+      "target": "Eating lots of sweets",
+      "status": "translated",
+      "source_hash": 195587349,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_011",
+      "source": "お風呂にゆっくり入る……とかじゃないか？",
+      "target": "Taking a nice, long bath… maybe?",
+      "status": "translated",
+      "source_hash": 1295973138,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_012",
+      "source": "お風呂……いいですね！\nいろんなバスグッズを試すのも楽しそうです！",
+      "target": "A bath… That sounds lovely! Trying out\ndifferent bath products sounds fun too!",
+      "status": "translated",
+      "source_hash": 1278136949,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_013",
+      "source": "とにかく寝ることが一番だ！",
+      "target": "Nothing beats just getting some sleep!",
+      "status": "translated",
+      "source_hash": 1244410661,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_014",
+      "source": "ふふっ、そうですね。\nふかふかのベッドに入ると、心も体も癒されますよね",
+      "target": "Hehe, you're right. Climbing into a\nfluffy bed soothes both body and soul.",
+      "status": "translated",
+      "source_hash": 3799742405,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_015",
+      "source": "甘い物をたくさん食べたりしているな",
+      "target": "They tend to eat a whole bunch of sweets.",
+      "status": "translated",
+      "source_hash": 1887893724,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_016",
+      "source": "甘い物をたくさん、ですか？\nダイエットしないといけなくなるかも……",
+      "target": "A whole bunch of sweets?\nI might have to go on a diet afterward…",
+      "status": "translated",
+      "source_hash": 3699947947,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_017",
+      "source": "まあ、他にも方法はいろいろあるけど、\nあまり無理をしないようにな",
+      "target": "Well, there are plenty of other ways too,\njust make sure not to push yourself too hard.",
+      "status": "translated",
+      "source_hash": 731585979,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_018",
+      "source": "ありがとうございます。\nプロデューサーさんも、無理はダメですからね？",
+      "target": "Thank you. Make sure you don't overwork\nyourself either, Producer-san, okay?",
+      "status": "translated",
+      "source_hash": 3134665683,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_04_019",
+      "source": "ああ、分かってる。\nお互い、ほどほどに、だな",
+      "target": "Yeah, I know.\nEverything in moderation for both of us.",
+      "status": "translated",
+      "source_hash": 3359357616,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_001",
+      "source": "（撮影は予定通り終わったな。\nさて、このまま事務所に帰るか……）",
+      "target": "(The shoot wrapped right on schedule.\nNow then, head back to the office…)",
+      "status": "translated",
+      "source_hash": 2721104645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_002",
+      "source": "プロデューサーさーん！　はっ、はっ……ふぅ、\n姿を見かけたので追いかけて来ちゃいました♪",
+      "target": "Producer-san! Hah, hah… phew,\nI spotted you and came running after you♪",
+      "status": "translated",
+      "source_hash": 1226286162,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_003",
+      "source": "詩花か。今日も元気いっぱいだな",
+      "target": "Oh, Shika. Full of energy today as usual, I see.",
+      "status": "translated",
+      "source_hash": 1457972065,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_004",
+      "source": "はい！　あっ、見てください！　このネックレス、\n亜夜ちゃんと出かけた時にお揃いで買ったんですよ♪",
+      "target": "Yes! Oh, look! Aya-chan and I bought matching\nnecklaces when we went out together♪",
+      "status": "translated",
+      "source_hash": 2109849543,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_005",
+      "source": "ふたりで出かけたのか。\nお揃いを買うなんて、詩花と亜夜の関係は……",
+      "target": "Just the two of you went out? Buying matching\nnecklaces… You and Aya are like…",
+      "status": "translated",
+      "source_hash": 2143129493,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_006",
+      "source": "姉妹みたいだ",
+      "target": "Like sisters",
+      "status": "translated",
+      "source_hash": 215430820,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_007",
+      "source": "親友みたいだ",
+      "target": "Like best friends",
+      "status": "translated",
+      "source_hash": 4227203231,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_008",
+      "source": "先輩後輩みたいだ",
+      "target": "Like senior and junior",
+      "status": "translated",
+      "source_hash": 2326630711,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_009",
+      "source": "まるで仲の良い姉妹みたいだな",
+      "target": "You two are just like close sisters.",
+      "status": "translated",
+      "source_hash": 485375212,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_010",
+      "source": "ふふっ、亜夜ちゃんが妹でしたら、\n玲音さんはお姉さんですね。私たち、三姉妹です♪",
+      "target": "Hehe, if Aya-chan is the little sister, then\nLeon-san is the big sister. We're three sisters♪",
+      "status": "translated",
+      "source_hash": 435365701,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_011",
+      "source": "まるで昔から一緒にいる親友みたいだな",
+      "target": "You're like best friends who go way back.",
+      "status": "translated",
+      "source_hash": 3982179939,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_012",
+      "source": "そんな風に言われると照れますね。\nでも、亜夜ちゃんとはとっても仲良しです♪",
+      "target": "Hearing that makes me a little shy.\nStill, Aya-chan and I really do get along great♪",
+      "status": "translated",
+      "source_hash": 2955995606,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_013",
+      "source": "先輩後輩みたいだな。\n詩花なら立派な先輩になれるぞ！",
+      "target": "Like a senior and junior, huh?\nYou'd make a wonderful senior, Shika!",
+      "status": "translated",
+      "source_hash": 97144176,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_014",
+      "source": "確かにそういう側面もあるかもしれませんが、\nきっと、それだけじゃないと思うんです",
+      "target": "There may be a bit of that, yes, but\nI think it's much more than just that.",
+      "status": "translated",
+      "source_hash": 2457168918,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_015",
+      "source": "私と亜夜ちゃん、それから玲音さんの関係は\nいろいろな言葉で表現できるかもしれませんが……",
+      "target": "There are many words you could use to describe\nthe bond between Aya-chan, Leon-san, and me…",
+      "status": "translated",
+      "source_hash": 3487250509,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_016",
+      "source": "一番しっくりくるのは『仲間』だと思うんです",
+      "target": "But the one that feels truest is \"teammates.\"",
+      "status": "translated",
+      "source_hash": 2424226858,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_017",
+      "source": "同じ夢を目指す、仲間……\nきっと、ルミナスのみなさんもそうですよね？",
+      "target": "Teammates chasing the very same dream… I'm\nsure everyone in LUMINOUS is the same, right?",
+      "status": "translated",
+      "source_hash": 3081778707,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_018",
+      "source": "仲間、か……。\n確かに詩花の言う通りだな",
+      "target": "Teammates, huh…\nYou're right on the mark, Shika.",
+      "status": "translated",
+      "source_hash": 2164257155,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_019",
+      "source": "ふふっ、なんだか真面目な話になってしまいました。\nもしよければ、もう少しお話ししませんか？",
+      "target": "Hehe, that got a little serious.\nIf you don't mind, shall we talk a bit longer?",
+      "status": "translated",
+      "source_hash": 60892049,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_020",
+      "source": "（その後、詩花と仲間について熱く語り合った）",
+      "target": "(Afterward, Shika and I had a heartfelt talk\nabout what it means to be teammates.)",
+      "status": "translated",
+      "source_hash": 3646601523,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_05_021",
+      "source": "（詩花、玲音、亜夜の結束は固い。\nルミナスも負けていられないぞ……！）",
+      "target": "(The bond between Shika, Leon, and Aya is rock\nsolid. LUMINOUS can't afford to fall behind…!)",
+      "status": "translated",
+      "source_hash": 3375646855,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_001",
+      "source": "（詩花に誘われて、ゲームセンターにやって来た。\nどうやら、前から遊んでみたかったらしい）",
+      "target": "(Shika invited me along to the arcade.\nApparently, she's been wanting to try it out.)",
+      "status": "translated",
+      "source_hash": 960016962,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_002",
+      "source": "いろんなゲームがあるけど、気になるのはあったか？",
+      "target": "There are all kinds of games here.\nDid any catch your eye?",
+      "status": "translated",
+      "source_hash": 3846090359,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_003",
+      "source": "うーん、どれも楽しそうで迷っちゃいます……。\nプロデューサーさん、どれがいいでしょうか？",
+      "target": "Hmm, they all look so fun I can't decide…\nWhich one do you recommend, Producer-san?",
+      "status": "translated",
+      "source_hash": 3279948777,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_004",
+      "source": "そうだな、詩花が楽しめそうなのは……",
+      "target": "Let's see… One I think you'd enjoy is…",
+      "status": "translated",
+      "source_hash": 3073490156,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_005",
+      "source": "クレーンゲーム",
+      "target": "Crane game",
+      "status": "translated",
+      "source_hash": 3424569770,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_006",
+      "source": "リズムゲーム",
+      "target": "Rhythm game",
+      "status": "translated",
+      "source_hash": 651975416,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_007",
+      "source": "カードゲーム",
+      "target": "Card game",
+      "status": "translated",
+      "source_hash": 4206529802,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_008",
+      "source": "クレーンゲームはどうだ？　詩花が好きそうな\nオモチャが取れるのもあるぞ",
+      "target": "How about a crane game? They've got prizes\nof the kind of toys you like, too.",
+      "status": "translated",
+      "source_hash": 445026259,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_009",
+      "source": "わ～っ、いろんな種類があるんですね！\nあっ、魔法のステッキも♪　これ、やってみます！",
+      "target": "Whoa, there are so many different prizes!\nOh, a magic wand too♪ I'll try this one!",
+      "status": "translated",
+      "source_hash": 2262638374,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_010",
+      "source": "（その後、詩花はクレーンゲームを楽しんだ。\nうん、とてもいい笑顔だぞ！）",
+      "target": "(Shika had a blast playing the crane game.\nYeah, that's a wonderful smile!)",
+      "status": "translated",
+      "source_hash": 1436228292,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_011",
+      "source": "詩花は音楽関係に強いから、リズムゲームはどうだ？",
+      "target": "Since you're great with music,\nhow about a rhythm game?",
+      "status": "translated",
+      "source_hash": 3540246894,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_012",
+      "source": "えっと……音楽に合わせてボタンを押すんですね。\nこれなら楽しめそうです！",
+      "target": "Let's see… So you press the buttons in time\nwith the music. I think I can enjoy this!",
+      "status": "translated",
+      "source_hash": 3313096219,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_013",
+      "source": "（詩花と一緒にリズムゲームをプレイした。\n思った通り、スジがいいな）",
+      "target": "(I played the rhythm game together with Shika.\nJust as I thought, she's a natural!)",
+      "status": "translated",
+      "source_hash": 1013729659,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_014",
+      "source": "カードゲームはどうだ？\nカードデッキを作って敵と対戦するゲームで……",
+      "target": "How about a card game? You build a deck\nof cards and battle against opponents…",
+      "status": "translated",
+      "source_hash": 1005471403,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_015",
+      "source": "面白そうですけど、どれも難しそうです……。\n私にできるかな……",
+      "target": "It looks interesting, though quite tough…\nI wonder if I can really play it…",
+      "status": "translated",
+      "source_hash": 2057868396,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_06_016",
+      "source": "（遊び方が複雑で、詩花には難しかったようだ……）",
+      "target": "(The rules were too complex, so it seemed\na bit much for Shika…)",
+      "status": "translated",
+      "source_hash": 9801492,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_001",
+      "source": "（次のステージの下見をしていたら、\n仕事の休憩中だという詩花と出会った）",
+      "target": "(While scouting the next stage venue,\nI ran into Shika taking a break from work.)",
+      "status": "translated",
+      "source_hash": 2859604362,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_002",
+      "source": "さっきまでレッスンで、このあとはステージの\nリハーサルなんだろう？　ハードスケジュールだな",
+      "target": "You just finished a lesson, and now you've got a\nstage rehearsal next? That's a packed schedule.",
+      "status": "translated",
+      "source_hash": 4150102118,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_003",
+      "source": "はい……。でも、忙しいのはいいことですから。\nこれくらい、へっちゃらです……！",
+      "target": "Yes… Still, keeping busy is a good thing.\nA schedule like this is nothing at all…!",
+      "status": "translated",
+      "source_hash": 947890778,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_004",
+      "source": "（そうは言っているが、少し疲れているようだな。\n飲み物でも買ってこよう）",
+      "target": "(She says that, but she looks a little worn out.\nI should go grab her a drink.)",
+      "status": "translated",
+      "source_hash": 3097469314,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_005",
+      "source": "レモネード",
+      "target": "Lemonade",
+      "status": "translated",
+      "source_hash": 1250151713,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_006",
+      "source": "緑茶",
+      "target": "Green tea",
+      "status": "translated",
+      "source_hash": 337189540,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_007",
+      "source": "お汁粉",
+      "target": "Sweet red bean soup",
+      "status": "translated",
+      "source_hash": 3983564421,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_008",
+      "source": "詩花、差し入れのレモネードだ",
+      "target": "Shika, I brought you some lemonade.",
+      "status": "translated",
+      "source_hash": 723259397,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_009",
+      "source": "わあ！　ありがとうございます！\n私、レモネード大好きなんです",
+      "target": "Whoa! Thank you so much!\nI absolutely love lemonade!",
+      "status": "translated",
+      "source_hash": 3666586908,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_010",
+      "source": "（よし！　すごく喜んでくれているな……！）",
+      "target": "(Nice! She looks thrilled with that…!)",
+      "status": "translated",
+      "source_hash": 2131925641,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_011",
+      "source": "詩花、差し入れの緑茶だ",
+      "target": "Shika, I brought you some green tea.",
+      "status": "translated",
+      "source_hash": 2262328011,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_012",
+      "source": "ありがとうございます。\n……ふぅ、飲みやすくてさっぱりします",
+      "target": "Thank you very much.\n…Phew, it goes down so smooth and refreshing.",
+      "status": "translated",
+      "source_hash": 2989769167,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_013",
+      "source": "（うん、どうやら喜んでくれたみたいだ）",
+      "target": "(Yeah, seems like she enjoyed it.)",
+      "status": "translated",
+      "source_hash": 2710693153,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_014",
+      "source": "詩花、差し入れのお汁粉だ",
+      "target": "Shika, I brought you some sweet red bean soup.",
+      "status": "translated",
+      "source_hash": 3035839807,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_015",
+      "source": "ありがとうございます。\nまだ熱いので、少し冷ましてからいただきますね",
+      "target": "Thank you very much. It's still piping\nhot, so I'll let it cool a bit first.",
+      "status": "translated",
+      "source_hash": 4236218821,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_07_016",
+      "source": "（うーん、あまり喜んでくれなかったみたいだ……）",
+      "target": "(Hmm, doesn't seem like\nshe was crazy about it…)",
+      "status": "translated",
+      "source_hash": 1346126490,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_001",
+      "source": "（収録の休憩中、\n同じスタジオにいた詩花と雑談をしていると……）",
+      "target": "(During a break in recording, I was chatting\nwith Shika in the same studio when…)",
+      "status": "translated",
+      "source_hash": 1473872821,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_002",
+      "source": "最近は、クイズにはまっていて。\nプロデューサーさんも、挑戦してみませんか？",
+      "target": "I've really gotten into trivia lately.\nWould you like to try a question, Producer-san?",
+      "status": "translated",
+      "source_hash": 1745235672,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_003",
+      "source": "よし、わかった。\nどんな問題でも答えてみせる！",
+      "target": "All right, you're on.\nHit me with whatever question you've got!",
+      "status": "translated",
+      "source_hash": 320712504,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_004",
+      "source": "では、いきますよ。南極観測隊が航海のお守りとして\n連れて行った動物はなんでしょうか？",
+      "target": "Here we go. What animal did Japan's\nAntarctic team bring for luck?",
+      "status": "translated",
+      "source_hash": 1068921310,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_005",
+      "source": "（よ、予想以上に本格的な問題だぞ。\nええと、答えは……）",
+      "target": "(Th-That's way harder than I expected!\nLet's see, the answer is…)",
+      "status": "translated",
+      "source_hash": 1535777206,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_006",
+      "source": "オスの三毛猫",
+      "target": "A male calico cat",
+      "status": "translated",
+      "source_hash": 2064645723,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_007",
+      "source": "柴犬",
+      "target": "A Shiba Inu",
+      "status": "translated",
+      "source_hash": 14331185,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_008",
+      "source": "白い鳩",
+      "target": "A white dove",
+      "status": "translated",
+      "source_hash": 2372794534,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_009",
+      "source": "昔、なにかで見た記憶があるな……。\nそうだ、オスの三毛猫だ！",
+      "target": "I remember reading about this somewhere once…\nThat's it—a male calico cat!",
+      "status": "translated",
+      "source_hash": 2623314378,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_010",
+      "source": "正解です♪　オスの三毛猫は珍しいので、\n縁起がいいから連れて行ったそうですよ",
+      "target": "Correct♪ Male calico cats are so rare,\nthey brought one along for good luck!",
+      "status": "translated",
+      "source_hash": 2759582549,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_011",
+      "source": "（よかった、記憶が正しかったみたいだ）",
+      "target": "(Phew, looks like my memory didn't fail me.)",
+      "status": "translated",
+      "source_hash": 2854942969,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_012",
+      "source": "南極で動物っていったら犬っぽいな……。\nそうだ、柴犬だ！",
+      "target": "When you think of animals in Antarctica, dogs\ncome to mind… That's it—a Shiba Inu!",
+      "status": "translated",
+      "source_hash": 4056969741,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_013",
+      "source": "残念……ハズレです。\nでも、柴犬は観測隊を守ってくれそうですね！",
+      "target": "Sorry… that's incorrect. Still, a Shiba\nInu does seem like it'd guard the crew!",
+      "status": "translated",
+      "source_hash": 3075698764,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_014",
+      "source": "（自信あったけど、違うのか……）",
+      "target": "(I was so sure about that, too…)",
+      "status": "translated",
+      "source_hash": 582099340,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_015",
+      "source": "お守りってことは……そうだ、白い鳩だ！",
+      "target": "If it's a good luck charm…\nright, a white dove!",
+      "status": "translated",
+      "source_hash": 3510521965,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_016",
+      "source": "残念ながら、ハズレです。白い鳩はお守りではなく、\n『幸運の証』といわれているみたいですね……",
+      "target": "I'm afraid that's incorrect. White doves are\nsaid to be a sign of luck, not a charm…",
+      "status": "translated",
+      "source_hash": 1548187005,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_B_20_08_017",
+      "source": "（うーん、違ったか……）",
+      "target": "(Hmm, guess not…)",
+      "status": "translated",
+      "source_hash": 1930766883,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_C_30_01_001",
+      "source": "（詩花の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Shika finished work, we decided to\nhead out for a little change of pace…)",
+      "status": "translated",
+      "source_hash": 1176025691,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_C_30_01_002",
+      "source": "（もうこんな時間か……。\n詩花も楽しんでくれたようだな）",
+      "target": "(Look at the time already…\nSeems like Shika enjoyed herself too.)",
+      "status": "translated",
+      "source_hash": 409722914,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_C_30_01_003",
+      "source": "プロデューサーさん、ありがとうございました♪\nまた一緒に来ましょうね♪　約束です！",
+      "target": "Thank you so much, Producer-san♪\nLet's come again together♪ It's a promise!",
+      "status": "translated",
+      "source_hash": 2222270443,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "Idolchr_0502_C_30_01_004",
+      "source": "今日はプロデューサーさんのおかげで、とっても\n楽しかったです♪　ありがとうございました♪",
+      "target": "Thanks to you, I had such a wonderful time\ntoday, Producer-san♪ Thank you so much♪",
+      "status": "translated",
+      "source_hash": 1195232204,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_001",
+      "source": "うーん……次のプロモーション、\nどう展開していくべきか……",
+      "target": "Hmm… How should I roll out\nour next PR campaign…",
+      "status": "translated",
+      "source_hash": 4142203417,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_002",
+      "source": "こんばんは、プロデューサーさん。\n突然お邪魔してしまって、すみません",
+      "target": "Good evening, Producer-san.\nI'm sorry for dropping by so suddenly.",
+      "status": "translated",
+      "source_hash": 4236594004,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_003",
+      "source": "詩花！\nなにか用事があったか？",
+      "target": "Shika!\nDid you need something?",
+      "status": "translated",
+      "source_hash": 3582773461,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_004",
+      "source": "用事といいますか……。\n近くでお仕事があったので、ご挨拶にと思って",
+      "target": "Not really business, just…\nI had work nearby, so I thought I'd say hello.",
+      "status": "translated",
+      "source_hash": 3931707865,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_005",
+      "source": "そうか。詩花からは、みんないい刺激を受けて\nいるからな、またいつでも顔を出してくれ",
+      "target": "I see. Everyone gets great inspiration from you,\nShika, so feel free to stop by anytime.",
+      "status": "translated",
+      "source_hash": 933141122,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_006",
+      "source": "ふふ、嬉しいです。私もルミナスのみなさんから、\nたくさんいい刺激をもらっているので",
+      "target": "Hehe, that makes me happy. I gain so much\ninspiration from everyone in LUMINOUS too.",
+      "status": "translated",
+      "source_hash": 678608046,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_007",
+      "source": "もちろん、プロデューサーさんからも……ですよ♪\nふふっ、これからもよろしくお願いしますね！",
+      "target": "And of course, from you too, Producer-san♪\nHehe, please keep supporting us from here on!",
+      "status": "translated",
+      "source_hash": 4097607595,
+      "speaker": "詩花"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_008",
+      "source": "ああ、ありがとう。\nこちらこそよろしく頼むよ",
+      "target": "Yeah, thank you.\nAnd I'm counting on you too.",
+      "status": "translated",
+      "source_hash": 3200465160,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0502",
+      "key": "runintochr_0502_C_03_00_009",
+      "source": "（詩花は嬉しそうに帰っていった。\nいい笑顔だったな……俺も頑張るぞ！）",
+      "target": "(Shika headed home looking so happy. What a\nbright smile… Time for me to give it my all!)",
+      "status": "translated",
+      "source_hash": 1214352528,
+      "speaker": "Ｐ"
+    }
+  ]
+}

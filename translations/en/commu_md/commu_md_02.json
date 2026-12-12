@@ -1,0 +1,1456 @@
+{
+  "schema_version": 1,
+  "category": "commu_md_02",
+  "description": "Commu_MD.locres part 2/10 (Title_Tours_0001_A_99_00 .. Title_Unity_02_0201_00, 181 JP).",
+  "locres_target": "Commu_MD",
+  "entries": [
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_A_99_00",
+      "source": "北東エリア　終了",
+      "target": "Northeast Area — Tour Concludes",
+      "status": "translated",
+      "source_hash": 3406389559
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_B_01_00",
+      "source": "青森　アイドル大使・任命",
+      "target": "Aomori — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1115165867
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_B_10_00",
+      "source": "青森　ステージ前",
+      "target": "Aomori — Before the Stage",
+      "status": "translated",
+      "source_hash": 2306326140
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_B_99_00",
+      "source": "青森　アイドル大使・報告",
+      "target": "Aomori — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3386336784
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_C_01_00",
+      "source": "秋田　アイドル大使・任命",
+      "target": "Akita — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1137568182
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_C_10_00",
+      "source": "秋田　ステージ前",
+      "target": "Akita — Before the Stage",
+      "status": "translated",
+      "source_hash": 2294432609
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_C_99_00",
+      "source": "秋田　アイドル大使・報告",
+      "target": "Akita — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3361905421
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_D_01_00",
+      "source": "山形　アイドル大使・任命",
+      "target": "Yamagata — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1204034277
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_D_10_00",
+      "source": "山形　ステージ前",
+      "target": "Yamagata — Before the Stage",
+      "status": "translated",
+      "source_hash": 2362159154
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_D_99_00",
+      "source": "山形　アイドル大使・報告",
+      "target": "Yamagata — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3429591134
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_E_01_00",
+      "source": "北海道　アイドル大使・任命",
+      "target": "Hokkaido — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1181870072
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_E_10_00",
+      "source": "北海道　ステージ前",
+      "target": "Hokkaido — Before the Stage",
+      "status": "translated",
+      "source_hash": 2373864751
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_E_50_00",
+      "source": "北海道　ご当地の休日",
+      "target": "Hokkaido — A Local Holiday",
+      "status": "translated",
+      "source_hash": 3281233526
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_E_99_00",
+      "source": "北海道　アイドル大使・報告",
+      "target": "Hokkaido — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3453916483
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_F_01_00",
+      "source": "岩手　アイドル大使・任命",
+      "target": "Iwate — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1152377055
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_F_10_00",
+      "source": "岩手　ステージ前",
+      "target": "Iwate — Before the Stage",
+      "status": "translated",
+      "source_hash": 2409646600
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_F_99_00",
+      "source": "岩手　アイドル大使・報告",
+      "target": "Iwate — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3472921188
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_G_01_00",
+      "source": "福島　アイドル大使・任命",
+      "target": "Fukushima — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1159339458
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_G_10_00",
+      "source": "福島　ステージ前",
+      "target": "Fukushima — Before the Stage",
+      "status": "translated",
+      "source_hash": 2383787797
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_G_99_00",
+      "source": "福島　アイドル大使・報告",
+      "target": "Fukushima — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3467997049
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_H_01_00",
+      "source": "茨城　アイドル大使・任命",
+      "target": "Ibaraki — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1287390841
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_H_10_00",
+      "source": "茨城　ステージ前",
+      "target": "Ibaraki — Before the Stage",
+      "status": "translated",
+      "source_hash": 2276699310
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_H_99_00",
+      "source": "茨城　アイドル大使・報告",
+      "target": "Ibaraki — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3339941058
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_I_01_00",
+      "source": "宮城　アイドル大使・任命",
+      "target": "Miyagi — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1292499812
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_I_10_00",
+      "source": "宮城　ステージ前",
+      "target": "Miyagi — Before the Stage",
+      "status": "translated",
+      "source_hash": 2248561075
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_I_50_00",
+      "source": "宮城　ご当地の休日",
+      "target": "Miyagi — A Local Holiday",
+      "status": "translated",
+      "source_hash": 3370892010
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0001_I_99_00",
+      "source": "宮城　アイドル大使・報告",
+      "target": "Miyagi — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 3332803039
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_A_01_00",
+      "source": "南エリア　開始",
+      "target": "South Area — Tour Begins",
+      "status": "translated",
+      "source_hash": 608594034
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_A_99_00",
+      "source": "南エリア　終了",
+      "target": "South Area — Tour Concludes",
+      "status": "translated",
+      "source_hash": 2951289545
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_B_01_00",
+      "source": "大分　アイドル大使・任命",
+      "target": "Oita — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 647524181
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_B_10_00",
+      "source": "大分　ステージ前",
+      "target": "Oita — Before the Stage",
+      "status": "translated",
+      "source_hash": 3986146690
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_B_99_00",
+      "source": "大分　アイドル大使・報告",
+      "target": "Oita — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2906070510
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_C_01_00",
+      "source": "熊本　アイドル大使・任命",
+      "target": "Kumamoto — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 657297992
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_C_10_00",
+      "source": "熊本　ステージ前",
+      "target": "Kumamoto — Before the Stage",
+      "status": "translated",
+      "source_hash": 3961665695
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_C_99_00",
+      "source": "熊本　アイドル大使・報告",
+      "target": "Kumamoto — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2894258419
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_D_01_00",
+      "source": "宮崎　アイドル大使・任命",
+      "target": "Miyazaki — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 589586715
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_D_10_00",
+      "source": "宮崎　ステージ前",
+      "target": "Miyazaki — Before the Stage",
+      "status": "translated",
+      "source_hash": 3895184332
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_D_99_00",
+      "source": "宮崎　アイドル大使・報告",
+      "target": "Miyazaki — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2827686816
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_E_01_00",
+      "source": "福岡　アイドル大使・任命",
+      "target": "Fukuoka — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 579968006
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_E_10_00",
+      "source": "福岡　ステージ前",
+      "target": "Fukuoka — Before the Stage",
+      "status": "translated",
+      "source_hash": 3919460049
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_E_50_00",
+      "source": "福岡　ご当地の休日",
+      "target": "Fukuoka — A Local Holiday",
+      "status": "translated",
+      "source_hash": 2809388424
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_E_99_00",
+      "source": "福岡　アイドル大使・報告",
+      "target": "Fukuoka — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2839473853
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_F_01_00",
+      "source": "佐賀　アイドル大使・任命",
+      "target": "Saga — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 542087969
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_F_10_00",
+      "source": "佐賀　ステージ前",
+      "target": "Saga — Before the Stage",
+      "status": "translated",
+      "source_hash": 3946852854
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_F_99_00",
+      "source": "佐賀　アイドル大使・報告",
+      "target": "Saga — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2883643802
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_G_01_00",
+      "source": "鹿児島　アイドル大使・任命",
+      "target": "Kagoshima — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 570058300
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_G_10_00",
+      "source": "鹿児島　ステージ前",
+      "target": "Kagoshima — Before the Stage",
+      "status": "translated",
+      "source_hash": 3941977323
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_G_99_00",
+      "source": "鹿児島　アイドル大使・報告",
+      "target": "Kagoshima — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2857702535
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_H_01_00",
+      "source": "沖縄　アイドル大使・任命",
+      "target": "Okinawa — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 677150087
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_H_10_00",
+      "source": "沖縄　ステージ前",
+      "target": "Okinawa — Before the Stage",
+      "status": "translated",
+      "source_hash": 3813922640
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_H_99_00",
+      "source": "沖縄　アイドル大使・報告",
+      "target": "Okinawa — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2750615356
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_I_01_00",
+      "source": "長崎　アイドル大使・任命",
+      "target": "Nagasaki — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 703168666
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_I_10_00",
+      "source": "長崎　ステージ前",
+      "target": "Nagasaki — Before the Stage",
+      "status": "translated",
+      "source_hash": 3806734925
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_I_50_00",
+      "source": "長崎　ご当地の休日",
+      "target": "Nagasaki — A Local Holiday",
+      "status": "translated",
+      "source_hash": 2886451476
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0002_I_99_00",
+      "source": "長崎　アイドル大使・報告",
+      "target": "Nagasaki — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2722558497
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_A_01_00",
+      "source": "上方エリア　開始",
+      "target": "Kamigata Area — Tour Begins",
+      "status": "translated",
+      "source_hash": 2973154535
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_A_99_00",
+      "source": "上方エリア　終了",
+      "target": "Kamigata Area — Tour Concludes",
+      "status": "translated",
+      "source_hash": 983158364
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_B_01_00",
+      "source": "奈良　アイドル大使・任命",
+      "target": "Nara — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3018374080
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_B_10_00",
+      "source": "奈良　ステージ前",
+      "target": "Nara — Before the Stage",
+      "status": "translated",
+      "source_hash": 2028409111
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_B_99_00",
+      "source": "奈良　アイドル大使・報告",
+      "target": "Nara — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 944228731
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_C_01_00",
+      "source": "和歌山　アイドル大使・任命",
+      "target": "Wakayama — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 2992457437
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_C_10_00",
+      "source": "和歌山　ステージ前",
+      "target": "Wakayama — Before the Stage",
+      "status": "translated",
+      "source_hash": 2035477514
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_C_99_00",
+      "source": "和歌山　アイドル大使・報告",
+      "target": "Wakayama — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 972174438
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_D_01_00",
+      "source": "三重　アイドル大使・任命",
+      "target": "Mie — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3059004814
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_D_10_00",
+      "source": "三重　ステージ前",
+      "target": "Mie — Before the Stage",
+      "status": "translated",
+      "source_hash": 2103123801
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_D_99_00",
+      "source": "三重　アイドル大使・報告",
+      "target": "Mie — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1039910709
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_E_01_00",
+      "source": "大阪　アイドル大使・任命",
+      "target": "Osaka — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3084994707
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_E_10_00",
+      "source": "大阪　ステージ前",
+      "target": "Osaka — Before the Stage",
+      "status": "translated",
+      "source_hash": 2096030276
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_E_50_00",
+      "source": "大阪　ご当地の休日",
+      "target": "Osaka — A Local Holiday",
+      "status": "translated",
+      "source_hash": 839059741
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_E_99_00",
+      "source": "大阪　アイドル大使・報告",
+      "target": "Osaka — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1011759656
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_F_01_00",
+      "source": "滋賀　アイドル大使・任命",
+      "target": "Shiga — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3040825268
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_F_10_00",
+      "source": "滋賀　ステージ前",
+      "target": "Shiga — Before the Stage",
+      "status": "translated",
+      "source_hash": 2117133667
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_F_99_00",
+      "source": "滋賀　アイドル大使・報告",
+      "target": "Shiga — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1049640207
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_G_01_00",
+      "source": "兵庫　アイドル大使・任命",
+      "target": "Hyogo — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3028988585
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_G_10_00",
+      "source": "兵庫　ステージ前",
+      "target": "Hyogo — Before the Stage",
+      "status": "translated",
+      "source_hash": 2139428990
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_G_99_00",
+      "source": "兵庫　アイドル大使・報告",
+      "target": "Hyogo — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1059438610
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_H_01_00",
+      "source": "岡山　アイドル大使・任命",
+      "target": "Okayama — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3173820690
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_H_10_00",
+      "source": "岡山　ステージ前",
+      "target": "Okayama — Before the Stage",
+      "status": "translated",
+      "source_hash": 1982006213
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_H_99_00",
+      "source": "岡山　アイドル大使・報告",
+      "target": "Okayama — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 914611113
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_I_01_00",
+      "source": "京都　アイドル大使・任命",
+      "target": "Kyoto — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3164165135
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_I_10_00",
+      "source": "京都　ステージ前",
+      "target": "Kyoto — Before the Stage",
+      "status": "translated",
+      "source_hash": 2006384344
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_I_50_00",
+      "source": "京都　ご当地の休日",
+      "target": "Kyoto — A Local Holiday",
+      "status": "translated",
+      "source_hash": 964367745
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0003_I_99_00",
+      "source": "京都　アイドル大使・報告",
+      "target": "Kyoto — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 926295732
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_A_01_00",
+      "source": "西エリア　開始",
+      "target": "West Area — Tour Begins",
+      "status": "translated",
+      "source_hash": 3985022862
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_A_99_00",
+      "source": "西エリア　終了",
+      "target": "West Area — Tour Concludes",
+      "status": "translated",
+      "source_hash": 1714023733
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_B_01_00",
+      "source": "鳥取　アイドル大使・任命",
+      "target": "Tottori — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 4015560873
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_B_10_00",
+      "source": "鳥取　ステージ前",
+      "target": "Tottori — Before the Stage",
+      "status": "translated",
+      "source_hash": 609694334
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_B_99_00",
+      "source": "鳥取　アイドル大使・報告",
+      "target": "Tottori — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1693968914
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_C_01_00",
+      "source": "島根　アイドル大使・任命",
+      "target": "Shimane — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 4008535476
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_C_10_00",
+      "source": "島根　ステージ前",
+      "target": "Shimane — Before the Stage",
+      "status": "translated",
+      "source_hash": 635621219
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_C_99_00",
+      "source": "島根　アイドル大使・報告",
+      "target": "Shimane — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1698830095
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_D_01_00",
+      "source": "山口　アイドル大使・任命",
+      "target": "Yamaguchi — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3940849383
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_D_10_00",
+      "source": "山口　ステージ前",
+      "target": "Yamaguchi — Before the Stage",
+      "status": "translated",
+      "source_hash": 569064496
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_D_99_00",
+      "source": "山口　アイドル大使・報告",
+      "target": "Yamaguchi — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1632363612
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_E_01_00",
+      "source": "広島　アイドル大使・任命",
+      "target": "Hiroshima — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3947981818
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_E_10_00",
+      "source": "広島　ステージ前",
+      "target": "Hiroshima — Before the Stage",
+      "status": "translated",
+      "source_hash": 543080749
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_E_50_00",
+      "source": "広島　ご当地の休日",
+      "target": "Hiroshima — A Local Holiday",
+      "status": "translated",
+      "source_hash": 1857235572
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_E_99_00",
+      "source": "広島　アイドル大使・報告",
+      "target": "Hiroshima — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1627265345
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_F_01_00",
+      "source": "高知　アイドル大使・任命",
+      "target": "Kochi — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3918490845
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_F_10_00",
+      "source": "高知　ステージ前",
+      "target": "Kochi — Before the Stage",
+      "status": "translated",
+      "source_hash": 578864650
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_F_99_00",
+      "source": "高知　アイドル大使・報告",
+      "target": "Kochi — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1646272102
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_G_01_00",
+      "source": "徳島　アイドル大使・任命",
+      "target": "Tokushima — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3896152512
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_G_10_00",
+      "source": "徳島　ステージ前",
+      "target": "Tokushima — Before the Stage",
+      "status": "translated",
+      "source_hash": 590691095
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_G_99_00",
+      "source": "徳島　アイドル大使・報告",
+      "target": "Tokushima — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1670767483
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_H_01_00",
+      "source": "香川　アイドル大使・任命",
+      "target": "Kagawa — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3785132667
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_H_10_00",
+      "source": "香川　ステージ前",
+      "target": "Kagawa — Before the Stage",
+      "status": "translated",
+      "source_hash": 714285228
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_H_99_00",
+      "source": "香川　アイドル大使・報告",
+      "target": "Kagawa — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1781790912
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_I_01_00",
+      "source": "愛媛　アイドル大使・任命",
+      "target": "Ehime — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 3760813926
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_I_10_00",
+      "source": "愛媛　ステージ前",
+      "target": "Ehime — Before the Stage",
+      "status": "translated",
+      "source_hash": 723967409
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_I_50_00",
+      "source": "愛媛　ご当地の休日",
+      "target": "Ehime — A Local Holiday",
+      "status": "translated",
+      "source_hash": 1707816680
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0004_I_99_00",
+      "source": "愛媛　アイドル大使・報告",
+      "target": "Ehime — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 1803945437
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_A_01_00",
+      "source": "中央エリア　開始",
+      "target": "Central Area — Tour Begins",
+      "status": "translated",
+      "source_hash": 2029407003
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_A_99_00",
+      "source": "中央エリア　終了",
+      "target": "Central Area — Tour Concludes",
+      "status": "translated",
+      "source_hash": 4082710944
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_B_01_00",
+      "source": "新潟　アイドル大使・任命",
+      "target": "Niigata — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 2049461308
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_B_10_00",
+      "source": "新潟　ステージ前",
+      "target": "Niigata — Before the Stage",
+      "status": "translated",
+      "source_hash": 2972182251
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_B_99_00",
+      "source": "新潟　アイドル大使・報告",
+      "target": "Niigata — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4052172423
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_C_01_00",
+      "source": "長野　アイドル大使・任命",
+      "target": "Nagano — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 2073932065
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_C_10_00",
+      "source": "長野　ステージ前",
+      "target": "Nagano — Before the Stage",
+      "status": "translated",
+      "source_hash": 2962365430
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_C_99_00",
+      "source": "長野　アイドル大使・報告",
+      "target": "Nagano — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4029858714
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_D_01_00",
+      "source": "静岡　アイドル大使・任命",
+      "target": "Shizuoka — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 2140422770
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_D_10_00",
+      "source": "静岡　ステージ前",
+      "target": "Shizuoka — Before the Stage",
+      "status": "translated",
+      "source_hash": 3030116517
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_D_99_00",
+      "source": "静岡　アイドル大使・報告",
+      "target": "Shizuoka — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4097519817
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_E_01_00",
+      "source": "愛知　アイドル大使・任命",
+      "target": "Aichi — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 2116140911
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_E_10_00",
+      "source": "愛知　ステージ前",
+      "target": "Aichi — Before the Stage",
+      "status": "translated",
+      "source_hash": 3039696312
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_E_50_00",
+      "source": "愛知　ご当地の休日",
+      "target": "Aichi — A Local Holiday",
+      "status": "translated",
+      "source_hash": 4223925985
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_E_99_00",
+      "source": "愛知　アイドル大使・報告",
+      "target": "Aichi — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4119776724
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_F_01_00",
+      "source": "岐阜　アイドル大使・任命",
+      "target": "Gifu — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 2097133640
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_F_10_00",
+      "source": "岐阜　ステージ前",
+      "target": "Gifu — Before the Stage",
+      "status": "translated",
+      "source_hash": 3085963935
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_F_99_00",
+      "source": "岐阜　アイドル大使・報告",
+      "target": "Gifu — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4149267187
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_G_01_00",
+      "source": "福井　アイドル大使・任命",
+      "target": "Fukui — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 2102019413
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_G_10_00",
+      "source": "福井　ステージ前",
+      "target": "Fukui — Before the Stage",
+      "status": "translated",
+      "source_hash": 3058036610
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_G_99_00",
+      "source": "福井　アイドル大使・報告",
+      "target": "Fukui — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4142217198
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_H_01_00",
+      "source": "富山　アイドル大使・任命",
+      "target": "Toyama — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1961647854
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_H_10_00",
+      "source": "富山　ステージ前",
+      "target": "Toyama — Before the Stage",
+      "status": "translated",
+      "source_hash": 3219387449
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_H_99_00",
+      "source": "富山　アイドル大使・報告",
+      "target": "Toyama — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4282592341
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_I_01_00",
+      "source": "石川　アイドル大使・任命",
+      "target": "Ishikawa — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 1968808947
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_I_10_00",
+      "source": "石川　ステージ前",
+      "target": "Ishikawa — Before the Stage",
+      "status": "translated",
+      "source_hash": 3193309476
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_I_50_00",
+      "source": "石川　ご当地の休日",
+      "target": "Ishikawa — A Local Holiday",
+      "status": "translated",
+      "source_hash": 4038845053
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0005_I_99_00",
+      "source": "石川　アイドル大使・報告",
+      "target": "Ishikawa — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 4277588296
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_A_01_00",
+      "source": "首都エリア　開始",
+      "target": "Capital Area — Tour Begins",
+      "status": "translated",
+      "source_hash": 471216357
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_A_99_00",
+      "source": "首都エリア　終了",
+      "target": "Capital Area — Tour Concludes",
+      "status": "translated",
+      "source_hash": 2545500766
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_B_01_00",
+      "source": "群馬　アイドル大使・任命",
+      "target": "Gunma — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 516437954
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_B_10_00",
+      "source": "群馬　ステージ前",
+      "target": "Gunma — Before the Stage",
+      "status": "translated",
+      "source_hash": 3586628885
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_B_99_00",
+      "source": "群馬　アイドル大使・報告",
+      "target": "Gunma — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2506573177
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_C_01_00",
+      "source": "神奈川　アイドル大使・任命",
+      "target": "Kanagawa — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 528337631
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_C_10_00",
+      "source": "神奈川　ステージ前",
+      "target": "Kanagawa — Before the Stage",
+      "status": "translated",
+      "source_hash": 3564265480
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_C_99_00",
+      "source": "神奈川　アイドル大使・報告",
+      "target": "Kanagawa — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2496837732
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_D_01_00",
+      "source": "山梨　アイドル大使・任命",
+      "target": "Yamanashi — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 460601740
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_D_10_00",
+      "source": "山梨　ステージ前",
+      "target": "Yamanashi — Before the Stage",
+      "status": "translated",
+      "source_hash": 3497759579
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_D_99_00",
+      "source": "山梨　アイドル大使・報告",
+      "target": "Yamanashi — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2430290743
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_E_01_00",
+      "source": "東京Ａ　アイドル大使・任命",
+      "target": "Tokyo A — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 448906385
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_E_10_00",
+      "source": "東京Ａ　ステージ前",
+      "target": "Tokyo A — Before the Stage",
+      "status": "translated",
+      "source_hash": 3519966790
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_E_50_00",
+      "source": "東京Ａ　ご当地の休日",
+      "target": "Tokyo A — A Local Holiday",
+      "status": "translated",
+      "source_hash": 2669905183
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_E_99_00",
+      "source": "東京Ａ　アイドル大使・報告",
+      "target": "Tokyo A — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2439951914
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_F_01_00",
+      "source": "千葉　アイドル大使・任命",
+      "target": "Chiba — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 404734902
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_F_10_00",
+      "source": "千葉　ステージ前",
+      "target": "Chiba — Before the Stage",
+      "status": "translated",
+      "source_hash": 3541068129
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_F_99_00",
+      "source": "千葉　アイドル大使・報告",
+      "target": "Chiba — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2477830413
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_G_01_00",
+      "source": "栃木　アイドル大使・任命",
+      "target": "Tochigi — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 430587563
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_G_10_00",
+      "source": "栃木　ステージ前",
+      "target": "Tochigi — Before the Stage",
+      "status": "translated",
+      "source_hash": 3534066812
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_G_99_00",
+      "source": "栃木　アイドル大使・報告",
+      "target": "Tochigi — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2449820688
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_H_01_00",
+      "source": "埼玉　アイドル大使・任命",
+      "target": "Saitama — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 269231376
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_H_10_00",
+      "source": "埼玉　ステージ前",
+      "target": "Saitama — Before the Stage",
+      "status": "translated",
+      "source_hash": 3674443719
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_H_99_00",
+      "source": "埼玉　アイドル大使・報告",
+      "target": "Saitama — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2611173291
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_I_01_00",
+      "source": "東京Ｂ　アイドル大使・任命",
+      "target": "Tokyo B — Idol Ambassador Appointed",
+      "status": "translated",
+      "source_hash": 297392141
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_I_10_00",
+      "source": "東京Ｂ　ステージ前",
+      "target": "Tokyo B — Before the Stage",
+      "status": "translated",
+      "source_hash": 3669390042
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_I_50_00",
+      "source": "東京Ｂ　ご当地の休日",
+      "target": "Tokyo B — A Local Holiday",
+      "status": "translated",
+      "source_hash": 2489031043
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Tours_0006_I_99_00",
+      "source": "東京Ｂ　アイドル大使・報告",
+      "target": "Tokyo B — Idol Ambassador's Report",
+      "status": "translated",
+      "source_hash": 2585176758
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0101_00",
+      "source": "映画を見に行こう！",
+      "target": "Let's Go See a Movie!",
+      "status": "translated",
+      "source_hash": 4182773119
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0102_00",
+      "source": "おにぎりを作ろう！",
+      "target": "Let's Make Rice Balls!",
+      "status": "translated",
+      "source_hash": 3499669901
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0103_00",
+      "source": "ＣＤを買いに行こう！",
+      "target": "Let's Go Buy a CD!",
+      "status": "translated",
+      "source_hash": 2129668124
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0104_00",
+      "source": "特売セールに行こう！",
+      "target": "Let's Hit the Bargain Sale!",
+      "status": "translated",
+      "source_hash": 2198458473
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0105_00",
+      "source": "オススメの本を探しに行こう！",
+      "target": "Let's Find a Great Book!",
+      "status": "translated",
+      "source_hash": 761348600
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0106_00",
+      "source": "体を動かそう！",
+      "target": "Let's Get Moving!",
+      "status": "translated",
+      "source_hash": 78247178
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0107_00",
+      "source": "肝試しをしよう！",
+      "target": "Let's Go Ghost Hunting!",
+      "status": "translated",
+      "source_hash": 2864800923
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0108_00",
+      "source": "近くの神社に行こう！",
+      "target": "Let's Visit the Local Shrine!",
+      "status": "translated",
+      "source_hash": 606798753
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0109_00",
+      "source": "ボウリングをしよう！",
+      "target": "Let's Go Bowling!",
+      "status": "translated",
+      "source_hash": 2319684144
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0110_00",
+      "source": "食べ歩きに出かけよう！",
+      "target": "Let's Go on a Food Crawl!",
+      "status": "translated",
+      "source_hash": 845129640
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0111_00",
+      "source": "デイキャンプをしよう！",
+      "target": "Let's Go Day Camping!",
+      "status": "translated",
+      "source_hash": 2620864057
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0112_00",
+      "source": "占いグッズを買いに行こう！",
+      "target": "Let's Shop for Fortune-Telling Gear!",
+      "status": "translated",
+      "source_hash": 3053421259
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0113_00",
+      "source": "アイドルの魅力を語ろう！",
+      "target": "Let's Gush About Idols!",
+      "status": "translated",
+      "source_hash": 462885722
+    },
+    {
+      "namespace": "ST_Commu_MD",
+      "key": "Title_Unity_02_0201_00",
+      "source": "ゲームで遊ぼう！",
+      "target": "Let's Play Games!",
+      "status": "translated",
+      "source_hash": 2706285655
+    }
+  ]
+}

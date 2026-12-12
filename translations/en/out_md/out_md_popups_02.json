@@ -1,0 +1,1168 @@
+{
+  "schema_version": 1,
+  "category": "out_md_popups_02",
+  "description": "Out_MD.locres [popups] part 2/2 (145 entries, 145 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_035",
+      "source": "動物園",
+      "target": "Zoo",
+      "status": "translated",
+      "source_hash": 714446792
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_036",
+      "source": "水族館",
+      "target": "Aquarium",
+      "status": "translated",
+      "source_hash": 941635622
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_037",
+      "source": "ブライダル会場",
+      "target": "Wedding Venue",
+      "status": "translated",
+      "source_hash": 2157731651
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_038",
+      "source": "パーティー会場",
+      "target": "Party Venue",
+      "status": "translated",
+      "source_hash": 3640610581
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_039",
+      "source": "海辺",
+      "target": "Seaside",
+      "status": "translated",
+      "source_hash": 1615014000
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_040",
+      "source": "ステージ会場",
+      "target": "Stage Venue",
+      "status": "translated",
+      "source_hash": 395210467
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_041",
+      "source": "廃病院",
+      "target": "Abandoned Hospital",
+      "status": "translated",
+      "source_hash": 2939292038
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_042",
+      "source": "ファストフード",
+      "target": "Fast Food",
+      "status": "translated",
+      "source_hash": 3179783784
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_043",
+      "source": "CDショップ",
+      "target": "CD Shop",
+      "status": "translated",
+      "source_hash": 87802125
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_044",
+      "source": "美術館",
+      "target": "Art Museum",
+      "status": "translated",
+      "source_hash": 2565667252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_045",
+      "source": "図書館",
+      "target": "Library",
+      "status": "translated",
+      "source_hash": 542154449
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_046",
+      "source": "消防署",
+      "target": "Fire Station",
+      "status": "translated",
+      "source_hash": 853881151
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_047",
+      "source": "遊園地",
+      "target": "Amusement Park",
+      "status": "translated",
+      "source_hash": 2321110618
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_048",
+      "source": "牧場",
+      "target": "Ranch",
+      "status": "translated",
+      "source_hash": 3527034380
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_049",
+      "source": "イベント会場",
+      "target": "Event Venue",
+      "status": "translated",
+      "source_hash": 1787175273
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_051",
+      "source": "キャンプ場",
+      "target": "Campsite",
+      "status": "translated",
+      "source_hash": 1670908184
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_052",
+      "source": "レッドカーペット",
+      "target": "Red Carpet",
+      "status": "translated",
+      "source_hash": 1898817270
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_053",
+      "source": "クイーンズゲートドーム",
+      "target": "Queensgate Dome",
+      "status": "translated",
+      "source_hash": 3381772691
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_054",
+      "source": "スターリットドーム",
+      "target": "Starlit Dome",
+      "status": "translated",
+      "source_hash": 1413937450
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_055",
+      "source": "961プロ事務所",
+      "target": "961Pro Office",
+      "status": "translated",
+      "source_hash": 3975847503
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_056",
+      "source": "カラオケルーム",
+      "target": "Karaoke Room",
+      "status": "translated",
+      "source_hash": 4266602913
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_058",
+      "source": "フィットネスジム",
+      "target": "Fitness Gym",
+      "status": "translated",
+      "source_hash": 512771730
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_059",
+      "source": "室内プール場",
+      "target": "Indoor Pool",
+      "status": "translated",
+      "source_hash": 2787910135
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_060",
+      "source": "ボウリング場",
+      "target": "Bowling Alley",
+      "status": "translated",
+      "source_hash": 1437297054
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_061",
+      "source": "プラネタリウム",
+      "target": "Planetarium",
+      "status": "translated",
+      "source_hash": 3977711355
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_062",
+      "source": "道場",
+      "target": "Dojo",
+      "status": "translated",
+      "source_hash": 4288848149
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_063",
+      "source": "ベイシティ",
+      "target": "Bay City",
+      "status": "translated",
+      "source_hash": 1193199216
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_064",
+      "source": "中華街",
+      "target": "Chinatown",
+      "status": "translated",
+      "source_hash": 3670671049
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_065",
+      "source": "空港",
+      "target": "Airport",
+      "status": "translated",
+      "source_hash": 1651874220
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_066",
+      "source": "お寺",
+      "target": "Temple",
+      "status": "translated",
+      "source_hash": 1891644994
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_067",
+      "source": "地方の駅",
+      "target": "Local Station",
+      "status": "translated",
+      "source_hash": 3363590439
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_068",
+      "source": "お祭り会場",
+      "target": "Festival Venue",
+      "status": "translated",
+      "source_hash": 2417967473
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_069",
+      "source": "学校",
+      "target": "School",
+      "status": "translated",
+      "source_hash": 681780756
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_073",
+      "source": "ディアマントチャレンジ",
+      "target": "Diamant Challenge",
+      "status": "translated",
+      "source_hash": 2343880430
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_100",
+      "source": "温泉宿",
+      "target": "Hot Spring Inn",
+      "status": "translated",
+      "source_hash": 140586102
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_101",
+      "source": "温泉街・土産通り",
+      "target": "Hot Spring Town - Souvenir Street",
+      "status": "translated",
+      "source_hash": 2967292691
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_102",
+      "source": "温泉街・入口",
+      "target": "Hot Spring Town - Entrance",
+      "status": "translated",
+      "source_hash": 2724783357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_PLACE_103",
+      "source": "温泉街・足湯",
+      "target": "Hot Spring Town - Foot Bath",
+      "status": "translated",
+      "source_hash": 450134936
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_001",
+      "source": "『ラッキーオーラ』です♪\r\n癒しの商品をお探しなら、当店へ！",
+      "target": "Welcome to Lucky Aura♪\r\nLooking for something soothing? Come on in!",
+      "status": "translated",
+      "source_hash": 1593088842
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_002",
+      "source": "おう、『ＵＰ & ＤＯＷＮ』だ！\r\n珍しい物が欲しいなら、ウチに来な！",
+      "target": "Yo, welcome to UP & DOWN!\r\nWant something rare? Come see me!",
+      "status": "translated",
+      "source_hash": 1279341732
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_003",
+      "source": "はぁ、気分が乗らねぇなぁ……",
+      "target": "Ugh… I'm just not in the mood…",
+      "status": "translated",
+      "source_hash": 4110242753
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_004",
+      "source": "珍しい物なら、取り揃えてるぜ。",
+      "target": "I've got all the rare stuff, see.",
+      "status": "translated",
+      "source_hash": 1764387704
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_005",
+      "source": "『ヴィーナスヒロイン』と申します。\r\nオーダーメイドを承っております。",
+      "target": "Welcome to Venus Heroine.\r\nWe accept custom orders.",
+      "status": "translated",
+      "source_hash": 3516271645
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_006",
+      "source": "アピールに興味があるなら\r\nぜひ『ユニゾンアカデミー』へ～！",
+      "target": "If you're into Appeals,\r\ncome on by Unison Academy～!",
+      "status": "translated",
+      "source_hash": 3273892851
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_007",
+      "source": "Ｈｉ、『トライアルゲート』です。\r\n特別なステージにＴＲＹできます！",
+      "target": "Hi, welcome to Trial Gate!\r\nTRY out special stages!",
+      "status": "translated",
+      "source_hash": 2074068118
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_FIRST_008",
+      "source": "ナニヲサレマスカ……",
+      "target": "What will you do…?",
+      "status": "translated",
+      "source_hash": 603772096
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_001",
+      "source": "本日、新商品を入荷しました～♪",
+      "target": "We got new items in today～♪",
+      "status": "translated",
+      "source_hash": 3278932822
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_002",
+      "source": "見てってくれよ！\r\n新商品が入ってるぜ！！",
+      "target": "Come take a look!\r\nNew stuff just came in!!",
+      "status": "translated",
+      "source_hash": 3519358136
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_003",
+      "source": "新商品、入ってるぞ……",
+      "target": "New items… in stock.",
+      "status": "translated",
+      "source_hash": 1769554909
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_004",
+      "source": "新商品、入ってるぜ。",
+      "target": "Got some new items in.",
+      "status": "translated",
+      "source_hash": 4105075556
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_005",
+      "source": "本日より、新しい品のご提案を\r\n用意させて頂いております。",
+      "target": "Starting today, we're pleased to\r\noffer you some new items.",
+      "status": "translated",
+      "source_hash": 1276255233
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_006",
+      "source": "うふっ、新しいアピールを\r\n今日から教えちゃうわん！",
+      "target": "Hehe, I've got a new Appeal\r\nto teach you starting today!",
+      "status": "translated",
+      "source_hash": 1588048879
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_007",
+      "source": "新しいステージをＰｌｕｓ！\r\n今日からＴＲＹできちゃいます！",
+      "target": "Plus, brand-new stages are here!\r\nTRY them out starting today!",
+      "status": "translated",
+      "source_hash": 3860583562
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_ITEM_008",
+      "source": "ナニヲサレマスカ……",
+      "target": "What will you do…?",
+      "status": "translated",
+      "source_hash": 3195585756
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_001",
+      "source": "癒しの商品、取り揃えておりま～す！",
+      "target": "We've got all your soothing needs～!",
+      "status": "translated",
+      "source_hash": 2481339942
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_002",
+      "source": "ウチの商品は\r\n他じゃ手に入らないぜ！！",
+      "target": "You won't find my wares\r\nanywhere else!!",
+      "status": "translated",
+      "source_hash": 2169737672
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_003",
+      "source": "まぁ、見てってくれ……",
+      "target": "Eh… take a look, why don't ya…",
+      "status": "translated",
+      "source_hash": 972027565
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_004",
+      "source": "珍しい物が欲しいなら、来てくれ。",
+      "target": "If you want something rare, come see me.",
+      "status": "translated",
+      "source_hash": 2755186196
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_005",
+      "source": "服飾のご依頼でしたら\r\n当方をご利用ください。",
+      "target": "For custom clothing requests,\r\nplease come to us.",
+      "status": "translated",
+      "source_hash": 478456177
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_006",
+      "source": "アピールの事、教えちゃうわ！\r\nいつでも、ウ・エ・ル・カ・ム☆",
+      "target": "I'll teach you all about Appeals!\r\nW-E-L-C-O-M-E anytime☆",
+      "status": "translated",
+      "source_hash": 238093983
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_007",
+      "source": "チケットで特別なステージに\r\nＬｅｔ’ｓ Ｔｒｙ！",
+      "target": "Use a ticket for a special stage—\r\nLet's Try!",
+      "status": "translated",
+      "source_hash": 3062718970
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MAP_SHOP_NORMAL_008",
+      "source": "ナニヲサレマスカ……",
+      "target": "What will you do…?",
+      "status": "translated",
+      "source_hash": 4008604076
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_001",
+      "source": "選択したMVを削除します。\r\nよろしいですか？",
+      "target": "The selected MV will be deleted.\r\nAre you sure?",
+      "status": "translated",
+      "source_hash": 792924462
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_002",
+      "source": "選択したMVを削除しました",
+      "target": "Deleted the selected MV.",
+      "status": "translated",
+      "source_hash": 1039580864
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_003",
+      "source": "選択したMVをランキングに登録しますか？",
+      "target": "Register the selected MV in the rankings?",
+      "status": "translated",
+      "source_hash": 2236275109
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_004",
+      "source": "ランキングへの登録が完了しました",
+      "target": "Successfully registered in the rankings.",
+      "status": "translated",
+      "source_hash": 412999964
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_005",
+      "source": "ランキングへの登録が失敗しました",
+      "target": "Failed to register in the rankings.",
+      "status": "translated",
+      "source_hash": 2686551673
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_006",
+      "source": "このコンテンツはオンライン専用です。\r\nネットワークに接続して再度お試しください",
+      "target": "This content is online-only.\r\nConnect to the network and try again.",
+      "status": "translated",
+      "source_hash": 2996054423
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_007",
+      "source": "タイミング調整の設定が出来ませんでした。",
+      "target": "Could not adjust the timing settings.",
+      "status": "translated",
+      "source_hash": 170413810
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_008",
+      "source": "手動設定を終了しました。",
+      "target": "Exited manual setup.",
+      "status": "translated",
+      "source_hash": 1380671140
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_009",
+      "source": "選択したMVを再度ランキングに登録しますか？\r\n※ランキングには各ライブ形式で\r\n最新のMVが一つ登録されます",
+      "target": "Register the selected MV in the rankings again?\r\nNote: Only your latest MV per Live format\r\nis registered in the rankings.",
+      "status": "translated",
+      "source_hash": 3942070721
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_010",
+      "source": "無効な文字列が含まれているため、\r\n下記の名称で登録されます、よろしいですか？\r\n\r\nプロデューサー名：<pop_sys>{PRODUCER_NAME}</>",
+      "target": "The name contains invalid characters.\r\nIt will be registered as shown below. OK?\r\n\r\nProducer Name: <pop_sys>{PRODUCER_NAME}</>",
+      "status": "translated",
+      "source_hash": 1532327637
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_011",
+      "source": "無効な文字列が含まれているため、\r\n下記の名称で登録されます、よろしいですか？\r\n\r\nユニット名：<pop_sys>{UNIT_NAME}</>",
+      "target": "The name contains invalid characters.\r\nIt will be registered as shown below. OK?\r\n\r\nUnit Name: <pop_sys>{UNIT_NAME}</>",
+      "status": "translated",
+      "source_hash": 3823702448
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_LIBRARY_POP_UP_012",
+      "source": "無効な文字列が含まれているため、\r\n下記の名称で登録されます、よろしいですか？\r\n\r\nプロデューサー名：<pop_sys>{PRODUCER_NAME}</>\r\nユニット名：<pop_sys>{UNIT_NAME}</>",
+      "target": "The name contains invalid characters.\r\nIt will be registered as shown below. OK?\r\n\r\nProducer Name: <pop_sys>{PRODUCER_NAME}</>\r\nUnit Name: <pop_sys>{UNIT_NAME}</>",
+      "status": "translated",
+      "source_hash": 4049387102
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_000",
+      "source": "現在の設定を\r\nSLOT{0}に保存しますか？",
+      "target": "Save the current settings\r\nto SLOT{0}?",
+      "status": "translated",
+      "source_hash": 3622678508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_001",
+      "source": "このSLOT{0}をロードしますか？\r\n※衣装、舞台演出の共通設定は\r\n全ての編成に反映されます",
+      "target": "Load SLOT{0}?\r\nNote: Shared costume and stage settings\r\napply to all formations.",
+      "status": "translated",
+      "source_hash": 1867630729
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_002",
+      "source": "このSLOT{0}をロードしますか？\r\n※アイドル編成、楽曲、ステージの\r\n変更のみロードします",
+      "target": "Load SLOT{0}?\r\nNote: Only idol formation, song, and stage\r\nchanges will be loaded.",
+      "status": "translated",
+      "source_hash": 2112120679
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_003",
+      "source": "SLOT{0}のセーブデータを\r\n削除しますか？",
+      "target": "Delete the save data\r\nin SLOT{0}?",
+      "status": "translated",
+      "source_hash": 3310878722
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_004",
+      "source": "ロードが完了しました",
+      "target": "Load complete.",
+      "status": "translated",
+      "source_hash": 1485781179
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_005",
+      "source": "セーブが完了しました",
+      "target": "Save complete.",
+      "status": "translated",
+      "source_hash": 3761463262
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_006",
+      "source": "削除が完了しました",
+      "target": "Deletion complete.",
+      "status": "translated",
+      "source_hash": 4068929584
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_008",
+      "source": "『STAGE FOR YOU!』 を終了します\r\nよろしいですか？",
+      "target": "You are about to exit STAGE FOR YOU!\r\nAre you sure?",
+      "status": "translated",
+      "source_hash": 307857155
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_009",
+      "source": "このユニット名でよろしいですか？",
+      "target": "Is this unit name okay?",
+      "status": "translated",
+      "source_hash": 2867191910
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_010",
+      "source": "ネットワークに未接続で設定したユニット名は\r\nランキングに登録できない場合があります",
+      "target": "Unit names set while offline\r\nmay not register in the rankings.",
+      "status": "translated",
+      "source_hash": 457682802
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_MENU_POP_UP_011",
+      "source": "現在のメドレーの設定を\r\nSLOT{0}に保存しますか？",
+      "target": "Save the current Medley settings\r\nto SLOT{0}?",
+      "status": "translated",
+      "source_hash": 2751186967
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_RANDOM_COSTUME",
+      "source": "衣装をランダム",
+      "target": "Randomize Costume",
+      "status": "translated",
+      "source_hash": 3689397978
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_RANDOM_MUSIC",
+      "source": "楽曲をランダム",
+      "target": "Randomize Song",
+      "status": "translated",
+      "source_hash": 1960299852
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_RANDOM_SINGER",
+      "source": "楽曲の歌唱メンバーだけでランダム",
+      "target": "Randomize among vocalists only",
+      "status": "translated",
+      "source_hash": 2138848541
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_RANDOM_STAGE",
+      "source": "ステージをランダム",
+      "target": "Randomize Stage",
+      "status": "translated",
+      "source_hash": 4081287698
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_RESTRICT_MUSIC",
+      "source": "この楽曲に使用できないステージが\n選択されているためステージを変更します。\nよろしいですか？",
+      "target": "The selected stage can't be used\nwith this song and will be changed.\nIs that okay?",
+      "status": "translated",
+      "source_hash": 3346049329
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_RESTRICT_STAGE",
+      "source": "このステージに使用できない楽曲が\n選択されているため楽曲を変更します。\nよろしいですか？",
+      "target": "The selected song can't be used\nwith this stage and will be changed.\nIs that okay?",
+      "status": "translated",
+      "source_hash": 1088743023
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_COSTUME_001",
+      "source": "ＣＯＳＴＵＭＥではアイドルの衣装を設定することができます。\r\nここで設定した衣装は全てのライブの種類およびＡＬＢＵＭの\r\n各アイドルのＷＯＲＫに（一部を除き）反映されます。",
+      "target": "Set each idol's outfit in COSTUME.\r\nChoices apply to all Live types and each idol's\r\nWORK in ALBUM (with some exceptions).",
+      "status": "translated",
+      "source_hash": 2902100719
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_COSTUME_002",
+      "source": "またS4U!でしか使用できないレッスン着等の衣装でのライブも\r\n行うことができます",
+      "target": "You can also hold Lives in S4U!-exclusive outfits,\r\nsuch as Lesson wear.",
+      "status": "translated",
+      "source_hash": 3192857857
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_COSTUME_TITLE",
+      "source": "COSTUMEについて",
+      "target": "About COSTUME",
+      "status": "translated",
+      "source_hash": 328718278
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_001",
+      "source": "CUSTOMではステージで発生させるエフェクトやモニター映像を\r\n自由に設定することができます。\r\nここで設定した内容は全てのライブの種類に反映されます",
+      "target": "Freely set stage effects and monitor video in CUSTOM.\r\nYour settings apply to all Live types.",
+      "status": "translated",
+      "source_hash": 1853518119
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_002",
+      "source": "またステージによっては使用できない設定が存在しますが、\r\nライブ開始前やSTAGEにて確認することができます",
+      "target": "Some settings aren't supported on every stage.\r\nCheck compatibility in STAGE or before a Live.",
+      "status": "translated",
+      "source_hash": 2093997769
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_003",
+      "source": "SETTING１と２にそれぞれSET１～４のスロットが\r\n存在しますが、使用する際にはSET（横一列）が\r\n発生するので上手く利用してステージを演出しましょう",
+      "target": "SETTING 1 and 2 each have slots for SET 1～4.\r\nActivating a SET triggers the whole row at once,\r\nso combine effects to direct your stage show.",
+      "status": "translated",
+      "source_hash": 3295918508
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_004",
+      "source": "またステージによっては使用できない設定が存在しますが、\r\nライブ開始前やSTAGEにて確認することができます。\r\nCUSTOMは全てのライブで共通で使用します",
+      "target": "Some settings aren't supported on every stage.\r\nCheck compatibility in STAGE or before a Live.\r\nCUSTOM settings are shared across all Lives.",
+      "status": "translated",
+      "source_hash": 1503953173
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_005",
+      "source": "それぞれのCUSTOMの機能は下記になります。\r\n・マークライト　ステージの床に投影されるライトを切り替えます\r\n・モニター　ステージのモニターを好きな映像に切り替えます",
+      "target": "CUSTOM options:\r\n- Mark Light: Changes lights projected on the floor.\r\n- Monitor: Changes the stage monitor video.",
+      "status": "translated",
+      "source_hash": 3776505456
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_006",
+      "source": "・エフェクト　紙吹雪やスモークが発生します\r\n・床ギミック　ステージの床の仕掛けが発生します\r\n・上部ギミック　ステージの上部の仕掛けが発生します",
+      "target": "- Effects: Triggers confetti and smoke.\r\n- Floor Gimmick: Activates stage floor mechanisms.\r\n- Upper Gimmick: Activates overhead mechanisms.",
+      "status": "translated",
+      "source_hash": 4088220062
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_007",
+      "source": "・ワイプ　カメラにワイプがかかります\r\n・ライトカラー　ステージのライトを変更します",
+      "target": "- Wipe: Applies a wipe transition to the camera.\r\n- Light Color: Changes the stage lighting color.",
+      "status": "translated",
+      "source_hash": 1259417339
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_CUSTOM_TITLE",
+      "source": "CUSTOMについて",
+      "target": "About CUSTOM",
+      "status": "translated",
+      "source_hash": 1372080644
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIBRARY_001",
+      "source": "保存したライブ（MV）を確認することができます。\r\nここで管理されているライブはランキングにアップロード\r\nすることもできます",
+      "target": "View and manage your saved Lives (MVs) here.\r\nYou can also upload them to the rankings.",
+      "status": "translated",
+      "source_hash": 705946088
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIBRARY_002",
+      "source": "※ランキングは以下の点にご注意ください。　\r\n・プロデューサー名等の情報がランキングに表示されます",
+      "target": "Note when using rankings:\r\n- Your Producer name and related info are displayed.",
+      "status": "translated",
+      "source_hash": 950423046
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIBRARY_003",
+      "source": "・各種類のライブ形式から最後にアップロードしたライブのみ\r\n　ランキングで閲覧できます\r\n　ライブ形式と最後にアップロードしたMVはアイコンで確認できます",
+      "target": "- Only your latest uploaded Live per format appears\r\n  in the rankings.\r\n  Icons mark the Live format and your latest upload.",
+      "status": "translated",
+      "source_hash": 2149198179
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIBRARY_TITLE",
+      "source": "LIBRARYについて",
+      "target": "About LIBRARY",
+      "status": "translated",
+      "source_hash": 2668546488
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_001",
+      "source": "LIVEはライブ開始前に設定を確認したり、設定内容の保存等が\r\n出来る画面です",
+      "target": "Review your setup and save your settings here\r\nbefore starting a Live.",
+      "status": "translated",
+      "source_hash": 2977957138
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_002",
+      "source": "セーブロードで現在のメンバー、衣装、\r\nステージ、楽曲、舞台装置のセーブとロードを行えます。\r\nUNITやMEDLEYといった組合せ毎に行えます",
+      "target": "Use Save/Load to store or load your members, outfits,\r\nstage, song, and stage setup.\r\nSaves are kept separately for each UNIT or MEDLEY.",
+      "status": "translated",
+      "source_hash": 2738203388
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_003",
+      "source": "またUNITかMEDLEYを選択中は\r\nランダム設定を行うことで、衣装、楽曲、\r\nメンバー、ステージを変更することが出来ます",
+      "target": "With a UNIT or MEDLEY selected, you can randomize\r\nyour outfits, song, members, and stage.",
+      "status": "translated",
+      "source_hash": 462015897
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_004",
+      "source": "ライブ中はカメラの操作やアピール、舞台装置を\r\n任意に行い好きなライブを演出しましょう",
+      "target": "During a Live, freely control the camera, Appeals,\r\nand stage effects to direct your own show.",
+      "status": "translated",
+      "source_hash": 2254370080
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_005",
+      "source": "またライブ中にフォトモードを行うことで\r\nライブの進行を止め、フォトフレームを配置したり\r\n画面の色彩を変更することが出来ます",
+      "target": "Enter Photo Mode during a Live to pause the show,\r\nadd photo frames, and adjust screen colors.",
+      "status": "translated",
+      "source_hash": 1055035973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_006",
+      "source": "ライブとフォトモードはアピール中や\r\n特定のライブでは操作できる内容に\r\n制限がかかります",
+      "target": "Available controls in Live and Photo Mode are\r\nlimited during Appeals and certain Lives.",
+      "status": "translated",
+      "source_hash": 743914923
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_007",
+      "source": "ライブ終了時に保存を行えば、LIBRARYに\r\nMVとして保存され、もう一度ライブを見直したり\r\nMVをランキングに登録もできます",
+      "target": "Save after a Live to store it as an MV in LIBRARY.\r\nYou can rewatch saved MVs or register them\r\nin the rankings.",
+      "status": "translated",
+      "source_hash": 2498452174
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_LIVE_TITLE",
+      "source": "LIVEについて",
+      "target": "About LIVE",
+      "status": "translated",
+      "source_hash": 997077458
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_MEMBER_001",
+      "source": "MEMBERではライブに参加するアイドルの配置や\r\nユニゾンアピールの設定が行えます",
+      "target": "Arrange idols for your Live and set up\r\nUnison Appeals in MEMBER.",
+      "status": "translated",
+      "source_hash": 2663336509
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_MEMBER_002",
+      "source": "タブを切り替えると１～５人以下のライブやメドレーライブなど\r\nライブの種類が変更されます",
+      "target": "Switch tabs to change the Live type, including\r\n1～5 idol Lives and Medley Lives.",
+      "status": "translated",
+      "source_hash": 2349524435
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_MEMBER_003",
+      "source": "MEMBERのポジションに空白がある場合、\r\nLIVEの際に位置関係はそのままに中央に詰めて配置されます。\r\nMEMBERは図のように並びます",
+      "target": "If any MEMBER slots are empty, idols keep their order\r\nand shift toward the center in LIVE.\r\nMEMBER slots are arranged as shown.",
+      "status": "translated",
+      "source_hash": 884376246
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_MEMBER_004",
+      "source": "こちらはLIVEでのアイドルの並びです。\r\nMEMBERの並びとLIVEでの並びについて\r\nDUOとQUARTETで違いが出ることにご注意ください",
+      "target": "This is how idols line up in LIVE.\r\nNote that MEMBER and LIVE arrangements\r\ndiffer for DUO and QUARTET.",
+      "status": "translated",
+      "source_hash": 2841754127
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_MEMBER_TITLE",
+      "source": "MEMBERについて",
+      "target": "About MEMBER",
+      "status": "translated",
+      "source_hash": 533088533
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_RANKING_001",
+      "source": "様々なユーザーがアップロードしたMV（ライブ）を\r\n視聴できる画面です。\r\n新着順に上からMVが並びます",
+      "target": "Watch MVs (Lives) uploaded by other players here.\r\nMVs are listed newest first.",
+      "status": "translated",
+      "source_hash": 2653346609
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_RANKING_002",
+      "source": "MVは各タブで一つしかアップロードは出来ないため、\r\n最後にアップロードしたMVがランキングに反映されます",
+      "target": "You can only upload one MV per tab,\r\nso only your most recent upload appears in rankings.",
+      "status": "translated",
+      "source_hash": 2358473951
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_RANKING_TITLE",
+      "source": "RANKINGについて",
+      "target": "About RANKING",
+      "status": "translated",
+      "source_hash": 1002399321
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_SONG_001",
+      "source": "SONGではライブで再生される楽曲を設定できます。\r\nその際に歌唱可能アイドルも確認することができます",
+      "target": "Choose the song for your Live in SONG\r\nand check which idols can sing it.",
+      "status": "translated",
+      "source_hash": 2504816251
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_SONG_002",
+      "source": "タブを切り替えると１～５人以下のライブやメドレーライブなど\r\nライブの種類が変更されます",
+      "target": "Switch tabs to change the Live type, including\r\n1～5 idol Lives and Medley Lives.",
+      "status": "translated",
+      "source_hash": 2281298325
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_SONG_TITLE",
+      "source": "SONGについて",
+      "target": "About SONG",
+      "status": "translated",
+      "source_hash": 2065766399
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_STAGE_001",
+      "source": "STAGEではライブを行うステージを設定できます。\r\nこの画面では使用可能なCUSTOM（ステージ上の仕掛け）や\r\nステージの時刻等も確認することができます",
+      "target": "Choose the stage for your Live in STAGE.\r\nYou can also check supported CUSTOM stage gimmicks\r\nand the stage's time of day.",
+      "status": "translated",
+      "source_hash": 2870918372
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_STAGE_002",
+      "source": "タブを切り替えると１～５人以下のライブやメドレーライブなど\r\nライブの種類が変更されます",
+      "target": "Switch tabs to change the Live type, including\r\n1～5 idol Lives and Medley Lives.",
+      "status": "translated",
+      "source_hash": 3114996490
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_STAGE_TITLE",
+      "source": "STAGEについて",
+      "target": "About STAGE",
+      "status": "translated",
+      "source_hash": 3132874364
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_001",
+      "source": "STAGE FOR YOU!（S4U!）では自分だけのライブを\r\n演出することができます。PRODUCEを進めていくことで\r\n登場した衣装やステージを自由に組み合わせられます",
+      "target": "Create your own Live in STAGE FOR YOU! (S4U!).\r\nProgress through PRODUCE to unlock outfits and stages\r\nyou can freely combine here.",
+      "status": "translated",
+      "source_hash": 4025048816
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_002",
+      "source": "『MEMBER』等でメンバーの設定を行ったら、\r\n『LIVE』からライブを行いましょう",
+      "target": "Once you've set up MEMBER and the other tabs,\r\nselect LIVE to start your Live.",
+      "status": "translated",
+      "source_hash": 4250726686
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_003",
+      "source": "現在の設定内容は、画面下部のSETTING INFORMATIONや\r\n『LIVE』の開始前に確認が行えます。\r\nまたユニット名を設定できます",
+      "target": "View current settings in SETTING INFORMATION below\r\nor before starting LIVE.\r\nYou can also set a unit name here.",
+      "status": "translated",
+      "source_hash": 1172346491
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_004",
+      "source": "それぞれの項目から以下のライブに関わる内容が設定できます。\r\n『MEMBER』ライブを行うアイドルとメンバーの編成を行います。\r\n『SONG』ライブで歌う楽曲を選択します",
+      "target": "Configure your Live from these menus:\r\nMEMBER: Choose idols and arrange your lineup.\r\nSONG: Select the song to perform.",
+      "status": "translated",
+      "source_hash": 3627527874
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_005",
+      "source": "『STAGE』ライブを行うステージを選択します。\r\n『COSTUME』アイドルの衣装を設定します。\r\n『CUSTOM』ステージで行えるエフェクトを設定します",
+      "target": "STAGE: Select the stage for your Live.\r\nCOSTUME: Set each idol's outfit.\r\nCUSTOM: Configure stage effects.",
+      "status": "translated",
+      "source_hash": 1619773863
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_006",
+      "source": "また過去のライブや、他のプロデューサー達のライブも見れます。\r\n『LIBRARY』保存した自分のライブを確認できます。\r\n『RANKING』全国のプロデューサーが投稿したライブを見れます",
+      "target": "Watch past Lives and other Producers' uploads:\r\nLIBRARY: View your saved Lives.\r\nRANKING: Watch Lives from Producers nationwide.",
+      "status": "translated",
+      "source_hash": 1916692041
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_007",
+      "source": "設定した内容の保存はライブを行うか、\r\nタイトルへ戻る際に行われます",
+      "target": "Your settings are saved when you run a Live\r\nor return to the title screen.",
+      "status": "translated",
+      "source_hash": 3397517612
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TIPS_TOP_TITLE",
+      "source": "STAGE FOR YOU!について",
+      "target": "About STAGE FOR YOU!",
+      "status": "translated",
+      "source_hash": 1938915771
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_EQUIPMENT",
+      "source": "ステージで発生するエフェクトを設定します",
+      "target": "Configure stage effects.",
+      "status": "translated",
+      "source_hash": 3288383152
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_IDOLEDIT",
+      "source": "アイドルのコーディネートを設定します",
+      "target": "Customize the idols' outfits.",
+      "status": "translated",
+      "source_hash": 2839336343
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_LIBRARY",
+      "source": "保存したアイドルのステージシーンを閲覧することができます",
+      "target": "View your idols' saved stage scenes.",
+      "status": "translated",
+      "source_hash": 2066136721
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_LIVE",
+      "source": "ライブをはじめます",
+      "target": "Start a Live.",
+      "status": "translated",
+      "source_hash": 264060139
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_MEMBER",
+      "source": "ステージのメンバーや人数を変更します",
+      "target": "Change the stage members and lineup size.",
+      "status": "translated",
+      "source_hash": 1783697858
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_MUSIC",
+      "source": "ステージで使用する楽曲を選びます",
+      "target": "Choose the song used on stage.",
+      "status": "translated",
+      "source_hash": 2924514089
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_OPTION",
+      "source": "オプションの変更をします",
+      "target": "Adjust settings and options.",
+      "status": "translated",
+      "source_hash": 3118974550
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_RANKING",
+      "source": "投稿されたステージシーンを閲覧できます",
+      "target": "View uploaded stage scenes.",
+      "status": "translated",
+      "source_hash": 3486763716
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "S4U_TOP_BUTTON_EXP_STAGE",
+      "source": "使用するステージを選びます",
+      "target": "Choose the stage to use.",
+      "status": "translated",
+      "source_hash": 700761207
+    }
+  ]
+}

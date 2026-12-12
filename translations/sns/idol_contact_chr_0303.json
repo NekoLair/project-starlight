@@ -1,0 +1,4939 @@
+{
+  "schema_version": 1,
+  "category": "sns_idol_contact_chr_0303",
+  "description": "Extracted from UE4 SNS DataTable idol_contact_chr_0303 (548 rows).",
+  "entries": [
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_001",
+      "source": "初メッセージ<img id=\"emoji_00\"/>",
+      "target": "First Message!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1013187247,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_001_0001",
+      "source": "プロデューサーさん\nお疲れさまでーす<img id=\"emoji_03\"/>",
+      "target": "Producer!\nGreat work today～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1963972710,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_001_0002",
+      "source": "わたしのメッセージ、\n一番に届きましたか<img id=\"emoji_02\"/>",
+      "target": "Was my message the very first\none to reach you?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3963468600,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_001_0003",
+      "source": "プロデューサーさんに早く連絡したくて、\nずっとウズウズしてたんですよ～<img id=\"emoji_00\"/>",
+      "target": "I've been itching to message you\nASAP, Producer～!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2629814735,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_001_0004",
+      "source": "えへへ、これから\nたくさん連絡しますね<img id=\"emoji_05\"/>",
+      "target": "Hehe, I'm gonna text you tons\nfrom now on!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2387042608,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_001_0005",
+      "source": "お仕事の話だけじゃなくて、\n遊びに行く約束もしちゃいますから<img id=\"emoji_00\"/>",
+      "target": "Not just about work—I'm gonna\nmake plans to hang out too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3376245905,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_001_0006",
+      "source": "それで～、さっそくなんですけど\n次のお休みはいつですか～<img id=\"emoji_02\"/>",
+      "target": "So～ right off the bat,\nwhen's your next day off～?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3173318131,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_001_0007",
+      "source": "遊びに行きたいところ、いっぱい考えて\nおきますから、一緒に行きましょうね<img id=\"emoji_05\"/>",
+      "target": "I'll think of lots of fun spots,\nso let's go together!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2248207149,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_002",
+      "source": "お花見<img id=\"emoji_05\"/>",
+      "target": "Cherry Blossoms!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4134506806,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_002_0001",
+      "source": "お花見パーティー、\nすっごく楽しかったです (≧∇≦)",
+      "target": "The cherry blossom party was\nsuper fun! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 635521809,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_002_0002",
+      "source": "最初は、わたしたちだけで準備なんて\nできるのかなって、思ってたんですけど",
+      "target": "At first I wondered if we could\nreally prep it all ourselves, but",
+      "status": "translated",
+      "source_hash": 4122546387,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_002_0003",
+      "source": "みんながたくさん手伝ってくれたから、\nなんとかなりました<img id=\"emoji_05\"/>",
+      "target": "everyone pitched in so much,\nit all worked out!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 206767312,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_002_0004",
+      "source": "準備中も楽しかったし、\n今日もみんな笑顔だったし<img id=\"emoji_03\"/>",
+      "target": "Prepping was fun, and everyone\nwas smiling today too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 19670306,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_002_0005",
+      "source": "プロデューサーさんはどうでしたか<img id=\"emoji_02\"/>",
+      "target": "How was it for you, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 534094928,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_002_0006",
+      "source": "みんなと仲良くなりたいから、って\n始まった未来の企画、大成功ですね<img id=\"emoji_03\"/>",
+      "target": "Mirai's plan to get closer to\neveryone was a huge hit!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2821324212,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_003",
+      "source": "カラオケ<img id=\"emoji_05\"/>",
+      "target": "Karaoke!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 983154228,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0001",
+      "source": "今日のカラオケ、楽しかったですね<img id=\"emoji_05\"/>",
+      "target": "Karaoke today was so much fun!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2618085278,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0002",
+      "source": "わたしもたくさん歌ったし、美希先輩たち\nともたくさんデュエットできました<img id=\"emoji_03\"/>",
+      "target": "I sang tons, and did loads of\nduets with Miki-senpai and all!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 734013650,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0003",
+      "source": "大人数でのカラオケって、なかなか\nないから、にぎやかで面白かったです<img id=\"emoji_05\"/>",
+      "target": "Big group karaoke is pretty rare,\nso it was lively and a blast!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2876776364,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0004",
+      "source": "美嘉さんや甘奈さん、カラオケでも\n魅力的に歌えててかっこよかったです<img id=\"emoji_00\"/>",
+      "target": "Mika-san and Amana-san sang so\ncharmingly—they were so cool!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2123139926,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0005",
+      "source": "そうそう、途中の採点勝負も\n盛り上がってましたね～<img id=\"emoji_00\"/>",
+      "target": "Oh yeah, the score battle in the\nmiddle got super hype too～!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 488809985,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0006",
+      "source": "みんな高得点ばっかり出してて、\nわたしもちょっとだけ頑張っちゃいました<img id=\"emoji_05\"/>",
+      "target": "Everyone kept getting high scores,\nso I tried a little harder too!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1159140050,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0007",
+      "source": "あ、ボーカルレッスンも今日みたいな\nカンジにしたら楽しいかも<img id=\"emoji_02\"/>",
+      "target": "Ooh, Vocal lessons might be fun\nif we did them like today!<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2944762436,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_003_0008",
+      "source": "プロデューサーさん、\n名案じゃないですか～<img id=\"emoji_02\"/>",
+      "target": "Isn't that a genius idea,\nProducer～?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3799183886,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_004",
+      "source": "みんなのコーデ<img id=\"emoji_03\"/>",
+      "target": "Everyone's Outfits!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3740861291,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0001",
+      "source": "今日はみんなとショッピングできて、\nすっごくうれしかったです<img id=\"emoji_03\"/>",
+      "target": "Going shopping with everyone\ntoday made me so happy!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2640882770,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0002",
+      "source": "美希先輩にコーデ考えてもらえるなんて、\n最高のお仕事でした<img id=\"emoji_05\"/>",
+      "target": "Having Miki-senpai style my\noutfit was the best job ever!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4176674692,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0003",
+      "source": "甘奈さんたちとも、お互いにどんな服が\n似合うかいっぱい話し合ったんですよ<img id=\"emoji_03\"/>",
+      "target": "Amana-san and I also talked tons\nabout what looks good on us!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1971661585,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0004",
+      "source": "みんなのコーデ、夢中で考えちゃいました<img id=\"emoji_00\"/>",
+      "target": "I got totally absorbed picking\noutfits for everyone!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4289194131,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0005",
+      "source": "あとあと、わたしがプロデューサーさんと\nお出かけするときの服も、選んだんですよ<img id=\"emoji_05\"/>",
+      "target": "Oh, and I also picked an outfit\nfor going out with you, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2432189572,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0006",
+      "source": "もーすっごくカワイイんですよ<img id=\"emoji_00\"/>\n見たいですよね<img id=\"emoji_02\"/>　ね<img id=\"emoji_02\"/>",
+      "target": "It's seriously SO cute!<img id=\"emoji_00\"/>\nYou wanna see, right?<img id=\"emoji_02\"/> Right?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3145321809,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0007",
+      "source": "行きたい場所も見つけたから、\nあとは日にちを決めるだけでーす<img id=\"emoji_00\"/>",
+      "target": "I found a spot to go too, so all\nthat's left is picking a date～!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3071000270,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_004_0008",
+      "source": "えへへ、いつにしますか<img id=\"emoji_02\"/>",
+      "target": "Hehe, when should we go?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2564533518,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_005",
+      "source": "夏祭り<img id=\"emoji_03\"/>",
+      "target": "Summer Festival!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 627634445,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_005_0001",
+      "source": "明日は、とうとう夏祭りですね<img id=\"emoji_05\"/>\nえへへ～、今から楽しみ<img id=\"emoji_00\"/>",
+      "target": "The summer festival is finally\ntomorrow!<img id=\"emoji_05\"/> Hehe～ I'm so excited!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1172528744,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_005_0002",
+      "source": "最近レッスンとかお仕事が多かったから、\nみんなと遊びに行けてホントうれしいです<img id=\"emoji_03\"/>",
+      "target": "With all the lessons and work\nlately, I'm so glad we can hang out!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2638600697,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_005_0003",
+      "source": "プロデューサーさん、レッスンお休みに\nしてくれてありがとうございます<img id=\"emoji_03\"/>",
+      "target": "Thanks for giving us the day off\nfrom lessons, Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2818360592,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_005_0004",
+      "source": "せっかくの夏祭りだから、浴衣も\n準備できたらよかったんですけど……",
+      "target": "Since it's a summer festival, I\nwish I'd prepped a yukata, though…",
+      "status": "translated",
+      "source_hash": 1897632574,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_005_0005",
+      "source": "バタバタしてたから、明日は着れそうに\nないんです。残念～<img id=\"emoji_00\"/>",
+      "target": "Things were so hectic, I won't\nmake it for tomorrow. Bummer～<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2164780541,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_005_0006",
+      "source": "もしまたチャンスがあったら、\n今度こそ浴衣を着て会いたいです<img id=\"emoji_00\"/>",
+      "target": "If we get another chance, I wanna\nwear a yukata to see you!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3054854686,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_005_0007",
+      "source": "そのときは、ふたりで静かに花火を見る……\nみたいな、大人っぽいカンジがいいな～<img id=\"emoji_05\"/>",
+      "target": "Watching fireworks quietly, just\nthe two of us… so grown-up～<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2741968277,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_006",
+      "source": "これからです<img id=\"emoji_01\"/>",
+      "target": "We're Just Starting!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3553851882,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_006_0001",
+      "source": "サマードルフィン<img id=\"emoji_00\"/>",
+      "target": "Summer Dolphin!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3326568578,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_006_0002",
+      "source": "私たちもすごかったと思いますけど\nディアマントは、もっとすごかったですね<img id=\"emoji_01\"/>",
+      "target": "I think we were great too, but\nDiamant was even more amazing!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1792631466,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_006_0003",
+      "source": "でも、きっと大丈夫<img id=\"emoji_00\"/>\n私たちも、まだまだこれからですから<img id=\"emoji_01\"/>",
+      "target": "Still, we'll be fine!<img id=\"emoji_00\"/>\nWe're just getting started!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1166983154,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_006_0004",
+      "source": "プロデューサーさんも、そう思いますよね<img id=\"emoji_02\"/>",
+      "target": "You think so too, right,\nProducer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1847727021,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_006_0005",
+      "source": "だから後ろ向きになるんじゃなくて、\n気持ちを切りかえていかないと",
+      "target": "So instead of looking down,\nwe gotta switch gears!",
+      "status": "translated",
+      "source_hash": 4208616381,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_006_0006",
+      "source": "そのためには、やっぱり楽しいことを\nみんなでするのが一番ですよね<img id=\"emoji_03\"/>",
+      "target": "And the best way to do that is\ndoing something fun together!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 604371689,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_006_0007",
+      "source": "また、夏祭りのときみたいにみんなで\n遊びに行きたいです<img id=\"emoji_05\"/>",
+      "target": "I wanna go hang out with everyone\nagain like the summer festival!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 946537444,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_007",
+      "source": "ハッピーライブ<img id=\"emoji_03\"/>",
+      "target": "Happy Live!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3410505853,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_007_0001",
+      "source": "ライブ、大成功でしたよねっ<img id=\"emoji_05\"/>\nやった～<img id=\"emoji_00\"/>",
+      "target": "The live show was a huge hit!<img id=\"emoji_05\"/>\nYay～!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 380111707,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_007_0002",
+      "source": "心白さんもこのままルミナスにいられるし、\nホントよかったです<img id=\"emoji_03\"/>",
+      "target": "Kohaku-san gets to stay in\nLUMINOUS too—I'm so glad!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2024717624,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_007_0003",
+      "source": "心白さんとみんな、プロデューサーさん……\n全員あわせてルミナスですもんね<img id=\"emoji_05\"/>",
+      "target": "Kohaku-san, everyone, and you,\nProducer—all of us are LUMINOUS!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2679138133,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_007_0004",
+      "source": "これまでのレッスンとか、今日のライブで、\nみんな成長してるのがすごくわかるんです",
+      "target": "From our lessons and today's live\nshow, I can tell we've all grown.",
+      "status": "translated",
+      "source_hash": 992804022,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_007_0005",
+      "source": "だからわたしも、ルミナスのみんなに\n負けないようにしなきゃ<img id=\"emoji_00\"/>",
+      "target": "So I can't let myself fall behind\neveryone else in LUMINOUS!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3818467392,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_007_0006",
+      "source": "ステージでいっぱいキラキラして\nみせますから、楽しみにしててくださいね<img id=\"emoji_03\"/>",
+      "target": "I'll sparkle super bright on\nstage, so look forward to it!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 422818514,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_007_0007",
+      "source": "えへへ<img id=\"emoji_03\"/>　ご褒美も期待してま～す<img id=\"emoji_05\"/>",
+      "target": "Hehe<img id=\"emoji_03\"/> I'm expecting a reward\ntoo～!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3294849540,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_008",
+      "source": "海の思い出<img id=\"emoji_05\"/>",
+      "target": "Beach Memories!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1400247190,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_008_0001",
+      "source": "８月の最後に、ステキな海の思い出が\nできちゃいましたね<img id=\"emoji_03\"/>",
+      "target": "We made such awesome beach\nmemories at the end of August!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1910446358,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_008_0002",
+      "source": "果穂ちゃんと、かき氷も食べたんです<img id=\"emoji_00\"/>",
+      "target": "I ate shaved ice with Kaho-chan\ntoo!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 29063379,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_008_0003",
+      "source": "そしたら舌の色が変わっちゃって<img id=\"emoji_05\"/>\nふたりして、笑っちゃいました<img id=\"emoji_03\"/>",
+      "target": "Our tongues changed color!<img id=\"emoji_05\"/>\nAnd we both cracked up!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3901387049,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_008_0004",
+      "source": "今日みたいに思いっきりはしゃぐのも\nいいですね<img id=\"emoji_03\"/>",
+      "target": "Cutting loose and having fun like\ntoday is great too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1500418712,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_008_0005",
+      "source": "だけど……いつか、海で大人の時間も\n過ごしてみたいです<img id=\"emoji_05\"/>",
+      "target": "Still… someday I wanna spend a\ngrown-up day at the beach!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3739760405,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_008_0006",
+      "source": "オシャレでトロピカルなジュースを持った、\n大人な水着を着たわたし……なーんて<img id=\"emoji_03\"/>",
+      "target": "Me in a mature swimsuit, holding\na chic tropical juice… haha!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 936860319,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_008_0007",
+      "source": "えへへ<img id=\"emoji_05\"/>　プロデューサーさん。\n想像しちゃいましたか<img id=\"emoji_02\"/>",
+      "target": "Hehe<img id=\"emoji_05\"/> Producer, did you\njust picture it?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1861195921,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_009",
+      "source": "大女優ってキレイすぎ<img id=\"emoji_01\"/>",
+      "target": "Actresses Are So Pretty!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2158211607,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_009_0001",
+      "source": "心白さんのお母さんが事務所にきて、\nびっくりしちゃいました<img id=\"emoji_01\"/>",
+      "target": "I was so surprised when\nKohaku-san's mom visited work!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1543620692,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_009_0002",
+      "source": "カリスマオーラって、いうんですかね<img id=\"emoji_02\"/>\n普通の人と、全然ちがうっていうか",
+      "target": "Is that what they call charisma?<img id=\"emoji_02\"/>\nShe's totally on another level.",
+      "status": "translated",
+      "source_hash": 824140565,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_009_0003",
+      "source": "ただ立ってるだけでキレイで見とれちゃって\n……やっぱり、大女優ってすごいですね<img id=\"emoji_01\"/>",
+      "target": "She was stunning just standing\nthere… top actresses are amazing!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2252055325,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_009_0004",
+      "source": "持ってきてくれたお団子も上品で\n美味しかったし、もう完璧って感じでした<img id=\"emoji_00\"/>",
+      "target": "The dango she brought were super\nclassy and yummy—total perfection!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3555781630,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_009_0005",
+      "source": "わたしもいつか、あんな風に超一流の\n魅力的な大人になりたいなあって",
+      "target": "Someday I wanna become a charming,\ntop-class adult just like her!",
+      "status": "translated",
+      "source_hash": 2576282458,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_009_0006",
+      "source": "プロデューサーさん<img id=\"emoji_03\"/>",
+      "target": "Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1423053011,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_009_0007",
+      "source": "その日がやってくるまで、\n楽しみに待っててくださいね<img id=\"emoji_05\"/>",
+      "target": "Wait eagerly for that day to\ncome, okay?<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2621591670,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_010",
+      "source": "じゃんけん大会<img id=\"emoji_00\"/>",
+      "target": "Rock-Paper-Scissors!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1488106586,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_010_0001",
+      "source": "ハッピーハロウィン<img id=\"emoji_03\"/>　景品をかけた\nじゃんけん大会、見ててくれましたか<img id=\"emoji_06\"/>",
+      "target": "Happy Halloween!<img id=\"emoji_03\"/> Did you watch\nthe prize RPS tournament?<img id=\"emoji_06\"/>",
+      "status": "translated",
+      "source_hash": 1843926976,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_010_0002",
+      "source": "ファンのみんなが、たくさん参加して、\n盛り上がってくれてうれしかったです<img id=\"emoji_00\"/>",
+      "target": "So many fans joined in and got\nhype—it made me so happy!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3940873993,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_010_0003",
+      "source": "でも、ちょっと焦っちゃいました<img id=\"emoji_04\"/>",
+      "target": "I got a little flustered, though!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1540298772,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_010_0004",
+      "source": "わたしがじゃんけん強くて、\nみんながなかなか景品ゲットできなくて",
+      "target": "I'm so good at RPS that nobody\ncould win the prizes from me!",
+      "status": "translated",
+      "source_hash": 3400112940,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_010_0005",
+      "source": "だから用意していた景品を配るのに、\nすっごく時間かかっちゃいました",
+      "target": "So handing out all the prizes\ntook way longer than expected.",
+      "status": "translated",
+      "source_hash": 2858380374,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_010_0006",
+      "source": "未来が担当のときは、\nいい感じに進んでたのにな～<img id=\"emoji_04\"/>",
+      "target": "When Mirai was up, it moved\nalong so smoothly, too～!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 900949863,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_010_0007",
+      "source": "今まで、じゃんけん強くて得したことばかり\nでしたけど、大変なこともあるんですね<img id=\"emoji_00\"/>",
+      "target": "Being good at RPS always paid off\nbefore—guess it has downsides!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2888492516,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_011",
+      "source": "お肌ツルツル<img id=\"emoji_05\"/>",
+      "target": "Super Smooth Skin!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3260025351,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0001",
+      "source": "温泉、最高ですね<img id=\"emoji_03\"/>",
+      "target": "Hot springs are the best!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3589560247,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0002",
+      "source": "この旅館の温泉、肌がキレイになるって\n評判みたいです<img id=\"emoji_05\"/>",
+      "target": "This inn's baths are famous for\nmaking your skin super pretty!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3388600261,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0003",
+      "source": "だから全部の温泉に入ってみたら、\nホントにツルツルになっちゃいました<img id=\"emoji_05\"/>",
+      "target": "So I tried every single bath, and\nmy skin's really silky smooth now!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3742216378,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0004",
+      "source": "プロデューサーさんも、触って確認して\nみますか<img id=\"emoji_02\"/>　えへへ、な～んて<img id=\"emoji_03\"/>",
+      "target": "Wanna touch and check, Producer?<img id=\"emoji_02\"/>\nHehe, just kidding～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 864716891,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0005",
+      "source": "温泉って、みんなと入るのもいいですよね",
+      "target": "Soaking in hot springs with\neveryone is really nice too.",
+      "status": "translated",
+      "source_hash": 1210330296,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0006",
+      "source": "あずささんと歌織さんなんて、すっごく\n色っぽくてドキドキしちゃいました<img id=\"emoji_00\"/>",
+      "target": "Azusa-san and Kaori-san were so\nalluring, my heart raced!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2319419937,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0007",
+      "source": "せっかくだから、朝もう１回入ろうかな<img id=\"emoji_05\"/>\nプロデューサーさん、のぞきたいですか<img id=\"emoji_02\"/>",
+      "target": "Maybe I'll soak again tomorrow!<img id=\"emoji_05\"/>\nWanna peek, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2093700435,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_011_0008",
+      "source": "どうしようかな～……なんて。\nえへへ、ダメですよー<img id=\"emoji_03\"/>",
+      "target": "Hmm, what should I do～… Haha!\nHehe, no way～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3452961887,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_012",
+      "source": "クリスマス<img id=\"emoji_03\"/>",
+      "target": "Christmas!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2106405114,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_012_0001",
+      "source": "サプライズパーティー、\nありがとうございました<img id=\"emoji_05\"/>",
+      "target": "Thank you so much for the\nsurprise party!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1932628809,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_012_0002",
+      "source": "美味しいものがいろいろあって、\nすーっごくうれしかったです<img id=\"emoji_03\"/>",
+      "target": "There was so much yummy food,\nI was super, super happy!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3942176247,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_012_0003",
+      "source": "特に、プロデューサーさん手作りの\nラーメンが美味しかったんですよ<img id=\"emoji_03\"/>",
+      "target": "Your homemade ramen was\nespecially delicious, Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 466844626,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_012_0004",
+      "source": "プロデューサーさんの愛情がたっぷり\nでしたからね<img id=\"emoji_05\"/>",
+      "target": "It was packed full of your love,\nProducer, after all!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1384179248,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_012_0005",
+      "source": "響さんと一緒に、ついつい\nたくさん食べちゃいました<img id=\"emoji_00\"/>",
+      "target": "Hibiki-san and I ended up\neating way too much!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2250682856,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_012_0006",
+      "source": "それで、プロデューサーさん……。\n月末ライブが成功したらでいいんですけど",
+      "target": "So, Producer… once our\nmonth-end live succeeds, well…",
+      "status": "translated",
+      "source_hash": 3693193284,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_012_0007",
+      "source": "クリスマスプレゼント、ほしいなって。\nそれを励みに、頑張りますから……ね<img id=\"emoji_02\"/>",
+      "target": "I'd love a Christmas present!\nI'll work hard for it… okay?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1962284744,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_013",
+      "source": "また、みんなと",
+      "target": "Together Again",
+      "status": "translated",
+      "source_hash": 1581540882,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0001",
+      "source": "あっという間に、終わっちゃった……。\nこれで、ルミナスは解散なんですよね……",
+      "target": "It's over in the blink of an eye…\nSo LUMINOUS is really disbanding…",
+      "status": "translated",
+      "source_hash": 700015348,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0002",
+      "source": "あの……ラストライブ、\nすっごくすっごく楽しかったです<img id=\"emoji_00\"/>",
+      "target": "Um… the final live show was\nso, SO much fun!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 686898982,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0003",
+      "source": "もっとみんなと、歌いたいくらい<img id=\"emoji_01\"/>",
+      "target": "I wish I could sing with\neveryone even more!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2178547109,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0004",
+      "source": "ルミナスの活動って、\nもっと続けちゃダメなんですか<img id=\"emoji_02\"/>",
+      "target": "Can't we keep LUMINOUS going\njust a little longer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3682669313,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0005",
+      "source": "でもでも……これからも一緒に遊びに行く\nことなら、できますよね<img id=\"emoji_01\"/>",
+      "target": "Still… we can always keep\nhanging out together, right?<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4059425452,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0006",
+      "source": "みんなで集まれるように、\nプロデューサーさんも協力してください<img id=\"emoji_03\"/>",
+      "target": "Help us get everyone together\nagain, Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1059583393,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0007",
+      "source": "またルミナスのみんなで会いましょう<img id=\"emoji_01\"/>\n絶対に<img id=\"emoji_01\"/>",
+      "target": "Let's meet up with all of\nLUMINOUS again!<img id=\"emoji_01\"/> Promise!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3841911603,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_013_0008",
+      "source": "プロデューサーさん。\n約束ですよ<img id=\"emoji_05\"/>",
+      "target": "Producer.\nIt's a promise!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2322238525,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_014",
+      "source": "終わりじゃないです<img id=\"emoji_00\"/>",
+      "target": "It's Not the End!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1119798650,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0001",
+      "source": "プロデューサーさん<img id=\"emoji_01\"/>　わたし、その、\nなんて言ったらいいのかな……",
+      "target": "Producer!<img id=\"emoji_01\"/> I, um…\nI don't even know what to say…",
+      "status": "translated",
+      "source_hash": 3223529937,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0002",
+      "source": "ディアマントとのライブ、すっごく\nすーっごく楽しかったです<img id=\"emoji_01\"/>",
+      "target": "Our live show with Diamant was\nso, SO much fun!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4255734377,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0003",
+      "source": "ディアマントのパフォーマンスもさすが\nでしたけど、ルミナスも最高でしたよね<img id=\"emoji_00\"/>",
+      "target": "Diamant's performance was great,\nand LUMINOUS was the best too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1363026576,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0004",
+      "source": "あんな風にステージに立てて……\nホント、よかったなって……<img id=\"emoji_01\"/>",
+      "target": "Standing on a stage like that…\nI'm really, truly glad!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 782937258,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0005",
+      "source": "ルミナスはここで解散ですけど、みんなとの\nつながりは、これからも続きますよね<img id=\"emoji_00\"/>",
+      "target": "LUMINOUS is disbanding here, but\nour bond goes on forever, right?<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3129751491,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0006",
+      "source": "またみんなで、最高なことしましょうね<img id=\"emoji_01\"/>\nもちろん、プロデューサーさんも一緒に<img id=\"emoji_01\"/>",
+      "target": "Let's do amazing things again!<img id=\"emoji_01\"/>\nWith you too, Producer!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3443048210,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0007",
+      "source": "そ・れ・に<img id=\"emoji_00\"/>",
+      "target": "A-N-D!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1070058123,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_014_0008",
+      "source": "わたしのこと、ずっと見てくれなきゃ\nダメですからね<img id=\"emoji_02\"/>",
+      "target": "You have to keep your eyes on\nme forever, okay?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3591154471,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_015",
+      "source": "一緒に<img id=\"emoji_05\"/>",
+      "target": "Together!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2420216525,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0001",
+      "source": "プロデューサーさん、お疲れさまで～す<img id=\"emoji_03\"/>",
+      "target": "Great work today, Producer～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2171577701,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0002",
+      "source": "今日はたくさん話せてうれしかったです<img id=\"emoji_05\"/>",
+      "target": "I was so happy to talk so much\nwith you today!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4029962807,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0003",
+      "source": "一緒にモテモテハッピーライフ、\n目指しましょうね (≧∇≦)",
+      "target": "Let's aim for that super-popular\nhappy life together! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 563289565,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0004",
+      "source": "みんながかわいいって、\nちやほやしてくれたり……",
+      "target": "Everyone calling me cute and\ndoting on me…",
+      "status": "translated",
+      "source_hash": 3140713872,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0005",
+      "source": "かわいい服とか、美味しくてオシャレな\nスイーツにいっぱい囲まれたり<img id=\"emoji_05\"/>",
+      "target": "Surrounded by cute clothes and\nchic, yummy sweets!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 505917935,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0006",
+      "source": "そんな生活、本当に最高ですよね<img id=\"emoji_01\"/>\n今から楽しみだな～<img id=\"emoji_03\"/>",
+      "target": "A life like that is the best!<img id=\"emoji_01\"/>\nI can't wait already～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3323061866,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0007",
+      "source": "あ、プロデューサーさんはどんなモテモテ\nハッピーライフがいいって思いますか<img id=\"emoji_02\"/>",
+      "target": "Oh, what kind of popular happy\nlife do you like, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3652324071,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_015_0008",
+      "source": "今度教えてくださいね～(*´∀｀*)",
+      "target": "Tell me next time～ (´∀｀)",
+      "status": "translated",
+      "source_hash": 2296978696,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_016",
+      "source": "スイーツ食べたいです<img id=\"emoji_05\"/>",
+      "target": "I Wanna Eat Sweets!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3267851464,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0001",
+      "source": "あれからレッスン、すーっごく\nいっぱいしたから、疲れちゃいました～",
+      "target": "I did SO many lessons after\nthat, I'm totally wiped～",
+      "status": "translated",
+      "source_hash": 416142600,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0002",
+      "source": "わたし、えらいですよね<img id=\"emoji_00\"/>　ね<img id=\"emoji_02\"/>",
+      "target": "I'm a good girl, right?<img id=\"emoji_00\"/> Right?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2209720390,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0003",
+      "source": "だからプロデューサーさん、ご褒美の\nスイーツよろしくお願いします (≧∇≦)",
+      "target": "So Producer, I'm counting on\nthose reward sweets! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 1263198429,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0004",
+      "source": "スイーツのためにここまで\n頑張ったんだから、当然ですよね",
+      "target": "I worked this hard for sweets,\nso it's only fair, right?",
+      "status": "translated",
+      "source_hash": 2692442816,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0005",
+      "source": "あ、でも……レッスン続けてたら、ちょっと\nだけ動きがよくなった感じがしたんです",
+      "target": "Oh, but… keeping up lessons\nmade my moves feel a bit better.",
+      "status": "translated",
+      "source_hash": 2123269152,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0006",
+      "source": "これが、プロデューサーさんの言ってた\nことなのかも<img id=\"emoji_02\"/>　って考えちゃいました",
+      "target": "I wondered if that's what you\nmeant, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2235602947,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0007",
+      "source": "けど、まだピンときてなくて",
+      "target": "It still hasn't totally clicked,\nthough.",
+      "status": "translated",
+      "source_hash": 461180432,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_016_0008",
+      "source": "だから今度、\nスイーツ食べながら教えてくださーい<img id=\"emoji_05\"/>",
+      "target": "So explain it to me over sweets\nnext time～!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4222233525,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_017",
+      "source": "王子様<img id=\"emoji_05\"/>",
+      "target": "My Prince!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2327982516,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_017_0001",
+      "source": "今日はありがとうございました<img id=\"emoji_05\"/>",
+      "target": "Thank you so much for today!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3344087921,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_017_0002",
+      "source": "プロデューサーさんが心配してくれて、\nすっごくうれしかったですよ(*´ω｀*)",
+      "target": "Having you worry about me made\nme so happy, Producer! (´ω｀)",
+      "status": "translated",
+      "source_hash": 877607961,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_017_0003",
+      "source": "今度は声をかけられても、\nお話しないようにしますね<img id=\"emoji_00\"/>",
+      "target": "Next time strangers talk to me,\nI won't chat with them!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2182341353,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_017_0004",
+      "source": "だけど、うまくできるかどうかは、\nあんまり自信なくて……",
+      "target": "I'm not super confident I can\npull it off on my own, though…",
+      "status": "translated",
+      "source_hash": 194634239,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_017_0005",
+      "source": "だからプロデューサーさんが、ずっと一緒に\nいてくれるのが一番いいと思うんです<img id=\"emoji_05\"/>",
+      "target": "So I think it's best if you just\nstay right by my side, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2080650609,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_017_0006",
+      "source": "だって今日のプロデューサーさん、すっごく\nカッコよくて王子様みたいだったし<img id=\"emoji_07\"/>",
+      "target": "You were so cool today, Producer,\njust like a real prince!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 1064398856,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_017_0007",
+      "source": "えへへ、\n王子様おやすみなさ～い(*´ω｀*)",
+      "target": "Hehe,\ngood night, my Prince～ (´ω｀)",
+      "status": "translated",
+      "source_hash": 2532284906,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_018",
+      "source": "キラキラしてました<img id=\"emoji_05\"/>",
+      "target": "So Sparkly!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 272426085,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_018_0001",
+      "source": "メイクセット、見せてくれて\nありがとうございました (≧∇≦)",
+      "target": "Thanks for showing me the\nmakeup set! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 2819554652,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_018_0002",
+      "source": "あのあと美希先輩とも話したら、いっぱい\n試してみてねって言ってくれたんです<img id=\"emoji_03\"/>",
+      "target": "I talked to Miki-senpai after,\nand she told me to try it lots!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 446254537,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_018_0003",
+      "source": "わたしなら、きっと使いこなせる、\nだそうですよ<img id=\"emoji_05\"/>　えへへ<img id=\"emoji_03\"/>",
+      "target": "She said I'd definitely master\nit!<img id=\"emoji_05\"/> Hehe<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 141561594,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_018_0004",
+      "source": "プロデューサーさんとの、大人なデート\nプランを実現するためにも……",
+      "target": "To make our grown-up date plan\ncome true, Producer…",
+      "status": "translated",
+      "source_hash": 2381368607,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_018_0005",
+      "source": "キレイになれるように、たくさん\nメイクの練習しておきますね<img id=\"emoji_01\"/>",
+      "target": "I'll practice makeup tons so I\ncan get super pretty!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2183294104,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_018_0006",
+      "source": "プロデューサーさんを、思いっきり\nびっくりさせちゃうんだから<img id=\"emoji_03\"/>",
+      "target": "I'm gonna blow you away,\nProducer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 266915250,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_018_0007",
+      "source": "楽しみにしててくださいね(*´∀｀*)",
+      "target": "Look forward to it～ (´∀｀)",
+      "status": "translated",
+      "source_hash": 2626059196,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_019",
+      "source": "イタズラ<img id=\"emoji_02\"/>",
+      "target": "A Prank?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 327503212,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_019_0001",
+      "source": "予告で～す<img id=\"emoji_03\"/>",
+      "target": "Heads up～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3447520013,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_019_0002",
+      "source": "亜美ちゃんと、モテモテハッピーライフに\nついて、いっぱいお話したんです",
+      "target": "Ami-chan and I talked tons about\nmy super-popular happy life.",
+      "status": "translated",
+      "source_hash": 1031955029,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_019_0003",
+      "source": "そしたら、自分の気を引くような\nイタズラがいいかもって話になったんです<img id=\"emoji_00\"/>",
+      "target": "And we figured a little prank to\ngrab attention might be great!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 202516345,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_019_0004",
+      "source": "亜美ちゃんから、簡単なイタズラを\n教えてもらっちゃいました (≧∇≦)",
+      "target": "Ami-chan taught me an easy\nlittle prank! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 858830690,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_019_0005",
+      "source": "今度プロデューサーさんに、\nこっそり仕掛けちゃいますね<img id=\"emoji_03\"/>",
+      "target": "I'm gonna sneakily pull it on\nyou next time, Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2539980807,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_019_0006",
+      "source": "えへへ、ドキドキしたかどうか\nあとで教えてくださいね(*´∀｀*)",
+      "target": "Hehe, tell me after if it made\nyour heart race～ (´∀｀)",
+      "status": "translated",
+      "source_hash": 3216015622,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_020",
+      "source": "ハイスクールライフ<img id=\"emoji_03\"/>",
+      "target": "High School Life!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2405976910,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_020_0001",
+      "source": "プロデューサーさん、聞いて聞いて<img id=\"emoji_00\"/>",
+      "target": "Producer, listen, listen!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2451521994,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_020_0002",
+      "source": "あの後も、美嘉さんと甘奈さんにたくさん\n高校の話をしてもらったんです<img id=\"emoji_03\"/>",
+      "target": "After that, Mika-san and Amana-san\ntold me tons about high school!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 253863941,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_020_0003",
+      "source": "そしたら、勉強がも～すっごく大変って\n話題になって",
+      "target": "Then it turned into how tough\nstudying is in high school.",
+      "status": "translated",
+      "source_hash": 2160631939,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_020_0004",
+      "source": "中学も高校も、そこは\n変わらないんですね<img id=\"emoji_00\"/>",
+      "target": "Guess middle school and high\nschool are the same there!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1006192912,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_020_0005",
+      "source": "あ、あとアイドルじゃなかったら軽音部とか\nの部活も入りたかった～って話になって",
+      "target": "Oh, and if not an idol, they'd\nwanna join a light music club.",
+      "status": "translated",
+      "source_hash": 2040332496,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_020_0006",
+      "source": "わたしも、部活に入ってモテモテハッピー\nライフを送る自分を想像してみたんですけど",
+      "target": "I pictured myself in a club\nliving a popular happy life, but",
+      "status": "translated",
+      "source_hash": 3598349451,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_020_0007",
+      "source": "やっぱりアイドルでいた方が、一番\nハッピーかなって感じでした(*´∀｀*)",
+      "target": "being an idol still feels like\nthe happiest life! (´∀｀)",
+      "status": "translated",
+      "source_hash": 807387543,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_021",
+      "source": "わたしのこと",
+      "target": "About Me",
+      "status": "translated",
+      "source_hash": 731940506,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0001",
+      "source": "えへへ、プロデューサーさんって\nやっぱりカッコイイです<img id=\"emoji_00\"/>",
+      "target": "Hehe, you really are cool,\nProducer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3102467794,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0002",
+      "source": "だって、わたしのモテモテハッピーライフに\nついて、あんなに真剣に考えてくれて<img id=\"emoji_05\"/>",
+      "target": "Thinking so seriously about my\nsuper-popular happy life!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 934405544,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0003",
+      "source": "美希先輩も美嘉さんも甘奈さんも、ホント\nキラキラしてて、まぶしいです<img id=\"emoji_00\"/>",
+      "target": "Miki-senpai, Mika-san, Amana-san—\nthey're all so dazzlingly bright!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 120995141,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0004",
+      "source": "どうしたらあんな風になれるのか、もっと\nプロデューサーさんと考えていきたいな<img id=\"emoji_03\"/>",
+      "target": "I wanna think more with you about\nhow to be like them, Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3794116063,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0005",
+      "source": "あ、レッスンが必要だって\nさっき言ってくれてましたよね",
+      "target": "Oh, you said earlier that I\nneed lessons, didn't you?",
+      "status": "translated",
+      "source_hash": 790701380,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0006",
+      "source": "う～ん。コツコツ努力するのは\n苦手だけど、頑張ってみようかな",
+      "target": "Hmm～ Steady effort isn't my\nstrong suit, but maybe I'll try.",
+      "status": "translated",
+      "source_hash": 218777695,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0007",
+      "source": "プロデューサーさんが見守ってて\nくれたらできるかも<img id=\"emoji_02\"/>",
+      "target": "If you watch over me, Producer,\nmaybe I can do it?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 524811361,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_021_0008",
+      "source": "お願いしますね<img id=\"emoji_05\"/>",
+      "target": "I'm counting on you!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2149583520,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_022",
+      "source": "待ってます<img id=\"emoji_03\"/>",
+      "target": "I'll Be Waiting!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1177010291,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_022_0001",
+      "source": "アイス食べられなくてガッカリ～<img id=\"emoji_01\"/>\nもうっ、プロデューサーさん(●｀ε´●)",
+      "target": "Bummer, no ice cream～!<img id=\"emoji_01\"/>\nJeez, Producer! (●｀ε´●)",
+      "status": "translated",
+      "source_hash": 2629040580,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_022_0002",
+      "source": "えへへ、なんて。最後までレッスン\n見ててくれて、うれしかったですよ<img id=\"emoji_03\"/>",
+      "target": "Hehe, kidding. I was glad you\nwatched my whole lesson!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3428086851,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_022_0003",
+      "source": "新しい振り付けですけど、\nちゃーんと完璧でしたよね<img id=\"emoji_05\"/>",
+      "target": "My new choreography was totally\nflawless, right?<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 830722219,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_022_0004",
+      "source": "他にもわたし、新しいステップとか\nいっぱい覚えてるんですよ (≧∇≦)",
+      "target": "I've been learning tons of other\nnew steps too! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 2873545173,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_022_0005",
+      "source": "なんか最近、前よりレッスンが\n面白くなってきた感じなんです<img id=\"emoji_03\"/>",
+      "target": "Lately, lessons have been feeling\nmore fun than before!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 402205587,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_022_0006",
+      "source": "だから今日も、いっぱいできたのかなって",
+      "target": "Maybe that's why I could do\nso much today.",
+      "status": "translated",
+      "source_hash": 3985203567,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_022_0007",
+      "source": "もっと頑張りますから、次こそ\nわたしに甘～いご褒美<img id=\"emoji_05\"/>　くださいね<img id=\"emoji_02\"/>",
+      "target": "I'll work harder, so next time\ngive me a sweet reward!<img id=\"emoji_05\"/> Okay?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 559140179,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_023",
+      "source": "スイーツ最高<img id=\"emoji_03\"/>",
+      "target": "Sweets Are the Best!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 949438649,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_023_0001",
+      "source": "パフェごちそうさまでした<img id=\"emoji_03\"/>\nすっごく美味しかったです (≧∇≦)",
+      "target": "Thanks for the parfait!<img id=\"emoji_03\"/>\nIt was SO delicious! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 3357791394,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_023_0002",
+      "source": "プロデューサーさんとカフェで\nお茶できるなんて、幸せ～<img id=\"emoji_05\"/>",
+      "target": "Getting tea at a cafe with you,\nProducer—pure bliss～!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3911293785,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_023_0003",
+      "source": "このごろ、楽しいことが多くて\nうれしいな(*´∀｀*)",
+      "target": "There've been so many fun things\nlately, I'm so happy～ (´∀｀)",
+      "status": "translated",
+      "source_hash": 26465104,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_023_0004",
+      "source": "この間も、ファンの人にかわいいーって\n声かけてもらったんですよ<img id=\"emoji_00\"/>",
+      "target": "The other day, a fan even called\nout to tell me I'm cute!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1755966925,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_023_0005",
+      "source": "モテモテハッピーライフに、どんどん\n近づいてるって感じです (≧∇≦)",
+      "target": "I feel like I'm getting closer to\nmy popular happy life! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 2666866006,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_023_0006",
+      "source": "だからアイドルも、もっと\n頑張ろうかなって<img id=\"emoji_05\"/>",
+      "target": "So I think I'll try even harder\nas an idol too!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 911343652,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_023_0007",
+      "source": "プロデューサーさんも、モテモテハッピー\nライフに向けて協力お願いしますね<img id=\"emoji_03\"/>",
+      "target": "Producer, help me out toward my\nsuper-popular happy life!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1222488510,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_024",
+      "source": "指切りげんまん<img id=\"emoji_03\"/>",
+      "target": "Pinky Promise!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 905625149,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0001",
+      "source": "今日はライブに連れていってくれて、\nありがとうございました (≧∇≦)",
+      "target": "Thanks for taking me to the\nlive show today! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 4207561763,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0002",
+      "source": "他の子が歌ったり踊ったりしてるのを\n見るのって、勉強になるんですね<img id=\"emoji_00\"/>",
+      "target": "Watching other girls sing and\ndance is such great practice!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 683454986,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0003",
+      "source": "そ・れ・と<img id=\"emoji_00\"/>",
+      "target": "A-N-D!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3519228890,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0004",
+      "source": "プロデューサーさん、\n約束してくれてありがとうございますっ<img id=\"emoji_00\"/>",
+      "target": "Thank you for making that promise\nwith me, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1745334391,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0005",
+      "source": "美希先輩たちみたいなキラキラメンバーと\nライブできるなんて、最高ですね<img id=\"emoji_03\"/>",
+      "target": "Performing live with sparkly stars\nlike Miki-senpai is the best!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2565277711,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0006",
+      "source": "でも、美希先輩と同じステージに立ったら、\nわたし、あんまり目立てないかも……",
+      "target": "If I'm on stage with Miki-senpai,\nthough, I might not stand out…",
+      "status": "translated",
+      "source_hash": 3074969826,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0007",
+      "source": "そうだ<img id=\"emoji_00\"/>　わたしの衣装、ピカピカで\nかわいいのにしてくださ～い<img id=\"emoji_01\"/>",
+      "target": "Ooh!<img id=\"emoji_00\"/> Make my outfit super\nsparkly and cute, please～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3204668587,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_024_0008",
+      "source": "ちゃんとレッスン頑張るから<img id=\"emoji_00\"/>\nダメぇ<img id=\"emoji_02\"/>",
+      "target": "I'll work hard in lessons!<img id=\"emoji_00\"/>\nPretty please～?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1396259001,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_025",
+      "source": "忘れちゃイヤ<img id=\"emoji_01\"/>",
+      "target": "Don't Forget!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 774507382,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_025_0001",
+      "source": "今から、ソワソワしちゃってます<img id=\"emoji_03\"/>",
+      "target": "I'm already getting butterflies!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4050845622,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_025_0002",
+      "source": "プロデューサーさんとのお出かけ、\nすっごく楽しみです<img id=\"emoji_05\"/>",
+      "target": "I'm so excited for our outing\ntogether, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2107999698,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_025_0003",
+      "source": "どんなことするか、いっぱい\n考えておきますね(*´ω｀*)",
+      "target": "I'll think of lots of fun stuff\nfor us to do～ (´ω｀)",
+      "status": "translated",
+      "source_hash": 1214943186,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_025_0004",
+      "source": "あ、もちろんフェスのことだって\nちゃんと気にしてますよ<img id=\"emoji_00\"/>",
+      "target": "Oh, of course I'm keeping the\nFes in mind too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 454339841,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_025_0005",
+      "source": "レッスンも頑張ってますし、美希先輩たち\nとの打ち合わせも、バッチリです<img id=\"emoji_03\"/>",
+      "target": "I'm working hard in lessons, and\nmeetings with Miki-senpai are great!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3443443561,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_025_0006",
+      "source": "ライブがどうしたら盛り上がるか、\nたくさん意見が出て、絶好調なんですよ<img id=\"emoji_05\"/>",
+      "target": "We've got tons of ideas to hype\nup the live show—we're on fire!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 233221776,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_025_0007",
+      "source": "プロデューサーさんのためにも、\n絶対頑張りますから<img id=\"emoji_07\"/>",
+      "target": "I'll definitely give it my all\nfor you too, Producer!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 2688287487,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_026",
+      "source": "最高のデート<img id=\"emoji_05\"/>",
+      "target": "The Best Date Ever!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4139536588,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0001",
+      "source": "今日はホントにありがとうございました<img id=\"emoji_01\"/>\nすっごく楽しかったです<img id=\"emoji_03\"/>",
+      "target": "Thank you so much for today!<img id=\"emoji_01\"/>\nI had so much fun!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2505335176,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0002",
+      "source": "たくさん美味しいもの食べて、たくさん\n話して……最高にハッピーでした<img id=\"emoji_03\"/>",
+      "target": "Eating tons of yummy food and\ntalking lots… pure happiness!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1776139272,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0003",
+      "source": "やっぱりプロデューサーさんと一緒に\nいられると、すっごくうれしいな<img id=\"emoji_05\"/>",
+      "target": "Being together with you really\nmakes me so happy, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2248140035,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0004",
+      "source": "いつだって、わたしの気持ちをしっかり\n受けとめてくれますから(*´ω｀*)",
+      "target": "You always take my feelings\nseriously, after all! (´ω｀)",
+      "status": "translated",
+      "source_hash": 2245426778,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0005",
+      "source": "そうやって支えてもらってきたおかげで、\nアイドル続けられてるんだって思います<img id=\"emoji_01\"/>",
+      "target": "Having your support like that is\nhow I've kept being an idol!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1350233229,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0006",
+      "source": "これからも、モテモテハッピーライフと\nプロデューサーさんのために頑張りますね<img id=\"emoji_00\"/>",
+      "target": "I'll keep trying for my popular\nhappy life and for you, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 404379251,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0007",
+      "source": "だから、ずーっとわたしのそばに\nいてください<img id=\"emoji_07\"/>",
+      "target": "So please stay right by my side\nforever!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 2405241791,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_026_0008",
+      "source": "えへへ<img id=\"emoji_05\"/>　約束、ですよ<img id=\"emoji_03\"/>",
+      "target": "Hehe<img id=\"emoji_05\"/> It's a promise!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 641063972,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_027",
+      "source": "ステーキでハッピー<img id=\"emoji_03\"/>",
+      "target": "Happy With Steak!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2498490385,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_027_0001",
+      "source": "ビーフステーキ、美味しかったですね<img id=\"emoji_03\"/>\nありがとうございました<img id=\"emoji_05\"/>",
+      "target": "That beef steak was SO good!<img id=\"emoji_03\"/>\nThank you so much!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 561745283,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_027_0002",
+      "source": "焼き加減もバッチリで、\nイイ感じでしたよね(*´∀｀*)",
+      "target": "It was cooked to perfection—\njust how I like it! (´∀｀)",
+      "status": "translated",
+      "source_hash": 158980744,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_027_0003",
+      "source": "またお腹いっぱい、食べにいきたいな<img id=\"emoji_03\"/>",
+      "target": "I wanna go eat till I'm stuffed\nagain sometime!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3169964457,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_027_0004",
+      "source": "レッスン頑張ったら、連れていって\nくれるんですよね<img id=\"emoji_02\"/>",
+      "target": "If I work hard in lessons, you'll\ntake me again, right?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3581431360,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_027_0005",
+      "source": "いっぱい動いて、お腹すかせておきます<img id=\"emoji_05\"/>\nそうしたら、もっと美味しくなりますよね<img id=\"emoji_00\"/>",
+      "target": "I'll move tons to build an\nappetite!<img id=\"emoji_05\"/> It'll taste even better!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1154440615,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_028",
+      "source": "甘奈さんとショッピング<img id=\"emoji_03\"/>",
+      "target": "Shopping With Amana-san!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 743054815,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_028_0001",
+      "source": "あの後、さっそく甘奈さんをショッピングに\n誘ってみました<img id=\"emoji_03\"/>",
+      "target": "Right after that, I invited\nAmana-san to go shopping!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 105575131,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_028_0002",
+      "source": "そしたら、笑顔で『いいよ』って\n言ってくれました<img id=\"emoji_05\"/>",
+      "target": "She smiled and said \"Sure!\"\nright away!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2717536865,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_028_0003",
+      "source": "今度、甘奈さんオススメのお店に、\n連れていってくれるみたいです<img id=\"emoji_01\"/>",
+      "target": "Sounds like she'll take me to\nher favorite shop next time!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 378083605,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_028_0004",
+      "source": "どんなところなんだろ～<img id=\"emoji_02\"/>\nすっごく楽しみ<img id=\"emoji_05\"/>",
+      "target": "I wonder what it's like～!<img id=\"emoji_02\"/>\nI'm so excited!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 571222531,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_028_0005",
+      "source": "あ、もちろんプロデューサーさんも\n一緒ですよ<img id=\"emoji_00\"/>",
+      "target": "Oh, of course you're coming\nwith us too, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1328299742,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_028_0006",
+      "source": "予定、空けといてくださいね<img id=\"emoji_01\"/>",
+      "target": "Keep your schedule open, okay?<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3270051532,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_029",
+      "source": "したいことたくさん<img id=\"emoji_03\"/>",
+      "target": "So Much I Wanna Do!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 545918263,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_029_0001",
+      "source": "聞いてください<img id=\"emoji_00\"/>",
+      "target": "Listen to this!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2883493463,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_029_0002",
+      "source": "どんなお仕事したいか考えてたら、\nいっぱい思いついちゃって<img id=\"emoji_00\"/>",
+      "target": "I was thinking of jobs I wanna\ndo, and tons popped into my head!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1492123997,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_029_0003",
+      "source": "今日言ったみたいに、甘奈さんと甜花さんと\n服を見て回るのもいいし……",
+      "target": "Browsing clothes with Amana-san\nand Tenka-san like today is great,",
+      "status": "translated",
+      "source_hash": 1854430496,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_029_0004",
+      "source": "美希先輩と、ガールズトークも\n絶対楽しいって思うんです<img id=\"emoji_00\"/>",
+      "target": "and girls' talk with Miki-senpai\nwould totally be a blast too!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3211011427,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_029_0005",
+      "source": "それに、美嘉さんと流行のメイクの話も\nしてみたいな～って<img id=\"emoji_03\"/>",
+      "target": "Plus I wanna chat about trendy\nmakeup with Mika-san too～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 103002851,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_029_0006",
+      "source": "どれも面白そうですよね<img id=\"emoji_05\"/>　\nプロデューサーさんはどれがいいですか<img id=\"emoji_02\"/>",
+      "target": "They all sound so fun!<img id=\"emoji_05\"/>\nWhich one do you like, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 454070651,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_030",
+      "source": "最後のチャンス<img id=\"emoji_01\"/>",
+      "target": "Last Chance!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3450371101,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_030_0001",
+      "source": "プロデューサーさん。\nご褒美のご飯、約束ですからね<img id=\"emoji_01\"/>",
+      "target": "Producer.\nThat reward meal is a promise!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3289456652,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_030_0002",
+      "source": "ルミナスのみんなとも行くのも、\n楽しいと思いますけど……",
+      "target": "Going with everyone in LUMINOUS\nsounds fun too, of course, but…",
+      "status": "translated",
+      "source_hash": 4160767193,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_030_0003",
+      "source": "やっぱりわたしはプロデューサーさん\nとふたりっきりがいいな～<img id=\"emoji_00\"/>",
+      "target": "I still really wanna go with just\nthe two of us, Producer～!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3560210014,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_030_0004",
+      "source": "今からでもいいので、\n考え直してみてくださいね<img id=\"emoji_05\"/>",
+      "target": "It's not too late to change your\nmind, you know!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1375812013,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_031",
+      "source": "みんなの応援<img id=\"emoji_03\"/>",
+      "target": "Everyone's Support!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1168093287,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_031_0001",
+      "source": "今日は心配かけちゃって、\nごめんなさい<img id=\"emoji_01\"/>",
+      "target": "Sorry for making you worry\ntoday!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 550348717,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_031_0002",
+      "source": "でもみんなが、かわいいーとかスタイルいい\nとかって言ってくれたから、うれしくて<img id=\"emoji_05\"/>",
+      "target": "Everyone called me cute and\npraised my figure, so I'm happy!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2142175728,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_031_0003",
+      "source": "わたしって、モテモテハッピーライフ\n送っちゃってるかも～って思えたんです<img id=\"emoji_01\"/>",
+      "target": "It made me think maybe I'm\nalready living my popular life～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 499266611,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_031_0004",
+      "source": "だからあんまり、心配しすぎないで\nくださいね<img id=\"emoji_02\"/>",
+      "target": "So please don't worry too much\nabout me, okay?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1416417690,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_031_0005",
+      "source": "でも、プロデューサーさんには\nずっと見守っててもらえるとうれしいな<img id=\"emoji_03\"/>",
+      "target": "Still, I'd love it if you kept\nwatching over me, Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2650509630,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_031_0006",
+      "source": "えへへ、よろしくお願いしまーす<img id=\"emoji_01\"/>",
+      "target": "Hehe, I'm counting on you～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2337873892,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_032",
+      "source": "ワクワクいっぱいの文化祭<img id=\"emoji_03\"/>",
+      "target": "Fun School Festival!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2655861017,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_032_0001",
+      "source": "文化祭、すっごくすっごく\n楽しかったです<img id=\"emoji_01\"/>",
+      "target": "The school festival was so, SO\nmuch fun!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3898209654,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_032_0002",
+      "source": "サプライズゲスト、大成功ですよね<img id=\"emoji_03\"/>\nみんなすっごく喜んでくれてましたし<img id=\"emoji_05\"/>",
+      "target": "Being surprise guests was a huge\nhit!<img id=\"emoji_03\"/> Everyone was so thrilled!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2057801806,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_032_0003",
+      "source": "あと、それだけじゃなくて<img id=\"emoji_00\"/>　屋台とか\n出し物も見れてうれしかったです<img id=\"emoji_03\"/>",
+      "target": "And not just that!<img id=\"emoji_00\"/> Seeing all\nthe stalls and shows was great!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 629246023,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_032_0004",
+      "source": "友達と食べものをシェアしながら\n歩き回るのって、文化祭の醍醐味ですよね<img id=\"emoji_03\"/>",
+      "target": "Sharing snacks with friends as\nyou walk around is the best part!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1744902879,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_032_0005",
+      "source": "プロデューサーさんと同い年だったら、\n文化祭を一緒に歩けたのにな～、なんて<img id=\"emoji_03\"/>",
+      "target": "If we were the same age, Producer,\nwe could've walked it together～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1592804686,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_033",
+      "source": "テーマ撮影<img id=\"emoji_05\"/>",
+      "target": "Themed Photo Shoot!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2427113237,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_033_0001",
+      "source": "今日の撮影、バッチリでしたよね<img id=\"emoji_03\"/>\n楽しかったな～(*´∀｀*)",
+      "target": "Today's shoot went great!<img id=\"emoji_03\"/>\nIt was so fun～ (´∀｀)",
+      "status": "translated",
+      "source_hash": 2662053582,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_033_0002",
+      "source": "お仕事でもテーマを決めて撮影できる\nなんて、新鮮でドキドキしちゃいました<img id=\"emoji_05\"/>",
+      "target": "Picking a theme for a work shoot\nwas so fresh and exciting!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3714737674,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_033_0003",
+      "source": "わたしのテーマをビシっと決めてくれて、\nすっごくカッコよかったですよ<img id=\"emoji_03\"/>",
+      "target": "You nailed my theme so decisively—\nyou looked super cool!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 948228208,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_033_0004",
+      "source": "プロデューサーさん、わたしのことよく\n見てくれてるんだなってうれしかったです<img id=\"emoji_01\"/>",
+      "target": "It made me happy seeing how well\nyou watch me, Producer!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2373231029,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_033_0005",
+      "source": "次はちがうテーマで撮影したいんですけど、\nどんなのがいいって思いますか<img id=\"emoji_02\"/>",
+      "target": "I wanna try a different theme\nnext—what do you think is good?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3047032608,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_034",
+      "source": "カワイイ店長さん<img id=\"emoji_02\"/>",
+      "target": "Cute Manager for a Day?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 662840220,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_034_0001",
+      "source": "ステーキ屋さんで１日店長ができて、\n夢みたいでした<img id=\"emoji_05\"/>",
+      "target": "Being manager for a day at a\nsteakhouse felt like a dream!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2386939655,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_034_0002",
+      "source": "お店の裏側とかも見せてもらえて、\nすっごく面白かったです<img id=\"emoji_03\"/>",
+      "target": "Seeing behind the scenes at the\nrestaurant was super fun!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3332817247,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_034_0003",
+      "source": "お客さんも、みんなニコニコしてくれて\nましたよね。えへへ<img id=\"emoji_01\"/>",
+      "target": "All the customers were smiling\ntoo, right? Hehe!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 545450143,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_034_0004",
+      "source": "お仕事バッチリだったし、今度招待して\nもらえるし……最高の気分です(*´ω｀*)",
+      "target": "Work went great and they invited\nus back… best mood ever! (´ω｀)",
+      "status": "translated",
+      "source_hash": 3592223991,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_034_0005",
+      "source": "プロデューサーさん<img id=\"emoji_00\"/>",
+      "target": "Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2098897953,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_034_0006",
+      "source": "今度は一緒にお店へ行って、\n美味しいお肉じ～っくり味わいましょうね<img id=\"emoji_03\"/>",
+      "target": "Let's go back together next time\nand savor that tasty steak～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1917639594,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_035",
+      "source": "うれしいニュース<img id=\"emoji_05\"/>",
+      "target": "Happy News!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2980529664,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_035_0001",
+      "source": "最近、難しい曲でも\n声が出せるようになったんですよ<img id=\"emoji_00\"/>",
+      "target": "Lately I've been able to hit the\nnotes even in tough songs!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1859316157,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_035_0002",
+      "source": "これって歌が上手になったって\nことなのかな<img id=\"emoji_02\"/>　それならうれしいな<img id=\"emoji_03\"/>",
+      "target": "Does that mean I got better at\nsinging?<img id=\"emoji_02\"/> I'd be so happy!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2902166137,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_035_0003",
+      "source": "今度、わたしの歌をいつも以上に\nしーっかり聞いて確認してくださいね<img id=\"emoji_01\"/>",
+      "target": "Next time, listen extra closely\nto my singing and check, okay?<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4150568745,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_036",
+      "source": "ダンス<img id=\"emoji_05\"/>",
+      "target": "Dance!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1580880539,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_036_0001",
+      "source": "聞いてください<img id=\"emoji_00\"/>　最近ダンスが前より\n上手になったカンジなんですよ<img id=\"emoji_01\"/>",
+      "target": "Listen!<img id=\"emoji_00\"/> I feel like my dance\nskills got way better lately!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 35068194,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_036_0002",
+      "source": "これもぜーんぶプロデューサーさんが\n支えてくれたおかげですよね<img id=\"emoji_05\"/>",
+      "target": "That's all thanks to you\nsupporting me, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3864020738,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_036_0003",
+      "source": "だからこれからも、わたしのこと、\n応援しててくださーい<img id=\"emoji_03\"/>",
+      "target": "So please keep cheering me on\nfrom now on too～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1207743387,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_037",
+      "source": "ドキドキ<img id=\"emoji_02\"/>",
+      "target": "Heart-Pounding?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1117612177,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_037_0001",
+      "source": "ねえねえ、最近のわたし……\n見ててドキドキしちゃいませんか<img id=\"emoji_02\"/>",
+      "target": "Hey, hey… doesn't seeing me\nlately make your heart race?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3075500556,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_037_0002",
+      "source": "えへへ、前よりカワイくなれたかなって\n思ってたところなんです<img id=\"emoji_05\"/>",
+      "target": "Hehe, I was just thinking maybe\nI got cuter than before!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2956704619,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_037_0003",
+      "source": "これって夢のモテモテハッピーライフに、\nまた一歩近づけたってことですよね<img id=\"emoji_03\"/>",
+      "target": "That means I'm one step closer to\nmy dream popular happy life!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 906571012,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_038",
+      "source": "レッスン<img id=\"emoji_03\"/>",
+      "target": "Lessons!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 307016386,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_038_0001",
+      "source": "レッスン、大変でした～<img id=\"emoji_00\"/>　だって\nみんな、すっごく個性的なんだもん<img id=\"emoji_01\"/>",
+      "target": "Lessons were tough～!<img id=\"emoji_00\"/> Everyone's\njust got such huge personalities!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3135715034,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_038_0002",
+      "source": "でも、今日のわたし、頑張りましたよね<img id=\"emoji_02\"/>",
+      "target": "I worked really hard today,\ndidn't I?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1818014408,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_038_0003",
+      "source": "頑張ったご褒美がほしいな～<img id=\"emoji_03\"/>\nダメぇ<img id=\"emoji_02\"/>",
+      "target": "I want a reward for trying hard～!<img id=\"emoji_03\"/>\nNo～?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2087817582,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_039",
+      "source": "個性的<img id=\"emoji_02\"/>",
+      "target": "So Unique?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 508524083,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_039_0001",
+      "source": "ルミナスのみんなとのお仕事、\nすっごく楽しかったです<img id=\"emoji_03\"/>",
+      "target": "Working with everyone in LUMINOUS\nwas so much fun!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 750580927,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_039_0002",
+      "source": "トークも面白くて、みんないろんなこと\n考えてるんだなって発見もありました<img id=\"emoji_01\"/>",
+      "target": "The chat was fun, and I learned\neveryone has such unique views!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2930911373,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_039_0003",
+      "source": "次は、ちがうメンバーとも\n一緒にお仕事してみたいです<img id=\"emoji_03\"/>",
+      "target": "Next time, I wanna work with a\ndifferent mix of members too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 321124369,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_040",
+      "source": "初めてのセンター<img id=\"emoji_05\"/>",
+      "target": "My First Center!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1995575284,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_040_0001",
+      "source": "今日のライブ、すっごく楽しかったです<img id=\"emoji_05\"/>",
+      "target": "Today's live show was so fun!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3444837383,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_040_0002",
+      "source": "またライブしたいです<img id=\"emoji_01\"/>　今度はもっと、\nお客さんをワクワクさせたいな～<img id=\"emoji_03\"/>",
+      "target": "I wanna do another live!<img id=\"emoji_01\"/> Next\ntime I'll thrill the crowd more～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3332054454,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_040_0003",
+      "source": "プロデューサーさんもバッチリ見ててくれ\nましたか<img id=\"emoji_02\"/>　次も期待しててくださいね<img id=\"emoji_05\"/>",
+      "target": "Did you watch me closely, Producer?<img id=\"emoji_02\"/>\nLook forward to next time!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1411768001,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_041",
+      "source": "ドキドキって感じ<img id=\"emoji_03\"/>",
+      "target": "Heart-Pounding!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 933713423,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_041_0001",
+      "source": "わたし、オーディション頑張りましたよね<img id=\"emoji_01\"/>\nほめてくださ～い<img id=\"emoji_05\"/>",
+      "target": "I did great at the Audition,\nright?<img id=\"emoji_01\"/> Praise me～!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2885183404,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_041_0002",
+      "source": "審査員さんの厳しい視線に緊張しました<img id=\"emoji_03\"/>",
+      "target": "The judges' strict stares made\nme nervous!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2496867437,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_041_0003",
+      "source": "でもプロデューサーさんが見守って\nくれてたから、心強かったです<img id=\"emoji_05\"/>",
+      "target": "Having you watching over me made\nme feel reassured, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2255716341,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_042",
+      "source": "フェスでの気持ち<img id=\"emoji_00\"/>",
+      "target": "How a Fes Feels!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1538552769,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_042_0001",
+      "source": "フェス、終わりましたね<img id=\"emoji_03\"/>\nなんだかバチバチって感じでした<img id=\"emoji_01\"/>",
+      "target": "The Fes is over!<img id=\"emoji_03\"/>\nThe sparks were really flying!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1713902859,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_042_0002",
+      "source": "対戦相手がいると、いつもとはちがう\n燃えかたしますね。それに……",
+      "target": "Having rivals fires me up in a\ntotally different way. And…",
+      "status": "translated",
+      "source_hash": 658133748,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_042_0003",
+      "source": "みんなと、プロデューサーさんの視線を\nわたしに向けてほしいって強く思いました<img id=\"emoji_01\"/>",
+      "target": "I really wanted everyone's—and\nyour—eyes locked on me, Producer!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 443826215,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_043",
+      "source": "みんなとランチ<img id=\"emoji_03\"/>",
+      "target": "Lunch With Everyone!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2114971327,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_043_0001",
+      "source": "今日はルミナスのみんなと、\nハンバーガーを食べてきました (≧∇≦)",
+      "target": "I went out for burgers with\neveryone in LUMINOUS! (≧∇≦)",
+      "status": "translated",
+      "source_hash": 3649969257,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_043_0002",
+      "source": "食べながらおしゃべりするのって、\nすっごく楽しかったです<img id=\"emoji_03\"/>",
+      "target": "Chatting while eating together\nwas so much fun!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3299301989,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_043_0003",
+      "source": "次はみんなのオススメのお店に\n行きたいな～<img id=\"emoji_05\"/>",
+      "target": "Next time I wanna go to\neveryone's favorite spots～!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1084669298,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_044",
+      "source": "甘えさせて<img id=\"emoji_07\"/>",
+      "target": "Spoil Me!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 2233780155,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_044_0001",
+      "source": "ねえねえ、プロデューサーさん<img id=\"emoji_01\"/>　最近の\nわたし、キラキラしてるって思いません<img id=\"emoji_02\"/>",
+      "target": "Hey, Producer!<img id=\"emoji_01\"/> Don't you think\nI'm sparkling lately?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1554797627,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_044_0002",
+      "source": "す～っごく成長した感じがするんです<img id=\"emoji_01\"/>\nプロデューサーさんのおかげですね<img id=\"emoji_05\"/>",
+      "target": "I feel like I've grown SO much!<img id=\"emoji_01\"/>\nIt's all thanks to you, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2477352161,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_044_0003",
+      "source": "モテモテハッピーライフに近づけたわたしの\nこと、いっぱい甘やかしてください<img id=\"emoji_05\"/>",
+      "target": "Spoil me lots now that I'm closer\nto my popular happy life!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2943353915,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_045",
+      "source": "カワイイです<img id=\"emoji_03\"/>",
+      "target": "So Cute!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2883336806,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_045_0001",
+      "source": "美希先輩のおにぎりクッション、\nすっごくカワイイですよね<img id=\"emoji_02\"/>",
+      "target": "Miki-senpai's rice ball cushion\nis super cute, isn't it?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 901605462,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_045_0002",
+      "source": "触り心地も、ふわふわで\n気持ちいいんですよ～<img id=\"emoji_03\"/>",
+      "target": "It's so fluffy and soft to the\ntouch too～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 439722551,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_045_0003",
+      "source": "あのクッションと毛布があったら、\nずーっとお昼寝しちゃいそうです<img id=\"emoji_01\"/>",
+      "target": "With that cushion and a blanket,\nI could nap forever!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1521915855,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_046",
+      "source": "蘭子ちゃんの本",
+      "target": "Ranko-chan's Book",
+      "status": "translated",
+      "source_hash": 2321344273,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_046_0001",
+      "source": "今日は、蘭子ちゃんの本を見せてもらったん\nです。内容はよくわからなかったけど……",
+      "target": "Ranko-chan showed me her book\ntoday. I didn't really get it, but…",
+      "status": "translated",
+      "source_hash": 2819544914,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_046_0002",
+      "source": "蘭子ちゃん、いろいろ説明してくれて、\nなんだかわたしも楽しくなっちゃいました<img id=\"emoji_03\"/>",
+      "target": "She explained so much of it that\nI started having fun too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 968195013,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_046_0003",
+      "source": "ああいう本って、どこに売ってるんだろ<img id=\"emoji_02\"/>\n今度蘭子ちゃんに聞いてみよっと<img id=\"emoji_05\"/>",
+      "target": "Where do they sell books like\nthat?<img id=\"emoji_02\"/> I'll ask her next time!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1612573172,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_047",
+      "source": "レッスンって",
+      "target": "About Lessons",
+      "status": "translated",
+      "source_hash": 568970491,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_047_0001",
+      "source": "ちょっと聞いてもらいたいんですけど……\n最近のレッスン、少し簡単じゃないですか<img id=\"emoji_02\"/>",
+      "target": "Can I tell you something…?\nAren't lessons a bit easy lately?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1583765312,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_047_0002",
+      "source": "あれくらいの振り付けだったら、すぐ覚えて\n早く帰りたくなっちゃうんですよね～",
+      "target": "I pick up moves like that fast,\nso I end up wanting to head home～",
+      "status": "translated",
+      "source_hash": 4152745614,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_047_0003",
+      "source": "もうちょっと、楽しくてやりがいあるなって\nものを用意してくれたら、うれしいです<img id=\"emoji_03\"/>",
+      "target": "I'd love something a bit more\nfun and challenging!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3887045883,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_048",
+      "source": "みんなとライブ<img id=\"emoji_05\"/>",
+      "target": "Lives With Everyone!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4225750788,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_048_0001",
+      "source": "ライブってすればするほど\nみんなとどんどん息が合ってきますよね<img id=\"emoji_02\"/>",
+      "target": "The more live shows we do, the\nmore in sync we get, right?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1733455349,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_048_0002",
+      "source": "それに誰がどう動くか、よく見えるように\nなって振り付けもバッチリ合うんです<img id=\"emoji_01\"/>",
+      "target": "I can see how everyone moves so\nclearly now—our dance clicks!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4283313561,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_048_0003",
+      "source": "その瞬間、すっごく気持ちいいな～って<img id=\"emoji_03\"/>\nこの感じがどんどん増えて、楽しいです<img id=\"emoji_05\"/>",
+      "target": "That moment feels SO good～!<img id=\"emoji_03\"/>\nIt happens more and more now!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3180283562,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_049",
+      "source": "息抜きって大事<img id=\"emoji_00\"/>",
+      "target": "Breaks Matter!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1683665665,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_049_0001",
+      "source": "最近、特に頑張ってますよね<img id=\"emoji_05\"/>　わたしの\nこともいっぱい見てくれてて、うれしいな<img id=\"emoji_03\"/>",
+      "target": "You've been working extra hard!<img id=\"emoji_05\"/>\nI'm glad you watch me so much!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1781729495,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_049_0002",
+      "source": "お仕事増えちゃうのはイヤでしたけど、\nそれならわたしも、頑張らなきゃかな～って",
+      "target": "I didn't want more work, but\nmaybe I should try harder too～",
+      "status": "translated",
+      "source_hash": 2088891490,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_049_0003",
+      "source": "でも無理はしないでくださいよ<img id=\"emoji_02\"/>　疲れたら\nわたしと一緒に、休憩しましょうね<img id=\"emoji_03\"/>",
+      "target": "Don't overdo it, okay?<img id=\"emoji_02\"/> If you\nget tired, take a break with me!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 817305924,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_050",
+      "source": "ファン<img id=\"emoji_05\"/>",
+      "target": "Fans!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3385048701,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_050_0001",
+      "source": "ニュースです<img id=\"emoji_00\"/>　最近、ファンの子に\n声をかけられることが多くなったんですよ<img id=\"emoji_01\"/>",
+      "target": "Big news!<img id=\"emoji_00\"/> Fans have been coming\nup to talk to me way more lately!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1462363921,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_050_0002",
+      "source": "ライブの感想とか、わたしの出演した\n番組のこととか……笑顔で話してくれて<img id=\"emoji_03\"/>",
+      "target": "They smile and tell me about our\nlive shows and TV appearances!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3147768031,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_050_0003",
+      "source": "わたしもうれしくなるんです。これって、\nモテモテハッピーライフですよね<img id=\"emoji_05\"/>",
+      "target": "It makes me happy too. This is\nthat popular happy life, right?!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4199126498,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_051",
+      "source": "デートのお願い<img id=\"emoji_07\"/>",
+      "target": "Date Request!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 1992470595,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_051_0001",
+      "source": "わたし、最近頑張ってるって思いません<img id=\"emoji_02\"/>\nだからご褒美が欲しいな～。ダメぇ<img id=\"emoji_02\"/>",
+      "target": "Haven't I been working hard?<img id=\"emoji_02\"/>\nI want a reward～ No～?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1994822150,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_051_0002",
+      "source": "お買い物とか、ランチのプランも好きだけど\n……たまにはしっとりした雰囲気がいいかも",
+      "target": "I love shopping and lunch dates,\nbut a calm, mature vibe sounds nice!",
+      "status": "translated",
+      "source_hash": 834309046,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_051_0003",
+      "source": "ということで<img id=\"emoji_00\"/>\n大人なデート、期待してまーす<img id=\"emoji_03\"/>",
+      "target": "So!<img id=\"emoji_00\"/> I'm counting on a\ngrown-up date!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4134166446,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_052",
+      "source": "玲音さん<img id=\"emoji_05\"/>",
+      "target": "Leon-san!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1741520055,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_052_0001",
+      "source": "聞いてくださ～い<img id=\"emoji_00\"/>　今日の帰り道、\n玲音さんにばったり会ったんです<img id=\"emoji_01\"/>",
+      "target": "Listen～!<img id=\"emoji_00\"/> I bumped right into\nLeon-san on my way home today!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 927824769,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_052_0002",
+      "source": "トップアイドルのオーラがやっぱり\nすっごくて、すぐ気づいちゃいました<img id=\"emoji_05\"/>",
+      "target": "Her top-idol aura was so strong,\nI spotted her right away!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 140905635,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_052_0003",
+      "source": "わたしもあんなカンジだったら、モテモテ\nハッピーライフを満喫できそうなのにな～",
+      "target": "If I had a vibe like that, I'd\ntotally rock my popular life～",
+      "status": "translated",
+      "source_hash": 921812660,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_053",
+      "source": "いい肉の日<img id=\"emoji_05\"/>",
+      "target": "Good Meat Day!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3500401096,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_053_0001",
+      "source": "気づいてますか<img id=\"emoji_02\"/>\n今日１１月２９日はいい肉の日ですよ～<img id=\"emoji_03\"/>",
+      "target": "Did you notice?<img id=\"emoji_02\"/>\nNov 29 is Good Meat Day～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2095023592,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_053_0002",
+      "source": "だからお昼はルミナスのみんなと、\nビーフステーキ食べちゃいました<img id=\"emoji_03\"/>",
+      "target": "So for lunch, I went out for\nbeef steak with LUMINOUS!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1454667727,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_053_0003",
+      "source": "すごく美味しくて、食べ応えありましたよ<img id=\"emoji_00\"/>\n次はプロデューサーさんと食べたいな～<img id=\"emoji_05\"/>",
+      "target": "It was SO tasty and filling!<img id=\"emoji_00\"/>\nNext time let's go, Producer～!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 377302898,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_054",
+      "source": "ぜいたくな悩み<img id=\"emoji_02\"/>",
+      "target": "A Nice Problem to Have?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 4219526350,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_054_0001",
+      "source": "聞いてください<img id=\"emoji_00\"/>　学校で同い年の子\nからラブレターをもらっちゃいました<img id=\"emoji_03\"/>　",
+      "target": "Listen!<img id=\"emoji_00\"/> A boy my age at school\ngave me a love letter!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2584107241,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_054_0002",
+      "source": "えへへ、プロデューサーさん驚きました<img id=\"emoji_02\"/>",
+      "target": "Hehe, surprised, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 755440903,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_054_0003",
+      "source": "うれしかったんですけど、本当はもっと、\n年上の人がよかったかも<img id=\"emoji_02\"/>",
+      "target": "I was happy, though honestly I\nmight prefer someone older!<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 5092041,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_054_0004",
+      "source": "落ち着いてて、優しくて、わたしを\nリードしてくれそうな人とかいいなって<img id=\"emoji_03\"/>",
+      "target": "Someone calm and kind who can\ntake the lead, you know?<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3681229795,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_054_0005",
+      "source": "プロデューサーさんは、\nどんな子がタイプなんですかー<img id=\"emoji_02\"/>",
+      "target": "What kind of girl is your type,\nProducer～?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2236404131,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_054_0006",
+      "source": "今度こっそり教えてくださいね<img id=\"emoji_03\"/>",
+      "target": "Tell me in secret next time!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1615389601,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_055",
+      "source": "頑張りました<img id=\"emoji_03\"/>",
+      "target": "I Did Good!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4025264225,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_055_0001",
+      "source": "聞いてください<img id=\"emoji_00\"/>\nわたし、ビシッと行動したんですよ<img id=\"emoji_01\"/>",
+      "target": "Listen!<img id=\"emoji_00\"/>\nI handled things like a pro!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2047751190,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_055_0002",
+      "source": "今日帰る途中、男の人が急に\n声をかけてきたんです<img id=\"emoji_00\"/>",
+      "target": "On my way home today, a guy\nsuddenly tried to hit on me!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 766727568,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_055_0003",
+      "source": "急いでたし、プロデューサーさんがナンパに\nついていくなって前に言ってくれたから……",
+      "target": "I was in a rush, and you told me\nnot to follow guys, Producer, so…",
+      "status": "translated",
+      "source_hash": 2800417502,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_055_0004",
+      "source": "ちゃんと断って、帰ってきました<img id=\"emoji_00\"/>\nえらいですよね<img id=\"emoji_02\"/>",
+      "target": "I turned him down and came home!<img id=\"emoji_00\"/>\nGood girl, right?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1371198877,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_055_0005",
+      "source": "あ、もちろん後をつけられないようにって、\nちゃんと考えて歩きましたよ",
+      "target": "Of course, I made sure nobody\nwas following me on the way back!",
+      "status": "translated",
+      "source_hash": 2643902587,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_055_0006",
+      "source": "だからプロデューサーさん<img id=\"emoji_00\"/>\nわたしのこといっぱいほめてくださいね<img id=\"emoji_05\"/>",
+      "target": "So Producer!<img id=\"emoji_00\"/>\nPraise me lots and lots!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1292759026,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_056",
+      "source": "美希先輩みたいに<img id=\"emoji_00\"/>",
+      "target": "Just Like Miki-senpai!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1960936012,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0001",
+      "source": "ひとりで考えてたら、\nよくわからなくなっちゃって",
+      "target": "Thinking about it alone just\ngot me all confused.",
+      "status": "translated",
+      "source_hash": 3047570468,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0002",
+      "source": "わたしの話、聞いてくれますか<img id=\"emoji_02\"/>",
+      "target": "Will you listen to me?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 365180797,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0003",
+      "source": "美希先輩みたいに、カワイくてモテモテに\nなるには、どうしたらいいんでしょう<img id=\"emoji_02\"/>",
+      "target": "How do I get cute and super\npopular like Miki-senpai?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 860750969,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0004",
+      "source": "美希先輩は、なんだか猫みたいに気ままな\nカンジが魅力かなって思うんですけど……",
+      "target": "I think her free-spirited,\ncat-like charm is what does it…",
+      "status": "translated",
+      "source_hash": 1503275944,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0005",
+      "source": "うーん<img id=\"emoji_04\"/>　わたしも、猫っぽくなれば\nモテモテになるのかな<img id=\"emoji_02\"/>",
+      "target": "Hmm…<img id=\"emoji_04\"/> If I act like a cat too,\nwill I get super popular?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3747826675,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0006",
+      "source": "えっと。プロデューサーさん、\n甘えさせてほしいにゃん<img id=\"emoji_05\"/>",
+      "target": "Um… Producer, spoil me lots,\nmeow!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3681881465,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0007",
+      "source": "とか<img id=\"emoji_02\"/>",
+      "target": "Like that?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1233344792,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_056_0008",
+      "source": "えへへ、どうですか<img id=\"emoji_02\"/>\nカワイイですか<img id=\"emoji_02\"/>　にゃんにゃん<img id=\"emoji_05\"/><img id=\"emoji_05\"/>",
+      "target": "Hehe, how was it?<img id=\"emoji_02\"/>\nCute?<img id=\"emoji_02\"/> Meow, meow!<img id=\"emoji_05\"/><img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 840595598,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_057",
+      "source": "大人メイク<img id=\"emoji_05\"/>",
+      "target": "Grown-Up Makeup!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1935703984,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_057_0001",
+      "source": "プロデューサーさんは、どういうメイクを\nセクシーだなって感じますか<img id=\"emoji_02\"/>",
+      "target": "Producer, what kind of makeup\ndo you find sexy?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1325370055,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_057_0002",
+      "source": "わたし、今より大人っぽいメイクが\nできるように、なりたいんです<img id=\"emoji_00\"/>",
+      "target": "I want to learn how to do more\ngrown-up makeup than I do now!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3761508895,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_057_0003",
+      "source": "ルミナスには、カワイイだけじゃなくて\nキレイな人もたくさんいますよね",
+      "target": "LUMINOUS has lots of girls who\naren't just cute—they're gorgeous!",
+      "status": "translated",
+      "source_hash": 2653261158,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_057_0004",
+      "source": "特にあずささんと歌織さんは、\nステキだなって思うことが多くて<img id=\"emoji_05\"/>",
+      "target": "Azusa-san and Kaori-san especially\nare so lovely—I admire them lots!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3151750691,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_057_0005",
+      "source": "だから今度、大人っぽくなるコスメや\nメイクを教えてもらう約束をしたんです<img id=\"emoji_05\"/>",
+      "target": "So they promised to teach me\nabout grown-up cosmetics and makeup!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3654898858,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_057_0006",
+      "source": "あのふたりに教えてもらったら、わたしも\nぐっと変わるかもしれませんよね<img id=\"emoji_03\"/>",
+      "target": "If those two teach me, maybe I'll\ntransform big time too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1528143927,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_058",
+      "source": "カワイイ服の代わり<img id=\"emoji_03\"/>",
+      "target": "Instead of Cute Clothes!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2736621275,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_058_0001",
+      "source": "この前、雪歩さんと律子さんとお出かけ\nしたんですよ<img id=\"emoji_05\"/>　えへへ、いいでしょ<img id=\"emoji_03\"/>",
+      "target": "I went out with Yukiho-san and\nRitsuko-san!<img id=\"emoji_05\"/> Hehe, jealous?<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1858218344,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_058_0002",
+      "source": "入ったお店で、すーっごくカワイイ服を\n見つけたんです<img id=\"emoji_00\"/>　ヒトメボレでした<img id=\"emoji_05\"/>",
+      "target": "I found a super cute outfit at a\nshop!<img id=\"emoji_00\"/> Love at first sight!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2618780904,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_058_0003",
+      "source": "でも律子さんから値段を見た方がいいって\n言われて、値札を手に取ったら……<img id=\"emoji_01\"/>",
+      "target": "Ritsuko-san told me to check the\nprice, though, so I checked the tag…<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2442806692,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_058_0004",
+      "source": "もう、ビックリしちゃって<img id=\"emoji_00\"/>　予想より\nゼロがひとつ多くて、買えませんでした<img id=\"emoji_01\"/>",
+      "target": "I was SO shocked!<img id=\"emoji_00\"/> It had one\nextra zero, so I couldn't buy it!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4125022135,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_058_0005",
+      "source": "でも落ち込んでたら、雪歩さんが衣装で\nカワイイのを着ればいいよって言ってくれて",
+      "target": "I was bummed, so Yukiho-san said\nI could wear cute stage outfits!",
+      "status": "translated",
+      "source_hash": 3152027731,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_058_0006",
+      "source": "それから３人で、次はどんな衣装に\nしようって盛り上がりました<img id=\"emoji_03\"/>",
+      "target": "Then the three of us got hype\ntalking about our next outfits!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4107596542,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_058_0007",
+      "source": "今度聞いてくださいね<img id=\"emoji_01\"/>",
+      "target": "Listen to our ideas next time!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2029030087,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_059",
+      "source": "パンケーキ<img id=\"emoji_03\"/>",
+      "target": "Pancakes!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3317883600,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_059_0001",
+      "source": "学校の友達と、話題になってる\nパンケーキのお店へ行ってきました<img id=\"emoji_03\"/>",
+      "target": "I went to that trending pancake\nshop with my school friends!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2616301316,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_059_0002",
+      "source": "すごいんですよ<img id=\"emoji_00\"/> 生地がふわふわで、\nフルーツもたくさん乗ってて<img id=\"emoji_03\"/>",
+      "target": "It's amazing!<img id=\"emoji_00\"/> The batter is so\nfluffy, topped with tons of fruit!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 60642434,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_059_0003",
+      "source": "次はプロデューサーさんと一緒に\n行きたいな～<img id=\"emoji_03\"/>",
+      "target": "Next time I wanna go together\nwith you, Producer～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 360626527,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_059_0004",
+      "source": "プロデューサーさんにも、あの美味しさを\n知ってもらいたいんですo(≧∇≦)o",
+      "target": "I really want you to taste how\ngood they are, Producer! o(≧∇≦)o",
+      "status": "translated",
+      "source_hash": 3210495367,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_059_0005",
+      "source": "メニューもたくさんあるんですよ<img id=\"emoji_03\"/>",
+      "target": "They have a huge menu too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4143471795,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_059_0006",
+      "source": "だから、ふたりでちがうものを頼んで、\n半分こして食べましょうよ～<img id=\"emoji_05\"/>　ダメぇ<img id=\"emoji_02\"/>",
+      "target": "Let's order two different ones\nand split them～!<img id=\"emoji_05\"/> No～?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1279632153,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_060",
+      "source": "キラキラ美希先輩<img id=\"emoji_05\"/>",
+      "target": "Sparkly Miki-senpai!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3413539913,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_060_0001",
+      "source": "この前、美希先輩と一緒に\n遊んだんですよ～<img id=\"emoji_01\"/>",
+      "target": "I hung out with Miki-senpai\nthe other day～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1162524258,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_060_0002",
+      "source": "今でも胸がドキドキしちゃってます<img id=\"emoji_05\"/>",
+      "target": "My heart is still racing even\nnow!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 291173006,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_060_0003",
+      "source": "美希先輩って、一緒に歩いてるだけで、\nキラキラしてるんですよ～<img id=\"emoji_03\"/>",
+      "target": "Miki-senpai sparkles just from\nwalking down the street～!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4223750811,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_060_0004",
+      "source": "今日は、アクセとか服とか\n選び合いっこしたんですけど……",
+      "target": "Today we picked out accessories\nand clothes for each other, but…",
+      "status": "translated",
+      "source_hash": 2799628583,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_060_0005",
+      "source": "美希先輩って、ホントなんでも\n似合うんです<img id=\"emoji_00\"/>　だから選びきれなくて<img id=\"emoji_01\"/>",
+      "target": "Everything looks great on her!<img id=\"emoji_00\"/>\nI couldn't narrow it down!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 3020612609,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_060_0006",
+      "source": "今度遊ぶときは、ちゃんと選べると\nいいな(*´ω｀*)",
+      "target": "Next time we hang out, I hope\nI can pick something! (´ω｀)",
+      "status": "translated",
+      "source_hash": 2381196051,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_061",
+      "source": "応援<img id=\"emoji_05\"/>",
+      "target": "Cheering Me On!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 622919830,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_061_0001",
+      "source": "聞いてください<img id=\"emoji_00\"/>　学校で、先輩の\n女の子からプレゼントをもらったんです<img id=\"emoji_05\"/>",
+      "target": "Listen!<img id=\"emoji_00\"/> An older girl at school\ngave me a present!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2166425771,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_061_0002",
+      "source": "天使の羽をモチーフにした\nネックレスで……すっごくカワイイんです<img id=\"emoji_05\"/>",
+      "target": "It's an angel-wing necklace…\nit's seriously SO cute!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2651525759,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_061_0003",
+      "source": "わたしのファンで、ＴＶとかもよく\nチェックしてくれてるんですって<img id=\"emoji_03\"/>",
+      "target": "She's a fan of mine and always\nwatches me on TV too!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4215224210,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_061_0004",
+      "source": "身近な人が応援してくれるって、\nこんなにうれしいことなんですね<img id=\"emoji_03\"/>",
+      "target": "Having someone close cheer you\non feels this amazing, huh!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3382195429,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_061_0005",
+      "source": "レッスンやお仕事って、正直\n大変なときもありますけど",
+      "target": "Honestly, lessons and work can\nbe pretty tough sometimes, but",
+      "status": "translated",
+      "source_hash": 3555320135,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_061_0006",
+      "source": "見てくれてる人がいるなら、\n頑張りたいなって思いました<img id=\"emoji_05\"/>",
+      "target": "knowing people are watching makes\nme want to give it my all!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2160721311,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_062",
+      "source": "わたし、すごいかも<img id=\"emoji_05\"/>",
+      "target": "Maybe I'm Amazing!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3611763906,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_062_0001",
+      "source": "最近のわたし、向かうところ\n敵なしって感じなんです<img id=\"emoji_03\"/>",
+      "target": "Lately I feel like I'm totally\nunstoppable!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3342808394,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_062_0002",
+      "source": "ファンの人からたくさん声をかけて\nもらったり、お仕事も楽しかったり<img id=\"emoji_03\"/>",
+      "target": "Fans keep calling out to me,\nand work has been so much fun!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 904143503,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_062_0003",
+      "source": "レッスンも、たくさんほめてもらったり<img id=\"emoji_05\"/>\nね、すっごく充実してるでしょ<img id=\"emoji_02\"/>",
+      "target": "I got praised lots in lessons!<img id=\"emoji_05\"/>\nSounds fulfilling, right?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2903759168,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_062_0004",
+      "source": "だからもーっとステキなハッピーライフを\n過ごすために、アイドル頑張りたいなって<img id=\"emoji_05\"/>",
+      "target": "So to live an even better happy\nlife, I wanna work hard as an idol!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 728434712,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_062_0005",
+      "source": "あ、でも忘れないでくださいね<img id=\"emoji_02\"/>",
+      "target": "Oh, but don't forget, okay?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3131375715,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_062_0006",
+      "source": "わたしが頑張った分だけ、プロデューサー\nさんはご褒美を用意すること<img id=\"emoji_00\"/>",
+      "target": "The harder I work, the better\nreward you owe me, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 933672653,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_062_0007",
+      "source": "えへへ、約束ですよ<img id=\"emoji_01\"/>",
+      "target": "Hehe, it's a promise!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2656402487,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_063",
+      "source": "手紙にドキドキ<img id=\"emoji_05\"/>",
+      "target": "Heart-Racing Letter!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1479569359,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_063_0001",
+      "source": "聞いてください<img id=\"emoji_01\"/>\n実は、またラブレターをもらったんです<img id=\"emoji_00\"/>",
+      "target": "Listen!<img id=\"emoji_01\"/> I actually got\nanother love letter!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2257708044,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_063_0002",
+      "source": "手紙には、放課後に会って話がしたいって\n書いてあったんですけど",
+      "target": "The letter said they want to\nmeet and talk after school.",
+      "status": "translated",
+      "source_hash": 4229550101,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_063_0003",
+      "source": "これって……やっぱり\n告白なのかなo(≧∇≦)o",
+      "target": "Is this… really a love\nconfession?! o(≧∇≦)o",
+      "status": "translated",
+      "source_hash": 4160549513,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_063_0004",
+      "source": "だけど、この手紙、差出人が\n書いてないんですよー<img id=\"emoji_00\"/>　誰なんだろう<img id=\"emoji_02\"/>",
+      "target": "There's no sender's name on it,\nthough～!<img id=\"emoji_00\"/> Who could it be?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 594517146,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_063_0005",
+      "source": "でも……誰だったとしても、\n断るつもりです",
+      "target": "Still… no matter who it is,\nI'm gonna turn them down.",
+      "status": "translated",
+      "source_hash": 3672630109,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_063_0006",
+      "source": "今はアイドル活動を頑張って、モテモテ\nハッピーライフを過ごしたいですから<img id=\"emoji_05\"/>",
+      "target": "Right now I wanna focus on idol\nwork and my popular happy life!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1921794907,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_063_0007",
+      "source": "プロデューサーさん、安心しましたか<img id=\"emoji_02\"/>",
+      "target": "Relieved, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 185029709,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_064",
+      "source": "手紙にビックリ<img id=\"emoji_00\"/>",
+      "target": "Shocking Letter!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2393412991,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_064_0001",
+      "source": "プロデューサーさん……この間わたしが\nもらった手紙のこと、覚えてますか<img id=\"emoji_02\"/>",
+      "target": "Producer… remember that letter\nI got the other day?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1353367784,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_064_0002",
+      "source": "放課後の屋上で待つって、アレ。\n今日、だったんですけど。行ってみたら……",
+      "target": "The \"meet on the roof after\nschool\" one. Today was the day, so…",
+      "status": "translated",
+      "source_hash": 2480286340,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_064_0003",
+      "source": "すごくムキムキの男の子が立ってて、突然\n『勝負だ！』って言ってきたんです<img id=\"emoji_01\"/>",
+      "target": "A super buff guy was standing\nthere and yelled, \"Fight me!\"<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2584282889,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_064_0004",
+      "source": "でもわたしの顔を見たら、固まっちゃって。\n手紙を入れる下駄箱を、間違えてたみたい",
+      "target": "He froze when he saw my face.\nGuess he got the wrong shoe locker!",
+      "status": "translated",
+      "source_hash": 3150541848,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_064_0005",
+      "source": "男の子から勝負なんて初めて言われたから、\nもーすっごく面白かったです<img id=\"emoji_03\"/>",
+      "target": "First time a guy challenged me\nto a duel—it was hilarious!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 622865315,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_064_0006",
+      "source": "プロデューサーさんは男の子だし、\nそういう経験ってありましたか<img id=\"emoji_02\"/>",
+      "target": "You're a guy too, Producer—ever\nhad something like that happen?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 873479818,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_065",
+      "source": "お嬢様<img id=\"emoji_05\"/>",
+      "target": "A True Ojou-sama!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 529834712,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_065_0001",
+      "source": "この前デコリーナ先輩……じゃなかった、\n伊織さんが高級ケーキ店を案内してくれて<img id=\"emoji_03\"/>",
+      "target": "Forehead-senpai—oops, Iori-san\ntook me to a fancy cake shop!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2154275729,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_065_0002",
+      "source": "伊織さんオススメのケーキはどれも\nキレイで、すっごく美味しかったです<img id=\"emoji_05\"/>",
+      "target": "Every cake she recommended was\npretty and SO delicious!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1825716591,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_065_0003",
+      "source": "けどお店の中にシャンデリアとかあるから、\nなんだかソワソワしちゃいました",
+      "target": "There were chandeliers inside,\nthough, so I got a bit fidgety!",
+      "status": "translated",
+      "source_hash": 1700630302,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_065_0004",
+      "source": "伊織さんは堂々としてて、店員さんにも\nカッコよく声かけてましたけど<img id=\"emoji_05\"/>",
+      "target": "Iori-san was totally poised and\nordered from the staff so coolly!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1527485553,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_065_0005",
+      "source": "やっぱりお嬢様なんだな～って、\n見とれちゃいました<img id=\"emoji_03\"/>",
+      "target": "She really is a true ojou-sama～\nI couldn't help admiring her!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4107330781,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_065_0006",
+      "source": "お嬢様みたいに落ち着いてるっていうのも、\nモテモテの秘訣になるんでしょうか<img id=\"emoji_02\"/>",
+      "target": "Is being poised like an ojou-sama\na secret to being super popular?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 117099593,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_066",
+      "source": "ファン発見<img id=\"emoji_05\"/>",
+      "target": "Fan Spotted!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3818224108,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_066_0001",
+      "source": "新しいアクセサリーほしいな～って\n思って、いろいろなお店を探してたんです<img id=\"emoji_03\"/>",
+      "target": "I wanted new accessories, so I\nbrowsed a bunch of shops!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 100534768,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_066_0002",
+      "source": "どのお店もお客さんが多くて、結構\n時間かかっちゃいました<img id=\"emoji_00\"/>",
+      "target": "Every shop was super crowded,\nso it took quite a while!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3430839171,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_066_0003",
+      "source": "いろんなお店見て回ったんですけど、\nなかなかコレってものがなくて……残念<img id=\"emoji_04\"/>",
+      "target": "I looked everywhere, but nothing\nreally clicked… bummer!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 4129935870,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_066_0004",
+      "source": "だけど、店員さんに『応援してます』って\n声かけられたんですよ<img id=\"emoji_03\"/>",
+      "target": "A clerk recognized me and said\n\"I'm rooting for you!\", though!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 4007305173,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_066_0005",
+      "source": "だから、アクセサリーがなくても\nハッピーな一日ではあったかなって<img id=\"emoji_03\"/>",
+      "target": "So even without accessories,\nit was still a happy day!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2560729225,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_066_0006",
+      "source": "でも次は見つけたいから、一緒に\n探してもらってもいいですか<img id=\"emoji_02\"/>",
+      "target": "I wanna find one next time, so\nwill you shop with me?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 4061979810,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_067",
+      "source": "静香ちゃんチャレンジ<img id=\"emoji_03\"/>",
+      "target": "Shizuka-chan Challenge!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1618763399,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_067_0001",
+      "source": "この前、静香ちゃんと一緒に\n揚げ餅ミルクティーを飲みました<img id=\"emoji_03\"/>",
+      "target": "I had fried-mochi milk tea with\nShizuka-chan the other day!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 704452896,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_067_0002",
+      "source": "すっごく美味しかったです<img id=\"emoji_05\"/>",
+      "target": "It was SO delicious!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3461704852,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_067_0003",
+      "source": "けど、静香ちゃん、\nなんか飲み方がぎこちなくて",
+      "target": "Shizuka-chan looked a little\nawkward drinking it, though.",
+      "status": "translated",
+      "source_hash": 3488367473,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_067_0004",
+      "source": "もしかして、\nあんまり飲んだことなかったのかも<img id=\"emoji_02\"/>",
+      "target": "Maybe she hasn't had it very\noften before?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3845183208,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_067_0005",
+      "source": "一緒に遊びに行くと、新しい一面を見れて\nなんだかすっごく楽しいですよね<img id=\"emoji_03\"/>",
+      "target": "Hanging out lets you see new\nsides of people—it's so fun!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1533046054,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_067_0006",
+      "source": "次は、プロデューサーさんも一緒に\n行きましょうね<img id=\"emoji_00\"/>",
+      "target": "Next time, let's go together\nwith you too, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 774385335,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_068",
+      "source": "感謝<img id=\"emoji_02\"/>",
+      "target": "Thank You!<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1879431529,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_068_0001",
+      "source": "プロデューサーさん<img id=\"emoji_03\"/>\nいつもありがとうございます(*´ω｀*)",
+      "target": "Producer!<img id=\"emoji_03\"/>\nThank you for everything! (´ω｀)",
+      "status": "translated",
+      "source_hash": 1596497737,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_068_0002",
+      "source": "プロデューサーさんのおかげで、モテモテ\nハッピーライフが送れてるな～って思って",
+      "target": "I feel like I'm living my popular happy\nlife all thanks to you, Producer!",
+      "status": "translated",
+      "source_hash": 1943784517,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_068_0003",
+      "source": "だから、改めて言いたくなったんです<img id=\"emoji_05\"/>\nわたしが成長できたお礼を込めて<img id=\"emoji_00\"/>",
+      "target": "So I wanted to say it again!<img id=\"emoji_05\"/>\nThanks for helping me grow!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4280758460,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_068_0004",
+      "source": "でもいくら成長しても、プロデューサーさん\nがいないとやっぱダメだなって思うんです<img id=\"emoji_00\"/>",
+      "target": "No matter how much I grow, I\nstill need you around, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1160434581,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_068_0005",
+      "source": "だって、プロデューサーさんがいなかったら\nつまんなくてハッピーじゃなくなるし<img id=\"emoji_00\"/>",
+      "target": "Without you, Producer, things\nwould be boring and not happy!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2293734946,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_068_0006",
+      "source": "だからこれからも、わたしのために、\nわたしと一緒にいてくださいね<img id=\"emoji_05\"/>",
+      "target": "So please stay with me from now\non too, for my sake!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3371028625,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_068_0007",
+      "source": "約束ですよ<img id=\"emoji_07\"/>",
+      "target": "It's a promise!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 3034657760,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_069",
+      "source": "雨の日はどうしよう<img id=\"emoji_02\"/>",
+      "target": "What About Rainy Days?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1741695394,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_069_0001",
+      "source": "もうすぐ梅雨、ですよね。\nう～ん、ユウウツだな～<img id=\"emoji_00\"/>",
+      "target": "Rainy season is almost here.\nUgh～ how gloomy～<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4022508315,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_069_0002",
+      "source": "雨の日ってじめじめしてて、やる気も\nなくなっちゃうから、イヤなんですよね",
+      "target": "Rainy days are so muggy and zap\nall my motivation—I hate 'em.",
+      "status": "translated",
+      "source_hash": 3974268117,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_069_0003",
+      "source": "プロデューサーさん、雨降ったら\nレッスン休んでいいですよね？",
+      "target": "Producer, if it rains, can I\nskip lessons?",
+      "status": "translated",
+      "source_hash": 3091218839,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_069_0004",
+      "source": "あ、でもそんなことしてたら……梅雨の間は\nずっと休んで、動けなくなっちゃうかも",
+      "target": "Wait, if I did that… I'd skip\nall rainy season and get rusty!",
+      "status": "translated",
+      "source_hash": 2788156967,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_069_0005",
+      "source": "そうだ、プロデューサーさん。\n雨の日は一緒に帰りませんか<img id=\"emoji_02\"/>",
+      "target": "Ooh, Producer. Wanna walk home\ntogether on rainy days?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3665373302,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_069_0006",
+      "source": "それなら雨でも、頑張れちゃうかもって<img id=\"emoji_00\"/>\n考えといてくださいね<img id=\"emoji_05\"/>",
+      "target": "Then I could try hard even in\nthe rain!<img id=\"emoji_00\"/> Think about it!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 695900282,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_070",
+      "source": "夏休みと浴衣<img id=\"emoji_07\"/>",
+      "target": "Summer Break & Yukata!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 3129672138,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_070_0001",
+      "source": "もうすぐ、夏休みが終わっちゃうよ～<img id=\"emoji_01\"/>",
+      "target": "Summer break is almost over～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2574769930,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_070_0002",
+      "source": "夏休みって、短すぎるんですよね。\nだって全然遊び足りないもん<img id=\"emoji_00\"/>",
+      "target": "Summer break is way too short.\nI haven't had nearly enough fun!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 42610462,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_070_0003",
+      "source": "花火とかもまだしてないし<img id=\"emoji_00\"/>\nあ、あと宿題もしてないし……",
+      "target": "I haven't done fireworks yet!<img id=\"emoji_00\"/>\nOh, or my homework either…",
+      "status": "translated",
+      "source_hash": 2845072602,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_070_0004",
+      "source": "それに、プロデューサーさんとも\n遊びたかったです<img id=\"emoji_00\"/>",
+      "target": "And I really wanted to hang out\nwith you too, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 64973421,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_070_0005",
+      "source": "浴衣でお出かけとか考えてたんですから<img id=\"emoji_00\"/>",
+      "target": "I was even planning a yukata\nouting and everything!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1977119953,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_070_0006",
+      "source": "プロデューサーさんも、\nわたしの浴衣姿、見たかったですよね<img id=\"emoji_02\"/>",
+      "target": "You wanted to see me in a\nyukata too, right, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3312577278,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_070_0007",
+      "source": "まだギリギリ間に合うかな<img id=\"emoji_02\"/>\nプロデューサーさん、予定あけてください<img id=\"emoji_00\"/>",
+      "target": "Can we still squeeze it in?<img id=\"emoji_02\"/>\nClear your schedule, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3951976687,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_071",
+      "source": "なんの秋<img id=\"emoji_02\"/>",
+      "target": "What Kind of Autumn?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2902996303,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_071_0001",
+      "source": "○○の秋、とかってよく言いますけど……\nプロデューサーさんはどんな秋ですか<img id=\"emoji_02\"/>",
+      "target": "People talk about \"autumn of X,\"\nso what's yours, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 637136854,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_071_0002",
+      "source": "やっぱりお仕事の秋とか<img id=\"emoji_02\"/>\nでもそれって、秋だけじゃないか～<img id=\"emoji_04\"/>",
+      "target": "Autumn of work, maybe?<img id=\"emoji_02\"/>\nWait, that's not just autumn～!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 1692412461,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_071_0003",
+      "source": "プロデューサーさんってば、\nいっつもお仕事ばっかりしてますよね<img id=\"emoji_00\"/>",
+      "target": "You're ALWAYS working nonstop,\nProducer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2081223211,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_071_0004",
+      "source": "頑張るプロデューサーさんはステキ\nですけど、それだけじゃダメだと思うんです",
+      "target": "I love seeing you work hard, Producer,\nbut all work isn't good for you.",
+      "status": "translated",
+      "source_hash": 1643619211,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_071_0005",
+      "source": "頑張りすぎてもしも倒れちゃったら、\nすっごく悲しいですし<img id=\"emoji_00\"/>",
+      "target": "If you overworked and collapsed,\nI'd be super sad!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3725535855,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_071_0006",
+      "source": "だから明日から一緒に\n『息抜きの秋』しませんか<img id=\"emoji_02\"/>",
+      "target": "So starting tomorrow, let's do\nan \"Autumn of Taking Breaks\"?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 3355275760,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_072",
+      "source": "みんなのハッピーライフ<img id=\"emoji_05\"/>",
+      "target": "Everyone's Happy Life!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1725480198,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_072_0001",
+      "source": "もう１１月なんですね<img id=\"emoji_00\"/>",
+      "target": "It's already November!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2947491583,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_072_0002",
+      "source": "ルミナスの活動ももうすぐ終わりなんて、\nなんだかさびしいです",
+      "target": "Thinking LUMINOUS is ending soon\nmakes me feel kinda lonely.",
+      "status": "translated",
+      "source_hash": 3378645033,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_072_0003",
+      "source": "みんな面白くて優しかったから、\nホント居心地よかったんですよね<img id=\"emoji_05\"/>",
+      "target": "Everyone's so fun and kind—it\nreally felt like home!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 378858193,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_072_0004",
+      "source": "だから一緒に活動しながら、いっぱい\n楽しいことできたんだな～って思って",
+      "target": "That's why we got to do so many\nfun things while working together!",
+      "status": "translated",
+      "source_hash": 756064552,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_072_0005",
+      "source": "ルミナスって、みんながそれぞれにハッピー\nライフを過ごしてるように見えるんです<img id=\"emoji_03\"/>",
+      "target": "In LUMINOUS, it looks like every\ngirl lives her own happy life!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2381935620,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_072_0006",
+      "source": "それできっと、キラキラしてるんだろうな<img id=\"emoji_05\"/>",
+      "target": "That's probably why they sparkle!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3040718222,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_072_0007",
+      "source": "みんな、ステキな仲間ですよね<img id=\"emoji_03\"/>",
+      "target": "They're all wonderful teammates!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1461894671,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_073",
+      "source": "左利き<img id=\"emoji_01\"/>",
+      "target": "Left-Handed!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1827383494,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0001",
+      "source": "今日はわたしのお願い、聞いてください<img id=\"emoji_03\"/>",
+      "target": "Please hear my request today!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3474856167,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0002",
+      "source": "事務所に、左利き用のハサミを\n置いてほしいんです<img id=\"emoji_01\"/>",
+      "target": "Could you put left-handed\nscissors in the office?<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 712163157,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0003",
+      "source": "えっと、右利き用も使えなくはないんです\nけど……やっぱり、切りにくくて",
+      "target": "Um, I can use right-handed ones,\nbut… they're hard to cut with.",
+      "status": "translated",
+      "source_hash": 2662807909,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0004",
+      "source": "左利きって、結構大変なんですよ～",
+      "target": "Being left-handed is pretty\ntough, you know～",
+      "status": "translated",
+      "source_hash": 374575608,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0005",
+      "source": "お玉が使いにくかったり、右利きの人と、\n腕がぶつかりやすかったりもして<img id=\"emoji_00\"/>",
+      "target": "Ladles are awkward, and I bump\nelbows with righties a lot!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1485870823,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0006",
+      "source": "あ、でも左利きって珍しいから……たまに、\nちょっとちやほやしてもらえるんです<img id=\"emoji_05\"/>",
+      "target": "Lefties are rare, though, so\npeople fuss over me sometimes!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 228250914,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0007",
+      "source": "あれ<img id=\"emoji_02\"/>　何の話だっけ<img id=\"emoji_02\"/>\nあ、ハサミだ<img id=\"emoji_00\"/>",
+      "target": "Wait?<img id=\"emoji_02\"/> What was I saying?<img id=\"emoji_02\"/>\nOh, scissors!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3739311010,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_073_0008",
+      "source": "プロデューサーさん、\nよろしくお願いしまーす<img id=\"emoji_01\"/>",
+      "target": "I'm counting on you, Producer～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2120701355,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_074",
+      "source": "じゃんけん必勝法<img id=\"emoji_03\"/>",
+      "target": "Winning at RPS!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3709178805,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_074_0001",
+      "source": "えへへ。今日事務所でみんなとした\nじゃんけん、ぜーんぶ勝っちゃいました<img id=\"emoji_03\"/>",
+      "target": "Hehe. I won EVERY round of RPS\nat the office today!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1273381302,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_074_0002",
+      "source": "そしたら、亜美ちゃんと真美ちゃんに\n必勝法を聞かれちゃって",
+      "target": "Then Ami-chan and Mami-chan\nasked me for my winning secret!",
+      "status": "translated",
+      "source_hash": 3177024424,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_074_0003",
+      "source": "でもわたし、そんなの考えたことなくて、\nそんなのないよって言ったんですけど",
+      "target": "I never thought about it, so I\ntold them I didn't have one, but",
+      "status": "translated",
+      "source_hash": 3491058173,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_074_0004",
+      "source": "師匠お願いします～って\n何度も頼まれちゃって<img id=\"emoji_04\"/>",
+      "target": "they kept begging \"Please,\nMaster～!\" over and over!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 191680596,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_074_0005",
+      "source": "あ、そうだ、プロデューサーさん<img id=\"emoji_00\"/>",
+      "target": "Oh, right, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3095179228,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_074_0006",
+      "source": "一緒にじゃんけんの必勝法を\n考えてくれませんか<img id=\"emoji_02\"/>",
+      "target": "Can you help me come up with\na winning RPS strategy?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 524756321,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_075",
+      "source": "交渉中<img id=\"emoji_00\"/>",
+      "target": "Negotiating!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1574334363,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_075_0001",
+      "source": "プロデューサーさん、\n聞いてくださいよ～<img id=\"emoji_00\"/>",
+      "target": "Producer,\nlisten to this～!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3430852352,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_075_0002",
+      "source": "今日は学校が終わって直接お仕事に\n向かったから、すっごくお腹すいちゃって<img id=\"emoji_01\"/>",
+      "target": "I went straight from school to\nwork today, so I'm starving!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 691441380,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_075_0003",
+      "source": "お仕事中にお腹の音が鳴らないか、\nドキドキだったんです<img id=\"emoji_00\"/>",
+      "target": "I was nervous my stomach would\ngrowl right in the middle of work!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3582112692,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_075_0004",
+      "source": "こんなにたくさん頑張ったんだから、\nご褒美にビーフステーキが食べたいな<img id=\"emoji_03\"/>",
+      "target": "I worked so hard, I really want\nbeef steak as a reward!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1955112531,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_075_0005",
+      "source": "プロデューサーさんは、自分への\nご褒美って何かありますか<img id=\"emoji_02\"/>",
+      "target": "Do you have a favorite reward\nfor yourself, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 1730361957,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_075_0006",
+      "source": "今度教えてくださいね～(*´∀｀*)",
+      "target": "Tell me next time～ (´∀｀)",
+      "status": "translated",
+      "source_hash": 2296978696,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_076",
+      "source": "怖い<img id=\"emoji_04\"/>",
+      "target": "Scary!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 3114480359,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0001",
+      "source": "うう……。\n家中の電気つけて、連絡してます……",
+      "target": "Ugh…\nI'm texting with every light on…",
+      "status": "translated",
+      "source_hash": 223486430,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0002",
+      "source": "今日は学校の友達が、\nすっごく怖い怪談を話してきたんです<img id=\"emoji_01\"/>",
+      "target": "My friends at school told a\nsuper scary ghost story today!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1621308479,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0003",
+      "source": "怖いのはイヤなのに<img id=\"emoji_00\"/>",
+      "target": "I hate scary stuff!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3077152188,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0004",
+      "source": "でも、そういう話って\nオチがどうしても気になっちゃって",
+      "target": "Still, I always get too curious\nabout how the story ends…",
+      "status": "translated",
+      "source_hash": 2613983144,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0005",
+      "source": "それで最後まで聞いちゃうんですよね……。\nあ～あ。毎回後悔です<img id=\"emoji_04\"/>",
+      "target": "So I listen to the end… Ugh,\nI regret it every single time!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 2691274959,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0006",
+      "source": "家に着いたら家族がいるし、こうして\n電気をつけてれば明るいですけど……",
+      "target": "At home my family's here and\nthe lights keep it bright, but…",
+      "status": "translated",
+      "source_hash": 2675410215,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0007",
+      "source": "帰り道、ひとりで歩くのは怖いです<img id=\"emoji_00\"/>",
+      "target": "Walking home alone is scary!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 1695895339,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_076_0008",
+      "source": "プロデューサーさん、\n毎日一緒に帰って～<img id=\"emoji_01\"/>",
+      "target": "Producer,\nwalk home with me every day～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1546191196,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_077",
+      "source": "宿題教えて<img id=\"emoji_00\"/>",
+      "target": "Help With Homework!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 3834502294,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_077_0001",
+      "source": "今、時間ありますか<img id=\"emoji_02\"/>\n助けてください<img id=\"emoji_01\"/>",
+      "target": "Got a minute right now?<img id=\"emoji_02\"/>\nSave me!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 2688903012,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_077_0002",
+      "source": "英語が、チンプンカンプンなんです<img id=\"emoji_00\"/>",
+      "target": "English makes ZERO sense to me!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2283314837,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_077_0003",
+      "source": "もうすぐ提出しなきゃいけない\n宿題なのに、全然できてなくて～<img id=\"emoji_04\"/>",
+      "target": "This homework is due soon and\nI haven't done any of it～!<img id=\"emoji_04\"/>",
+      "status": "translated",
+      "source_hash": 4241569312,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_077_0004",
+      "source": "事務所で静香ちゃんに聞こうと思ったん\nですけど、忙しそうだったんですよ～",
+      "target": "I tried asking Shizuka-chan at\nthe office, but she looked busy～",
+      "status": "translated",
+      "source_hash": 2028788154,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_077_0005",
+      "source": "だからあとは、プロデューサーさんに\n教えてもらうしかないって思って<img id=\"emoji_00\"/>",
+      "target": "So now my only hope is having\nyou teach me, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2116438967,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_077_0006",
+      "source": "勉強は楽しくないけど、プロデューサーさん\nと一緒ならきっと頑張れるはずです<img id=\"emoji_01\"/>",
+      "target": "Studying isn't fun, but with\nyou, Producer, I can do it!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 1831752075,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_077_0007",
+      "source": "時間があったら、\n勉強を教えてくださ～い<img id=\"emoji_01\"/>",
+      "target": "If you have time, please help\nme study～!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 443904465,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_078",
+      "source": "ステキ<img id=\"emoji_05\"/>",
+      "target": "So Cool!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3823938265,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_078_0001",
+      "source": "わたし、知ってるんですよ<img id=\"emoji_03\"/>",
+      "target": "You know, I've noticed!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 837099960,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_078_0002",
+      "source": "プロデューサーさんって、なんだかんだ\nいっつもわたしのこと見てくれてるって<img id=\"emoji_03\"/>",
+      "target": "When it counts, you're always\nwatching over me, Producer!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1856473785,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_078_0003",
+      "source": "でも、それだけじゃなくて……他の子たちの\nこともバッチリ見てるから、すごいです<img id=\"emoji_00\"/>",
+      "target": "And not just me—you watch out\nfor everyone else too. Amazing!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 4057177766,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_078_0004",
+      "source": "だからルミナスのみんなが、\nプロデューサーさんのこと信頼してますよ<img id=\"emoji_05\"/>",
+      "target": "That's why everyone in LUMINOUS\ntrusts you so much, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 299734873,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_078_0005",
+      "source": "あれ<img id=\"emoji_02\"/>",
+      "target": "Wait?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2144624579,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_078_0006",
+      "source": "もしかして、プロデューサーさんが一番、\nモテモテハッピーライフしてるってこと<img id=\"emoji_02\"/>",
+      "target": "Wait—are YOU the one living the\nsuper-popular happy life, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 533155749,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_078_0007",
+      "source": "ええ～、ズルいですよ<img id=\"emoji_00\"/>\n今度、コツを教えてくださーい<img id=\"emoji_01\"/>",
+      "target": "No way～ that's unfair!<img id=\"emoji_00\"/>\nTeach me your secret next time!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 865645357,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_079",
+      "source": "ショッピング<img id=\"emoji_07\"/>",
+      "target": "Shopping!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 628297331,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_079_0001",
+      "source": "前からずっと、聞いてみたいことが\nあったんです<img id=\"emoji_05\"/>",
+      "target": "There's something I've been\nwanting to ask you for a while!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4196302409,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_079_0002",
+      "source": "プロデューサーさんって、お仕事以外の\nときはどんな服着てるんですか<img id=\"emoji_02\"/>",
+      "target": "What kind of clothes do you wear\noff the clock, Producer?<img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2567501687,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_079_0003",
+      "source": "ほら、いつもはスーツじゃないですか。\nだから気になってたんです<img id=\"emoji_03\"/>",
+      "target": "You're always in a suit, so\nI got super curious!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 888573399,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_079_0004",
+      "source": "プロデューサーさんが、スーツ以外で\nどんな服着てるとか、全然想像つかなくて",
+      "target": "I can't even picture what you\nwear besides a suit, Producer!",
+      "status": "translated",
+      "source_hash": 1762345176,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_079_0005",
+      "source": "あ、そうだ<img id=\"emoji_00\"/>\n今度私服で遊びに行きましょうよ<img id=\"emoji_05\"/>",
+      "target": "Oh, I know!<img id=\"emoji_00\"/> Let's go hang out\nin casual clothes next time!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1602208503,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_079_0006",
+      "source": "そしたら、じっくり見れますし<img id=\"emoji_03\"/>",
+      "target": "Then I can get a good look!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 2924988487,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_079_0007",
+      "source": "ショッピングで、お互いに似合う服も\n見つけるとか、面白そう<img id=\"emoji_00\"/>",
+      "target": "Shopping to pick outfits for\neach other sounds super fun!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 2000776326,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_TITLE_0303_080",
+      "source": "ほめほめの日<img id=\"emoji_05\"/>",
+      "target": "Praise Day!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 1041908869,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_080_0001",
+      "source": "じゃじゃーん<img id=\"emoji_03\"/>　今日はわたしが、\nプロデューサーさんをほめる日です<img id=\"emoji_05\"/>",
+      "target": "Ta-da!<img id=\"emoji_03\"/> Today is the day I\npraise you, Producer!<img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 3367895445,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_080_0002",
+      "source": "わたしのこと、いっつもほめてくれるから、\nお返ししたいなって思って<img id=\"emoji_03\"/>",
+      "target": "You're always praising me, so\nI wanted to return the favor!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3279973247,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_080_0003",
+      "source": "プロデューサーさんは、毎日ルミナスの\nために頑張っててえらいです<img id=\"emoji_00\"/>",
+      "target": "You work hard for LUMINOUS\nevery day—you're awesome, Producer!<img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 90553387,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_080_0004",
+      "source": "それに、周りのみんなをよく見て行動\nできるのが、ホントにすごいです<img id=\"emoji_03\"/>",
+      "target": "And you always notice everyone\naround you and act fast. Amazing!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 827973000,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_080_0005",
+      "source": "えへへ、どうですか<img id=\"emoji_02\"/>　わたし、もっと\nもーっとたくさん言えますよ<img id=\"emoji_03\"/>",
+      "target": "Hehe, how's that?<img id=\"emoji_02\"/> I can say\nway, WAY more, you know!<img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1631148737,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_080_0006",
+      "source": "わたしのプロデューサーさんは\nカッコイイんだって<img id=\"emoji_01\"/>",
+      "target": "My Producer is seriously\nSO cool!<img id=\"emoji_01\"/>",
+      "status": "translated",
+      "source_hash": 4242075038,
+      "speaker": "翼"
+    },
+    {
+      "namespace": "idol_contact_chr_0303",
+      "key": "SNS_0303_080_0007",
+      "source": "世界中に自慢できますよ<img id=\"emoji_01\"/>　えへへっ<img id=\"emoji_07\"/>",
+      "target": "I could brag to the whole world!<img id=\"emoji_01\"/>\nHehe!<img id=\"emoji_07\"/>",
+      "status": "translated",
+      "source_hash": 244105164,
+      "speaker": "翼"
+    }
+  ]
+}

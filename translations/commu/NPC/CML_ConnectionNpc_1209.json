@@ -1,0 +1,2562 @@
+{
+  "schema_version": 1,
+  "category": "commu_npc_cml_connectionnpc_1209",
+  "description": "Extracted from UE4 Commu DataTable CML_ConnectionNpc_1209 (284 rows).",
+  "entries": [
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0001",
+      "source": "（盛上さんが企画したロックフェスに来たけど、\nすごい熱気だ……）",
+      "target": "(I came to the rock festival Ms. Morigami ran,\nand the energy in here is incredible…)",
+      "status": "translated",
+      "source_hash": 3143342131,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0002",
+      "source": "（……あっという間に終演か。\nよし、盛上さんに挨拶しに行こう）",
+      "target": "(…That wrapped up in the blink of an eye.\nAll right, let's go say hello to Ms. Morigami.)",
+      "status": "translated",
+      "source_hash": 3758460699,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0003",
+      "source": "お忙しいところ、失礼します。\nあの、盛上さんでしょうか？",
+      "target": "Excuse me—I know you're busy.\nUm, are you Ms. Morigami?",
+      "status": "translated",
+      "source_hash": 1810394319,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0004",
+      "source": "誰……？",
+      "target": "And you are…?",
+      "status": "translated",
+      "source_hash": 1593884233,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0005",
+      "source": "すみません。\nご挨拶にお伺いしました",
+      "target": "Apologies.\nI came by to introduce myself.",
+      "status": "translated",
+      "source_hash": 22200714,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0006",
+      "source": "お初にお目にかかります。\nプロジェクトルミナスのプロデューサーです",
+      "target": "It's a pleasure to meet you.\nI'm the Producer for Project LUMINOUS.",
+      "status": "translated",
+      "source_hash": 109634659,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0007",
+      "source": "ああ、高木さんのところのか。\n今日は社長は来なかったの？",
+      "target": "Oh, one of Mr. Takagi's people.\nDidn't the president come today?",
+      "status": "translated",
+      "source_hash": 3011177961,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0008",
+      "source": "盛上さんのフェスは学ぶものが多いと勧められ、\nチケットを社長に譲っていただきました",
+      "target": "He recommended your festival as a great learning\nexperience, so he gave me the ticket.",
+      "status": "translated",
+      "source_hash": 4121205403,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0009",
+      "source": "今日のステージ、素晴らしかったです。どの演出も\n初めて見るものばかりで……とても感動しました！",
+      "target": "Today's stage was incredible. Every part\nof the show was like nothing I've seen!",
+      "status": "translated",
+      "source_hash": 732964623,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0010",
+      "source": "あ、そう。……話はそれだけ？\nアタシ、とても忙しいんだけど？",
+      "target": "Uh-huh. …Is that all?\nIn case you hadn't noticed, I'm very busy.",
+      "status": "translated",
+      "source_hash": 1802574463,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0011",
+      "source": "今日のフェスを見て、確信しました。\nぜひ、お話を聞いていただけないでしょうか？",
+      "target": "Seeing today's festival convinced me.\nPlease, could you spare a moment to hear me out?",
+      "status": "translated",
+      "source_hash": 1229410349,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0012",
+      "source": "……",
+      "target": "…",
+      "status": "translated",
+      "source_hash": 680672038,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0013",
+      "source": "我々は、プロジェクトルミナスという\nアイドルユニットを立ち上げました",
+      "target": "We've recently launched an idol unit\ncalled Project LUMINOUS.",
+      "status": "translated",
+      "source_hash": 1961899345,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0014",
+      "source": "盛上さん、\nルミナスの公演に協力してください！",
+      "target": "Ms. Morigami,\nplease lend your help to LUMINOUS's shows!",
+      "status": "translated",
+      "source_hash": 1824690578,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0015",
+      "source": "休日もロクに取れないこの私に、立ち上げたばかりの\nユニットをプロモートしろですって？",
+      "target": "You want me—someone who barely gets a day off—\nto promote a unit that just got off the ground?",
+      "status": "translated",
+      "source_hash": 1939970851,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0016",
+      "source": "アタシは即完売記録を更新中よ。それを止めるような\n仕事を受けるメリットは何かあるの？",
+      "target": "I'm on an instant sell-out streak. What's\nin it for me to risk breaking that for this?",
+      "status": "translated",
+      "source_hash": 2906192962,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0017",
+      "source": "盛上さんは、立ち上げたばかりのユニットでも\n存在を輝かすプロモーターだと聞いてます",
+      "target": "I've heard you're a promoter who can make even\na brand-new unit shine brightly.",
+      "status": "translated",
+      "source_hash": 3392768458,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0018",
+      "source": "だから？",
+      "target": "And?",
+      "status": "translated",
+      "source_hash": 573798246,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0019",
+      "source": "盛上さんのライブは、会場が輝いてました！\n俺と一緒にルミナスを輝かせませんか？",
+      "target": "The whole venue was shining at your live show!\nWon't you help me make LUMINOUS shine like that?",
+      "status": "translated",
+      "source_hash": 3790829339,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0020",
+      "source": "……",
+      "target": "…",
+      "status": "translated",
+      "source_hash": 680672038,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0021",
+      "source": "誰も見たことのない輝きを作りたいんです！",
+      "target": "I want to create a brilliance\nno one has ever seen!",
+      "status": "translated",
+      "source_hash": 3931130023,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0022",
+      "source": "バカね、アンタ",
+      "target": "What an idiot.",
+      "status": "translated",
+      "source_hash": 1054761350,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0023",
+      "source": "……ダメでしょうか？",
+      "target": "…So that's a no?",
+      "status": "translated",
+      "source_hash": 2836542975,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0024",
+      "source": "でも、バカは嫌いじゃない",
+      "target": "I don't hate idiots, though.",
+      "status": "translated",
+      "source_hash": 4069596750,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0025",
+      "source": "えっ？",
+      "target": "Huh?",
+      "status": "translated",
+      "source_hash": 624246099,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0026",
+      "source": "高木さんの見込んだプロデューサーってことか……。\nあいかわらずのようね、あの社長さんは……",
+      "target": "So you're the Producer Mr. Takagi handpicked…\nThat president hasn't changed a bit…",
+      "status": "translated",
+      "source_hash": 505037026,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0027",
+      "source": "アンタにチャンスを与えてあげてもいいわ",
+      "target": "Tell you what—I'll give you a chance.",
+      "status": "translated",
+      "source_hash": 2590754014,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0028",
+      "source": "……もう少しそのルミナスって子たちがメジャーに\nなったら、話を聞く時間を割いてあげてもいいけど？",
+      "target": "…Once those \"LUMINOUS\" girls get bigger,\nI might spare time to hear you out.",
+      "status": "translated",
+      "source_hash": 1858866632,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0029",
+      "source": "わかりました。\nルミナスの人気を上げたら、また伺います！",
+      "target": "Understood!\nOnce LUMINOUS gets more popular, I'll be back!",
+      "status": "translated",
+      "source_hash": 2524586578,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0030",
+      "source": "じゃ、アタシは次の仕事があるんで",
+      "target": "Well then, I've got another job to get to.",
+      "status": "translated",
+      "source_hash": 3650516200,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_01_00_0031",
+      "source": "（ルミナスを今よりメジャーにする、か……。\nまずはファン人数を増やすところからかな……）",
+      "target": "(Make LUMINOUS bigger than now, huh… Guess\nwe should start by growing our fanbase…)",
+      "status": "translated",
+      "source_hash": 2028896370,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0001",
+      "source": "盛上さん。お忙しいところ時間を作っていただき、\nありがとうございます",
+      "target": "Ms. Morigami, thank you for making time for me\nin your busy schedule.",
+      "status": "translated",
+      "source_hash": 1787828742,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0002",
+      "source": "……で、どうなの？\nできるだけ手短にお願いしたいんだけど",
+      "target": "…So, how's it looking?\nKeep it as brief as possible, please.",
+      "status": "translated",
+      "source_hash": 346819398,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0003",
+      "source": "ルミナスの最近の実績をまとめた資料です。\nこちらを見てもらえますか？",
+      "target": "Here's a summary of LUMINOUS's recent results.\nWould you mind taking a look?",
+      "status": "translated",
+      "source_hash": 1888965755,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0004",
+      "source": "ふうーん……ま、ノビシロはあるってコトね。\n最初の報告としては、まあまあといった所かしら",
+      "target": "Hmm… Well, there's room to grow, at least.\nAs an initial report, it's passable, I suppose.",
+      "status": "translated",
+      "source_hash": 2631776608,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0005",
+      "source": "はい、ルミナスは以前とは比べ物にならないくらい\n歌もダンスも上達し、ファン人数も増えています",
+      "target": "Yes! LUMINOUS's singing and dance have\nimproved tons, and our fanbase is growing.",
+      "status": "translated",
+      "source_hash": 1950426019,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0006",
+      "source": "でも、このアタシが興味を持つに値するアイドルには\n遥かに遠いわ。目指すのは、もっとメジャーよ！",
+      "target": "Even so, they're nowhere near worthy of\nmy interest yet. Aim way bigger than this!",
+      "status": "translated",
+      "source_hash": 985901489,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0007",
+      "source": "……俺もそう思います！　だから盛上さん、\nどうしたらいいのかアドバイスをいただけませんか？",
+      "target": "…I completely agree! That's why I'm asking—\nMs. Morigami, could you give us some advice?",
+      "status": "translated",
+      "source_hash": 449064315,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0008",
+      "source": "随分とストレートね……。\nまっ、そういうバカなところが、面白いのよね",
+      "target": "You're pretty blunt, aren't you… Well,\nthat goofy earnestness is what makes you fun.",
+      "status": "translated",
+      "source_hash": 1458259750,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0009",
+      "source": "いいわ、協力してあげる",
+      "target": "Fine. I'll help you out.",
+      "status": "translated",
+      "source_hash": 2052202164,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0010",
+      "source": "公演のアドバイスや興行主への一声もしてあげる。\nただし……アタシが納得したら、ね",
+      "target": "I'll advise on shows and vouch with promoters.\nProvided you convince me first, that is.",
+      "status": "translated",
+      "source_hash": 3059088972,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0011",
+      "source": "教えてください。\nできることなら、何でもやります！",
+      "target": "Please, tell me what to do.\nIf it's within my power, I'll do anything!",
+      "status": "translated",
+      "source_hash": 2049071962,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0012",
+      "source": "ステージをこなし、ファンを増やしなさい。\nその中でなにをしたのか？　なにを思ったのか？",
+      "target": "Work stages and bring in fans. While you do,\nthink: What did you do? What did you feel?",
+      "status": "translated",
+      "source_hash": 3038131832,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0013",
+      "source": "それが面白かったら、協力してあげる",
+      "target": "If I find your answer interesting, I'll help.",
+      "status": "translated",
+      "source_hash": 2887211625,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0014",
+      "source": "……盛上さんが面白いと感じること。\nそれを考えろということですか？",
+      "target": "…Something you'd find interesting, Ms.\nMorigami. So you want me to figure that out?",
+      "status": "translated",
+      "source_hash": 4036007009,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0015",
+      "source": "まあ、そうなんだけどヒントぐらいは出してあげる。\n高木さんに恩もあるしね",
+      "target": "Pretty much, though I'll throw you a hint or\ntwo. I do owe Mr. Takagi a favor, after all.",
+      "status": "translated",
+      "source_hash": 51929362,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0016",
+      "source": "本当ですか！\nありがとうございます！",
+      "target": "Really?!\nThank you so much!",
+      "status": "translated",
+      "source_hash": 3070440333,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0017",
+      "source": "公演ってのは大金が動くの！　人生賭けた仕事なの！\nもっともっと、もっと考えなさいよ！　わかる？",
+      "target": "Big money moves in live shows! People bet their\nlives on this! Think harder—and harder! Got it?",
+      "status": "translated",
+      "source_hash": 2357926876,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0018",
+      "source": "はい、面会時間終了。次の仕事に行かなきゃ",
+      "target": "Alright, visiting hours are over.\nI've got my next job to get to.",
+      "status": "translated",
+      "source_hash": 965501783,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0019",
+      "source": "今日はありがとうございました。\nそれでは、失礼します",
+      "target": "Thank you for your time today.\nI'll excuse myself now.",
+      "status": "translated",
+      "source_hash": 1884153999,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0020",
+      "source": "（もっと考えなさい、か。\nもっともな内容だけに堪えるなぁ……）",
+      "target": "(Think harder, huh… It stings precisely\nbecause she's completely right…)",
+      "status": "translated",
+      "source_hash": 1618070523,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0021",
+      "source": "ちょ、ちょっと待ちなさい！\n…………あ、あのさ……",
+      "target": "H-Hey, wait a second!\n…Um, listen…",
+      "status": "translated",
+      "source_hash": 1236510983,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0022",
+      "source": "……これでも、少しは期待してるんだからね！\n少しっていっても、ほんの少しだけど。……わかる？",
+      "target": "…Believe it or not, I do expect a little from\nyou! Just a tiny bit, mind you! …Got that?",
+      "status": "translated",
+      "source_hash": 502415998,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_02_00_0023",
+      "source": "（少しは期待してる、か……。それに応えるためにも\n少しづつ人気を上げて、興味を持ってもらわないと）",
+      "target": "(She expects a little from us… To live up\nto that, I've gotta grow our popularity.)",
+      "status": "translated",
+      "source_hash": 2704651101,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0001",
+      "source": "（盛上さんからチケットが届いていたので\n会場に来てみたけど、盛り上がってるな……）",
+      "target": "(Ms. Morigami sent me a ticket so I came to the\nvenue, and the crowd is really fired up…)",
+      "status": "translated",
+      "source_hash": 1201359600,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0002",
+      "source": "（よし、そろそろ盛上さんに会いに行こう）",
+      "target": "(Alright, time to go meet Ms. Morigami.)",
+      "status": "translated",
+      "source_hash": 1421612904,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0003",
+      "source": "――ステージ会場併設カフェ――",
+      "target": "--Stage Venue Cafe--",
+      "status": "translated",
+      "source_hash": 2570022482
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0004",
+      "source": "盛上さん、お疲れ様です。\n今日のＤＪバトルも、凄かったですね",
+      "target": "Good work today, Ms. Morigami.\nThat DJ battle was incredible.",
+      "status": "translated",
+      "source_hash": 1072957948,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0005",
+      "source": "あ、そう……。で、今日は何？\nアタシ、この後、打ち合わせが入ってるんだけど？",
+      "target": "Uh-huh… So, what do you want today?\nI've got a meeting right after this, you know.",
+      "status": "translated",
+      "source_hash": 764063686,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0006",
+      "source": "あ、あの……盛上さんにチケットをいただいたので、\n来たのですが……",
+      "target": "U-Um… You sent me a ticket, Ms. Morigami,\nso I came by…",
+      "status": "translated",
+      "source_hash": 844331399,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0007",
+      "source": "ああ、そうだっけ……。まあ、いいわ。\n……で、どう思ったの？",
+      "target": "Oh, did I? …Whatever, fine.\nSo, what did you think?",
+      "status": "translated",
+      "source_hash": 4165086284,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0008",
+      "source": "満員……いや、それ以上……？\n会場の定員数より、多かったように思えます",
+      "target": "It was packed… Wait, even more than that? It\nfelt like there were more people than capacity.",
+      "status": "translated",
+      "source_hash": 4055328137,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0009",
+      "source": "正解。\n思ったより、バカじゃなくて良かったわ",
+      "target": "Bingo. Glad to see you're not\nas big an idiot as I thought.",
+      "status": "translated",
+      "source_hash": 2686472429,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0010",
+      "source": "定員より多いなんて……すごいです",
+      "target": "Fitting more than capacity…\nThat's incredible.",
+      "status": "translated",
+      "source_hash": 1979994516,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0011",
+      "source": "まあ、定員を増やすのは交渉と、内容調整次第ね。\n今日はＤＪバトルだからステージ面積を減らしたわ",
+      "target": "Expanding capacity takes negotiation and\ntweaking. For a DJ battle, I shrank the stage.",
+      "status": "translated",
+      "source_hash": 1635952104,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0012",
+      "source": "それも、お客さんを増やしていく\n努力ということですね……",
+      "target": "So that's another way you work\nto bring in a bigger crowd…",
+      "status": "translated",
+      "source_hash": 614676455,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0013",
+      "source": "プロモーターの基本はチケットを売る事ね。\n当り前だけど、チケットがサバけないと赤字になるわ",
+      "target": "Selling tickets is Promoter 101. If you\ncan't move tickets, the show goes in the red.",
+      "status": "translated",
+      "source_hash": 1157188165,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0014",
+      "source": "つまり、このアタシの手に、\nアーティストの未来が、生活が懸かってるの",
+      "target": "Which means the artists' futures—their\nlivelihoods—are riding right on my shoulders.",
+      "status": "translated",
+      "source_hash": 894201829,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0015",
+      "source": "確かに……アーティストを売り出すためにも、\n赤字は避けるべきですよね",
+      "target": "You're right… To promote an artist, you\ndefinitely can't afford to run at a loss.",
+      "status": "translated",
+      "source_hash": 3618188861,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0016",
+      "source": "ニワトリ、タマゴの命題になるけど、\nアーティストを売るには知名度も必要",
+      "target": "It's a chicken-and-egg problem, but selling\nan artist also takes name recognition.",
+      "status": "translated",
+      "source_hash": 2792738693,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0017",
+      "source": "どんな矛盾であれ、\nそれを越えて解決するのがプロの仕事よ",
+      "target": "No matter the contradiction, solving it\nanyway is what being a pro is all about.",
+      "status": "translated",
+      "source_hash": 3169696703,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0018",
+      "source": "チケットを売るためにも知名度をあげる……。\nプロの仕事……それが、俺がやるべき仕事……",
+      "target": "Build recognition to sell tickets…\nA pro's job… That's what I need to do…",
+      "status": "translated",
+      "source_hash": 226684593,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0019",
+      "source": "ふふん♪　少しはわかってきたじゃない。\n次は、もっと人気を上げて来なさい",
+      "target": "Hmph♪ Looks like you're starting to get it.\nNext time, come back even more popular.",
+      "status": "translated",
+      "source_hash": 453826081,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0020",
+      "source": "はい、もっと人気が出るように頑張ります。\nお忙しいところ、ありがとうございました",
+      "target": "Yes, I'll work hard to boost our popularity.\nThank you for your time today.",
+      "status": "translated",
+      "source_hash": 3549843996,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0021",
+      "source": "……って、ああっ！　アンタのせいで、\n次のリハまでの休憩時間、無くなったじゃない！",
+      "target": "…Wait, argh! Because of you, my whole break\nbefore the next rehearsal is completely gone!",
+      "status": "translated",
+      "source_hash": 1720742263,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0022",
+      "source": "ん～～っ、もうっ！！",
+      "target": "Uuurgh, honestly!!",
+      "status": "translated",
+      "source_hash": 2066107702,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_03_00_0023",
+      "source": "（盛上さんって、アーティスト思いだな……。\nよし、一歩ずつ頑張っていこう！）",
+      "target": "(Ms. Morigami really cares about her artists…\nAlright, let's push on step by step!)",
+      "status": "translated",
+      "source_hash": 2984981994,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0001",
+      "source": "（よし、ファンの人数も、ステージ動員数も\n増えてきたな。盛上さんに報告に行こう）",
+      "target": "(Alright, our fan count and stage attendance are\nboth climbing. Let's report to Ms. Morigami.)",
+      "status": "translated",
+      "source_hash": 3153077270,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0002",
+      "source": "お忙しいところ、ありがとうございます。\nルミナスのファン人数も、さらに増えてきました",
+      "target": "Thank you for making time despite being so busy.\nLUMINOUS's fan count has grown even more.",
+      "status": "translated",
+      "source_hash": 2138220043,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0003",
+      "source": "こちら、最近の実績をまとめた資料です。\n見てもらえますか？",
+      "target": "Here's a report summarizing our latest results.\nWould you take a look?",
+      "status": "translated",
+      "source_hash": 119220761,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0004",
+      "source": "なるほどね……。\nまあ悪くないわね",
+      "target": "I see…\nWell, not bad.",
+      "status": "translated",
+      "source_hash": 98192394,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0005",
+      "source": "本当ですか！\n盛上さんにそう言ってもらえると嬉しいです",
+      "target": "Really?!\nHearing that from you makes me so happy!",
+      "status": "translated",
+      "source_hash": 1059913061,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0006",
+      "source": "相変わらず単純ね。\nいいとは言ってないんだけど……",
+      "target": "Simple-minded as ever, aren't you…\nI didn't actually say it was good, though…",
+      "status": "translated",
+      "source_hash": 2315290365,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0007",
+      "source": "……ルミナスの名前、少しはメディアに\n出てくるようになったじゃない。……少し、ね",
+      "target": "…LUMINOUS's name is starting to show up in\nthe media a bit now. …Just a bit, though.",
+      "status": "translated",
+      "source_hash": 2017417720,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0008",
+      "source": "ありがとうございます。おかげさまで、\nお客さんからの評判はどんどんよくなってます",
+      "target": "Thank you. Thanks to you, the audience's\nreception has been getting better and better.",
+      "status": "translated",
+      "source_hash": 2343126833,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0009",
+      "source": "そう。だったら、もっと精進しなさい。\n……で、報告は以上？　なら、アタシ、行くけど？",
+      "target": "I see. Then keep polishing your craft.\n…That all? Then I'm heading out.",
+      "status": "translated",
+      "source_hash": 751688904,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0010",
+      "source": "盛上さん、実はもうひとつ報告があるんです。\nお客さんに入ってもらうとみんなが幸せになりますね",
+      "target": "Actually, I have one more thing to report.\nFilling the seats makes everyone so happy.",
+      "status": "translated",
+      "source_hash": 1172761870,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0011",
+      "source": "お客さんも、きらきら輝くんです。\nそして、結果的にステージがより輝いていく……",
+      "target": "Even the audience starts to sparkle. And\nthat makes the whole stage shine brighter…",
+      "status": "translated",
+      "source_hash": 1824987245,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0012",
+      "source": "チケットを売り切るって事はね、\nみんなを幸せにするって事なの。……わかる？",
+      "target": "Selling out a show means making everyone\nin the room happy. …You get it now?",
+      "status": "translated",
+      "source_hash": 139648852,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0013",
+      "source": "はい！",
+      "target": "Yes!",
+      "status": "translated",
+      "source_hash": 183059655,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0014",
+      "source": "面白いね……。\n約束通り、少し関係者に口利きをしておくわね",
+      "target": "Interesting… As promised, I'll\nput in a word with some contacts.",
+      "status": "translated",
+      "source_hash": 1255368799,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0015",
+      "source": "でもね、アタシにできることは、ほんの少しのこと。\nそんな少しのことを束ねるのはアンタだよ",
+      "target": "Still, what I can do is only a drop in the\nbucket. You're the one pulling it together.",
+      "status": "translated",
+      "source_hash": 3186426167,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0016",
+      "source": "もちろんです！　関わった人たちが幸せになる公演が\nできるよう、アイドルたちと一緒に頑張ります！",
+      "target": "Of course! I'll work hard with the idols to put\non shows that make everyone involved happy!",
+      "status": "translated",
+      "source_hash": 3234842839,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0017",
+      "source": "だから盛上さん、ルミナスがその域まで来た時には、\n公演のアドバイス、ぜひお願いします！",
+      "target": "So Ms. Morigami, once LUMINOUS reaches that\nlevel, please give us your advice on our shows!",
+      "status": "translated",
+      "source_hash": 3177868792,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0018",
+      "source": "なかなか強気じゃん♪　まあ、悪くないわ……。\nせいぜい足掻き、抗いなさい",
+      "target": "Pretty bold talk♪ Well, I don't hate it… Go\nahead and struggle for it with all you've got.",
+      "status": "translated",
+      "source_hash": 1293794601,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_04_00_0019",
+      "source": "（みんなを幸せにするには、まだまだだけど\nルミナスならやれるはずだ。頑張っていこう！）",
+      "target": "(We still have far to go to make everyone\nhappy, but LUMINOUS can do it. Let's go!)",
+      "status": "translated",
+      "source_hash": 1762107382,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0001",
+      "source": "（盛上さんから呼び出し、\n今日は何を試されるんだろう？）",
+      "target": "(Summoned by Ms. Morigami… What kind of\ntest is she putting me through today?)",
+      "status": "translated",
+      "source_hash": 1568730987,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0002",
+      "source": "盛上さんにカフェって……意外な感じですね",
+      "target": "Meeting at a cafe… It feels kind of unexpected\ncoming from you, Ms. Morigami.",
+      "status": "translated",
+      "source_hash": 716671329,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0003",
+      "source": "似合わなくて悪かったわね。\n折角ヒントをと思って呼んだんだけど……",
+      "target": "Sorry for not fitting the scenery.\nHere I called you out to drop a hint and all…",
+      "status": "translated",
+      "source_hash": 2799413990,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0004",
+      "source": "いえ、こちらこそすみません。\n何かを試される気がしていたので……",
+      "target": "No, I'm the one who should apologize. I just\nassumed you were testing me on something…",
+      "status": "translated",
+      "source_hash": 2727840349,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0005",
+      "source": "試しているってのは正解なんだけど、\n考えた挙句、出てきたセリフが、ソレなの？",
+      "target": "Well, you're not wrong that I'm testing you, but\nafter thinking it over, THAT was your opener?",
+      "status": "translated",
+      "source_hash": 2257588562,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0006",
+      "source": "……ま、カフェで打ち合わせって柄じゃないしね。\nアンタの反応が面白かったから良しとするわ",
+      "target": "…Eh, cafe meetings aren't my style anyway.\nYour reaction was funny, so I'll let it slide.",
+      "status": "translated",
+      "source_hash": 47553859,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0007",
+      "source": "はあ、恐れ入ります……",
+      "target": "Ah, thank you kindly…",
+      "status": "translated",
+      "source_hash": 3330144389,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0008",
+      "source": "じゃあ、今日は\n打ち合わせでできるステージの盛り上げね",
+      "target": "Anyway, today's topic is how you hype a stage\nduring the planning meetings.",
+      "status": "translated",
+      "source_hash": 2548857334,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0009",
+      "source": "打ち合わせで……\nそんなこと、できるんでしょうか？",
+      "target": "During meetings…?\nCan you even do something like that?",
+      "status": "translated",
+      "source_hash": 2797928779,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0010",
+      "source": "ポスターとかチケット特典とか、\nスタッフワークでできることがあるでしょ",
+      "target": "Posters, ticket bonuses—there's plenty of\nstaff work you can do to build excitement.",
+      "status": "translated",
+      "source_hash": 3844099933,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0011",
+      "source": "人の目を惹くのはステージワークだけじゃない、\n目立ってナンボでしょ",
+      "target": "What happens on stage isn't all that draws eyes.\nStanding out is the name of the game.",
+      "status": "translated",
+      "source_hash": 256567883,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0012",
+      "source": "ま、今日来てもらった、ヒントはそういうこと。\n次も、もっと人気を上げて来なさい",
+      "target": "Well, that's the hint I brought you out here\nfor. Come back even more popular next time.",
+      "status": "translated",
+      "source_hash": 2848132863,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0013",
+      "source": "盛上さんの仕事への情熱、本当にすごいですね……。\n俺も見習わないと",
+      "target": "Your passion for your work is truly amazing…\nI have a lot to learn from you.",
+      "status": "translated",
+      "source_hash": 582712620,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0014",
+      "source": "情熱ね……。\nその熱はアンタを焼き尽くすものかもよ？",
+      "target": "Passion, huh…\nCareful—a fire like that might burn you to ash.",
+      "status": "translated",
+      "source_hash": 4004120994,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0015",
+      "source": "ま、アンタがどうなろうが構わないんだけど♪\nせいぜい、アタシを楽しませなさい",
+      "target": "Though I don't care what happens to you♪\nJust make sure you keep me entertained.",
+      "status": "translated",
+      "source_hash": 1858376982,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0016",
+      "source": "わかりました。\n次の報告、待っていてくださいね！",
+      "target": "Got it!\nLook forward to my next report!",
+      "status": "translated",
+      "source_hash": 1322269014,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0017",
+      "source": "……って、もうこんな時間！？　早く移動しないと！",
+      "target": "…Wait, it's that late already?!\nI've gotta run!",
+      "status": "translated",
+      "source_hash": 134384943,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_05_00_0018",
+      "source": "（とにかく、今はルミナスの人気をもっと増やして、\n盛上さんにまた会いに来よう）",
+      "target": "(For now, let's grow LUMINOUS's popularity\neven more and come see Ms. Morigami again.)",
+      "status": "translated",
+      "source_hash": 212668909,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0001",
+      "source": "（よし、ファンの人数も、ステージ動員数も\n増えてきたな。盛上さんに報告に行こう）",
+      "target": "(Alright, our fan count and stage attendance are\nboth climbing. Let's report to Ms. Morigami.)",
+      "status": "translated",
+      "source_hash": 3153077270,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0002",
+      "source": "お忙しいところすみません。\nルミナスのファン人数が増えたのでご報告を、と",
+      "target": "Sorry to bother you while you're busy.\nI came to report on LUMINOUS's growing fanbase.",
+      "status": "translated",
+      "source_hash": 2871139921,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0003",
+      "source": "ルミナスも着実に人気が出てきています。\nこの前の公演もとても好評でした",
+      "target": "LUMINOUS has been steadily gaining popularity.\nOur last show went over really well, too.",
+      "status": "translated",
+      "source_hash": 3747049755,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0004",
+      "source": "こちらが、その時の公演結果を含めた\n報告書になります",
+      "target": "Here's the latest report,\nincluding the results from that performance.",
+      "status": "translated",
+      "source_hash": 2011999569,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0005",
+      "source": "ルミナスというユニット自体が話題になってる、\nそう聞いているわ",
+      "target": "I hear LUMINOUS as a whole has become\na real hot topic lately.",
+      "status": "translated",
+      "source_hash": 307087402,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0006",
+      "source": "まあ、悪くないわ",
+      "target": "Well, not bad at all.",
+      "status": "translated",
+      "source_hash": 1499185063,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0007",
+      "source": "盛上さん、よくご存じですね",
+      "target": "You're really keeping tabs on us, Ms. Morigami.",
+      "status": "translated",
+      "source_hash": 2806357836,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0008",
+      "source": "べ、別に気になって調べたんじゃなくて、スタッフの\n話が偶然聞こえてピーンと来ただけなんだからね！",
+      "target": "I-It's not like I looked it up! I just overheard\nmy staff talking and it clicked, okay?!",
+      "status": "translated",
+      "source_hash": 950724470,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0009",
+      "source": "（ピーンと来たって……盛上さん、なんか……）",
+      "target": "(\"It clicked\"… Ms. Morigami,\nshe's kind of…)",
+      "status": "translated",
+      "source_hash": 974726700,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0010",
+      "source": "盛上さん、お話を聞いていて思ったんですが……\nなんとなく、うちの社長を思い出すんです",
+      "target": "Listening to you talk, Ms. Morigami…\nYou somehow remind me of our president.",
+      "status": "translated",
+      "source_hash": 3857483114,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0011",
+      "source": "もしかして７６５プロに在籍したことが？",
+      "target": "Wait—did you ever work at 765Pro by any chance?",
+      "status": "translated",
+      "source_hash": 3366257797,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0012",
+      "source": "ふふ、面白いなぁ。\nそうじゃないけど、アイドルには興味があってね",
+      "target": "Hehe, what a funny guess. Nothing like that,\nI just happen to take an interest in idols.",
+      "status": "translated",
+      "source_hash": 2530108088,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0013",
+      "source": "輝きを求める者としては、気になるじゃない。\nそんな中で高木さんとは知り合っただけ",
+      "target": "Someone chasing brilliance can't ignore them.\nThat's the only reason I met Mr. Takagi.",
+      "status": "translated",
+      "source_hash": 3047346737,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0014",
+      "source": "似たもの同士、という事ですね！　バンドが得意と\n伺いましたが……アイドル、お好きですよね？",
+      "target": "Birds of a feather, huh! I heard bands are\nyour thing, but… you love idols, don't you?",
+      "status": "translated",
+      "source_hash": 2380784195,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0015",
+      "source": "す、好きよ！\n……アーティストはなんでも好きなの！",
+      "target": "I-I do like them!\n…I like ALL artists, okay?!",
+      "status": "translated",
+      "source_hash": 3750567993,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0016",
+      "source": "盛上さんって、面白い人ですね",
+      "target": "You're a really interesting person,\nMs. Morigami.",
+      "status": "translated",
+      "source_hash": 965772330,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0017",
+      "source": "アンタが面白がってどうすんのよ……。\nま、約束だから、少し関係者に口利きをしておくわ",
+      "target": "What good does it do if YOU'RE amused… Well,\na deal's a deal. I'll speak to some contacts.",
+      "status": "translated",
+      "source_hash": 3337206211,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0018",
+      "source": "ありがとうございます！\nぜひ、ルミナスのメンバーにも会いに来てください！",
+      "target": "Thank you so much! Please come meet\nthe members of LUMINOUS sometime too!",
+      "status": "translated",
+      "source_hash": 2716146931,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0019",
+      "source": "あ、そうね。じゃあ、アタシはこれで。\n……何しろ忙しくてね、はは……",
+      "target": "Oh, right. Well, I'd better get going.\n…Got a packed schedule, haha…",
+      "status": "translated",
+      "source_hash": 3054755657,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_06_00_0020",
+      "source": "（ルミナスのみんなにも会ってほしいな……。\nもっと色々学ばないといけない。頑張ろう！）",
+      "target": "(I'd love for her to meet LUMINOUS… I still\nhave so much to learn. Time to work hard!)",
+      "status": "translated",
+      "source_hash": 2663349018,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0001",
+      "source": "（盛上さんから呼び出し……と思ったら、ルミナスの\n事務所に来たいなんて……どうしたんだ？）",
+      "target": "(Ms. Morigami called me out—only to ask to visit\nLUMINOUS's office… What's going on?)",
+      "status": "translated",
+      "source_hash": 2676925273,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0002",
+      "source": "ここがルミナスの事務所か……。\nカワイイじゃない……",
+      "target": "So this is LUMINOUS's office…\nKind of cute in here…",
+      "status": "translated",
+      "source_hash": 591253466,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0003",
+      "source": "盛上さん、ようこそ！",
+      "target": "Welcome, Ms. Morigami!",
+      "status": "translated",
+      "source_hash": 3032190360,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0004",
+      "source": "わっ、どこにいんのよアンタ！",
+      "target": "Whoa! Where'd you pop out from?!",
+      "status": "translated",
+      "source_hash": 3363809567,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0005",
+      "source": "いますよ……。\nここはルミナスの事務所なんですから",
+      "target": "I was right here…\nThis is LUMINOUS's office, after all.",
+      "status": "translated",
+      "source_hash": 343379220,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0006",
+      "source": "そうじゃなくて、登場の仕方ってあるでしょ！\n……わざわざこっちは、そっと入って来てるのに……",
+      "target": "Not the point—learn how to make an entrance!\n…Here I went out of my way to slip in…",
+      "status": "translated",
+      "source_hash": 273300549,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0007",
+      "source": "盛上さんが来てくれるなんて嬉しくて、\nつい声をかけてしまいました",
+      "target": "I was just so happy you actually came to visit\nthat I spoke up right away.",
+      "status": "translated",
+      "source_hash": 2898674366,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0008",
+      "source": "アンタ……相変わらず、単純なんだから……。\nでも、いいところね、ここ",
+      "target": "You… are as simple as ever, aren't you…\nIt really is a nice place here, though.",
+      "status": "translated",
+      "source_hash": 4184242590,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0009",
+      "source": "それに、\n高木さんも変わらずに、頑張っているみたいね",
+      "target": "And it looks like Mr. Takagi's\nstill giving it his all, same as ever.",
+      "status": "translated",
+      "source_hash": 3102210562,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0010",
+      "source": "え？　事務所を見ただけで、わかるんですか？",
+      "target": "Huh? You can tell just from\nlooking at the office?",
+      "status": "translated",
+      "source_hash": 765805311,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0011",
+      "source": "アイドルにとって事務所は大切よ、雰囲気を見れば\nどんなことができそうかも見えてくる",
+      "target": "An office means everything to an idol. One\nlook tells you what heights they can reach.",
+      "status": "translated",
+      "source_hash": 1189965470,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0012",
+      "source": "事務所とメンバーを引き合わせてくれた\nこのチャンス、高木さんに感謝するのね",
+      "target": "Be grateful to Mr. Takagi for this chance—\nbringing the office and these members together.",
+      "status": "translated",
+      "source_hash": 3865747529,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0013",
+      "source": "はい！　みんなの期待に応えるためにも\n頑張っていきます！",
+      "target": "Yes! I'll work hard to live up to\neveryone's expectations!",
+      "status": "translated",
+      "source_hash": 4025024935,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0014",
+      "source": "己を知らずして、勝つことはできない。\nルミナスが上に行こうと思ったら、知っておかないと",
+      "target": "You can't win without knowing yourself. If\nLUMINOUS wants the top, you have to know them.",
+      "status": "translated",
+      "source_hash": 944101347,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0015",
+      "source": "……だから、\nアタシも見ておかなくちゃいけないな、と思ってね",
+      "target": "…So I figured\nI needed to see it with my own eyes too.",
+      "status": "translated",
+      "source_hash": 3962101496,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0016",
+      "source": "そんなに真剣に考えてくれるなんて……。\n盛上さんにそこまで言われるなんて、光栄ですよ",
+      "target": "You're thinking of us that seriously…\nHearing that is a real honor, Ms. Morigami.",
+      "status": "translated",
+      "source_hash": 2783659825,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0017",
+      "source": "アタシは己を知れと言っているのに、\nアンタは怖くないの？",
+      "target": "I'm telling you to know what you're up against.\nAren't you scared at all?",
+      "status": "translated",
+      "source_hash": 1963390806,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0018",
+      "source": "ルミナスのみんなのことを考えていたら、\n怖いものなんて無いです",
+      "target": "When I'm thinking about everyone in LUMINOUS,\nthere's nothing to be afraid of.",
+      "status": "translated",
+      "source_hash": 3383533263,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0019",
+      "source": "それに俺はただ、\n自分のやれることをやるだけです！",
+      "target": "Besides, all I can do\nis give everything I've got!",
+      "status": "translated",
+      "source_hash": 1311309409,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0020",
+      "source": "ふふ、やっぱり馬鹿ね。\nま、悪くないか",
+      "target": "Hehe, yep, definitely an idiot.\nWell, I suppose that's not so bad.",
+      "status": "translated",
+      "source_hash": 94004377,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0021",
+      "source": "今日言いたかったヒントはそういうこと。\n次も、もっと人気を上げて来なさい",
+      "target": "That's the hint I wanted to give you today.\nCome back even more popular next time.",
+      "status": "translated",
+      "source_hash": 300070065,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0022",
+      "source": "はい！　あ、そうだ！　せっかくだから、\nルミナスのメンバーに会っていきませんか？",
+      "target": "Got it! Oh, right—since you're here, would you\nlike to meet the members of LUMINOUS?",
+      "status": "translated",
+      "source_hash": 951976607,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0023",
+      "source": "じゃ、私、次の現場に行く時間だから……。\nしっかりやんなさいよ！",
+      "target": "Well, it's time for me to head to my next\nvenue… Keep your head in the game!",
+      "status": "translated",
+      "source_hash": 2572403140,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_07_00_0024",
+      "source": "（ルミナスやアイドルに凄く関心がありそうだ……。\nとにかく、今は新規ファン獲得の戦略を練らないと）",
+      "target": "(She seems really invested in LUMINOUS…\nNow I need a strategy to win over new fans.)",
+      "status": "translated",
+      "source_hash": 550284543,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0001",
+      "source": "（よし、ファンの人数も、ステージ動員数も\n増えてきたな。盛上さんに報告に行こう）",
+      "target": "(Alright, our fan count and stage attendance are\nboth climbing. Let's report to Ms. Morigami.)",
+      "status": "translated",
+      "source_hash": 3153077270,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0002",
+      "source": "お忙しいところ、何度もすみません。\nルミナスについて、ご報告に伺いました",
+      "target": "Sorry to keep bothering you while you're busy.\nI'm here with an update on LUMINOUS.",
+      "status": "translated",
+      "source_hash": 2798767123,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0003",
+      "source": "どうぞ、こちらが最新の報告書になります",
+      "target": "Here you go—this is our latest report.",
+      "status": "translated",
+      "source_hash": 2995343527,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0004",
+      "source": "まあ、悪くないわ",
+      "target": "Well, not bad.",
+      "status": "translated",
+      "source_hash": 1499185063,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0005",
+      "source": "ルミナスだけど、ひとりひとりの輝きが、\nひとつにまとまってきた感じがする",
+      "target": "As for LUMINOUS, it feels like each girl's\nbrilliance is finally coming together.",
+      "status": "translated",
+      "source_hash": 1568907727,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0006",
+      "source": "えっ、わかります？\nもしかして盛上さん、観ていただいたんですか？",
+      "target": "Wait, you noticed?! Ms. Morigami,\ndid you actually watch us perform?!",
+      "status": "translated",
+      "source_hash": 913321518,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0007",
+      "source": "ま、まあ、アタシがアドバイスしているんだし、\n輝いてもらわないと、アタシの経歴が曇るでしょ",
+      "target": "W-Well, I'm advising you, aren't I? If you don't\nshine, it puts a smudge on my track record.",
+      "status": "translated",
+      "source_hash": 3053623131,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0008",
+      "source": "もっとも、忙しいアタシが観れるって言ったら、\nＳＮＳとか、ネット動画とか、そんなもんだけど",
+      "target": "Though as busy as I am, all I ever get to watch\nis stuff on social media and online videos.",
+      "status": "translated",
+      "source_hash": 1472474520,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0009",
+      "source": "でも、本当に好きなら行動あるのみ……\nですよね？",
+      "target": "But if you truly love something, action speaks\nloudest… right?",
+      "status": "translated",
+      "source_hash": 4228322493,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0010",
+      "source": "俺は、盛上さんに観に来ていただきたいんです。\n目の前で躍動する本物のルミナスを！",
+      "target": "I want you to see us in person, Ms. Morigami.\nThe real LUMINOUS lighting up the stage!",
+      "status": "translated",
+      "source_hash": 1710478537,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0011",
+      "source": "ふふん、面白いことを言うわね",
+      "target": "Hmph, you certainly know how to talk.",
+      "status": "translated",
+      "source_hash": 1861408119,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0012",
+      "source": "１本とられたわ……。\nま、約束だからね、少し関係者に口利きをしておくわ",
+      "target": "Alright, you got me… A promise is a\npromise—I'll speak to some contacts.",
+      "status": "translated",
+      "source_hash": 2967516802,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0013",
+      "source": "ありがとうございます！　ルミナスの件、盛上さんが\n来てくれるまで何回でもチケット送ります！",
+      "target": "Thank you! For LUMINOUS, I'll keep\nsending tickets as many times as it takes!",
+      "status": "translated",
+      "source_hash": 1983041988,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0014",
+      "source": "アタシが行かないと、席がひとつ空くわよ。\nどうするの？",
+      "target": "If I don't go, that leaves an empty seat.\nWhat are you gonna do about that?",
+      "status": "translated",
+      "source_hash": 1241179879,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0015",
+      "source": "それでも送り続けます。\nこれって、俺と盛上さんの勝負になるんですかね？",
+      "target": "I'll keep sending them anyway.\nDoes that make this a contest between us?",
+      "status": "translated",
+      "source_hash": 1051433432,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0016",
+      "source": "アンタに不利な条件だけど大丈夫？\nま、そこがバカのいいところかもね",
+      "target": "You're fighting an uphill battle, you know?\nThough I guess that's the charm of an idiot.",
+      "status": "translated",
+      "source_hash": 3253432045,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_08_00_0017",
+      "source": "（よし、ルミナスを盛り上げることに集中しよう！\nでも、盛上さん、来てくれるといいのだけど……）",
+      "target": "(Alright, time to focus on hyping up LUMINOUS!\nI really hope Ms. Morigami comes to see us…)",
+      "status": "translated",
+      "source_hash": 2684093563,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0001",
+      "source": "（盛上さんからチケットが届いていたから\n会場に来てみたけど……）",
+      "target": "(Ms. Morigami sent me a ticket,\nso I came to the venue, but…)",
+      "status": "translated",
+      "source_hash": 3637355057,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0002",
+      "source": "（『ラストスピカ』……知らないユニットだ。\n盛上さん、俺に何を見せたいんだろう？）",
+      "target": "(\"Last Spica\"… I've never heard of this unit.\nWhat is Ms. Morigami trying to show me?)",
+      "status": "translated",
+      "source_hash": 4191859495,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0003",
+      "source": "来てくれたんだ",
+      "target": "Oh, you actually came.",
+      "status": "translated",
+      "source_hash": 1083209060,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0004",
+      "source": "はい、もちろんです！\nそれで、ラストスピカというのは？",
+      "target": "Yes, of course!\nSo, who are Last Spica?",
+      "status": "translated",
+      "source_hash": 4132045500,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0005",
+      "source": "バンド指向のアイドルかな。\nま、どっちでもいいんだけど",
+      "target": "An idol-leaning band, I guess.\nEither label works, really.",
+      "status": "translated",
+      "source_hash": 3330237119,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0006",
+      "source": "へぇ、アイドルユニットなんですね",
+      "target": "Oh, so they're an idol unit?",
+      "status": "translated",
+      "source_hash": 225505196,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0007",
+      "source": "この４人組は楽器も弾けて、有望なバンドなんだよね",
+      "target": "These four can play their own instruments.\nThey're a really promising band.",
+      "status": "translated",
+      "source_hash": 3337981289,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0008",
+      "source": "あれ？　アイドルなんじゃ……",
+      "target": "Wait, I thought you said they were idols…",
+      "status": "translated",
+      "source_hash": 3034903477,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0009",
+      "source": "ま、魅力の本質はアイドルかなって思ってるんだ",
+      "target": "Well, I think the core of their appeal\nis basically idol-like.",
+      "status": "translated",
+      "source_hash": 3062233749,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0010",
+      "source": "アイドルで、バンドもできるユニット、ですか……",
+      "target": "An idol unit that also plays as a band, huh…",
+      "status": "translated",
+      "source_hash": 173467877,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0011",
+      "source": "アンタ見てたら、アタシもやってみたくなってね。\nアイドルって輝きじゃん",
+      "target": "Watching you made me want to try it myself.\nIdols are pure brilliance, aren't they?",
+      "status": "translated",
+      "source_hash": 2308316798,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0012",
+      "source": "好きなんだ、アイドル。\nそして好きなことをしている自分が好きなんだ",
+      "target": "I love idols. And I love who I am\nwhen I'm doing what I love.",
+      "status": "translated",
+      "source_hash": 1299166787,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0013",
+      "source": "盛上さん……。\nなんだかすごくシンプルな思考ですね",
+      "target": "Ms. Morigami… There's something\nwonderfully pure about how you think.",
+      "status": "translated",
+      "source_hash": 181587567,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0014",
+      "source": "アンタの影響なのか、高木さんの影響なのか、\n単純で、バカもいいんじゃない？",
+      "target": "Maybe it's your influence, or Mr. Takagi's, but\nbeing simple and foolish isn't half bad, is it?",
+      "status": "translated",
+      "source_hash": 75896896,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0015",
+      "source": "好きなことして、アンタが輝いてないと、\nルミナスのステージは盛り上がらないかもね",
+      "target": "If you're not doing what you love and shining,\nLUMINOUS's stage might never truly catch fire.",
+      "status": "translated",
+      "source_hash": 3917830457,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0016",
+      "source": "今日言いたかったヒントはそういうこと。\n次も、もっと人気を上げて来なさい",
+      "target": "That's the hint I wanted to give you today.\nCome back even more popular next time.",
+      "status": "translated",
+      "source_hash": 300070065,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0017",
+      "source": "ありがとうございます。\n……すごく大切なヒントをもらった気がします",
+      "target": "Thank you.\n…I feel like you just gave me a huge hint.",
+      "status": "translated",
+      "source_hash": 1431802889,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0018",
+      "source": "前にも言ったけど、\nアタシにできるのは少しのことだけ",
+      "target": "Like I told you before,\nthere's only a little bit I can do.",
+      "status": "translated",
+      "source_hash": 1963647678,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0019",
+      "source": "目標を達成しなかったら、それまでだけどね",
+      "target": "If you don't hit your target, though,\nthat'll be the end of it.",
+      "status": "translated",
+      "source_hash": 3700644638,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0020",
+      "source": "はい、分かりました！\nシビアに採点してください！",
+      "target": "Yes, I understand!\nPlease grade us as strictly as you like!",
+      "status": "translated",
+      "source_hash": 487093709,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0021",
+      "source": "えーと……メンバーが待ってるし、忙しいんだよね。\nじゃ、行くから",
+      "target": "Uh, well… The band's waiting and I'm slammed.\nAnyway, I'm out!",
+      "status": "translated",
+      "source_hash": 871989774,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_09_00_0022",
+      "source": "（盛上さんも期待してくれている……。\nルミナスがもっと輝くように、頑張ろう！）",
+      "target": "(Ms. Morigami is rooting for us too… I'll work\nhard to make LUMINOUS shine even brighter!)",
+      "status": "translated",
+      "source_hash": 2646630781,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0001",
+      "source": "（ファンの人数、ステージ動員数もこれまでにない\nくらい増えてきた。盛上さんに報告に行こう！）",
+      "target": "(Our fan count and attendance are higher\nthan ever. Time to report to Ms. Morigami!)",
+      "status": "translated",
+      "source_hash": 2330471885,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0002",
+      "source": "お忙しいところ、ありがとうございます。\nルミナスのここ最近の実績を報告しに来ました",
+      "target": "Thank you for making time while you're busy.\nI'm here to report LUMINOUS's recent results.",
+      "status": "translated",
+      "source_hash": 4016262463,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0003",
+      "source": "こちらが資料になります！",
+      "target": "Here are the numbers!",
+      "status": "translated",
+      "source_hash": 651760002,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0004",
+      "source": "まあ、いいんじゃない",
+      "target": "Well, that's pretty good.",
+      "status": "translated",
+      "source_hash": 2128684999,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0005",
+      "source": "えっ？　今なんて……？",
+      "target": "Huh? Wait—what did you just say…?",
+      "status": "translated",
+      "source_hash": 1902113531,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0006",
+      "source": "『まあ、いいんじゃない』って言ったんだけど",
+      "target": "I said, \"Well, that's pretty good.\"",
+      "status": "translated",
+      "source_hash": 2149614415,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0007",
+      "source": "い、今まで、『悪くない』しか言わなかった\n盛上さんが『いい』って……。あの、本当ですか？",
+      "target": "Up until now you've only ever said \"not bad,\"\nand now you said \"good\"… Are you serious?!",
+      "status": "translated",
+      "source_hash": 3913701120,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0008",
+      "source": "何度も言わせないの！\n言ったわよ、ええ、言いましたとも",
+      "target": "Don't make me repeat it!\nI said it, okay? Yes, I really said it!",
+      "status": "translated",
+      "source_hash": 4111826827,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0009",
+      "source": "はい、あ、ありがとうございます！",
+      "target": "Y-Yes! Th-Thank you so much!",
+      "status": "translated",
+      "source_hash": 4201728166,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0010",
+      "source": "でね、アタシ、考えたんだけど……",
+      "target": "So, I've been thinking…",
+      "status": "translated",
+      "source_hash": 2860553068,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0011",
+      "source": "は、はい……",
+      "target": "Y-Yes…?",
+      "status": "translated",
+      "source_hash": 3864744218,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0012",
+      "source": "アタシにもプロモートをさせなさい！",
+      "target": "Let me help promote them for real!",
+      "status": "translated",
+      "source_hash": 2459198091,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0013",
+      "source": "ええっ、アドバイスではなくて……ですか？",
+      "target": "Wh-What?! You mean more\nthan just giving advice?!",
+      "status": "translated",
+      "source_hash": 822949145,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0014",
+      "source": "アンタ面白いし、\nルミナスもいいメンバーが揃っていると思うわ",
+      "target": "You're fun to watch, and honestly,\nLUMINOUS has an amazing lineup of talent.",
+      "status": "translated",
+      "source_hash": 766104581,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0015",
+      "source": "もしかして……観ていただけたんですか、\nルミナスのステージ",
+      "target": "Wait… Did you actually come watch\nLUMINOUS's stage in person?!",
+      "status": "translated",
+      "source_hash": 3585930367,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0016",
+      "source": "まあね、チケットがもったいないじゃない",
+      "target": "Well, yeah. Would've been a waste of a ticket.",
+      "status": "translated",
+      "source_hash": 2950954442,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0017",
+      "source": "あ、ありがとうございます！",
+      "target": "Th-Thank you so much!",
+      "status": "translated",
+      "source_hash": 1220578973,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0018",
+      "source": "今はスターリットシーズンでトップになることを\n目指しているのですが、その後は……",
+      "target": "Right now our goal is to reach the top of\nStarlit Season, and as for what comes after…",
+      "status": "translated",
+      "source_hash": 4250381189,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0019",
+      "source": "ま、それはスターリットシーズンが終わったら\n考えればいいんじゃない？",
+      "target": "Well, why not figure that out once\nStarlit Season is over?",
+      "status": "translated",
+      "source_hash": 3506927510,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0020",
+      "source": "アンタには私の持てる全ノウハウを伝授するわ！\nひとまず今回の成果、口利き、しとくからね",
+      "target": "I'll teach you every bit of know-how I've\ngot! First, I'll put in a word for you.",
+      "status": "translated",
+      "source_hash": 1244685134,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0021",
+      "source": "ありがとうございます！\n盛上さんのアイドル愛を感じます",
+      "target": "Thank you! I can really feel\nhow much you love idols, Ms. Morigami.",
+      "status": "translated",
+      "source_hash": 2699672142,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0022",
+      "source": "アンタもね",
+      "target": "Same goes for you.",
+      "status": "translated",
+      "source_hash": 2641271748,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0023",
+      "source": "そんなに好きなら、\n盛上さん、アイドルやってみませんか？",
+      "target": "If you love them that much,\nwhy don't you try being an idol yourself?",
+      "status": "translated",
+      "source_hash": 1312653430,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0024",
+      "source": "はあっ！？\n……えっと……いや、あの……",
+      "target": "H-Huh?!\n…Wait, uh… no, I mean…",
+      "status": "translated",
+      "source_hash": 1983170299,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0025",
+      "source": "全力で磨き上げて、輝かせてみせますから！\n……なんて、冗談ですよ",
+      "target": "I'd polish you up with everything I have and\nmake you shine! …Haha, I'm just kidding.",
+      "status": "translated",
+      "source_hash": 3836808992,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0026",
+      "source": "バ、バカにするなぁ！",
+      "target": "D-Don't mess with me!!",
+      "status": "translated",
+      "source_hash": 3954242247,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_A_10_00_0027",
+      "source": "（ルミナスに心強い関係者を得ることができた。\n盛上さん、ありがとうございます！）",
+      "target": "(We've gained a powerhouse ally for LUMINOUS.\nThank you so much, Ms. Morigami!)",
+      "status": "translated",
+      "source_hash": 3589683690,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0001",
+      "source": "あれ？　盛上さんじゃないですか？",
+      "target": "Oh? Isn't that Ms. Morigami?",
+      "status": "translated",
+      "source_hash": 2761772155,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0002",
+      "source": "ここらへんかなと思ったけど、\nやっぱいたわね",
+      "target": "Figured you'd be around here somewhere.\nAnd sure enough, here you are.",
+      "status": "translated",
+      "source_hash": 3812100235,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0003",
+      "source": "はあ～っ、高木さんも大変よね、\nアンタみたいなプロデューサーを入れたりして",
+      "target": "Sigh… Mr. Takagi sure has his hands full,\nhiring a Producer like you.",
+      "status": "translated",
+      "source_hash": 1471279646,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0004",
+      "source": "あの、俺に何か用事でしょうか？",
+      "target": "Um, did you need me for something?",
+      "status": "translated",
+      "source_hash": 1687529682,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0005",
+      "source": "おっと、そうだった。\nはいこれ、ステージ盛り上げテクよ",
+      "target": "Oh, right.\nHere—take this stage-hyping technique.",
+      "status": "translated",
+      "source_hash": 3496842555,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0006",
+      "source": "これは……",
+      "target": "What is this…?",
+      "status": "translated",
+      "source_hash": 1222661037,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0007",
+      "source": "こういうので、ライブの雰囲気を変えたりして\n盛り上げるのも必要なのよ",
+      "target": "Using stuff like this to switch up a live\nshow's vibe and hype the crowd matters too.",
+      "status": "translated",
+      "source_hash": 4138689045,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0008",
+      "source": "なるほど！　いいですね。\nさっそく取り入れたいと思います",
+      "target": "I see! That's awesome.\nI'll put this to use right away.",
+      "status": "translated",
+      "source_hash": 3274978095,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0009",
+      "source": "課題はクリアしたからね、\nま、アフターケアみたいなもんよ",
+      "target": "You cleared my challenge, so consider it\na little follow-up care.",
+      "status": "translated",
+      "source_hash": 4063193801,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0010",
+      "source": "別にアンタのためじゃないわよ、\n高木さんの事務所のためなんだからね。わかる？",
+      "target": "I'm not doing this for you, okay? It's for\nMr. Takagi's agency! Got that?",
+      "status": "translated",
+      "source_hash": 58017526,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0011",
+      "source": "……じゃ",
+      "target": "…Later.",
+      "status": "translated",
+      "source_hash": 2758223865,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_01_00_0012",
+      "source": "はい、ありがとうございました！",
+      "target": "Yes, thank you so much!",
+      "status": "translated",
+      "source_hash": 4238863494,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0001",
+      "source": "あれ、盛上さんじゃないですか？\nどうしたんですか？",
+      "target": "Oh, Ms. Morigami?\nWhat brings you here?",
+      "status": "translated",
+      "source_hash": 3303389657,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0002",
+      "source": "わざわざ来てあげたのよ、\n感謝のひとつもほしいものだわ",
+      "target": "I came all the way over here for you.\nA little gratitude wouldn't kill you, you know.",
+      "status": "translated",
+      "source_hash": 3329442869,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0003",
+      "source": "……それにしても、アタシ、\nなんでこんな律儀に動いてるんだか。ま、いいけど",
+      "target": "…Honestly, why am I even being so diligent\nabout all this? Eh, whatever.",
+      "status": "translated",
+      "source_hash": 3386045062,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0004",
+      "source": "はいこれ、課題はクリアしたからね。\nステージ盛り上げテクよ",
+      "target": "Here you go—since you cleared the challenge.\nIt's a stage-hyping technique.",
+      "status": "translated",
+      "source_hash": 1482237089,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0005",
+      "source": "これは……",
+      "target": "What is this…?",
+      "status": "translated",
+      "source_hash": 1222661037,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0006",
+      "source": "どう？\nこれなら、盛り上がるハズよ",
+      "target": "Well? With this,\nthe crowd's guaranteed to get hyped up!",
+      "status": "translated",
+      "source_hash": 1950112606,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0007",
+      "source": "ありがとうございます！\nさっそく取り入れさせてもらいますね",
+      "target": "Thank you!\nI'll make sure we put it to good use right away.",
+      "status": "translated",
+      "source_hash": 3862371022,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0008",
+      "source": "だから、別にアンタのためじゃないって。\n高木さんの事務所のためなんだからね、わかる？",
+      "target": "Like I said, it's NOT for you! It's for\nMr. Takagi's agency, got it?!",
+      "status": "translated",
+      "source_hash": 2742456466,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0009",
+      "source": "じゃ、アタシはこれで",
+      "target": "Anyway, I'm out.",
+      "status": "translated",
+      "source_hash": 3477241303,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_02_00_0010",
+      "source": "はい、ありがとうございました！",
+      "target": "Yes, thank you so much!",
+      "status": "translated",
+      "source_hash": 4238863494,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0001",
+      "source": "あ、盛上さん！　お疲れ様です！",
+      "target": "Oh, Ms. Morigami! Good work today!",
+      "status": "translated",
+      "source_hash": 345551788,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0002",
+      "source": "……驚かないわね？",
+      "target": "…Not even surprised to see me anymore?",
+      "status": "translated",
+      "source_hash": 1292729673,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0003",
+      "source": "はい！　今日はどんなテクニックを\n教えてくれるのか、ワクワクしています！",
+      "target": "Nope! I've been excited to see what technique\nyou're going to teach me today!",
+      "status": "translated",
+      "source_hash": 1942233557,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0004",
+      "source": "バレバレか……。\nま、課題はクリアしたからね……",
+      "target": "Totally saw right through me, huh…\nWell, you did clear the challenge, so…",
+      "status": "translated",
+      "source_hash": 982960223,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0005",
+      "source": "……今日はこれを届けにきたわ。\nはいっ、ステージ盛り上げテクよ",
+      "target": "…I came to drop this off today.\nHere—another stage-hyping technique.",
+      "status": "translated",
+      "source_hash": 1155185779,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0006",
+      "source": "これは……",
+      "target": "What is this…?",
+      "status": "translated",
+      "source_hash": 1222661037,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0007",
+      "source": "これなら、ライブの雰囲気が変わったりして、\n盛り上がる気がしない？",
+      "target": "Don't you think this could switch up a live\nshow's atmosphere and get everyone pumped?",
+      "status": "translated",
+      "source_hash": 1302452929,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0008",
+      "source": "なるほど！\nさっそく取り入れさせてもらいますね",
+      "target": "I see!\nI'll put it to use right away.",
+      "status": "translated",
+      "source_hash": 4180199121,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0009",
+      "source": "べ、別にアンタのためじゃ……。\nルミナスのためだから！",
+      "target": "I-It's not for you, alright?!\nIt's for LUMINOUS!",
+      "status": "translated",
+      "source_hash": 3487715689,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_03_00_0010",
+      "source": "はい、ありがとうございました！",
+      "target": "Yes, thank you so much!",
+      "status": "translated",
+      "source_hash": 4238863494,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0001",
+      "source": "あ、盛上さん！　お疲れ様です！",
+      "target": "Oh, Ms. Morigami! Good work today!",
+      "status": "translated",
+      "source_hash": 345551788,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0002",
+      "source": "この事務所に\nようやく、来てもいい気がしてきたわ……",
+      "target": "I'm finally starting to feel like\nthis office isn't such a bad place to drop by…",
+      "status": "translated",
+      "source_hash": 2130856970,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0003",
+      "source": "大丈夫です。\nここにいるのがすごく自然に見えますよ！",
+      "target": "No need to hold back.\nYou look completely at home here!",
+      "status": "translated",
+      "source_hash": 1699736991,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0004",
+      "source": "褒められてもね……。\nいいんだか、なんだか……",
+      "target": "Flattery won't get you anywhere…\nI don't even know if that's a compliment…",
+      "status": "translated",
+      "source_hash": 2722692011,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0005",
+      "source": "ま、いっか。\n……はいっ、課題クリアのステージ盛り上げテクよ",
+      "target": "Oh, whatever. …Here! Your\nchallenge-clear stage-hyping technique.",
+      "status": "translated",
+      "source_hash": 243829487,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0006",
+      "source": "これは……",
+      "target": "What is this…?",
+      "status": "translated",
+      "source_hash": 1222661037,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0007",
+      "source": "どうよ、これ！\nこれなら確実に盛り上がるわ！",
+      "target": "How's that?!\nThis one's sure to bring the house down!",
+      "status": "translated",
+      "source_hash": 2593657053,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0008",
+      "source": "た、確かに……！\n何度もありがとうございます",
+      "target": "It really is…!\nThank you again for everything!",
+      "status": "translated",
+      "source_hash": 145972492,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0009",
+      "source": "じゃあ、アタシはこれでね。\nルミナス、頼んだわよ！",
+      "target": "Well, I'll be heading out.\nI'm counting on you, LUMINOUS!",
+      "status": "translated",
+      "source_hash": 2222086936,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_04_00_0010",
+      "source": "もちろんです！\n任せてください！",
+      "target": "Of course!\nLeave it to us!",
+      "status": "translated",
+      "source_hash": 1384877990,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0001",
+      "source": "あ、盛上さん！　お疲れ様です！",
+      "target": "Oh, Ms. Morigami! Good work today!",
+      "status": "translated",
+      "source_hash": 345551788,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0002",
+      "source": "ルミナスも大分、盛り上がってきてるみたいね",
+      "target": "Looks like LUMINOUS is really building up\nsome serious hype lately.",
+      "status": "translated",
+      "source_hash": 1400853644,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0003",
+      "source": "盛上さんのおかげですよ。\n本当にありがとうございます！",
+      "target": "It's all thanks to you, Ms. Morigami.\nThank you so much!",
+      "status": "translated",
+      "source_hash": 2184656228,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0004",
+      "source": "そういうのはいいの",
+      "target": "Knock it off with that.",
+      "status": "translated",
+      "source_hash": 3843720164,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0005",
+      "source": "ここまで来たのは、アンタの成果。\n……はいっ、課題クリアのステージ盛り上げテクよ",
+      "target": "Making it this far is all your own doing.\n…Here, your stage-hyping technique.",
+      "status": "translated",
+      "source_hash": 1743146840,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0006",
+      "source": "こ、これは……",
+      "target": "Th-This is…",
+      "status": "translated",
+      "source_hash": 3549707378,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0007",
+      "source": "ステージ盛り上げテクは\nこれ以上、アンタに教える事はないわ",
+      "target": "When it comes to stage-hyping techniques,\nI've got nothing left to teach you.",
+      "status": "translated",
+      "source_hash": 4175920035,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0008",
+      "source": "アタシがアンタを認めたんだからね！\nこれで、盛り上げなさいよ！",
+      "target": "I've officially recognized you!\nNow go use this and bring the house down!",
+      "status": "translated",
+      "source_hash": 3889666431,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0009",
+      "source": "はい、ありがとうございます！",
+      "target": "Yes, thank you so much!",
+      "status": "translated",
+      "source_hash": 2659391861,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0010",
+      "source": "それとルミナスが輝くところ、見たくなったわ",
+      "target": "Also… I kind of want to see LUMINOUS shine.",
+      "status": "translated",
+      "source_hash": 1220121099,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0011",
+      "source": "俺と一緒にですか？",
+      "target": "Together with me?",
+      "status": "translated",
+      "source_hash": 1616792711,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0012",
+      "source": "そういうところが、アンタ、バカなのよ",
+      "target": "Asking stuff like that is why you're an idiot.",
+      "status": "translated",
+      "source_hash": 3915610149,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0013",
+      "source": "……ま、いいけど",
+      "target": "…Well, whatever.",
+      "status": "translated",
+      "source_hash": 180045529,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0014",
+      "source": "盛上さんから教えて頂いたノウハウやテクニック、\nルミナスのために活用させていただきます！",
+      "target": "I'll put every bit of know-how and technique\nyou taught me to work for LUMINOUS!",
+      "status": "translated",
+      "source_hash": 1950285441,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0015",
+      "source": "当たり前でしょ、\nこれからは仲間なんだから",
+      "target": "Obviously.\nWe're partners from here on out, after all.",
+      "status": "translated",
+      "source_hash": 657480891,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0016",
+      "source": "仲間……はい、そうですよね。\n俺、盛上さんと仲間になれて、嬉しいです！",
+      "target": "Partners… Yes, you're right. I'm so glad\nto have you on our team, Ms. Morigami!",
+      "status": "translated",
+      "source_hash": 357770105,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0017",
+      "source": "……って、あ、やばっ！　もう、こんな時間！\nじゃあ、またね♪",
+      "target": "…Wait—oh, crap! Look at the time!\nSee you around♪",
+      "status": "translated",
+      "source_hash": 4072030360,
+      "speaker": "盛上　泰菜"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1209",
+      "key": "ConnectionNpc_1209_B_05_00_0018",
+      "source": "はいっ！\n色々と、ありがとうございました！",
+      "target": "Yes!\nThank you so much for everything!",
+      "status": "translated",
+      "source_hash": 1551127784,
+      "speaker": "P"
+    }
+  ]
+}

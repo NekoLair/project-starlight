@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "category": "misc_md_calendar_localize",
+  "description": "Extracted from UE4 MiscMD DataTable MD_CalendarLocalize (22 entries; 18 CALENDAR_SCHEDULE_ICON_TEXT_* IDs left untouched).",
+  "entries": [
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_001.DisplayScheduleString",
+      "source": "平日ステージ",
+      "target": "Weekday Stage",
+      "status": "translated",
+      "source_hash": 1489819444
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_002.DisplayScheduleString",
+      "source": "週末ステージ",
+      "target": "Weekend Stage",
+      "status": "translated",
+      "source_hash": 2000901678
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_003.DisplayScheduleString",
+      "source": "月末ステージ",
+      "target": "Month-End Stage",
+      "status": "translated",
+      "source_hash": 3735467994
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_004.DisplayScheduleString",
+      "source": "週間目標の期限",
+      "target": "Weekly Goal Deadline",
+      "status": "translated",
+      "source_hash": 16836718
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_005.DisplayScheduleString",
+      "source": "月間目標の期限",
+      "target": "Monthly Goal Deadline",
+      "status": "translated",
+      "source_hash": 740806636
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_006.DisplayScheduleString",
+      "source": "団結コミュ",
+      "target": "Unity Commu",
+      "status": "translated",
+      "source_hash": 2358939635
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_007.DisplayScheduleString",
+      "source": "合宿日",
+      "target": "Training Camp Day",
+      "status": "translated",
+      "source_hash": 872931248
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_008.DisplayScheduleString",
+      "source": "温泉日",
+      "target": "Hot Springs Day",
+      "status": "translated",
+      "source_hash": 2058180724
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_009.DisplayScheduleString",
+      "source": "レッスン活動日",
+      "target": "Lesson Activity Day",
+      "status": "translated",
+      "source_hash": 1240723965
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_010.DisplayScheduleString",
+      "source": "営業活動日",
+      "target": "Work Activity Day",
+      "status": "translated",
+      "source_hash": 3578465154
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_011.DisplayScheduleString",
+      "source": "レッスン/営業",
+      "target": "Lesson / Work",
+      "status": "translated",
+      "source_hash": 1738080807
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_012.DisplayScheduleString",
+      "source": "アポイントタイム",
+      "target": "Appointment Time",
+      "status": "translated",
+      "source_hash": 742335475
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_013.DisplayScheduleString",
+      "source": "歌唱メンバー活動日",
+      "target": "Vocal Activity",
+      "status": "translated",
+      "source_hash": 852822702
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_013.LocalizeID",
+      "source": "歌唱メンバー活動日",
+      "target": "Vocal Activity",
+      "status": "translated",
+      "source_hash": 852822702
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_014.DisplayScheduleString",
+      "source": "オールメンバー活動日",
+      "target": "All-Member Day",
+      "status": "translated",
+      "source_hash": 4091495296
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_014.LocalizeID",
+      "source": "オールメンバー活動日",
+      "target": "All-Member Day",
+      "status": "translated",
+      "source_hash": 4091495296
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_015.DisplayScheduleString",
+      "source": "レッスン or 平日ステージ",
+      "target": "Lesson or Weekday Stage",
+      "status": "translated",
+      "source_hash": 647606322
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_016.DisplayScheduleString",
+      "source": "営業 or 平日ステージ",
+      "target": "Work or Weekday Stage",
+      "status": "translated",
+      "source_hash": 2933045715
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_017.DisplayScheduleString",
+      "source": "レッスン or 営業 or 平日ステージ",
+      "target": "Lesson, Work, or Weekday Stage",
+      "status": "translated",
+      "source_hash": 3159068342
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_018.DisplayScheduleString",
+      "source": "選考ステージ",
+      "target": "Qualifying Stage",
+      "status": "translated",
+      "source_hash": 1043577500
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_019.DisplayScheduleString",
+      "source": "最終ステージ",
+      "target": "Final Stage",
+      "status": "translated",
+      "source_hash": 3041179379
+    },
+    {
+      "namespace": "MD_CalendarLocalize",
+      "key": "Localize_020.DisplayScheduleString",
+      "source": "オーダー&タスク期限",
+      "target": "Order & Task Deadline",
+      "status": "translated",
+      "source_hash": 1511174941
+    }
+  ]
+}

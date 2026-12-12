@@ -1,0 +1,2104 @@
+{
+  "schema_version": 1,
+  "category": "out_md_misc_05",
+  "description": "Out_MD.locres [misc] part 5/10 (262 entries, 184 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_INFO_003",
+      "source": "カタログ３号のマニーとアイテムが\r\nひとまとめに購入できる、お得な全部入りセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "Money and items from Catalog Issue 3,\r\nbundled together in one value-packed set!\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 3391181530
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_INFO_004",
+      "source": "カタログ４号のマニーとアイテムが\r\nひとまとめに購入できる、お得な全部入りセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "Money and items from Catalog Issue 4,\r\nbundled together in one value-packed set!\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 1475766883
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_INFO_005",
+      "source": "カタログ５号のマニーとアイテムが\r\nひとまとめに購入できる、お得な全部入りセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "Money and items from Catalog Issue 5,\r\nbundled together in one value-packed set!\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 4014607622
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_INFO_006",
+      "source": "カタログ６号のマニーとアイテムが\r\nひとまとめに購入できる、お得な全部入りセットです。\r\n※同内容を含む商品がございます、多重購入には、ご注意ください。\r\n※NEW PRODUCEやロード画面で、使用する事ができます。",
+      "target": "Money and items from Catalog Issue 6,\r\nbundled together in one value-packed set!\r\n* Some products share this content—avoid duplicates.\r\n* Can be used in NEW PRODUCE or on the loading screen.",
+      "status": "translated",
+      "source_hash": 4261389032
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_NAME_001",
+      "source": "スペシャルアイテムセット＃０１",
+      "target": "Special Item Set #01",
+      "status": "translated",
+      "source_hash": 203269847
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_NAME_002",
+      "source": "スペシャルアイテムセット＃０２",
+      "target": "Special Item Set #02",
+      "status": "translated",
+      "source_hash": 514328889
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_NAME_003",
+      "source": "スペシャルアイテムセット＃０３",
+      "target": "Special Item Set #03",
+      "status": "translated",
+      "source_hash": 2786356828
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_NAME_004",
+      "source": "スペシャルアイテムセット＃０４",
+      "target": "Special Item Set #04",
+      "status": "translated",
+      "source_hash": 1002657509
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_NAME_005",
+      "source": "スペシャルアイテムセット＃０５",
+      "target": "Special Item Set #05",
+      "status": "translated",
+      "source_hash": 2206151040
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_ITEM_NAME_006",
+      "source": "スペシャルアイテムセット＃０６",
+      "target": "Special Item Set #06",
+      "status": "translated",
+      "source_hash": 2445975150
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_NAME_001",
+      "source": "STORY01 スマイルフェスタ編セット",
+      "target": "STORY01 Smile Festa Arc Set",
+      "status": "translated",
+      "source_hash": 1817076415
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_NAME_002",
+      "source": "STORY02 ルミナス・アズール編セット",
+      "target": "STORY02 LUMINOUS Azure Arc Set",
+      "status": "translated",
+      "source_hash": 2130431313
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_NAME_003",
+      "source": "STORY03 ルミナス・ルーフス編セット",
+      "target": "STORY03 LUMINOUS Rufus Arc Set",
+      "status": "translated",
+      "source_hash": 3326585396
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_NAME_004",
+      "source": "STORY04 ルミナス・ジャッロ編セット",
+      "target": "STORY04 LUMINOUS Giallo Arc Set",
+      "status": "translated",
+      "source_hash": 1536201357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SET_NAME_005",
+      "source": "STORY05 スターリットレインボー編セット",
+      "target": "STORY05 Starlit Rainbow Arc Set",
+      "status": "translated",
+      "source_hash": 3811374568
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SONG_INFO_001",
+      "source": "さあ笑って、歌おう。喜びの歌、きらめいた希望は永遠だから。それぞれ道は違うけれど、目指す\r\n場所はきっと同じだよね。たくさんのきらめく希望が未来を照らす、最高のメモリアルソング！\r\n※歌唱メンバーは、スクリーンショットで確認できます。",
+      "target": "Come on, smile and sing! A song of joy—shining hope lasts forever.\r\nOur paths may differ, yet we're headed for the same place. Countless hopes light the future in this ultimate memorial song!\r\n*You can check the performing members in the screenshots.",
+      "status": "translated",
+      "source_hash": 3375636824
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_SONG_INFO_002",
+      "source": "夢を初めて願って、今日までどの位経っただろう。ずっと一日ずつ繋げよう。夢は自分を\r\n叶える為に生まれた証だから。輝きの向こう側へ、いつまでも歩みを止めない夢を歌ったナンバー。\r\n※歌唱メンバーは、スクリーンショットで確認できます。",
+      "target": "How long has it been since we first wished on a dream? Let's keep linking each day, one by one.\r\nDreams exist to be fulfilled—a song of dreams that never stop walking beyond the brilliance.\r\n*You can check the performing members in the screenshots.",
+      "status": "translated",
+      "source_hash": 3682700982
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_STORY_INFO_00",
+      "source": "このストーリーは、\r\nスターリットシーズン本編クリア後に、開放されます",
+      "target": "This story is unlocked\r\nafter you clear the main Starlit Season story.",
+      "status": "translated",
+      "source_hash": 3269286250
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_STORY_INFO_001",
+      "source": "スペシャルコミュ『シークレットメッセージ編』をプレイする事ができます。\r\n※本編をクリアしなくてもプレイする事は可能ですが\r\n　本編に関わる内容がでてくる為、クリア後にプレイする事を推奨します。",
+      "target": "You can play the special Commu \"Secret Message Arc\".\r\n*You can play it before clearing the main story,\r\n but since it touches on main-story events, we recommend playing it afterward.",
+      "status": "translated",
+      "source_hash": 534338126
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_STORY_INFO_02",
+      "source": "このコミュを終了し、\r\n『<pop_G>DLC STORY</>』のメニューに戻りますか？",
+      "target": "End this Commu and\r\nreturn to the '<pop_G>DLC STORY</>' menu?",
+      "status": "translated",
+      "source_hash": 1758761441
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DLC_STORY_NAME_001",
+      "source": "シークレットメッセージ編",
+      "target": "Secret Message Arc",
+      "status": "translated",
+      "source_hash": 1944872648
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_001",
+      "source": "今日の進捗はこちらです！",
+      "target": "Here's today's progress!",
+      "status": "translated",
+      "source_hash": 3849265331
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_002",
+      "source": "今日の進捗はこちらです！",
+      "target": "Here's today's progress!",
+      "status": "translated",
+      "source_hash": 4158295901
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_003",
+      "source": "今週の結果はこちらです！",
+      "target": "Here are this week's results!",
+      "status": "translated",
+      "source_hash": 1332144184
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_004",
+      "source": "今週の結果はこちらです！",
+      "target": "Here are this week's results!",
+      "status": "translated",
+      "source_hash": 3534868609
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_005",
+      "source": "今月の結果はこちらです！",
+      "target": "Here are this month's results!",
+      "status": "translated",
+      "source_hash": 1779283940
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_006",
+      "source": "今月の結果はこちらです！",
+      "target": "Here are this month's results!",
+      "status": "translated",
+      "source_hash": 2025330698
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_007",
+      "source": "今日の進捗はこちらになります！",
+      "target": "Here's today's progress report!",
+      "status": "translated",
+      "source_hash": 3221520239
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_008",
+      "source": "今日の進捗はこちらになります！",
+      "target": "Here's today's progress report!",
+      "status": "translated",
+      "source_hash": 2556915513
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_009",
+      "source": "今週の結果はこちらになります！",
+      "target": "These are this week's results!",
+      "status": "translated",
+      "source_hash": 551225436
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_010",
+      "source": "今週の結果はこちらになります！",
+      "target": "These are this week's results!",
+      "status": "translated",
+      "source_hash": 2440644424
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_011",
+      "source": "今月の結果はこちらになります！",
+      "target": "These are this month's results!",
+      "status": "translated",
+      "source_hash": 700784685
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_012",
+      "source": "今月の結果はこちらになります！",
+      "target": "These are this month's results!",
+      "status": "translated",
+      "source_hash": 997232579
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_013",
+      "source": "本日の進捗を報告しますね！",
+      "target": "Let me report today's progress!",
+      "status": "translated",
+      "source_hash": 2211244198
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_014",
+      "source": "本日の進捗を報告いたしますね！",
+      "target": "I'll report today's progress!",
+      "status": "translated",
+      "source_hash": 505139231
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_015",
+      "source": "では、今週の結果報告となります",
+      "target": "Now, here's this week's results report.",
+      "status": "translated",
+      "source_hash": 2796009338
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_016",
+      "source": "今週の結果を報告いたしますね！",
+      "target": "I'll report this week's results!",
+      "status": "translated",
+      "source_hash": 3021084820
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_017",
+      "source": "それでは、今月の結果を報告します",
+      "target": "Now then, let me report this month's results.",
+      "status": "translated",
+      "source_hash": 212762609
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_018",
+      "source": "今月の結果を報告いたしますね！",
+      "target": "I'll report this month's results!",
+      "status": "translated",
+      "source_hash": 1422749607
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_019",
+      "source": "本日の進捗を報告しますね～",
+      "target": "Let me report today's progress～",
+      "status": "translated",
+      "source_hash": 3966830786
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_020",
+      "source": "本日の進捗を確認していきましょう～",
+      "target": "Let's check today's progress～",
+      "status": "translated",
+      "source_hash": 536232107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_021",
+      "source": "今週の結果はこちらになります～",
+      "target": "Here are this week's results～",
+      "status": "translated",
+      "source_hash": 2806654926
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_022",
+      "source": "今週の結果を報告させていただきます～",
+      "target": "Allow me to report this week's results～",
+      "status": "translated",
+      "source_hash": 3053422624
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_023",
+      "source": "今月の結果を報告させていただきます～",
+      "target": "Allow me to report this month's results～",
+      "status": "translated",
+      "source_hash": 222555973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "DayResultMessage_024",
+      "source": "今月の結果を報告させていただきます～",
+      "target": "Allow me to report this month's results～",
+      "status": "translated",
+      "source_hash": 2425673724
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ERR_POP_UP_NET_CONNECT",
+      "source": "このコンテンツはオンライン専用です。\r\nネットワークに接続して再度お試しください",
+      "target": "This content is online-only.\r\nPlease connect to the network and try again.",
+      "status": "translated",
+      "source_hash": 3721194021
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "GROUPWORK_POPUP_000",
+      "source": "難易度：GRADE3が開放されました",
+      "target": "Difficulty: GRADE3 has been unlocked.",
+      "status": "translated",
+      "source_hash": 2340973547
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "GROUPWORK_POPUP_001",
+      "source": "難易度：GRADE2が開放されました",
+      "target": "Difficulty: GRADE2 has been unlocked.",
+      "status": "translated",
+      "source_hash": 859049102
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_01",
+      "source": "友達とおしゃべり・ネイルアート",
+      "target": "Chatting with friends, nail art",
+      "status": "translated",
+      "source_hash": 1792791173
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_02",
+      "source": "天体観測・歴史",
+      "target": "Stargazing, history",
+      "status": "translated",
+      "source_hash": 2020506987
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_03",
+      "source": "編み物・卓球",
+      "target": "Knitting, table tennis",
+      "status": "translated",
+      "source_hash": 3234994702
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_04",
+      "source": "絵を描くこと",
+      "target": "Drawing pictures",
+      "status": "translated",
+      "source_hash": 1560617655
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_05",
+      "source": "なし",
+      "target": "None",
+      "status": "translated",
+      "source_hash": 3854124498
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_06",
+      "source": "カラオケ",
+      "target": "Karaoke",
+      "status": "translated",
+      "source_hash": 4144818748
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_07",
+      "source": "可愛い髪留めを集めること",
+      "target": "Collecting cute hair clips",
+      "status": "translated",
+      "source_hash": 1336970585
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_08",
+      "source": "テニス",
+      "target": "Tennis",
+      "status": "translated",
+      "source_hash": 399744271
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_09",
+      "source": "遊びの計画をたてること",
+      "target": "Planning outings",
+      "status": "translated",
+      "source_hash": 2943351402
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_10",
+      "source": "お昼寝・ネットサーフィン・アニメ・ゲーム",
+      "target": "Naps, web surfing, anime, games",
+      "status": "translated",
+      "source_hash": 516797822
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_11",
+      "source": "色々な所に出かける",
+      "target": "Going out to various places",
+      "status": "translated",
+      "source_hash": 2792477211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_12",
+      "source": "日曜日朝の子供向け番組を見る事・グッズ集め",
+      "target": "Watching Sunday morning kids' shows, collecting merchandise",
+      "status": "translated",
+      "source_hash": 3032776181
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_13",
+      "source": "マイブーム探し",
+      "target": "Finding new obsessions",
+      "status": "translated",
+      "source_hash": 209197712
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_14",
+      "source": "トレンドを追いかけること・カプセルトイ集め",
+      "target": "Following trends, collecting capsule toys",
+      "status": "translated",
+      "source_hash": 2444173865
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 689128780
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_16",
+      "source": "オルゴール集め・ロボのおもちゃ",
+      "target": "Collecting music boxes, robot toys",
+      "status": "translated",
+      "source_hash": 1000794786
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_17",
+      "source": "おかし作り・カラオケ・長電話",
+      "target": "Making sweets, karaoke, long phone calls",
+      "status": "translated",
+      "source_hash": 2199555527
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_18",
+      "source": "音楽鑑賞・トレーニング・写真",
+      "target": "Listening to music, working out, photography",
+      "status": "translated",
+      "source_hash": 3682180497
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_19",
+      "source": "詩を書くこと・日本茶・ブログ",
+      "target": "Writing poetry, Japanese tea, blogging",
+      "status": "translated",
+      "source_hash": 1673919220
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_20",
+      "source": "オセロ・野球・家庭菜園",
+      "target": "Othello, baseball, gardening",
+      "status": "translated",
+      "source_hash": 2420290205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_21",
+      "source": "資格取得・分析・実践・ボランティア",
+      "target": "Getting certifications, analysis, practice, volunteering",
+      "status": "translated",
+      "source_hash": 687789560
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_22",
+      "source": "犬の散歩・カフェ巡り",
+      "target": "Walking the dog, cafe hopping",
+      "status": "translated",
+      "source_hash": 978024982
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_23",
+      "source": "海外旅行・食べ歩き",
+      "target": "Traveling abroad, food tours",
+      "status": "translated",
+      "source_hash": 2197233011
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_24",
+      "source": "スポーツ全般・ぬいぐるみ集め",
+      "target": "All sports, collecting plushies",
+      "status": "translated",
+      "source_hash": 522200522
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_25",
+      "source": "メール・エコ",
+      "target": "Email, eco-friendly living",
+      "status": "translated",
+      "source_hash": 2812035759
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_26",
+      "source": "メール・ぼんさい",
+      "target": "Email, bonsai",
+      "status": "translated",
+      "source_hash": 3039423809
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_27",
+      "source": "かわいい物集め",
+      "target": "Collecting cute things",
+      "status": "translated",
+      "source_hash": 227904036
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_28",
+      "source": "ウサミン星との交信",
+      "target": "Contacting Usamin Star",
+      "status": "translated",
+      "source_hash": 1442224754
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_29",
+      "source": "温泉巡り",
+      "target": "Hot spring hopping",
+      "status": "translated",
+      "source_hash": 3981114647
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_30",
+      "source": "庭園・甘味処巡り",
+      "target": "Gardens, dessert cafe hopping",
+      "status": "translated",
+      "source_hash": 1558753795
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_31",
+      "source": "乗馬",
+      "target": "Horseback riding",
+      "status": "translated",
+      "source_hash": 3830764902
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_32",
+      "source": "お風呂",
+      "target": "Bathing",
+      "status": "translated",
+      "source_hash": 4141972104
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_33",
+      "source": "ショッピング・ネイル・自撮り",
+      "target": "Shopping, nails, selfies",
+      "status": "translated",
+      "source_hash": 1314725357
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_34",
+      "source": "少女漫画・芸道全般",
+      "target": "Girls' manga, traditional arts",
+      "status": "translated",
+      "source_hash": 3549046100
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOBBy_35",
+      "source": "放浪・人をからかう",
+      "target": "Wandering, teasing people",
+      "status": "translated",
+      "source_hash": 1798718001
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOME_POPUP_000",
+      "source": "プロデュースタイムを『<pop_G>スキップ</>』しますか？\r\n\r\nスキップすると、パラメータの成長、\r\nファン人数、マニーなど活動成果は得られません\r\n　\r\n<col_Vo>プロデュース活動を条件とする、</>\r\n<col_Vo>スターリットオーダー、プロデューサータスクを</>\r\n<col_Vo>失敗すると、ゲームオーバーになってしまいます</>",
+      "target": "Proceed with '<pop_G>Skip</>' for Produce Time?\r\n\r\nIf you skip, you won't gain any activity rewards\r\nsuch as stat growth, fans, or Money.\r\n \r\n<col_Vo>Failing Starlit Orders or Producer Tasks</>\r\n<col_Vo>that require Produce activities</>\r\n<col_Vo>will result in a Game Over.</>",
+      "status": "translated",
+      "source_hash": 3789075579
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOME_POPUP_001",
+      "source": "タイトル画面に戻りますか？\r\n最後にセーブした以降の進捗状況が失われます",
+      "target": "Return to the title screen?\r\nAny progress since your last save will be lost.",
+      "status": "translated",
+      "source_hash": 1499779870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOME_POPUP_002",
+      "source": "DLCストーリーに移動しますか？",
+      "target": "Move to the DLC Story?",
+      "status": "translated",
+      "source_hash": 1272020208
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "HOME_POPUP_003",
+      "source": "日本全国凱旋ステージ\r\n『<pop_G>るみなすじゃぱん47</>』に移動しますか？",
+      "target": "Move to the Nationwide Victory Stage\r\n'<pop_G>LUMINOUS Japan 47</>'?",
+      "status": "translated",
+      "source_hash": 4084013973
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_01",
+      "source": "161cm",
+      "target": "161cm",
+      "status": "translated",
+      "source_hash": 1652813223
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_02",
+      "source": "169cm",
+      "target": "169cm",
+      "status": "translated",
+      "source_hash": 1882604105
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_03",
+      "source": "152cm",
+      "target": "152cm",
+      "status": "translated",
+      "source_hash": 3364496684
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_04",
+      "source": "156cm",
+      "target": "156cm",
+      "status": "translated",
+      "source_hash": 1432165781
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_05",
+      "source": "139cm",
+      "target": "139cm",
+      "status": "translated",
+      "source_hash": 3990977264
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_06",
+      "source": "162cm",
+      "target": "162cm",
+      "status": "translated",
+      "source_hash": 4283749662
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_07",
+      "source": "156cm",
+      "target": "156cm",
+      "status": "translated",
+      "source_hash": 1206432379
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_08",
+      "source": "162cm",
+      "target": "162cm",
+      "status": "translated",
+      "source_hash": 529244717
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_09",
+      "source": "158cm",
+      "target": "158cm",
+      "status": "translated",
+      "source_hash": 2805450056
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_10",
+      "source": "159cm",
+      "target": "159cm",
+      "status": "translated",
+      "source_hash": 378899036
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_11",
+      "source": "175cm",
+      "target": "175cm",
+      "status": "translated",
+      "source_hash": 2921983289
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_12",
+      "source": "163cm",
+      "target": "163cm",
+      "status": "translated",
+      "source_hash": 3164357335
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_13",
+      "source": "157cm",
+      "target": "157cm",
+      "status": "translated",
+      "source_hash": 69215666
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_14",
+      "source": "156cm",
+      "target": "156cm",
+      "status": "translated",
+      "source_hash": 2583108875
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_15",
+      "source": "不明",
+      "target": "Unknown",
+      "status": "translated",
+      "source_hash": 558594670
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_16",
+      "source": "158cm",
+      "target": "158cm",
+      "status": "translated",
+      "source_hash": 872338816
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_17",
+      "source": "158cm",
+      "target": "158cm",
+      "status": "translated",
+      "source_hash": 2336404197
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_18",
+      "source": "162cm",
+      "target": "162cm",
+      "status": "translated",
+      "source_hash": 3542196915
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_19",
+      "source": "155cm",
+      "target": "155cm",
+      "status": "translated",
+      "source_hash": 1805501910
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_20",
+      "source": "145cm",
+      "target": "145cm",
+      "status": "translated",
+      "source_hash": 2551877055
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_21",
+      "source": "156cm",
+      "target": "156cm",
+      "status": "translated",
+      "source_hash": 547810010
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_22",
+      "source": "168cm",
+      "target": "168cm",
+      "status": "translated",
+      "source_hash": 840123700
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_23",
+      "source": "153cm",
+      "target": "153cm",
+      "status": "translated",
+      "source_hash": 2326733393
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_24",
+      "source": "159cm",
+      "target": "159cm",
+      "status": "translated",
+      "source_hash": 393747176
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_25",
+      "source": "158cm",
+      "target": "158cm",
+      "status": "translated",
+      "source_hash": 2948889997
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_26",
+      "source": "158cm",
+      "target": "158cm",
+      "status": "translated",
+      "source_hash": 3178353251
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_27",
+      "source": "186.2cm",
+      "target": "186.2cm",
+      "status": "translated",
+      "source_hash": 97367302
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_28",
+      "source": "146cm",
+      "target": "146cm",
+      "status": "translated",
+      "source_hash": 1571726672
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_29",
+      "source": "171cm",
+      "target": "171cm",
+      "status": "translated",
+      "source_hash": 3843211829
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_30",
+      "source": "160cm",
+      "target": "160cm",
+      "status": "translated",
+      "source_hash": 1420856609
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_31",
+      "source": "165cm",
+      "target": "165cm",
+      "status": "translated",
+      "source_hash": 3960269380
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_32",
+      "source": "157cm",
+      "target": "157cm",
+      "status": "translated",
+      "source_hash": 4273554858
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_33",
+      "source": "159cm",
+      "target": "159cm",
+      "status": "translated",
+      "source_hash": 1174741711
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_34",
+      "source": "155cm",
+      "target": "155cm",
+      "status": "translated",
+      "source_hash": 3687979638
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "Height_35",
+      "source": "161cm",
+      "target": "161cm",
+      "status": "translated",
+      "source_hash": 1668185363
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOLPROFILE_POPUP_000",
+      "source": "アイテムを使用しますか？",
+      "target": "Use the item?",
+      "status": "translated",
+      "source_hash": 418880956
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOLPROFILE_POPUP_001",
+      "source": "スキルを習得させますか？",
+      "target": "Learn the skill?",
+      "status": "translated",
+      "source_hash": 2689333977
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOLPROFILE_POPUP_002",
+      "source": "団結ポイントが足りません",
+      "target": "Not enough Unity Points",
+      "status": "translated",
+      "source_hash": 3003012407
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOLPROFILE_POPUP_003",
+      "source": "SPが足りません",
+      "target": "Not enough SP",
+      "status": "translated",
+      "source_hash": 172110418
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOLPROFILE_POPUP_004",
+      "source": "まだ開放されていません",
+      "target": "Not unlocked yet",
+      "status": "translated",
+      "source_hash": 2543127275
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOLPROFILE_POPUP_005",
+      "source": "クライマックスアピールを習得していません",
+      "target": "Climax Appeal not learned",
+      "status": "translated",
+      "source_hash": 791244174
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_001",
+      "source": "Vo.リミットアップ",
+      "target": "Vo. Limit Up",
+      "status": "translated",
+      "source_hash": 2531792804
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_002",
+      "source": "Da.リミットアップ",
+      "target": "Da. Limit Up",
+      "status": "translated",
+      "source_hash": 2220734538
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_003",
+      "source": "Vi.リミットアップ",
+      "target": "Vi. Limit Up",
+      "status": "translated",
+      "source_hash": 1021435695
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_004",
+      "source": "思い出アピール★★★",
+      "target": "Memory Appeal ★★★",
+      "status": "translated",
+      "source_hash": 2704730006
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_005",
+      "source": "思い出アピール★",
+      "target": "Memory Appeal ★",
+      "status": "translated",
+      "source_hash": 428507379
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_006",
+      "source": "思い出アピール★★",
+      "target": "Memory Appeal ★★",
+      "status": "translated",
+      "source_hash": 188690205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_007",
+      "source": "思い出ドライブ",
+      "target": "Memory Drive",
+      "status": "translated",
+      "source_hash": 3011725432
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_008",
+      "source": "ユニゾンカウンター",
+      "target": "Unison Counter",
+      "status": "translated",
+      "source_hash": 3957348398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_009",
+      "source": "ユニゾンチャージ",
+      "target": "Unison Charge",
+      "status": "translated",
+      "source_hash": 1398554443
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_010",
+      "source": "クライマックスカウンター",
+      "target": "Climax Counter",
+      "status": "translated",
+      "source_hash": 3808325727
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_011",
+      "source": "ポテンシャル開放",
+      "target": "Potential Unlock",
+      "status": "translated",
+      "source_hash": 1514280762
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_012",
+      "source": "Vo.スコアアップ",
+      "target": "Vo. Score Up",
+      "status": "translated",
+      "source_hash": 1224194260
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_013",
+      "source": "Da.スコアアップ",
+      "target": "Da. Score Up",
+      "status": "translated",
+      "source_hash": 4031504305
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_014",
+      "source": "Vi.スコアアップ",
+      "target": "Vi. Score Up",
+      "status": "translated",
+      "source_hash": 1838999304
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_015",
+      "source": "テンションアップ",
+      "target": "Tension Up",
+      "status": "translated",
+      "source_hash": 3575677037
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_016",
+      "source": "テンションキープ",
+      "target": "Tension Keep",
+      "status": "translated",
+      "source_hash": 3348443011
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_017",
+      "source": "Vo.Da.スコアアップ",
+      "target": "Vo.Da. Score Up",
+      "status": "translated",
+      "source_hash": 2133412070
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_018",
+      "source": "Vo.Vi.スコアアップ",
+      "target": "Vo.Vi. Score Up",
+      "status": "translated",
+      "source_hash": 659183792
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_019",
+      "source": "Da.Vi.スコアアップ",
+      "target": "Da.Vi. Score Up",
+      "status": "translated",
+      "source_hash": 2683715541
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_020",
+      "source": "Vo.Da.Vi.スコアアップ",
+      "target": "Vo.Da.Vi. Score Up",
+      "status": "translated",
+      "source_hash": 1819375548
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_021",
+      "source": "ユニゾンアピール",
+      "target": "Unison Appeal",
+      "status": "translated",
+      "source_hash": 3570208985
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_022",
+      "source": "テンションガード",
+      "target": "Tension Guard",
+      "status": "translated",
+      "source_hash": 3329802039
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_023",
+      "source": "Vo.パラメータアップ",
+      "target": "Vo. Parameter Up",
+      "status": "translated",
+      "source_hash": 2126829650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_024",
+      "source": "Da.パラメータアップ",
+      "target": "Da. Parameter Up",
+      "status": "translated",
+      "source_hash": 3809730795
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_025",
+      "source": "Vi.パラメータアップ",
+      "target": "Vi. Parameter Up",
+      "status": "translated",
+      "source_hash": 1538230158
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "IDOL_SKILLCATEGORY_999",
+      "source": "＊＊＊＊＊＊＊＊",
+      "target": "＊＊＊＊＊＊＊＊",
+      "status": "translated",
+      "source_hash": 3518635761
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "INIT_PRODUCERNAME",
+      "source": "アイマスP",
+      "target": "Idolmaster P",
+      "status": "translated",
+      "source_hash": 2138725728
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ITEM_POP_UP_001",
+      "source": "以下のアイテムを獲得しました",
+      "target": "You obtained the following items",
+      "status": "translated",
+      "source_hash": 1746553970
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "ITEM_POP_UP_003",
+      "source": "以下のサポートを獲得しました",
+      "target": "You obtained the following Supports",
+      "status": "translated",
+      "source_hash": 3256059129
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LUMINOUS_SHOP_POPUP_001",
+      "source": "ネットワークの接続がされていません。\r\nネットワークに接続して再度お試しください",
+      "target": "You are not connected to the network.\r\nPlease connect to the network and try again.",
+      "status": "translated",
+      "source_hash": 2749878140
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "LimitStory_REWARD_GETTEXT",
+      "source": "『<pop_G>{0}</>』が貰えた！\r\n　\r\n<col_Vo>※この衣装はレッスン用です。</>\r\n<col_Vo>　ホームメニュー『MY NOTE』の『CUSTOM』から</>\r\n<col_Vo>　レッスンで着る衣装を変更することができます</>",
+      "target": "Got '<pop_G>{0}</>'!\r\n \r\n<col_Vo>*This outfit is for Lessons.</>\r\n<col_Vo>You can change Lesson Wear from</>\r\n<col_Vo>\"MY NOTE\" -> \"CUSTOM\" on the Home menu.</>",
+      "status": "translated",
+      "source_hash": 3954217876
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MEDLEY_UNIT_INFO_00",
+      "source": "入れ替えますか？",
+      "target": "Swap them out?",
+      "status": "translated",
+      "source_hash": 836264304
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MEDLEY_UNIT_INFO_01",
+      "source": "入れ替えますか？",
+      "target": "Swap them out?",
+      "status": "translated",
+      "source_hash": 2305033749
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_001",
+      "source": "本多友紀",
+      "target": "Yuki Honda",
+      "status": "translated",
+      "source_hash": 2523724460
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_002",
+      "source": "長谷川智樹",
+      "target": "Tomoki Hasegawa",
+      "status": "translated",
+      "source_hash": 2228835650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_003",
+      "source": "白戸佑輔",
+      "target": "Yusuke Shirato",
+      "status": "translated",
+      "source_hash": 1013264935
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_004",
+      "source": "神前暁",
+      "target": "Satoru Kousaki",
+      "status": "translated",
+      "source_hash": 2712799902
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_005",
+      "source": "小高光太郎・UiNA",
+      "target": "Kotaro Odaka / UiNA",
+      "status": "translated",
+      "source_hash": 420376059
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_006",
+      "source": "石濱翔",
+      "target": "Sho Ishihama",
+      "status": "translated",
+      "source_hash": 196854293
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_007",
+      "source": "佐々木宏人",
+      "target": "Hiroto Sasaki",
+      "status": "translated",
+      "source_hash": 3003622768
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_008",
+      "source": "神前暁",
+      "target": "Satoru Kousaki",
+      "status": "translated",
+      "source_hash": 3949245734
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_009",
+      "source": "神前暁",
+      "target": "Satoru Kousaki",
+      "status": "translated",
+      "source_hash": 1406718531
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_010",
+      "source": "渡辺量",
+      "target": "Ryo Watanabe",
+      "status": "translated",
+      "source_hash": 3799686487
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_011",
+      "source": "佐藤貴文",
+      "target": "Takafumi Sato",
+      "status": "translated",
+      "source_hash": 1522989618
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_012",
+      "source": "佐藤貴文",
+      "target": "Takafumi Sato",
+      "status": "translated",
+      "source_hash": 1215518172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_013",
+      "source": "堀江晶太",
+      "target": "Shota Horie",
+      "status": "translated",
+      "source_hash": 4040110777
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_014",
+      "source": "内田哲也",
+      "target": "Tetsuya Uchida",
+      "status": "translated",
+      "source_hash": 1830291968
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_015",
+      "source": "田中秀和",
+      "target": "Hidekazu Tanaka",
+      "status": "translated",
+      "source_hash": 3584322917
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_016",
+      "source": "田中秀和",
+      "target": "Hidekazu Tanaka",
+      "status": "translated",
+      "source_hash": 3339829899
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_017",
+      "source": "山口朗彦",
+      "target": "Akihiko Yamaguchi",
+      "status": "translated",
+      "source_hash": 2142086638
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_018",
+      "source": "高田暁",
+      "target": "Akira Takada",
+      "status": "translated",
+      "source_hash": 667858360
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_019",
+      "source": "山田智和",
+      "target": "Tomokazu Yamada",
+      "status": "translated",
+      "source_hash": 2675102429
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_020",
+      "source": "中川浩二",
+      "target": "Koji Nakagawa",
+      "status": "translated",
+      "source_hash": 1828035252
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_021",
+      "source": "滝澤俊輔",
+      "target": "Shunsuke Takizawa",
+      "status": "translated",
+      "source_hash": 3561618897
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_022",
+      "source": "ササキトモコ",
+      "target": "Tomoko Sasaki",
+      "status": "translated",
+      "source_hash": 3338424895
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_023",
+      "source": "坂東邑真",
+      "target": "Yuma Bando",
+      "status": "translated",
+      "source_hash": 2118137178
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_024",
+      "source": "TAKU INOUE",
+      "target": "TAKU INOUE",
+      "status": "translated",
+      "source_hash": 3818327523
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_025",
+      "source": "佐藤貴文",
+      "target": "Takafumi Sato",
+      "status": "translated",
+      "source_hash": 1529571974
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_026",
+      "source": "佐々木宏人",
+      "target": "Hiroto Sasaki",
+      "status": "translated",
+      "source_hash": 1235141992
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_027",
+      "source": "佐々木宏人",
+      "target": "Hiroto Sasaki",
+      "status": "translated",
+      "source_hash": 4045578765
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_028",
+      "source": "神前暁",
+      "target": "Satoru Kousaki",
+      "status": "translated",
+      "source_hash": 2839655003
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_029",
+      "source": "滝澤俊輔",
+      "target": "Shunsuke Takizawa",
+      "status": "translated",
+      "source_hash": 301847870
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_030",
+      "source": "佐藤貴文",
+      "target": "Takafumi Sato",
+      "status": "translated",
+      "source_hash": 2690619946
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_031",
+      "source": "神前暁",
+      "target": "Satoru Kousaki",
+      "status": "translated",
+      "source_hash": 417594703
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicComposer_032",
+      "source": "中川浩二",
+      "target": "Koji Nakagawa",
+      "status": "translated",
+      "source_hash": 173429409
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_001",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 622255277
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_002",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 933458755
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_003",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 2401178662
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_004",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 315108511
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_005",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 2859748346
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_006",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3099714580
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_007",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 8225649
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_008",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1478398759
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_009",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3768775746
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_010",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1359002454
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_011",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3921468467
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_012",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 4211700701
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_013",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1135940792
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_014",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3730975745
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_015",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1725844324
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_016",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1953227914
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_017",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3436676079
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_018",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 2494862265
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_019",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 738784476
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_020",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3750739125
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_021",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1731451856
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_022",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1971745854
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_023",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3443135323
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_024",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1357720546
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_025",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 3897642119
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_026",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 4209304425
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_027",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 1113097228
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_028",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 440112218
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_029",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 2726818623
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_030",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 321240107
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicRudy_033",
+      "source": "　",
+      "target": "　",
+      "status": "translated",
+      "source_hash": 26219461
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_001",
+      "source": "真崎エリカ",
+      "target": "Erika Masaki",
+      "status": "translated",
+      "source_hash": 236241962
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_002",
+      "source": "ミズノゲンキ",
+      "target": "Genki Mizuno",
+      "status": "translated",
+      "source_hash": 480340932
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_003",
+      "source": "安藤紗々",
+      "target": "Sasa Ando",
+      "status": "translated",
+      "source_hash": 2753367201
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_004",
+      "source": "森由里子",
+      "target": "Yuriko Mori",
+      "status": "translated",
+      "source_hash": 969552920
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_005",
+      "source": "松井洋平",
+      "target": "Yohei Matsui",
+      "status": "translated",
+      "source_hash": 2172015485
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_006",
+      "source": "只野菜摘",
+      "target": "Natsumi Tadano",
+      "status": "translated",
+      "source_hash": 2479094931
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_007",
+      "source": "中村恵",
+      "target": "Megumi Nakamura",
+      "status": "translated",
+      "source_hash": 729783286
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_008",
+      "source": "yura",
+      "target": "yura",
+      "status": "translated",
+      "source_hash": 1931250592
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_009",
+      "source": "yura",
+      "target": "yura",
+      "status": "translated",
+      "source_hash": 3416321221
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_010",
+      "source": "yura",
+      "target": "yura",
+      "status": "translated",
+      "source_hash": 2046993361
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_011",
+      "source": "モモキエイジ",
+      "target": "Momoki Age",
+      "status": "translated",
+      "source_hash": 3267282100
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_012",
+      "source": "モモキエイジ",
+      "target": "Momoki Age",
+      "status": "translated",
+      "source_hash": 3490409306
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_013",
+      "source": "藤本記子",
+      "target": "Noriko Fujimoto",
+      "status": "translated",
+      "source_hash": 1756826687
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_014",
+      "source": "marhy",
+      "target": "marhy",
+      "status": "translated",
+      "source_hash": 4116722822
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_015",
+      "source": "森由里子",
+      "target": "Yuriko Mori",
+      "status": "translated",
+      "source_hash": 1306285027
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_016",
+      "source": "森由里子",
+      "target": "Yuriko Mori",
+      "status": "translated",
+      "source_hash": 1600781325
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_017",
+      "source": "こだまさおり",
+      "target": "Saori Kodama",
+      "status": "translated",
+      "source_hash": 3889535848
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_018",
+      "source": "松井洋平",
+      "target": "Yohei Matsui",
+      "status": "translated",
+      "source_hash": 3216411454
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_019",
+      "source": "真崎エリカ",
+      "target": "Erika Masaki",
+      "status": "translated",
+      "source_hash": 118156379
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_020",
+      "source": "mft",
+      "target": "mft",
+      "status": "translated",
+      "source_hash": 4102923314
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_021",
+      "source": "yura",
+      "target": "yura",
+      "status": "translated",
+      "source_hash": 1278329687
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_022",
+      "source": "ササキトモコ",
+      "target": "Tomoko Sasaki",
+      "status": "translated",
+      "source_hash": 1585736889
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_023",
+      "source": "KOCHO",
+      "target": "KOCHO",
+      "status": "translated",
+      "source_hash": 3862432732
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_024",
+      "source": "MC TC",
+      "target": "MC TC",
+      "status": "translated",
+      "source_hash": 2079273829
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_025",
+      "source": "モモキエイジ",
+      "target": "Momoki Age",
+      "status": "translated",
+      "source_hash": 3277018112
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_026",
+      "source": "中村恵",
+      "target": "Megumi Nakamura",
+      "status": "translated",
+      "source_hash": 3521575918
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_027",
+      "source": "中村恵",
+      "target": "Megumi Nakamura",
+      "status": "translated",
+      "source_hash": 1767545995
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_028",
+      "source": "森由里子",
+      "target": "Yuriko Mori",
+      "status": "translated",
+      "source_hash": 825855197
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_029",
+      "source": "yura",
+      "target": "yura",
+      "status": "translated",
+      "source_hash": 2307255224
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_030",
+      "source": "yura",
+      "target": "yura",
+      "status": "translated",
+      "source_hash": 942122156
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_031",
+      "source": "森由里子",
+      "target": "Yuriko Mori",
+      "status": "translated",
+      "source_hash": 2157691849
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicSongWriter_032",
+      "source": "mft",
+      "target": "mft",
+      "status": "translated",
+      "source_hash": 2452515879
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicText_001",
+      "source": "超えてゆく合図さ……きらめく今流れだすよ！\r\nキミと駆け抜ける未来、輝きが溢れ出してもう止まらない！\r\nミラクルなセッションを奏でる王道アイドルポップス。",
+      "target": "The signal to break through… This sparkling moment begins to flow!\r\nRacing into the future with you, our brilliance overflows and can't be stopped!\r\nA classic idol pop number that plays out a miraculous session.",
+      "status": "translated",
+      "source_hash": 87540019
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicText_002",
+      "source": "夏のせいだねSay yeah ハジけ飛ぶほどBaby！\r\nアドレナリン全開で熱い夏をもっとアツく盛り上げろ！\r\nホットでシャウトな情熱をぶつけろ！　これぞ真夏のロックナンバー！",
+      "target": "Blame it on summer, say yeah—bursting with energy, baby!\r\nAdrenaline maxed out, let's turn this hot summer up even hotter!\r\nUnleash your fiery, shouting passion! A true midsummer rock anthem!",
+      "status": "translated",
+      "source_hash": 394424029
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicText_003",
+      "source": "アイシテ・シテ・シテと叫ぶ胸の中。\r\nいっそ出逢わなければこんなにも囚われずにいられたのに……。\r\n深い霧の向こう、愛と葛藤の茨となるミステリアスラブソング。",
+      "target": "Inside my chest, I cry out \"Love me, love me, love me!\"\r\nIf only we'd never met, I wouldn't be this ensnared…\r\nBeyond the deep mist lies a mysterious love song of passion and thorns.",
+      "status": "translated",
+      "source_hash": 2940078520
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicText_004",
+      "source": "届けたい さよならじゃなくて Yes!　ありがとう……。\r\nまた歌おう！　約束だよ！　離れたって心はひとつだから！\r\n夢を掲げて駆け抜けた仲間と共に歌う、感謝のグランドナンバー。",
+      "target": "I want to tell you—not goodbye, but \"Yes! Thank you…\"\r\nLet's sing again! It's a promise! Even apart, our hearts beat as one!\r\nA grand song of gratitude, sung with the friends who chased our dreams together.",
+      "status": "translated",
+      "source_hash": 854143233
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicText_005",
+      "source": "願いっていうにはありふれた　望みほど叶わない気がして……。\r\n違う景色の中にいても、夜と朝が重なるようにいつかはきっと──！\r\nすれ違っても、それでも何度でもまた出会える！　運命のユニゾン！",
+      "target": "The more ordinary the wish, the harder it seems to come true…\r\nEven under different skies, like night meeting morning, surely someday—!\r\nEven if our paths cross and part, we'll meet again and again! A unison of fate!",
+      "status": "translated",
+      "source_hash": 2320848484
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "MusicText_006",
+      "source": "宿命的に最高を更新していく生まれ変わり続ける。\r\nSecondなんていらない、一瞬だって逃さない、1stだけが欲しい。\r\n最高のワガママで最高の輝きを放つ、圧倒的カリスマソング！",
+      "target": "Destined to surpass our best, reborn again and again.\r\nNo need for Second, won't miss a single instant—only 1st will do.\r\nAn overwhelmingly charismatic track blazing with peak brilliance and bold pride!",
+      "status": "translated",
+      "source_hash": 2564880778
+    }
+  ]
+}

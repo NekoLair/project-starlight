@@ -1,0 +1,2353 @@
+{
+  "schema_version": 1,
+  "category": "commu_npc_cml_connectionnpc_1210",
+  "description": "Extracted from UE4 Commu DataTable CML_ConnectionNpc_1210 (261 rows).",
+  "entries": [
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0001",
+      "source": "（音無さんの言ってた『伝説のレッスンメニュー』、\nなんとしても教えてもらわないと……）",
+      "target": "(I have to find a way to learn that \"Legendary\nLesson Menu\" Otonashi-san mentioned…)",
+      "status": "translated",
+      "source_hash": 4122393599,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0002",
+      "source": "ようこそ！\nトレーナーの北江　輝也です",
+      "target": "Welcome!\nI'm Teruya Kitae, the trainer.",
+      "status": "translated",
+      "source_hash": 3947679585,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0003",
+      "source": "初めまして。プロジェクトルミナスの\nプロデューサーです。本日はよろしくお願いします",
+      "target": "Nice to meet you. I'm Project LUMINOUS's\nProducer. Thank you for making time today.",
+      "status": "translated",
+      "source_hash": 4221472016,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0004",
+      "source": "こちらこそ、よろしく。ルミナスのレッスンの件、\n高木社長からお聞きしていますよ",
+      "target": "The pleasure is mine. President Takagi\ntold me all about LUMINOUS's Lessons.",
+      "status": "translated",
+      "source_hash": 4270537067,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0005",
+      "source": "はい！　\n有名なトレーナーの方に相談できるなんて心強いです",
+      "target": "Yes! Having a renowned trainer\nto consult is so reassuring.",
+      "status": "translated",
+      "source_hash": 2957438198,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0006",
+      "source": "実はもうアイドルのトレーナーは\nやめちゃってたんですけどね……",
+      "target": "To be honest, I've already retired from training\nidols, though…",
+      "status": "translated",
+      "source_hash": 4164330319,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0007",
+      "source": "でも、高木社長からの依頼とくれば、\n断る事はできないですよ",
+      "target": "Still, when a request comes from\nPresident Takagi, I simply can't say no.",
+      "status": "translated",
+      "source_hash": 3718762857,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0008",
+      "source": "ありがとうございます！　では、早速なのですが、\nレッスンのメニューについて相談を……",
+      "target": "Thank you! Well then, if you don't mind my\nasking right away, about that Lesson menu…",
+      "status": "translated",
+      "source_hash": 3571596073,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0009",
+      "source": "急いては事を仕損じる。\nレッスンは日々の積み重ねが大切です　",
+      "target": "Haste makes waste. With Lessons, steady\ndaily effort is what matters most.",
+      "status": "translated",
+      "source_hash": 2476221055,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0010",
+      "source": "積み重ねが大切……。\nたしかに、そうですね……",
+      "target": "Steady daily effort…\nYou certainly have a point…",
+      "status": "translated",
+      "source_hash": 112932314,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0011",
+      "source": "そのための、アイドルにとって大切な\nレッスンの要素があります",
+      "target": "For that very reason, there are essential Lesson\nelements every idol needs.",
+      "status": "translated",
+      "source_hash": 3886356833,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0012",
+      "source": "まず、肺活量を高める呼吸筋、\nリズム感に重要な体幹、体型を維持する為の……",
+      "target": "First, respiratory muscles for lung capacity,\nthe core for rhythm, and to keep in shape…",
+      "status": "translated",
+      "source_hash": 3293603269,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0013",
+      "source": "そして、呼吸筋には、横隔膜、内肋間筋、外肋間筋、\n胸鎖乳突筋、前斜角筋、中斜角筋、後斜角筋……",
+      "target": "Respiratory muscles: diaphragm, intercostals,\nsternocleidomastoid, and all three scalenes…",
+      "status": "translated",
+      "source_hash": 1721784816,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0014",
+      "source": "は、はぁ……あの、北江さん？",
+      "target": "R-Right… Um, Kitae-san?",
+      "status": "translated",
+      "source_hash": 1666700191,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0015",
+      "source": "次に、体幹とは、胸郭と骨盤と背骨、\nその中の臓器とその周囲を取り巻く表層、深層の……",
+      "target": "Next, the core is the rib cage, pelvis, spine,\norgans, and surrounding superficial and deep…",
+      "status": "translated",
+      "source_hash": 1917329477,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0016",
+      "source": "（北江さんの話が止まらない。\nと、とにかく、早く本題を切り出さないと……）",
+      "target": "(Kitae-san won't stop talking. A-Anyway,\nI need to bring up the main topic soon…)",
+      "status": "translated",
+      "source_hash": 312784973,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0017",
+      "source": "あ、あの！\nそれで、レッスンメニューの内容なんですが……",
+      "target": "U-Um!\nAbout the details of that Lesson menu…",
+      "status": "translated",
+      "source_hash": 1919070520,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0018",
+      "source": "ああ、すいません、つい熱くなってしまって。\n僕が言いたかったのは基礎体力の事なんです！",
+      "target": "Ah, sorry—I got a little carried away. What I\nmeant to stress is basic physical conditioning!",
+      "status": "translated",
+      "source_hash": 1923700955,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0019",
+      "source": "ルミナスについて、高木社長より\n事前に資料をいただいていたのですが……",
+      "target": "President Takagi sent me some files on LUMINOUS\nahead of time, and…",
+      "status": "translated",
+      "source_hash": 557281182,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0020",
+      "source": "残念ながら、今の状態で僕のメニューを行った場合、\n身体に強い負担がかかってしまう恐れがあります",
+      "target": "Unfortunately, if they tried my menu as they\nare now, it could put too much strain on them.",
+      "status": "translated",
+      "source_hash": 2196685975,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0021",
+      "source": "え！？\nふ、負担ですか……",
+      "target": "Huh?!\nT-Too much strain…?",
+      "status": "translated",
+      "source_hash": 67981450,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0022",
+      "source": "はい。なので、今はあせることなく\n基本となるレッスンを積み重ねてください",
+      "target": "Yes. So for now, don't rush—just keep building\nup their fundamentals through regular Lessons.",
+      "status": "translated",
+      "source_hash": 3304300924,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0023",
+      "source": "今のルミナスにあわせた\n目安となる課題を出しておきますね",
+      "target": "I'll give you a target assignment tailored to\nwhere LUMINOUS is right now.",
+      "status": "translated",
+      "source_hash": 645521766,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0024",
+      "source": "助かります。\n本日はありがとうございました！",
+      "target": "That helps a lot.\nThank you very much for today!",
+      "status": "translated",
+      "source_hash": 2719036634,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_01_00_0025",
+      "source": "（基本の積み重ねか……。北江さんのメニューを\n行うには、もっと頑張らないといけないな……）",
+      "target": "(Building up the basics, huh… To tackle\nKitae-san's menu, we'll have to work harder…)",
+      "status": "translated",
+      "source_hash": 503181190,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0001",
+      "source": "（メンバーの基礎体力はそれなりについたと思う。\nそろそろ『伝説のレッスンメニュー』の話を……）",
+      "target": "(The members have built solid stamina by now.\nTime to bring up that \"Legendary Lesson Menu.\")",
+      "status": "translated",
+      "source_hash": 3910847937,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0002",
+      "source": "こんにちは、プロデューサーさん！\nプロジェクトルミナス、活躍してるようですね",
+      "target": "Hello, Producer-san! Project LUMINOUS\nseems to be doing great out there.",
+      "status": "translated",
+      "source_hash": 1148844036,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0003",
+      "source": "ご存知でしたか、ありがとうございます！",
+      "target": "You've been keeping up with us? Thank you!",
+      "status": "translated",
+      "source_hash": 2357546721,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0004",
+      "source": "もちろんですよ。それに、活動内容を拝見する限り、\nどうやら基本の積み重ねは順調なようですね",
+      "target": "Of course! From what I've seen of your work,\nyour steady focus on the basics is paying off.",
+      "status": "translated",
+      "source_hash": 3065517475,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0005",
+      "source": "これなら、基礎体力も上がっていそうだ。\n普段のレッスンにも、いい影響が出ているはずです！",
+      "target": "Their baseline stamina looks much stronger.\nIt's bound to be helping their daily Lessons!",
+      "status": "translated",
+      "source_hash": 2242981102,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0006",
+      "source": "本当ですか？　よかったです。\nそれでは、さっそくレッスンメニューの相談を……",
+      "target": "Really? That's a relief.\nThen, about that Lesson menu we discussed…",
+      "status": "translated",
+      "source_hash": 896867676,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0007",
+      "source": "……ただ、ＴＶで彼女たちを見た時、\nまだ基礎を鍛えた方がいいな、と思いました",
+      "target": "…However, watching them on TV, I felt they\nstill need to strengthen their foundation more.",
+      "status": "translated",
+      "source_hash": 2487057439,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0008",
+      "source": "え？　あの、それはつまり……？",
+      "target": "Huh? Um, does that mean…?",
+      "status": "translated",
+      "source_hash": 2678014415,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0009",
+      "source": "前にもお伝えしたように、僕が教えようとしている\nレッスンメニューは、とてもハードなんです",
+      "target": "As I mentioned before, the Lesson menu I\nintend to teach is extraordinarily grueling.",
+      "status": "translated",
+      "source_hash": 1902993355,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0010",
+      "source": "……残念ながら、彼女たちの現状では\nまだまだレッスンに耐えることができない",
+      "target": "…Unfortunately, as they are right now, they\nstill wouldn't be able to endure those Lessons.",
+      "status": "translated",
+      "source_hash": 4275433899,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0011",
+      "source": "だが、しかし！　きっと彼女たちなら、\nそれに耐え得る肉体に仕上げられると信じている！",
+      "target": "And yet—mark my words! I truly believe they can\nforge bodies strong enough to withstand it!",
+      "status": "translated",
+      "source_hash": 1045851686,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0012",
+      "source": "は、はぁ……",
+      "target": "I-I see…",
+      "status": "translated",
+      "source_hash": 2130191882,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0013",
+      "source": "だから！　この調子で引き続き頑張ってください！",
+      "target": "So! Keep up the great pace and push onward!",
+      "status": "translated",
+      "source_hash": 1216649827,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0014",
+      "source": "わ、分かりました！\nよろしくお願いします",
+      "target": "G-Got it!\nWe'll keep doing our best!",
+      "status": "translated",
+      "source_hash": 2619121898,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_02_00_0015",
+      "source": "（『伝説のレッスンメニュー』か……。\n一体どんなものなんだ……？）",
+      "target": "(The \"Legendary Lesson Menu,\" huh…\nJust what on earth is in it…?)",
+      "status": "translated",
+      "source_hash": 3428756719,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0001",
+      "source": "（レッスンを積み重ねることで、体力はついて\nきた。『伝説のレッスンメニュー』の話を……）",
+      "target": "(All those Lessons really built their stamina.\nLet's ask about the \"Legendary Lesson Menu\"…)",
+      "status": "translated",
+      "source_hash": 3036522356,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0002",
+      "source": "こんにちは！　プロデューサーさん！\nルミナスの活躍、僕も知ってますよ！",
+      "target": "Hello, Producer-san!\nI've been hearing all about LUMINOUS's success!",
+      "status": "translated",
+      "source_hash": 1303364261,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0003",
+      "source": "ありがとうございます！\nでは、伝説のレッスンメニューの相談を……",
+      "target": "Thank you!\nSo, about that Legendary Lesson Menu…",
+      "status": "translated",
+      "source_hash": 2025498757,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0004",
+      "source": "まあまあ、そんなに急がないでください。\nなにごとも、一歩一歩が大事なのですから",
+      "target": "Now, now, no need to rush. With anything\nin life, taking it step by step is key.",
+      "status": "translated",
+      "source_hash": 1795883401,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0005",
+      "source": "は、はい……",
+      "target": "Y-Yes…",
+      "status": "translated",
+      "source_hash": 3864744218,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0006",
+      "source": "これからは、ひとりひとりの\n身体の状態を把握していることが重要です",
+      "target": "From here on out, it's vital that you understand\neach individual idol's physical condition.",
+      "status": "translated",
+      "source_hash": 4056232504,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0007",
+      "source": "なるほど。ルミナスの子たちの身体能力のデータ\nでしたら最新のものを用意してありますよ",
+      "target": "I see. If it's fitness data for the LUMINOUS\ngirls, I actually brought the latest numbers.",
+      "status": "translated",
+      "source_hash": 3053861031,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0008",
+      "source": "それは、僕が知りたい全てではないと思います。\nと言っても、分からないですよね",
+      "target": "I doubt numbers alone tell me all I need to\nknow. Then again, just saying that is unclear.",
+      "status": "translated",
+      "source_hash": 3854130150,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0009",
+      "source": "プロデューサーさん、\nとりあえず、こちらに来てください",
+      "target": "Producer-san,\ncome over here for a moment.",
+      "status": "translated",
+      "source_hash": 1428822581,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0010",
+      "source": "分かりました。\n……このままで大丈夫ですか？",
+      "target": "Sure.\n…Am I fine like this?",
+      "status": "translated",
+      "source_hash": 4042202801,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0011",
+      "source": "大丈夫です。では、いきます。……例えば、\nこのストレッチひとつで見えてくるものがあります",
+      "target": "You're fine. Here we go… For example, there's\na lot you can tell just from one stretch.",
+      "status": "translated",
+      "source_hash": 403275514,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0012",
+      "source": "骨も筋肉も、体は全て繋がっています。\n数字だけでは見えないものもあるんです！",
+      "target": "Bones, muscles—everything in the body connects.\nSome things just can't be seen on a spreadsheet!",
+      "status": "translated",
+      "source_hash": 1064313543,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0013",
+      "source": "くっ……き、きつい……",
+      "target": "Guh… Th-This is rough…!",
+      "status": "translated",
+      "source_hash": 2763819385,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0014",
+      "source": "うーん……思った以上に身体が硬いですね。\nもう少し頑張れませんか？",
+      "target": "Hmm… You're even stiffer than I expected.\nCan you push just a little bit further?",
+      "status": "translated",
+      "source_hash": 1281713356,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0015",
+      "source": "え？　ちょ、ちょっと……くっ！　\nす、すみません……！　こ、これ以上は……",
+      "target": "Huh? W-Wait… Ngh!\nS-Sorry…! I-I can't go any further…!",
+      "status": "translated",
+      "source_hash": 2099052646,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0016",
+      "source": "はぁ……はぁ……",
+      "target": "*Pant… pant…*",
+      "status": "translated",
+      "source_hash": 733792017,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0017",
+      "source": "身体能力は、鍛えるだけでは伸びません。\nいい状態を積み重ねながら伸びていくのです",
+      "target": "Physical ability doesn't grow from training\nalone. It grows by keeping good condition.",
+      "status": "translated",
+      "source_hash": 3658619958,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0018",
+      "source": "僕のストレッチを教えましょう。\nレッスンの積み重ね、頑張ってください",
+      "target": "Let me teach you my stretching routine.\nKeep building up those Lessons, day by day!",
+      "status": "translated",
+      "source_hash": 3158926703,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0019",
+      "source": "今回も、課題を出しておきますね！",
+      "target": "I'll leave you with a new\nassignment this time, too!",
+      "status": "translated",
+      "source_hash": 3899145498,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0020",
+      "source": "……あ、ありがとう……ございます……",
+      "target": "…Th-Thank you… very much…",
+      "status": "translated",
+      "source_hash": 340217763,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_03_00_0021",
+      "source": "（ま、まさか自分が体を動かすとは……。だけど、\nこれでみんなのレッスンの効率があがりそうだ……）",
+      "target": "(I-I never thought I'd work out myself… Still,\nthis should make everyone's Lessons better…)",
+      "status": "translated",
+      "source_hash": 1689087457,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0001",
+      "source": "（北江さんに出されていた課題もクリアした。\nそれに、これならきっと……）",
+      "target": "(I cleared the assignment Kitae-san gave me.\nAnd with these results, surely…)",
+      "status": "translated",
+      "source_hash": 2310005988,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0002",
+      "source": "ああ、お待ちしていました、プロデューサーさん。\nいかがですかルミナスの子たちは？",
+      "target": "Ah, I've been waiting for you, Producer-san.\nHow are the girls of LUMINOUS doing?",
+      "status": "translated",
+      "source_hash": 351698506,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0003",
+      "source": "こちら、ルミナスのメンバー全員の測定資料を\n持ってきました。……身体能力の数値が伸びてます",
+      "target": "Here—I brought the latest measurements for\nLUMINOUS. Their fitness scores are all rising.",
+      "status": "translated",
+      "source_hash": 3264673759,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0004",
+      "source": "北江さんに教えていただいた、\nストレッチの効果が出てると思うんです！",
+      "target": "I'm sure it's thanks to the stretches\nyou taught us, Kitae-san!",
+      "status": "translated",
+      "source_hash": 3784407954,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0005",
+      "source": "どれどれ、ちょっと拝見……",
+      "target": "Let's see here, let me take a look…",
+      "status": "translated",
+      "source_hash": 2537161564,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0006",
+      "source": "うん、なかなかいいデータだ！\nあなたの指導ぶりが良くわかります！",
+      "target": "Mmm, this is impressive data!\nI can tell how well you've been guiding them!",
+      "status": "translated",
+      "source_hash": 4011489860,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0007",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0008",
+      "source": "これなら、普段のレッスンへの効果も\nさらに出てくると思いますよ！",
+      "target": "At this rate, you'll see an even greater boost\nto their everyday Lessons as well!",
+      "status": "translated",
+      "source_hash": 2127320520,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0009",
+      "source": "今は継続して、レッスンを積み重ねてください",
+      "target": "For now, keep at it and stay\nconsistent with Lessons.",
+      "status": "translated",
+      "source_hash": 3306838384,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0010",
+      "source": "分かりました。\n引き続き、よろしくお願いします！",
+      "target": "Understood.\nThank you for your continued support!",
+      "status": "translated",
+      "source_hash": 3221838076,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0011",
+      "source": "ええ、こちらこそ！\n最高のユニットにしていきましょう！",
+      "target": "Yes, likewise!\nLet's make them the greatest unit out there!",
+      "status": "translated",
+      "source_hash": 209144637,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_04_00_0012",
+      "source": "（北江さんも認めてくれた。また一歩前進だ……）",
+      "target": "(Even Kitae-san gave us his stamp of approval.\nAnother step forward…)",
+      "status": "translated",
+      "source_hash": 1995622091,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0001",
+      "source": "（みんなの基礎体力はかなりついたはずだ。\n何としても『伝説のレッスンメニュー』を聞きたい）",
+      "target": "(Everyone's stamina must be way higher by now.\nI really want that \"Legendary Lesson Menu.\")",
+      "status": "translated",
+      "source_hash": 2389723061,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0002",
+      "source": "こんにちは！　プロデューサーさん！\nルミナス、ますます活躍してますね！",
+      "target": "Hello, Producer-san!\nLUMINOUS is shining brighter than ever!",
+      "status": "translated",
+      "source_hash": 541484755,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0003",
+      "source": "ありがとうございます！\nでは、そろそろレッスンメニューの相談を……",
+      "target": "Thank you! So, could we finally\ntalk about that Lesson menu…?",
+      "status": "translated",
+      "source_hash": 2928039325,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0004",
+      "source": "まあまあ、そんなに急がないでください。\nなにごとも、一歩一歩が大事なのですから",
+      "target": "Now, now, no need to rush. With anything\nin life, taking it step by step is key.",
+      "status": "translated",
+      "source_hash": 1795883401,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0005",
+      "source": "今日は、プロデューサーさん\n向けのトレーニング方法を考えてきました！",
+      "target": "Today, I came up with a training method\ndesigned specifically for you, Producer-san!",
+      "status": "translated",
+      "source_hash": 972679323,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0006",
+      "source": "え、俺の、ですか？\n……あの、どうしてでしょうか？",
+      "target": "Huh? For me?\n…Um, why is that?",
+      "status": "translated",
+      "source_hash": 717158064,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0007",
+      "source": "まずは、プロデューサーであるあなたに\nトレーニングの大切さを理解してもらいたいので！",
+      "target": "First, as their Producer, I want you to truly\nunderstand the importance of training!",
+      "status": "translated",
+      "source_hash": 3801886572,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0008",
+      "source": "アイドルのレッスンを見るのではなく、\n体で知っていて欲しいのです",
+      "target": "Don't just watch your idols' Lessons—\nI want you to feel them in your own body.",
+      "status": "translated",
+      "source_hash": 961703241,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0009",
+      "source": "習うより慣れろですよ！\nさあ、こちらへどうぞ！",
+      "target": "Experience is the best teacher!\nCome on, right this way!",
+      "status": "translated",
+      "source_hash": 2549607328,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0010",
+      "source": "はい、その体勢のまま、左足を上げて１５秒！\n１、２、３、４……",
+      "target": "Okay, hold that pose and lift your left leg for\n15 seconds! One, two, three, four…",
+      "status": "translated",
+      "source_hash": 895209561,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0011",
+      "source": "５……６…………き、きつい……",
+      "target": "Five… six… Ngh, this is brutal…",
+      "status": "translated",
+      "source_hash": 1925983676,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0012",
+      "source": "はい、終了！　今日はここまで！\nお疲れさまでした！！",
+      "target": "And time! That's all for today!\nGreat work!!",
+      "status": "translated",
+      "source_hash": 1477586891,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0013",
+      "source": "どんなにいいといわれているトレーニングでも、\n実施するかどうかは指導者の判断次第です",
+      "target": "No matter how praised a workout is, it's up to\nthe coach's judgment whether to actually use it.",
+      "status": "translated",
+      "source_hash": 2030783898,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0014",
+      "source": "ですから、何をしているのかを、\nあなたが分かっているかどうかが、とても大切です",
+      "target": "That's why it's crucial that you personally\nunderstand what each exercise is actually doing.",
+      "status": "translated",
+      "source_hash": 4122270266,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0015",
+      "source": "僕のトレーニングのヒントを教えましょう。\nレッスンの積み重ね、頑張ってください",
+      "target": "I'll share some of my training tips with you.\nKeep building up those Lessons!",
+      "status": "translated",
+      "source_hash": 3088905101,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0016",
+      "source": "今回も、課題を出しておきますね！",
+      "target": "I'll leave you with a new\nassignment this time, too!",
+      "status": "translated",
+      "source_hash": 3899145498,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0017",
+      "source": "はぁ……はぁ……わ、分かりました……。\nあ、ありがとうございます……",
+      "target": "*Pant… pant…* U-Understood…\nTh-Thank you…",
+      "status": "translated",
+      "source_hash": 2615194057,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_05_00_0018",
+      "source": "（効果がありそうなヒントがあったけど、\n明日は全身筋肉痛だな……）",
+      "target": "(Those tips seem really effective, but my\nwhole body is going to be sore tomorrow…)",
+      "status": "translated",
+      "source_hash": 448211180,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0001",
+      "source": "（自分が実践したトレーニングのヒントを\nアイドルたちのレッスンに取り入れたことで）",
+      "target": "(By incorporating the training tips I\npracticed myself into the idols' Lessons…)",
+      "status": "translated",
+      "source_hash": 4013220577,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0002",
+      "source": "（みんなの成長がさらに感じられるようになった。\n今日はその報告をしに、北江さんに会いに来ている）",
+      "target": "(I can really feel everyone growing even more.\nToday, I'm meeting Kitae-san to report back.)",
+      "status": "translated",
+      "source_hash": 1416123169,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0003",
+      "source": "こんにちは！　プロデューサーさん！\nどうですか、ルミナスのみなさんの調子は？",
+      "target": "Hello, Producer-san!\nHow is everyone in LUMINOUS doing?",
+      "status": "translated",
+      "source_hash": 3102334675,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0004",
+      "source": "教えていただいたトレーニングのヒント、\nさっそく取り入れてみました",
+      "target": "I put the training tips you taught me\nto use right away.",
+      "status": "translated",
+      "source_hash": 3331148140,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0005",
+      "source": "そのおかげでしょうか。ひとりひとりの\nポテンシャルが底上げされたように思えます",
+      "target": "Maybe because of that, it feels like every\nsingle member's baseline potential has risen.",
+      "status": "translated",
+      "source_hash": 1539873080,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0006",
+      "source": "あ！　それは僕にとって最高に嬉しい言葉です！\n先天的な部分の底上げってなかなか難しいんですよ！",
+      "target": "Ah! That's the best thing I could possibly hear!\nRaising natural baseline potential is no joke!",
+      "status": "translated",
+      "source_hash": 3778381512,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0007",
+      "source": "でも、あまり無理はさせない形でお願いしますね。\n身体を壊したんじゃ元も子もないですから",
+      "target": "Just be sure not to push them too hard, okay?\nIt's all for nothing if they injure themselves.",
+      "status": "translated",
+      "source_hash": 2318710578,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0008",
+      "source": "もちろんです！\n無理をしないよう、しっかり心掛けています",
+      "target": "Of course!\nI'm careful to make sure nobody overdoes it.",
+      "status": "translated",
+      "source_hash": 1429671044,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0009",
+      "source": "それは良かった。報告を聞いた限り、\nみんなのレッスン効率も上がったように思えますね",
+      "target": "Glad to hear it. From your report, it sounds\nlike everyone's Lesson efficiency went up, too.",
+      "status": "translated",
+      "source_hash": 2859939918,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0010",
+      "source": "ありがとうございます！　それで、出来れば他の\nトレーニングのヒントも教えていただきたいな、と",
+      "target": "Thank you! And if possible, I'd love to learn\nmore of your training tips as well.",
+      "status": "translated",
+      "source_hash": 2076545681,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0011",
+      "source": "ヒントですか……。あうかあわないかを判断するのは\nプロデューサーさん次第です",
+      "target": "More tips, huh… Whether they suit your idols\nor not is up to you to judge, Producer-san.",
+      "status": "translated",
+      "source_hash": 3843141075,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0012",
+      "source": "つまり、それだけの覚悟はできてる、と？",
+      "target": "In other words, you're prepared to take that on?",
+      "status": "translated",
+      "source_hash": 162023843,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0013",
+      "source": "か、覚悟ですか……。\nはい！　大丈夫です！！",
+      "target": "P-Prepared…?\nYes! I'm ready!!",
+      "status": "translated",
+      "source_hash": 2787506510,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0014",
+      "source": "では、行きますよ！",
+      "target": "All right then, here we go!",
+      "status": "translated",
+      "source_hash": 1718070958,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0015",
+      "source": "ベキベキベキッ！　ミシミシミシッ！",
+      "target": "*Crack! Crunch! Creaaak!*",
+      "status": "translated",
+      "source_hash": 3921845941
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0016",
+      "source": "い、イタタタ……。き、北江さん、\nちょっと止めて……止めてくださいっ！",
+      "target": "O-Ow-ow-ow…! K-Kitae-san,\nwait, stop—please stop!",
+      "status": "translated",
+      "source_hash": 4145921140,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0017",
+      "source": "まだまだ、これからですよ！\nもう少し、負荷かけますからね！",
+      "target": "We're just getting started!\nI'm going to add a little more resistance now!",
+      "status": "translated",
+      "source_hash": 343488605,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0018",
+      "source": "ちょっと待って……う、うわぁぁぁ……！！",
+      "target": "Hold on—W-Waaaah…!!",
+      "status": "translated",
+      "source_hash": 2305995764,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_06_00_0019",
+      "source": "（新たなトレーニングのヒントは伝授されたけど……\nその代償は大きかったように思う。いてて……）",
+      "target": "(He passed down some new training tips, sure…\nbut the price I paid feels steep. Ouch…)",
+      "status": "translated",
+      "source_hash": 67349686,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0001",
+      "source": "（さて、もうそろそろ『伝説のレッスンメニュー』\nについて、話を聞かせてもらおう……）",
+      "target": "(All right, surely it's time he told me about\nthe \"Legendary Lesson Menu\"…)",
+      "status": "translated",
+      "source_hash": 3052817315,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0002",
+      "source": "お疲れ様です！　ルミナスの活躍、見てますよ！",
+      "target": "Good work today! I've been\nwatching LUMINOUS shine!",
+      "status": "translated",
+      "source_hash": 2396221661,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0003",
+      "source": "ありがとうございます！\nみんな、楽しんでやっています",
+      "target": "Thank you!\nEveryone's really enjoying themselves.",
+      "status": "translated",
+      "source_hash": 142985989,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0004",
+      "source": "俺も北江さんのヒントがどんどん分かってきて、\n次は『伝説のレッスンメニュー』じゃないかと！",
+      "target": "I'm grasping your tips better, Kitae-san, so I\nfigured the \"Legendary Lesson Menu\" was next!",
+      "status": "translated",
+      "source_hash": 508007224,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0005",
+      "source": "なるほど……。\nじゃあ、今日もトレーニングやってみましょうか？",
+      "target": "I see…\nThen shall we try some training today as well?",
+      "status": "translated",
+      "source_hash": 952226488,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0006",
+      "source": "い、いや、俺のトレーニングはいいので……",
+      "target": "N-No, I think I'll pass on\ntraining myself today…",
+      "status": "translated",
+      "source_hash": 442259286,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0007",
+      "source": "さあさあ、遠慮はいりません！\nどうぞこちらへ！",
+      "target": "Come now, no need to be shy!\nStep right over here!",
+      "status": "translated",
+      "source_hash": 213601048,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0008",
+      "source": "ちょっ、ちょっと……",
+      "target": "W-Wait a second…!",
+      "status": "translated",
+      "source_hash": 1353722525,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0009",
+      "source": "（北江さんに強引に連行された俺は、\n前回のトレーニングと同じメニューを消化した）",
+      "target": "(Dragged along by Kitae-san, I ended up going\nthrough the exact same workout as last time.)",
+      "status": "translated",
+      "source_hash": 3013039762,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0010",
+      "source": "ん……。この体の重さは……\nこの前と何か違うような……",
+      "target": "Ugh… My body feels so heavy…\nSomething feels different from last time…",
+      "status": "translated",
+      "source_hash": 256869726,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0011",
+      "source": "そうですよね。予想通りです！",
+      "target": "Thought so. Just as I predicted!",
+      "status": "translated",
+      "source_hash": 1928942268,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0012",
+      "source": "え？　ど、どういう意味でしょうか？",
+      "target": "Huh? Wh-What do you mean?",
+      "status": "translated",
+      "source_hash": 3031831861,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0013",
+      "source": "上手くいっていると思っている時ほど、\n知らぬまに無茶をしてたりするんです。その結果……",
+      "target": "When things seem to go well, it's easy to\noverdo it without noticing. And as a result…",
+      "status": "translated",
+      "source_hash": 4091275134,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0014",
+      "source": "プロデューサーさんは、自身の状態を把握できて\nなかった。だから、必要以上に疲れたんですよ！",
+      "target": "You weren't tracking your own condition,\nProducer-san. That's why it wore you out!",
+      "status": "translated",
+      "source_hash": 1120231111,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0015",
+      "source": "そんなことじゃ、\nみんなまで、無茶させてしまうかもしれない……",
+      "target": "If I'm that careless, I might end up pushing\neveryone else too hard without realizing it…",
+      "status": "translated",
+      "source_hash": 2531233040,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0016",
+      "source": "そうですね。こんな時こそ、急がないでください。\nなにごとも、一歩一歩が大事なのです",
+      "target": "Exactly. Moments like this, you mustn't rush.\nWith everything, taking it step by step is key.",
+      "status": "translated",
+      "source_hash": 1831109958,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0017",
+      "source": "冷静に自身と向き合い、\nしっかりとアイドルの体調に気を配っていく……",
+      "target": "Check in with yourself calmly, and keep a\nclose eye on each idol's physical condition…",
+      "status": "translated",
+      "source_hash": 1426155435,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0018",
+      "source": "その辺りを意識してきちんと指導してあげれば、\nみなさんもっと成長すると思いますよ！",
+      "target": "If you keep that in mind and guide them\nproperly, I know they'll grow even further!",
+      "status": "translated",
+      "source_hash": 3501090625,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0019",
+      "source": "……北江さん。\nあの、ありがとうございました！",
+      "target": "…Kitae-san.\nThank you so much!",
+      "status": "translated",
+      "source_hash": 703953470,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0020",
+      "source": "良かった。それと、あなたのトレーニング状況を\nまとめたノートを渡しておきます",
+      "target": "I'm glad. Also, here's a notebook where\nI've logged your training progress so far.",
+      "status": "translated",
+      "source_hash": 1093118149,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0021",
+      "source": "また、課題を出しておきます。\n日々の積み重ね、頑張ってください！",
+      "target": "I'll give you another assignment.\nKeep up the steady daily effort!",
+      "status": "translated",
+      "source_hash": 3921339406,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0022",
+      "source": "（今日は、改めて大切なことを学べた……）",
+      "target": "(Today reminded me of\nsomething truly important…)",
+      "status": "translated",
+      "source_hash": 3988213090,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_07_00_0023",
+      "source": "（これからは、ひとりひとりの体調も管理しつつ、\nレッスンを指導していかないと！）",
+      "target": "(From now on, I need to watch over each girl's\nhealth while guiding their Lessons!)",
+      "status": "translated",
+      "source_hash": 3106575328,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0001",
+      "source": "（アイドルの体調をより意識したレッスンが\n功を奏し、アイドルたちはさらに成長した……）",
+      "target": "(Tailoring Lessons to each idol's condition paid\noff, and the girls have grown even more…)",
+      "status": "translated",
+      "source_hash": 1323759829,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0002",
+      "source": "やあ、プロデューサーさん！\nどうですか、その後は？",
+      "target": "Hey there, Producer-san!\nHow have things been since last time?",
+      "status": "translated",
+      "source_hash": 2369783283,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0003",
+      "source": "はい！　最近は、前以上にアイドルたちの調子を\n見つつ、指導するよう心掛けています",
+      "target": "Great! Lately I've been watching each idol's\ncondition even closer as I coach them.",
+      "status": "translated",
+      "source_hash": 175248550,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0004",
+      "source": "いいですね！　無理させると、\nかえって効率が悪くなったりしますからね",
+      "target": "Wonderful! Pushing too hard actually ends up\nhurting efficiency in the long run, after all.",
+      "status": "translated",
+      "source_hash": 1443614756,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0005",
+      "source": "ちゃんと効果が出てるって事は、\n指導がうまくいっているって事ですよ",
+      "target": "Seeing real results means your coaching\nis hitting the mark.",
+      "status": "translated",
+      "source_hash": 3712556444,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0006",
+      "source": "さらにレッスンの効果は上がっているはず！\n僕が保証します！！",
+      "target": "Their Lesson gains should be rising\neven faster now! I guarantee it!!",
+      "status": "translated",
+      "source_hash": 2713702733,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0007",
+      "source": "これも、北江さんのおかげです。\nありがとうございます！",
+      "target": "We owe it all to you, Kitae-san.\nThank you so much!",
+      "status": "translated",
+      "source_hash": 3746338545,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0008",
+      "source": "それでは、今日はこの辺で失礼……",
+      "target": "Well then, I should be getting back for today…",
+      "status": "translated",
+      "source_hash": 3260718353,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0009",
+      "source": "ガシッ！",
+      "target": "*Grip!*",
+      "status": "translated",
+      "source_hash": 3197035196
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0010",
+      "source": "……あ、あの、北江さん？\n肩を鷲掴みなんかして、どうしたんですか……",
+      "target": "…U-Um, Kitae-san? Why are you clamping\ndown on my shoulder like that…?",
+      "status": "translated",
+      "source_hash": 4232096110,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0011",
+      "source": "ルミナスは基礎体力も上がってきている。\nなにより……プロデューサーさん……！",
+      "target": "LUMINOUS's baseline stamina is climbing nicely.\nAnd above all… Producer-san…!",
+      "status": "translated",
+      "source_hash": 2822785279,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0012",
+      "source": "え、あ、あの……ちょっと……！？",
+      "target": "Eh, u-um… Hold on…?!",
+      "status": "translated",
+      "source_hash": 1564586475,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0013",
+      "source": "よくここまで、積み重ねてきました。\n少しは僕も役にたったようです",
+      "target": "You've built things up so well to get this far.\nI'm glad I could be of some help.",
+      "status": "translated",
+      "source_hash": 943230119,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0014",
+      "source": "トレーニングのヒントの追加をお伝えします。\n『伝説のレッスンメニュー』も、もうすぐでしょう！",
+      "target": "I've got more training tips to share with you.\nThe \"Legendary Lesson Menu\" isn't far off now!",
+      "status": "translated",
+      "source_hash": 854016219,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0015",
+      "source": "ガシッ！",
+      "target": "*Grip!*",
+      "status": "translated",
+      "source_hash": 3197035196
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0016",
+      "source": "（これが……声にならない声ってヤツか……）",
+      "target": "(So this is what they mean\nby a silent scream…)",
+      "status": "translated",
+      "source_hash": 2889979834,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0017",
+      "source": "あ、ありが……とう……ござい……ました……",
+      "target": "Th-Thank… you… so… much…",
+      "status": "translated",
+      "source_hash": 4153379767,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_08_00_0018",
+      "source": "（新たなトレーニングのヒントがもらえた……。\n鷲掴みしてきた力、いつも以上に強かったな……）",
+      "target": "(I got some new training tips out of it… Man,\nhis grip was even stronger than usual today…)",
+      "status": "translated",
+      "source_hash": 3844368684,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0001",
+      "source": "（今日こそは、『伝説のレッスンメニュー』の\n内容を教えてもらうぞ！）",
+      "target": "(Today's the day I finally find out what's in\nthe \"Legendary Lesson Menu\"!)",
+      "status": "translated",
+      "source_hash": 1045320678,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0002",
+      "source": "お待たせしました、プロデューサーさん！\nどうぞ、こちらへ！",
+      "target": "Sorry to keep you waiting, Producer-san!\nRight this way, please!",
+      "status": "translated",
+      "source_hash": 1488099027,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0003",
+      "source": "体調はバッチリです！　それで、今日は\nどんなことを体験させてもらえるんでしょうか？　",
+      "target": "I'm in top shape today! So, what training\nare you going to put me through this time?",
+      "status": "translated",
+      "source_hash": 2695543260,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0004",
+      "source": "最近、ルミナスのみなさんの調子はどうですか？\nレッスンの様子なども、お聞かせください！",
+      "target": "How has everyone in LUMINOUS been doing lately?\nTell me how their Lessons have been going, too!",
+      "status": "translated",
+      "source_hash": 938570447,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0005",
+      "source": "そうですね……。アイドルひとりひとりの\n調子をしっかり見るようにしています",
+      "target": "Let's see… I've been making sure to check\nclosely on each idol's individual condition.",
+      "status": "translated",
+      "source_hash": 4197651899,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0006",
+      "source": "レッスンはその日のコンディション、声の調子や\n体の動きのキレなどを意識して取り組んでいます",
+      "target": "During Lessons, we adjust to their daily form—\ntheir vocal tone, how sharp their moves are…",
+      "status": "translated",
+      "source_hash": 2003640653,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0007",
+      "source": "ああ、こちらが日々の状況をまとめたノートです",
+      "target": "Oh, and here's the notebook where\nI log their daily progress.",
+      "status": "translated",
+      "source_hash": 246070062,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0008",
+      "source": "ちょっと拝見しますね。どれどれ？\n……………なるほど",
+      "target": "Allow me to take a look. Let's see here…\n…I see.",
+      "status": "translated",
+      "source_hash": 228603401,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0009",
+      "source": "あの、それで今日はどんなトレーニング方法を\n教えていただけるのでしょうか？",
+      "target": "Um, so what kind of training method\nare you going to teach me today?",
+      "status": "translated",
+      "source_hash": 1854862621,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0010",
+      "source": "……いえ、\n今日はこのノートを見せてもらうだけで充分です！",
+      "target": "…No, today, just seeing this notebook\nis more than enough!",
+      "status": "translated",
+      "source_hash": 1814733101,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0011",
+      "source": "あの、何か新しいトレーニング方法などは……？",
+      "target": "Wait—there aren't any new\ntraining routines today…?",
+      "status": "translated",
+      "source_hash": 242823776,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0012",
+      "source": "特にありません。今回は、プロデューサーさんが\n考えたやり方でレッスンを行ってみてください！",
+      "target": "Nothing special. This time, try running Lessons\nwith your own approach, Producer-san!",
+      "status": "translated",
+      "source_hash": 1593412484,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0013",
+      "source": "日々を積み重ねる大切さを身につけています。\nそれを実践するのみです",
+      "target": "You've mastered the value of steady effort.\nAll that's left is putting it into practice.",
+      "status": "translated",
+      "source_hash": 2251530570,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0014",
+      "source": "ただし……。\n課題は、出しておきます",
+      "target": "However…\nI will leave you with one assignment.",
+      "status": "translated",
+      "source_hash": 3062471388,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0015",
+      "source": "それが出来たあかつきには、\n『伝説のレッスンメニュー』をお教えしましょう",
+      "target": "Once you've accomplished that, I will tell you\nall about the \"Legendary Lesson Menu.\"",
+      "status": "translated",
+      "source_hash": 3432196233,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0016",
+      "source": "えっ、本当ですか！",
+      "target": "Huh?! Really?!",
+      "status": "translated",
+      "source_hash": 2113123525,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0017",
+      "source": "はい、\n僕も次の報告を楽しみにしていますね！",
+      "target": "Yes!\nI'm looking forward to your next report!",
+      "status": "translated",
+      "source_hash": 4088348367,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0018",
+      "source": "わ、分かりました！　頑張ります！",
+      "target": "G-Got it! I'll give it my all!",
+      "status": "translated",
+      "source_hash": 1963369027,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0019",
+      "source": "（いつものような筋肉痛を覚悟してきたけど、\n何か拍子抜けしたような、ホッとしたような……）",
+      "target": "(I came braced for sore muscles, so I feel a\nbit let down—and relieved—at the same time…)",
+      "status": "translated",
+      "source_hash": 1508055548,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_09_00_0020",
+      "source": "（自分で考えたやり方、か。\n今までのことを踏まえて、考えてみるとするか……）",
+      "target": "(My own approach, huh… Let's review\neverything I've learned and plan it out.)",
+      "status": "translated",
+      "source_hash": 1582814291,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0001",
+      "source": "お待ちしてました、プロデューサーさん！\nそれで、その後の経過はいかがですか？",
+      "target": "I've been waiting for you, Producer-san!\nSo, how have things progressed since then?",
+      "status": "translated",
+      "source_hash": 3179659956,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0002",
+      "source": "は、はい。\nこのノートにまとめています",
+      "target": "Y-Yes.\nI recorded everything in this notebook.",
+      "status": "translated",
+      "source_hash": 2852555945,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0003",
+      "source": "どれどれ……？\n…………ふむ…………見事ですね……",
+      "target": "Let's have a look…\n…Hmm… Splendid work…",
+      "status": "translated",
+      "source_hash": 4082832951,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0004",
+      "source": "あ、あの、北江さん！",
+      "target": "U-Um, Kitae-san!",
+      "status": "translated",
+      "source_hash": 2977824336,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0005",
+      "source": "はい、なんでしょう？",
+      "target": "Yes, what is it?",
+      "status": "translated",
+      "source_hash": 3089940958,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0006",
+      "source": "課題はクリアしたと思います！",
+      "target": "I believe I've cleared the assignment!",
+      "status": "translated",
+      "source_hash": 1862176601,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0007",
+      "source": "『伝説のレッスンメニュー』を\n教えていただけませんか？",
+      "target": "Would you please tell me about\nthe \"Legendary Lesson Menu\" now?",
+      "status": "translated",
+      "source_hash": 282022521,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0008",
+      "source": "そうですね。そういう約束でした。僕もこのノートを\n見て、お話する時がきたと思いました",
+      "target": "Yes, that was our promise. After reading this\nnotebook, I knew the time had come to tell you.",
+      "status": "translated",
+      "source_hash": 3246911019,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0009",
+      "source": "伝説のレッスンメニュー……",
+      "target": "The Legendary Lesson Menu…",
+      "status": "translated",
+      "source_hash": 1971770765,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0010",
+      "source": "……実は、そんなものはありません",
+      "target": "…Truth be told, no such thing exists.",
+      "status": "translated",
+      "source_hash": 835763075,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0011",
+      "source": "……え？",
+      "target": "…Huh?",
+      "status": "translated",
+      "source_hash": 3048839603,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0012",
+      "source": "よく聞かれるのですが、周りの人が、\n勝手に存在すると思い込んでいるだけなんです",
+      "target": "People ask me about it all the time, but it's\njust a rumor others built up in their own heads.",
+      "status": "translated",
+      "source_hash": 1242329756,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0013",
+      "source": "そんな……\n思い込みだなんて……",
+      "target": "No way…\nIt was just a rumor…?",
+      "status": "translated",
+      "source_hash": 4102796803,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0014",
+      "source": "万能のレッスンメニューなんてありません。\nそれはプロデューサー自身が体験済みでしょう",
+      "target": "There's no one-size-fits-all Lesson menu. You\nexperienced that yourself, didn't you, Producer?",
+      "status": "translated",
+      "source_hash": 1940550678,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0015",
+      "source": "ひとりひとりに向き合ってこそ、良いレッスンが\n行えるんです。あなたは充分できていますよ！",
+      "target": "Only by truly facing each idol can you run\ngreat Lessons. You're already doing wonderfully!",
+      "status": "translated",
+      "source_hash": 2403008318,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0016",
+      "source": "アイドルたちに向き合い、真摯に指導された……。\nこのノートこそが、その証明です！",
+      "target": "You stood by your idols and coached earnestly…\nThis notebook here is all the proof we need!",
+      "status": "translated",
+      "source_hash": 3164278935,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0017",
+      "source": "今のあなたなら、\nこれからもよいレッスンが行えるはずです！",
+      "target": "As you are now, I'm certain you'll keep leading\nthem through wonderful Lessons!",
+      "status": "translated",
+      "source_hash": 2083259268,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0018",
+      "source": "ここに書いてあることこそ、ルミナスにとっての\n『伝説のレッスンメニュー』の始まりなんです",
+      "target": "What's written in these pages is the beginning\nof LUMINOUS's own \"Legendary Lesson Menu.\"",
+      "status": "translated",
+      "source_hash": 2744504614,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0019",
+      "source": "北江さん……",
+      "target": "Kitae-san…",
+      "status": "translated",
+      "source_hash": 3174538878,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0020",
+      "source": "あなたなら大丈夫！　これからも自信を持って\nみなさんを指導してあげてください！",
+      "target": "You've got this! Keep coaching everyone\nwith confidence from here on out!",
+      "status": "translated",
+      "source_hash": 3442024405,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0021",
+      "source": "北江さん……今までありがとうございました。\n俺、これからも頑張ってみんなを指導します！",
+      "target": "Kitae-san… Thank you for everything up to now.\nI'll keep giving my best to guide them all!",
+      "status": "translated",
+      "source_hash": 3409359987,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0022",
+      "source": "（伝説のレッスンメニューは無かった……）",
+      "target": "(There was no Legendary\nLesson Menu after all…)",
+      "status": "translated",
+      "source_hash": 4149048015,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_A_10_00_0023",
+      "source": "（だけど、俺の中には確かにそれがある。\nルミナスのために、もっと活用していかないと！）",
+      "target": "(Yet I really do have it inside me. For\nLUMINOUS's sake, I have to put it to use!)",
+      "status": "translated",
+      "source_hash": 2116822258,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0001",
+      "source": "やあ、プロデューサーさん！",
+      "target": "Hey there, Producer-san!",
+      "status": "translated",
+      "source_hash": 3570825209,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0002",
+      "source": "あれ、北江さん！\nこんな所でお会いするとは珍しいですね",
+      "target": "Oh, Kitae-san!\nFancy running into you out here.",
+      "status": "translated",
+      "source_hash": 2527741722,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0003",
+      "source": "愛用のプロテインを注文してきた帰りなんです。\nそれよりも、ルミナスの活躍、聞いてますよ",
+      "target": "Just coming back from ordering my favorite\nprotein. I've heard how well LUMINOUS is doing!",
+      "status": "translated",
+      "source_hash": 330568911,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0004",
+      "source": "レッスンは、みんな楽しんでやってますか？",
+      "target": "Is everyone having fun with their Lessons?",
+      "status": "translated",
+      "source_hash": 1426262855,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0005",
+      "source": "楽しくやってる子も多いですが、中には少々……",
+      "target": "Most of them are enjoying it,\nthough a few seem a bit…",
+      "status": "translated",
+      "source_hash": 2652859541,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0006",
+      "source": "分かります。\nなかなか気分が乗らない子もいるんですよね……",
+      "target": "I hear you. Some kids just struggle\nto get in the mood sometimes…",
+      "status": "translated",
+      "source_hash": 3710063486,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0007",
+      "source": "そんな時は、レッスン場の模様替えなんて\nどうでしょう？",
+      "target": "At times like that, how about redecorating\nthe Lesson studio?",
+      "status": "translated",
+      "source_hash": 1213361171,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0008",
+      "source": "直接レッスンの効果が上がるわけじゃないですが、\nみなさんのモチベーションは上がるはずですよ！",
+      "target": "It won't boost Lesson results directly, of\ncourse, but it'll lift everyone's motivation!",
+      "status": "translated",
+      "source_hash": 1621020908,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0009",
+      "source": "なるほど……。\n確かに、気分を変えるのはいい考えですね",
+      "target": "I see… A change of pace definitely\nsounds like a great idea.",
+      "status": "translated",
+      "source_hash": 3531814200,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0010",
+      "source": "僕のお勧めは、『スカイモチーフ』です！\n空には夢が広がりますから！",
+      "target": "I'd recommend the \"Sky Motif\"! Nothing opens\nup your dreams like the wide-open sky!",
+      "status": "translated",
+      "source_hash": 1492447761,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0011",
+      "source": "あ、そうだ！　高木社長に伝えておきますね。\nそういうのも必要ですよって！",
+      "target": "Oh, I know! I'll put in a word with President\nTakagi and tell him it's worth investing in!",
+      "status": "translated",
+      "source_hash": 2196785413,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0012",
+      "source": "本当ですか！\n北江さんから言ってもらえると助かります",
+      "target": "Really?!\nHaving you suggest it would be a huge help.",
+      "status": "translated",
+      "source_hash": 2543049747,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0013",
+      "source": "色々とありがとうございます！",
+      "target": "Thank you for everything!",
+      "status": "translated",
+      "source_hash": 4126445856,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_01_00_0014",
+      "source": "いえいえ、これくらい、お気になさらず！\nああ、では僕はこれで。またお会いしましょう！",
+      "target": "Not at all, don't mention it!\nWell, I'll be on my way. See you around!",
+      "status": "translated",
+      "source_hash": 4072390014,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0001",
+      "source": "やあ、プロデューサーさん！",
+      "target": "Hey there, Producer-san!",
+      "status": "translated",
+      "source_hash": 3570825209,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0002",
+      "source": "あ、北江さん、お疲れ様です！",
+      "target": "Oh, Kitae-san! Good work today!",
+      "status": "translated",
+      "source_hash": 882151008,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0003",
+      "source": "ルミナスの活躍、聞いてますよ！",
+      "target": "I've been hearing all about LUMINOUS's success!",
+      "status": "translated",
+      "source_hash": 3258159295,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0004",
+      "source": "ありがとうございます！　北江さんのおかげで、\n充実したレッスンが行えているからですよ",
+      "target": "Thank you! It's all thanks to you that we've\nbeen able to run such fulfilling Lessons.",
+      "status": "translated",
+      "source_hash": 3023481383,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0005",
+      "source": "そんなことないですよ。……あ！　そうだ！！\nまた新しい模様替えのアイディアがあるんですよ！",
+      "target": "Oh, you're too kind. …Oh! That reminds me!!\nI came up with another studio redecorating idea!",
+      "status": "translated",
+      "source_hash": 1427697475,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0006",
+      "source": "模様替えですか。いいですね！",
+      "target": "Redecorating again? Sounds great!",
+      "status": "translated",
+      "source_hash": 1958573865,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0007",
+      "source": "僕のお勧めは、『ボタニカルモチーフ』ですね！\nナチュラルな模様は、人を和ませますから！",
+      "target": "I'd recommend the \"Botanical Motif\"!\nNatural patterns really help put people at ease!",
+      "status": "translated",
+      "source_hash": 1927111107,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0008",
+      "source": "なるほど、いいかもしれませんね！",
+      "target": "That does sound nice!",
+      "status": "translated",
+      "source_hash": 502136995,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0009",
+      "source": "じゃあまた、僕の方から\n高木社長に伝えておきますね",
+      "target": "Then I'll pass the suggestion along to\nPresident Takagi again.",
+      "status": "translated",
+      "source_hash": 2679551903,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0010",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_02_00_0011",
+      "source": "ああ、では僕はこれで。またお会いしましょう！",
+      "target": "Well then, I'll be off. See you next time!",
+      "status": "translated",
+      "source_hash": 3677133020,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0001",
+      "source": "やあ、プロデューサーさん！\n今日もいい天気ですね！",
+      "target": "Hey there, Producer-san!\nLovely weather we're having today!",
+      "status": "translated",
+      "source_hash": 3608437913,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0002",
+      "source": "あ、お疲れ様です、北江さん！\nこのところ、毎日天気がいいですね",
+      "target": "Oh, good work today, Kitae-san!\nThe weather's been wonderful every day lately.",
+      "status": "translated",
+      "source_hash": 2170178077,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0003",
+      "source": "こんなにトレーニング日和が続くと、\nハムストリングスが疼きませんか？",
+      "target": "With so many great workout days in a row,\ndon't your hamstrings just ache for some action?",
+      "status": "translated",
+      "source_hash": 3725856307,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0004",
+      "source": "え……？　いや、特には……",
+      "target": "Huh…? No, not really…",
+      "status": "translated",
+      "source_hash": 686139075,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0005",
+      "source": "そうですか……。\nあ、ルミナスの活躍、聞いてますよ！",
+      "target": "Is that so…? Oh, by the way, I've\nheard how well LUMINOUS is doing!",
+      "status": "translated",
+      "source_hash": 3083999602,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0006",
+      "source": "ありがとうございます！　これも北江さんから\n教わったトレーニングのヒントのおかげだと思います",
+      "target": "Thank you! I owe so much of it to the\ntraining tips you taught me, Kitae-san.",
+      "status": "translated",
+      "source_hash": 2059420601,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0007",
+      "source": "いえいえ。……あっ、そうだ！！\nそろそろ模様替えのタイミングじゃないですか？",
+      "target": "Not at all. …Oh, that's right!! Isn't it\nabout time to redecorate the studio again?",
+      "status": "translated",
+      "source_hash": 812241506,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0008",
+      "source": "確かに、いいタイミングかもしれませんね",
+      "target": "Now that you mention it, the\ntiming might be just right.",
+      "status": "translated",
+      "source_hash": 2934192321,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0009",
+      "source": "僕のお勧めは、『ダマスクモチーフ』でしょうか。\n上品でシックな雰囲気は、一体感を与えますよ！",
+      "target": "I'd suggest the \"Damask Motif\" this time. That\nchic, refined look brings everyone together!",
+      "status": "translated",
+      "source_hash": 1014633531,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0010",
+      "source": "一体感……ルミナスには不可欠な要素です！\nありがとうございます！",
+      "target": "Unity… That's essential for LUMINOUS!\nThank you very much!",
+      "status": "translated",
+      "source_hash": 4269899518,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0011",
+      "source": "じゃあまた、僕の方から\n高木社長に伝えておきますね",
+      "target": "Then I'll pass the suggestion along to\nPresident Takagi again.",
+      "status": "translated",
+      "source_hash": 2679551903,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0012",
+      "source": "ありがとうございます！",
+      "target": "Thank you very much!",
+      "status": "translated",
+      "source_hash": 494826641,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_03_00_0013",
+      "source": "ああ、では僕はこれで。またお会いしましょう！",
+      "target": "Well then, I'll be off. See you next time!",
+      "status": "translated",
+      "source_hash": 3677133020,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0001",
+      "source": "やあ、プロデューサーさん！\n今日もいいトレーニング日和ですね！",
+      "target": "Hey there, Producer-san!\nAnother great day for working out, isn't it?",
+      "status": "translated",
+      "source_hash": 106610119,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0002",
+      "source": "あ、北江さん。お疲れ様です！",
+      "target": "Oh, Kitae-san. Good work today!",
+      "status": "translated",
+      "source_hash": 4253779679,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0003",
+      "source": "どうです？　これから僕と４０キロ程\n軽く走りませんか？",
+      "target": "Say, how about joining me for a\nlight 40-kilometer jog right now?",
+      "status": "translated",
+      "source_hash": 112254768,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0004",
+      "source": "よ、４０……！？　す、すみませんが、\nまだ仕事が残っているので……",
+      "target": "F-Forty…?! S-Sorry, I still have\na lot of work left to do, so…",
+      "status": "translated",
+      "source_hash": 592426926,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0005",
+      "source": "そうですか、残念です！\nあ、ルミナスの活躍、聞いてますよ！",
+      "target": "Ah, what a shame! Oh, and I've been\nhearing about LUMINOUS's success!",
+      "status": "translated",
+      "source_hash": 700621647,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0006",
+      "source": "ありがとうございます！　北江さんから教わった\nトレーニングのヒントは、今やルミナスの宝ですよ！",
+      "target": "Thank you! The training tips you shared with us\nhave become a real treasure for LUMINOUS!",
+      "status": "translated",
+      "source_hash": 1581402284,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0007",
+      "source": "宝だなんてそんな……あ！　そうだ！！\nそろそろ模様替えして気分転換してみては？",
+      "target": "Calling it a treasure is too much… Oh, right!!\nWhy not redecorate for a change of pace?",
+      "status": "translated",
+      "source_hash": 1609945103,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0008",
+      "source": "確かに、気分転換は必要ですね。\n同じレッスンメニューでも新鮮な感じでできますから",
+      "target": "True, a change of scenery helps a lot. Even the\nsame Lesson menu feels fresh in a new space.",
+      "status": "translated",
+      "source_hash": 3013338397,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0009",
+      "source": "僕のお勧めは、『スペースモチーフ』でしょうか。\n斬新な感覚を得られますよ！",
+      "target": "I'd recommend the \"Space Motif\" this time.\nIt gives off a bold, out-of-this-world vibe!",
+      "status": "translated",
+      "source_hash": 1108920239,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0010",
+      "source": "今までとはガラッと雰囲気が変わって、\n新しい何かが生まれそうな気がしますね！",
+      "target": "Such a dramatic change in atmosphere might spark\nsomething brand new for us!",
+      "status": "translated",
+      "source_hash": 1233360367,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0011",
+      "source": "じゃあまた、僕の方から高木社長に伝えておきますね",
+      "target": "Then I'll mention it to President Takagi again.",
+      "status": "translated",
+      "source_hash": 2445593649,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0012",
+      "source": "是非お願いします！",
+      "target": "Yes, please do!",
+      "status": "translated",
+      "source_hash": 1146675559,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_04_00_0013",
+      "source": "……おっと、そろそろ時間だな。\nでは、僕はこれで！",
+      "target": "…Oops, look at the time.\nI'd better get going!",
+      "status": "translated",
+      "source_hash": 717926246,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0001",
+      "source": "（あれ、あの後ろ姿、北江さんじゃないかな？）",
+      "target": "(Wait—isn't that Kitae-san up ahead?)",
+      "status": "translated",
+      "source_hash": 2970499443,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0002",
+      "source": "北江さん！　お疲れ様です！",
+      "target": "Kitae-san! Good work today!",
+      "status": "translated",
+      "source_hash": 3556738052,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0003",
+      "source": "やあ、プロデューサーさん！\nルミナス、すごいじゃないですか！",
+      "target": "Hey there, Producer-san!\nLUMINOUS has been incredible lately!",
+      "status": "translated",
+      "source_hash": 1710933646,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0004",
+      "source": "彼女たちを見ない日は無いってくらい、\n本当にみんな、頑張ってますね！",
+      "target": "Hardly a day goes by without seeing them!\nEveryone is really giving it their all!",
+      "status": "translated",
+      "source_hash": 4288873240,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0005",
+      "source": "ありがとうございます。北江さんから教わった\nトレーニングがあってこその活躍だと思います",
+      "target": "Thank you. We couldn't have come this\nfar without the training you taught us.",
+      "status": "translated",
+      "source_hash": 1058403262,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0006",
+      "source": "いえいえ。……あ！　そうだ！！\nそろそろ模様替えしてリフレッシュしてみては？",
+      "target": "Not at all. …Oh! That reminds me!!\nWhy not redecorate to freshen things up again?",
+      "status": "translated",
+      "source_hash": 4044232832,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0007",
+      "source": "いいですね、リフレッシュ！　実は、\nそろそろ変えたいな、と思っていたところで……",
+      "target": "Freshening things up sounds great! Honestly,\nI was just thinking it was time for a change…",
+      "status": "translated",
+      "source_hash": 3943020854,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0008",
+      "source": "それはベストタイミングですね！",
+      "target": "Couldn't ask for better timing, then!",
+      "status": "translated",
+      "source_hash": 4017423963,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0009",
+      "source": "僕のお勧めは、『メルティモチーフ』ですかね。\nアイドルたちのテンションも上がりそうですよ",
+      "target": "I'd suggest the \"Melty Motif\" this time.\nI bet it'll really lift the idols' spirits!",
+      "status": "translated",
+      "source_hash": 3953080704,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0010",
+      "source": "それは素晴らしいアイディアだと思います！\nありがとうございます！",
+      "target": "That sounds like a wonderful idea!\nThank you very much!",
+      "status": "translated",
+      "source_hash": 3817582315,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0011",
+      "source": "また、僕の方から高木社長に伝えておきますね",
+      "target": "I'll let President Takagi know on my end again.",
+      "status": "translated",
+      "source_hash": 1590621677,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0012",
+      "source": "ただ予算的に、次が最後だなと言ってましたので\nこれが最後の提案になっちゃいますね",
+      "target": "Though he did say the next one hits the budget\nlimit, so this'll be my final suggestion.",
+      "status": "translated",
+      "source_hash": 2298596205,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0013",
+      "source": "いえいえ、これまで何度もお話をいただいて、\n十分感謝しています。本当にありがとうございます！",
+      "target": "Not at all—I'm already more than grateful for\nyour ideas. Thank you so much for everything!",
+      "status": "translated",
+      "source_hash": 2249292297,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0014",
+      "source": "こちらこそ、喜んでもらえて何よりです！",
+      "target": "Likewise! Seeing you happy\nmakes it all worthwhile!",
+      "status": "translated",
+      "source_hash": 144729287,
+      "speaker": "北江輝也"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0015",
+      "source": "これからも北江さんの期待に\n答えられるよう、全力で頑張ります！",
+      "target": "I'll keep giving it everything I've got\nto live up to your expectations, Kitae-san!",
+      "status": "translated",
+      "source_hash": 555592122,
+      "speaker": "P"
+    },
+    {
+      "namespace": "CML_ConnectionNpc_1210",
+      "key": "ConnectionNpc_1210_B_05_00_0016",
+      "source": "楽しみにしてますよ！\nでは、僕はこれで！",
+      "target": "I'll be cheering you on!\nWell then, I'm off!",
+      "status": "translated",
+      "source_hash": 2435754925,
+      "speaker": "北江輝也"
+    }
+  ]
+}

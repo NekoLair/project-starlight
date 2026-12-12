@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "description": "Canonical English terminology glossary for THE iDOLM@STER: STARLIT SEASON.",
+  "terms": [
+    {
+      "jp": "スターリットシーズン",
+      "en": "Starlit Season",
+      "category": "event",
+      "notes": "Main large-scale multi-agency idol event and game subtitle."
+    },
+    {
+      "jp": "プロジェクトルミナス",
+      "en": "Project LUMINOUS",
+      "category": "unit",
+      "notes": "Keep LUMINOUS in all caps to match official branding."
+    },
+    {
+      "jp": "765プロダクション",
+      "en": "765 Production",
+      "aliases": ["765Pro"],
+      "category": "agency",
+      "notes": "Use 765 Production in formal dialogue; 765Pro in casual speech or tight UI."
+    },
+    {
+      "jp": "961プロダクション",
+      "en": "961 Production",
+      "aliases": ["961Pro"],
+      "category": "agency",
+      "notes": "Rival agency led by Takao Kuroi."
+    },
+    {
+      "jp": "ディアマント",
+      "en": "Diamant",
+      "category": "unit",
+      "notes": "961 Production's rival unit (Leon, Shika, Aya)."
+    },
+    {
+      "jp": "プロデューサー",
+      "en": "Producer",
+      "category": "role",
+      "notes": "Player character title. Keep capitalized when used as a form of address."
+    },
+    {
+      "jp": "コミュ",
+      "en": "Commu",
+      "category": "gameplay",
+      "notes": "Standard franchise term for communication/story events."
+    },
+    {
+      "jp": "プロデュース",
+      "en": "Produce",
+      "category": "gameplay",
+      "notes": "Core gameplay loop; use 'Produce' for menu labels and 'producing' naturally in dialogue."
+    },
+    {
+      "jp": "ライブ",
+      "en": "Live",
+      "aliases": ["concert", "show"],
+      "category": "gameplay",
+      "notes": "Use 'Live' for mode/UI labels; 'live show' or 'concert' allowed in natural dialogue."
+    },
+    {
+      "jp": "オーディション",
+      "en": "Audition",
+      "category": "gameplay",
+      "notes": "Competitive stage evaluation mode."
+    },
+    {
+      "jp": "フェス",
+      "en": "Fes",
+      "aliases": ["Festival"],
+      "category": "gameplay",
+      "notes": "Stage battle format against rival idols."
+    },
+    {
+      "jp": "メドレー",
+      "en": "Medley",
+      "category": "gameplay",
+      "notes": "Multi-song performance format."
+    },
+    {
+      "jp": "レッスン",
+      "en": "Lesson",
+      "category": "gameplay",
+      "notes": "Stat training minigames (Vocal, Dance, Visual)."
+    },
+    {
+      "jp": "ボーカル",
+      "en": "Vocal",
+      "aliases": ["Vo"],
+      "category": "stat",
+      "notes": "Red/pink performance attribute."
+    },
+    {
+      "jp": "ダンス",
+      "en": "Dance",
+      "aliases": ["Da"],
+      "category": "stat",
+      "notes": "Blue performance attribute."
+    },
+    {
+      "jp": "ビジュアル",
+      "en": "Visual",
+      "aliases": ["Vi"],
+      "category": "stat",
+      "notes": "Yellow performance attribute."
+    },
+    {
+      "jp": "思い出アピール",
+      "en": "Memory Appeal",
+      "category": "gameplay",
+      "notes": "Special high-scoring burst skill during stages."
+    },
+    {
+      "jp": "ユニゾンアピール",
+      "en": "Unison Appeal",
+      "category": "gameplay",
+      "notes": "Coordinated group appeal during stages."
+    },
+    {
+      "jp": "シンクロゲージ",
+      "en": "Synchro Gauge",
+      "category": "gameplay",
+      "notes": "Gauge built up during performances to trigger special appeals."
+    },
+    {
+      "jp": "マニー",
+      "en": "Money",
+      "aliases": ["Mony"],
+      "category": "currency",
+      "notes": "In-game currency; check tight UI boxes for symbol usage."
+    },
+    {
+      "jp": "絆レベル",
+      "en": "Bond Level",
+      "category": "gameplay",
+      "notes": "Relationship progression level with each idol."
+    }
+  ]
+}

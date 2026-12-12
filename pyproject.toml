@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imas-ss-tl"
+version = "1.0.0b1"
+description = "Project STARLIGHT (by NekoLair) — English fan-translation toolchain and patch builder for THE iDOLM@STER: STARLIT SEASON"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+imas-tl = "imas_ss_tl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

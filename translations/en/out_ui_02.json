@@ -1,0 +1,1720 @@
+{
+  "schema_version": 1,
+  "category": "out_ui_02",
+  "description": "Out-of-Stage Menus & Office UI part 2/6 (HOME_DAY_SCHEDULE_005 .. OPTION_CATEGORY_KEY_005) from Out_UI.locres.",
+  "locres_target": "Out_UI",
+  "entries": [
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_DAY_SCHEDULE_005",
+      "source": "・営業\r\n・ステージ",
+      "target": "• Work\r\n• Stage",
+      "status": "translated",
+      "source_hash": 1272676894
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_DAY_SCHEDULE_006",
+      "source": "・レッスン\r\n・営業\r\n・ステージ",
+      "target": "• Lesson\r\n• Work\r\n• Stage",
+      "status": "translated",
+      "source_hash": 1500392944
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_001",
+      "source": "アイドルの活動設定",
+      "target": "Configure Idol Activities",
+      "status": "translated",
+      "source_hash": 58738622
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_002",
+      "source": "UNIT EDIT",
+      "target": "UNIT EDIT",
+      "status": "translated",
+      "source_hash": 288745552
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_003",
+      "source": "ユニットの編成",
+      "target": "Edit Unit Formation",
+      "status": "translated",
+      "source_hash": 2844364597
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_004",
+      "source": "IDOL MANAGE",
+      "target": "IDOL MANAGE",
+      "status": "translated",
+      "source_hash": 878622604
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_005",
+      "source": "アイドルの情報確認",
+      "target": "View Idol Info",
+      "status": "translated",
+      "source_hash": 2363674857
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_006",
+      "source": "COMMU",
+      "target": "COMMU",
+      "status": "translated",
+      "source_hash": 2656534279
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_007",
+      "source": "コミュの情報確認",
+      "target": "View Commu Info",
+      "status": "translated",
+      "source_hash": 652941410
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_008",
+      "source": "MAIL",
+      "target": "MAIL",
+      "status": "translated",
+      "source_hash": 2122844212
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_009",
+      "source": "メールの確認",
+      "target": "Check Mail",
+      "status": "translated",
+      "source_hash": 3325325137
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_010",
+      "source": "MY NOTE",
+      "target": "MY NOTE",
+      "status": "translated",
+      "source_hash": 2006327365
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_011",
+      "source": "プロデューサーの情報確認",
+      "target": "View Producer Info",
+      "status": "translated",
+      "source_hash": 3475654432
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_013",
+      "source": "今月の情報確認",
+      "target": "View This Month's Info",
+      "status": "translated",
+      "source_hash": 1696829355
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_015",
+      "source": "DLCストーリーへ",
+      "target": "Go to DLC Story",
+      "status": "translated",
+      "source_hash": 1078513783
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_017",
+      "source": "日本全国凱旋ステージへ",
+      "target": "Go to Nationwide Homecoming Stages",
+      "status": "translated",
+      "source_hash": 3930134780
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_MENU_TEXT_MAP",
+      "source": "フリータイムの選択へ",
+      "target": "Go to Free Time",
+      "status": "translated",
+      "source_hash": 1510328012
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0101",
+      "source": "LESSON",
+      "target": "LESSON",
+      "status": "translated",
+      "source_hash": 1284549950
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0102",
+      "source": "WORK",
+      "target": "WORK",
+      "status": "translated",
+      "source_hash": 1579483856
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0103",
+      "source": "GROUP WORK",
+      "target": "GROUP WORK",
+      "status": "translated",
+      "source_hash": 3868812725
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0105",
+      "source": "SPECIAL STAGE",
+      "target": "SPECIAL STAGE",
+      "status": "translated",
+      "source_hash": 3287431785
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0201",
+      "source": "SKILL BOARD",
+      "target": "SKILL BOARD",
+      "status": "translated",
+      "source_hash": 990805966
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0202",
+      "source": "PROFILE",
+      "target": "PROFILE",
+      "status": "translated",
+      "source_hash": 700174368
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0203",
+      "source": "STATUS LIST",
+      "target": "STATUS LIST",
+      "status": "translated",
+      "source_hash": 2433201989
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0302",
+      "source": "CONNECTION",
+      "target": "CONNECTION",
+      "status": "translated",
+      "source_hash": 2988350543
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0402",
+      "source": "ITEM LIST",
+      "target": "ITEM LIST",
+      "status": "translated",
+      "source_hash": 3330700736
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0403",
+      "source": "TUTORIAL",
+      "target": "TUTORIAL",
+      "status": "translated",
+      "source_hash": 2117735077
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_SUBMENU_TEXT_0404",
+      "source": "CUSTOM",
+      "target": "CUSTOM",
+      "status": "translated",
+      "source_hash": 3823970844
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_TEXT_000",
+      "source": "本日の活動",
+      "target": "Today's Activities",
+      "status": "translated",
+      "source_hash": 1434916568
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_TEXT_002",
+      "source": "目標ファン人数まで",
+      "target": "Fans Until Target",
+      "status": "translated",
+      "source_hash": 4287553107
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_TEXT_003",
+      "source": "人",
+      "target": "p",
+      "status": "translated",
+      "source_hash": 1194506550
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_TEXT_004",
+      "source": "歌唱メンバー 活動日",
+      "target": "Vocal Activity",
+      "status": "translated",
+      "source_hash": 3672473999
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_TEXT_005",
+      "source": "オールメンバー 活動日",
+      "target": "All-Member Day",
+      "status": "translated",
+      "source_hash": 1650058986
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "HOME_TEXT_006",
+      "source": "クリスタルウィンターに備えよう！",
+      "target": "Get Ready for Crystal Winter!",
+      "status": "translated",
+      "source_hash": 1894533380
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ICON_HELP_TEXT_000",
+      "source": "設定中",
+      "target": "Equipped",
+      "status": "translated",
+      "source_hash": 1519571126
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ICON_HELP_TEXT_001",
+      "source": "選択不可",
+      "target": "Not Selectable",
+      "status": "translated",
+      "source_hash": 3794712531
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ICON_HELP_TEXT_002",
+      "source": "未設定",
+      "target": "Not Set",
+      "status": "translated",
+      "source_hash": 4036696125
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ICON_HELP_TEXT_003",
+      "source": "未開放",
+      "target": "Locked",
+      "status": "translated",
+      "source_hash": 1210548056
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ICON_HELP_TEXT_004",
+      "source": "外す",
+      "target": "Remove",
+      "status": "translated",
+      "source_hash": 3589294049
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ICON_HELP_TEXT_005",
+      "source": "未習得",
+      "target": "Not Learned",
+      "status": "translated",
+      "source_hash": 1833705604
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_GRADE_000",
+      "source": "累計ファン人数",
+      "target": "Total Fans",
+      "status": "translated",
+      "source_hash": 2313298495
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_GRADE_001",
+      "source": "次のアイドルユニットグレードまで",
+      "target": "Until Next Idol Unit Grade",
+      "status": "translated",
+      "source_hash": 828261722
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_GRADE_002",
+      "source": "万",
+      "target": "10k",
+      "status": "translated",
+      "source_hash": 602663604
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_GRADE_004",
+      "source": "IDOL UNIT GRADE",
+      "target": "IDOL UNIT GRADE",
+      "status": "translated",
+      "source_hash": 109098344
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_ITEM_USE_000",
+      "source": "個数決定",
+      "target": "Confirm Quantity",
+      "status": "translated",
+      "source_hash": 855022538
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_ITEM_USE_001",
+      "source": "使用する",
+      "target": "Use",
+      "status": "translated",
+      "source_hash": 2320170159
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_002",
+      "source": "思い出",
+      "target": "Memories",
+      "status": "translated",
+      "source_hash": 3204151337
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_003",
+      "source": "スキルポイント",
+      "target": "Skill Points",
+      "status": "translated",
+      "source_hash": 105324364
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_004",
+      "source": "パラメータ上限",
+      "target": "Parameter Cap",
+      "status": "translated",
+      "source_hash": 2609915893
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_000",
+      "source": "年齢",
+      "target": "Age",
+      "status": "translated",
+      "source_hash": 4006778048
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_001",
+      "source": "誕生日",
+      "target": "Birthday",
+      "status": "translated",
+      "source_hash": 1450111909
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_002",
+      "source": "血液型",
+      "target": "Blood",
+      "status": "translated",
+      "source_hash": 1155226699
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_003",
+      "source": "身長",
+      "target": "Height",
+      "status": "translated",
+      "source_hash": 4234623790
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_004",
+      "source": "体重",
+      "target": "Weight",
+      "status": "translated",
+      "source_hash": 1638925207
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_005",
+      "source": "BWH",
+      "target": "BWH",
+      "status": "translated",
+      "source_hash": 3641468146
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_006",
+      "source": "出身地",
+      "target": "Hometown",
+      "status": "translated",
+      "source_hash": 3417951004
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_CATEGORY_007",
+      "source": "趣味",
+      "target": "Hobbies",
+      "status": "translated",
+      "source_hash": 1929751673
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_MENU_001",
+      "source": "衣装着せ替え",
+      "target": "Change Costumes",
+      "status": "translated",
+      "source_hash": 3478997841
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_MENU_002",
+      "source": "歌唱楽曲",
+      "target": "Songs",
+      "status": "translated",
+      "source_hash": 3723027647
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_PROFILE_MENU_003",
+      "source": "ユニゾンアピール",
+      "target": "Unison Appeal",
+      "status": "translated",
+      "source_hash": 1700037594
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_SKILL_BOARD_001",
+      "source": "団結P",
+      "target": "Unity P",
+      "status": "translated",
+      "source_hash": 2292558616
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_SKILL_BOARD_002",
+      "source": "スキルリスト",
+      "target": "Skill List",
+      "status": "translated",
+      "source_hash": 2584741110
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_SKILL_BOARD_ICON_000",
+      "source": "Ex",
+      "target": "Ex",
+      "status": "translated",
+      "source_hash": 3821907919
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_SKILL_BOARD_ICON_001",
+      "source": "Po",
+      "target": "Po",
+      "status": "translated",
+      "source_hash": 1534183594
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_SKILL_BOARD_ICON_002",
+      "source": "Te",
+      "target": "Te",
+      "status": "translated",
+      "source_hash": 1237608260
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_SKILL_LIST_000",
+      "source": "SKILL",
+      "target": "SKILL",
+      "status": "translated",
+      "source_hash": 1520311928
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "IDOL_SKILL_LIST_001",
+      "source": "習得数",
+      "target": "Learned",
+      "status": "translated",
+      "source_hash": 3793910045
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ITEM_USE_HELP_000",
+      "source": "EXP",
+      "target": "EXP",
+      "status": "translated",
+      "source_hash": 2644433034
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ITEM_USE_HELP_001",
+      "source": "これ以上は使用できません",
+      "target": "Cannot Use Any More",
+      "status": "translated",
+      "source_hash": 623034351
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ITEM_USE_HELP_002",
+      "source": "使用可能アイテム未所持",
+      "target": "No Usable Items",
+      "status": "translated",
+      "source_hash": 932646913
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "ITEM_USE_HELP_003",
+      "source": "使用数",
+      "target": "Quantity Used",
+      "status": "translated",
+      "source_hash": 2401990500
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_IMPOSSIBLE_000",
+      "source": "マニー不足",
+      "target": "Not Enough Money",
+      "status": "translated",
+      "source_hash": 3526457472
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TAB_000",
+      "source": "BEGINNER",
+      "target": "BEGINNER",
+      "status": "translated",
+      "source_hash": 3539712117
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TAB_002",
+      "source": "EXPERT",
+      "target": "EXPERT",
+      "status": "translated",
+      "source_hash": 2029154558
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TAB_003",
+      "source": "MASTER",
+      "target": "MASTER",
+      "status": "translated",
+      "source_hash": 3226343323
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TAB_004",
+      "source": "REGULAR",
+      "target": "REGULAR",
+      "status": "translated",
+      "source_hash": 1570320162
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TEXT_000",
+      "source": "ルール説明",
+      "target": "Rules",
+      "status": "translated",
+      "source_hash": 772102408
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TEXT_001",
+      "source": "消費",
+      "target": "Cost",
+      "status": "translated",
+      "source_hash": 2528722541
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TEXT_002",
+      "source": "レッスン効果",
+      "target": "Lesson Effect",
+      "status": "translated",
+      "source_hash": 2215416195
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LESSON_TEXT_006",
+      "source": "AUTO",
+      "target": "AUTO",
+      "status": "translated",
+      "source_hash": 191760084
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LIVE_RULE_TEXT_000",
+      "source": "ライブ",
+      "target": "Live",
+      "status": "translated",
+      "source_hash": 1142144109
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LIVE_RULE_TEXT_001",
+      "source": "フェス",
+      "target": "Fes",
+      "status": "translated",
+      "source_hash": 4239383304
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LIVE_RULE_TEXT_002",
+      "source": "オーディション",
+      "target": "Audition",
+      "status": "translated",
+      "source_hash": 3994711270
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LIVE_RULE_TEXT_003",
+      "source": "メドレー{0}",
+      "target": "Medley {0}",
+      "status": "translated",
+      "source_hash": 1453724547
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LIVE_RULE_TEXT_004",
+      "source": "{0}トライアル",
+      "target": "{0} Trial",
+      "status": "translated",
+      "source_hash": 3413191482
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LIVE_RULE_TEXT_005",
+      "source": "13人ライブ",
+      "target": "13-Idol Live",
+      "status": "translated",
+      "source_hash": 1942834271
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_000",
+      "source": "CATALOG",
+      "target": "CATALOG",
+      "status": "translated",
+      "source_hash": 4115963231
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_001",
+      "source": "VOL.",
+      "target": "VOL.",
+      "status": "translated",
+      "source_hash": 1307114042
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_002",
+      "source": "購入済",
+      "target": "Purchased",
+      "status": "translated",
+      "source_hash": 1599952340
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_003",
+      "source": "体験版購入不可",
+      "target": "Unavailable in Demo",
+      "status": "translated",
+      "source_hash": 3890295473
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_004",
+      "source": "PAGE",
+      "target": "PAGE",
+      "status": "translated",
+      "source_hash": 2050361864
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_005",
+      "source": "JPY",
+      "target": "JPY",
+      "status": "translated",
+      "source_hash": 3263851885
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_006",
+      "source": "通常版",
+      "target": "Standard Edition",
+      "status": "translated",
+      "source_hash": 3493839491
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_007",
+      "source": "デジタルデラックスエディション",
+      "target": "Digital Deluxe Edition",
+      "status": "translated",
+      "source_hash": 1753458150
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_BUTTON_000",
+      "source": "スクリーンショット",
+      "target": "Screenshot",
+      "status": "translated",
+      "source_hash": 924502582
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_TAG_004",
+      "source": "セット",
+      "target": "Set",
+      "status": "translated",
+      "source_hash": 2554200526
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_TAG_005",
+      "source": "アイテム",
+      "target": "Items",
+      "status": "translated",
+      "source_hash": 545416875
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_TAG_006",
+      "source": "その他",
+      "target": "Other",
+      "status": "translated",
+      "source_hash": 842516805
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_TAG_007",
+      "source": "メール",
+      "target": "Mail",
+      "status": "translated",
+      "source_hash": 2324409888
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "LUMINOUS_SHOP_TAG_008",
+      "source": "舞台演出",
+      "target": "Stage Effects",
+      "status": "translated",
+      "source_hash": 3538468470
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_NOT_ITEMUSE",
+      "source": "本日、このアイテムの使用はできません",
+      "target": "This item cannot be used today.",
+      "status": "translated",
+      "source_hash": 3051932174
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_TEXT_001",
+      "source": "行動回数",
+      "target": "Actions",
+      "status": "translated",
+      "source_hash": 1344761889
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_TEXT_002",
+      "source": "行動回数制限なし",
+      "target": "No Action Limit",
+      "status": "translated",
+      "source_hash": 1116921807
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_TEXT_004",
+      "source": "ルミナス",
+      "target": "LUMINOUS",
+      "status": "translated",
+      "source_hash": 1744404499
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_TEXT_005",
+      "source": "ディアマント",
+      "target": "Diamant",
+      "status": "translated",
+      "source_hash": 3745900406
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_TEXT_007",
+      "source": "関係者",
+      "target": "Associates",
+      "status": "translated",
+      "source_hash": 1967927293
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_TEXT_008",
+      "source": "施設",
+      "target": "Facilities",
+      "status": "translated",
+      "source_hash": 758071211
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MAP_TEXT_009",
+      "source": "A few days later",
+      "target": "A few days later",
+      "status": "translated",
+      "source_hash": 2509461710
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_TEXT_001",
+      "source": "BAD",
+      "target": "BAD",
+      "status": "translated",
+      "source_hash": 3172771769
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_TEXT_002",
+      "source": "PERFECT",
+      "target": "PERFECT",
+      "status": "translated",
+      "source_hash": 2947090519
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_TEXT_003",
+      "source": "GOOD",
+      "target": "GOOD",
+      "status": "translated",
+      "source_hash": 387280690
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_CIRCLE",
+      "source": "笑顔で！",
+      "target": "Smile!",
+      "status": "translated",
+      "source_hash": 4120239319
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_CROSS",
+      "source": "せつなく！",
+      "target": "Wistful!",
+      "status": "translated",
+      "source_hash": 786712829
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_DELAY",
+      "source": "遅い！",
+      "target": "Too slow!",
+      "status": "translated",
+      "source_hash": 4072877127
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_EXCEPT",
+      "source": "以外で！",
+      "target": "Anything but that!",
+      "status": "translated",
+      "source_hash": 2764701845
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_L1",
+      "source": "銃でバーン！",
+      "target": "Finger gun—bang!",
+      "status": "translated",
+      "source_hash": 3170581659
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_L1R1",
+      "source": "投げキッス！",
+      "target": "Blow a kiss!",
+      "status": "translated",
+      "source_hash": 2382225240
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_MOVE_DOWN",
+      "source": "下向いて！",
+      "target": "Look down!",
+      "status": "translated",
+      "source_hash": 1816844527
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_MOVE_LEFT",
+      "source": "左向いて！",
+      "target": "Look left!",
+      "status": "translated",
+      "source_hash": 2061183375
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_MOVE_RIGHT",
+      "source": "右向いて！",
+      "target": "Look right!",
+      "status": "translated",
+      "source_hash": 3678159772
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_MOVE_UP",
+      "source": "上向いて！",
+      "target": "Look up!",
+      "status": "translated",
+      "source_hash": 3067600234
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NEXT",
+      "source": "続けて！",
+      "target": "Keep going!",
+      "status": "translated",
+      "source_hash": 2955500361
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NG_001",
+      "source": "何してんの？",
+      "target": "What are you doing?",
+      "status": "translated",
+      "source_hash": 2474635839
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NG_002",
+      "source": "ダメね！",
+      "target": "No good!",
+      "status": "translated",
+      "source_hash": 2177523153
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_CIRCLE",
+      "source": "笑顔",
+      "target": "Smile",
+      "status": "translated",
+      "source_hash": 3751253878
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_CROSS",
+      "source": "せつなく",
+      "target": "Wistful",
+      "status": "translated",
+      "source_hash": 3396883881
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_DOWN",
+      "source": "下",
+      "target": "Down",
+      "status": "translated",
+      "source_hash": 3833748983
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_LEFT",
+      "source": "左",
+      "target": "Left",
+      "status": "translated",
+      "source_hash": 4061375639
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_RIGHT",
+      "source": "右",
+      "target": "Right",
+      "status": "translated",
+      "source_hash": 1227862995
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_SQUARE",
+      "source": "可愛く",
+      "target": "Cute",
+      "status": "translated",
+      "source_hash": 2769473583
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_TRAIANGLE",
+      "source": "不敵",
+      "target": "Defiant",
+      "status": "translated",
+      "source_hash": 1255809639
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_NON_UP",
+      "source": "上",
+      "target": "Up",
+      "status": "translated",
+      "source_hash": 129779266
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_OK_001",
+      "source": "いいね！",
+      "target": "Nice!",
+      "status": "translated",
+      "source_hash": 3245124339
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_OK_002",
+      "source": "最高よ！",
+      "target": "Fabulous!",
+      "status": "translated",
+      "source_hash": 3554215197
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_OK_003",
+      "source": "ステキ！",
+      "target": "Lovely!",
+      "status": "translated",
+      "source_hash": 1801806456
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_R1",
+      "source": "飛び跳ねて！",
+      "target": "Jump up!",
+      "status": "translated",
+      "source_hash": 3586793346
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_SQUARE",
+      "source": "可愛く！",
+      "target": "Be cute!",
+      "status": "translated",
+      "source_hash": 2400230286
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VI_TRAIANGLE",
+      "source": "不敵に！",
+      "target": "Be defiant!",
+      "status": "translated",
+      "source_hash": 1338678459
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VO_NG_001",
+      "source": "違う、そうじゃない",
+      "target": "No, not that!",
+      "status": "translated",
+      "source_hash": 3660637440
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VO_OK_001",
+      "source": "いいわ、その調子！",
+      "target": "Good, keep it up!",
+      "status": "translated",
+      "source_hash": 2284043724
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VO_START_001",
+      "source": "それでは、レッスンスタート！",
+      "target": "All right, let's start the lesson!",
+      "status": "translated",
+      "source_hash": 2681134160
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_VO_TEXT_000",
+      "source": "BREATH",
+      "target": "BREATH",
+      "status": "translated",
+      "source_hash": 1065335331
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_Vi_TEXT_000",
+      "source": "POSE",
+      "target": "POSE",
+      "status": "translated",
+      "source_hash": 1488575118
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MINIGAME_Vi_TEXT_001",
+      "source": "FACE",
+      "target": "FACE",
+      "status": "translated",
+      "source_hash": 3758472683
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MONTHLY_COUNT_000",
+      "source": "残り",
+      "target": "Remaining",
+      "status": "translated",
+      "source_hash": 4053340504
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MONTHLY_COUNT_001",
+      "source": "組",
+      "target": "sets",
+      "status": "translated",
+      "source_hash": 1227191869
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEDLEY_001",
+      "source": "STAGE 1",
+      "target": "STAGE 1",
+      "status": "translated",
+      "source_hash": 4200599453
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEDLEY_002",
+      "source": "STAGE 2",
+      "target": "STAGE 2",
+      "status": "translated",
+      "source_hash": 3906314355
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEDLEY_003",
+      "source": "STAGE 3",
+      "target": "STAGE 3",
+      "status": "translated",
+      "source_hash": 1349109526
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEMBER_000",
+      "source": "SPECIAL",
+      "target": "SPECIAL",
+      "status": "translated",
+      "source_hash": 1785930968
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEMBER_001",
+      "source": "SOLO",
+      "target": "SOLO",
+      "status": "translated",
+      "source_hash": 3536798653
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEMBER_002",
+      "source": "DUO",
+      "target": "DUO",
+      "status": "translated",
+      "source_hash": 3229281363
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEMBER_003",
+      "source": "TRIO",
+      "target": "TRIO",
+      "status": "translated",
+      "source_hash": 2026277686
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEMBER_004",
+      "source": "QUARTET",
+      "target": "QUARTET",
+      "status": "translated",
+      "source_hash": 3843142543
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_MEMBER_005",
+      "source": "QUINTET",
+      "target": "QUINTET",
+      "status": "translated",
+      "source_hash": 1571673322
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_SELECT_000",
+      "source": "SONG SETTING",
+      "target": "SONG SETTING",
+      "status": "translated",
+      "source_hash": 1884552885
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_SELECT_001",
+      "source": "IDOL",
+      "target": "IDOL",
+      "status": "translated",
+      "source_hash": 3371145680
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_TEXT_000",
+      "source": "作詞",
+      "target": "Lyrics",
+      "status": "translated",
+      "source_hash": 1390426586
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MUSIC_TEXT_001",
+      "source": "作曲",
+      "target": "Music",
+      "status": "translated",
+      "source_hash": 3931922111
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTIONT_APPEAL",
+      "source": "ここで、アピール音の変更ができるわよ",
+      "target": "You can change the appeal sound here.",
+      "status": "translated",
+      "source_hash": 3100918308
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTIONT_APPEAL_002",
+      "source": "ステージのアピール音を変更できます",
+      "target": "Change stage appeal sounds.",
+      "status": "translated",
+      "source_hash": 2155478143
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_000",
+      "source": "詳細",
+      "target": "Details",
+      "status": "translated",
+      "source_hash": 553725010
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_001",
+      "source": "拡大",
+      "target": "Zoom In",
+      "status": "translated",
+      "source_hash": 2579319607
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_LESSON",
+      "source": "レッスン場の模様替えができますよ！",
+      "target": "You can redecorate the lesson room!",
+      "status": "translated",
+      "source_hash": 1969487552
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_POSTER",
+      "source": "Ｐちゃん、ポスターの変更ができるよ！",
+      "target": "P-chan, you can change the poster!",
+      "status": "translated",
+      "source_hash": 427925058
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_TAB_001",
+      "source": "WALL PAPER",
+      "target": "WALL PAPER",
+      "status": "translated",
+      "source_hash": 2081043512
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_TAB_002",
+      "source": "T-SHIRT",
+      "target": "T-SHIRT",
+      "status": "translated",
+      "source_hash": 1858051030
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_TAB_003",
+      "source": "POSTER",
+      "target": "POSTER",
+      "status": "translated",
+      "source_hash": 3590585523
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_TAB_004",
+      "source": "APPEAL SE",
+      "target": "APPEAL SE",
+      "status": "translated",
+      "source_hash": 1272235018
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_TAB_005",
+      "source": "TALK WINDOW",
+      "target": "TALK WINDOW",
+      "status": "translated",
+      "source_hash": 4083721071
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_WEAR",
+      "source": "レッスン時のTシャツが変えられるで",
+      "target": "You can swap your lesson T-shirt here!",
+      "status": "translated",
+      "source_hash": 1573540767
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_WEAR_002",
+      "source": "レッスン時のTシャツを変更できます",
+      "target": "Change your lesson T-shirt.",
+      "status": "translated",
+      "source_hash": 2487295684
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_CONNECTION_WINDOW",
+      "source": "会話ウィンドウのデザインを変更できる",
+      "target": "Change the dialogue window design.",
+      "status": "translated",
+      "source_hash": 3922807073
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_TAB_000",
+      "source": "P STATUS",
+      "target": "P STATUS",
+      "status": "translated",
+      "source_hash": 2890907780
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_TAB_001",
+      "source": "P SKILL",
+      "target": "P SKILL",
+      "status": "translated",
+      "source_hash": 351512545
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_TAB_002",
+      "source": "RECORD",
+      "target": "RECORD",
+      "status": "translated",
+      "source_hash": 105252879
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "MYNOTE_TITLE_000",
+      "source": "STYLE SELECT",
+      "target": "STYLE SELECT",
+      "status": "translated",
+      "source_hash": 3373332085
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "NAME_INPUT_000",
+      "source": "名前入力",
+      "target": "Enter Name",
+      "status": "translated",
+      "source_hash": 1079957272
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "NAME_INPUT_001",
+      "source": "決定して次へ",
+      "target": "Confirm and Continue",
+      "status": "translated",
+      "source_hash": 4175605885
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "NAME_INPUT_003",
+      "source": "プロデューサー名を入力してください",
+      "target": "Please enter your Producer name.",
+      "status": "translated",
+      "source_hash": 1391163638
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "NAME_INPUT_004",
+      "source": "ユニット名を入力してください",
+      "target": "Please enter a unit name.",
+      "status": "translated",
+      "source_hash": 3476832335
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_COMMU_001",
+      "source": "選択肢切替（左）",
+      "target": "Switch Choice (Left)",
+      "status": "translated",
+      "source_hash": 2186761866
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_COMMU_002",
+      "source": "選択肢切替（右）",
+      "target": "Switch Choice (Right)",
+      "status": "translated",
+      "source_hash": 2430794084
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_COMMU_003",
+      "source": "選択肢（左）",
+      "target": "Choice (Left)",
+      "status": "translated",
+      "source_hash": 677289473
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_001",
+      "source": "ウィンドウ",
+      "target": "Windowed",
+      "status": "translated",
+      "source_hash": 685054679
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_002",
+      "source": "フルスクリーン",
+      "target": "Fullscreen",
+      "status": "translated",
+      "source_hash": 979416377
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_003",
+      "source": "仮想フルスクリーン",
+      "target": "Borderless Fullscreen",
+      "status": "translated",
+      "source_hash": 2195509852
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_004",
+      "source": "可変",
+      "target": "Variable",
+      "status": "translated",
+      "source_hash": 520874725
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_005",
+      "source": "低",
+      "target": "Low",
+      "status": "translated",
+      "source_hash": 2813824384
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_006",
+      "source": "中",
+      "target": "Medium",
+      "status": "translated",
+      "source_hash": 3036815982
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_007",
+      "source": "高",
+      "target": "High",
+      "status": "translated",
+      "source_hash": 230573323
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_008",
+      "source": "レイトレース",
+      "target": "Ray Tracing",
+      "status": "translated",
+      "source_hash": 1440568669
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_009",
+      "source": "OFF",
+      "target": "OFF",
+      "status": "translated",
+      "source_hash": 3982570040
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_010",
+      "source": "ON",
+      "target": "ON",
+      "status": "translated",
+      "source_hash": 1556315436
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_011",
+      "source": "近",
+      "target": "Near",
+      "status": "translated",
+      "source_hash": 3833535049
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_012",
+      "source": "遠",
+      "target": "Far",
+      "status": "translated",
+      "source_hash": 4140479911
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_013",
+      "source": "DirectX11",
+      "target": "DirectX11",
+      "status": "translated",
+      "source_hash": 1316410050
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHICDIT_014",
+      "source": "DirectX12",
+      "target": "DirectX12",
+      "status": "translated",
+      "source_hash": 3550603899
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_001",
+      "source": "画面解像度",
+      "target": "Screen Resolution",
+      "status": "translated",
+      "source_hash": 227950203
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_002",
+      "source": "スクリーンモード",
+      "target": "Screen Mode",
+      "status": "translated",
+      "source_hash": 522424725
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_003",
+      "source": "最大フレームレート",
+      "target": "Max Frame Rate",
+      "status": "translated",
+      "source_hash": 2812278512
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_004",
+      "source": "アンチエイリアス品質",
+      "target": "Anti-Aliasing Quality",
+      "status": "translated",
+      "source_hash": 977849929
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_005",
+      "source": "内部解像度",
+      "target": "Internal Resolution",
+      "status": "translated",
+      "source_hash": 2197072172
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_006",
+      "source": "シャドウ品質",
+      "target": "Shadow Quality",
+      "status": "translated",
+      "source_hash": 2420180674
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_007",
+      "source": "垂直同期(VSync)",
+      "target": "Vertical Sync (VSync)",
+      "status": "translated",
+      "source_hash": 687694247
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_008",
+      "source": "被写界深度品質",
+      "target": "Depth of Field Quality",
+      "status": "translated",
+      "source_hash": 1889432049
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_009",
+      "source": "LOD距離",
+      "target": "LOD Distance",
+      "status": "translated",
+      "source_hash": 3357677204
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_010",
+      "source": "リフレクション",
+      "target": "Reflections",
+      "status": "translated",
+      "source_hash": 2038454656
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_GRAPHIC_011",
+      "source": "DirectXバージョン",
+      "target": "DirectX Version",
+      "status": "translated",
+      "source_hash": 3241950949
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_001",
+      "source": "決定",
+      "target": "Confirm",
+      "status": "translated",
+      "source_hash": 2995511487
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_002",
+      "source": "キャンセル",
+      "target": "Cancel",
+      "status": "translated",
+      "source_hash": 2688438097
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_003",
+      "source": "カーソル移動（上）",
+      "target": "Move Cursor (Up)",
+      "status": "translated",
+      "source_hash": 411183156
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_004",
+      "source": "カーソル移動（下）",
+      "target": "Move Cursor (Down)",
+      "status": "translated",
+      "source_hash": 2236944525
+    },
+    {
+      "namespace": "ST_Out_UI",
+      "key": "OPTION_CATEGORY_KEY_005",
+      "source": "カーソル移動（左）",
+      "target": "Move Cursor (Left)",
+      "status": "translated",
+      "source_hash": 1038710760
+    }
+  ]
+}

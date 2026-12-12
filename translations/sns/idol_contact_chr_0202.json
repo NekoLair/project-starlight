@@ -1,0 +1,4939 @@
+{
+  "schema_version": 1,
+  "category": "sns_idol_contact_chr_0202",
+  "description": "Extracted from UE4 SNS DataTable idol_contact_chr_0202 (548 rows).",
+  "entries": [
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_001",
+      "source": "これからよろしく",
+      "target": "Nice Working With You",
+      "status": "translated",
+      "source_hash": 1321498610,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_001_0001",
+      "source": "お疲れさま、プロデューサー",
+      "target": "Heya, Producer. Nice work today.",
+      "status": "translated",
+      "source_hash": 1427320715,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_001_0002",
+      "source": "杏だよ",
+      "target": "It's Anzu.",
+      "status": "translated",
+      "source_hash": 885199864,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_001_0003",
+      "source": "プロデューサーにメッセージが送れるって\n聞いたから、テストなう",
+      "target": "Heard I can message you on here,\nProducer, so… testing, testing.",
+      "status": "translated",
+      "source_hash": 2902572449,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_001_0004",
+      "source": "これが初めてのメッセージだし\n改めてこれからよろしくってことで",
+      "target": "Since this is my first message,\nlet's get along from here on out.",
+      "status": "translated",
+      "source_hash": 170123819,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_001_0005",
+      "source": "でも杏、いろいろと忙しいから\nあんまり送れないかも",
+      "target": "I'm pretty busy with stuff, though,\nso I might not text much.",
+      "status": "translated",
+      "source_hash": 2987450147,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_001_0006",
+      "source": "気長に待っててね、プロデューサー",
+      "target": "Just sit tight and wait, Producer.",
+      "status": "translated",
+      "source_hash": 3377894941,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_001_0007",
+      "source": "じゃ、そんな感じでよろしくー",
+      "target": "Anyway, yeah. Nice working with ya～",
+      "status": "translated",
+      "source_hash": 1530992505,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_002",
+      "source": "交流会は大事",
+      "target": "Mixers Are Important",
+      "status": "translated",
+      "source_hash": 1723872444,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0001",
+      "source": "今日のお花見、楽しかったね",
+      "target": "Today's cherry blossom viewing was fun.",
+      "status": "translated",
+      "source_hash": 2675021425,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0002",
+      "source": "昼間から遊んで食べて寝る",
+      "target": "Playing, eating, and napping\nin the middle of the day.",
+      "status": "translated",
+      "source_hash": 2365429221,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0003",
+      "source": "最高。こんな日がずっと続いたらいいな～",
+      "target": "Peak living. Wish every day was like this～",
+      "status": "translated",
+      "source_hash": 3095939219,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0004",
+      "source": "短冊みんなで書いたの、\nなんか良かったよね",
+      "target": "Writing wishes on those strips\ntogether was kinda nice.",
+      "status": "translated",
+      "source_hash": 1252204064,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0005",
+      "source": "けっこうみんな真剣だったから、\n何書くか迷ったけど…",
+      "target": "Everyone was super serious about it,\nso I wasn't sure what to write, but…",
+      "status": "translated",
+      "source_hash": 3485060176,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0006",
+      "source": "いい思い出になったね",
+      "target": "It made for a good memory.",
+      "status": "translated",
+      "source_hash": 3320410833,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0007",
+      "source": "開催してくれて、ありがと～",
+      "target": "Thanks for hosting it～",
+      "status": "translated",
+      "source_hash": 2184781092,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0008",
+      "source": "これからも交流会を開くべきだと思うな",
+      "target": "I really think we should keep\nhaving mixers like this.",
+      "status": "translated",
+      "source_hash": 3699498099,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_002_0009",
+      "source": "やるなら、昼から開催で\nよろしくお願いしまーす！",
+      "target": "Next time, schedule it for midday,\nplease and thank you!",
+      "status": "translated",
+      "source_hash": 754067934,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_003",
+      "source": "スプリングナイト、お疲れ",
+      "target": "Nice Work on Spring Night",
+      "status": "translated",
+      "source_hash": 3401864645,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_003_0001",
+      "source": "なんとか無事に終わってよかったよ",
+      "target": "Glad we wrapped that up without a hitch.",
+      "status": "translated",
+      "source_hash": 809464043,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_003_0002",
+      "source": "まあ、杏の労働の対価って考えれば\n妥当な結果だよね",
+      "target": "Well, for the labor I put in,\nthat's only a fair return.",
+      "status": "translated",
+      "source_hash": 253058505,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_003_0003",
+      "source": "ルミナスには、いろんなメンバーが\nいるから、ほんとに助かるよ",
+      "target": "LUMINOUS has so many different members,\nit really takes the load off me.",
+      "status": "translated",
+      "source_hash": 280917760,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_003_0004",
+      "source": "みんなが最高のステージにしてくれるから",
+      "target": "Everyone else makes the stage amazing.",
+      "status": "translated",
+      "source_hash": 2660249614,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_003_0005",
+      "source": "とはいえ、今月の杏は長時間労働を、\nこなしてきたことを忘れずに！",
+      "target": "Still, don't forget I pulled some\nserious overtime hours this month!",
+      "status": "translated",
+      "source_hash": 105256301,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_003_0006",
+      "source": "じゃ、杏は寝まーす。おやすみ",
+      "target": "Anyway, I'm hitting the hay. Night.",
+      "status": "translated",
+      "source_hash": 518534623,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_004",
+      "source": "今日のこと",
+      "target": "About Today",
+      "status": "translated",
+      "source_hash": 4057659451,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_004_0001",
+      "source": "お疲れさま、プロデューサー。\nなんか今日、穏やかじゃなかったね",
+      "target": "Nice work today, Producer.\nThings got pretty intense, huh.",
+      "status": "translated",
+      "source_hash": 62845117,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_004_0002",
+      "source": "亜夜ちゃんだっけ？",
+      "target": "Her name was Aya, right?",
+      "status": "translated",
+      "source_hash": 3950411782,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_004_0003",
+      "source": "いきなり事務所に殴り込んでくるなんて、\nすごい子だったねー",
+      "target": "Storming into the office like that…\nWhat a wild kid.",
+      "status": "translated",
+      "source_hash": 3846657830,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_004_0004",
+      "source": "見るからに熱血って感じだったし\nやる気がすごいよね",
+      "target": "She's got that hot-blooded vibe\nand way too much motivation.",
+      "status": "translated",
+      "source_hash": 2074604595,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_004_0005",
+      "source": "ただ、心白ちゃんとごたごたしそうな予感。\n杏、そーゆーの苦手だからよろしくー",
+      "target": "Feels like drama's brewing with Kohaku.\nI hate that stuff, so over to you～",
+      "status": "translated",
+      "source_hash": 732727019,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_004_0006",
+      "source": "ま、プロデューサーならうまくやれるよね。\nいい感じにささっと解決しちゃって",
+      "target": "Well, you'll figure it out, Producer.\nWrap it up nice and quick, okay?",
+      "status": "translated",
+      "source_hash": 3617985122,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_004_0007",
+      "source": "プロデューサーの手腕に乞うご期待！\nがんばれー",
+      "target": "Counting on your skills, Producer!\nGood luck～",
+      "status": "translated",
+      "source_hash": 576507507,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_005",
+      "source": "見返リヲ求ム！",
+      "target": "Demand for Compensation!",
+      "status": "translated",
+      "source_hash": 585168182,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0001",
+      "source": "ライブお疲れ",
+      "target": "Nice work on the live show.",
+      "status": "translated",
+      "source_hash": 1008756165,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0002",
+      "source": "今回も盛り上がって、よかったねー",
+      "target": "Glad the crowd was super hyped again～",
+      "status": "translated",
+      "source_hash": 2722438845,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0003",
+      "source": "まさか２ヶ月連続で、\n杏が歌唱メンバーになるとは……",
+      "target": "Never thought I'd get picked to sing\ntwo months in a row…",
+      "status": "translated",
+      "source_hash": 4141817916,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0004",
+      "source": "あー働きすぎたー。\n普通のお休みじゃ疲れがとれないよー",
+      "target": "Ugh, I worked way too hard.\nA normal day off won't fix this fatigue.",
+      "status": "translated",
+      "source_hash": 2711182389,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0005",
+      "source": "杏が言いたいこと、分かるよね？\nチラチラッ",
+      "target": "You know what I'm getting at, right?\n(glance, glance)",
+      "status": "translated",
+      "source_hash": 3008316975,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0006",
+      "source": "そうそう。ライブのあとに、菜々ちゃんが、\nスイーツ店に連れてってくれたんだ",
+      "target": "Oh, right. After the live show,\nNana took me to a sweets shop.",
+      "status": "translated",
+      "source_hash": 819140310,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0007",
+      "source": "すごくおいしかったよ",
+      "target": "It was super good.",
+      "status": "translated",
+      "source_hash": 803713188,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0008",
+      "source": "やっぱり労働には報酬が必要だよね。\nここが手腕の見せ所じゃない？",
+      "target": "Labor deserves proper compensation.\nTime to show what you've got, right?",
+      "status": "translated",
+      "source_hash": 1008081956,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_005_0009",
+      "source": "期待しちゃっていいよね？\nプロデューサー<img id=\"emoji_05\"/>",
+      "target": "I can get my hopes up, right?\nProducer <img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 417714505,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_006",
+      "source": "ゲーム合宿やりたい！",
+      "target": "Let's Do a Gaming Camp!",
+      "status": "translated",
+      "source_hash": 2416696523,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0001",
+      "source": "ドキュメンタリー撮影、お疲れさま。\n楽しかったよ",
+      "target": "Nice work on the documentary shoot.\nThat was actually fun.",
+      "status": "translated",
+      "source_hash": 3149823596,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0002",
+      "source": "ゲームやってただけだけど……\nいい感じだったよね",
+      "target": "I was just playing games, but…\nit turned out pretty well.",
+      "status": "translated",
+      "source_hash": 2686686242,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0003",
+      "source": "そういう仕事、もっと取ってきてほしいな。\nそしたら、杏やる気出すよ！　たぶん",
+      "target": "Bring me more jobs like that.\nThen I'll get motivated! Probably.",
+      "status": "translated",
+      "source_hash": 1377817906,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0004",
+      "source": "心白ちゃんとゲームした時、\nかなり盛り上がってたよね、番組的に",
+      "target": "Playing games with Kohaku got\npretty hype for the show, huh.",
+      "status": "translated",
+      "source_hash": 3857612892,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0005",
+      "source": "心白ちゃんがゲームをするイメージ\nなかったから、完全にダークホースだったよ",
+      "target": "Didn't peg Kohaku as a gamer,\nso she was a total dark horse.",
+      "status": "translated",
+      "source_hash": 2592063568,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0006",
+      "source": "あのあと、ゲーム好きのメンバーで\nゲーム合宿もいいかもって話になってさ",
+      "target": "Afterward, the gamers talked about\ndoing a gaming boot camp together.",
+      "status": "translated",
+      "source_hash": 2239832667,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0007",
+      "source": "アイドルのゲーム合宿とか\n撮れ高、期待できそうじゃない？",
+      "target": "An idol gaming boot camp sounds like\nTV gold, don't you think?",
+      "status": "translated",
+      "source_hash": 2807560139,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_006_0008",
+      "source": "というわけでプロデューサー\n企画よろしく！",
+      "target": "So yeah, Producer,\ngo pitch that for us!",
+      "status": "translated",
+      "source_hash": 206237957,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_007",
+      "source": "杏なりの処世術",
+      "target": "Anzu's Survival Strategy",
+      "status": "translated",
+      "source_hash": 2721964384,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_007_0001",
+      "source": "疲れた",
+      "target": "I'm beat.",
+      "status": "translated",
+      "source_hash": 2005348358,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_007_0002",
+      "source": "冗談抜きで死ぬかと思った",
+      "target": "No joke, I thought I was gonna die.",
+      "status": "translated",
+      "source_hash": 3560479953,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_007_0003",
+      "source": "真ちゃんのペースに合わせて走るなんて、\nそもそも杏には無理な話だったんだよ",
+      "target": "Trying to run at Makoto's pace\nwas impossible for me from the start.",
+      "status": "translated",
+      "source_hash": 702542798,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_007_0004",
+      "source": "心白ちゃんが喫茶店に行こうって\n言ってくれて助かった……",
+      "target": "Kohaku suggesting we hit a cafe\ntotally saved my life…",
+      "status": "translated",
+      "source_hash": 943099612,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_007_0005",
+      "source": "おかげでなんとか最後まで\n生き延びられたよ",
+      "target": "Thanks to her, I somehow survived\nall the way to the end.",
+      "status": "translated",
+      "source_hash": 3080738848,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_007_0006",
+      "source": "これからは、うまく心白ちゃんの\n影に隠れて回避するよ",
+      "target": "From now on, I'll hide behind Kohaku\nto dodge stuff like that.",
+      "status": "translated",
+      "source_hash": 1677259143,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_007_0007",
+      "source": "ライブのためのレッスンで倒れたら\n本末転倒だもんね",
+      "target": "Collapsing during a lesson for a\nlive show defeats the whole point.",
+      "status": "translated",
+      "source_hash": 2960366884,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_008",
+      "source": "たまにはアウトドアも",
+      "target": "Outdoors Is Fine Sometimes",
+      "status": "translated",
+      "source_hash": 2420442910,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_008_0001",
+      "source": "海、楽しかったよ",
+      "target": "The beach was fun.",
+      "status": "translated",
+      "source_hash": 3183161381,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_008_0002",
+      "source": "プロデューサー、\n連れてってくれてありがとね",
+      "target": "Thanks for taking us out there,\nProducer.",
+      "status": "translated",
+      "source_hash": 557820859,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_008_0003",
+      "source": "海の上で何も考えずに、\nだらだらするのも悪くなかったよ",
+      "target": "Floating on the water, spacing out\nand lazing around wasn't half bad.",
+      "status": "translated",
+      "source_hash": 2857340374,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_008_0004",
+      "source": "波の揺れがいい感じに、\n杏を眠りへと誘う……",
+      "target": "The gentle sway of the waves\njust lulls me right to sleep…",
+      "status": "translated",
+      "source_hash": 2951933334,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_008_0005",
+      "source": "また、みんなと海に行きたいね",
+      "target": "Let's go to the beach again sometime.",
+      "status": "translated",
+      "source_hash": 2786437359,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_008_0006",
+      "source": "プライベートビーチとかどう？\nプロデューサーなら用意してくれるよね",
+      "target": "How about a private beach?\nYou can hook us up, right, Producer?",
+      "status": "translated",
+      "source_hash": 2740647334,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_008_0007",
+      "source": "楽しみにしてるよ",
+      "target": "Looking forward to it.",
+      "status": "translated",
+      "source_hash": 450751514,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_009",
+      "source": "月に１度はパーティーを！",
+      "target": "One Party a Month!",
+      "status": "translated",
+      "source_hash": 1685073990,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_009_0001",
+      "source": "今日はいい１日だったね",
+      "target": "Today was a good day.",
+      "status": "translated",
+      "source_hash": 1652279501,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_009_0002",
+      "source": "のんびりして、お団子食べて、\nだらだらして、ゲームして",
+      "target": "Chilling, eating dango,\nlazing around, playing games.",
+      "status": "translated",
+      "source_hash": 2361184029,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_009_0003",
+      "source": "まったり最高。\n毎日の労働が報われた気がするよ",
+      "target": "Peak relaxation.\nMakes all my daily labor feel worth it.",
+      "status": "translated",
+      "source_hash": 567947742,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_009_0004",
+      "source": "毎日こんな感じだったらいいのになー",
+      "target": "Wish every day could be like this～",
+      "status": "translated",
+      "source_hash": 2713125157,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_009_0005",
+      "source": "そういうわけで、\n来月はなにパーティーにする？",
+      "target": "So, what kind of party are we\ndoing next month?",
+      "status": "translated",
+      "source_hash": 3253841317,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_009_0006",
+      "source": "あ。あくまでみんなと\n交流を深めたいから言ってるんだよ",
+      "target": "Oh, I'm only asking so we can all\nget closer as a team, obviously.",
+      "status": "translated",
+      "source_hash": 1318110028,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_009_0007",
+      "source": "そこのところ、間違えないようにね！",
+      "target": "Don't get the wrong idea, okay!",
+      "status": "translated",
+      "source_hash": 1453129678,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_010",
+      "source": "杏にお菓子を！",
+      "target": "Give Anzu Sweets!",
+      "status": "translated",
+      "source_hash": 1745061898,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0001",
+      "source": "聞いてよプロデューサー",
+      "target": "Listen to this, Producer.",
+      "status": "translated",
+      "source_hash": 3671144668,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0002",
+      "source": "ハロウィンイベントの\nクイズコーナーあったでしょ？",
+      "target": "Remember the quiz segment at the\nHalloween event?",
+      "status": "translated",
+      "source_hash": 1820174777,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0003",
+      "source": "あの賞品の飴、きらりと半分こしたから\nすぐに食べ終わっちゃったんだよねー",
+      "target": "I split the prize candy with Kirari,\nso we finished it in no time～",
+      "status": "translated",
+      "source_hash": 3305691589,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0004",
+      "source": "だから、ファンに配る用の飴、\n杏が毒見役を買って出たんだけど",
+      "target": "So I volunteered to taste-test the\ncandy meant for the fans, and…",
+      "status": "translated",
+      "source_hash": 3384488061,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0005",
+      "source": "きらりに阻まれてしまったよ",
+      "target": "Kirari completely shut me down.",
+      "status": "translated",
+      "source_hash": 949278796,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0006",
+      "source": "だけど、杏はタダでは転ばないんだ",
+      "target": "Still, I never walk away empty-handed.",
+      "status": "translated",
+      "source_hash": 3443282079,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0007",
+      "source": "イベントが終わって、飴があまってたから\nお願いしてもらってきたのだった",
+      "target": "There was leftover candy after the event,\nso I asked nicely and got some.",
+      "status": "translated",
+      "source_hash": 3583399972,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0008",
+      "source": "というわけで今、堪能中～",
+      "target": "Which means I'm enjoying it right now～",
+      "status": "translated",
+      "source_hash": 292369835,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_010_0009",
+      "source": "飴うまー",
+      "target": "Candy is so good～",
+      "status": "translated",
+      "source_hash": 1881917759,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_011",
+      "source": "よかったよかった",
+      "target": "Good, Good",
+      "status": "translated",
+      "source_hash": 2910892137,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_011_0001",
+      "source": "プロデューサー、お疲れ",
+      "target": "Nice work, Producer.",
+      "status": "translated",
+      "source_hash": 205391265,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_011_0002",
+      "source": "最終選考会、通ってよかったよ",
+      "target": "Glad we passed the final selection.",
+      "status": "translated",
+      "source_hash": 3018800468,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_011_0003",
+      "source": "なんだかんだで、杏も\n大舞台に立つことになっちゃったけど……",
+      "target": "Somehow I ended up standing on the\nbig stage too, huh…",
+      "status": "translated",
+      "source_hash": 2544458765,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_011_0004",
+      "source": "ここまで来て働きたくない、なんて\n野暮なことは言わないから安心してね",
+      "target": "Don't worry, I'm not gonna be a buzzkill\nand say I don't wanna work this far in.",
+      "status": "translated",
+      "source_hash": 1885429792,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_011_0005",
+      "source": "でもその代わり、もし最後のステージで\n最高のライブができたら……",
+      "target": "In exchange, if we pull off the best\nlive show on that final stage…",
+      "status": "translated",
+      "source_hash": 1693717761,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_011_0006",
+      "source": "その時は遠慮なく、\n杏のお願いを聞いてもらうからね！",
+      "target": "You're granting my request with\nzero hesitation, got it!",
+      "status": "translated",
+      "source_hash": 2495966253,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_012",
+      "source": "メリークリスマス！",
+      "target": "Merry Christmas!",
+      "status": "translated",
+      "source_hash": 3041084179,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0001",
+      "source": "プロデューサー、メリクリー",
+      "target": "Merry Christmas, Producer～",
+      "status": "translated",
+      "source_hash": 2519948542,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0002",
+      "source": "お花見に、お月見に、クリスマス……\nこんなにパーティー三昧とは思わなかったよ",
+      "target": "Flower viewing, moon viewing, Christmas…\nDidn't expect this many parties.",
+      "status": "translated",
+      "source_hash": 2482713966,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0003",
+      "source": "うれしい誤算ってやつだね",
+      "target": "Talk about a pleasant surprise.",
+      "status": "translated",
+      "source_hash": 3017172432,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0004",
+      "source": "あ。パーティーは最高だったけど、\nプロデューサー、何か忘れてない？",
+      "target": "Oh. The party was great, Producer,\nbut aren't you forgetting something?",
+      "status": "translated",
+      "source_hash": 662898505,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0005",
+      "source": "そう、プレゼント！",
+      "target": "That's right—presents!",
+      "status": "translated",
+      "source_hash": 3723989929,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0006",
+      "source": "杏、まだクリスマスプレゼント\nもらってないなぁ～……チラッ",
+      "target": "I haven't gotten a Christmas present\nyet… (glance)",
+      "status": "translated",
+      "source_hash": 1556508710,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0007",
+      "source": "ま、パーティーを開いてくれたってことで、\nプレゼントは免じてあげるよ",
+      "target": "Eh, since you threw us a party,\nI'll let you off the hook this time.",
+      "status": "translated",
+      "source_hash": 3685448439,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0008",
+      "source": "それにもしかしたら、サンタクロースが\n杏だけにプレゼントをくれるかもしれないし",
+      "target": "Besides, maybe Santa Claus will bring\na present just for me.",
+      "status": "translated",
+      "source_hash": 1348969222,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_012_0009",
+      "source": "……なんてね",
+      "target": "…Just kidding.",
+      "status": "translated",
+      "source_hash": 908761842,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_013",
+      "source": "ラストライブ",
+      "target": "The Last Live",
+      "status": "translated",
+      "source_hash": 2871913252,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_013_0001",
+      "source": "ラストライブ、お疲れさまー",
+      "target": "Nice work on the last live show～",
+      "status": "translated",
+      "source_hash": 3227087821,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_013_0002",
+      "source": "無事に終わったのはよかったけど、\n杏はもう１歩も動けません……",
+      "target": "Glad it went smoothly, but I literally\ncannot move another muscle…",
+      "status": "translated",
+      "source_hash": 697193910,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_013_0003",
+      "source": "いま、最後の力を振り絞って、\nこのメッセージを打ってるところ",
+      "target": "I'm using the last ounce of my strength\njust to type this message.",
+      "status": "translated",
+      "source_hash": 1579798147,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_013_0004",
+      "source": "でも、まあ……、\nみんなとのステージは、悪くなかったかな",
+      "target": "Still, well…\nPerforming with everyone wasn't bad.",
+      "status": "translated",
+      "source_hash": 1827839573,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_013_0005",
+      "source": "あ、そうそう。ここまで来たら、杏の\nお願いを聞いてもらう約束。覚えてるよね？",
+      "target": "Oh, right. You remember your promise to\ngrant my request once we made it here?",
+      "status": "translated",
+      "source_hash": 3154096702,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_013_0006",
+      "source": "忘れたとは言わせないよ。\n頑張ったご褒美、絶対もらうから！",
+      "target": "Don't pretend you forgot.\nI'm definitely collecting my reward!",
+      "status": "translated",
+      "source_hash": 1625227459,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_013_0007",
+      "source": "プロデューサー。\n楽しみにしてるね",
+      "target": "Producer.\nI'm looking forward to it.",
+      "status": "translated",
+      "source_hash": 3912954662,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_014",
+      "source": "ありがとう",
+      "target": "Thanks",
+      "status": "translated",
+      "source_hash": 2377562944,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0001",
+      "source": "まさか最後にディアマントと、\n一緒にステージに立つとはね",
+      "target": "Never thought we'd share the stage\nwith Diamant at the very end.",
+      "status": "translated",
+      "source_hash": 2181208476,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0002",
+      "source": "びっくりしたけど、\nみんな楽しそうだったし。杏も楽しかったよ",
+      "target": "It surprised me, but everyone looked\nhappy, and I had fun too.",
+      "status": "translated",
+      "source_hash": 1692903815,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0003",
+      "source": "そのぶん、めちゃくちゃ疲れたけど。\n１年間は休憩しないと動けないよ",
+      "target": "I'm completely wiped out now, though.\nGonna need a full year of rest to move.",
+      "status": "translated",
+      "source_hash": 4209471050,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0004",
+      "source": "ただ、杏がここまでやってこれたのは、\nプロデューサーのおかげかな",
+      "target": "Still, I guess I only made it this far\nthanks to you, Producer.",
+      "status": "translated",
+      "source_hash": 3832178223,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0005",
+      "source": "杏をなんだかんだ最後まで働かせるなんて、\nさすがプロデューサーだね",
+      "target": "Getting me to work all the way to the\nend? Classic Producer.",
+      "status": "translated",
+      "source_hash": 470325972,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0006",
+      "source": "ルミナスは解散しちゃうけど…",
+      "target": "LUMINOUS is disbanding, but…",
+      "status": "translated",
+      "source_hash": 1517572039,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0007",
+      "source": "プロデューサーとなら\nまた働いてもいいかもね",
+      "target": "If it's with you, Producer,\nI might not mind working again.",
+      "status": "translated",
+      "source_hash": 512306202,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0008",
+      "source": "あ、そうそう。\nいい感じの写真、もらったからシェアしとく",
+      "target": "Oh, right. Got a nice photo,\nso I'll share it with you.",
+      "status": "translated",
+      "source_hash": 1066011401,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_014_0009",
+      "source": "じゃ、またねー",
+      "target": "Well, see ya～",
+      "status": "translated",
+      "source_hash": 23290389,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_015",
+      "source": "念のための確認",
+      "target": "Just Double-Checking",
+      "status": "translated",
+      "source_hash": 1747062440,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_015_0001",
+      "source": "プロデューサー、今日はお疲れさま",
+      "target": "Nice work today, Producer.",
+      "status": "translated",
+      "source_hash": 2036824319,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_015_0002",
+      "source": "アメリカの件は、\n長期計画でのんびり進めよっか",
+      "target": "Let's take the America thing nice\nand slow as a long-term plan.",
+      "status": "translated",
+      "source_hash": 3934445688,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_015_0003",
+      "source": "無理せず一獲千金が、杏のモットーだから",
+      "target": "Get rich quick with zero strain—\nthat's my motto.",
+      "status": "translated",
+      "source_hash": 3556174627,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_015_0004",
+      "source": "焦らずやっていこー",
+      "target": "No need to rush～",
+      "status": "translated",
+      "source_hash": 2116643619,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_015_0005",
+      "source": "プロデューサーも、\nあんまり張り切りすぎないでね",
+      "target": "Don't push yourself too hard either,\nProducer.",
+      "status": "translated",
+      "source_hash": 342740998,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_015_0006",
+      "source": "でも、杏が楽してビッグになれるプランを、\n考えておいてくれると嬉しいな",
+      "target": "Though I'd love it if you cooked up\nan easy plan to make me huge.",
+      "status": "translated",
+      "source_hash": 1102913981,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_015_0007",
+      "source": "じゃ、改めてよろしく",
+      "target": "Anyway, I'm counting on you.",
+      "status": "translated",
+      "source_hash": 3650400659,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_016",
+      "source": "疲れた",
+      "target": "Tired",
+      "status": "translated",
+      "source_hash": 2005348358,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_016_0001",
+      "source": "レッスン、疲れた……",
+      "target": "That lesson wiped me out…",
+      "status": "translated",
+      "source_hash": 2780753163,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_016_0002",
+      "source": "休憩をいれなかったら、\n杏は再起不能になっていたよ",
+      "target": "If we hadn't taken a break,\nI would've been down for the count.",
+      "status": "translated",
+      "source_hash": 3057188214,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_016_0003",
+      "source": "たっぷりの休憩と、\nちょっぴりのレッスン……",
+      "target": "Tons of breaks and just a tiny\nbit of lesson…",
+      "status": "translated",
+      "source_hash": 2112910980,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_016_0004",
+      "source": "なにごとも、ほどほどが一番だよー",
+      "target": "Moderation is key in everything～",
+      "status": "translated",
+      "source_hash": 406367685,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_016_0005",
+      "source": "プロデューサーも肩の力抜いて、\nだらだらした方がいいんじゃない？",
+      "target": "Shouldn't you loosen up and slack off\na bit too, Producer?",
+      "status": "translated",
+      "source_hash": 3790160398,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_017",
+      "source": "休憩は大事",
+      "target": "Breaks Are Important",
+      "status": "translated",
+      "source_hash": 2660342250,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_017_0001",
+      "source": "ふぅ、今日は疲れたー",
+      "target": "Phew, today was exhausting～",
+      "status": "translated",
+      "source_hash": 1262659359,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_017_0002",
+      "source": "まさか、杏が買い出しに\n付き合わされるとは……",
+      "target": "Never thought I'd get dragged along\non a supply run…",
+      "status": "translated",
+      "source_hash": 2601849851,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_017_0003",
+      "source": "でも、お菓子の補充もできたし、\nカフェのスイーツもおいしかったからいいや",
+      "target": "Well, I restocked my snacks and the\ncafe sweets were good, so whatever.",
+      "status": "translated",
+      "source_hash": 3171365021,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_017_0004",
+      "source": "ねえ、プロデューサーって\nちょっと真面目すぎない？",
+      "target": "Hey, Producer, aren't you a little\ntoo serious?",
+      "status": "translated",
+      "source_hash": 2640502658,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_017_0005",
+      "source": "杏たちのために頑張るのはいいけど、\nたまにはのんびりした方がいいと思うよ",
+      "target": "Working hard for us is nice and all,\nbut you should chill out sometimes.",
+      "status": "translated",
+      "source_hash": 3957952985,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_017_0006",
+      "source": "杏が正しい休息の取り方教えてあげる。\nだから１ヶ月くらい休も？",
+      "target": "I'll teach you the right way to rest.\nLet's take a month off, yeah?",
+      "status": "translated",
+      "source_hash": 427946540,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_017_0007",
+      "source": "スケジュールについては\nまたカフェで相談しよー",
+      "target": "We can talk schedules at the cafe\nnext time～",
+      "status": "translated",
+      "source_hash": 3337132758,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_018",
+      "source": "ウサギソファの使い方",
+      "target": "How to Use the Bunny Sofa",
+      "status": "translated",
+      "source_hash": 1292801724,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_018_0001",
+      "source": "いやー、やっぱりウサギソファは最高だね",
+      "target": "Man, that bunny sofa really is the best.",
+      "status": "translated",
+      "source_hash": 632602457,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_018_0002",
+      "source": "おかげさまで、ぐっすり昼寝ができたよ",
+      "target": "Got a super solid nap in thanks to it.",
+      "status": "translated",
+      "source_hash": 2821775532,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_018_0003",
+      "source": "うん、満足満足",
+      "target": "Yep, totally satisfied.",
+      "status": "translated",
+      "source_hash": 301565120,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_018_0004",
+      "source": "あのソファ、\nみんなも使っていいって言ったけど",
+      "target": "I told everyone they're allowed\nto use that sofa, and…",
+      "status": "translated",
+      "source_hash": 1772261550,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_018_0005",
+      "source": "プロデューサーも、使っていいからね。\n杏が使ってる時は、もちろんダメだけど",
+      "target": "You can use it too, Producer.\nNot when I'm on it, obviously.",
+      "status": "translated",
+      "source_hash": 3205443790,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_018_0006",
+      "source": "でも、使った後は使う前よりも、\nちゃんと綺麗にしておくように",
+      "target": "Just make sure you leave it cleaner\nthan you found it.",
+      "status": "translated",
+      "source_hash": 3135343259,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_018_0007",
+      "source": "あ、もしスナック菓子とか落ちてたら、\n掃除しておいてねー",
+      "target": "Oh, and if you see any snack crumbs,\ngo ahead and clean those up too～",
+      "status": "translated",
+      "source_hash": 2578047970,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_019",
+      "source": "今までにない飴！",
+      "target": "Candy Like Never Before!",
+      "status": "translated",
+      "source_hash": 3495837016,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_019_0001",
+      "source": "プロデューサー、お疲れさま",
+      "target": "Nice work, Producer.",
+      "status": "translated",
+      "source_hash": 2958292687,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_019_0002",
+      "source": "って、打つのがつらい\n今日も疲れたー",
+      "target": "Ugh, even typing hurts.\nI'm so tired today～",
+      "status": "translated",
+      "source_hash": 717485362,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_019_0003",
+      "source": "あ、そうそう。\n飴のこと、ちゃんと覚えてるよね？",
+      "target": "Oh, right. You still remember\nthe candy, yeah?",
+      "status": "translated",
+      "source_hash": 4007019041,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_019_0004",
+      "source": "どんな飴を持ってきてくれるか、\nいまから楽しみにしてるよ",
+      "target": "Already looking forward to seeing\nwhat kind of candy you bring.",
+      "status": "translated",
+      "source_hash": 2749375594,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_019_0005",
+      "source": "すごくおいしい飴なんだろうなあー",
+      "target": "Bet it's gonna be super delicious～",
+      "status": "translated",
+      "source_hash": 792358912,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_019_0006",
+      "source": "ま、ハードルを上げてみたけど、\nそんなに深く考えなくてもいいよ",
+      "target": "Well, I raised the bar, sure,\nbut don't overthink it.",
+      "status": "translated",
+      "source_hash": 2045402097,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_019_0007",
+      "source": "プロデューサーなら、\nおいしい飴、用意してくれると思ってるから",
+      "target": "I know you'll bring good candy,\nProducer.",
+      "status": "translated",
+      "source_hash": 2442351332,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_020",
+      "source": "飴プロデュース",
+      "target": "Candy Produce",
+      "status": "translated",
+      "source_hash": 13770435,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_020_0001",
+      "source": "プロデューサー、今日は約束通り、\n飴持ってきてくれてありがと",
+      "target": "Thanks for bringing the candy like\nyou promised today, Producer.",
+      "status": "translated",
+      "source_hash": 3865065870,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_020_0002",
+      "source": "杏的には満足してるよ",
+      "target": "I'm pretty satisfied with it.",
+      "status": "translated",
+      "source_hash": 2225445478,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_020_0003",
+      "source": "プロデューサーが選んでくれたっていう\n特別感もあるし",
+      "target": "Feels kinda special knowing you\npicked it out, Producer.",
+      "status": "translated",
+      "source_hash": 213714172,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_020_0004",
+      "source": "ただ、別の飴で杏を釣って、更なる労働を\nさせようとしたのは問題アリだけど",
+      "target": "Trying to bait me with more candy to\nmake me work harder is shady, though.",
+      "status": "translated",
+      "source_hash": 688050998,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_020_0005",
+      "source": "ま、報酬次第かな！",
+      "target": "Well, depends on the reward!",
+      "status": "translated",
+      "source_hash": 1620280534,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_020_0006",
+      "source": "プロデューサーも杏のこと、\nわかってきたねー",
+      "target": "You're starting to figure me out,\nProducer～",
+      "status": "translated",
+      "source_hash": 640731774,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_021",
+      "source": "ちょっとなら",
+      "target": "Just a Little Bit",
+      "status": "translated",
+      "source_hash": 3244443379,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_021_0001",
+      "source": "今日は色々話ができてよかったよ",
+      "target": "Glad we got to talk about a bunch\nof stuff today.",
+      "status": "translated",
+      "source_hash": 647279086,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_021_0002",
+      "source": "やっぱりプロデューサーって熱いよね。\n杏たちのためにって思い、伝わったよ",
+      "target": "You really are passionate, Producer.\nI felt how much you care about us.",
+      "status": "translated",
+      "source_hash": 3697802473,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_021_0003",
+      "source": "まあ、ちょっとなら\nその思いに乗っかってもいいかな",
+      "target": "Well, I guess I can get on board\nwith that—just a little.",
+      "status": "translated",
+      "source_hash": 1145373963,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_021_0004",
+      "source": "プロデューサーとだったら、\nほんとにビッグドリーム叶えられそうだし",
+      "target": "Feels like with you, Producer,\nwe might actually hit that big dream.",
+      "status": "translated",
+      "source_hash": 83959917,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_021_0005",
+      "source": "杏もやる気出そうかなって",
+      "target": "Maybe I'll try getting motivated.",
+      "status": "translated",
+      "source_hash": 3557287046,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_021_0006",
+      "source": "少しだけね。……いや、ちょっとかな",
+      "target": "Just a bit. …Actually, just a tiny bit.",
+      "status": "translated",
+      "source_hash": 3788449400,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_022",
+      "source": "杏と甜花ちゃんのために！",
+      "target": "For Anzu and Tenka!",
+      "status": "translated",
+      "source_hash": 831053777,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0001",
+      "source": "ふふ、聞いてよプロデューサー",
+      "target": "Hehe, listen to this, Producer.",
+      "status": "translated",
+      "source_hash": 2613922733,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0002",
+      "source": "あれから甜花ちゃんと、けっこう\nゲームするようになったんだよね",
+      "target": "Since then, Tenka and I have been\nplaying games together a lot.",
+      "status": "translated",
+      "source_hash": 518721722,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0003",
+      "source": "事務所に来る楽しみが一つ増えたよ",
+      "target": "Gives me one more reason to actually\nshow up at the office.",
+      "status": "translated",
+      "source_hash": 2149701625,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0004",
+      "source": "いつか、本当に配信もしてみたいけど\n２人とも、プレイ中は無言になるんだよね",
+      "target": "I'd love to stream for real someday,\nbut we both go dead silent when playing.",
+      "status": "translated",
+      "source_hash": 3653058927,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0005",
+      "source": "だから、ここは思い切って\n無言のゲーム実況動画なんてどう？",
+      "target": "So how about we go bold and do\na completely silent Let's Play?",
+      "status": "translated",
+      "source_hash": 2519496757,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0006",
+      "source": "逆に新しくない？",
+      "target": "Wouldn't that actually be super fresh?",
+      "status": "translated",
+      "source_hash": 1928685487,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0007",
+      "source": "もしこれがヒットしたら、\nゲームしているだけで一攫千金……！",
+      "target": "If it blows up, we'll strike it rich\njust by playing games…!",
+      "status": "translated",
+      "source_hash": 3368924704,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_022_0008",
+      "source": "プロデューサー、腕の見せどころだね",
+      "target": "Time to work your magic, Producer.",
+      "status": "translated",
+      "source_hash": 3045512421,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_023",
+      "source": "無理は禁物",
+      "target": "Don't Overdo It",
+      "status": "translated",
+      "source_hash": 2235935723,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_023_0001",
+      "source": "今日はルミナスのために、\n杏もやる気出すって宣言しちゃったけど",
+      "target": "I know I declared I'd get motivated\nfor LUMINOUS today, but…",
+      "status": "translated",
+      "source_hash": 2337269386,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_023_0002",
+      "source": "プロデューサーは\n逆にやる気出しすぎないでね",
+      "target": "Don't you go getting too motivated\non me, Producer.",
+      "status": "translated",
+      "source_hash": 827332449,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_023_0003",
+      "source": "肝心のプロデューサーが頑張りすぎて、\n途中でつぶれちゃったら意味ないし",
+      "target": "No point if our trusty Producer works\ntoo hard and burns out halfway.",
+      "status": "translated",
+      "source_hash": 2514324867,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_023_0004",
+      "source": "本末転倒にもほどがあるからさ",
+      "target": "That'd be totally backwards.",
+      "status": "translated",
+      "source_hash": 1020939480,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_023_0005",
+      "source": "『楽してアイドル』実現のためにも、\n急がば回れ、だよ",
+      "target": "To make \"easy idol life\" a reality,\nslow and steady wins the race.",
+      "status": "translated",
+      "source_hash": 1957198257,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_023_0006",
+      "source": "と、いうことで、\n今日は帰ったら早めに寝よう",
+      "target": "So yeah, head home and hit the sack\nearly today.",
+      "status": "translated",
+      "source_hash": 1645768244,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_023_0007",
+      "source": "じゃ、お休み～",
+      "target": "Anyway, night～",
+      "status": "translated",
+      "source_hash": 3553468175,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_024",
+      "source": "次は負けない",
+      "target": "I Won't Lose Next Time",
+      "status": "translated",
+      "source_hash": 3712832158,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0001",
+      "source": "今日はよくもやってくれたね",
+      "target": "You've got some nerve pulling that today.",
+      "status": "translated",
+      "source_hash": 3201819444,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0002",
+      "source": "せっかく気持ちよく寝てたのに、\n邪魔するなんて、いい度胸じゃん",
+      "target": "Interrupting a top-tier nap like that?\nBold move.",
+      "status": "translated",
+      "source_hash": 761748688,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0003",
+      "source": "……まあ半分冗談だけど",
+      "target": "…Okay, I'm half kidding.",
+      "status": "translated",
+      "source_hash": 3495268870,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0004",
+      "source": "でも、楽なお仕事って\n嘘ついて杏を釣るとは",
+      "target": "Still, luring me in by lying that\nit was an easy job…",
+      "status": "translated",
+      "source_hash": 2180555410,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0005",
+      "source": "プロデューサーも、杏の扱い方、\nだんだんわかってきたよね",
+      "target": "You're really getting the hang of\nhandling me, Producer.",
+      "status": "translated",
+      "source_hash": 2674804958,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0006",
+      "source": "なかなか腕を上げてきたのは認めるよ",
+      "target": "I'll admit, your skills are improving.",
+      "status": "translated",
+      "source_hash": 2475341026,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0007",
+      "source": "今日は杏の負け〜",
+      "target": "You win this round～",
+      "status": "translated",
+      "source_hash": 463901836,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_024_0008",
+      "source": "でも次は負けないよ。\n杏に同じ手は通用しないのだー！",
+      "target": "I won't lose next time, though.\nThe same trick won't work twice!",
+      "status": "translated",
+      "source_hash": 3904574407,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_025",
+      "source": "最高のライブのために",
+      "target": "For the Best Live Show",
+      "status": "translated",
+      "source_hash": 2644730346,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0001",
+      "source": "プロデューサー、あれから\n『先立つもの』の用意はできた？",
+      "target": "Producer, did you get the 'upfront\nincentive' ready yet?",
+      "status": "translated",
+      "source_hash": 2310801442,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0002",
+      "source": "せっかく杏がやる気を\n出したんだから……ね？",
+      "target": "I actually got motivated for once,\nso… you know?",
+      "status": "translated",
+      "source_hash": 3969838761,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0003",
+      "source": "それなりのもの、楽しみにしてるよ",
+      "target": "Looking forward to something good.",
+      "status": "translated",
+      "source_hash": 1984281096,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0004",
+      "source": "でもライブやりたいってのは本当",
+      "target": "Actually, I really do wanna do\nthat live show.",
+      "status": "translated",
+      "source_hash": 230385462,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0005",
+      "source": "杏の目標にどれだけ近づいてるか、\n知っておきたいからね",
+      "target": "Gotta see how close I'm getting\nto my goal.",
+      "status": "translated",
+      "source_hash": 1468129940,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0006",
+      "source": "色々条件あげたけどさ",
+      "target": "I listed a bunch of conditions, sure.",
+      "status": "translated",
+      "source_hash": 3638076456,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0007",
+      "source": "プロデューサーなら、\nなんとかできるって信じてるから",
+      "target": "But I trust you'll pull it off\nsomehow, Producer.",
+      "status": "translated",
+      "source_hash": 72611136,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0008",
+      "source": "プロデューサーの手腕、期待してるよ！",
+      "target": "Counting on your skills, Producer!",
+      "status": "translated",
+      "source_hash": 690825881,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_025_0009",
+      "source": "杏もここぞという時のためにとっておいた\nやる気、今こそ出すべきか……！",
+      "target": "Guess it's time to unleash the\nmotivation I've been saving up…!",
+      "status": "translated",
+      "source_hash": 3427817860,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_026",
+      "source": "これからもよろしく",
+      "target": "Here's to the Future",
+      "status": "translated",
+      "source_hash": 2984388344,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0001",
+      "source": "お疲れさま、プロデューサー",
+      "target": "Nice work, Producer.",
+      "status": "translated",
+      "source_hash": 1427320715,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0002",
+      "source": "杏のアメリカ計画のこと、\nずっと覚えててくれたんだね",
+      "target": "You actually remembered my America\nplan this whole time, huh.",
+      "status": "translated",
+      "source_hash": 3273460506,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0003",
+      "source": "ずいぶん前に話したことなのに、\nちょっとびっくりしちゃった",
+      "target": "I brought it up ages ago,\nso that kinda surprised me.",
+      "status": "translated",
+      "source_hash": 2272949557,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0004",
+      "source": "それだけプロデューサーが杏のこと\nいつも考えてくれてるってことか",
+      "target": "Guess that means you're always\nthinking about me, Producer.",
+      "status": "translated",
+      "source_hash": 460857243,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0005",
+      "source": "あー",
+      "target": "Uhh…",
+      "status": "translated",
+      "source_hash": 1310913316,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0006",
+      "source": "改めてありがと",
+      "target": "Thanks again.",
+      "status": "translated",
+      "source_hash": 715936193,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0007",
+      "source": "プロデューサーが、\nプロデューサーでよかったよ",
+      "target": "I'm glad you're the one producing me,\nProducer.",
+      "status": "translated",
+      "source_hash": 3385046004,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_026_0008",
+      "source": "これからも杏のこと、よろしくね<img id=\"emoji_05\"/>",
+      "target": "Keep looking out for me, okay? <img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 2696913107,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_027",
+      "source": "事務所のソファ",
+      "target": "The Office Sofa",
+      "status": "translated",
+      "source_hash": 757260538,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_027_0001",
+      "source": "今日もお疲れさま、プロデューサー",
+      "target": "Nice work today too, Producer.",
+      "status": "translated",
+      "source_hash": 3091737277,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_027_0002",
+      "source": "実はあの後、どうしても眠くて\nもう１回事務所のソファ、見に行ったら……",
+      "target": "Actually, I was still super sleepy,\nso I went back to check the office sofa…",
+      "status": "translated",
+      "source_hash": 4206480406,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_027_0003",
+      "source": "美希ちゃんがレッスンの時間だからって、\nソファ譲ってくれたんだ",
+      "target": "And Miki gave it up for me since\nshe had a lesson to go to.",
+      "status": "translated",
+      "source_hash": 3517137322,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_027_0004",
+      "source": "おかげで、ぐっすり昼寝できたよ。\n気持ちよかった",
+      "target": "Got a super cozy nap out of it.\nFelt amazing.",
+      "status": "translated",
+      "source_hash": 70529825,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_027_0005",
+      "source": "やっぱり事務所のソファはしっくりくるね。\n独占できないのは残念だけど",
+      "target": "That office sofa just hits different.\nShame I can't hog it all to myself.",
+      "status": "translated",
+      "source_hash": 1060075669,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_027_0006",
+      "source": "これからも譲り合って、\nうまくやっていくことにするよ",
+      "target": "Guess we'll just take turns and\nmake it work.",
+      "status": "translated",
+      "source_hash": 3736530157,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_028",
+      "source": "飴は必要経費",
+      "target": "Candy Is a Work Expense",
+      "status": "translated",
+      "source_hash": 3100206299,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_028_0001",
+      "source": "今日はいろんな飴買ってくれて、ありがと",
+      "target": "Thanks for buying all that candy today.",
+      "status": "translated",
+      "source_hash": 1524768080,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_028_0002",
+      "source": "一応全部食べてみたけど、\nどれもなかなか良かったよ",
+      "target": "I tried every single one, and\nthey were all pretty solid.",
+      "status": "translated",
+      "source_hash": 936892049,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_028_0003",
+      "source": "みんなが食べる前にしっかり味見するのも\n杏の役目みたいなところあるし",
+      "target": "Taste-testing before everyone else\nis basically my job, after all.",
+      "status": "translated",
+      "source_hash": 1735737164,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_028_0004",
+      "source": "飴はいくらあっても困らないから、\n買い足しておいてね",
+      "target": "Can never have too much candy,\nso go ahead and buy more.",
+      "status": "translated",
+      "source_hash": 2709955422,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_028_0005",
+      "source": "みんなと杏のためだから。よろしくー",
+      "target": "It's for everyone—and me. Thanks～",
+      "status": "translated",
+      "source_hash": 1467858567,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_029",
+      "source": "杏の本",
+      "target": "Anzu's Book",
+      "status": "translated",
+      "source_hash": 2327033773,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_029_0001",
+      "source": "あれから杏、色々考えてみたんだけどさ、",
+      "target": "Been thinking about it since then, and…",
+      "status": "translated",
+      "source_hash": 4255232997,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_029_0002",
+      "source": "他の人が書くより、プロデューサーが\n書いた方がいい気がしてきたんだ",
+      "target": "I feel like you'd write a better book\nthan anyone else, Producer.",
+      "status": "translated",
+      "source_hash": 2827759126,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_029_0003",
+      "source": "プロデューサーの方が、\n杏のことよくわかってるし！",
+      "target": "You know me best, after all, Producer!",
+      "status": "translated",
+      "source_hash": 3726721413,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_029_0004",
+      "source": "だから、ちょっと１冊本書いてみない？",
+      "target": "So, wanna try writing a book?",
+      "status": "translated",
+      "source_hash": 3712213555,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_029_0005",
+      "source": "掴め不労所得、目指せ印税生活。\n杏のためにも頑張って、プロデューサー！",
+      "target": "Hello passive income, hello royalties.\nDo it for me, Producer!",
+      "status": "translated",
+      "source_hash": 3915281180,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_030",
+      "source": "リフレッシュは大事",
+      "target": "Taking Breaks Matters",
+      "status": "translated",
+      "source_hash": 607389171,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_030_0001",
+      "source": "さっきのプロデューサーからのご褒美案、\n杏はいつでも受付中だからね",
+      "target": "About that reward idea from earlier,\nProducer—I'm accepting it anytime.",
+      "status": "translated",
+      "source_hash": 1838005352,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_030_0002",
+      "source": "なんなら、杏と一緒に\nだらだらしてもいいよ",
+      "target": "Heck, you can even slack off\nright next to me.",
+      "status": "translated",
+      "source_hash": 1296485207,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_030_0003",
+      "source": "プロデューサーもしっかり休んだ方が、\n効率的に働けると思うし",
+      "target": "You'll work more efficiently if you\nget proper rest too, Producer.",
+      "status": "translated",
+      "source_hash": 844015990,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_030_0004",
+      "source": "もちろん気が向いたらでいいけどさ",
+      "target": "Only if you feel like it, of course.",
+      "status": "translated",
+      "source_hash": 3496775458,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_030_0005",
+      "source": "あ、もちろん杏は、明日から長期休暇でも\n大歓迎だから<img id=\"emoji_03\"/>",
+      "target": "Oh, and I'm totally down for a long\nvacation starting tomorrow <img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 1956065382,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_031",
+      "source": "ゲームの仕事を所望する！",
+      "target": "I Demand Gaming Jobs!",
+      "status": "translated",
+      "source_hash": 502763482,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_031_0001",
+      "source": "今日行ったゲーセン、今度甜花ちゃんとも\n一緒に行くって約束したんだ",
+      "target": "Promised Tenka I'd go back to that\narcade from today with her sometime.",
+      "status": "translated",
+      "source_hash": 1494040222,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_031_0002",
+      "source": "ルミナスって結構ゲーム好きの子がいる\nからさ、ゲーマーユニットとかどうかな？",
+      "target": "LUMINOUS has quite a few gamers,\nso how about a gamer unit?",
+      "status": "translated",
+      "source_hash": 2721874235,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_031_0003",
+      "source": "美少女だらけのゲームユニット。\nこれって、名案じゃない？",
+      "target": "A gaming unit full of cute girls.\nIsn't that a genius idea?",
+      "status": "translated",
+      "source_hash": 1296768737,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_031_0004",
+      "source": "そういう仕事、プロデューサーなら\n取って来てくれたりして",
+      "target": "Bet you could land us a gig like\nthat, Producer.",
+      "status": "translated",
+      "source_hash": 806247010,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_031_0005",
+      "source": "これもルミナスの知名度のためだし、\nよろしくね、プロデューサー！",
+      "target": "It's for LUMINOUS's publicity too,\nso make it happen, Producer!",
+      "status": "translated",
+      "source_hash": 1849919877,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_032",
+      "source": "ご褒美くれー！",
+      "target": "Gimme a Reward!",
+      "status": "translated",
+      "source_hash": 1247498834,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_032_0001",
+      "source": "ねえねえ、今日の杏、めちゃくちゃ\n頑張ったと思わない？",
+      "target": "Hey, hey, don't you think I worked\nsuper hard today?",
+      "status": "translated",
+      "source_hash": 273888922,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_032_0002",
+      "source": "ちゃんとプロデューサーの指示通りに\nいい仕事したよね。我ながら誇らしいよ",
+      "target": "Followed your directions to a T,\nProducer. Kinda proud of myself.",
+      "status": "translated",
+      "source_hash": 1123601681,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_032_0003",
+      "source": "だからプロデューサー。\n杏のこと、もっと褒めていいよ？",
+      "target": "So come on, Producer.\nYou can praise me more, you know?",
+      "status": "translated",
+      "source_hash": 778532707,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_032_0004",
+      "source": "なんなら、ご褒美とか<img id=\"emoji_05\"/>\n超おいしい飴とか、食べたいな～",
+      "target": "Maybe even a reward <img id=\"emoji_05\"/>\nI'm craving some super good candy～",
+      "status": "translated",
+      "source_hash": 1760332858,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_032_0005",
+      "source": "そしたら次のお仕事も、やる気出せそう\nなんだけどな～？　……チラッチラッ",
+      "target": "Might even get me motivated for the\nnext job, y'know～? …(glance, glance)",
+      "status": "translated",
+      "source_hash": 2281028901,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_033",
+      "source": "また、いい話に持ってかないとね",
+      "target": "Steering to a Sweet Deal",
+      "status": "translated",
+      "source_hash": 2913167342,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_033_0001",
+      "source": "お疲れさまー。\n今日みたいな仕事は楽でいいね",
+      "target": "Whew, nice work～ Easy jobs like\ntoday's are the best.",
+      "status": "translated",
+      "source_hash": 4229442512,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_033_0002",
+      "source": "そうだ、今度はルミナスのみんなで行く\nバスツアーとかどう？",
+      "target": "Hey, how about a bus tour with\neveryone in LUMINOUS next?",
+      "status": "translated",
+      "source_hash": 3655539853,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_033_0003",
+      "source": "ほら、ご当地お菓子詰め放題とか、\nフルーツ食べ放題とか",
+      "target": "Like, all-you-can-stuff local snacks,\nor all-you-can-eat fruit picking.",
+      "status": "translated",
+      "source_hash": 146522330,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_033_0004",
+      "source": "そういう感じので、よろしくー",
+      "target": "Something along those lines, please～",
+      "status": "translated",
+      "source_hash": 1115890777,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_034",
+      "source": "司会は大変だね",
+      "target": "Hosting Is Tough",
+      "status": "translated",
+      "source_hash": 552595430,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_034_0001",
+      "source": "今日はなんだか、一段と疲れたよ。\n自分で自分を褒めたいくらい",
+      "target": "Today was extra exhausting.\nI deserve a pat on my own back.",
+      "status": "translated",
+      "source_hash": 2538811339,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_034_0002",
+      "source": "やっぱり司会者って、大変だね。\nしばらくはいいかな",
+      "target": "Being an MC is tough work.\nI'm good on that for a while.",
+      "status": "translated",
+      "source_hash": 150755807,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_034_0003",
+      "source": "杏なりに頑張ったし、見返りを……\n要求したいところだけどね",
+      "target": "I did my best, so I'd love to\ndemand compensation, but…",
+      "status": "translated",
+      "source_hash": 1436398569,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_034_0004",
+      "source": "今回はプロデューサーのアドバイスの\nおかげで、最後まで無事にやりきれたし",
+      "target": "I only made it through to the end\nthanks to your advice, Producer.",
+      "status": "translated",
+      "source_hash": 1419146560,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_034_0006",
+      "source": "またなにかあったらアドバイスお願いね。\n頼りにしてるよ、プロデューサー",
+      "target": "Hit me up with advice again next time.\nI'm counting on you, Producer.",
+      "status": "translated",
+      "source_hash": 3005898829,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_035",
+      "source": "歌が上手くなったよー",
+      "target": "My Singing Got Better～",
+      "status": "translated",
+      "source_hash": 993043652,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_035_0001",
+      "source": "歌のレッスン、疲れたー。\nでも、ちゃんと成果が出てよかったよ",
+      "target": "Singing lesson wiped me out～\nGlad it actually paid off, though.",
+      "status": "translated",
+      "source_hash": 3751158600,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_035_0002",
+      "source": "トレーナーの言った通りにしたら、\n前より楽に声が出るようになったんだ",
+      "target": "Did what the trainer said, and now\nmy voice comes out way easier.",
+      "status": "translated",
+      "source_hash": 3967810697,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_035_0003",
+      "source": "プロデューサーも、なんかいいアドバイス\nとかあったら、杏に教えてね",
+      "target": "If you've got any good tips too,\nProducer, let me know.",
+      "status": "translated",
+      "source_hash": 527442987,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_036",
+      "source": "もっと踊れるようになったよー",
+      "target": "My Dancing Got Better～",
+      "status": "translated",
+      "source_hash": 3187476963,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_036_0001",
+      "source": "最近、ダンスの調子がいいんだ。\n省エネが極まってきたっていうか",
+      "target": "My dance moves feel great lately.\nLike I've perfected energy-saving mode.",
+      "status": "translated",
+      "source_hash": 3969095761,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_036_0002",
+      "source": "これもプロデューサーのおかげかな。\nありがと",
+      "target": "Guess I owe that to you, Producer.\nThanks.",
+      "status": "translated",
+      "source_hash": 2236189861,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_036_0003",
+      "source": "……おかげついでに、頑張ったご褒美も\n期待してるからね。よろしく～",
+      "target": "…While we're at it, I'm expecting\na reward for my hard work. Thanks～",
+      "status": "translated",
+      "source_hash": 2450940969,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_037",
+      "source": "さらにかわいくなったよー",
+      "target": "Got Even Cuter～",
+      "status": "translated",
+      "source_hash": 2485653724,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_037_0001",
+      "source": "最近、杏のかわいさに\nますます磨きがかかったと思わない？",
+      "target": "Don't you think my cuteness has\nleveled up even more lately?",
+      "status": "translated",
+      "source_hash": 3665357945,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_037_0002",
+      "source": "今なら寝てるだけでも、\nばっちり『画になる』と思うんだよね",
+      "target": "At this point, I'd look photogenic\neven while fast asleep.",
+      "status": "translated",
+      "source_hash": 2612970176,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_037_0003",
+      "source": "試しにやってみようよ。\nプロデューサー、そんな仕事ないかな？",
+      "target": "Let's test that out.\nGot any jobs like that, Producer?",
+      "status": "translated",
+      "source_hash": 4220040353,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_038",
+      "source": "杏のレッスンは控えめに",
+      "target": "Go Easy on My Lessons",
+      "status": "translated",
+      "source_hash": 2649998860,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_038_0001",
+      "source": "はあ、レッスン疲れた。\nプロデューサーもお疲れさまー",
+      "target": "Sigh, that lesson wiped me out.\nNice work too, Producer～",
+      "status": "translated",
+      "source_hash": 3814914164,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_038_0002",
+      "source": "ルミナスって人数多いし、\nプロデューサーも大変じゃない？",
+      "target": "LUMINOUS has a ton of members, so you\nmust have your hands full, Producer.",
+      "status": "translated",
+      "source_hash": 548888496,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_038_0003",
+      "source": "だから杏のことは、気にしないでも\nいいからね。ほどほどによろしくー",
+      "target": "So feel free to ignore me, okay?\nKeep it light for me～",
+      "status": "translated",
+      "source_hash": 720023712,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_039",
+      "source": "今後の希望",
+      "target": "Future Requests",
+      "status": "translated",
+      "source_hash": 4189996592,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_039_0001",
+      "source": "営業お疲れさまー。\n今日も働いた働いた……",
+      "target": "Whew, Work is done～\nMan, I worked so hard today…",
+      "status": "translated",
+      "source_hash": 3114248383,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_039_0002",
+      "source": "働くのは疲れるけど、\nみんなとなら出番も少なくて済むし",
+      "target": "Working is tiring, sure, but with\neveryone else there, I barely get airtime.",
+      "status": "translated",
+      "source_hash": 2901000002,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_039_0003",
+      "source": "今後は今日以上に、\n杏の出番を減らす方向でよろしくー",
+      "target": "Going forward, let's cut my airtime\neven further, okay～",
+      "status": "translated",
+      "source_hash": 2884299032,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_040",
+      "source": "センターって大変だ",
+      "target": "Being Center Is Tough",
+      "status": "translated",
+      "source_hash": 759530728,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_040_0001",
+      "source": "杏なんとか、やりきったよ",
+      "target": "Somehow, I pulled it off.",
+      "status": "translated",
+      "source_hash": 709259505,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_040_0002",
+      "source": "プロデューサーなら、その意味\nちゃんとわかってくれてるよね？",
+      "target": "You know what that means,\ndon't you, Producer?",
+      "status": "translated",
+      "source_hash": 1488887716,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_040_0003",
+      "source": "だから重責を果たした分、休暇が\nほしいなあ。……１ヶ月くらい！",
+      "target": "I carried a heavy burden, so I want\na vacation. …Like, a month!",
+      "status": "translated",
+      "source_hash": 4074158413,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_041",
+      "source": "見合った報酬",
+      "target": "Fair Compensation",
+      "status": "translated",
+      "source_hash": 2954577334,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_041_0001",
+      "source": "オーディション、合格したのはよかったけど\nよく考えたら、これ仕事が増えるだけじゃん",
+      "target": "Passing the Audition is nice, sure,\nbut wait—that just means more work!",
+      "status": "translated",
+      "source_hash": 3337623472,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_041_0002",
+      "source": "まぁでも、その分報酬アップも\n当然期待していいんだよね？",
+      "target": "Well, I can obviously expect a\npay raise to go with it, right?",
+      "status": "translated",
+      "source_hash": 2406429783,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_041_0003",
+      "source": "杏の頑張りに見合った報酬、\n楽しみにしてるから！",
+      "target": "Looking forward to compensation\nthat matches my hard work!",
+      "status": "translated",
+      "source_hash": 115628498,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_042",
+      "source": "杏は体力の限界です",
+      "target": "Anzu Is Out of Stamina",
+      "status": "translated",
+      "source_hash": 3731249042,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_042_0001",
+      "source": "杏はフェスで全ての体力を吸い取られた",
+      "target": "That Fes drained every last drop\nof my stamina.",
+      "status": "translated",
+      "source_hash": 3995672573,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_042_0002",
+      "source": "ぱたん",
+      "target": "(thud)",
+      "status": "translated",
+      "source_hash": 1135324938,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_042_0003",
+      "source": "でもみんな楽しかったって言ってたし、\nまぁ……たまにはいいか",
+      "target": "Everyone said they had fun, though,\nso… guess it's fine once in a while.",
+      "status": "translated",
+      "source_hash": 3700011529,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_043",
+      "source": "杏のポリシー",
+      "target": "Anzu's Policy",
+      "status": "translated",
+      "source_hash": 1403916496,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_043_0001",
+      "source": "まさか、杏のＶＲ企画に\n興味を持ってくれるとは……",
+      "target": "Didn't think you'd actually be\ninterested in my VR pitch…",
+      "status": "translated",
+      "source_hash": 990162204,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_043_0002",
+      "source": "色々と考えたかいがあったかな",
+      "target": "Guess brainstorming it paid off.",
+      "status": "translated",
+      "source_hash": 1576160733,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_043_0003",
+      "source": "まあ、ルミナスの子たちと遊びに行くのは\n楽しいし。またなんか考えてみるよ",
+      "target": "Hanging out with the LUMINOUS girls\nis fun, so I'll think up more stuff.",
+      "status": "translated",
+      "source_hash": 2531096507,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_044",
+      "source": "次は不労所得！",
+      "target": "Next Up: Passive Income!",
+      "status": "translated",
+      "source_hash": 510003303,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_044_0001",
+      "source": "正直、杏も自分がここまで\n成長できるとは思ってなかったよ",
+      "target": "Honestly, I never thought I'd grow\nthis much myself.",
+      "status": "translated",
+      "source_hash": 3470454649,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_044_0002",
+      "source": "これもプロデューサーのおかげかな。\nでも、楽してアイドルのはずが……",
+      "target": "Guess that's thanks to you, Producer.\nThough wasn't this \"easy idol life\"?",
+      "status": "translated",
+      "source_hash": 713567712,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_044_0003",
+      "source": "まあ、この成長を生かせば、\n十分楽できるよね。よーし",
+      "target": "Eh, with this much growth, I can\ntotally coast from here. Nice!",
+      "status": "translated",
+      "source_hash": 505969355,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_045",
+      "source": "嬉しいファンレター",
+      "target": "A Happy Fan Letter",
+      "status": "translated",
+      "source_hash": 1199900522,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_045_0001",
+      "source": "ふっふっふ。聞いてよ、プロデューサー。\n嬉しいファンレターが届いたんだ",
+      "target": "Heh heh heh. Listen, Producer.\nI got an awesome fan letter.",
+      "status": "translated",
+      "source_hash": 614457541,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_045_0002",
+      "source": "『杏ちゃんはそのままでいてね、\n働きたくない者の希望です』だって",
+      "target": "'Stay just as you are, Anzu! You're\nthe hope of everyone who hates work!'",
+      "status": "translated",
+      "source_hash": 3712673852,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_045_0003",
+      "source": "ファンの期待には、しっかり応えないとね。\nだから、明日からものんびりやりまーす！",
+      "target": "Gotta live up to my fans' hopes!\nSo I'll keep taking it easy tomorrow!",
+      "status": "translated",
+      "source_hash": 3603744598,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_046",
+      "source": "為せば成る",
+      "target": "Where There's a Will",
+      "status": "translated",
+      "source_hash": 2640384298,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_046_0001",
+      "source": "最近ルミナスのみんな、\nますます成長してきたよねー",
+      "target": "Everyone in LUMINOUS has been\ngrowing like crazy lately～",
+      "status": "translated",
+      "source_hash": 1320592220,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_046_0002",
+      "source": "おかげで杏もますます楽できそうだし、\nみんなには、この調子で頑張ってほしいな",
+      "target": "Means I can slack off even more,\nso I hope they keep it up!",
+      "status": "translated",
+      "source_hash": 4280567681,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_046_0003",
+      "source": "もちろん杏もテキトーにやるから。\n何事も為せば成るでしょ？",
+      "target": "I'll wing it too, of course.\nWhere there's a will, there's a way!",
+      "status": "translated",
+      "source_hash": 1781717486,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_047",
+      "source": "プロデューサーのレベルが上がった",
+      "target": "Producer Leveled Up",
+      "status": "translated",
+      "source_hash": 153643021,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_047_0001",
+      "source": "プロデューサー、最近なんだか\nたくましくなったんじゃない？",
+      "target": "Producer, haven't you gotten kinda\ntougher lately?",
+      "status": "translated",
+      "source_hash": 3787802572,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_047_0002",
+      "source": "ゲームで言うと、レベル上がった感じだね。\n前より頼もしくなった気がするよ",
+      "target": "In game terms, you leveled up.\nYou feel way more reliable now.",
+      "status": "translated",
+      "source_hash": 1437361124,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_047_0003",
+      "source": "でも、あんまり頑張られると杏も大変だから\nレベル上げは、そこそこでよろしくね～",
+      "target": "Don't grind too hard, though—it's\ntiring for me too. Keep it moderate～",
+      "status": "translated",
+      "source_hash": 676948355,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_048",
+      "source": "その調子で頑張れ！",
+      "target": "Keep Up the Good Work!",
+      "status": "translated",
+      "source_hash": 1444765300,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_048_0001",
+      "source": "最近のプロデューサー、いよいよ\n向かうところ敵なし、って感じだね",
+      "target": "Lately you've been totally\nunstoppable, Producer.",
+      "status": "translated",
+      "source_hash": 2459501260,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_048_0002",
+      "source": "今のプロデューサーの手腕を活かせば、\n杏もかなり楽できそうで嬉しいよ",
+      "target": "With your skills right now, Producer,\nI'll be able to coast big time. Love it.",
+      "status": "translated",
+      "source_hash": 259160488,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_048_0003",
+      "source": "その調子で頑張ってね。\n杏も応援してるよ",
+      "target": "Keep up the good work!\nI'm rooting for you.",
+      "status": "translated",
+      "source_hash": 463674852,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_049",
+      "source": "貴音さんのシロップ",
+      "target": "Takane's Syrup",
+      "status": "translated",
+      "source_hash": 1817284258,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_049_0001",
+      "source": "貴音さんから喉にいいからって\nシロップをもらったんだ",
+      "target": "Takane gave me some syrup she said\nis good for the throat.",
+      "status": "translated",
+      "source_hash": 1240449517,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_049_0002",
+      "source": "甘くておいしいけど不思議な味だったよ。\n今まで食べたことない感じ",
+      "target": "Sweet and tasty, but a weird flavor.\nNever had anything like it before.",
+      "status": "translated",
+      "source_hash": 2203575085,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_049_0003",
+      "source": "あれ、どこで買ったんだろ？\n今度会ったら、聞いてみることにするよ",
+      "target": "Wonder where she bought it?\nI'll ask her next time I see her.",
+      "status": "translated",
+      "source_hash": 2339236417,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_050",
+      "source": "今日は何の日？",
+      "target": "What Day Is Today?",
+      "status": "translated",
+      "source_hash": 61241160,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_050_0001",
+      "source": "プロデューサー、\n今日は何の日か知ってる？",
+      "target": "Producer, do you know what day\ntoday is?",
+      "status": "translated",
+      "source_hash": 3480349674,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_050_0002",
+      "source": "正解は布団の日。\nというわけで、杏は今、布団の中でーす",
+      "target": "Answer: Futon Day!\nSo I'm currently inside my futon～",
+      "status": "translated",
+      "source_hash": 4271467932,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_050_0003",
+      "source": "布団の日だけじゃなくて、\nこのままずっと布団に包まれていたいよ",
+      "target": "Forget just Futon Day—I wanna stay\nwrapped up in this futon forever.",
+      "status": "translated",
+      "source_hash": 3643136528,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_051",
+      "source": "杏の全身全霊",
+      "target": "Anzu's Full Effort",
+      "status": "translated",
+      "source_hash": 1412068543,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_051_0001",
+      "source": "プロデューサー、\n今日のライブお疲れさま",
+      "target": "Nice work on today's live show,\nProducer.",
+      "status": "translated",
+      "source_hash": 2058658576,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_051_0002",
+      "source": "杏が、いつもステージ頑張ってることは\nプロデューサーも知ってるよね？",
+      "target": "You know I always give it my all\nonstage, right, Producer?",
+      "status": "translated",
+      "source_hash": 1800017724,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_051_0003",
+      "source": "そういうわけだから、\n今日はもう体力がない……バタリ",
+      "target": "So yeah, I have zero stamina left\ntoday… (flops over)",
+      "status": "translated",
+      "source_hash": 1813817588,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_052",
+      "source": "きらりのリクエスト",
+      "target": "Kirari's Request",
+      "status": "translated",
+      "source_hash": 1163091815,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_052_0001",
+      "source": "プロデューサー、前に杏が新しい衣装、\nフィッティングした時の写真あるよね？",
+      "target": "Producer, you still have that photo\nfrom my new outfit fitting, right?",
+      "status": "translated",
+      "source_hash": 3114912763,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_052_0002",
+      "source": "きらりがどうしても見たいんだって。\n送ってあげてくれない？",
+      "target": "Kirari really, really wants to see it.\nCould you send it to her?",
+      "status": "translated",
+      "source_hash": 400132647,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_052_0003",
+      "source": "頼んじゃってごめんね。\nありがとう。よろしく～",
+      "target": "Sorry to dump that on you.\nThanks a bunch～",
+      "status": "translated",
+      "source_hash": 3659281492,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_053",
+      "source": "飴と和菓子",
+      "target": "Candy and Wagashi",
+      "status": "translated",
+      "source_hash": 3559843234,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_053_0001",
+      "source": "今日、杏のおすすめの飴を紬ちゃんに\nあげたんだけど、すごく気に入ってくれたよ",
+      "target": "Gave Tsumugi some of my favorite\ncandy today, and she loved it.",
+      "status": "translated",
+      "source_hash": 2842737362,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_053_0002",
+      "source": "お返しにって、おすすめの和菓子を\nもらったんだけど、美味しかったなあ",
+      "target": "She gave me some wagashi she likes\nin return, and it was so good.",
+      "status": "translated",
+      "source_hash": 3164343157,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_053_0003",
+      "source": "あ、事務所に置いてる分は、自由に食べて\nいいから。みんなにも伝言よろしくね",
+      "target": "Oh, feel free to eat the ones I left\nat the office. Tell everyone else too.",
+      "status": "translated",
+      "source_hash": 4223445388,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_054",
+      "source": "全てはプロデューサーにかかってる",
+      "target": "It's All on You, Producer",
+      "status": "translated",
+      "source_hash": 918991353,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_054_0001",
+      "source": "ルミナスってほんとに、\nいろんなアイドルが集まってるよね",
+      "target": "LUMINOUS really has all kinds of\nidols gathered together, huh.",
+      "status": "translated",
+      "source_hash": 2172476897,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_054_0002",
+      "source": "みんな個性的だし、歌がうまかったり、\nダンスが上手だったりで",
+      "target": "Everyone's got their own vibe—great\nsingers, great dance moves, all of it.",
+      "status": "translated",
+      "source_hash": 472787689,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_054_0003",
+      "source": "組み合わせ次第で、面白い仕事とか\nイベントができそうだよね",
+      "target": "Depending on the combos, we could do\nsome fun jobs and events.",
+      "status": "translated",
+      "source_hash": 2174367625,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_054_0004",
+      "source": "みんな（と杏）を活かすプロデュース",
+      "target": "How to produce everyone (and Anzu)\nto their full potential…",
+      "status": "translated",
+      "source_hash": 1974747225,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_054_0005",
+      "source": "プロデューサーなら、\n色々考えられそうじゃない？　",
+      "target": "You can probably cook up all sorts\nof ideas, right, Producer?",
+      "status": "translated",
+      "source_hash": 1576218218,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_054_0006",
+      "source": "杏、楽しみにしてるね",
+      "target": "I'm looking forward to it.",
+      "status": "translated",
+      "source_hash": 816679676,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_055",
+      "source": "ルミナスの士気向上のために",
+      "target": "For LUMINOUS Morale",
+      "status": "translated",
+      "source_hash": 171734329,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_055_0001",
+      "source": "突然だけど、杏から提案があります",
+      "target": "Out of the blue, I've got a proposal.",
+      "status": "translated",
+      "source_hash": 4035860598,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_055_0002",
+      "source": "やっぱり、ルミナスのみんなが毎日\n頑張るには、ご褒美が欠かせないと思うんだ",
+      "target": "If LUMINOUS is gonna work hard every\nday, rewards are essential.",
+      "status": "translated",
+      "source_hash": 1787419673,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_055_0003",
+      "source": "だからとりあえず明日から、おいしい飴を\n事務所に常備するといいと思う！",
+      "target": "So starting tomorrow, let's keep\ndelicious candy stocked at the office!",
+      "status": "translated",
+      "source_hash": 1366540113,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_055_0004",
+      "source": "あ、言っとくけど、決して杏が個人的に\n食べたいからじゃないよ？",
+      "target": "Just to be clear, this isn't because\nI personally want to eat it, okay?",
+      "status": "translated",
+      "source_hash": 85383224,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_055_0005",
+      "source": "あくまで、ルミナスのためだから。\nそこのところよろしくね～",
+      "target": "It's strictly for LUMINOUS.\nSo make it happen～",
+      "status": "translated",
+      "source_hash": 3068279632,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_055_0006",
+      "source": "もちろん、プロデューサーの好きな飴も\n常備しておくといいよ～",
+      "target": "Feel free to stock your favorite\ncandy too, Producer～",
+      "status": "translated",
+      "source_hash": 172350508,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_056",
+      "source": "本気を出すために",
+      "target": "To Give It My All",
+      "status": "translated",
+      "source_hash": 3784574516,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_056_0001",
+      "source": "改めて思ったけど",
+      "target": "Thinking about it again…",
+      "status": "translated",
+      "source_hash": 2544877589,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_056_0002",
+      "source": "レッスンって大事だよね",
+      "target": "Lessons really are important.",
+      "status": "translated",
+      "source_hash": 694107962,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_056_0003",
+      "source": "たかがレッスン、されどレッスン",
+      "target": "It may be \"just a lesson,\" but it's\nstill a lesson.",
+      "status": "translated",
+      "source_hash": 3774756587,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_056_0004",
+      "source": "レッスンでも本気出さないと、\n意味ないなーって思ったんだ",
+      "target": "No point doing a lesson if I don't\ngive it my all, right?",
+      "status": "translated",
+      "source_hash": 932540057,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_056_0005",
+      "source": "そういうわけだから、明日から事務所への\n送り迎えを要求しまーす！",
+      "target": "Therefore, starting tomorrow, I demand\ndoor-to-door pickup to the office!",
+      "status": "translated",
+      "source_hash": 265991285,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_056_0006",
+      "source": "ギリギリまで寝て\nレッスンする体力を温存したいんだ",
+      "target": "I wanna sleep till the last second\nto save stamina for my lesson.",
+      "status": "translated",
+      "source_hash": 1688336414,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_056_0007",
+      "source": "あ、杏を運ぶときは、\nベッドごとがいいかな。よろしくね～",
+      "target": "Oh, and carry me along with my bed,\nif you don't mind. Thanks～",
+      "status": "translated",
+      "source_hash": 1105240259,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_057",
+      "source": "３人寄ればなんとやら",
+      "target": "Three Heads Are Better",
+      "status": "translated",
+      "source_hash": 535207225,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_057_0001",
+      "source": "今日、律子さんと亜美ちゃんと\nなんとなく話したんだけど",
+      "target": "Had a random chat with Ritsuko and\nAmi today, and…",
+      "status": "translated",
+      "source_hash": 232087386,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_057_0002",
+      "source": "効率よく活動ができないかなーって。\nその方が、プロデューサーも楽でしょ",
+      "target": "We wondered how to work more\nefficiently—easier on you too, Producer.",
+      "status": "translated",
+      "source_hash": 2656307703,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_057_0003",
+      "source": "だから、頭脳派の律子さんと、\n３人寄ればなんとやらってやつで",
+      "target": "So with Ritsuko's big brain, we put\nour three heads together to…",
+      "status": "translated",
+      "source_hash": 3225072699,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_057_0004",
+      "source": "プロデューサーを手助けする方法を\n考えてみたんだけど",
+      "target": "Figure out ways to help you out,\nProducer.",
+      "status": "translated",
+      "source_hash": 4077644055,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_057_0005",
+      "source": "まあ、できることといったら、雑用を\n手伝うくらいかなって結論になったから",
+      "target": "Ended up deciding we can mostly just\nhelp with odd jobs, so…",
+      "status": "translated",
+      "source_hash": 3665206293,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_057_0006",
+      "source": "何かあったら言ってね。\n杏にできること……があればやるから",
+      "target": "Let me know if you need anything.\nI'll do it… if it's within my power.",
+      "status": "translated",
+      "source_hash": 2916253455,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_057_0007",
+      "source": "…………亜美ちゃんのいたずらの\nアイディア、面白そうだったなあ",
+      "target": "…Ami's prank idea sounded pretty\nfun, though.",
+      "status": "translated",
+      "source_hash": 3405737135,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_058",
+      "source": "ルミナスのグッズ展開！",
+      "target": "LUMINOUS Merch Line!",
+      "status": "translated",
+      "source_hash": 2747147664,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_058_0001",
+      "source": "ねえねえ",
+      "target": "Hey, hey.",
+      "status": "translated",
+      "source_hash": 2538875442,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_058_0002",
+      "source": "そろそろ印税のためにも\nルミナスでグッズ展開していかない？",
+      "target": "Isn't it time LUMINOUS rolled out\nsome merch—for the royalties?",
+      "status": "translated",
+      "source_hash": 3841271542,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_058_0003",
+      "source": "もちろん、ただグッズを売るだけじゃ、\nがっつり収益を上げるのは難しそうだから",
+      "target": "Just selling merch probably won't\nrake in huge profits on its own, so…",
+      "status": "translated",
+      "source_hash": 573760241,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_058_0004",
+      "source": "例えばグッズを買ってくれた人に、\nおいしい飴のお渡し会するのとかどう？",
+      "target": "What if we hand out yummy candy to\neveryone who buys merch?",
+      "status": "translated",
+      "source_hash": 1291267428,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_058_0005",
+      "source": "あ、待った。\nでもそれ杏働かないとじゃん！",
+      "target": "Oh, wait.\nThat means I'd have to work!",
+      "status": "translated",
+      "source_hash": 930299893,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_058_0006",
+      "source": "くっ、盲点だったか……",
+      "target": "Gah, fatal oversight…",
+      "status": "translated",
+      "source_hash": 656882883,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_058_0007",
+      "source": "やっぱ今のは無し！　忘れてー",
+      "target": "Scratch that! Forget I said anything～",
+      "status": "translated",
+      "source_hash": 2091163441,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_059",
+      "source": "ロケの仕事の場所",
+      "target": "Location Shoot Venue",
+      "status": "translated",
+      "source_hash": 3730206464,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_059_0001",
+      "source": "聞いてよ、プロデューサー",
+      "target": "Listen to this, Producer.",
+      "status": "translated",
+      "source_hash": 474642237,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_059_0002",
+      "source": "杏、閃いたんだけどさ、\n今度からロケの仕事は、事務所でやらない？",
+      "target": "Had a flash of genius: what if we do\nall location shoots at the office?",
+      "status": "translated",
+      "source_hash": 2542455903,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_059_0003",
+      "source": "ほら、うちって大所帯だから、全員で\nロケとか収録とか、キャパ的に難しいじゃん",
+      "target": "We're a huge group, so fitting us all\non location or in a studio is tough.",
+      "status": "translated",
+      "source_hash": 140978025,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_059_0004",
+      "source": "でも事務所なら、一気には無理でも\nみんな来るし、普段の様子も撮影できるし",
+      "target": "At the office, everyone drops by,\nand they can film our everyday vibes.",
+      "status": "translated",
+      "source_hash": 1639010676,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_059_0005",
+      "source": "しかも、それなら杏の出番も少なくて済むし\n一石二鳥どころか、一石三鳥じゃない？",
+      "target": "Plus, I'd get way less screen time.\nThree birds with one stone, right?",
+      "status": "translated",
+      "source_hash": 4256651435,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_059_0006",
+      "source": "というわけで、前向きに考えてくれると\n嬉しいなー<img id=\"emoji_05\"/>",
+      "target": "So yeah, I'd love it if you'd give it\nserious thought～ <img id=\"emoji_05\"/>",
+      "status": "translated",
+      "source_hash": 4289896661,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_059_0007",
+      "source": "いい返事、期待してるからね",
+      "target": "Waiting on a yes!",
+      "status": "translated",
+      "source_hash": 2316407218,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_060",
+      "source": "杏からのお知らせ",
+      "target": "Notice From Anzu",
+      "status": "translated",
+      "source_hash": 1146583920,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_060_0001",
+      "source": "プロデューサー",
+      "target": "Producer.",
+      "status": "translated",
+      "source_hash": 2293896054,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_060_0002",
+      "source": "とっても悲しいお知らせです",
+      "target": "I have some very sad news.",
+      "status": "translated",
+      "source_hash": 1987220733,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_060_0003",
+      "source": "杏は、もうダメです",
+      "target": "I can't go on any longer.",
+      "status": "translated",
+      "source_hash": 2780648036,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_060_0004",
+      "source": "…………眠い",
+      "target": "…I'm sleepy.",
+      "status": "translated",
+      "source_hash": 181119641,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_060_0005",
+      "source": "起きているの自体、もう無理",
+      "target": "Just staying awake is impossible now.",
+      "status": "translated",
+      "source_hash": 3747902795,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_060_0006",
+      "source": "そういうわけで、杏は寝ます",
+      "target": "Therefore, I am going to sleep.",
+      "status": "translated",
+      "source_hash": 2697096140,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_060_0007",
+      "source": "おやすみなさい",
+      "target": "Good night.",
+      "status": "translated",
+      "source_hash": 3433454897,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_061",
+      "source": "ルミナスお菓子部発足希望！",
+      "target": "LUMINOUS Sweets Club Pls!",
+      "status": "translated",
+      "source_hash": 1435845353,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_061_0001",
+      "source": "今日、春香ちゃんから\nお菓子をもらったんだよね",
+      "target": "Got some sweets from Haruka today.",
+      "status": "translated",
+      "source_hash": 873541502,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_061_0002",
+      "source": "手作りクッキー、すごくおいしかったな。\nお菓子作りが得意とか、さすがだよね",
+      "target": "Her homemade cookies were so good.\nTotal pro at baking, no surprise there.",
+      "status": "translated",
+      "source_hash": 872201997,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_061_0003",
+      "source": "で、考えたんだけど、いっそルミナスで\nお菓子部を結成するのはどうかな？",
+      "target": "Which got me thinking: why not start\na LUMINOUS Sweets Club?",
+      "status": "translated",
+      "source_hash": 331503953,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_061_0004",
+      "source": "もちろん杏は味見係として\n入部するつもりだよ",
+      "target": "I'll join as the official taste-tester,\nof course.",
+      "status": "translated",
+      "source_hash": 1533560245,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_061_0005",
+      "source": "プロデューサーから、春香ちゃんや料理が\n上手な子に提案してもらえると嬉しいな",
+      "target": "Could you pitch it to Haruka and\nthe other good cooks, Producer?",
+      "status": "translated",
+      "source_hash": 1191524758,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_061_0006",
+      "source": "じゃ、よろしくねー",
+      "target": "Thanks, appreciate it～",
+      "status": "translated",
+      "source_hash": 3711508633,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_062",
+      "source": "福利厚生の充実を求む！",
+      "target": "Better Employee Benefits!",
+      "status": "translated",
+      "source_hash": 3215302841,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_062_0001",
+      "source": "プロデューサーへ",
+      "target": "Dear Producer,",
+      "status": "translated",
+      "source_hash": 114892214,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_062_0002",
+      "source": "突然だけど、福利厚生の一環として\n事務所へゲーム機導入を希望します",
+      "target": "As part of employee benefits, I'd like\nto request a game console for the office.",
+      "status": "translated",
+      "source_hash": 1089856051,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_062_0003",
+      "source": "プロデューサーはあんまりゲームに\n詳しくないかもだけど",
+      "target": "You might not know much about games,\nProducer, but…",
+      "status": "translated",
+      "source_hash": 2913951442,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_062_0004",
+      "source": "最新のゲーム機を１台買ってくれれば、\nみんなのやる気が向上すること間違いなし！",
+      "target": "Buy one latest-gen console, and\neveryone's motivation will skyrocket!",
+      "status": "translated",
+      "source_hash": 2483479724,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_062_0005",
+      "source": "特に杏のやる気がぐんぐん\n上がると思うなー",
+      "target": "Especially mine—it'll shoot right\nthrough the roof～",
+      "status": "translated",
+      "source_hash": 3526645970,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_062_0006",
+      "source": "ルミナスのみんなと\n杏のやる気のためにも！",
+      "target": "For LUMINOUS and for my motivation!",
+      "status": "translated",
+      "source_hash": 1935624006,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_062_0007",
+      "source": "よろしくお願いします<img id=\"emoji_00\"/>",
+      "target": "Thank you in advance <img id=\"emoji_00\"/>",
+      "status": "translated",
+      "source_hash": 751916093,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_063",
+      "source": "そろそろ休んだら？",
+      "target": "Time to Take a Break?",
+      "status": "translated",
+      "source_hash": 3118274734,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0001",
+      "source": "ねえねえ、プロデューサー",
+      "target": "Hey, hey, Producer.",
+      "status": "translated",
+      "source_hash": 2077765617,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0002",
+      "source": "杏の気のせいならいいんだけど……。\n最近、働きすぎじゃない？疲れてない？",
+      "target": "Hope it's just my imagination, but…\nAren't you overworking? You tired?",
+      "status": "translated",
+      "source_hash": 1085125706,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0003",
+      "source": "たまには羽伸ばした方がいいんじゃない？",
+      "target": "Shouldn't you kick back sometimes?",
+      "status": "translated",
+      "source_hash": 1991319781,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0004",
+      "source": "海の綺麗な場所とかに\n３週間くらいバカンスに行ったらどう？",
+      "target": "Why not take a three-week vacation\nsomewhere with a nice ocean?",
+      "status": "translated",
+      "source_hash": 3118428193,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0005",
+      "source": "効率よく働くためにも、休息は大事だって",
+      "target": "Rest is essential for working\nefficiently, you know.",
+      "status": "translated",
+      "source_hash": 3655522057,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0006",
+      "source": "杏たちは心配いらないよ",
+      "target": "Don't worry about us.",
+      "status": "translated",
+      "source_hash": 4066790038,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0007",
+      "source": "プロデューサーが休んでも、\nみんな自主レッスンとかすると思うし",
+      "target": "Even if you take time off, Producer,\neveryone'll do solo lessons and stuff.",
+      "status": "translated",
+      "source_hash": 644295602,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_063_0008",
+      "source": "労働のオンオフは大事だよ。\nだから、休もう。みんなで",
+      "target": "Work-life balance matters.\nSo let's rest. All of us.",
+      "status": "translated",
+      "source_hash": 119477380,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_064",
+      "source": "果穂ちゃんとの共通点",
+      "target": "What Kaho & I Share",
+      "status": "translated",
+      "source_hash": 4162205438,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_064_0001",
+      "source": "今日は事務所で果穂ちゃんと世間話したよ",
+      "target": "Chatted with Kaho at the office today.",
+      "status": "translated",
+      "source_hash": 1638109200,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_064_0002",
+      "source": "いやー、果穂ちゃんって\nかわいいし、純粋だよねー",
+      "target": "Man, Kaho is so cute and pure～",
+      "status": "translated",
+      "source_hash": 867723720,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_064_0003",
+      "source": "杏も同じくらいの頃は\nあんな感じだったって思い出したよ",
+      "target": "Reminded me of how I used to be\njust like that at her age.",
+      "status": "translated",
+      "source_hash": 880622696,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_064_0004",
+      "source": "……あ、今もしかして\n杏が嘘ついたって思った？",
+      "target": "…Wait, did you just think I was\nlying?",
+      "status": "translated",
+      "source_hash": 4153995732,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_064_0005",
+      "source": "プロデューサーの考えなんて、\n全部お見通しだよ",
+      "target": "I can read your mind like an open\nbook, Producer.",
+      "status": "translated",
+      "source_hash": 3825902143,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_064_0006",
+      "source": "この写真を見てよ。\n果穂ちゃんも杏も、すごく純粋でしょ<img id=\"emoji_02\"/>",
+      "target": "Look at this photo.\nBoth Kaho and I look super pure <img id=\"emoji_02\"/>",
+      "status": "translated",
+      "source_hash": 2131669014,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_065",
+      "source": "休暇の要望",
+      "target": "Vacation Request",
+      "status": "translated",
+      "source_hash": 3837077196,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_065_0001",
+      "source": "プロデューサーへ",
+      "target": "Dear Producer,",
+      "status": "translated",
+      "source_hash": 114892214,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_065_0002",
+      "source": "杏は労働に励み過ぎて疲れたので、\nそろそろ休暇がほしいです",
+      "target": "I've been working way too hard and\nI'm beat, so I'd like a vacation.",
+      "status": "translated",
+      "source_hash": 3634832014,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_065_0003",
+      "source": "あ、言っとくけど断じて\nサボりたいわけじゃないからね？",
+      "target": "Just to be clear, I'm definitely\nnot trying to slack off, okay?",
+      "status": "translated",
+      "source_hash": 2561911166,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_065_0004",
+      "source": "ほら、働きすぎて疲労がたまったままだと、\nいい仕事もできないでしょ",
+      "target": "If fatigue builds up from overwork,\nyou can't do good work, right?",
+      "status": "translated",
+      "source_hash": 3237015274,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_065_0005",
+      "source": "これはあくまで、計画休暇の要望だから。\nそこのところ、間違えないでねー",
+      "target": "This is strictly a planned leave\nrequest. Don't get it twisted～",
+      "status": "translated",
+      "source_hash": 2730260438,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_065_0006",
+      "source": "というわけで、よろしくー",
+      "target": "So yeah, thanks～",
+      "status": "translated",
+      "source_hash": 766929315,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_066",
+      "source": "時代は改革だよ！",
+      "target": "It's Time for Reform!",
+      "status": "translated",
+      "source_hash": 293720286,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_066_0001",
+      "source": "プロデューサー、思ったんだけどさー",
+      "target": "Producer, I was thinking…",
+      "status": "translated",
+      "source_hash": 212664263,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_066_0002",
+      "source": "ずばり、ルミナスの事務所にも、\n抜本的な改革が必要じゃない？",
+      "target": "Doesn't the LUMINOUS office need\nsome major, sweeping reforms?",
+      "status": "translated",
+      "source_hash": 2308652669,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_066_0003",
+      "source": "疲れたアイドルがゆっくりくつろげる\n休憩室とか、絶対いるって！",
+      "target": "We totally need a break room where\ntired idols can chill out!",
+      "status": "translated",
+      "source_hash": 1512044049,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_066_0004",
+      "source": "まずは、大きいベッドでしょ。\nあとは低反発枕も、欠かせないよね",
+      "target": "First, a big bed. And memory-foam\npillows are non-negotiable.",
+      "status": "translated",
+      "source_hash": 1436247111,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_066_0005",
+      "source": "それから、アイマスクにアロマに、\n加湿器に耳栓も完備してほしいなー",
+      "target": "Plus eye masks, aromatherapy,\na humidifier, and earplugs too～",
+      "status": "translated",
+      "source_hash": 1698579641,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_066_0006",
+      "source": "みんなと杏が、事務所でも\nのんびりできる場所づくり",
+      "target": "A cozy spot at the office where\neveryone—and I—can relax.",
+      "status": "translated",
+      "source_hash": 4045579541,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_066_0007",
+      "source": "プロデューサーとして、\n改革を決断してくれることを願ってます",
+      "target": "As our Producer, I hope you'll make\nthe bold call for reform.",
+      "status": "translated",
+      "source_hash": 1235123382,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_067",
+      "source": "杏の原点",
+      "target": "Back to My Roots",
+      "status": "translated",
+      "source_hash": 2886686801,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_067_0001",
+      "source": "プロデューサー、杏は今一度\n自分の原点に戻ることにするよ",
+      "target": "Producer, I've decided to return\nto my roots once more.",
+      "status": "translated",
+      "source_hash": 3599996189,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_067_0002",
+      "source": "『働いたら負け』\nこれが杏の原点であり杏のポリシーなんだ",
+      "target": "\"If you work, you lose.\"\nThat's my origin and my policy.",
+      "status": "translated",
+      "source_hash": 2920400166,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_067_0003",
+      "source": "つまり、これからのルミナスの活動も、\nいかに働かないかがポイントになるわけ",
+      "target": "So for LUMINOUS going forward, the\nkey is how little work I can do.",
+      "status": "translated",
+      "source_hash": 587667872,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_067_0004",
+      "source": "だからプロデューサーには、杏がなるべく\n働かなくていいように、手伝ってほしいな",
+      "target": "I'd love your help keeping my\nworkload minimal, Producer.",
+      "status": "translated",
+      "source_hash": 874229245,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_067_0005",
+      "source": "あ、いっそプロデューサーが、\n杏の替え玉になるのはどう？",
+      "target": "Oh, what if you just act as my\nbody double, Producer?",
+      "status": "translated",
+      "source_hash": 639183366,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_067_0006",
+      "source": "必要とあらば色々教えるから、\n考えてみて！",
+      "target": "I'll teach you everything you need\nto know, so think about it!",
+      "status": "translated",
+      "source_hash": 672261035,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_067_0007",
+      "source": "プロデューサーなら\nできると思うな～",
+      "target": "I bet you could pull it off,\nProducer～",
+      "status": "translated",
+      "source_hash": 3074378386,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_068",
+      "source": "今までのまとめ！",
+      "target": "Summary So Far!",
+      "status": "translated",
+      "source_hash": 1141705690,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_068_0001",
+      "source": "お疲れさま、プロデューサー",
+      "target": "Nice work, Producer.",
+      "status": "translated",
+      "source_hash": 1427320715,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_068_0002",
+      "source": "今まで色々アイディアを出してきたけど",
+      "target": "I've pitched a bunch of ideas so far,",
+      "status": "translated",
+      "source_hash": 3140473096,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_068_0003",
+      "source": "プロデューサーのためを思って\n真面目に考えたんだよ。……半分くらい",
+      "target": "And I thought them up seriously for\nyour sake, Producer. …Half of them.",
+      "status": "translated",
+      "source_hash": 1483762199,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_068_0004",
+      "source": "プロデューサーが気になった\nアイディアはあった？",
+      "target": "Did any of my ideas catch your eye,\nProducer?",
+      "status": "translated",
+      "source_hash": 922514796,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_068_0005",
+      "source": "もしあったら、\n一緒に色々実現させていこうよ",
+      "target": "If so, let's team up and make\nthem happen!",
+      "status": "translated",
+      "source_hash": 1723782627,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_068_0006",
+      "source": "杏も発案者として、いつでも協力するから",
+      "target": "As the mastermind, I'll gladly pitch\nin anytime.",
+      "status": "translated",
+      "source_hash": 679583568,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_068_0007",
+      "source": "もちろん、アイディア代の\n取り分とかも考えておくね<img id=\"emoji_03\"/>",
+      "target": "Of course, I'll figure out my cut\nfor the idea fee too <img id=\"emoji_03\"/>",
+      "status": "translated",
+      "source_hash": 3269651581,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_069",
+      "source": "春は寝るべし",
+      "target": "Spring Is for Sleeping",
+      "status": "translated",
+      "source_hash": 2768059719,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_069_0001",
+      "source": "お疲れさま、プロデューサー",
+      "target": "Nice work, Producer.",
+      "status": "translated",
+      "source_hash": 1427320715,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_069_0002",
+      "source": "もうすっかり春だねえ……",
+      "target": "It's totally spring now, huh…",
+      "status": "translated",
+      "source_hash": 670305253,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_069_0003",
+      "source": "やっぱり春はいいよね。昼寝もはかどるし、\nまさに春眠暁を覚えずだよ",
+      "target": "Spring is the best. Naps hit extra\nhard—you don't even notice dawn.",
+      "status": "translated",
+      "source_hash": 3811937646,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_069_0004",
+      "source": "せっかくこんなに気持ちいい季節は、\nみんな働かずにのんびりすべきだよ",
+      "target": "In a season this comfy, everyone\nshould skip work and lounge around.",
+      "status": "translated",
+      "source_hash": 3759133556,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_069_0005",
+      "source": "だから杏のことも、\nのんびり休ませてほしいな。春だし",
+      "target": "So let me take it easy and rest,\nokay? It's spring, after all.",
+      "status": "translated",
+      "source_hash": 1058196013,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_069_0006",
+      "source": "まぁ夏になったら、本気出すからさ。\nとりあえず、今日は寝てもいいよね？",
+      "target": "I'll get serious in summer, promise.\nSo I can sleep today, right?",
+      "status": "translated",
+      "source_hash": 60928591,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_070",
+      "source": "夏は休むべし",
+      "target": "Summer Is for Resting",
+      "status": "translated",
+      "source_hash": 1319629876,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_070_0001",
+      "source": "暑い",
+      "target": "Hot.",
+      "status": "translated",
+      "source_hash": 1584609315,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_070_0002",
+      "source": "暑いよプロデューサー",
+      "target": "It's so hot, Producer.",
+      "status": "translated",
+      "source_hash": 2652754037,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_070_0003",
+      "source": "暑すぎてクーラーが効いた部屋から、\n１歩も出られそうにないよ",
+      "target": "Way too hot to take a single step\nout of my air-conditioned room.",
+      "status": "translated",
+      "source_hash": 282596536,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_070_0004",
+      "source": "やっぱり夏は家でじっとしておくべきだね。\n熱中症にでもなったら大変だし、うん",
+      "target": "Summer's meant for staying indoors.\nHeatstroke's no joke, yep.",
+      "status": "translated",
+      "source_hash": 2274017052,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_070_0005",
+      "source": "ただ、もしプロデューサーが、\nアイス持って来てくれたら話は別かな",
+      "target": "Now, if you brought me ice cream,\nProducer, that'd be another story.",
+      "status": "translated",
+      "source_hash": 1771897308,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_070_0006",
+      "source": "うーん、今はどっちかっていうと、\nフルーツ系のアイスが食べたい気分！",
+      "target": "Hmm, right now I'm kinda in the mood\nfor something fruity!",
+      "status": "translated",
+      "source_hash": 2789099090,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_070_0007",
+      "source": "暑さに苦しむアイドルに、アイスをー",
+      "target": "Ice cream for a heat-stricken idol～",
+      "status": "translated",
+      "source_hash": 797290169,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_071",
+      "source": "秋は感謝すべし",
+      "target": "Autumn Is for Gratitude",
+      "status": "translated",
+      "source_hash": 1399091732,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_071_0001",
+      "source": "お疲れ、プロデューサー",
+      "target": "Nice work, Producer.",
+      "status": "translated",
+      "source_hash": 2716660238,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_071_0002",
+      "source": "もうすぐ勤労感謝の日だね",
+      "target": "Labor Thanksgiving Day is coming up.",
+      "status": "translated",
+      "source_hash": 1564612394,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_071_0003",
+      "source": "プロデューサーも、杏の日々の勤労に\n感謝してくれると嬉しいなあー",
+      "target": "I'd love it if you thanked me for my\ndaily labor too, Producer～",
+      "status": "translated",
+      "source_hash": 2475368684,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_071_0004",
+      "source": "例えば、杏の好きな飴を買ってくれたりとか\nあまーいケーキとか、アイスとか",
+      "target": "Like buying my favorite candy,\nor sweet cake, or ice cream…",
+      "status": "translated",
+      "source_hash": 3813731088,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_071_0005",
+      "source": "プロデューサーが差し入れしてくれたら、\n明日からも働けそうだなあ～……チラッ",
+      "target": "If you brought treats, Producer,\nI might even work tomorrow～ (glance)",
+      "status": "translated",
+      "source_hash": 627746958,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_071_0006",
+      "source": "杏への感謝の差し入れ、\nいつでも待ってるから",
+      "target": "Always accepting gratitude treats!",
+      "status": "translated",
+      "source_hash": 1656296993,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_072",
+      "source": "冬は冬眠すべし",
+      "target": "Winter Is for Hibernating",
+      "status": "translated",
+      "source_hash": 2350832152,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0001",
+      "source": "寒い",
+      "target": "Cold.",
+      "status": "translated",
+      "source_hash": 819280319,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0002",
+      "source": "寒すぎるよ、プロデューサー",
+      "target": "It's way too cold, Producer.",
+      "status": "translated",
+      "source_hash": 2648583447,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0003",
+      "source": "杏、北海道の出身だけど、\nこっちの寒さは、また全然違うんだよね",
+      "target": "I'm from Hokkaido, sure, but the\ncold down here hits totally different.",
+      "status": "translated",
+      "source_hash": 3673696196,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0004",
+      "source": "そもそも、北海道はこっちよりも\n家が防寒仕様になってるし",
+      "target": "Houses in Hokkaido are actually\nbuilt for winter, for starters.",
+      "status": "translated",
+      "source_hash": 1128589493,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0005",
+      "source": "冬になったら暖房マックスで\n外に出たりもしないし……",
+      "target": "In winter you just blast the heat\nand never go outside…",
+      "status": "translated",
+      "source_hash": 979147962,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0006",
+      "source": "ああ……寒さが\n杏のやる気を奪ってゆく……",
+      "target": "Ugh… the cold is draining all\nmy motivation…",
+      "status": "translated",
+      "source_hash": 1396863749,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0007",
+      "source": "仕方ないから、\n今年の冬はこのまま冬眠かな",
+      "target": "No choice—guess I'll just hibernate\nthrough this winter.",
+      "status": "translated",
+      "source_hash": 2628861124,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_072_0008",
+      "source": "春になったら起こしに来てね～",
+      "target": "Come wake me up in spring～",
+      "status": "translated",
+      "source_hash": 4248191645,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_073",
+      "source": "日本茶×ダラダラ＝最高",
+      "target": "Green Tea + Slacking = Win",
+      "status": "translated",
+      "source_hash": 17165810,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_073_0001",
+      "source": "この間、事務所で雪歩ちゃんが、\n日本茶を淹れてくれたんだ",
+      "target": "Yukiho brewed me some Japanese tea\nat the office the other day.",
+      "status": "translated",
+      "source_hash": 4088663996,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_073_0002",
+      "source": "おかげで一生ダラダラできるってくらい、\nほのぼのした時間を過ごせたよ",
+      "target": "It was so chill and cozy I felt like\nI could slack off forever.",
+      "status": "translated",
+      "source_hash": 988398139,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_073_0003",
+      "source": "あ～思い出したらまた飲みたくなってきた",
+      "target": "Ahh～ Thinking about it makes me\nwanna drink it again.",
+      "status": "translated",
+      "source_hash": 276685022,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_073_0004",
+      "source": "もっかい、雪歩ちゃんに頼もうかな？",
+      "target": "Maybe I'll ask Yukiho to make more?",
+      "status": "translated",
+      "source_hash": 1091206412,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_073_0005",
+      "source": "プロデューサーも、今度淹れてもらいなよ。\nのんびりまったりできてサイコーだよ",
+      "target": "You should have her brew you some\ntoo, Producer. Total relaxation.",
+      "status": "translated",
+      "source_hash": 1279603062,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_073_0006",
+      "source": "というわけで、まったりのおすそわけだよ。\n気分だけでも味わってね",
+      "target": "Anyway, sharing the chill vibes.\nEnjoy the mood at least!",
+      "status": "translated",
+      "source_hash": 1415993620,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_074",
+      "source": "女の子パワー炸裂",
+      "target": "Girl Power Overload",
+      "status": "translated",
+      "source_hash": 4199797642,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_074_0001",
+      "source": "聞いてよ、プロデューサー",
+      "target": "Listen to this, Producer.",
+      "status": "translated",
+      "source_hash": 474642237,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_074_0002",
+      "source": "この間きらりに、外に出かけようって\n買い物に連行されたんだ",
+      "target": "Kirari dragged me out shopping\nthe other day to get me outside.",
+      "status": "translated",
+      "source_hash": 2285467483,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_074_0003",
+      "source": "それで、真ちゃんと咲耶さんとも一緒に、\n４人でファンシーショップに行ったんだけど",
+      "target": "Makoto and Sakuya came too, and all\nfour of us hit up a cute gift shop.",
+      "status": "translated",
+      "source_hash": 4096532664,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_074_0004",
+      "source": "みんなすごいキャッキャしてて、\n楽しそうでさ",
+      "target": "They were all squealing and having\nsuch a blast, and…",
+      "status": "translated",
+      "source_hash": 4116570994,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_074_0005",
+      "source": "なんか休日の買い物に\n付き合うお父さんみたいな感じだったよ……",
+      "target": "I felt like a dad dragged along on\na weekend shopping trip…",
+      "status": "translated",
+      "source_hash": 2896870541,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_074_0006",
+      "source": "そういう役目はプロデューサーが\n適任だと思うんだ",
+      "target": "Honestly, you're way better suited\nfor that role, Producer.",
+      "status": "translated",
+      "source_hash": 1493348004,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_074_0007",
+      "source": "今度はプロデューサーも\n付き添いで行ってみるといいよ",
+      "target": "Next time, you should tag along as\ntheir chaperone, Producer.",
+      "status": "translated",
+      "source_hash": 3723203420,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_075",
+      "source": "きらりに感謝だね",
+      "target": "Props to Kirari",
+      "status": "translated",
+      "source_hash": 2144914835,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_075_0001",
+      "source": "聞いてよ、プロデューサー",
+      "target": "Listen to this, Producer.",
+      "status": "translated",
+      "source_hash": 474642237,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_075_0002",
+      "source": "きらりが杏のうさぎ、\n汚れたからって、洗濯してくれたんだ",
+      "target": "Kirari noticed my plush bunny was\ndirty and washed it for me.",
+      "status": "translated",
+      "source_hash": 1620917201,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_075_0003",
+      "source": "しかもついでだからって、\n部屋の掃除までしてくれてさ",
+      "target": "And while she was at it, she even\ncleaned my whole room.",
+      "status": "translated",
+      "source_hash": 820913689,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_075_0004",
+      "source": "おかげで部屋がますます快適になって、\n引きこもりに拍車がかかりそう",
+      "target": "Now my room's even comfier, which\nis only gonna fuel my shut-in life.",
+      "status": "translated",
+      "source_hash": 3056701187,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_075_0005",
+      "source": "きらりがいてくれて、\n杏も助けられてるよ",
+      "target": "Kirari really saves my skin.",
+      "status": "translated",
+      "source_hash": 3342567306,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_075_0006",
+      "source": "今度きらりがうちに来る時、\n何か喜ぶものでも用意しておこうかな",
+      "target": "Next time she comes over, maybe I'll\nget something nice to make her smile.",
+      "status": "translated",
+      "source_hash": 195976664,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_075_0007",
+      "source": "あ、今の話、きらりには内緒ね。\nよろしくー",
+      "target": "Oh, keep that a secret from Kirari.\nThanks～",
+      "status": "translated",
+      "source_hash": 2364852872,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_076",
+      "source": "心白ちゃんとゲーム！",
+      "target": "Gaming With Kohaku!",
+      "status": "translated",
+      "source_hash": 1973883564,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_076_0001",
+      "source": "今日は心白ちゃんが、\nマイブームを聞いてきたんだ",
+      "target": "Kohaku asked me what my current\nobsession is today.",
+      "status": "translated",
+      "source_hash": 3341421971,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_076_0002",
+      "source": "『マイブーム探し』のために、\n杏のマイブームが知りたかったんだって",
+      "target": "She's on a \"find a new obsession\"\nkick, so she wanted to know mine.",
+      "status": "translated",
+      "source_hash": 1901590569,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_076_0003",
+      "source": "ほら、心白ちゃん、前に楽しそうに\nゲームしてたでしょ？",
+      "target": "Remember how much fun Kohaku had\nplaying games before?",
+      "status": "translated",
+      "source_hash": 1767899480,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_076_0004",
+      "source": "だから、杏からおすすめのゲーム教えて、\n一緒にプレイしてみたんだ",
+      "target": "So I recommended a game I like,\nand we played it together.",
+      "status": "translated",
+      "source_hash": 2971124979,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_076_0005",
+      "source": "心白ちゃんも楽しそうだったし、\nおすすめしてよかったよ",
+      "target": "Kohaku looked super into it, so\nI'm glad I brought it up.",
+      "status": "translated",
+      "source_hash": 3151060217,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_076_0006",
+      "source": "新しいゲーム仲間獲得！\nってやつだね",
+      "target": "New gaming buddy acquired!\nScore!",
+      "status": "translated",
+      "source_hash": 340061156,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_076_0007",
+      "source": "今度は甜花ちゃんも誘って、\n新作ゲームで対戦したいな",
+      "target": "Next time let's invite Tenka too\nand face off in a new game together.",
+      "status": "translated",
+      "source_hash": 661338775,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_077",
+      "source": "疲れたときは甘いもの！",
+      "target": "Sweets Cure Fatigue!",
+      "status": "translated",
+      "source_hash": 3548289365,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_077_0001",
+      "source": "プロデューサー、なんだか最近、\nちょっと疲れ気味じゃない？",
+      "target": "Producer, haven't you been looking\na little worn out lately?",
+      "status": "translated",
+      "source_hash": 318256748,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_077_0002",
+      "source": "杏の目は誤魔化せないよ。\n仕事、大変そうだもんね",
+      "target": "You can't fool my eyes.\nWork's been rough, huh.",
+      "status": "translated",
+      "source_hash": 1762141859,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_077_0003",
+      "source": "疲れたときは、甘いものが１番",
+      "target": "When you're tired, sweets are #1.",
+      "status": "translated",
+      "source_hash": 1339921583,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_077_0004",
+      "source": "今度杏のおすすめの飴、\nプロデューサーに差し入れしてあげるよ",
+      "target": "Next time, I'll bring you some of my\nfavorite candy, Producer.",
+      "status": "translated",
+      "source_hash": 1848300019,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_077_0005",
+      "source": "だから、それ食べて元気出して",
+      "target": "Eat it and perk right up, okay?",
+      "status": "translated",
+      "source_hash": 322572366,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_077_0006",
+      "source": "これからも杏のお世話ができるように！",
+      "target": "So you can keep taking care of me!",
+      "status": "translated",
+      "source_hash": 2804259270,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_078",
+      "source": "英語力をキープせよ！",
+      "target": "Keep Your English Sharp!",
+      "status": "translated",
+      "source_hash": 1888607086,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_078_0001",
+      "source": "そういえばプロデューサーって、\n英語しゃべれるんだよね？",
+      "target": "By the way, Producer, you can speak\nEnglish, right?",
+      "status": "translated",
+      "source_hash": 3967176908,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_078_0002",
+      "source": "ほら、杏って頼れるものには\n全力で頼っていくスタンスだし",
+      "target": "You know my stance: if I can lean on\nsomeone, I'm leaning 100%.",
+      "status": "translated",
+      "source_hash": 1773987961,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_078_0003",
+      "source": "杏のアメリカ進出計画には、\nプロデューサーの英語能力が必須だからさ",
+      "target": "Your English skills are essential\nfor my America plan, Producer.",
+      "status": "translated",
+      "source_hash": 1046954025,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_078_0004",
+      "source": "日本にいても、\n英語の勉強を続けてほしいな",
+      "target": "Even while we're in Japan, I want\nyou to keep studying English.",
+      "status": "translated",
+      "source_hash": 3707186143,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_078_0005",
+      "source": "プロデューサーには、せっかく培った英語力\nしっかりキープしてもらわないとだからね",
+      "target": "Can't let all that hard-earned\nEnglish go rusty, Producer.",
+      "status": "translated",
+      "source_hash": 4010898206,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_078_0006",
+      "source": "もしアメリカ行きが実現したら、\n現地で杏のガイドとかしてもらうから",
+      "target": "Once we actually head to America,\nyou'll be my local guide and all.",
+      "status": "translated",
+      "source_hash": 1070524140,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_078_0007",
+      "source": "頼りにしてるよ、プロデューサー！",
+      "target": "I'm counting on you, Producer!",
+      "status": "translated",
+      "source_hash": 1233438654,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_079",
+      "source": "ダラダラＴシャツのすゝめ",
+      "target": "The Case for Lazy T-Shirts",
+      "status": "translated",
+      "source_hash": 430603153,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_079_0001",
+      "source": "プロデューサーってさ、\nいっつもスーツで大変じゃない？",
+      "target": "Isn't wearing a suit all the time\nexhausting, Producer?",
+      "status": "translated",
+      "source_hash": 113833057,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_079_0002",
+      "source": "スーツって、自由にダラダラできないから\n不便だと思うんだよね",
+      "target": "Suits are super inconvenient since\nyou can't slack off freely in them.",
+      "status": "translated",
+      "source_hash": 1625670365,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_079_0003",
+      "source": "だから、たまにはもっと、\nゆるい服とか着てもいいんじゃない？",
+      "target": "Why not wear looser clothes\nonce in a while?",
+      "status": "translated",
+      "source_hash": 674625057,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_079_0004",
+      "source": "杏みたいにＴシャツとか。\n楽だし、おすすめだよ",
+      "target": "Like a T-shirt, same as me.\nSuper comfy—totally recommend it.",
+      "status": "translated",
+      "source_hash": 1544180662,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_079_0005",
+      "source": "今度おすすめのネットショップのリンク\n送るから、暇なときにでも見てね",
+      "target": "I'll send you a link to a good online\nshop later. Check it out when you're free.",
+      "status": "translated",
+      "source_hash": 2546144741,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_079_0006",
+      "source": "あ、面白いシャツとかあったら、\n杏にも教えてねー",
+      "target": "Oh, if you spot any funny shirts,\nlet me know too～",
+      "status": "translated",
+      "source_hash": 1631903564,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_TITLE_0202_080",
+      "source": "コーヒー豆のプレゼント",
+      "target": "Coffee Bean Gift",
+      "status": "translated",
+      "source_hash": 3274574391,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_080_0001",
+      "source": "プロデューサーって、\nコーヒー好きだったりする？",
+      "target": "Producer, do you happen to like\ncoffee?",
+      "status": "translated",
+      "source_hash": 3516287354,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_080_0002",
+      "source": "この間、仕事でコーヒー豆を\nもらったから今度持って行くよ",
+      "target": "Got some coffee beans from a job\nthe other day—I'll bring 'em over.",
+      "status": "translated",
+      "source_hash": 3274927483,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_080_0003",
+      "source": "ちょっといいやつらしいけど、\n杏コーヒー飲まないからね",
+      "target": "Heard they're pretty fancy, though\nI don't drink coffee myself.",
+      "status": "translated",
+      "source_hash": 1769612052,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_080_0004",
+      "source": "あ、お礼はいつもの飴１０袋でいいよ！\nそのくらいあれば、しばらく困らないし",
+      "target": "Oh, ten bags of my usual candy will\ndo as thanks! That'll last a while.",
+      "status": "translated",
+      "source_hash": 1053562507,
+      "speaker": "杏"
+    },
+    {
+      "namespace": "idol_contact_chr_0202",
+      "key": "SNS_0202_080_0005",
+      "source": "ともかく、今度事務所に持って行くから、\nプロデューサーも飴の準備よろしくー",
+      "target": "Anyway, I'll bring 'em to the office\nsoon, so prep the candy, Producer～",
+      "status": "translated",
+      "source_hash": 3331255546,
+      "speaker": "杏"
+    }
+  ]
+}

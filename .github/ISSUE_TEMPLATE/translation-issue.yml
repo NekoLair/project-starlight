@@ -1,0 +1,41 @@
+name: Translation / Typo / Character Voice Issue
+description: Report a typo, mistranslation, awkward line, or out-of-character phrasing.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping polish **Project STARLIGHT**! You don't need to know the JSON file—just paste the text or drop a screenshot below.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the game did this appear?
+      options:
+        - Main Story Commu
+        - Idol Route / Contact / Crossover Commu
+        - SNS / Mobile Chat
+        - UI / Menus / Tutorials / Skills
+        - Song Lyrics
+        - Calendar / Home Tweet / Staff Roll
+    validations:
+      required: true
+  - type: input
+    id: current_text
+    attributes:
+      label: Exact English text shown in-game (or catalog key)
+      placeholder: e.g. "President Tenjo told me..."
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_fix
+    attributes:
+      label: Suggested fix or explanation
+      placeholder: e.g. "Should be 'President Amai' (Tsutomu Amai, 283 Production)."
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional, drag & drop here)
+      placeholder: Drag and drop an in-game screenshot if you have one!

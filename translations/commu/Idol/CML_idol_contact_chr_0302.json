@@ -1,0 +1,2796 @@
+{
+  "schema_version": 1,
+  "category": "commu_idol_cml_idol_contact_chr_0302",
+  "description": "Extracted from UE4 Commu DataTable CML_idol_contact_chr_0302 (310 rows).",
+  "entries": [
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_001",
+      "source": "あ、美術館のオーナーの方ですね。\n本日の番組収録では、よろしくお願いします",
+      "target": "Ah, you must be the museum owner.\nThank you for having us for today's shoot.",
+      "status": "translated",
+      "source_hash": 2694235193,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_002",
+      "source": "こちらこそ、よろしくお願いします。\n最上さんにお会いできるのを、楽しみにしていました",
+      "target": "The pleasure is all mine. I've been looking\nforward to meeting you, Mogami-san.",
+      "status": "translated",
+      "source_hash": 3957716862,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_003",
+      "source": "ありがとうございます。オープン前の美術館を、\n先取りレポートさせていただけるなんて、光栄です",
+      "target": "Thank you very much. It's an honor to give an\nearly report on the museum before it opens.",
+      "status": "translated",
+      "source_hash": 1216001545,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_004",
+      "source": "精一杯、やらせていただきますので、\nよろしくお願いしますっ！",
+      "target": "I'll give it everything I have,\nso thank you for having me today!",
+      "status": "translated",
+      "source_hash": 559292274,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_005",
+      "source": "はは、元気があっていいですね。ところで、\n最上さんにお願いしたいことがありまして……",
+      "target": "Haha, I like your spirit! By the way, there's\nsomething I'd like to ask of you, Mogami-san…",
+      "status": "translated",
+      "source_hash": 610182408,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_006",
+      "source": "ぜひ、最上さんにも作品をひとつ、\n描いていただけないでしょうか？",
+      "target": "Would you be willing to create\na piece of art for us as well?",
+      "status": "translated",
+      "source_hash": 281701316,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_007",
+      "source": "え？　それは……嬉しいです。私、絵にはちょっと\n自信があって。でも、何を描きましょうか？",
+      "target": "Huh? I'd… be happy to! I'm actually fairly\nconfident in my art. What should I draw, though?",
+      "status": "translated",
+      "source_hash": 3737539201,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_008",
+      "source": "モチーフは自由に選んでいただいて大丈夫です。\n文字でも結構ですので！",
+      "target": "You're free to choose any motif you'd like.\nEven calligraphy is completely fine!",
+      "status": "translated",
+      "source_hash": 3807086666,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_009",
+      "source": "分かりました。任せてください",
+      "target": "Understood. Leave it to me.",
+      "status": "translated",
+      "source_hash": 630937060,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_010",
+      "source": "でも……なにを描けばいいかな……。\nあまりじっくり描く時間はなさそうだけど……",
+      "target": "Still… what should I make…?\nI won't have much time to spend on it, either…",
+      "status": "translated",
+      "source_hash": 413045583,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_011",
+      "source": "頑張れば何とか……。うーん……迷います。\nどうしたらいいでしょう、プロデューサー？",
+      "target": "If I push myself, I can manage… Hmm, I can't\ndecide. What do you think I should do, Producer?",
+      "status": "translated",
+      "source_hash": 3240927463,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_012",
+      "source": "静香が何を描くか……か。\nそうだな、悩みどころだが……",
+      "target": "What Shizuka should create, huh…\nHmm, that's a tough call, but…",
+      "status": "translated",
+      "source_hash": 2427052141,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_013",
+      "source": "『饂飩』という\n文字を書く",
+      "target": "Write \"Udon\" in kanji",
+      "status": "translated",
+      "source_hash": 3635211314,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_014",
+      "source": "頑張って動物の\n絵を描く",
+      "target": "Draw an animal carefully",
+      "status": "translated",
+      "source_hash": 1504087921,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_015",
+      "source": "近くの花を\n模写してくる",
+      "target": "Sketch nearby flowers",
+      "status": "translated",
+      "source_hash": 1769367592,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_016",
+      "source": "やっぱり\n描くのを止める",
+      "target": "Skip drawing after all",
+      "status": "translated",
+      "source_hash": 645091393,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_017",
+      "source": "静香なら『饂飩』という文字を書くのはどうだ？",
+      "target": "Knowing you, Shizuka, how about writing\nthe kanji for \"Udon\"?",
+      "status": "translated",
+      "source_hash": 1158249538,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_018",
+      "source": "饂飩……それなら、心を込めて書けそうです！\nやってみますね！",
+      "target": "Udon… Yes, I can put my whole heart into that!\nI'll give it a try!",
+      "status": "translated",
+      "source_hash": 3937229249,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_019",
+      "source": "ふう……あの、どうでしょうか？\n紙いっぱいに書いてみましたが……",
+      "target": "Phew… Um, how does this look?\nI tried writing it across the whole sheet…",
+      "status": "translated",
+      "source_hash": 135300870,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_020",
+      "source": "勢いがある、素敵な字ですね。\nぜひとも、当美術館に飾らせてください！",
+      "target": "Such bold, spirited brushwork!\nPlease, let us display this in our museum!",
+      "status": "translated",
+      "source_hash": 1227558620,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_021",
+      "source": "え……ほ、本当ですか！？　まさか美術館に、\n飾ってもらえるなんて……ありがとうございます！",
+      "target": "Huh… R-Really?! To think my work will be\ndisplayed in a museum… Thank you so much!",
+      "status": "translated",
+      "source_hash": 203562099,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_022",
+      "source": "（静香の書はかなり気に入ってもらえたようで、\n美術館の目立つところに飾られることになった）",
+      "target": "(He seemed taken with Shizuka's calligraphy,\nand it ended up displayed in a prominent spot.)",
+      "status": "translated",
+      "source_hash": 3534765313,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_023",
+      "source": "（番組を見た多くの人の目に留まり、\n事務所にたくさんの問い合わせが来たぞ！）",
+      "target": "(Plenty of viewers noticed it on TV,\nand the office has been flooded with inquiries!)",
+      "status": "translated",
+      "source_hash": 2226240749,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_024",
+      "source": "静香の好きな動物の絵を、\n頑張って描いてみたらどうかな",
+      "target": "How about doing your best to draw\none of the animals you like?",
+      "status": "translated",
+      "source_hash": 4003268981,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_025",
+      "source": "そうですね……。分かりました。\nせっかくなので、絵に挑戦してみます",
+      "target": "True… All right. Since I have the\nchance, I'll try drawing a picture.",
+      "status": "translated",
+      "source_hash": 2156315709,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_026",
+      "source": "これは……！　見たこともない生き物の姿だ！\nなんとも前衛的な……最上さん、すごいですね！",
+      "target": "My word…! A creature unlike any I've seen!\nHow avant-garde… Mogami-san, incredible!",
+      "status": "translated",
+      "source_hash": 1862791727,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_027",
+      "source": "あ、えっと……ありがとうございます。\nこれって、褒めてくれているのですよね……？",
+      "target": "Ah, um… thank you very much.\nThat's a compliment… right?",
+      "status": "translated",
+      "source_hash": 3688290867,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_028",
+      "source": "（静香は疑問に思っているみたいだが、オーナーが\nとても気に入り、美術館に飾られることになった）",
+      "target": "(Shizuka looks puzzled, but the owner loved it\nso much it's going on display at the museum.)",
+      "status": "translated",
+      "source_hash": 871509821,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_029",
+      "source": "（『何を描いたか分からないが癖になる』と、\n一部のお客さんたちから評判みたいだぞ！）",
+      "target": "(Some visitors raved, \"No idea what it is,\nbut it grows on you!\" Apparently it's a hit!)",
+      "status": "translated",
+      "source_hash": 1273231388,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_030",
+      "source": "美術館の近くに咲いていた花を、\n模写してもいいかもな",
+      "target": "Why not sketch the flowers\nblooming right outside the museum?",
+      "status": "translated",
+      "source_hash": 563502886,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_031",
+      "source": "すみません、時間切れみたいです。\nできるだけ細かく描写しようとしてしまって……",
+      "target": "I'm sorry, it looks like I ran out of time.\nI got carried away capturing every detail…",
+      "status": "translated",
+      "source_hash": 999030430,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_032",
+      "source": "これは……暗闇と宇宙をお描きになったのかな？\nともあれ、未完成なのは惜しいですね",
+      "target": "Is this… a scene of darkness and the cosmos?\nEither way, it's a shame it went unfinished.",
+      "status": "translated",
+      "source_hash": 712764146,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_033",
+      "source": "（一生懸命描いたことは評価してもらえたが……）",
+      "target": "(They appreciated how hard\nshe tried, at least…)",
+      "status": "translated",
+      "source_hash": 2463203177,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_034",
+      "source": "（残念ながら、未完成で終わってしまったので\n絵を描くくだりは番組でカットされてしまった）",
+      "target": "(Unfortunately, since it wasn't finished,\nthe drawing segment got cut from the broadcast.)",
+      "status": "translated",
+      "source_hash": 83789656,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_035",
+      "source": "オーナーのご厚意とはいえ、やっぱり\n静香が無理にやらなくてもいいか",
+      "target": "It's kind of the owner to offer, but\nmaybe you shouldn't force yourself, Shizuka.",
+      "status": "translated",
+      "source_hash": 743730439,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_036",
+      "source": "そうですか。せっかく機会をいただけたので、\n何か描きたかったのですが……",
+      "target": "Is that so? Since we were given the opportunity,\nI really did want to create something…",
+      "status": "translated",
+      "source_hash": 3118959357,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_037",
+      "source": "うーん、最上さんに来ていただいたので\nなんでもいいから記念に、と思ったのですが……",
+      "target": "Hmm, since you came all this way, Mogami-san,\nI was hoping for anything as a keepsake…",
+      "status": "translated",
+      "source_hash": 3645803494,
+      "speaker": "美術館オーナー"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_038",
+      "source": "（オーナーはガッカリした様子で、静香のレポートも\nぎこちないものになってしまった。俺の失策か……）",
+      "target": "(The owner looked let down, and Shizuka's\nreport came out stiff. Did I mess up…?)",
+      "status": "translated",
+      "source_hash": 3213026094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_039",
+      "source": "（今回の仕事は成功だ……！）",
+      "target": "(This job was a success…!)",
+      "status": "translated",
+      "source_hash": 2242028006,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_A_01_00_040",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job didn't go well. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_001",
+      "source": "さて、現場に到着したな。\n今回の仕事は……",
+      "target": "Well, we've arrived on set.\nToday's job is…",
+      "status": "translated",
+      "source_hash": 3108021410,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_002",
+      "source": "ぷ、プロデューサー！\n翼に渡す仕事と間違えてませんかっ？",
+      "target": "P-Producer! Didn't you mix this\nup with a job meant for Tsubasa?!",
+      "status": "translated",
+      "source_hash": 4136300224,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_003",
+      "source": "私が、その……み、水着のグラビアだなんて……！",
+      "target": "I mean, me doing…\na s-swimsuit gravure shoot…?!",
+      "status": "translated",
+      "source_hash": 1913333947,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_004",
+      "source": "もちろん、間違えてないぞ",
+      "target": "Of course there's no mistake.",
+      "status": "translated",
+      "source_hash": 784905777,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_005",
+      "source": "それなりに有名な雑誌だし、グラビアともなれば、\n多くの人の目に留まるだろう",
+      "target": "It's a pretty big magazine, and a gravure\nfeature is bound to catch lots of attention.",
+      "status": "translated",
+      "source_hash": 825245694,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_006",
+      "source": "ルミナスの知名度も上がってきている今、\n一気に静香の知名度を上げるチャンスだ！",
+      "target": "Now that LUMINOUS is getting more well-known,\nit's a prime chance to raise your profile too!",
+      "status": "translated",
+      "source_hash": 4057410392,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_007",
+      "source": "知名度を……ま、まあ、それができるに、\n越したことはありませんが……",
+      "target": "My profile… W-Well, I suppose getting our name\nout there is certainly for the best, but…",
+      "status": "translated",
+      "source_hash": 3422929793,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_008",
+      "source": "あっ、もちろん、不満があるわけじゃありません。\nいただいた仕事は、全力で挑みますっ",
+      "target": "Ah, not that I'm complaining, of course!\nI'll give any job you bring me my absolute best!",
+      "status": "translated",
+      "source_hash": 2939216338,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_009",
+      "source": "新しいファンの獲得の為に、歌やダンス以外の仕事も\nこれからもっと増えていくでしょうし……",
+      "target": "To win over new fans, I know we'll get more work\noutside of singing and dancing from here on…",
+      "status": "translated",
+      "source_hash": 49966760,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_010",
+      "source": "でも……あの、プロデューサー。\n本当に私でいいんでしょうか……？",
+      "target": "Still… um, Producer. Are you really\nsure I'm the right person for this…?",
+      "status": "translated",
+      "source_hash": 3125466633,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_011",
+      "source": "（水着のグラビアに、乗り気じゃないのかな。\nさて、どうしよう……）",
+      "target": "(Maybe she's hesitant about doing a\nswimsuit shoot. What should I tell her…?)",
+      "status": "translated",
+      "source_hash": 2387294094,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_012",
+      "source": "静香の新しい魅力を\n発信したい",
+      "target": "Show off a new side of her",
+      "status": "translated",
+      "source_hash": 2569274925,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_013",
+      "source": "水着が静香に\n似合うと思った",
+      "target": "Thought it'd suit her",
+      "status": "translated",
+      "source_hash": 2892639759,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_014",
+      "source": "水着の仕事に\n慣れてほしかった",
+      "target": "Get her used to swimsuits",
+      "status": "translated",
+      "source_hash": 2224665387,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_015",
+      "source": "静香の水着が\n見たかった",
+      "target": "Wanted to see her in one",
+      "status": "translated",
+      "source_hash": 3656695389,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_016",
+      "source": "このグラビアを機会に、どうしても静香の\n新しい魅力を発信したいんだ！　頼む！",
+      "target": "I really want to use this shoot to show off\na whole new side of your charm! Please, Shizuka!",
+      "status": "translated",
+      "source_hash": 2085633045,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_017",
+      "source": "もう……仕方ないですね……。\n分かりました。私も精いっぱい、やってみますから",
+      "target": "Honestly… there's no talking you out of it.\nVery well. I'll give it everything I've got.",
+      "status": "translated",
+      "source_hash": 2029306945,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_018",
+      "source": "静香ちゃん、とってもよかったよ！\nいい写真がたくさん撮れたから、楽しみにしててね",
+      "target": "Shizuka-chan, you were fantastic! We got\ntons of great shots, so look forward to it!",
+      "status": "translated",
+      "source_hash": 884224752,
+      "speaker": "カメラマン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_019",
+      "source": "は、はい……！　ありがとうございました！\nよかった、上手くいった……",
+      "target": "Y-Yes…! Thank you very much!\nPhew, thank goodness it went well…",
+      "status": "translated",
+      "source_hash": 2370840960,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_020",
+      "source": "（静香は、恥ずかしがりつつも\n完璧に仕事をこなした）",
+      "target": "(Even while blushing, Shizuka nailed\nthe entire shoot with total professionalism.)",
+      "status": "translated",
+      "source_hash": 3099153937,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_021",
+      "source": "（静香のグラビアはＳＮＳを中心に話題を呼んで、\n数日を待たずして、雑誌が完売した！）",
+      "target": "(Her feature sparked huge buzz online, and\nthe magazine sold out in just a couple days!)",
+      "status": "translated",
+      "source_hash": 2296247606,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_022",
+      "source": "ああ。俺はこの水着を見せてもらったとき、\nかわいくて、静香にすごく似合うと思ったんだ",
+      "target": "Yeah. When I first saw this swimsuit, I thought\nit was cute and would look great on you.",
+      "status": "translated",
+      "source_hash": 2449539197,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_023",
+      "source": "そ、そういう言い方……しないでください。\n分かりました。これも仕事ですから",
+      "target": "P-Please don't put it like that…\nFine. It's part of the job, after all.",
+      "status": "translated",
+      "source_hash": 1720063623,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_024",
+      "source": "無事に撮影が終わったみたいだな。\nお疲れさま、静香",
+      "target": "Looks like the shoot wrapped up smoothly.\nGood work today, Shizuka.",
+      "status": "translated",
+      "source_hash": 2027174213,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_025",
+      "source": "お疲れさまです。はぁ、グラビアって難しい……。\n慣れるまでに時間がかかりました……",
+      "target": "Good work today. Sigh, gravure is so tough…\nIt took me forever just to get used to it…",
+      "status": "translated",
+      "source_hash": 761297608,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_026",
+      "source": "（静香は『もっと上手くやれたのでは？』と\n反省をしていたが……）",
+      "target": "(Shizuka wondered if she could've done better,\nand kept reflecting on the shoot, yet…)",
+      "status": "translated",
+      "source_hash": 2855237890,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_027",
+      "source": "（緊張している姿が初々しいと、\n多くの読者の目に留まったぞ！）",
+      "target": "(Plenty of readers were charmed by how fresh\nand adorably nervous she looked!)",
+      "status": "translated",
+      "source_hash": 1795420042,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_028",
+      "source": "水着の仕事がいくつか控えているから、\n少しでも水着の仕事に慣れてほしかったんだ",
+      "target": "We have a few more swimsuit jobs lined up,\nso I wanted you to get used to them a little.",
+      "status": "translated",
+      "source_hash": 2370941357,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_029",
+      "source": "え？　他にもあるんですか？",
+      "target": "Huh? There are more of them?!",
+      "status": "translated",
+      "source_hash": 2722492300,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_030",
+      "source": "ああ。水着を着て食レポとか、\n水着で運動会とか……色々あるぞ",
+      "target": "Yep. Like food reporting in a swimsuit,\nor a swimsuit field day… All kinds of things.",
+      "status": "translated",
+      "source_hash": 196977141,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_031",
+      "source": "全然水着に関係ない仕事じゃないですか！\n……やるからには、全力で挑みますけど",
+      "target": "Those jobs have nothing to do with swimsuits!\n…Still, if I'm doing them, I'll give my all.",
+      "status": "translated",
+      "source_hash": 3318415009,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_032",
+      "source": "撮影の前に気になることを言うから、\n集中できなかったじゃないですかっ",
+      "target": "I couldn't focus because you said something\nso distracting right before the shoot!",
+      "status": "translated",
+      "source_hash": 3973975791,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_033",
+      "source": "す、すまない。\nそんなつもりじゃなかったんだが……",
+      "target": "S-Sorry.\nI didn't mean for it to throw you off…",
+      "status": "translated",
+      "source_hash": 699217747,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_034",
+      "source": "（俺が余計なことを言ったせいで、\n静香の集中力を削いでしまい、撮影は難航した……）",
+      "target": "(My thoughtless comment ruined her focus,\nand the shoot ended up being a real struggle…)",
+      "status": "translated",
+      "source_hash": 1157599090,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_035",
+      "source": "プロデューサーとして、\n静香の水着姿を見たかったんだ",
+      "target": "As your Producer, I just wanted to see\nyou in a swimsuit.",
+      "status": "translated",
+      "source_hash": 521046084,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_036",
+      "source": "き、急になにを言い出すんですか！？",
+      "target": "Wh-What are you saying all of a sudden?!",
+      "status": "translated",
+      "source_hash": 1127193505,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_037",
+      "source": "あ、こ、言葉が足りなかった！　静香の新しい魅力を\nみんなに発信できるいい機会だと思って……それで",
+      "target": "Ah, I phrased that poorly! I just thought\nit'd be a great chance to show your new charm…",
+      "status": "translated",
+      "source_hash": 1436013210,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_038",
+      "source": "も、もう！　撮影前にあんなことを言うなんて……！\nそれでもプロデューサーですか！？",
+      "target": "Honestly! Saying that right before a shoot…!\nAre you even taking Producer work seriously?!",
+      "status": "translated",
+      "source_hash": 2383749750,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_039",
+      "source": "ご、ごめん。\nもう少し考えを整理して話すべきだった……",
+      "target": "I'm sorry.\nI should've chosen my words more carefully…",
+      "status": "translated",
+      "source_hash": 4168412715,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_040",
+      "source": "（俺の伝達ミスで、静香が動揺してしまい、\nうまく撮影することが出来なかった……）",
+      "target": "(My poor wording rattled Shizuka,\nand the shoot just couldn't come together…)",
+      "status": "translated",
+      "source_hash": 1536878697,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_041",
+      "source": "（今回の仕事は成功だ……！）",
+      "target": "(This job was a success…!)",
+      "status": "translated",
+      "source_hash": 2242028006,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_B_01_00_042",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job didn't go well. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_001",
+      "source": "静香、準備はいいか？",
+      "target": "Ready to go, Shizuka?",
+      "status": "translated",
+      "source_hash": 703265599,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_002",
+      "source": "はいっ！　まさか有名うどんチェーン店で、\n１日店長をできる日が来るなんて……",
+      "target": "Yes! To think the day would come when I'd be\nmanager for a day at a famous udon chain…",
+      "status": "translated",
+      "source_hash": 1783851349,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_003",
+      "source": "ふふっ、絶対に成功させなくちゃ",
+      "target": "Hehe, I have to make sure this succeeds!",
+      "status": "translated",
+      "source_hash": 861754285,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_004",
+      "source": "やる気は十分みたいだな。\n先方も静香のうどん愛に期待していると言っていたよ",
+      "target": "You're certainly fired up.\nThey said they're counting on your love of udon.",
+      "status": "translated",
+      "source_hash": 744351573,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_005",
+      "source": "気になったことがあれば、\nどんどん提案してほしいそうだ",
+      "target": "They also told me to have you pitch any ideas\nyou think of along the way.",
+      "status": "translated",
+      "source_hash": 2241386370,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_006",
+      "source": "そうですね……。お客さんには美味しいだけ\nじゃない、最高のうどんを提供したいと思ってて",
+      "target": "Let's see… I want to serve customers not just\ngood udon, but the absolute best udon possible.",
+      "status": "translated",
+      "source_hash": 2788335848,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_007",
+      "source": "うんうん。それで？",
+      "target": "Uh-huh. And?",
+      "status": "translated",
+      "source_hash": 257005540,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_008",
+      "source": "そのために、私自身で、お客さんのおもてなしを\nしたいと思ってるんです……",
+      "target": "To do that, I'd like to show my hospitality\nto the customers personally…",
+      "status": "translated",
+      "source_hash": 3022698836,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_009",
+      "source": "どんなことをすれば、お客さんに\n一番、喜んでもらえるでしょうか",
+      "target": "What kind of thing do you think\nwould make our guests the happiest?",
+      "status": "translated",
+      "source_hash": 3952994192,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_010",
+      "source": "静香ができることで、か。\nうーん……",
+      "target": "Something Shizuka can do, huh.\nHmm…",
+      "status": "translated",
+      "source_hash": 2993459230,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_011",
+      "source": "できれば、基本のうどんメニューを出す以外に\n何か、もうひと味、足したいんですが……",
+      "target": "If possible, I'd like to add one extra touch\non top of serving the standard udon menu…",
+      "status": "translated",
+      "source_hash": 3748765877,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_012",
+      "source": "もうひと味か。そうだなあ……",
+      "target": "One extra touch, huh? Let's see…",
+      "status": "translated",
+      "source_hash": 2936666828,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_013",
+      "source": "静香の手打ちうどん",
+      "target": "Shizuka's handmade udon",
+      "status": "translated",
+      "source_hash": 3180107269,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_014",
+      "source": "静香が薬味を配る",
+      "target": "Shizuka serves toppings",
+      "status": "translated",
+      "source_hash": 1036496496,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_015",
+      "source": "天ぷら１品無料",
+      "target": "One free tempura",
+      "status": "translated",
+      "source_hash": 2139375694,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_016",
+      "source": "お代わり無料",
+      "target": "Free refills",
+      "status": "translated",
+      "source_hash": 4062753925,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_017",
+      "source": "ひと味と言わず、もっと思い切ってみよう、静香。\n自分の手打ちうどんを振る舞う気はないか？",
+      "target": "Forget one extra touch—let's go all out.\nHow about serving udon you made by hand?",
+      "status": "translated",
+      "source_hash": 3496346720,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_018",
+      "source": "うどんを作るのは、そんなに簡単じゃないですが……\nいえ、やってみます。材料と場所、貸してください！",
+      "target": "Making udon from scratch isn't easy, though…\nNo, I'll do it. Lend me a kitchen and supplies!",
+      "status": "translated",
+      "source_hash": 2120456504,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_019",
+      "source": "このうどん、アイドルが打ったんだって？\nでも……うまそうじゃないか！",
+      "target": "Wait, an idol actually made this udon?\nStill… it looks pretty darn tasty!",
+      "status": "translated",
+      "source_hash": 1347674486,
+      "speaker": "お客さん"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_020",
+      "source": "は、はい。一生懸命作ったので、\nよかったら召し上がってください",
+      "target": "Y-Yes. I put my heart into making it,\nso please go ahead and enjoy.",
+      "status": "translated",
+      "source_hash": 2139277090,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_021",
+      "source": "どれどれ……ウン、うまい！　何杯でも食えそうだ！\nファンじゃなくても、大喜びだと思うよ！",
+      "target": "Let's see… Mmm, delicious! I could eat bowls\nof this! Even non-fans would be thrilled!",
+      "status": "translated",
+      "source_hash": 3527116836,
+      "speaker": "お客さん"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_022",
+      "source": "（『アイドルの打ったうどんがやたら本格的』と\nファンのみならず、一般の客まで拡散され……）",
+      "target": "(Word spread beyond just fans to regular diners\nabout \"an idol's shockingly authentic udon\"…)",
+      "status": "translated",
+      "source_hash": 2584985070,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_023",
+      "source": "（行列は閉店まで途切れることなく、\n歴代１位の売り上げを記録した！）",
+      "target": "(The line never died down until closing time,\nand they broke their all-time sales record!)",
+      "status": "translated",
+      "source_hash": 1003404158,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_024",
+      "source": "お客さんのうどんに、静香が\n薬味を直接配って回るのはどうかな",
+      "target": "How about going around and adding the toppings\nto each customer's udon yourself?",
+      "status": "translated",
+      "source_hash": 2004067036,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_025",
+      "source": "それくらいなら、私にもできそうです。\n分かりました、やってみますね",
+      "target": "Something like that I can definitely handle.\nUnderstood, I'll give it a try.",
+      "status": "translated",
+      "source_hash": 1176438308,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_026",
+      "source": "お待たせいたしました、きつねうどんです。\nでは、薬味は私から入れさせていただきますね",
+      "target": "Thank you for waiting—here's your kitsune udon.\nAllow me to add the toppings for you.",
+      "status": "translated",
+      "source_hash": 1449918000,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_027",
+      "source": "ええっ、静香ちゃんが直接、薬味を……！？",
+      "target": "Whoa, Shizuka-chan is adding\ntoppings herself…?!",
+      "status": "translated",
+      "source_hash": 1023339161,
+      "speaker": "静香のファン"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_028",
+      "source": "（静香の薬味サービスは、店に集まった\nファンのみんなに喜んでもらえた）",
+      "target": "(Shizuka's topping service was a huge hit\nwith all the fans who packed into the shop.)",
+      "status": "translated",
+      "source_hash": 3481380213,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_029",
+      "source": "（店が混みすぎて、入場制限までしてしまったが……\n売り上げも評判も良かったし、大丈夫だろう！）",
+      "target": "(The place got so crowded they capped entry…\nbut sales and reviews were great, so all good!)",
+      "status": "translated",
+      "source_hash": 1867706909,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_030",
+      "source": "天ぷら１品無料はどうだ？\nお得感があっていいと思うぞ！",
+      "target": "How about one free piece of tempura?\nCustomers love feeling like they got a bargain!",
+      "status": "translated",
+      "source_hash": 2647167388,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_031",
+      "source": "本日限定で、うどんを注文いただいたお客様には、\n天ぷら１品無料でサービスします！",
+      "target": "Today only, any customer who orders udon\ngets one piece of tempura completely free!",
+      "status": "translated",
+      "source_hash": 3279666457,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_032",
+      "source": "へぇ、天ぷらが無料なのか。\nそれじゃ、うどんにしようかな",
+      "target": "Oh, free tempura? Nice.\nGuess I'll grab some udon, then.",
+      "status": "translated",
+      "source_hash": 1559141306,
+      "speaker": "お客さん"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_033",
+      "source": "（その後も、天ぷらの無料サービスにつられて、\nうどんの注文が殺到した……）",
+      "target": "(Drawn in by the free tempura offer,\nudon orders kept flooding in after that…)",
+      "status": "translated",
+      "source_hash": 899696442,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_034",
+      "source": "（しかし、店的にはそこそこの赤字に\nなってしまった……）",
+      "target": "(However, the shop ended up taking\na pretty noticeable loss on the day…)",
+      "status": "translated",
+      "source_hash": 4080091476,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_035",
+      "source": "お客さんが喜びそうなサービスでいこう。\n一番嬉しいのは……お代わり無料だ！",
+      "target": "Let's go with a perk customers are sure to love.\nThe best deal of all… free refills!",
+      "status": "translated",
+      "source_hash": 1929669953,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_036",
+      "source": "お代わり無料って……\nプロデューサー、それ本気で言ってるんですか……？",
+      "target": "Free refills…?\nProducer, are you actually being serious…?",
+      "status": "translated",
+      "source_hash": 2171392431,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_037",
+      "source": "お代わり無料ってマジ？\nよーし、どんどんお代わりするぞ～！",
+      "target": "Free refills, for real?!\nAll right, I'm gonna eat till I drop!",
+      "status": "translated",
+      "source_hash": 4160870510,
+      "speaker": "お客さん"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_038",
+      "source": "（ほとんどのお客さんがお代わりをして、\nお店は大いに盛り上がった！）",
+      "target": "(Nearly every customer went back for seconds,\nand the restaurant was buzzing with excitement!)",
+      "status": "translated",
+      "source_hash": 1991447288,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_039",
+      "source": "（だが……お店は大赤字。店員さんたちが\nそれはもう深いため息を吐いていた……）",
+      "target": "(Unfortunately… the shop took a huge loss. The\nstaff were letting out some massive sighs…)",
+      "status": "translated",
+      "source_hash": 2886727782,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_040",
+      "source": "（今回の仕事は成功だ……！）",
+      "target": "(This job was a success…!)",
+      "status": "translated",
+      "source_hash": 2242028006,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "workchr_0302_C_01_00_041",
+      "source": "（今回の仕事は失敗だ。次こそは！）",
+      "target": "(This job didn't go well. Next time for sure!)",
+      "status": "translated",
+      "source_hash": 496377645,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_001",
+      "source": "お疲れさま、静香。\n撮影が押してしまったが、疲れていないか？",
+      "target": "Good work today, Shizuka.\nThe shoot ran late—are you feeling tired?",
+      "status": "translated",
+      "source_hash": 844931940,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_002",
+      "source": "え？　はい、私なら大丈夫ですけど……",
+      "target": "Huh? Oh, yes, I'm fine, really…",
+      "status": "translated",
+      "source_hash": 3136612486,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_003",
+      "source": "（……？　少し表情が暗いな。\n何か悩み事でもあるのかも……）",
+      "target": "(…? Her expression looks a little down.\nMaybe she has something on her mind…)",
+      "status": "translated",
+      "source_hash": 266570449,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_004",
+      "source": "グ～……",
+      "target": "Grrrowl…",
+      "status": "translated",
+      "source_hash": 255376484
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_005",
+      "source": "ん？　今の音は……",
+      "target": "Hm? What was that sound…",
+      "status": "translated",
+      "source_hash": 3568970412,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_006",
+      "source": "！　す、すみません。お昼前からずっと、\nなにも食べていなかったので……",
+      "target": "Ah! I-I'm sorry. I haven't eaten anything\nsince before noon, so…",
+      "status": "translated",
+      "source_hash": 2597136758,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_007",
+      "source": "俺の方こそ、気づかずにすまない。\n撮影は昼食の時間にかかっていたからな",
+      "target": "No, I'm the one who should apologize. The\nshoot ran right through lunchtime, after all.",
+      "status": "translated",
+      "source_hash": 3873423502,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_008",
+      "source": "ちょっと遅くなったが、今から食べに行くか。\nさて、なににしようか……",
+      "target": "It's a bit late, but let's grab a bite now.\nLet's see, what should we get…",
+      "status": "translated",
+      "source_hash": 2484723321,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_009",
+      "source": "うどん",
+      "target": "Udon",
+      "status": "translated",
+      "source_hash": 1622682235,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_010",
+      "source": "パスタ",
+      "target": "Pasta",
+      "status": "translated",
+      "source_hash": 2483431282,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_011",
+      "source": "ラーメン",
+      "target": "Ramen",
+      "status": "translated",
+      "source_hash": 2794959060,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_012",
+      "source": "よし、仕事を頑張っていたし、\n今日はうどんにしようか",
+      "target": "All right—you worked hard today,\nso how about we get udon?",
+      "status": "translated",
+      "source_hash": 4028987436,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_013",
+      "source": "うどん……！\nは、はい！　ぜひ、お願いします",
+      "target": "Udon…!\nY-Yes! Please, by all means!",
+      "status": "translated",
+      "source_hash": 1418650046,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_014",
+      "source": "パスタはどうだ？\nＳＮＳ映えするおしゃれな店が近くにあったはずだ",
+      "target": "How about pasta?\nThere's a trendy, photogenic spot nearby.",
+      "status": "translated",
+      "source_hash": 1642372138,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_015",
+      "source": "そのお店、美嘉さんが話していたところですよね。\nでも……今はパスタより、うどんが食べたいです",
+      "target": "That's the place Mika-san talked about, right?\nThough… right now, I'd rather have udon.",
+      "status": "translated",
+      "source_hash": 2150061050,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_016",
+      "source": "貴音に美味しいラーメン屋を教えてもらったんだ。\nそこに行ってみないか？",
+      "target": "Takane told me about a great ramen shop.\nWant to check it out?",
+      "status": "translated",
+      "source_hash": 1518144340,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_017",
+      "source": "今はあまり、ラーメンという気分では……。\nプロデューサーがよければ、うどんが食べたいです",
+      "target": "I'm not really in the mood for ramen today… If\nit's alright with you, Producer, I'd love udon.",
+      "status": "translated",
+      "source_hash": 4282368156,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_018",
+      "source": "じゃあ、うどんにしよう。だけど、静香……\nお腹が減ってるなら、遠慮なく言っていいんだぞ",
+      "target": "Udon it is, then. Still, Shizuka…\nif you're hungry, don't hold back on telling me.",
+      "status": "translated",
+      "source_hash": 3690951606,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_01_019",
+      "source": "あ、そうですね……分かりました。\nそれじゃ、行きましょうか",
+      "target": "Ah, right… Understood.\nShall we get going, then?",
+      "status": "translated",
+      "source_hash": 2169993016,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_001",
+      "source": "（静香が自主レッスンすると聞いて\n様子を見に行くことにした……）",
+      "target": "(I heard Shizuka was doing a solo lesson,\nso I decided to check in on her…)",
+      "status": "translated",
+      "source_hash": 3764399592,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_002",
+      "source": "１、２、３、４……ここで、ターンをして……\n次は……あっ……！",
+      "target": "1, 2, 3, 4… Here I do a turn, and…\nNext is… Ah…!",
+      "status": "translated",
+      "source_hash": 3139401301,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_003",
+      "source": "おっと……大丈夫か？",
+      "target": "Whoa there… You okay?",
+      "status": "translated",
+      "source_hash": 283234550,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_004",
+      "source": "は、はい。すみません……\nもう１回、最初から……",
+      "target": "Y-Yes, I'm sorry…\nOne more time, from the top…",
+      "status": "translated",
+      "source_hash": 2066146006,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_005",
+      "source": "１、２、３、……あれ？\n今度は、ターンのタイミングが違う……",
+      "target": "1, 2, 3… Wait?\nNow my timing on the turn is off…",
+      "status": "translated",
+      "source_hash": 2891196559,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_006",
+      "source": "だいぶ苦戦しているようだな",
+      "target": "Looks like you're having a tough time with it.",
+      "status": "translated",
+      "source_hash": 1786771875,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_007",
+      "source": "はい。何度やっても、ミスしてしまって……。\n最後まできれいに踊れないんです",
+      "target": "Yes. No matter how many times I try, I keep\nmessing up… I can't get through it cleanly.",
+      "status": "translated",
+      "source_hash": 1105688856,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_008",
+      "source": "プロデューサーから見て、\nどこがダメだと思いますか？",
+      "target": "From your perspective, Producer,\nwhat do you think I'm doing wrong?",
+      "status": "translated",
+      "source_hash": 3042451962,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_009",
+      "source": "そうだな……",
+      "target": "Let's see…",
+      "status": "translated",
+      "source_hash": 361461003,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_010",
+      "source": "（動きが悪いわけじゃない、それよりも……）",
+      "target": "(Her movements aren't bad. Rather, it's…)",
+      "status": "translated",
+      "source_hash": 2683185430,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_011",
+      "source": "目",
+      "target": "Eyes",
+      "status": "translated",
+      "source_hash": 1201208821,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_012",
+      "source": "心",
+      "target": "Mind",
+      "status": "translated",
+      "source_hash": 576518009,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_013",
+      "source": "体",
+      "target": "Body",
+      "status": "translated",
+      "source_hash": 2201662893,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_014",
+      "source": "目線かな。ターンを意識しすぎて、\n気が付くと、足元に目線が向かっているんだ",
+      "target": "Your gaze, maybe. You're so focused on the turn\nthat you end up looking down at your feet.",
+      "status": "translated",
+      "source_hash": 2115243783,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_015",
+      "source": "もっとリラックスして、\nしっかり前を向いてやってみたらいい",
+      "target": "Try relaxing a bit more\nand keeping your eyes squarely forward.",
+      "status": "translated",
+      "source_hash": 988036312,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_016",
+      "source": "確かに注意力が散漫になっていたかもしれません。\nアドバイス、ありがとうございます",
+      "target": "You're right—my focus might've been scattered.\nThank you for the advice.",
+      "status": "translated",
+      "source_hash": 775805662,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_017",
+      "source": "目線を前に、リラックス……",
+      "target": "Eyes forward, stay relaxed…",
+      "status": "translated",
+      "source_hash": 2705125545,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_018",
+      "source": "失敗を恐れているんじゃないか？\nそのせいで、体が委縮しているのかも",
+      "target": "Could it be you're afraid of messing up?\nMaybe that's making your movements tense.",
+      "status": "translated",
+      "source_hash": 3700699660,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_019",
+      "source": "心を落ち着けて、ゆっくりやってみるといい",
+      "target": "Calm your mind and try taking it slow.",
+      "status": "translated",
+      "source_hash": 2129244272,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_020",
+      "source": "恐れ……そうかもしれません、\n分かりました、やってみます",
+      "target": "Afraid… You might be right.\nUnderstood. I'll try that.",
+      "status": "translated",
+      "source_hash": 3686381324,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_021",
+      "source": "体だな。\n疲れていて、動きが鈍っているんだよ",
+      "target": "It's your body. You're tired, so\nyour movements are getting sluggish.",
+      "status": "translated",
+      "source_hash": 867039609,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_022",
+      "source": "少し休んでから、\n今度はゆっくりやってみるといい",
+      "target": "Take a short break first,\nthen try going through it slowly.",
+      "status": "translated",
+      "source_hash": 2092133988,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_023",
+      "source": "わ、分かりました……",
+      "target": "U-Understood…",
+      "status": "translated",
+      "source_hash": 4082675456,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_029",
+      "source": "（そして、休憩を挟んだ後……）",
+      "target": "(And so, after taking a quick breather…)",
+      "status": "translated",
+      "source_hash": 2497090408,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_024",
+      "source": "プロデューサー、\nもう１回挑戦してもいいですか？",
+      "target": "Producer,\nmay I try it one more time?",
+      "status": "translated",
+      "source_hash": 3414174152,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_025",
+      "source": "ああ、頑張れ！",
+      "target": "Yeah, give it your best!",
+      "status": "translated",
+      "source_hash": 3759472543,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_026",
+      "source": "１、２、３、４……ここで、ターンをして……\n１、２、３、４……最後に、ポーズ！　出来た！",
+      "target": "1, 2, 3, 4… Turn right here, and…\n1, 2, 3, 4… Strike the final pose! I did it!",
+      "status": "translated",
+      "source_hash": 641956715,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_027",
+      "source": "よし、今の感覚を忘れないようにな！",
+      "target": "Nice! Make sure you remember how that felt!",
+      "status": "translated",
+      "source_hash": 1589508068,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_02_028",
+      "source": "はい、ありがとうございます！",
+      "target": "Yes, thank you very much!",
+      "status": "translated",
+      "source_hash": 2659391861,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_001",
+      "source": "（ルミナスのレッスンが終わり、\n次の現場まで、静香を送ることになった）",
+      "target": "(After the LUMINOUS lesson wrapped up,\nI walked Shizuka over to her next job.)",
+      "status": "translated",
+      "source_hash": 2629859375,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_002",
+      "source": "プロデューサー。\n咲耶さんって、カッコいいですよね",
+      "target": "Producer.\nSakuya-san is really cool, isn't she?",
+      "status": "translated",
+      "source_hash": 627299917,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_003",
+      "source": "え、急にどうしたんだ？",
+      "target": "Huh? Where's that coming from?",
+      "status": "translated",
+      "source_hash": 1211678750,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_004",
+      "source": "今日、咲耶さんと一緒にレッスンをしていて、\n改めて思ったんです……",
+      "target": "During our lesson with Sakuya-san today,\nI couldn't help noticing it all over again…",
+      "status": "translated",
+      "source_hash": 157565741,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_005",
+      "source": "落ち着いてるっていうか、余裕があるなって。\nああいう人、ちょっと憧れます",
+      "target": "She's so composed—always so calm and poised.\nI kind of look up to someone like her.",
+      "status": "translated",
+      "source_hash": 1802581478,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_006",
+      "source": "そうだったのか。\nなるほど、確かに咲耶は……",
+      "target": "Is that right?\nI see. Sakuya definitely has…",
+      "status": "translated",
+      "source_hash": 237701252,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_007",
+      "source": "大人っぽい",
+      "target": "Maturity",
+      "status": "translated",
+      "source_hash": 3526863060,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_008",
+      "source": "優しさが魅力",
+      "target": "Kindness",
+      "status": "translated",
+      "source_hash": 574170631,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_009",
+      "source": "頼れる王子様",
+      "target": "A reliable prince vibe",
+      "status": "translated",
+      "source_hash": 1915722115,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_010",
+      "source": "大人っぽい雰囲気が漂ってるよな。\n見かけの話じゃなくて、気持ちも大人な感じだ",
+      "target": "She carries herself with a mature air. Not\njust her looks—her mindset feels grown-up too.",
+      "status": "translated",
+      "source_hash": 3816244194,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_011",
+      "source": "そうなんですっ！　本当にカッコよくて……。\nああいう魅力って、どこから出てくるんだろう……",
+      "target": "Exactly! She's genuinely so cool…\nWhere does that kind of charm even come from…?",
+      "status": "translated",
+      "source_hash": 1652698349,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_012",
+      "source": "みんなにもファンにも同じように優しい。\nそこがいいよな",
+      "target": "She treats everyone and every fan with the same\nkindness. That's what's great about her.",
+      "status": "translated",
+      "source_hash": 1191260307,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_013",
+      "source": "はい。他のメンバーが困っていても、\nすぐに気づいて、声をかけてくれるんですよ",
+      "target": "Yes. Whenever another member is struggling,\nshe notices right away and reaches out.",
+      "status": "translated",
+      "source_hash": 1263433366,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_014",
+      "source": "頼れる王子様、って感じだよな",
+      "target": "She really is like a dependable prince.",
+      "status": "translated",
+      "source_hash": 4176881047,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_015",
+      "source": "王子様、ですか……？　確かに童話に出てくる\n王子様みたいな、カッコよさですよね",
+      "target": "A prince…? She really does have that cool\ncharm, straight out of a fairy tale.",
+      "status": "translated",
+      "source_hash": 614878245,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_016",
+      "source": "それに、咲耶さんがいるだけで、\n場が和やかになるんです",
+      "target": "Plus, just having Sakuya-san around\nputs everyone in the room at ease.",
+      "status": "translated",
+      "source_hash": 2369630883,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_017",
+      "source": "そうだな、咲耶にはいつも助けられているよ。\n俺も見習わないと……",
+      "target": "True, Sakuya's always bailing me out too.\nI ought to take a page from her book…",
+      "status": "translated",
+      "source_hash": 2192032056,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_03_018",
+      "source": "ふふ、そうですね。プロデューサーは咲耶さん\nみたいに、もっとしっかりした方がいいと思います",
+      "target": "Hehe, yes. Producer, I think you could stand\nto be a bit more put-together, like Sakuya-san.",
+      "status": "translated",
+      "source_hash": 1473841371,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_001",
+      "source": "（レッスンまで時間があるので、\n静香と少し話をすることにした）",
+      "target": "(We have some time before the lesson,\nso I decided to chat with Shizuka for a bit.)",
+      "status": "translated",
+      "source_hash": 2448906336,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_002",
+      "source": "静香、相変わらず頑張ってるな",
+      "target": "You're working hard as always, Shizuka.",
+      "status": "translated",
+      "source_hash": 786033399,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_003",
+      "source": "これくらい当然です。\n私には将来の夢がありますから……",
+      "target": "This much is only natural.\nI have a dream for my future, after all…",
+      "status": "translated",
+      "source_hash": 3022603704,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_004",
+      "source": "将来の夢、か。\nどんな夢か聞いてもいいか？",
+      "target": "A dream for the future, huh.\nMind if I ask what it is?",
+      "status": "translated",
+      "source_hash": 1062459948,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_005",
+      "source": "その……私、もっとアイドルを……\n続けられたらいいな、って思ってて",
+      "target": "Well… I just hope I can keep…\nbeing an idol for longer.",
+      "status": "translated",
+      "source_hash": 2740992272,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_006",
+      "source": "（アイドルを続けられたら？　……そうか。\n静香には、時間がないんだったな）",
+      "target": "(Keep being an idol…? …Right.\nShizuka doesn't have much time left, does she.)",
+      "status": "translated",
+      "source_hash": 749024932,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_007",
+      "source": "俺を信じろ",
+      "target": "Trust in me",
+      "status": "translated",
+      "source_hash": 2160159072,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_008",
+      "source": "みんなを信じろ",
+      "target": "Trust in everyone",
+      "status": "translated",
+      "source_hash": 2113741610,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_009",
+      "source": "自分を信じろ",
+      "target": "Trust in yourself",
+      "status": "translated",
+      "source_hash": 1910205607,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_010",
+      "source": "静香の夢は、俺の夢でもある。\nプロデューサーとして、何とかしてみせるよ",
+      "target": "Your dream is my dream too.\nAs your Producer, I'll make it happen somehow.",
+      "status": "translated",
+      "source_hash": 3422085402,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_011",
+      "source": "ありがとうございます。\n私も……プロデューサーを信じています",
+      "target": "Thank you.\nI… believe in you too, Producer.",
+      "status": "translated",
+      "source_hash": 1910063738,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_012",
+      "source": "静香がアイドルをやりたいという気持ちを\n持っている限り、俺もみんなも静香の味方だからな",
+      "target": "As long as you still want to be an idol,\nwe're all on your side—me included.",
+      "status": "translated",
+      "source_hash": 3733036339,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_013",
+      "source": "静香の夢は、ルミナスのみんなが叶えてくれる。\nだから、大丈夫だ",
+      "target": "Everyone in LUMINOUS will help make your dream\ncome true. So don't worry.",
+      "status": "translated",
+      "source_hash": 1635872973,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_014",
+      "source": "そう言ってくれるのは嬉しいのですが……\n夢は自分の力で勝ち取るべきだと思います",
+      "target": "I appreciate you saying that, though…\nI think a dream is something you earn yourself.",
+      "status": "translated",
+      "source_hash": 1463930002,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_015",
+      "source": "確かにそうだな……。俺も、静香や他のみんなが\n活動しやすくなるように頑張るよ",
+      "target": "You're right about that… I'll work hard so you\nand the others have an easier path forward.",
+      "status": "translated",
+      "source_hash": 3548569718,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_016",
+      "source": "静香なら、きっと夢を叶えられる。\nもっと自分を信じて、努力してみるんだ",
+      "target": "If anyone can achieve that dream, it's you.\nBelieve in yourself more and keep pushing!",
+      "status": "translated",
+      "source_hash": 986937389,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_017",
+      "source": "私なりに、努力をしているつもりですけど……\nまだ、努力が足りないということですか？",
+      "target": "I've been giving it everything I have…\nAre you saying I'm still not trying hard enough?",
+      "status": "translated",
+      "source_hash": 1014490067,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_018",
+      "source": "い、いや、十分なくらいだよ。\n俺も静香に負けないよう、もっと頑張らないとな！",
+      "target": "N-No, you're doing more than enough!\nI just mean I need to match your effort too!",
+      "status": "translated",
+      "source_hash": 555582784,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_04_019",
+      "source": "……ありがとうございます。\nあの、これからもよろしくお願いします！",
+      "target": "…Thank you very much.\nUm, please keep guiding me from here on!",
+      "status": "translated",
+      "source_hash": 3587912551,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_001",
+      "source": "（静香のレッスンが終わり、次の予定まで、\nカフェでお茶をすることになった）",
+      "target": "(After Shizuka's lesson wrapped up,\nwe grabbed tea at a cafe before her next job.)",
+      "status": "translated",
+      "source_hash": 3668344557,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_002",
+      "source": "相手との駆け引きというか……。\nテニスは意外と頭脳戦なところがあるんです",
+      "target": "Reading your opponent, I guess you'd say…\nTennis is surprisingly a battle of wits.",
+      "status": "translated",
+      "source_hash": 3701650805,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_003",
+      "source": "はは、そうか。テニスの話をする静香は、\nイキイキしているな",
+      "target": "Haha, is that right? You always light up\nwhenever you talk about tennis, Shizuka.",
+      "status": "translated",
+      "source_hash": 4109918761,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_004",
+      "source": "そ、それは……好きですから。それにテニスって、\nアイドルに通じているところがあるんですよ",
+      "target": "W-Well, I love it. Besides, tennis actually\nhas a lot in common with being an idol.",
+      "status": "translated",
+      "source_hash": 3239355805,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_005",
+      "source": "そうなのか？\nうーん、アイドルに通じているところというと……",
+      "target": "Really?\nHmm, what does it have in common with idols…",
+      "status": "translated",
+      "source_hash": 3747335389,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_006",
+      "source": "ライブ感",
+      "target": "Live-stage energy",
+      "status": "translated",
+      "source_hash": 3795811397,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_007",
+      "source": "緊張感",
+      "target": "The tension",
+      "status": "translated",
+      "source_hash": 2905590643,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_008",
+      "source": "体力勝負",
+      "target": "Battle of stamina",
+      "status": "translated",
+      "source_hash": 584101222,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_009",
+      "source": "もしかして、試合とライブの感覚が、\n似ている……とか？",
+      "target": "Wait—is it that the feel of a match\nis similar to a live show?",
+      "status": "translated",
+      "source_hash": 400733592,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_010",
+      "source": "はい！　シングルスやダブルス、チーム戦……。\nどれもアイドルのライブに近いんですっ",
+      "target": "Yes! Singles, doubles, team matches…\nThey're all so close to an idol concert!",
+      "status": "translated",
+      "source_hash": 1220452185,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_011",
+      "source": "テニスの試合もライブも、緊張感があるよな",
+      "target": "Both tennis matches and live shows\nhave that same intense tension.",
+      "status": "translated",
+      "source_hash": 2642690105,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_012",
+      "source": "そうですね。試合の前もライブの前も、\n同じくらい緊張しますから",
+      "target": "They do. I get just as nervous\nbefore a match as I do before a concert.",
+      "status": "translated",
+      "source_hash": 3031104590,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_013",
+      "source": "テニスの試合もライブも、\n体力勝負なところがあるよな",
+      "target": "Both tennis matches and concerts\nare real tests of stamina, huh?",
+      "status": "translated",
+      "source_hash": 2802544191,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_014",
+      "source": "間違ってはいませんが……。他にも通じている\nところがあるんです。感覚的なことですが……",
+      "target": "That's not wrong, but… there's more to it.\nIt's a bit hard to put into words…",
+      "status": "translated",
+      "source_hash": 3581848703,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_015",
+      "source": "それに、うまくいった時の嬉しさとか、逆に悔しさ\nだとか……そういう気持ちが、一緒じゃないかなって",
+      "target": "The joy when things go well, or the frustration\nwhen they don't… that feeling is the same too.",
+      "status": "translated",
+      "source_hash": 3596014625,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_016",
+      "source": "なるほどな。じゃあ、静香がそういう気持ちをもっと\n味わえるよう、俺もしっかり『応援』しないとな！",
+      "target": "I see. Then I'd better cheer you on properly\nso you get to feel plenty more of that joy!",
+      "status": "translated",
+      "source_hash": 1165062080,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_05_017",
+      "source": "応援……。ふふ、そうですね。\nでは、これからも、よろしくお願いします！",
+      "target": "Cheer me on… Hehe, yes.\nIn that case, I'm counting on you from now on!",
+      "status": "translated",
+      "source_hash": 1470757710,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_001",
+      "source": "（静香のレッスンが終わり、\n昼食をとるためファミレスにやって来た）",
+      "target": "(After Shizuka's lesson finished,\nwe stopped by a family restaurant for lunch.)",
+      "status": "translated",
+      "source_hash": 3150022989,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_002",
+      "source": "今日は朝からレッスンをしてたから、\nお腹が空いているだろう",
+      "target": "You've been in lessons since this morning,\nso you must be starving.",
+      "status": "translated",
+      "source_hash": 1899235858,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_003",
+      "source": "好きなものを頼んでいいぞ。\n……って、どうしてそんなにがっかりしているんだ？",
+      "target": "Order whatever you'd like.\n…Wait, why do you look so disappointed?",
+      "status": "translated",
+      "source_hash": 2404391016,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_004",
+      "source": "こちらのお店、\nうどんのメニューがなくて……",
+      "target": "This restaurant…\ndoesn't have any udon on the menu…",
+      "status": "translated",
+      "source_hash": 1796343801,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_005",
+      "source": "そ、そうか……きちんと調べてなくてすまない。\nけど、そうだな……",
+      "target": "Oh, really… Sorry for not checking ahead.\nStill, let's see…",
+      "status": "translated",
+      "source_hash": 1183978782,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_006",
+      "source": "麺類",
+      "target": "Noodles",
+      "status": "translated",
+      "source_hash": 1160874430,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_007",
+      "source": "魚類",
+      "target": "Fish",
+      "status": "translated",
+      "source_hash": 2497282936,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_008",
+      "source": "肉類",
+      "target": "Meat",
+      "status": "translated",
+      "source_hash": 2039626419,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_009",
+      "source": "食べたかったものに、近いものを頼んだらどうだ？\nうどんが食べたいのなら、麺類になるか",
+      "target": "How about ordering something close to what\nyou wanted? If it's udon, then noodles maybe?",
+      "status": "translated",
+      "source_hash": 3923104237,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_010",
+      "source": "はい、そうします。\nこの、だし香る和風パスタにしようかしら……",
+      "target": "Yes, I'll do that. Maybe I'll try\nthis dashi-scented Japanese pasta…",
+      "status": "translated",
+      "source_hash": 1776133830,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_011",
+      "source": "（静香、嬉しそうだな。\nこっちを選んで正解だったな）",
+      "target": "(Shizuka looks happy.\nSeems like that was the right pick.)",
+      "status": "translated",
+      "source_hash": 1244752642,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_012",
+      "source": "魚料理はどうだ？\n魚は栄養満点だからな！",
+      "target": "How about a fish dish?\nFish is packed with nutrients!",
+      "status": "translated",
+      "source_hash": 797465882,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_013",
+      "source": "レッスンの後ですし、栄養を取るのは大事ですよね。\nでも、麺も捨てがたいし、どっちにしよう……",
+      "target": "After a lesson, proper nutrition matters.\nStill, noodles are tempting… Which to pick?",
+      "status": "translated",
+      "source_hash": 1107209993,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_014",
+      "source": "（迷わせてしまったみたいだが、\n参考になったらよかった）",
+      "target": "(Guess I left her torn, though\nI'm glad it helped narrow things down.)",
+      "status": "translated",
+      "source_hash": 4055025997,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_015",
+      "source": "レッスンの後だし、\nガッツリ肉類でいくのはどうだ？",
+      "target": "You just finished a lesson,\nso why not go hearty with a meat dish?",
+      "status": "translated",
+      "source_hash": 52477689,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_016",
+      "source": "そこまで重たいものは入りそうになくて……。\nうーん、やっぱり麺にしようかしら……",
+      "target": "I don't think I can stomach anything heavy…\nHmm, maybe I'll go with noodles after all…",
+      "status": "translated",
+      "source_hash": 2278218811,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_06_017",
+      "source": "（静香の表情を曇らせてしまった。\nいまいちだったか……）",
+      "target": "(Made her frown there.\nGuess that wasn't the best suggestion…)",
+      "status": "translated",
+      "source_hash": 3881296619,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_001",
+      "source": "事務所でクイズが流行っているって話だけど、\n静香もやったりするのか？",
+      "target": "I hear trivia quizzes are all the rage\nat the office lately. Do you play too, Shizuka?",
+      "status": "translated",
+      "source_hash": 3207296417,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_002",
+      "source": "はい。といっても、簡単なものですけど……。\nせっかくですから、プロデューサーもやりますか？",
+      "target": "Yes. Only simple ones, though… Since we're\nhere, would you like to try, Producer?",
+      "status": "translated",
+      "source_hash": 201408888,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_003",
+      "source": "ああ、お願いするよ",
+      "target": "Sure, hit me.",
+      "status": "translated",
+      "source_hash": 3426461578,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_004",
+      "source": "では……。カルパッチョ、ドリア、すき焼き。\nイタリアが発祥の料理はどれでしょう",
+      "target": "All right… Carpaccio, doria, or sukiyaki.\nWhich of these dishes originated in Italy?",
+      "status": "translated",
+      "source_hash": 944593343,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_005",
+      "source": "（ええと、確か……）",
+      "target": "(Let's see, if I recall…)",
+      "status": "translated",
+      "source_hash": 4090631984,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_006",
+      "source": "カルパッチョ",
+      "target": "Carpaccio",
+      "status": "translated",
+      "source_hash": 1392284387,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_007",
+      "source": "ドリア",
+      "target": "Doria",
+      "status": "translated",
+      "source_hash": 3888695063,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_008",
+      "source": "すき焼き",
+      "target": "Sukiyaki",
+      "status": "translated",
+      "source_hash": 1727015393,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_009",
+      "source": "カルパッチョだろう？",
+      "target": "It's carpaccio, right?",
+      "status": "translated",
+      "source_hash": 4194572889,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_010",
+      "source": "正解です。\nプロデューサーって、イタリア料理に詳しいんですね",
+      "target": "Correct.\nYou know your Italian cuisine, Producer.",
+      "status": "translated",
+      "source_hash": 1016326502,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_011",
+      "source": "（よかった……。正解だったようだ）",
+      "target": "(Phew… Looks like I got it right.)",
+      "status": "translated",
+      "source_hash": 2041469607,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_012",
+      "source": "ドリア……だったと思う",
+      "target": "It was doria… I think.",
+      "status": "translated",
+      "source_hash": 3295227620,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_013",
+      "source": "いえ。ドリアは日本で考案された洋風料理なんです。\n……前にファミレスで、律子さんから聞きました",
+      "target": "No. Doria is a Western-style dish invented in\nJapan. …Ritsuko-san told me at a diner once.",
+      "status": "translated",
+      "source_hash": 425455608,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_014",
+      "source": "（そうだったのか……。ひとつ勉強になったな）",
+      "target": "(Is that so…? Well, I learned something new.)",
+      "status": "translated",
+      "source_hash": 3534338794,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_015",
+      "source": "ズバリ、すき焼きだ！",
+      "target": "No doubt about it—sukiyaki!",
+      "status": "translated",
+      "source_hash": 4053299995,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_016",
+      "source": "すき焼きがイタリア発祥なわけないじゃないですか。\nもっと真面目に考えてください",
+      "target": "How could sukiyaki possibly come from Italy?\nPlease take this seriously.",
+      "status": "translated",
+      "source_hash": 1610721764,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_07_017",
+      "source": "（うっ……刺すような視線がつらい……）",
+      "target": "(Ugh… That piercing glare stings…)",
+      "status": "translated",
+      "source_hash": 677947292,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_001",
+      "source": "（最近、ルミナスの間で、\nモノマネ当てゲームが流行っているらしい……）",
+      "target": "(Word is a guess-the-impression game\nhas been trending among LUMINOUS lately…)",
+      "status": "translated",
+      "source_hash": 2696530274,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_002",
+      "source": "静香は、モノマネはやらないのか？",
+      "target": "Do you ever do impressions, Shizuka?",
+      "status": "translated",
+      "source_hash": 1916830294,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_003",
+      "source": "私ですか？　頼まれればやりますけど……。\n自分からはあまりやらないです",
+      "target": "Me? I'll do them if someone asks, though…\nI don't really offer them up on my own.",
+      "status": "translated",
+      "source_hash": 635856952,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_004",
+      "source": "なるほど……演技のレッスンにもなると思うし、\nちょっとやってみてくれないか？",
+      "target": "Gotcha… It'd make a good acting lesson too,\nso mind trying one for me right now?",
+      "status": "translated",
+      "source_hash": 231230019,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_005",
+      "source": "え、今ですか？　……はぁ、分かりました。\n似てなくても、文句言わないでくださいねっ",
+      "target": "Wh-Right now?! …Sigh, fine.\nDon't complain if it's not accurate, okay?",
+      "status": "translated",
+      "source_hash": 1041671842,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_006",
+      "source": "『この服めっちゃかわいー☆\nプロデューサーさん、どうかな？』",
+      "target": "\"This outfit is mega cute☆\nWhat do you think, Producer-san?\"",
+      "status": "translated",
+      "source_hash": 1101669706,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_007",
+      "source": "おおっ！\nこのモノマネは……",
+      "target": "Whoa!\nThat impression is…",
+      "status": "translated",
+      "source_hash": 3493083156,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_008",
+      "source": "甘奈",
+      "target": "Amana",
+      "status": "translated",
+      "source_hash": 1239510934,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_009",
+      "source": "美嘉",
+      "target": "Mika",
+      "status": "translated",
+      "source_hash": 747304395,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_010",
+      "source": "果穂",
+      "target": "Kaho",
+      "status": "translated",
+      "source_hash": 996635020,
+      "speaker": "選択肢"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_011",
+      "source": "甘奈だな？",
+      "target": "That's Amana, right?",
+      "status": "translated",
+      "source_hash": 3466075503,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_012",
+      "source": "は、はい……よかった、わかってもらえて……。\nでも……も、もうやりませんからね！",
+      "target": "Y-Yes… I'm glad you could tell…\nStill… I'm never doing that again!",
+      "status": "translated",
+      "source_hash": 3902305343,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_013",
+      "source": "（恥ずかしかったみたいだな。でもかなり似てたし、\nいつか他のアイドルのモノマネも見てみたいな！）",
+      "target": "(Guess she got embarrassed. Spot-on though—\nI'd love to see her imitate other idols!)",
+      "status": "translated",
+      "source_hash": 156761796,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_014",
+      "source": "美嘉、だよな？",
+      "target": "That's Mika, isn't it?",
+      "status": "translated",
+      "source_hash": 216141759,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_015",
+      "source": "ち、違います！\nちょっと自信があったのに……うう……",
+      "target": "N-No, it's not! Even though I felt\nkinda confident about it… ugh…",
+      "status": "translated",
+      "source_hash": 825068651,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_016",
+      "source": "（ギャルっぽい感じがしたんだけど、違ったか。\nもう少し考えればよかった……）",
+      "target": "(It had a gyaru vibe to it, so I guessed wrong.\nI should've thought it through a bit more…)",
+      "status": "translated",
+      "source_hash": 1405918796,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_017",
+      "source": "果穂か……？",
+      "target": "Is it Kaho…?",
+      "status": "translated",
+      "source_hash": 783789944,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_018",
+      "source": "ぜ、全然違います！！\nもっとよく考えてから答えてくださいっ",
+      "target": "N-Not even close!!\nThink a little harder before you answer!",
+      "status": "translated",
+      "source_hash": 1344517443,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_B_20_08_019",
+      "source": "（うっ……思いっきり間違えてしまった。\nもっとしっかり観察すればよかった……）",
+      "target": "(Ugh… I missed the mark completely.\nI should've paid closer attention…)",
+      "status": "translated",
+      "source_hash": 1939201184,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_C_30_01_001",
+      "source": "（静香の仕事終わり、\n気分転換を兼ねて出かけることにした……）",
+      "target": "(After Shizuka's work wrapped up,\nwe went out for a change of pace…)",
+      "status": "translated",
+      "source_hash": 4103563392,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_C_30_01_002",
+      "source": "（もうこんな時間か……。\n静香も楽しんでくれたようだな）",
+      "target": "(Look at the time already…\nSeems like Shizuka enjoyed herself too.)",
+      "status": "translated",
+      "source_hash": 4108156844,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_C_30_01_003",
+      "source": "今日はありがとうございました。\nおかげさまで、少しは気分転換ができました",
+      "target": "Thank you very much for today.\nThanks to you, I feel nicely refreshed.",
+      "status": "translated",
+      "source_hash": 1460856627,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "Idolchr_0302_C_30_01_004",
+      "source": "プロデューサー……あの……。\nよければまた、気分転換に連れて行ってください",
+      "target": "Producer… um… If you don't mind,\nplease take me out again sometime.",
+      "status": "translated",
+      "source_hash": 2847626604,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_001",
+      "source": "あそこにいるのは……。\nおーい、静香！",
+      "target": "Isn't that…\nHey, Shizuka!",
+      "status": "translated",
+      "source_hash": 2720936386,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_002",
+      "source": "……！　ちょ、ちょっと、\n大きな声で人の名前を呼ばないでください！",
+      "target": "Wh—! H-Hey, please don't shout\nmy name out loud in public like that!",
+      "status": "translated",
+      "source_hash": 1512195815,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_003",
+      "source": "まったく……。周りの人が、\nこっちを見ているじゃないですかっ",
+      "target": "Honestly… Everyone around us\nis staring right this way!",
+      "status": "translated",
+      "source_hash": 943883757,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_004",
+      "source": "す、すまない。\n姿が見えたから、つい……",
+      "target": "S-Sorry.\nI spotted you and just called out…",
+      "status": "translated",
+      "source_hash": 2107544635,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_005",
+      "source": "えーと……。改めておはよう、静香。\nルミナスはどうだ？",
+      "target": "Er… Good morning again, Shizuka.\nHow's LUMINOUS treating you?",
+      "status": "translated",
+      "source_hash": 2399757060,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_006",
+      "source": "そうですね……。みなさん、アイドルとして\n魅力的な方ばかりで、学ぶことが多いです",
+      "target": "Let's see… Everyone's so captivating as an\nidol, there's a lot for me to learn from them.",
+      "status": "translated",
+      "source_hash": 4004550741,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_007",
+      "source": "私もルミナスの一員として、\nしっかり、頑張っていきたいですね",
+      "target": "As a member of LUMINOUS myself,\nI want to stay focused and give it my all.",
+      "status": "translated",
+      "source_hash": 3327563405,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_A_01_00_008",
+      "source": "そうか。静香が成長できるように、\n俺もしっかりサポートをしていくよ",
+      "target": "Got it. I'll support you all the way\nso you can keep growing, Shizuka.",
+      "status": "translated",
+      "source_hash": 3562604655,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_001",
+      "source": "あれ……プロデューサー。\n今朝は早いんですね",
+      "target": "Oh… Producer.\nYou're out early this morning.",
+      "status": "translated",
+      "source_hash": 128933193,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_002",
+      "source": "ああ。たまには早めに事務所に出て、\n色々準備しておこうと思ってね",
+      "target": "Yeah. Thought I'd head to the office early\nand prep a few things for once.",
+      "status": "translated",
+      "source_hash": 1487495944,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_003",
+      "source": "そうだったんですね。\nまさかこんなところで会えるなんて……",
+      "target": "Is that so?\nI never expected to run into you here…",
+      "status": "translated",
+      "source_hash": 201933914,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_004",
+      "source": "……ちょっと早く家を出て、よかったかも。\nふふ、なんて……",
+      "target": "…Maybe leaving the house early was\na good thing. Hehe, just kidding…",
+      "status": "translated",
+      "source_hash": 2861535437,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_005",
+      "source": "どうしたんだ？",
+      "target": "What's up?",
+      "status": "translated",
+      "source_hash": 3601390142,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_006",
+      "source": "な、なんでもないです！\nほら、早く事務所に行きますよっ",
+      "target": "N-Nothing at all!\nCome on, let's hurry to the office!",
+      "status": "translated",
+      "source_hash": 459891216,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_007",
+      "source": "今日はレッスンを見て欲しいんですけど。\nプロデューサー、構いませんか？",
+      "target": "I'd like you to watch my lesson today.\nWould that be alright, Producer?",
+      "status": "translated",
+      "source_hash": 1905367961,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_B_02_00_008",
+      "source": "もちろん。\n今日も１日、頑張っていこうな",
+      "target": "Of course.\nLet's give today everything we've got!",
+      "status": "translated",
+      "source_hash": 496348869,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_001",
+      "source": "よし、書類の整理はこれで終わりだな。\nやっと一息つける……",
+      "target": "All right, that finishes up the paperwork.\nFinally time for a breather…",
+      "status": "translated",
+      "source_hash": 2720459211,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_002",
+      "source": "あの……プロデューサー。\n今、大丈夫ですか？",
+      "target": "Um… Producer.\nDo you have a moment right now?",
+      "status": "translated",
+      "source_hash": 436950438,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_003",
+      "source": "静香……？　まだ残っていたのか。\n早く帰らないと、親御さんに怒られるぞ",
+      "target": "Shizuka…? You're still here? Your parents\nwill be mad if you get home too late.",
+      "status": "translated",
+      "source_hash": 89188787,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_004",
+      "source": "親は、さっき連絡したので問題ありません。それより\nプロデューサーに伝えたいことがあるんですが……",
+      "target": "I already let them know, so it's fine. Producer,\nthere's something I wanted to tell you…",
+      "status": "translated",
+      "source_hash": 2473345853,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_005",
+      "source": "いつもプロデュースをしてくれて、\nありがとうございます",
+      "target": "Thank you for always\nworking so hard to produce me.",
+      "status": "translated",
+      "source_hash": 4236507383,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_006",
+      "source": "これからも、その……\nよろしくお願いしますっ",
+      "target": "From here on too, um…\nPlease keep guiding me!",
+      "status": "translated",
+      "source_hash": 90443835,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_007",
+      "source": "はは……改めて言われると、少し照れくさいな。\nどういたしまして",
+      "target": "Haha… Hearing it so formally is a\nlittle embarrassing. You're very welcome.",
+      "status": "translated",
+      "source_hash": 902742923,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_C_03_00_008",
+      "source": "これからもどんどんプロデュースしていくから、\nよろしくな！",
+      "target": "I'll keep giving it my all to produce you,\nso let's keep at it together!",
+      "status": "translated",
+      "source_hash": 199096432,
+      "speaker": "Ｐ"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_D_01_00_001",
+      "source": "おはようございます、プロデューサー。\n……昨日の夜は遅くまで仕事をしていたんですか？",
+      "target": "Good morning, Producer. …Were you\nworking late into the night yesterday?",
+      "status": "translated",
+      "source_hash": 240874803,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_D_01_01_001",
+      "source": "おはようございます、プロデューサー。\n今日も、よろしくお願いします",
+      "target": "Good morning, Producer.\nLet's do our best today too.",
+      "status": "translated",
+      "source_hash": 154656241,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_E_02_00_001",
+      "source": "お疲れ様です、プロデューサー。\n明日もお願いします。……それでは失礼します",
+      "target": "Good work today, Producer.\nSee you tomorrow. …Excuse me, then.",
+      "status": "translated",
+      "source_hash": 190923727,
+      "speaker": "静香"
+    },
+    {
+      "namespace": "CML_idol_contact_chr_0302",
+      "key": "runintochr_0302_E_02_01_001",
+      "source": "お先に失礼します。……帰ったら、\n今日ミスしたところ、ちゃんと見直さないと",
+      "target": "I'll be heading home first. …Once I'm back,\nI need to review the mistakes I made today.",
+      "status": "translated",
+      "source_hash": 3652947791,
+      "speaker": "静香"
+    }
+  ]
+}

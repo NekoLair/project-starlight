@@ -1,0 +1,1360 @@
+{
+  "schema_version": 1,
+  "category": "out_md_tutorial_02",
+  "description": "Out_MD.locres [tutorial] part 2/5 (169 entries, 169 JP).",
+  "locres_target": "Out_MD",
+  "entries": [
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_041_00_02",
+      "source": "レッスンは、集中訓練する『<col_sys>５名</>』のユニットを必ず選択します。\r\nその５名以外も、レッスンによって成長しますが、\r\n選択されたユニットのメンバーは、さらに『<col_sys>大きく成長</>』します",
+      "target": "Select a unit of <col_sys>5 idols</> to focus on in Lessons.\r\nEveryone grows, but those 5 <col_sys>grow much more</>.",
+      "status": "translated",
+      "source_hash": 278143490
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_041_00_03",
+      "source": "レッスンで集中訓練する『<col_sys>５名</>』の他に、編成していない\r\nアイドルも全員、得られる成果は少ないですが成長します。\r\nただしオートレッスンの結果は、全て『<col_sys>NORMAL</>』となります",
+      "target": "Idols outside your unit of <col_sys>5</> still grow in\r\nLessons, just less. In Auto Lessons, their results\r\nare always <col_sys>NORMAL</>.",
+      "status": "translated",
+      "source_hash": 2821211495
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_042_00_00",
+      "source": "ヴィーナスヒロインでは『<col_sys>衣装</>』を購入できます。\r\n購入した衣装は、営業とステージ活動にて、\r\n各アイドル１名づつに対し『<col_sys>衣装を変更</>』することができます",
+      "target": "Buy <col_sys>outfits</> at Venus Heroine. You can\r\n<col_sys>change outfits</> per idol in Work and Stages.",
+      "status": "translated",
+      "source_hash": 3091459502
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_042_00_01",
+      "source": "なお、全てオーダーメイドの衣装となります。\r\nそのため、制作には時間が必要です。\r\n購入した衣装は『<col_sys>７日後の夜</>』に、事務所へと届きます",
+      "target": "Outfits are made to order and take time to craft.\r\nPurchases arrive at the office <col_sys>7 nights later</>.",
+      "status": "translated",
+      "source_hash": 16747211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_043_00_00",
+      "source": "『<col_sys>団結コミュ</>』とは、アイドルの提案に沿って、\r\n毎週『<col_sys>土曜日</>』に少人数で行う、オフの日の休日コミュです",
+      "target": "<col_sys>Unity Commus</> are small-group day-off Commus held\r\nevery <col_sys>Saturday</> around an idol's idea.",
+      "status": "translated",
+      "source_hash": 3119911091
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_043_00_01",
+      "source": "参加したアイドルは『<col_sys>団結ポイント</>』を獲得します。\r\n獲得した『<col_sys>団結ポイント</>』は、スキルボードで使用すると、\r\n新たにスキルを習得することができます",
+      "target": "Participating idols earn <col_sys>Unity Points</>—spend\r\n<col_sys>Unity Points</> on the Skill Board for new skills.",
+      "status": "translated",
+      "source_hash": 21657558
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_043_00_02",
+      "source": "何をしたいかを、アイドルから提案を聞いた上で、\r\n『<col_sys>提案アイドル</>』１名と、『<col_sys>参加アイドル</>』２名を決めて下さい。\r\n週末にその３名で、団結コミュを行います",
+      "target": "Hear the idols' ideas, then pick 1 <col_sys>proposing idol</>\r\nand 2 <col_sys>participating idols</> to hold the Unity Commu\r\nthat weekend.",
+      "status": "translated",
+      "source_hash": 335534136
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_043_10_00",
+      "source": "２名のアイドルが『<col_sys>思い出アピール</>』を\r\n続けて行うことで、その効果をアップするスキルがあります。\r\nそれが『<col_sys>思い出ドライブDUO</>』です",
+      "target": "<col_sys>Memory Drive DUO</> boosts <col_sys>Memory Appeal</> when\r\n2 idols perform it back-to-back.",
+      "status": "translated",
+      "source_hash": 3700501493
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_043_10_01",
+      "source": "ステージ活動中、思い出アピールを『<col_sys>２回連続</>』で\r\n使用すると『<col_sys>シンクロゲージ</>』がさらにアップします",
+      "target": "Using Memory Appeal <col_sys>twice in a row</> on Stage\r\nfills the <col_sys>Synchro Gauge</> even more.",
+      "status": "translated",
+      "source_hash": 1680690320
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_043_10_02",
+      "source": "このスキルは『<col_sys>スキルボード</>』から習得できます。ただし、\r\nその効果を発揮するには、ステージに参加するユニットの中に、\r\nこのスキルを習得しているアイドルが『<col_sys>２名</>』必要です",
+      "target": "Learn it on the <col_sys>Skill Board</>. To activate it,\r\n<col_sys>2 idols</> in your Stage unit must have the skill.",
+      "status": "translated",
+      "source_hash": 1989731198
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_044_00_00",
+      "source": "UP & DOWNでは『<col_sys>アイテム</>』を購入できます。\r\nアイドルの能力を伸ばしたり、一時的にフリータイムの\r\n行動回数を増やすなどの効果を持つ商品を取り扱っています",
+      "target": "Buy <col_sys>items</> at UP & DOWN that boost idol stats\r\nor temporarily add Free Time actions.",
+      "status": "translated",
+      "source_hash": 3187663840
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_045_00_00",
+      "source": "『<col_sys>レッドシード</>』『<col_sys>ブルーシード</>』『<col_sys>イエローシード</>』は、\r\nアイドルに使用するアイテムです。\r\n使用すると、そのアイドルの能力を伸ばしてくれます",
+      "target": "<col_sys>Red Seed</>, <col_sys>Blue Seed</>, and <col_sys>Yellow Seed</> are items\r\nyou use on idols to raise their stats.",
+      "status": "translated",
+      "source_hash": 3158974205
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_045_00_01",
+      "source": "使用することで、パラメータ『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』の\r\n数値が大きくなりますが、能力上限に達している場合は、\r\n使用しても、その効果はありません",
+      "target": "They raise <col_sys>Vo.</>, <col_sys>Da.</>, or <col_sys>Vi.</> stats, but\r\nhave no effect if that stat is already capped.",
+      "status": "translated",
+      "source_hash": 83261848
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_045_00_02",
+      "source": "レッドシード、ブルーシード、イエローシードを使用する場合は、\r\nメニュー『<col_sys>PROFILE</>』の『<col_sys>アイテム使用</>』から、\r\n各アイドルを選択して下さい",
+      "target": "Use Red, Blue, or Yellow Seeds by picking an idol\r\nunder <col_sys>PROFILE</> > <col_sys>Use Item</>.",
+      "status": "translated",
+      "source_hash": 373544566
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_046_00_00",
+      "source": "『<col_sys>グリーンシード</>』は、アイドルが持つ『<col_sys>ユニゾンアピール</>』の\r\n成長を促し『<col_sys>ユニゾンアピールEXP</>』を増やしてくれます",
+      "target": "<col_sys>Green Seed</> grows an idol's <col_sys>Unison Appeal</>\r\nby granting <col_sys>Unison Appeal EXP</>.",
+      "status": "translated",
+      "source_hash": 3197376986
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_046_00_01",
+      "source": "また『<col_sys>ユニット編成</>』の『<col_sys>ユニゾンアピール</>』からでも、\r\nグリーンシードを使用することができます",
+      "target": "You can also use Green Seeds from\r\n<col_sys>Unit Formation</> > <col_sys>Unison Appeal</>.",
+      "status": "translated",
+      "source_hash": 103317183
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_046_00_02",
+      "source": "グリーンシードを使用する場合は、\r\nメニュー『<col_sys>PROFILE</>』の『<col_sys>ユニゾンアピール</>』から、\r\n対象となるユニゾンアピールを選択して下さい",
+      "target": "To use a Green Seed, pick a Unison Appeal under\r\n<col_sys>PROFILE</> > <col_sys>Unison Appeal</>.",
+      "status": "translated",
+      "source_hash": 345887057
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_047_00_00",
+      "source": "アイテム『<col_sys>パワードリンク</>』は、フリータイムにて\r\nプロデューサーの『<col_sys>行動回数</>』を１回『<col_sys>増加</>』させます。\r\nただし、その効果は当日限りとなっています",
+      "target": "A <col_sys>Power Drink</> <col_sys>adds</> 1 Producer <col_sys>action</> during\r\nFree Time, lasting for that day only.",
+      "status": "translated",
+      "source_hash": 3206669511
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_047_00_01",
+      "source": "効果の強いアイテムで、使用は『<col_sys>１日１回</>』までです。\r\nパワードリンクを使用する場合は、\r\nフリータイム中に『<col_sys>ITEM</>』から選択して下さい",
+      "target": "Power Drinks are limited to <col_sys>once per day</>.\r\nUse one from <col_sys>ITEM</> during Free Time.",
+      "status": "translated",
+      "source_hash": 127763362
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_048_00_00",
+      "source": "オーディションは、番組やイベント出演をかけた\r\nステージ活動で、複数のアイドルユニットが参加します。\r\nその判定は『<col_sys>審査員</>』が行います",
+      "target": "Auditions pit multiple units against each other for\r\nshow or event appearances, scored by <col_sys>judges</>.",
+      "status": "translated",
+      "source_hash": 3062366076
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_049_00_00",
+      "source": "スコアを上げていくと『<col_sys>順位</>』が上がります。\r\n審査員からの『<col_sys>指示</>』に対応していくことで、\r\nその評価がスコアとして加算されていきます",
+      "target": "Higher scores raise your <col_sys>rank</>.\r\nFollow the judges' <col_sys>requests</> to earn score from\r\ntheir evaluations.",
+      "status": "translated",
+      "source_hash": 3073507937
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_049_00_01",
+      "source": "ただし、審査員は個性的で『<col_sys>様々な趣向</>』で\r\n指示を出してきます。それらの指示に、\r\n臨機応変に対応していきましょう",
+      "target": "Each judge has <col_sys>unique tastes</> behind their\r\nrequests, so adapt on the fly.",
+      "status": "translated",
+      "source_hash": 260990212
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_049_00_02",
+      "source": "ステージ中、アイドルに対し、\r\n審査員が『<col_sys>注目</>』することがあります。注目された\r\nアイドルは、一時的に獲得スコアが『<col_sys>アップ</>』します",
+      "target": "Judges may <col_sys>spotlight</> an idol mid-Stage,\r\ntemporarily <col_sys>boosting</> the score they earn.",
+      "status": "translated",
+      "source_hash": 490457834
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_049_00_03",
+      "source": "審査員が注目する『<col_sys>条件</>』は、テンションやパラメータが\r\n高いアイドルや、そのステージでアピールが少ない\r\nアイドルなど、ステージによって決まっています",
+      "target": "Spotlight <col_sys>conditions</> vary by Stage—such as high\r\nTension, high stats, or the fewest appeals so far.",
+      "status": "translated",
+      "source_hash": 2777132431
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_049_00_04",
+      "source": "ステージ終了までに、順位を『<col_sys>合格順位</>』まで上げると、\r\nオーディション成功です",
+      "target": "Finish at or above the <col_sys>passing rank</> to pass\r\nthe Audition.",
+      "status": "translated",
+      "source_hash": 944805174
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_00_00",
+      "source": "フェスは『<col_sys>ライバル</>』と競うステージです。\r\nより、ファンを盛り上げた方が『<col_sys>勝利</>』となります",
+      "target": "A Fes pits you against a <col_sys>rival</>.\r\nWhoever excites the crowd more <col_sys>wins</>.",
+      "status": "translated",
+      "source_hash": 1257378366
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_00",
+      "source": "『<col_sys>ユニゾンアピール</>』に、複数のアイドルが\r\n同時に参加することで、その効果をアップするスキルがあります。\r\nそれが『<col_sys>ユニゾンチャージ</>』です",
+      "target": "<col_sys>Unison Charge</> lets multiple idols join a\r\n<col_sys>Unison Appeal</> together to power it up.",
+      "status": "translated",
+      "source_hash": 798304632
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_01",
+      "source": "シンクロゲージがMAXのときに『<col_sys>ユニゾンチャージボタン</>』を\r\n押すと、ユニゾンアピールに他のアイドルが参加する形で、\r\n『<col_sys>ユニゾンチャージDUO</>』に切り替わります",
+      "target": "At MAX Synchro Gauge, press the <col_sys>Unison Charge button</>\r\nto add an idol to your Unison Appeal, shifting to\r\n<col_sys>Unison Charge DUO</>.",
+      "status": "translated",
+      "source_hash": 2536066589
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_02",
+      "source": "また、このスキルを習得しているアイドルが多ければ、\r\n『<col_sys>TRIO</>』『<col_sys>QUARTET</>』『<col_sys>QUINTET</>』と、\r\n参加人数を、さらに増やすことができます",
+      "target": "With more idols who know this skill, charge further\r\nto <col_sys>TRIO</>, <col_sys>QUARTET</>, and <col_sys>QUINTET</>.",
+      "status": "translated",
+      "source_hash": 2241651187
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_03",
+      "source": "ただし、ユニゾンチャージを行うには『<col_sys>思い出</>』が必要です。\r\n参加人数を増やすたび、思い出を『<col_sys>１つ消費</>』します",
+      "target": "Unison Charge costs <col_sys>Memories</>—adding each idol\r\n<col_sys>uses 1 Memory</>.",
+      "status": "translated",
+      "source_hash": 1025541782
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_04",
+      "source": "ユニゾンチャージを行った状態で、ユニゾンアピールを\r\n使用すると、使用者のユニゾンアピールに加えて、参加アイドルの\r\nユニゾンアピールが持つ『<col_sys>追加効果</>』が『<col_sys>同時</>』に発生します",
+      "target": "Activating a Charged Unison Appeal triggers both\r\nthe user's and every participant's <col_sys>extra effects</>\r\n<col_sys>at once</>.",
+      "status": "translated",
+      "source_hash": 2700590639
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_05",
+      "source": "また、ユニゾンチャージを行った状態で、ユニゾンアピールを\r\n使用すると、同時に『<col_sys>ユニゾンチャージボーナス</>』が発生し、\r\n多くの『<col_sys>スコア</>』を獲得します",
+      "target": "A Charged Unison Appeal also grants a\r\n<col_sys>Unison Charge Bonus</> for big extra <col_sys>score</>.",
+      "status": "translated",
+      "source_hash": 407624010
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_06",
+      "source": "このスキルは『<col_sys>スキルボード</>』から習得できます。ただし、\r\nその効果を発揮するには、ステージに参加するユニットの中に、\r\nこのスキルを習得しているアイドルが『<col_sys>２名以上</>』必要です",
+      "target": "Learn it on the <col_sys>Skill Board</>. At least <col_sys>2 idols</>\r\nin your Stage unit must have it to activate.",
+      "status": "translated",
+      "source_hash": 184448676
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_07",
+      "source": "ユニゾンチャージを行うと、シンクロゲージ下に表示されている、\r\nユニゾンアピールの『<col_sys>参加アイドル</>』が増えていきます。\r\n一番左のアイドルが、ユニゾンアピールの『<col_sys>使用者</>』です",
+      "target": "Charging adds Unison Appeal <col_sys>participants</> under\r\nthe Synchro Gauge. The leftmost idol is the <col_sys>user</>.",
+      "status": "translated",
+      "source_hash": 2990674369
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_08",
+      "source": "このスキルを習得していないアイドルが使用者のときに、\r\nユニゾンチャージを行うと、スキルを習得しているアイドルに\r\n『<col_sys>使用者</>』が切り替わります",
+      "target": "If the current user lacks this skill, charging\r\nautomatically switches the <col_sys>user</> to one who has it.",
+      "status": "translated",
+      "source_hash": 3928031639
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_09",
+      "source": "ただし『<col_sys>能力リクエスト変更</>』の追加効果のみ、\r\nその効果の重複はせず、参加アイドルの並びに対し、\r\n『<col_sys>右側にいるアイドル</>』の追加効果が『<col_sys>優先</>』されます",
+      "target": "<col_sys>Ability Request Change</> effects do not stack—the\r\n<col_sys>rightmost idol</>'s effect takes <col_sys>priority</>.",
+      "status": "translated",
+      "source_hash": 1386047218
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_050_10_10",
+      "source": "なお、ユニゾンチャージに参加できるアイドルは、\r\nユニゾンチャージの『<col_sys>スキル</>』を習得しているアイドルのみです。\r\nそれは、ユニゾンアピールの使用者も同じです",
+      "target": "Only idols with the Unison Charge <col_sys>skill</> can join\r\na Charge—including the Unison Appeal user.",
+      "status": "translated",
+      "source_hash": 3812567526
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_051_00_00",
+      "source": "フェスは『<col_sys>ライバル</>』との１対１のステージ対決です。\r\nファンを喜ばせてスコアを獲得し、ライバルよりも多くの\r\nスコアを獲得する。それが『<col_sys>勝利条件</>』です",
+      "target": "A Fes is a 1-on-1 Stage battle against a <col_sys>rival</>.\r\nOutscoring them by delighting the crowd is the\r\n<col_sys>win condition</>.",
+      "status": "translated",
+      "source_hash": 1263005475
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_051_00_06",
+      "source": "ライバルにも『<col_sys>シンクロゲージ</>』があり、\r\nそのゲージがMAXになると『<col_sys>ユニゾンアピール</>』を使用します。\r\n使用すると、ライバルが多くのスコアを獲得します",
+      "target": "Rivals have a <col_sys>Synchro Gauge</> too. When it maxes,\r\nthey fire a <col_sys>Unison Appeal</> for huge score.",
+      "status": "translated",
+      "source_hash": 1848422655
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_051_00_07",
+      "source": "また、ライバルがユニゾンアピールを使用すると同時に、\r\nこちらの『<col_sys>シンクロゲージ</>』が『<col_sys>減少</>』します",
+      "target": "When a rival uses a Unison Appeal, your own\r\n<col_sys>Synchro Gauge</> <col_sys>drops</>.",
+      "status": "translated",
+      "source_hash": 3599816602
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_051_00_08",
+      "source": "さらに、ライバルのユニゾンアピールが終わるまでは、\r\nこちらの『<col_sys>ユニゾンアピール</>』は使用できません",
+      "target": "You also cannot use your <col_sys>Unison Appeal</> until\r\nyour rival's finishes.",
+      "status": "translated",
+      "source_hash": 2398341068
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_051_00_09",
+      "source": "それは、こちらがユニゾンアピールを使った場合も『<col_sys>同じ</>』です。\r\nライバルのシンクロゲージが減少し、こちらのユニゾンアピールが\r\n終わるまで、ライバルはユニゾンアピールを使用できません",
+      "target": "The <col_sys>same</> works in reverse: your Unison Appeal\r\ndrains your rival's Synchro Gauge and locks theirs\r\nuntil yours ends.",
+      "status": "translated",
+      "source_hash": 911188137
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_00",
+      "source": "アイドル５名で行う営業です。\r\nグループ営業ごとに『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』に対し、\r\nそれぞれ『<col_sys>必要パラメータ</>』があります",
+      "target": "Group Work uses 5 idols. Each job has a\r\n<col_sys>required stat</> for <col_sys>Vo.</>, <col_sys>Da.</>, and <col_sys>Vi.</>",
+      "status": "translated",
+      "source_hash": 1234823172
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_01",
+      "source": "参加メンバーのパラメータ合計が、その必要パラメータを\r\n３つとも超えていると、グループ営業は『<col_sys>成功</>』となります",
+      "target": "If your unit's combined stats beat all 3 targets,\r\nthe Group Work <col_sys>succeeds</>.",
+      "status": "translated",
+      "source_hash": 4045770593
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_02",
+      "source": "なお、グループ営業の成果には『<col_sys>大成功</>』があり、\r\n必要パラメータより更に『<col_sys>大きく超えている</>』と、\r\nその分だけ、大成功となる確率がアップします",
+      "target": "The further you <col_sys>exceed</> the target stats, the\r\nhigher your chance of a <col_sys>Great Success</>.",
+      "status": "translated",
+      "source_hash": 3817873551
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_03",
+      "source": "グループ営業は、何度でも繰り返し行うことができます。\r\n５名で行う団体行動なので、参加メンバーは全員\r\n『<col_sys>団結ポイント</>』が得られます",
+      "target": "Group Work can be repeated anytime.\r\nAll 5 participating idols earn <col_sys>Unity Points</>.",
+      "status": "translated",
+      "source_hash": 1529628650
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_04",
+      "source": "また、グループ営業にはそれぞれ、アイドル個人に対する\r\n『<col_sys>指名</>』があり、指名されたアイドルを営業に参加させると、\r\nそのアイドルに『<col_sys>アイドルボーナス</>』が発生します",
+      "target": "Each Group Work <col_sys>requests</> specific idols.\r\nIncluding them grants an <col_sys>Idol Bonus</>.",
+      "status": "translated",
+      "source_hash": 3338370899
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_05",
+      "source": "『<col_sys>アイドルボーナス</>』が発生すると、指名されたアイドルの\r\nパラメータに『<col_sys>ボーナス</>』が付与され、数値が『<col_sys>アップ</>』します。\r\nアップの効果は、そのグループ営業に対してのみ発生します",
+      "target": "An <col_sys>Idol Bonus</> gives requested idols a stat\r\n<col_sys>bonus</> that <col_sys>boosts</> them for that Group Work only.",
+      "status": "translated",
+      "source_hash": 2118588470
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_06",
+      "source": "また、参加するアイドルの『<col_sys>思い出合計</>』が、\r\n一定以上の数になると『<col_sys>マニーボーナス</>』が発生します",
+      "target": "Reaching a certain <col_sys>total Memories</> across the\r\n5 idols triggers a <col_sys>Money Bonus</>.",
+      "status": "translated",
+      "source_hash": 1827846104
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_052_00_07",
+      "source": "『<col_sys>マニーボーナス</>』が発生すると、\r\n成功時に支払われるマニーが『<col_sys>アップ</>』します。\r\nただし、失敗した場合は、その効果はありません",
+      "target": "A <col_sys>Money Bonus</> <col_sys>increases</> your Money payout on\r\nsuccess, though it does not apply if you fail.",
+      "status": "translated",
+      "source_hash": 3561935037
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_053_00_00",
+      "source": "グループ営業を開始するにあたり、\r\nまず『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』パラメータに対して、\r\nアイドル５名の担当を決めて下さい",
+      "target": "Before starting Group Work, assign each of the\r\n5 idols to <col_sys>Vo.</>, <col_sys>Da.</>, or <col_sys>Vi.</>",
+      "status": "translated",
+      "source_hash": 1210848537
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_053_00_01",
+      "source": "担当を設定すると、そのアイドルのパラメータにより、\r\n設定したパラメータの『<col_sys>ゲージ</>』が上昇します",
+      "target": "Each assigned idol adds their stat to that\r\ncategory's <col_sys>gauge</>.",
+      "status": "translated",
+      "source_hash": 4035998332
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_053_00_02",
+      "source": "このゲージの中央に引かれている『<col_sys>ライン</>』が、\r\nそれぞれの『<col_sys>必要パラメータ</>』を表し、３つのゲージが\r\n全てこのラインを超えていると、グループ営業の成功です",
+      "target": "The center <col_sys>line</> marks the <col_sys>required stat</>—\r\npush all 3 gauges past it to succeed.",
+      "status": "translated",
+      "source_hash": 3794132370
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_053_00_03",
+      "source": "また、各パラメーターのゲージを、ラインより\r\nさらに上昇させると『<col_sys>大成功</>』になる確率が上がります",
+      "target": "Pushing gauges further past the line raises your\r\nchance of a <col_sys>Great Success</>.",
+      "status": "translated",
+      "source_hash": 1520024311
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_054_00_00",
+      "source": "ルミナスメンバーたちが、高度なイメージ連携により\r\n生み出し、習得したパフォーマンスです",
+      "target": "A performance created and mastered by LUMINOUS\r\nthrough advanced image synchronization.",
+      "status": "translated",
+      "source_hash": 1277552202
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_054_00_01",
+      "source": "使用すると『<col_sys>多くのスコア</>』を獲得し、さらに、\r\nユニゾンアピールより強力な『<col_sys>追加効果</>』が発生します",
+      "target": "Using it earns <col_sys>huge score</> and an <col_sys>extra effect</>\r\nstronger than a Unison Appeal.",
+      "status": "translated",
+      "source_hash": 4103700783
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_00_00",
+      "source": "『<col_sys>クライマックスアピール</>』は、\r\nユニットで１つだけ持てる、特別なパフォーマンスです",
+      "target": "A <col_sys>Climax Appeal</> is a special performance—\r\neach unit can equip only one.",
+      "status": "translated",
+      "source_hash": 1301289815
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_00_01",
+      "source": "ユニゾンアピールを使用したり、ステージ上で\r\n時間が経過すると『<col_sys>スターゲージ</>』が上昇していきます",
+      "target": "Using Unison Appeals or simply performing over time\r\nfills the <col_sys>Star Gauge</>.",
+      "status": "translated",
+      "source_hash": 4113333298
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_00_02",
+      "source": "この『<col_sys>スターゲージ</>』をMAXにし『<col_sys>クライマックスボタン</>』を\r\n入力すると、『<col_sys>クライマックスアピール</>』が行えます。\r\n種類により様々な効果で、会場をさらに盛り上げることができます",
+      "target": "At MAX <col_sys>Star Gauge</>, press the <col_sys>Climax button</>\r\nto fire a <col_sys>Climax Appeal</>, pumping up the crowd\r\nwith unique effects.",
+      "status": "translated",
+      "source_hash": 3885618140
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_00_03",
+      "source": "ステージ活動の『<col_sys>フェスルール</>』では、\r\nライバルが『<col_sys>ユニゾンアピール</>』を使用している間、\r\n自分たちのユニゾンアピールは使えません",
+      "target": "Under <col_sys>Fes rules</>, you cannot use your Unison Appeal\r\nwhile a rival's <col_sys>Unison Appeal</> is active.",
+      "status": "translated",
+      "source_hash": 1596306617
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_00_04",
+      "source": "ただし、ライバルのユニゾンアピール中であっても、\r\n『<col_sys>スターゲージ</>』がMAXであれば、特別なパフォーマンスである\r\n『<col_sys>クライマックスアピール</>』を使うことができます",
+      "target": "Even during a rival's Unison Appeal, a MAX\r\n<col_sys>Star Gauge</> lets you trigger a <col_sys>Climax Appeal</>.",
+      "status": "translated",
+      "source_hash": 3270675456
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_00_05",
+      "source": "それは『<col_sys>ライバルも同様</>』です。\r\nフェスでは、ライバルの状況に応じて、ユニゾンアピールや、\r\nクライマックスアピールを使いましょう",
+      "target": "This <col_sys>applies to rivals too</>. In a Fes, time your\r\nUnison Appeal and Climax Appeal around theirs.",
+      "status": "translated",
+      "source_hash": 2051992421
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_00_06",
+      "source": "クライマックスアピールを使用すると、使用と同時に\r\nライバルのユニゾンアピールを『<col_sys>中断</>』し、\r\nすぐに『<col_sys>自分たちのクライマックスアピール</>』を開始します",
+      "target": "Triggering a Climax Appeal <col_sys>interrupts</> your rival's\r\nUnison Appeal and launches <col_sys>your own Climax Appeal</>.",
+      "status": "translated",
+      "source_hash": 1761297547
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_10_00",
+      "source": "クライマックスアピールにも『<col_sys>Lv</>』があります。\r\nそのLvが高くなるほど、獲得する『<col_sys>スコア</>』が多くなり、\r\n同時に『<col_sys>追加効果</>』の影響が大きくなります",
+      "target": "Climax Appeals have a <col_sys>Lv</> too. Higher Lv means\r\nmore <col_sys>score</> and stronger <col_sys>extra effects</>.",
+      "status": "translated",
+      "source_hash": 687284241
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_10_01",
+      "source": "クライマックスアピールLvを上げるには\r\n『<col_sys>クライマックスアピールEXP</>』が必要です。\r\nユニゾンアピールEXPと同様、ステージ活動を行うと獲得します",
+      "target": "Raise it with <col_sys>Climax Appeal EXP</>, earned from\r\nStage activities just like Unison Appeal EXP.",
+      "status": "translated",
+      "source_hash": 2420852596
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_055_10_02",
+      "source": "また、ステージ中に『<col_sys>クライマックスアピール</>』を使うことで、\r\nそのステージ活動に限り、クライマックスアピールEXPを、\r\nさらに『<col_sys>多く</>』獲得することができます",
+      "target": "Using a <col_sys>Climax Appeal</> during a Stage earns\r\neven <col_sys>more</> Climax Appeal EXP afterward.",
+      "status": "translated",
+      "source_hash": 2197743770
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_056_00_00",
+      "source": "通常ステージは『<col_sys>１つの楽曲・１つのユニット</>』で行いますが、\r\nメドレーステージは『<col_sys>３つの楽曲・３つのユニット</>』でつなぐ、\r\n最大１５名のアイドルが参加するステージです",
+      "target": "Normal Stages use <col_sys>1 song and 1 unit</>, while\r\nMedley Stages chain <col_sys>3 songs and 3 units</> for\r\nup to 15 idols.",
+      "status": "translated",
+      "source_hash": 1330519152
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_056_00_01",
+      "source": "ステージのルールは、今までと同様に\r\n『<col_sys>ライブ</>』『<col_sys>フェス</>』『<col_sys>オーディション</>』の\r\n３つそれぞれにメドレーが存在します",
+      "target": "Medleys follow the same 3 Stage rule types:\r\n<col_sys>Live</>, <col_sys>Fes</>, and <col_sys>Audition</>.",
+      "status": "translated",
+      "source_hash": 4159863573
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_057_00_00",
+      "source": "メドレーは３つの楽曲を続けて行うので、\r\nその楽曲に応じた『<col_sys>３つのユニット</>』が必要です",
+      "target": "Medleys chain 3 songs back-to-back, so form\r\n<col_sys>3 units</>—one for each song.",
+      "status": "translated",
+      "source_hash": 1325130093
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_057_00_01",
+      "source": "ただし、３つのユニットは、同じステージに立ちます。\r\nそのため、アイテムの設定は『<col_sys>共通</>』で『<col_sys>１つ</>』となります",
+      "target": "All 3 units share the same Stage, so they <col_sys>share</>\r\n<col_sys>1</> item slot.",
+      "status": "translated",
+      "source_hash": 4131882504
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_057_00_02",
+      "source": "３つの楽曲を選択する、メドレーのユニット編成であっても、\r\n楽曲の流行度合を示す『<col_sys>トレンドの効果</>』は『<col_sys>有効</>』です",
+      "target": "<col_sys>Trend effects</> stay <col_sys>active</> during 3-song\r\nMedley Stages too.",
+      "status": "translated",
+      "source_hash": 3841075686
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_057_00_03",
+      "source": "選んだ３つの楽曲のうち、どれか１曲でも、\r\nトレンドが『<col_sys>FRESH</>』か『<col_sys>BREAK</>』であれば、\r\nファン人数、プロデューサーEXPに『<col_sys>ボーナス</>』が付きます",
+      "target": "If even 1 of the 3 songs is <col_sys>FRESH</> or <col_sys>BREAK</>,\r\nyou get a <col_sys>bonus</> to Fan Count and Producer EXP.",
+      "status": "translated",
+      "source_hash": 1548635779
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_057_00_04",
+      "source": "ただし、効果の重複はしません。\r\n３曲全てボーナスが付くトレンドであっても、\r\nその効果は『<col_sys>１曲分のみ</>』のボーナスとなります",
+      "target": "Trend bonuses do not stack—even if all 3 songs\r\nqualify, the bonus counts <col_sys>for 1 song only</>.",
+      "status": "translated",
+      "source_hash": 3248059962
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_058_00_00",
+      "source": "メドレーは３曲連続で行うステージです。\r\n３曲の『<col_sys>合計スコア</>』にて成功・失敗が決まります。\r\nなお、１曲１曲は通常のステージより短くなります",
+      "target": "Medleys run 3 shorter songs in a row.\r\nYour <col_sys>combined score</> across all 3 decides victory.",
+      "status": "translated",
+      "source_hash": 1197341398
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_058_00_01",
+      "source": "思い出アピールの使用回数は『<col_sys>ユニットごと</>』となり、\r\n楽曲が切り替わると、使用回数はリセットされます。\r\nそのため、楽曲が切り替わる前に、全て使いきりましょう",
+      "target": "Memory Appeal uses are tracked <col_sys>per unit</> and reset\r\neach song, so spend them all before the switch.",
+      "status": "translated",
+      "source_hash": 4292976051
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_058_00_02",
+      "source": "ただし、メドレーでは１曲１曲の時間が短くなるため、\r\n思い出アピールの『<col_sys>使用回数</>』は、そのユニットが持つ\r\n『<col_sys>思い出合計</>』の『<col_sys>半分</>』となります",
+      "target": "Because Medley songs are shorter, Memory Appeal\r\n<col_sys>uses</> are <col_sys>half</> of each unit's <col_sys>total Memories</>.",
+      "status": "translated",
+      "source_hash": 3981718109
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_058_00_03",
+      "source": "なお、楽曲が切り替わっても、獲得した\r\n『<col_sys>スコア</>』と『<col_sys>シンクロゲージ</>』は、そのまま引き継ぎます。\r\n３つのユニットの力を合わせて、メドレーを成功させましょう",
+      "target": "<col_sys>Score</> and <col_sys>Synchro Gauge</> carry over between\r\nsongs—unite all 3 teams to clear the Medley.",
+      "status": "translated",
+      "source_hash": 1441289528
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_058_10_00",
+      "source": "メドレーでは、ステージに参加する３つのユニット『<col_sys>共通</>』で、\r\nクライマックスアピールを『<col_sys>１種類</>』使用することができます",
+      "target": "In a Medley, all 3 units <col_sys>share</> <col_sys>1</> Climax Appeal.",
+      "status": "translated",
+      "source_hash": 574275984
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_058_10_01",
+      "source": "メドレーステージ中、楽曲・ユニットが切り替わっても、\r\n獲得した『<col_sys>スターゲージ</>』は、そのまま引き継ぎます。\r\n状況に合わせて、すぐに使用するか、温存するかを判断しましょう",
+      "target": "In a Medley, your <col_sys>Star Gauge</> carries over between\r\nsongs, so decide whether to use or save it.",
+      "status": "translated",
+      "source_hash": 2592515829
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_00",
+      "source": "トライアルゲートでは、２種類の特別ステージ\r\n『<col_sys>トレジャートライアル</>』と『<col_sys>ランキングトライアル</>』に\r\n挑戦できます",
+      "target": "Trial Gate offers 2 special Stage modes:\r\n<col_sys>Treasure Trial</> and <col_sys>Ranking Trial</>.",
+      "status": "translated",
+      "source_hash": 1189611467
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_01",
+      "source": "『<col_sys>トレジャートライアル</>』では、\r\n３種類のトライアルステージに挑戦することができます。\r\nどれも、アイドルの能力を伸ばすためのステージが揃っています",
+      "target": "<col_sys>Treasure Trial</> features 3 special Stages built\r\nto help grow your idols' abilities.",
+      "status": "translated",
+      "source_hash": 4266942638
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_02",
+      "source": "『<col_sys>アピールトライアル</>』は『<col_sys>ユニゾンアピールEXP</>』と\r\n『<col_sys>クライマックスアピールEXP</>』が通常のステージよりも\r\n多く得られます",
+      "target": "<col_sys>Appeal Trial</> awards extra <col_sys>Unison Appeal EXP</>\r\nand <col_sys>Climax Appeal EXP</> compared to normal Stages.",
+      "status": "translated",
+      "source_hash": 3974221632
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_03",
+      "source": "『<col_sys>団結トライアル</>』は『<col_sys>団結ポイント</>』が\r\n通常のステージよりも多く得られます",
+      "target": "<col_sys>Unity Trial</> awards more <col_sys>Unity Points</> than\r\na normal Stage.",
+      "status": "translated",
+      "source_hash": 1415424037
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_04",
+      "source": "『<col_sys>シードトライアル</>』は、アイドルのパラメータを\r\nアップする『<col_sys>シードアイテム</>』が得られます",
+      "target": "<col_sys>Seed Trial</> awards <col_sys>Seed Items</> to boost\r\nidol stats.",
+      "status": "translated",
+      "source_hash": 3381301404
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_05",
+      "source": "なお、トレジャートライアルに挑戦するには、\r\nトライアルゲート専用の『<col_sys>チケット</>』が必要です。\r\n施設『<col_sys>UP & DOWN</>』にて購入できます",
+      "target": "Treasure Trials require a Trial Gate <col_sys>ticket</>,\r\nwhich you can buy at <col_sys>UP & DOWN</>.",
+      "status": "translated",
+      "source_hash": 1899427833
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_06",
+      "source": "ランキングトライアルでは、全国のプロデューサーと\r\nスコアを競う『<col_sys>ランキングステージ</>』に挑戦し、\r\nそのスコアを『<col_sys>ランキング</>』に登録します",
+      "target": "In Ranking Trial, compete against Producers\r\nnationwide in a <col_sys>Ranking Stage</> and post your\r\nscore to the <col_sys>rankings</>.",
+      "status": "translated",
+      "source_hash": 1669552151
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_059_00_07",
+      "source": "ランキングには『<col_sys>スコア</>』『<col_sys>順位</>』『<col_sys>ユニット情報</>』と、\r\nプロデューサーが自由に決められる『<col_sys>ユニット名</>』を登録します。\r\nなお、ランキング登録にはネットワーク接続が必要です",
+      "target": "Rankings record your <col_sys>score</>, <col_sys>rank</>, <col_sys>unit info</>,\r\nand a custom <col_sys>unit name</> you set as Producer.\r\nAn internet connection is required.",
+      "status": "translated",
+      "source_hash": 3678355314
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_00_00",
+      "source": "『<col_sys>クライマックスチャレンジ</>』とは、\r\n新しい『<col_sys>クライマックスアピール</>』を習得できる、\r\n特別なステージです",
+      "target": "A <col_sys>Climax Challenge</> is a special Stage where\r\nyou unlock a new <col_sys>Climax Appeal</>.",
+      "status": "translated",
+      "source_hash": 2213354113
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_00_01",
+      "source": "各ステージそれぞれ『<col_sys>１回戦</>』と『<col_sys>２回戦</>』に分かれます。\r\n１回戦クリアで、２回戦に挑戦できるようになり、\r\n２回戦クリアで、新しいクライマックスアピールを習得します",
+      "target": "Each has a <col_sys>Round 1</> and <col_sys>Round 2</>. Clear Round 1\r\nto unlock Round 2, then clear Round 2 to learn\r\nthe new Climax Appeal.",
+      "status": "translated",
+      "source_hash": 995196388
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_00_02",
+      "source": "なお、ステージごとに、ユニットに編成する\r\n『<col_sys>アイドル</>・<col_sys>楽曲</>・<col_sys>クライマックスアピール</>』は、\r\n全て『<col_sys>指定</>』となり、変更することはできません",
+      "target": "Each Stage's <col_sys>idols</>, <col_sys>songs</>, and <col_sys>Climax Appeal</>\r\nare <col_sys>fixed</> and cannot be changed.",
+      "status": "translated",
+      "source_hash": 702861834
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_00_03",
+      "source": "クライマックスチャレンジは、\r\nメニュー『<col_sys>PRODUCE</>』の『<col_sys>SPECIAL STAGE</>』から、\r\n選択することができます",
+      "target": "Select Climax Challenges under\r\n<col_sys>PRODUCE</> > <col_sys>SPECIAL STAGE</>.",
+      "status": "translated",
+      "source_hash": 2438509935
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_00_04",
+      "source": "なお、このクライマックスチャレンジは、プロデューサータスクの\r\n条件である『<col_sys>平日ステージをクリア</>』の『<col_sys>対象外</>』となるので、\r\nタスクの進捗を確認しながら、このステージに挑戦しましょう",
+      "target": "Climax Challenges are <col_sys>excluded</> from Producer Tasks\r\nto <col_sys>Clear a weekday Stage</>, so watch your progress.",
+      "status": "translated",
+      "source_hash": 210734550
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_10_00",
+      "source": "ステージ活動の『<col_sys>フェス</>』では、\r\nライバルも『<col_sys>ユニゾンアピール</>』を使用します。\r\nその間は、自分たちのユニゾンアピールは使えません",
+      "target": "In a <col_sys>Fes</>, rivals also trigger <col_sys>Unison Appeals</>,\r\nlocking yours until theirs ends.",
+      "status": "translated",
+      "source_hash": 3867812295
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_10_01",
+      "source": "ただし、ライバルのユニゾンアピール中であっても、\r\n自分たちのユニゾンアピールを使えるようにする\r\nスキルがあります。それが『<col_sys>ユニゾンカウンター</>』です",
+      "target": "<col_sys>Unison Counter</> lets you fire your Unison Appeal\r\neven while a rival's Unison Appeal is active.",
+      "status": "translated",
+      "source_hash": 1580615330
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_10_02",
+      "source": "ライバルのユニゾンアピール中に、\r\n『<col_sys>シンクロゲージ</>』をMAXにすると、\r\nユニゾンカウンターを使用できます",
+      "target": "Max your <col_sys>Synchro Gauge</> during a rival's\r\nUnison Appeal to activate Unison Counter.",
+      "status": "translated",
+      "source_hash": 1283713356
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_10_03",
+      "source": "このスキルは『<col_sys>スキルボード</>』から習得できます。\r\nステージに参加するユニットの中に、このスキルを習得している\r\nアイドルが『<col_sys>１名</>』いると、その効果を発揮します",
+      "target": "Learn it on the <col_sys>Skill Board</>. Only <col_sys>1 idol</> in\r\nyour Stage unit needs it to activate.",
+      "status": "translated",
+      "source_hash": 4097805865
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_10_04",
+      "source": "ユニゾンカウンターを使用すると、使用と同時に\r\nライバルのユニゾンアピールを『<col_sys>中断</>』し、\r\nすぐに『<col_sys>自分たちのユニゾンアピール</>』を開始します",
+      "target": "Unison Counter immediately <col_sys>interrupts</> the rival's\r\nUnison Appeal and starts <col_sys>your own Unison Appeal</>.",
+      "status": "translated",
+      "source_hash": 1776858768
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_00",
+      "source": "ステージ活動にて『<col_sys>参加人数</>』が多いほど、\r\n『<col_sys>思い出アピール</>』を使用できる『<col_sys>回数</>』が増え、\r\n使用した際に獲得する『<col_sys>スコア</>』も多くなります",
+      "target": "A larger <col_sys>unit size</> gives more <col_sys>Memory Appeal</>\r\n<col_sys>uses</> and earns higher <col_sys>score</> per use.",
+      "status": "translated",
+      "source_hash": 1227058189
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_01",
+      "source": "また、参加人数が多いほど、使用できる\r\n『<col_sys>ユニゾンアピール</>』も増え、どれを使用するかなど、\r\nそのステージの状況により『<col_sys>使い分ける</>』ことができます",
+      "target": "More idols also mean more <col_sys>Unison Appeals</>, letting\r\nyou <col_sys>adapt</> to each Stage's situation.",
+      "status": "translated",
+      "source_hash": 4053732200
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_02",
+      "source": "さらに、スキル『<col_sys>ユニゾンチャージ</>』を習得していると、\r\n複数のユニゾンアピールの『<col_sys>追加効果</>』を同時に発生させ、\r\nより多くのスコアを獲得しやすくなります",
+      "target": "With <col_sys>Unison Charge</>, you can trigger multiple\r\nUnison Appeal <col_sys>extra effects</> at once for big score.",
+      "status": "translated",
+      "source_hash": 3811222662
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_03",
+      "source": "参加人数を少なくすると『<col_sys>思い出アピール</>』の使用回数や、\r\n使用できる『<col_sys>ユニゾンアピール</>』が少なくなるため、\r\n参加人数が多いときより、ステージクリアが『<col_sys>難しく</>』なります",
+      "target": "Smaller units have fewer <col_sys>Memory Appeal</> uses and\r\n<col_sys>Unison Appeals</>, making Stages <col_sys>harder</> to clear.",
+      "status": "translated",
+      "source_hash": 1536607203
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_04",
+      "source": "少ない人数でステージ活動を行う場合は、\r\nステージ選択時に確認できる『<col_sys>推奨ユニット指標</>』の\r\n『<col_sys>Vo.・Da.・Vi.</>』より、高いパラメータで挑みましょう",
+      "target": "For small units, aim for stats above the\r\n<col_sys>Recommended Unit Guide</>'s <col_sys>Vo./Da./Vi.</> values.",
+      "status": "translated",
+      "source_hash": 3326212954
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_05",
+      "source": "また『<col_sys>ミックスキャンディ</>』など、ステージ活動にて、\r\n各パラメータをアップする『<col_sys>アイテム</>』も使用していきましょう。\r\nアイテムは『<col_sys>ユニット編成</>』で設定することができます",
+      "target": "Bring stat-boosting <col_sys>items</> like <col_sys>Mix Candy</> too.\r\nEquip them in <col_sys>Unit Formation</>.",
+      "status": "translated",
+      "source_hash": 2130549823
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_06",
+      "source": "スターリットシーズンも後半となり、\r\n各アイドルの『<col_sys>絆Lv</>』を、より高く上げることができます。\r\n絆Lvを上げると、各アイドルの『<col_sys>思い出数</>』も多くなります",
+      "target": "In the second half of Starlit Season, you can raise\r\neach idol's <col_sys>Kizuna Lv</> higher for more <col_sys>Memories</>.",
+      "status": "translated",
+      "source_hash": 1816671185
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_07",
+      "source": "ステージ活動では、参加者全員の思い出数の合計が、\r\n思い出アピールの『<col_sys>使用回数</>』となるため、\r\n参加人数を減らすと、その回数も『<col_sys>少なく</>』なります",
+      "target": "Total unit Memories set your Memory Appeal <col_sys>uses</>,\r\nso fewer idols means <col_sys>fewer</> uses on Stage.",
+      "status": "translated",
+      "source_hash": 3572782260
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_08",
+      "source": "また、今月から新しく利用できるようになった\r\n施設『<col_sys>ユニゾンアカデミー</>』により、各アイドルごとに、\r\n様々な『<col_sys>ユニゾンアピール</>』を習得・使用することができます",
+      "target": "The new <col_sys>Unison Academy</> lets each idol learn\r\nand use a wide variety of <col_sys>Unison Appeals</>.",
+      "status": "translated",
+      "source_hash": 2358723810
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_060_20_09",
+      "source": "ただし、ステージ活動で使用できる『<col_sys>ユニゾンアピール</>』は、\r\nアイドル１名につき１つまでとなるため、参加人数を減らすと、\r\n使用できるユニゾンアピールも『<col_sys>少なく</>』なります",
+      "target": "Each idol can bring only 1 <col_sys>Unison Appeal</> per\r\nStage, so smaller units have <col_sys>fewer</> options.",
+      "status": "translated",
+      "source_hash": 875242375
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_061_00_00",
+      "source": "ユニゾンアカデミーでは、アイドルたち１人１人が、\r\n『<col_sys>ユニゾンアピール</>』を『<col_sys>習得</>』することができ、\r\n『<col_sys>何</>』を『<col_sys>誰</>』に習得させるかは『<col_sys>自由</>』に選べます",
+      "target": "At Unison Academy, idols can <col_sys>learn</> new\r\n<col_sys>Unison Appeals</>. <col_sys>Freely</> pick <col_sys>who</> learns <col_sys>which</>.",
+      "status": "translated",
+      "source_hash": 2186864540
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_061_00_01",
+      "source": "ただし、ユニゾンアピールを習得するには、スキルボードから\r\n習得するスキル『<col_sys>ポテンシャル開放</>』が必要で、そのスキルの数\r\nだけ、ユニゾンアピールの『<col_sys>習得上限</>』を増やすことができます",
+      "target": "This requires <col_sys>Potential Unlock</> from the Skill\r\nBoard—each rank raises an idol's <col_sys>slot limit</>\r\nfor Unison Appeals.",
+      "status": "translated",
+      "source_hash": 988053753
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_061_00_02",
+      "source": "また、ユニゾンアピールは、何度でも『<col_sys>付け替え</>』ができます。\r\n１度外しても、そのユニゾンアピールの『<col_sys>EXP</>』や『<col_sys>Lv</>』は、\r\nなくなりませんが、再習得にはマニーが必要です",
+      "target": "<col_sys>Swap</> Unison Appeals anytime. Removed appeals keep\r\ntheir <col_sys>EXP</> and <col_sys>Lv</>, though re-learning costs Money.",
+      "status": "translated",
+      "source_hash": 676409111
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_061_00_03",
+      "source": "なお、ステージ活動では、そのステージ中に使用できる\r\nユニゾンアピールは、アイドル１人につき『<col_sys>１つ</>』までです。\r\n活動前に『<col_sys>誰</>』が『<col_sys>何</>』を使うかを選んで下さい",
+      "target": "Each idol can equip only <col_sys>1</> Unison Appeal per\r\nStage, so pick <col_sys>who</> uses <col_sys>what</> beforehand.",
+      "status": "translated",
+      "source_hash": 2431469682
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_061_00_04",
+      "source": "使用するユニゾンアピールの選択は、\r\nステージ活動前の『<col_sys>ユニット編成</>』から行えます。\r\nそのステージに合ったユニゾンアピールを選びましょう",
+      "target": "Equip Unison Appeals in <col_sys>Unit Formation</> before\r\nthe Stage to match its demands.",
+      "status": "translated",
+      "source_hash": 221933771
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_062_00_00",
+      "source": "各レッスンの難易度『<col_sys>EXPERT</>』では、ミニゲームに\r\n新しいルールが加わり、より一層難しくなります",
+      "target": "<col_sys>EXPERT</> Lessons add new minigame rules for a\r\ntougher challenge.",
+      "status": "translated",
+      "source_hash": 2156323003
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_062_00_01",
+      "source": "ですが、その難しくなった分だけ、レッスン効果が高くなり、\r\nアイドルのパラメータが『<col_sys>より大きく成長</>』します",
+      "target": "The extra challenge pays off—idols' stats\r\n<col_sys>grow even more</> from EXPERT Lessons.",
+      "status": "translated",
+      "source_hash": 943359966
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_063_00_00",
+      "source": "『<col_sys>Vo.レッスン</>』の難易度EXPERTは、トレーナーからの\r\n『<col_sys>発声指示</>』が『<col_sys>２つ同時</>』に流れてきます",
+      "target": "In EXPERT <col_sys>Vo. Lesson</>, the trainer sends\r\n<col_sys>vocal cues</> <col_sys>two at once</>.",
+      "status": "translated",
+      "source_hash": 2167610790
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_063_00_01",
+      "source": "どちらの発声指示も『<col_sys>リング</>』に合ったタイミングで、\r\n同時に『<col_sys>発声ボタン</>』を入力しましょう",
+      "target": "When both cues align with the <col_sys>ring</>, press both\r\n<col_sys>vocal buttons</> together.",
+      "status": "translated",
+      "source_hash": 965704387
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_064_00_00",
+      "source": "『<col_sys>Da.レッスン</>』の難易度EXPERTは、ダンスを成功させていくと、\r\n途中からダンス指示が『<col_sys>４つ</>』から『<col_sys>８つ</>』に変わります。\r\nお手本パートでしっかり覚えて、入力していきましょう",
+      "target": "In EXPERT <col_sys>Da. Lesson</>, Dance cues jump from <col_sys>4</>\r\nto <col_sys>8</> as you succeed. Memorize each demo closely.",
+      "status": "translated",
+      "source_hash": 2235231989
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_00_00",
+      "source": "『<col_sys>Vi.レッスン</>』の難易度EXPERTは、トレーナーから\r\n『<col_sys>〇〇以外で！</>』と『<col_sys>ひっかけ指示</>』が出されます。\r\nひっかけに惑わされず、落ち着いて入力しましょう",
+      "target": "In EXPERT <col_sys>Vi. Lesson</>, the trainer throws\r\n<col_sys>trick cues</> like \"<col_sys>Not XX!</>\" Stay sharp!",
+      "status": "translated",
+      "source_hash": 2223969256
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_00_01",
+      "source": "さらに、入力成功後に『<col_sys>ONE MORE</>』と\r\n指示が『<col_sys>連続</>』して出されることがあります。\r\nこちらも慌てず、続けて入力しましょう",
+      "target": "The trainer may also shout <col_sys>ONE MORE</> for\r\n<col_sys>back-to-back</> cues—stay calm and keep going.",
+      "status": "translated",
+      "source_hash": 1010005133
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_10_00",
+      "source": "ステージ活動の『<col_sys>フェス</>』では、\r\nライバルも『<col_sys>クライマックスアピール</>』を使用します",
+      "target": "In a <col_sys>Fes</>, rivals also use <col_sys>Climax Appeals</>.",
+      "status": "translated",
+      "source_hash": 3790088366
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_10_01",
+      "source": "ライバルのクライマックスアピール中、\r\n自分たちの『<col_sys>ユニゾンアピール</>』と\r\n『<col_sys>クライマックスアピール</>』は使えません",
+      "target": "While a rival's Climax Appeal is active, both your\r\n<col_sys>Unison Appeal</> and <col_sys>Climax Appeal</> are locked.",
+      "status": "translated",
+      "source_hash": 1498697675
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_10_02",
+      "source": "ただし、ライバルのクライマックスアピール中であっても、\r\n自分たちのクライマックスアピールを使えるようにする\r\nスキルがあります。それが『<col_sys>クライマックスカウンター</>』です",
+      "target": "<col_sys>Climax Counter</> lets you fire your Climax Appeal\r\neven during a rival's Climax Appeal.",
+      "status": "translated",
+      "source_hash": 1273094181
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_10_03",
+      "source": "ライバルのクライマックスアピール中に、\r\n『<col_sys>スターゲージ</>』をMAXにすると、\r\nクライマックスカウンターを使用できます",
+      "target": "During a rival's Climax Appeal, max your\r\n<col_sys>Star Gauge</> to activate Climax Counter.",
+      "status": "translated",
+      "source_hash": 4082992960
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_10_04",
+      "source": "このスキルは『<col_sys>スキルボード</>』から習得できます。\r\nステージに参加するユニットの中に、このスキルを習得している\r\nアイドルが『<col_sys>１名</>』いると、その効果を発揮します",
+      "target": "Learn it on the <col_sys>Skill Board</>. Only <col_sys>1 idol</> in\r\nyour Stage unit needs it to activate.",
+      "status": "translated",
+      "source_hash": 1854586873
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_065_10_05",
+      "source": "クライマックスカウンターを使用すると、使用と同時に\r\nライバルのクライマックスアピールを『<col_sys>中断</>』し、\r\nすぐに『<col_sys>自分たちのクライマックスアピール</>』を開始します",
+      "target": "Climax Counter instantly <col_sys>interrupts</> the rival's\r\nClimax Appeal and starts <col_sys>your own Climax Appeal</>.",
+      "status": "translated",
+      "source_hash": 3593918620
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_066_00_00",
+      "source": "『<col_sys>絆LvがMAX</>』のアイドルと、\r\n『<col_sys>個別エンディング</>』を見ることができます。\r\n見たいアイドルを１人だけ選んで下さい",
+      "target": "View an <col_sys>individual ending</> with an idol at\r\n<col_sys>MAX Kizuna Lv</>. Choose 1 idol.",
+      "status": "translated",
+      "source_hash": 2253460687
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_066_00_01",
+      "source": "なお、選ばなかったアイドルの個別エンディングは、\r\nタイトル画面から開ける『<col_sys>アルバム</>』に『<col_sys>登録</>』されます。\r\n観ていない個別エンディングは、そちらから確認できます",
+      "target": "Unchosen idols' endings are <col_sys>registered</> in the\r\ntitle screen's <col_sys>Album</> so you can view them anytime.",
+      "status": "translated",
+      "source_hash": 1055749034
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_067_00_00",
+      "source": "クリアデータをロードすると、\r\nパラメータなど、全てそのまま『<col_sys>引き継いだ</>』状態で、\r\n新たにプロデュースを開始します",
+      "target": "Loading clear data begins a new Produce run with\r\nall stats and progress <col_sys>carried over</>.",
+      "status": "translated",
+      "source_hash": 2279926226
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_067_00_01",
+      "source": "２周目以降のプロデュースは、４月からレッスン・営業・ステージ。\r\n施設・関係者など『<col_sys>全て開放した状態</>』で開始し、\r\n３月のプロローグは、スキップすることができます",
+      "target": "On new Produce runs, April begins with Lessons,\r\nWork, Stages, facilities, and associates <col_sys>unlocked</>.\r\nYou can also skip the March prologue.",
+      "status": "translated",
+      "source_hash": 1062768311
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_067_00_02",
+      "source": "さらに、楽曲の歌唱に関わらず『<col_sys>自由</>』にアイドルの\r\n編成ができ、５月からは『<col_sys>玲音・詩花・亜夜</>』の３名も、\r\n絆コミュと、一部プロデュースができるようになります",
+      "target": "Form units <col_sys>freely</> regardless of song singers.\r\nFrom May, <col_sys>Leon, Shika, and Aya</> unlock for\r\nKizuna Commus and select Produce activities.",
+      "status": "translated",
+      "source_hash": 770515289
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_067_00_03",
+      "source": "また、２周目以降のプロデュースでは、\r\n絆Lvを最大の『<col_sys>１３</>』にすると、\r\n同時に『<col_sys>個別エンディング</>』も『<col_sys>アルバム</>』に登録されます",
+      "target": "On repeat Produce runs, hitting max Kizuna Lv <col_sys>13</>\r\ninstantly adds that idol's <col_sys>individual ending</>\r\nto the <col_sys>Album</>.",
+      "status": "translated",
+      "source_hash": 2505131580
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_067_00_04",
+      "source": "そのため、個別エンディングを見るために、\r\nゲームをクリアする必要はありません。アルバムからアイドル\r\nそれぞれの個別エンデイングを、すぐに見ることができます",
+      "target": "You don't need to finish the run—watch unlocked\r\nindividual endings right away in the Album.",
+      "status": "translated",
+      "source_hash": 143031941
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_067_00_05",
+      "source": "ただし、各月の『<col_sys>スターリットオーダー</>』と、\r\n各週の『<col_sys>プロデューサータスク</>』の達成状況は、引き継ぎません",
+      "target": "Monthly <col_sys>Starlit Order</> and weekly <col_sys>Producer Task</>\r\nprogress does not carry over.",
+      "status": "translated",
+      "source_hash": 2956597728
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_068_00_00",
+      "source": "『<col_sys>Pスキル</>（プロデューサースキル）』とは、\r\nプロデューサー自身が習得するスキルです。\r\n日々のプロデュースの中で、常にその効果を発揮します",
+      "target": "<col_sys>P Skills</> (Producer Skills) are skills you learn\r\nas Producer. Their effects stay active all the time\r\nduring daily Produce.",
+      "status": "translated",
+      "source_hash": 2386752105
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_068_00_01",
+      "source": "Pスキルには『<col_sys>レッスンの効果をアップする</>』など、\r\n様々な『<col_sys>効果</>』があり、アイドルのプロデュースを\r\n進める上で、とても重要な要素となります",
+      "target": "P Skills grant vital Produce <col_sys>effects</>, such as\r\n<col_sys>boosting Lesson gains</>.",
+      "status": "translated",
+      "source_hash": 922653964
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_069_00_00",
+      "source": "絆コミュを進め、アイドルと交流を深めることで、\r\nそのアイドルが『<col_sys>気になる事</>』や『<col_sys>挑戦したい事</>』などを\r\nプロデューサーに話してくれます",
+      "target": "As Kizuna Commus progress, idols open up to you as\r\nProducer about things they're <col_sys>curious about</> or\r\n<col_sys>want to try</>.",
+      "status": "translated",
+      "source_hash": 2415333236
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_069_00_01",
+      "source": "プロデューサーとして、何をしてあげたらいいか？\r\nそれが『<col_sys>絆ミッション</>』として提示されます",
+      "target": "How can you support them as Producer?\r\nFind out in their <col_sys>Kizuna Mission</>.",
+      "status": "translated",
+      "source_hash": 927688721
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_069_00_02",
+      "source": "提示された『<col_sys>絆ミッション</>』をクリアすると、\r\n絆コミュをその先に進めることができ、\r\nアイドルとの交流を、さらに深めることができます",
+      "target": "Clear the <col_sys>Kizuna Mission</> to continue the\r\nKizuna Commu and grow even closer.",
+      "status": "translated",
+      "source_hash": 637454335
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_070_00_00",
+      "source": "絆ミッションにより、新たに『<col_sys>絆ステージ</>』が開放されました。\r\n『<col_sys>特定のアイドル</>』のための、ステージ活動となります",
+      "target": "A Kizuna Mission unlocked a <col_sys>Kizuna Stage</>—\r\na Stage activity dedicated to a <col_sys>specific idol</>.",
+      "status": "translated",
+      "source_hash": 1916215083
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_070_00_01",
+      "source": "絆ステージは、プロデュースタイムのメニュー\r\n『<col_sys>PRODUCE</>』の『<col_sys>SPECIAL STAGE</>』から、\r\n選択することができます",
+      "target": "Select Kizuna Stages during Produce Time under\r\n<col_sys>PRODUCE</> > <col_sys>SPECIAL STAGE</>.",
+      "status": "translated",
+      "source_hash": 3398137934
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_070_00_02",
+      "source": "なお、この絆ステージは、プロデューサータスクの条件である、\r\n『<col_sys>平日ステージをクリア</>』の『<col_sys>対象外</>』となるので、\r\nタスクの進捗を確認しながら、絆ステージに挑戦しましょう",
+      "target": "Kizuna Stages are <col_sys>excluded</> from Producer Tasks\r\nto <col_sys>Clear a weekday Stage</>, so watch your progress.",
+      "status": "translated",
+      "source_hash": 3627997088
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_071_00_00",
+      "source": "絆ミッションにより、新たに『<col_sys>絆営業</>』が開放されました。\r\n『<col_sys>特定のアイドル</>』のための、営業活動となります",
+      "target": "A Kizuna Mission unlocked <col_sys>Kizuna Work</>—\r\na Work activity dedicated to a <col_sys>specific idol</>.",
+      "status": "translated",
+      "source_hash": 1937957430
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_071_00_01",
+      "source": "絆営業は、プロデュースタイムのメニュー\r\n『<col_sys>PRODUCE</>』の『<col_sys>WORK</>』から、\r\n選択することができます",
+      "target": "Select Kizuna Work during Produce Time under\r\n<col_sys>PRODUCE</> > <col_sys>WORK</>.",
+      "status": "translated",
+      "source_hash": 3409872211
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_072_00_00",
+      "source": "関係者からの『<col_sys>信頼報酬</>』により、\r\n様々な『<col_sys>カスタマイズ</>』ができるようになります",
+      "target": "<col_sys>Trust Rewards</> from associates unlock new\r\n<col_sys>customizations</>.",
+      "status": "translated",
+      "source_hash": 1901913361
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_072_00_01",
+      "source": "このカスタマイズは、プロデュースの成果や結果には\r\n一切影響はなく、得られる数値が変化することはありません。\r\nそのため、好みに合わせて『<col_sys>自由</>』にカスタマイズしましょう",
+      "target": "Customizations are purely cosmetic and never affect\r\nProduce stats or results, so customize <col_sys>freely</>.",
+      "status": "translated",
+      "source_hash": 3386933876
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_073_00_00",
+      "source": "関係者から獲得した『<col_sys>信頼報酬</>』は、\r\nメニュー『<col_sys>MY NOTE</>』の『<col_sys>CUSTOM</>』にて、\r\nカスタマイズを行えます",
+      "target": "Apply <col_sys>Trust Rewards</> from associates under\r\n<col_sys>MY NOTE</> > <col_sys>CUSTOM</>.",
+      "status": "translated",
+      "source_hash": 1894324236
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_074_00_00",
+      "source": "様々な条件から獲得する『<col_sys>Ｐ称号</>』を自由に設定できます。\r\nどの称号を設定しても、プロデュース成果には影響しません。\r\n好きな称号を『<col_sys>自由</>』に選びましょう",
+      "target": "Equip <col_sys>P Titles</> earned from milestones. They never\r\naffect Produce results, so pick your favorite <col_sys>freely</>.",
+      "status": "translated",
+      "source_hash": 1960897375
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_075_00_00",
+      "source": "施設『<col_sys>UP & DOWN</>』では、その日の日付が\r\n『<col_sys>偶数</>』か『<col_sys>奇数</>』かで、店主の『<col_sys>テンション</>』が変わります。\r\nテンションの違いにより、一部商品の値段が『<col_sys>安く</>』なります",
+      "target": "At <col_sys>UP & DOWN</>, <col_sys>even</> and <col_sys>odd</> dates change the\r\nshopkeeper's <col_sys>mood</>, making certain items <col_sys>cheaper</>.",
+      "status": "translated",
+      "source_hash": 1968510530
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_075_00_01",
+      "source": "テンションによって、どの商品が安くなるかは違います。\r\nまた、特定の日に『<col_sys>UP & DOWN</>』を訪れると、いつもとは、\r\nさらに違ったテンションになる場合もあります",
+      "target": "Discounts vary by mood. Visit <col_sys>UP & DOWN</> on\r\ncertain days and you may even see a special mood.",
+      "status": "translated",
+      "source_hash": 3454628135
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_00_00",
+      "source": "アイドルのパラメータには『<col_sys>成長上限</>』があります。\r\n『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』それぞれに決まっていて、\r\nその数値はアイドルによって違います",
+      "target": "Each idol has individual <col_sys>growth caps</> for\r\n<col_sys>Vo.</>, <col_sys>Da.</>, and <col_sys>Vi.</> stats.",
+      "status": "translated",
+      "source_hash": 2005602661
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_00_01",
+      "source": "パラメータが成長上限に達している場合、\r\nレッスンを行っても、それ以上の成長はしません",
+      "target": "Once a stat hits its cap, Lessons won't raise\r\nit any further.",
+      "status": "translated",
+      "source_hash": 3476518400
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_00_02",
+      "source": "ただし、スキルボードにて、スキル『<col_sys>リミットアップ</>』を\r\n習得すると、その成長上限をさらに引き上げることができます",
+      "target": "Learn <col_sys>Limit Up</> on the Skill Board to raise\r\nthat growth cap.",
+      "status": "translated",
+      "source_hash": 3716340206
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_00_03",
+      "source": "スキル『<col_sys>リミットアップ</>』は、\r\n『<col_sys>Vo.</>』『<col_sys>Da.</>』『<col_sys>Vi.</>』それぞれにあり、\r\n最大４段階まで、各成長上限を引き上げることができます",
+      "target": "<col_sys>Limit Up</> exists separately for <col_sys>Vo.</>, <col_sys>Da.</>,\r\nand <col_sys>Vi.</>, raising each cap up to 4 tiers.",
+      "status": "translated",
+      "source_hash": 1698610827
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_00_04",
+      "source": "なお、パラメータが成長上限まで達している場合、\r\nユニット編成などで『<col_sys>成長上限アイコン</>』が表示されます",
+      "target": "Capped stats display a <col_sys>cap icon</> in screens\r\nlike Unit Formation.",
+      "status": "translated",
+      "source_hash": 4176053810
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_00_05",
+      "source": "また、メニュー『<col_sys>IDOL MANAGE</>』の\r\n『<col_sys>STATUS LIST</>』から、パラメータを確認できます。\r\n成長上限のアイドルがいたら、リミットアップを習得しましょう",
+      "target": "Check stats under <col_sys>IDOL MANAGE</> > <col_sys>STATUS LIST</>.\r\nIf an idol is capped, teach them Limit Up.",
+      "status": "translated",
+      "source_hash": 1079370071
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_10_00",
+      "source": "ステージ活動中、２名のアイドルが『<col_sys>思い出アピール</>』を\r\n同時に行うことで、その効果をアップするスキルがあります。\r\nそれが『<col_sys>思い出ドライブDUO</>』です",
+      "target": "<col_sys>Memory Drive DUO</> boosts <col_sys>Memory Appeal</> when\r\n2 idols perform it together on Stage.",
+      "status": "translated",
+      "source_hash": 317467171
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_10_01",
+      "source": "思い出アピールを『<col_sys>２回連続</>』で\r\n使用すると『<col_sys>シンクロゲージ</>』がさらにアップします",
+      "target": "Using Memory Appeal <col_sys>twice in a row</> fills\r\nthe <col_sys>Synchro Gauge</> even more.",
+      "status": "translated",
+      "source_hash": 2857389382
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_10_02",
+      "source": "スキルの効果を発揮するには、ステージに参加する\r\nユニットの中に、このスキルを習得しているアイドルが\r\n『<col_sys>２名</>』必要です",
+      "target": "To activate it, <col_sys>2 idols</> in your Stage unit\r\nmust have this skill.",
+      "status": "translated",
+      "source_hash": 3102073512
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_20_00",
+      "source": "ステージ活動中、３名のアイドルが『<col_sys>思い出アピール</>』を\r\n同時に行うことで、その効果をアップするスキルがあります。\r\nそれが『<col_sys>思い出ドライブTRIO</>』です",
+      "target": "<col_sys>Memory Drive TRIO</> boosts <col_sys>Memory Appeal</> when\r\n3 idols perform it together on Stage.",
+      "status": "translated",
+      "source_hash": 3175442409
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_20_01",
+      "source": "思い出アピールを『<col_sys>３回連続</>』で\r\n使用すると『<col_sys>シンクロゲージ</>』がさらにアップします",
+      "target": "Using Memory Appeal <col_sys>3 times in a row</> fills\r\nthe <col_sys>Synchro Gauge</> even more.",
+      "status": "translated",
+      "source_hash": 100204684
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_20_02",
+      "source": "スキルの効果を発揮するには、ステージに参加する\r\nユニットの中に、このスキルを習得しているアイドルが\r\n『<col_sys>３名</>』必要です",
+      "target": "To activate it, <col_sys>3 idols</> in your Stage unit\r\nmust have this skill.",
+      "status": "translated",
+      "source_hash": 390901602
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_30_00",
+      "source": "ステージ活動中、４名のアイドルが『<col_sys>思い出アピール</>』を\r\n同時に行うことで、その効果をアップするスキルがあります。\r\nそれが『<col_sys>思い出ドライブQUARTET</>』です",
+      "target": "<col_sys>Memory Drive QUARTET</> boosts <col_sys>Memory Appeal</>\r\nwhen 4 idols perform it together on Stage.",
+      "status": "translated",
+      "source_hash": 3626130607
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_30_01",
+      "source": "思い出アピールを『<col_sys>３回連続</>』で使用すると、\r\n思い出ドライブTRIOではなく『<col_sys>QUARTET</>』となり、\r\n『<col_sys>シンクロゲージ</>』がさらにアップします",
+      "target": "Using Memory Appeal <col_sys>3 times in a row</> triggers\r\n<col_sys>QUARTET</> instead of TRIO, filling the\r\n<col_sys>Synchro Gauge</> even more.",
+      "status": "translated",
+      "source_hash": 1620982730
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_30_02",
+      "source": "なお、ステージでの演出は『<col_sys>TRIO</>』『<col_sys>QUARTET</>』の、\r\nどちらかをランダムで行いますが、スキルの効果は常に\r\n上位の『<col_sys>QUARTET</>』が発揮されます",
+      "target": "The cutscene randomly shows <col_sys>TRIO</> or <col_sys>QUARTET</>,\r\nbut you always get the stronger <col_sys>QUARTET</> effect.",
+      "status": "translated",
+      "source_hash": 1915458596
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_30_03",
+      "source": "スキルの効果を発揮するには、ステージに参加する\r\nユニットの中に、このスキルを習得しているアイドルが\r\n『<col_sys>４名</>』必要です",
+      "target": "To activate it, <col_sys>4 idols</> in your Stage unit\r\nmust have this skill.",
+      "status": "translated",
+      "source_hash": 3398955841
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_40_00",
+      "source": "ステージ活動中、５名のアイドルが『<col_sys>思い出アピール</>』を\r\n同時に行うことで、その効果をアップするスキルがあります。\r\nそれが『<col_sys>思い出ドライブQUINTET</>』です",
+      "target": "<col_sys>Memory Drive QUINTET</> boosts <col_sys>Memory Appeal</>\r\nwhen 5 idols perform it together on Stage.",
+      "status": "translated",
+      "source_hash": 963050044
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_40_01",
+      "source": "思い出アピールを『<col_sys>３回連続</>』で使用すると、\r\n思い出ドライブQUARTETではなく『<col_sys>QUINTET</>』となり\r\n『<col_sys>シンクロゲージ</>』がさらにアップします",
+      "target": "Using Memory Appeal <col_sys>3 times in a row</> triggers\r\n<col_sys>QUINTET</> instead of QUARTET, filling the\r\n<col_sys>Synchro Gauge</> even more.",
+      "status": "translated",
+      "source_hash": 2178587993
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_40_02",
+      "source": "なお、ステージでの演出は『<col_sys>TRIO</>』『<col_sys>QUARTET</>』\r\n『<col_sys>QUINTET</>』のいずれかをランダムで行いますが、\r\nスキルの効果は常に、上位の『<col_sys>QUINTET</>』が発揮されます",
+      "target": "The cutscene randomly shows <col_sys>TRIO</>, <col_sys>QUARTET</>,\r\nor <col_sys>QUINTET</>, but always grants the <col_sys>QUINTET</> effect.",
+      "status": "translated",
+      "source_hash": 2473538231
+    },
+    {
+      "namespace": "ST_Out_MD",
+      "key": "TUTORIAL_DETAIL_076_40_03",
+      "source": "スキルの効果を発揮するには、ステージに参加する\r\nユニットの中に、このスキルを習得しているアイドルが\r\n『<col_sys>５名</>』必要です",
+      "target": "To activate it, <col_sys>5 idols</> in your Stage unit\r\nmust have this skill.",
+      "status": "translated",
+      "source_hash": 735270354
+    }
+  ]
+}

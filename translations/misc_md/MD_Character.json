@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "category": "misc_md_character",
+  "description": "Extracted from UE4 MiscMD DataTable MD_Character (1 entry: chr0205 Nana Abe Age only).",
+  "entries": [
+    {
+      "namespace": "MD_Character",
+      "key": "chr0205.Age",
+      "source": "永遠の17歳",
+      "target": "Eternal 17",
+      "status": "translated",
+      "source_hash": 3104064194,
+      "speaker": "菜々"
+    }
+  ]
+}
