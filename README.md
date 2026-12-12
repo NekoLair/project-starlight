@@ -8,6 +8,16 @@
 
 ---
 
+## Screenshots
+
+| Office Hub & Menu UI | Commu Choices |
+| :---: | :---: |
+| ![Office Hub & Menu UI](docs/screenshots/preview-office.jpg) | ![Commu Choices](docs/screenshots/preview-commu.jpg) |
+| **SNS / Mobile Chat (with Emojis)** | **STAGE FOR YOU!** |
+| ![SNS / Mobile Chat](docs/screenshots/preview-sns.jpg) | ![STAGE FOR YOU!](docs/screenshots/preview-s4u.jpg) |
+
+---
+
 ## Translation Coverage (`100.00%`)
 
 | Category | Directory | Catalogs | Strings | Status |
