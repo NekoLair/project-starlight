@@ -1204,7 +1204,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_X_02_00_003",
       "source": "ガチャッ",
-      "target": "*Door opens*",
+      "target": "(Door opens)",
       "status": "translated",
       "source_hash": 3392688910
     },
@@ -1338,7 +1338,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_X_02_00_018",
       "source": "ガチャッ",
-      "target": "*Door opens*",
+      "target": "(Door opens)",
       "status": "translated",
       "source_hash": 3392688910
     },
@@ -1733,7 +1733,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_B_01_00_008",
       "source": "ピンポーン",
-      "target": "*Ding-dong*",
+      "target": "(Ding-dong)",
       "status": "translated",
       "source_hash": 4137925259
     },
@@ -1750,7 +1750,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_B_01_00_010",
       "source": "お、奥空眞弓さんっ！？",
-      "target": "M-Mayumi Okuzora-san?!",
+      "target": "M-Ms. Mayumi Okuzora?!",
       "status": "translated",
       "source_hash": 4204531626,
       "speaker": "小鳥"
@@ -3442,7 +3442,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_C_01_00_003",
       "source": "…………はぁ",
-      "target": "……*Sigh*",
+      "target": "…(Sigh)",
       "status": "translated",
       "source_hash": 1275379997,
       "speaker": "亜夜"
@@ -3712,7 +3712,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_C_03_00_010",
       "source": "ありがとうございます、音無さん。\nそれじゃ、ちょっとレッスン場を見てきます",
-      "target": "Thank you, Otonashi-san.\nI'll go check on the lesson room for a bit.",
+      "target": "Thank you, Otonashi-san.\nI'll go check on the lesson studio for a bit.",
       "status": "translated",
       "source_hash": 1486874416,
       "speaker": "Ｐ"
@@ -4184,7 +4184,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_X_06_00_011",
       "source": "あふぅ……ミキ、そろそろお昼寝したいの",
-      "target": "*Yawn*… Miki wants to take a nap soon.",
+      "target": "Yawn… Miki wants to take a nap soon.",
       "status": "translated",
       "source_hash": 3183158330,
       "speaker": "美希"
@@ -6087,7 +6087,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_X_08_00_031",
       "source": "それでは、まずは粉をこねてみましょう！",
-      "target": "Alright, let's start by kneading the flour!",
+      "target": "All right, let's start by kneading the flour!",
       "status": "translated",
       "source_hash": 3478913973,
       "speaker": "心白"
@@ -6393,7 +6393,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_X_08_00_065",
       "source": "それじゃ、ミキはお団子作りが終わったから、\nお昼寝してるね。あふぅ……",
-      "target": "Well then, Miki's done making dango, so\nshe's gonna go take a nap now. *Yawn*…",
+      "target": "Well then, Miki's done making dango, so\nshe's gonna go take a nap now. Yawn…",
       "status": "translated",
       "source_hash": 4283035972,
       "speaker": "美希"
@@ -7203,7 +7203,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_E_02_00_040",
       "source": "こうやって見上げて、のんびりしていると……。\nなんだか眠く……あふぅ",
-      "target": "Looking up at it and taking it easy like this…\nKinda makes me sleepy… *Yawn*…",
+      "target": "Looking up at it and taking it easy like this…\nKinda makes me sleepy… Yawn…",
       "status": "translated",
       "source_hash": 1682069085,
       "speaker": "美希"
@@ -7428,7 +7428,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_E_02_00_065",
       "source": "菜々さん！\nウサミン星のお月見って、どんな感じなんですか？",
-      "target": "Nana-san!\nWhat's moon viewing like on Planet Usamin?",
+      "target": "Nana-san!\nWhat's moon-viewing like on Planet Usamin?",
       "status": "translated",
       "source_hash": 2524782107,
       "speaker": "果穂"
@@ -7446,7 +7446,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_E_02_00_067",
       "source": "お団子とジュース……！\nウサミン星のお月見、地球と似てるんですねっ！",
-      "target": "Dango and juice…! Moon viewing on\nPlanet Usamin is just like Earth's!",
+      "target": "Dango and juice…! Moon-viewing on\nPlanet Usamin is just like Earth's!",
       "status": "translated",
       "source_hash": 273490560,
       "speaker": "果穂"
@@ -7590,7 +7590,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_E_02_00_083",
       "source": "じゃあ、アイドルしりとりを始めるわよ。\nアイドルに関係のある言葉縛り、ってことで",
-      "target": "Alright, we're starting Idol Shiritori.\nOnly words related to idols are allowed, got it?",
+      "target": "All right, we're starting Idol Shiritori.\nOnly words related to idols are allowed, got it?",
       "status": "translated",
       "source_hash": 3711882750,
       "speaker": "律子"
@@ -8750,7 +8750,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_Z_01_00_014",
       "source": "よしっ。\nその意気があれば、本番も大丈夫だ",
-      "target": "Alright.\nWith spirit like that, the show's in the bag.",
+      "target": "All right.\nWith spirit like that, the show's in the bag.",
       "status": "translated",
       "source_hash": 2978106343,
       "speaker": "Ｐ"
@@ -9189,7 +9189,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_Z_03_00_024",
       "source": "あたしは……。心白に……",
-      "target": "What was I… to Kohaku…?",
+      "target": "I… to Kohaku…",
       "status": "translated",
       "source_hash": 1352843758,
       "speaker": "亜夜"
@@ -9207,7 +9207,7 @@
       "namespace": "CML_main_0009_A",
       "key": "main_0009_Z_03_00_026",
       "source": "ザアアア……",
-      "target": "*Pouring rain…*",
+      "target": "(Pouring rain…)",
       "status": "translated",
       "source_hash": 2746800851
     },
