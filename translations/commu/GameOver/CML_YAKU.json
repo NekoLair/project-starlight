@@ -655,7 +655,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Tutorial_02_0000_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring… ring… ring…* *Beep*",
+      "target": "(Ring… ring… ring…) (Beep)",
       "status": "translated",
       "source_hash": 3478621927
     },
@@ -735,7 +735,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Tutorial_02_0002_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring… ring… ring…* *Beep*",
+      "target": "(Ring… ring… ring…) (Beep)",
       "status": "translated",
       "source_hash": 3478621927
     },
@@ -788,7 +788,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Tutorial_02_0002_00_007",
       "source": "ピッ",
-      "target": "*Beep*",
+      "target": "(Beep)",
       "status": "translated",
       "source_hash": 260417189
     },
@@ -1102,7 +1102,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Tutorial_02_0001_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring… ring… ring…* *Beep*",
+      "target": "(Ring… ring… ring…) (Beep)",
       "status": "translated",
       "source_hash": 3478621927
     },
@@ -1137,7 +1137,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Tutorial_02_0003_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring… ring… ring…* *Beep*",
+      "target": "(Ring… ring… ring…) (Beep)",
       "status": "translated",
       "source_hash": 3478621927
     },
@@ -1181,7 +1181,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Tutorial_02_0005_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring… ring… ring…* *Beep*",
+      "target": "(Ring… ring… ring…) (Beep)",
       "status": "translated",
       "source_hash": 3478621927
     },
@@ -1297,7 +1297,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Tutorial_02_0008_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring… ring… ring…* *Beep*",
+      "target": "(Ring… ring… ring…) (Beep)",
       "status": "translated",
       "source_hash": 3478621927
     },
@@ -1620,7 +1620,7 @@
       "namespace": "CML_YAKU",
       "key": "SE_CHR_1002_02",
       "source": "よしっ！",
-      "target": "Alright!",
+      "target": "All right!",
       "status": "translated",
       "source_hash": 2673357090,
       "speaker": "美咲"
@@ -1701,7 +1701,7 @@
       "namespace": "CML_YAKU",
       "key": "SE_CHR_1003_02",
       "source": "よしっ！",
-      "target": "Alright!",
+      "target": "All right!",
       "status": "translated",
       "source_hash": 2673357090,
       "speaker": "ちひろ"
@@ -2619,7 +2619,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_night_npc_1004_01_003",
       "source": "ふわぁ……\n少しだけ眠ってしまいました～",
-      "target": "*Yaaawn*…\nI dozed off for just a tiny bit～",
+      "target": "Yaaawn…\nI dozed off for just a tiny bit～",
       "status": "translated",
       "source_hash": 1571910282,
       "speaker": "はづき"
@@ -3780,7 +3780,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_0500_00_006",
       "source": "ガチャ",
-      "target": "*Click*",
+      "target": "(Click)",
       "status": "translated",
       "source_hash": 3498941783
     },
@@ -4247,7 +4247,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_0600_00_010",
       "source": "フゥー……",
-      "target": "*Phew*…",
+      "target": "Phew…",
       "status": "translated",
       "source_hash": 1983359771,
       "speaker": "小鳥"
@@ -4256,7 +4256,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_0600_00_011",
       "source": "フゥー……",
-      "target": "*Phew*…",
+      "target": "Phew…",
       "status": "translated",
       "source_hash": 1983359771,
       "speaker": "ちひろ"
@@ -4265,7 +4265,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_0600_00_012",
       "source": "フゥー……",
-      "target": "*Phew*…",
+      "target": "Phew…",
       "status": "translated",
       "source_hash": 1983359771,
       "speaker": "美咲"
@@ -4274,7 +4274,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_0600_00_013",
       "source": "フゥー……",
-      "target": "*Phew*…",
+      "target": "Phew…",
       "status": "translated",
       "source_hash": 1983359771,
       "speaker": "はづき"
@@ -5066,7 +5066,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_0900_00_001",
       "source": "ガチャ",
-      "target": "*Click*",
+      "target": "(Click)",
       "status": "translated",
       "source_hash": 3498941783
     },
@@ -5380,7 +5380,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_1000_00_008",
       "source": "すぴー……すぴー……",
-      "target": "*Zzz… zzz…*",
+      "target": "(Zzz… zzz…)",
       "status": "translated",
       "source_hash": 565578964,
       "speaker": "はづき"
@@ -5398,7 +5398,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_1000_00_010",
       "source": "ふわぁあ……。\nあっ、プロデューサさん～",
-      "target": "*Yaaawn*…\nOh, Producer-san～",
+      "target": "Yaaawn…\nOh, Producer-san～",
       "status": "translated",
       "source_hash": 866977840,
       "speaker": "はづき"
@@ -5641,7 +5641,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_1100_00_002",
       "source": "ガチャ",
-      "target": "*Click*",
+      "target": "(Click)",
       "status": "translated",
       "source_hash": 3498941783
     },
@@ -5946,7 +5946,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_1200_00_004",
       "source": "パン――\nパンパン――",
-      "target": "*Pop—*\n*Pop, pop—*",
+      "target": "(Pop—)\n(Pop, pop—)",
       "status": "translated",
       "source_hash": 3055567839
     },
@@ -6188,7 +6188,7 @@
       "namespace": "CML_YAKU",
       "key": "CM_Order_01_1200_00_031",
       "source": "コホン、では改めて……。プロデューサーさん、\n１２月、最後の当番は私です。よろしくお願いします",
-      "target": "*Ahem*—once again, Producer-san, I'm on duty\nfor December, our final month. Let's do this!",
+      "target": "(Ahem)—once again, Producer-san, I'm on duty\nfor December, our final month. Let's do this!",
       "status": "translated",
       "source_hash": 2923086649,
       "speaker": "小鳥"

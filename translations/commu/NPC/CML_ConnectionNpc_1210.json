@@ -502,7 +502,7 @@
       "namespace": "CML_ConnectionNpc_1210",
       "key": "ConnectionNpc_1210_A_03_00_0016",
       "source": "はぁ……はぁ……",
-      "target": "*Pant… pant…*",
+      "target": "Huff… puff…",
       "status": "translated",
       "source_hash": 733792017,
       "speaker": "P"
@@ -808,7 +808,7 @@
       "namespace": "CML_ConnectionNpc_1210",
       "key": "ConnectionNpc_1210_A_05_00_0017",
       "source": "はぁ……はぁ……わ、分かりました……。\nあ、ありがとうございます……",
-      "target": "*Pant… pant…* U-Understood…\nTh-Thank you…",
+      "target": "Huff… puff… U-Understood…\nTh-Thank you…",
       "status": "translated",
       "source_hash": 2615194057,
       "speaker": "P"
@@ -952,7 +952,7 @@
       "namespace": "CML_ConnectionNpc_1210",
       "key": "ConnectionNpc_1210_A_06_00_0015",
       "source": "ベキベキベキッ！　ミシミシミシッ！",
-      "target": "*Crack! Crunch! Creaaak!*",
+      "target": "(Crack! Crunch! Creaaak!)",
       "status": "translated",
       "source_hash": 3921845941
     },
@@ -1275,7 +1275,7 @@
       "namespace": "CML_ConnectionNpc_1210",
       "key": "ConnectionNpc_1210_A_08_00_0009",
       "source": "ガシッ！",
-      "target": "*Grip!*",
+      "target": "(Grip!)",
       "status": "translated",
       "source_hash": 3197035196
     },
@@ -1328,7 +1328,7 @@
       "namespace": "CML_ConnectionNpc_1210",
       "key": "ConnectionNpc_1210_A_08_00_0015",
       "source": "ガシッ！",
-      "target": "*Grip!*",
+      "target": "(Grip!)",
       "status": "translated",
       "source_hash": 3197035196
     },

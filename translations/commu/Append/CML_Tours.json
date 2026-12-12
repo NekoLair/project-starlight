@@ -25,7 +25,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0000_A_01_00_003",
       "source": "ガチャ",
-      "target": "*Click*",
+      "target": "(Click)",
       "status": "translated",
       "source_hash": 3498941783
     },
@@ -240,7 +240,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0000_A_01_00_027",
       "source": "ドタッ",
-      "target": "*Thud!*",
+      "target": "(Thud!)",
       "status": "translated",
       "source_hash": 2039786195
     },
@@ -473,7 +473,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0000_A_01_00_053",
       "source": "ガヤガヤ",
-      "target": "*Chatter, chatter*",
+      "target": "(Chatter, chatter)",
       "status": "translated",
       "source_hash": 2280831008
     },
@@ -1273,7 +1273,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0000_A_99_00_011",
       "source": "社長……。ありがとうございます。\nでは！",
-      "target": "President… Thank you very much.\nAlright then!",
+      "target": "President… Thank you very much.\nAll right then!",
       "status": "translated",
       "source_hash": 838679807,
       "speaker": "Ｐ"
@@ -3658,7 +3658,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_E_50_00_021",
       "source": "ガコンッ！",
-      "target": "*Clunk!*",
+      "target": "(Clunk!)",
       "status": "translated",
       "source_hash": 2444593053
     },
@@ -3846,7 +3846,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_I_50_00_001",
       "source": "（大反響のステージも終わり、\nみんなでカフェにリフレッシュに来た）",
-      "target": "(With our hit stage wrapped up,\nwe all came to a café to unwind.)",
+      "target": "(With our hit stage wrapped up,\nwe all came to a cafe to unwind.)",
       "status": "translated",
       "source_hash": 2347769375,
       "speaker": "Ｐ"
@@ -3855,7 +3855,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_I_50_00_002",
       "source": "えへへ♪　こうしてカフェでのんびりしてると、\n凱旋ライブのことを忘れちゃいますね",
-      "target": "Ehehe♪ Hanging out at a café like this makes you\nforget all about the homecoming live!",
+      "target": "Ehehe♪ Hanging out at a cafe like this makes you\nforget all about the homecoming live!",
       "status": "translated",
       "source_hash": 471080117,
       "speaker": "未来"
@@ -3945,7 +3945,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_I_50_00_012",
       "source": "ここのカフェは、\n新メニューや限定メニューが豊富ですからね",
-      "target": "This café always has plenty of new items\nand limited-time specials, after all.",
+      "target": "This cafe always has plenty of new items\nand limited-time specials, after all.",
       "status": "translated",
       "source_hash": 464476890,
       "speaker": "心白"
@@ -4098,7 +4098,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_I_50_00_029",
       "source": "えへへ……でも、お店では\nはしゃぎすぎないように気をつけます",
-      "target": "Ehehe… Still, I'll be careful not to get\ntoo rowdy inside the café.",
+      "target": "Ehehe… Still, I'll be careful not to get\ntoo rowdy inside the cafe.",
       "status": "translated",
       "source_hash": 606874148,
       "speaker": "未来"
@@ -4170,7 +4170,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_I_50_00_036",
       "source": "（みんなの元気な姿を見ると、俺まで\n元気になってくるな。カフェに来て正解だった）",
-      "target": "(Seeing everyone this lively cheers me up too.\nComing to this café was the right call.)",
+      "target": "(Seeing everyone this lively cheers me up too.\nComing to this cafe was the right call.)",
       "status": "translated",
       "source_hash": 3267292132,
       "speaker": "Ｐ"
@@ -4710,7 +4710,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_E_50_00_002",
       "source": "はぁはぁ……みんな、ここがゴールだよ～。\n最後まで頑張って！",
-      "target": "*Huff, huff*… Everyone, here's the\nfinish line～! Give it one last push!",
+      "target": "Huff, huff… Everyone, here's the\nfinish line～! Give it one last push!",
       "status": "translated",
       "source_hash": 312086172,
       "speaker": "春香"
@@ -4719,7 +4719,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_E_50_00_003",
       "source": "はぁはぁ……ゴールですっ！",
-      "target": "*Huff, huff*… We made it!!",
+      "target": "Huff, huff… We made it!!",
       "status": "translated",
       "source_hash": 1663472309,
       "speaker": "果穂"
@@ -4737,7 +4737,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_E_50_00_005",
       "source": "はぁはぁ……。\nお気遣い、ありがとうございます……",
-      "target": "*Huff, huff*…\nThank you for your concern…",
+      "target": "Huff, huff…\nThank you for your concern…",
       "status": "translated",
       "source_hash": 3608713839,
       "speaker": "紬"
@@ -5169,7 +5169,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_I_50_00_025",
       "source": "よしっ！　それじゃ、\nみんなを温泉に誘いに戻るさー！",
-      "target": "Alright! Then let's head back\nand invite everyone to hit the hot spring!",
+      "target": "All right! Then let's head back\nand invite everyone to hit the hot spring!",
       "status": "translated",
       "source_hash": 928905196,
       "speaker": "響"
@@ -5484,7 +5484,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0005_I_50_00_006",
       "source": "い、いえ、回遊式です。ただ眺めるだけではなく、\n園内を歩いて鑑賞する庭園のことをいいます",
-      "target": "N-No, a *stroll* garden. It means a garden you\nenjoy by walking through it, not just looking.",
+      "target": "N-No, a \"stroll\" garden. It means a garden you\nenjoy by walking through it, not just looking.",
       "status": "translated",
       "source_hash": 2341502041,
       "speaker": "紬"
@@ -5628,7 +5628,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0005_I_50_00_022",
       "source": "そうかもしれませんが……。\nあの、本当にしないでくださいね？",
-      "target": "That may be true, but…\nUm, please don't actually try it, alright?",
+      "target": "That may be true, but…\nUm, please don't actually try it, all right?",
       "status": "translated",
       "source_hash": 1313938364,
       "speaker": "紬"
@@ -5934,7 +5934,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0002_E_50_00_024",
       "source": "よし。みんなが\n挙げてくれた料理を食べられるお店に行こう！",
-      "target": "Alright. Let's find a spot that serves\neverything you all just mentioned!",
+      "target": "All right. Let's find a spot that serves\neverything you all just mentioned!",
       "status": "translated",
       "source_hash": 2083566687,
       "speaker": "Ｐ"
@@ -7707,7 +7707,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_C_10_00_002",
       "source": "あふぅ……よく眠れたの。\n控室のイスも、悪くないって思うな",
-      "target": "*Yaaawn*… Miki slept so well. The chairs\nin this green room aren't half bad either.",
+      "target": "Yaaawn… Miki slept so well. The chairs\nin this green room aren't half bad either.",
       "status": "translated",
       "source_hash": 2391116886,
       "speaker": "美希"
@@ -7761,7 +7761,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_C_10_00_008",
       "source": "ミキもオッケーだよ……あふぅ。\nちょっとだけ眠いけど",
-      "target": "Miki's good to go too… *yawn*.\nJust a tiny bit sleepy still, though.",
+      "target": "Miki's good to go too… (yawn).\nJust a tiny bit sleepy still, though.",
       "status": "translated",
       "source_hash": 2446554207,
       "speaker": "美希"
@@ -7797,7 +7797,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_C_10_00_012",
       "source": "うん、神奈川のみんなを盛り上げちゃうの☆\nプロデューサー、よーくミキのこと、見ててね♪",
-      "target": "Okay, time to get all of Kanagawa pumped☆\nProducer, keep your eyes glued on Miki, alright♪",
+      "target": "Okay, time to get Kanagawa pumped☆\nKeep your eyes glued on Miki, Producer♪",
       "status": "translated",
       "source_hash": 2337708891,
       "speaker": "美希"
@@ -8031,7 +8031,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0001_C_10_00_009",
       "source": "ああ、もちろんだ。\nそれじゃあ、行ってこい！",
-      "target": "Yeah, you bet.\nAlright, go get 'em!",
+      "target": "Yeah, you bet.\nAll right, go get 'em!",
       "status": "translated",
       "source_hash": 801557781,
       "speaker": "Ｐ"
@@ -8211,7 +8211,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_E_10_00_008",
       "source": "その気持ちがあれば、きっと伝わると思うぞ。\nよし！　行ってこい！",
-      "target": "With feelings like those, they're sure to\nget it. Alright! Go out there and shine!",
+      "target": "With feelings like those, they're sure to\nget it. All right! Go out there and shine!",
       "status": "translated",
       "source_hash": 3942462484,
       "speaker": "Ｐ"
@@ -8490,7 +8490,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_G_01_00_003",
       "source": "あの、今回のレッスンメニューですけど、\n私の方で作ってもいいですか？",
-      "target": "Um, about our lesson menu this time—\nwould it be alright if I put it together myself?",
+      "target": "Um, about our lesson plan this time—\nwould it be all right if I set it up myself?",
       "status": "translated",
       "source_hash": 2680437413,
       "speaker": "千早"
@@ -8769,7 +8769,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0002_D_10_00_009",
       "source": "あはっ☆　ありがとうなの、ハニー！\nじゃあ、ミキ、お仕事頑張ってくるね！",
-      "target": "Aha☆ Thanks a bunch, Honey!\nAlright, Miki's off to rock her job!",
+      "target": "Aha☆ Thanks a bunch, Honey!\nAll right, Miki's off to rock her job!",
       "status": "translated",
       "source_hash": 2389806287,
       "speaker": "美希"
@@ -9426,7 +9426,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_E_01_00_004",
       "source": "そんじゃ、亜美はアイドル大将軍にしよっと♪",
-      "target": "Alright, then Ami's gonna be Idol Shogun♪",
+      "target": "All right, then Ami's gonna be Idol Shogun♪",
       "status": "translated",
       "source_hash": 2442496159,
       "speaker": "亜美"
@@ -9876,7 +9876,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_E_10_00_037",
       "source": "よしっ、そろそろ始まるぞ！\nみんなのミリキでステージを盛り上げてきてくれ！",
-      "target": "Alright, we're about to start!\nGo rock the stage with all that charma of yours!",
+      "target": "All right, we're about to start!\nGo rock the stage with all that charma of yours!",
       "status": "translated",
       "source_hash": 1538005987,
       "speaker": "Ｐ"
@@ -10146,7 +10146,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_C_10_00_009",
       "source": "ありがとうございます。\nそれでは、行ってきます！",
-      "target": "Thank you.\nAlright then, I'm heading out!",
+      "target": "Thank you.\nAll right then, I'm heading out!",
       "status": "translated",
       "source_hash": 3790383531,
       "speaker": "律子"
@@ -10515,7 +10515,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0003_F_10_00_008",
       "source": "にひひっ♪　当然でしょ！\nじゃあ、行ってくるわね。プロデューサー",
-      "target": "Nihihi♪ Naturally!\nAlright, I'm heading out now, Producer.",
+      "target": "Nihihi♪ Naturally!\nAll right, I'm heading out now, Producer.",
       "status": "translated",
       "source_hash": 4070423122,
       "speaker": "伊織"
@@ -10596,7 +10596,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0005_D_01_00_002",
       "source": "はい、頑張ります！\n静岡はボクの地元ですから、全力で盛り上げますよ！",
-      "target": "Yes sir, I'll give it my all! Shizuoka is my\nhometown, so I'm gonna fire everyone right up!",
+      "target": "Yes, sir, I'll give it my all! Shizuoka is my\nhometown, so I'm gonna fire everyone right up!",
       "status": "translated",
       "source_hash": 1942149058,
       "speaker": "真"
@@ -10695,7 +10695,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0005_D_10_00_008",
       "source": "ああ、そうだな。\nよし、そろそろ時間だ",
-      "target": "Yeah, that's the spirit.\nAlright, it's just about time.",
+      "target": "Yeah, that's the spirit.\nAll right, it's just about time.",
       "status": "translated",
       "source_hash": 2432386586,
       "speaker": "Ｐ"
@@ -10812,7 +10812,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0003_C_01_00_005",
       "source": "やる気マンマンマンドリルだよ～！\nそんじゃ、レッツゴー！",
-      "target": "I'm fired up like a mandrill—full speed ahead～!\nAlright then, let's go!",
+      "target": "I'm fired up like a mandrill—full speed ahead～!\nAll right then, let's go!",
       "status": "translated",
       "source_hash": 336793159,
       "speaker": "亜美"
@@ -10884,7 +10884,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0003_C_10_00_008",
       "source": "やったー！　兄ちゃんさすが！\nんじゃ、行ってくんねー♪",
-      "target": "Score! That's my Nii-chan!\nAlright, catch ya in a bit～♪",
+      "target": "Score! That's my Nii-chan!\nAll right, catch ya in a bit～♪",
       "status": "translated",
       "source_hash": 301811999,
       "speaker": "亜美"
@@ -11064,7 +11064,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0005_B_10_00_008",
       "source": "んっふっふー♪　おっと、もうこんな時間！\nそれじゃあ、兄ちゃん、行ってくるね～",
-      "target": "Hehehe～♪ Whoa, look at the time!\nAlright, Nii-chan, I'm off～",
+      "target": "Hehehe～♪ Whoa, look at the time!\nAll right, Nii-chan, I'm off～",
       "status": "translated",
       "source_hash": 3101550217,
       "speaker": "真美"
@@ -11622,7 +11622,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_G_10_00_007",
       "source": "あっ、もう時間だ！\nそれじゃあ、行ってくるね！　プロデューサー！",
-      "target": "Oh, it's time!\nAlright, I'm heading out, Producer!",
+      "target": "Oh, it's time!\nAll right, I'm heading out, Producer!",
       "status": "translated",
       "source_hash": 810108664,
       "speaker": "響"
@@ -13053,7 +13053,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0003_E_10_00_007",
       "source": "それじゃステージが終わってから、\n『チンッ♪』して、アツアツのを食べましょう！",
-      "target": "Then after the show, let's nuke 'em—*ding♪*—\nand dig in while they're piping hot!",
+      "target": "Then after the show, let's nuke 'em—ding♪—\nand dig in while they're piping hot!",
       "status": "translated",
       "source_hash": 2509355546,
       "speaker": "菜々"
@@ -13962,7 +13962,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0001_E_10_00_007",
       "source": "さてと、杏はもう１回最初から復習かなー",
-      "target": "Alright, guess Anzu should go back\nand review everything from the top～",
+      "target": "All right, guess Anzu should go back\nand review everything from the top～",
       "status": "translated",
       "source_hash": 2335888834,
       "speaker": "杏"
@@ -14034,7 +14034,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0001_E_99_00_007",
       "source": "早く地元のお菓子の研究したいなあ……。あっ、\nそんな催促とかはしなくていいからね……チラッ？",
-      "target": "I wanna study more Hokkaido sweets… Oh, no\nneed to nudge 'em or anything… *glance*",
+      "target": "I wanna study more Hokkaido sweets… Oh, no\nneed to nudge 'em or anything… (glance)",
       "status": "translated",
       "source_hash": 2279570355,
       "speaker": "杏"
@@ -14043,7 +14043,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_D_01_00_001",
       "source": "さあ、杏。\n山口県のアイドル大使、よろしく頼むぞ",
-      "target": "Alright, Anzu. We're counting on you\nas Yamaguchi Prefecture's Idol Ambassador.",
+      "target": "All right, Anzu. We're counting on you\nas Yamaguchi Prefecture's Idol Ambassador.",
       "status": "translated",
       "source_hash": 438203509,
       "speaker": "Ｐ"
@@ -14313,7 +14313,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_H_10_00_006",
       "source": "よし。無事に香川でライブが終わったら、\nみんなで讃岐うどんを食べに行こうか",
-      "target": "Alright. Once the Kagawa live wraps up smoothly,\nlet's all go get some Sanuki udon together.",
+      "target": "All right. Once the Kagawa live wraps up,\nlet's all go grab some Sanuki udon together.",
       "status": "translated",
       "source_hash": 968454144,
       "speaker": "Ｐ"
@@ -14970,7 +14970,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_B_01_00_004",
       "source": "よし。鳥取のファンで満員になった会場で、\n最高のステージをしよう！",
-      "target": "Alright. Let's pack the venue with Tottori fans\nand put on the finest stage yet!",
+      "target": "All right. Let's pack the venue with fans\nand put on our finest Tottori stage yet!",
       "status": "translated",
       "source_hash": 3313682634,
       "speaker": "Ｐ"
@@ -15870,7 +15870,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0004_I_10_00_005",
       "source": "いただき、ます……あむ……",
-      "target": "Here I go… *nom*…",
+      "target": "Here I go… (nom)…",
       "status": "translated",
       "source_hash": 1158882684,
       "speaker": "甜花"
@@ -16194,7 +16194,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0001_I_01_00_005",
       "source": "よーし、宮城のみんなの期待を超えられるように、\n気合いを入れていきますよ！",
-      "target": "Alright! Let's get pumped and blow away\neveryone's expectations in Miyagi!",
+      "target": "All right! Let's get pumped and blow away\neveryone's expectations in Miyagi!",
       "status": "translated",
       "source_hash": 3279657721,
       "speaker": "真"
@@ -16536,7 +16536,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_H_10_00_011",
       "source": "よし、そろそろ時間だ。\nやよい、静香、美嘉。しっかり頼むぞ！",
-      "target": "Alright, it's almost time.\nYayoi, Shizuka, Mika—knock 'em dead out there!",
+      "target": "All right, it's almost time.\nYayoi, Shizuka, Mika—knock 'em dead out there!",
       "status": "translated",
       "source_hash": 742036052,
       "speaker": "Ｐ"
@@ -16743,7 +16743,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_F_01_00_011",
       "source": "よし。それじゃ、千葉のアイドル大使として、\nふたりで協力し合って頑張ってくれ！",
-      "target": "Alright. Team up and give it your all\nas Chiba's Idol Ambassadors!",
+      "target": "All right. Team up and give it your all\nas Chiba's Idol Ambassadors!",
       "status": "translated",
       "source_hash": 2754304637,
       "speaker": "Ｐ"
@@ -16851,7 +16851,7 @@
       "namespace": "CML_Tours",
       "key": "Tours_0006_F_10_00_012",
       "source": "ああ、ふたりとも頼んだぞ！",
-      "target": "Alright, I'm counting on you both!",
+      "target": "All right, I'm counting on you both!",
       "status": "translated",
       "source_hash": 3064975804,
       "speaker": "Ｐ"

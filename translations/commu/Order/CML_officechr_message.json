@@ -574,7 +574,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0000_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring, ring… Ring, ring…\nRing, ring… Click*",
+      "target": "(Ring, ring… Ring, ring…\nRing, ring… Click)",
       "status": "translated",
       "source_hash": 3478621927,
       "speaker": "0"
@@ -655,7 +655,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0002_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring, ring… Ring, ring…\nRing, ring… Click*",
+      "target": "(Ring, ring… Ring, ring…\nRing, ring… Click)",
       "status": "translated",
       "source_hash": 3478621927,
       "speaker": "0"
@@ -709,7 +709,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0002_00_007",
       "source": "ピッ",
-      "target": "*Beep*",
+      "target": "(Beep)",
       "status": "translated",
       "source_hash": 260417189,
       "speaker": "0"
@@ -1024,7 +1024,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0001_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring, ring… Ring, ring…\nRing, ring… Click*",
+      "target": "(Ring, ring… Ring, ring…\nRing, ring… Click)",
       "status": "translated",
       "source_hash": 3478621927,
       "speaker": "0"
@@ -1060,7 +1060,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0003_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring, ring… Ring, ring…\nRing, ring… Click*",
+      "target": "(Ring, ring… Ring, ring…\nRing, ring… Click)",
       "status": "translated",
       "source_hash": 3478621927,
       "speaker": "0"
@@ -1105,7 +1105,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0003_10_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring, ring… Ring, ring…\nRing, ring… Click*",
+      "target": "(Ring, ring… Ring, ring…\nRing, ring… Click)",
       "status": "translated",
       "source_hash": 3478621927,
       "speaker": "0"
@@ -1186,7 +1186,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0003_10_010",
       "source": "ピッ",
-      "target": "*Beep*",
+      "target": "(Beep)",
       "status": "translated",
       "source_hash": 260417189,
       "speaker": "0"
@@ -1204,7 +1204,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0005_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring, ring… Ring, ring…\nRing, ring… Click*",
+      "target": "(Ring, ring… Ring, ring…\nRing, ring… Click)",
       "status": "translated",
       "source_hash": 3478621927,
       "speaker": "0"
@@ -1249,7 +1249,7 @@
       "namespace": "CML_officechr_message",
       "key": "Tutorial_02_0008_00_001",
       "source": "プルルルル……プルルルル……プルルルル……ピ",
-      "target": "*Ring, ring… Ring, ring…\nRing, ring… Click*",
+      "target": "(Ring, ring… Ring, ring…\nRing, ring… Click)",
       "status": "translated",
       "source_hash": 3478621927,
       "speaker": "0"
@@ -5398,7 +5398,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_0400_00_006",
       "source": "ガチャ",
-      "target": "*Clack*",
+      "target": "(Clack)",
       "status": "translated",
       "source_hash": 3498941783,
       "speaker": "0"
@@ -5758,7 +5758,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_0500_00_003",
       "source": "ガチャ",
-      "target": "*Clack*",
+      "target": "(Clack)",
       "status": "translated",
       "source_hash": 3498941783,
       "speaker": "0"
@@ -6748,7 +6748,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_0700_00_028",
       "source": "では、今月もよろしくお願いします",
-      "target": "Alright, let's do our best this month!",
+      "target": "All right, let's do our best this month!",
       "status": "translated",
       "source_hash": 1836663216,
       "speaker": "Ｐ"
@@ -7099,7 +7099,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_0900_00_001",
       "source": "ガチャ",
-      "target": "*Clack*",
+      "target": "(Clack)",
       "status": "translated",
       "source_hash": 3498941783,
       "speaker": "0"
@@ -7441,7 +7441,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_1000_00_010",
       "source": "ふわぁあ……。\nあっ、プロデューサさん～",
-      "target": "*Yaaawn*…\nOh, Producer-san～",
+      "target": "Yaaawn…\nOh, Producer-san～",
       "status": "translated",
       "source_hash": 866977840,
       "speaker": "はづき"
@@ -7450,7 +7450,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_1000_00_011",
       "source": "大丈夫ですか？\n疲れているようなら、休んでくださいね",
-      "target": "Are you alright?\nIf you're tired, please get some rest.",
+      "target": "Are you all right?\nIf you're tired, please get some rest.",
       "status": "translated",
       "source_hash": 4266753321,
       "speaker": "Ｐ"
@@ -7729,7 +7729,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_1100_00_002",
       "source": "ガチャ",
-      "target": "*Clack*",
+      "target": "(Clack)",
       "status": "translated",
       "source_hash": 3498941783,
       "speaker": "0"
@@ -8035,7 +8035,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_1200_00_004",
       "source": "パン――\nパンパン――",
-      "target": "*Pop—*\n*Pop-pop—*",
+      "target": "(Pop—)\n(Pop-pop—)",
       "status": "translated",
       "source_hash": 3055567839,
       "speaker": "0"
@@ -8440,7 +8440,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_1200_00_049",
       "source": "素敵なアイディアですね。\nよし、それじゃあ、俺が号令をかけますよ",
-      "target": "That's a great idea.\nAlright, then I'll lead the count.",
+      "target": "That's a great idea.\nAll right, then I'll lead the count.",
       "status": "translated",
       "source_hash": 2398856094,
       "speaker": "Ｐ"
@@ -9061,7 +9061,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_0802_00_015",
       "source": "それでは、今週もよろしくお願いします",
-      "target": "Alright then, let's do our best this week too!",
+      "target": "All right then, let's do our best this week too!",
       "status": "translated",
       "source_hash": 2311000253,
       "speaker": "小鳥"
@@ -9475,7 +9475,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_1201_00_014",
       "source": "それでは、今週もよろしくお願いします",
-      "target": "Alright then, let's do our best this week too!",
+      "target": "All right then, let's do our best this week too!",
       "status": "translated",
       "source_hash": 2311000253,
       "speaker": "小鳥"
@@ -9511,7 +9511,7 @@
       "namespace": "CML_officechr_message",
       "key": "Order_01_0401_10_004",
       "source": "それでは、今週もよろしくお願いします",
-      "target": "Alright then, let's do our best this week too!",
+      "target": "All right then, let's do our best this week too!",
       "status": "translated",
       "source_hash": 2311000253,
       "speaker": "小鳥"
@@ -10447,7 +10447,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0401_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10465,7 +10465,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0402_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10483,7 +10483,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0403_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10501,7 +10501,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0404_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10609,7 +10609,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0501_00_011",
       "source": "よし、これでいこう",
-      "target": "Alright, let's go with this.",
+      "target": "All right, let's go with this.",
       "status": "translated",
       "source_hash": 39167122,
       "speaker": "Ｐ"
@@ -10618,7 +10618,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0501_01_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10636,7 +10636,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0502_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10654,7 +10654,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0503_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10672,7 +10672,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0504_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10690,7 +10690,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0601_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10708,7 +10708,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0602_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10726,7 +10726,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0603_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10744,7 +10744,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0701_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10762,7 +10762,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0702_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10780,7 +10780,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0703_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10798,7 +10798,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0704_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10816,7 +10816,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0803_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10834,7 +10834,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0804_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10852,7 +10852,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0901_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10870,7 +10870,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0902_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10888,7 +10888,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0903_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10906,7 +10906,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_0904_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10924,7 +10924,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1001_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10942,7 +10942,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1002_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10960,7 +10960,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1003_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10978,7 +10978,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1004_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -10996,7 +10996,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1101_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11014,7 +11014,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1102_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11032,7 +11032,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1103_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11050,7 +11050,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1104_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11068,7 +11068,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1105_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11086,7 +11086,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1201_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11104,7 +11104,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1202_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11122,7 +11122,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1203_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
@@ -11140,7 +11140,7 @@
       "namespace": "CML_officechr_message",
       "key": "Unity_01_1204_00_001",
       "source": "さて、今週末の予定を決めよう。\nみんな、どんな提案があるのかな？",
-      "target": "Alright, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
+      "target": "All right, let's decide this weekend's plans.\nWhat suggestions does everyone have?",
       "status": "translated",
       "source_hash": 701569993,
       "speaker": "P"
