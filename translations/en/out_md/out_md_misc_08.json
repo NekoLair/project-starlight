@@ -504,7 +504,7 @@
       "namespace": "ST_Out_MD",
       "key": "RECOMMENDATION_chr0205",
       "source": "ウサミン星からやってきたインパクト抜群のアイドルです。\r\n気配りも上手で、みんなとどんな困難も必ず乗り切ってくれますよ",
-      "target": "An unforgettable idol who came all the way from Usamin Star.\r\nShe's thoughtful too—she'll help everyone overcome any hurdle.",
+      "target": "An unforgettable idol who came all the way from Planet Usamin.\r\nShe's thoughtful too—she'll help everyone overcome any hurdle.",
       "status": "translated",
       "source_hash": 2818440839
     },
@@ -832,7 +832,7 @@
       "namespace": "ST_Out_MD",
       "key": "SAVELOAD_CHECK_001",
       "source": "DLCアイテム\r\n『<pop_G>{0}</>』\r\nを使用しますか？",
-      "target": "Use DLC item\r\n'<pop_G>{0}</>'?",
+      "target": "Use DLC item\r\n\"<pop_G>{0}</>\"?",
       "status": "translated",
       "source_hash": 3116100194
     },
@@ -840,7 +840,7 @@
       "namespace": "ST_Out_MD",
       "key": "SAVELOAD_CHECK_002",
       "source": "DLCアイテム\r\n『<pop_G>{0}</>』\r\nを獲得しました",
-      "target": "Obtained DLC item\r\n'<pop_G>{0}</>'.",
+      "target": "Obtained DLC item\r\n\"<pop_G>{0}</>\".",
       "status": "translated",
       "source_hash": 2869839244
     },
@@ -848,7 +848,7 @@
       "namespace": "ST_Out_MD",
       "key": "SAVELOAD_CHECK_003",
       "source": "マニーの上限を超える為\r\n『<pop_G>{0}</>』\r\nは使用できません",
-      "target": "This exceeds the Money limit,\r\nso '<pop_G>{0}</>'\r\ncannot be used.",
+      "target": "This exceeds the Money limit,\r\nso \"<pop_G>{0}</>\"\r\ncannot be used.",
       "status": "translated",
       "source_hash": 330441449
     },
@@ -856,7 +856,7 @@
       "namespace": "ST_Out_MD",
       "key": "SAVELOAD_CHECK_004",
       "source": "所持数の上限を超える為\r\n『<pop_G>{0}</>』\r\nは使用できません",
-      "target": "This exceeds the quantity limit,\r\nso '<pop_G>{0}</>'\r\ncannot be used.",
+      "target": "This exceeds the quantity limit,\r\nso \"<pop_G>{0}</>\"\r\ncannot be used.",
       "status": "translated",
       "source_hash": 2388990544
     },
@@ -1192,7 +1192,7 @@
       "namespace": "ST_Out_MD",
       "key": "SKILL_OPEN_INFO",
       "source": "メニュー『<pop_G>SKILL BOARD</>』が開放されました！",
-      "target": "The '<pop_G>SKILL BOARD</>' menu is now available!",
+      "target": "The \"<pop_G>SKILL BOARD</>\" menu is now available!",
       "status": "translated",
       "source_hash": 4003160457
     },
@@ -1208,7 +1208,7 @@
       "namespace": "ST_Out_MD",
       "key": "SPECIAL_STAGE_POPUP_002",
       "source": "絆ステージ『<pop_G>DIAMANT</>』が開放されました！",
-      "target": "Kizuna Stage '<pop_G>DIAMANT</>' unlocked!",
+      "target": "Kizuna Stage \"<pop_G>DIAMANT</>\" unlocked!",
       "status": "translated",
       "source_hash": 946292985
     },
@@ -1216,7 +1216,7 @@
       "namespace": "ST_Out_MD",
       "key": "SPECIAL_STORY_INFO_00",
       "source": "この『<col_sys>シークレットメッセージ編</>』は、\r\nスターリットシーズン本編終了後の後日談です。\r\n　\r\nそのため、本編をクリアした後に、\r\nこのストーリーをプレイすることを推奨します",
-      "target": "This '<col_sys>Secret Message Arc</>' is\r\na side story after the main Starlit Season story.\r\n\r\nFor that reason, we recommend playing\r\nthis story after clearing the main story.",
+      "target": "This \"<col_sys>Secret Message Arc</>\" is\r\na side story after the main Starlit Season story.\r\n\r\nFor that reason, we recommend playing\r\nthis story after clearing the main story.",
       "status": "translated",
       "source_hash": 3315193774
     },

@@ -160,7 +160,7 @@
       "namespace": "ST_Out_MD",
       "key": "DLC_STORY_INFO_02",
       "source": "このコミュを終了し、\r\n『<pop_G>DLC STORY</>』のメニューに戻りますか？",
-      "target": "End this Commu and\r\nreturn to the '<pop_G>DLC STORY</>' menu?",
+      "target": "End this Commu and\r\nreturn to the \"<pop_G>DLC STORY</>\" menu?",
       "status": "translated",
       "source_hash": 1758761441
     },
@@ -608,7 +608,7 @@
       "namespace": "ST_Out_MD",
       "key": "HOBBy_28",
       "source": "ウサミン星との交信",
-      "target": "Contacting Usamin Star",
+      "target": "Contacting Planet Usamin",
       "status": "translated",
       "source_hash": 1442224754
     },
@@ -672,7 +672,7 @@
       "namespace": "ST_Out_MD",
       "key": "HOME_POPUP_000",
       "source": "プロデュースタイムを『<pop_G>スキップ</>』しますか？\r\n\r\nスキップすると、パラメータの成長、\r\nファン人数、マニーなど活動成果は得られません\r\n　\r\n<col_Vo>プロデュース活動を条件とする、</>\r\n<col_Vo>スターリットオーダー、プロデューサータスクを</>\r\n<col_Vo>失敗すると、ゲームオーバーになってしまいます</>",
-      "target": "Proceed with '<pop_G>Skip</>' for Produce Time?\r\n\r\nIf you skip, you won't gain any activity rewards\r\nsuch as stat growth, fans, or Money.\r\n \r\n<col_Vo>Failing Starlit Orders or Producer Tasks</>\r\n<col_Vo>that require Produce activities</>\r\n<col_Vo>will result in a Game Over.</>",
+      "target": "Proceed with \"<pop_G>Skip</>\" for Produce Time?\r\n\r\nIf you skip, you won't gain any activity rewards\r\nsuch as stat growth, fans, or Money.\r\n \r\n<col_Vo>Failing Starlit Orders or Producer Tasks</>\r\n<col_Vo>that require Produce activities</>\r\n<col_Vo>will result in a Game Over.</>",
       "status": "translated",
       "source_hash": 3789075579
     },
@@ -696,7 +696,7 @@
       "namespace": "ST_Out_MD",
       "key": "HOME_POPUP_003",
       "source": "日本全国凱旋ステージ\r\n『<pop_G>るみなすじゃぱん47</>』に移動しますか？",
-      "target": "Move to the Nationwide Victory Stage\r\n'<pop_G>LUMINOUS Japan 47</>'?",
+      "target": "Move to the Nationwide Victory Stage\r\n\"<pop_G>LUMINOUS Japan 47</>\"?",
       "status": "translated",
       "source_hash": 4084013973
     },
@@ -1272,7 +1272,7 @@
       "namespace": "ST_Out_MD",
       "key": "LimitStory_REWARD_GETTEXT",
       "source": "『<pop_G>{0}</>』が貰えた！\r\n　\r\n<col_Vo>※この衣装はレッスン用です。</>\r\n<col_Vo>　ホームメニュー『MY NOTE』の『CUSTOM』から</>\r\n<col_Vo>　レッスンで着る衣装を変更することができます</>",
-      "target": "Got '<pop_G>{0}</>'!\r\n \r\n<col_Vo>*This outfit is for Lessons.</>\r\n<col_Vo>You can change Lesson Wear from</>\r\n<col_Vo>\"MY NOTE\" -> \"CUSTOM\" on the Home menu.</>",
+      "target": "Got \"<pop_G>{0}</>\"!\r\n \r\n<col_Vo>*This outfit is for Lessons.</>\r\n<col_Vo>You can change Lesson Wear from</>\r\n<col_Vo>\"MY NOTE\" -> \"CUSTOM\" on the Home menu.</>",
       "status": "translated",
       "source_hash": 3954217876
     },
