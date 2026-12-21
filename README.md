@@ -1,6 +1,6 @@
 # Project STARLIGHT — THE iDOLM@STER: STARLIT SEASON English Patch
 
-> **By [NekoLair](https://github.com/NekoLair)** · **Current Release: `v1.0.0-beta`** · **100% Translated (`87,770 / 87,770` strings across 291 catalogs — Open for Community Proofreading!)**
+> **By [NekoLair](https://github.com/NekoLair)** · **Current Release: `v1.0.1-beta`** · **100% Translated (`87,770 / 87,770` strings across 291 catalogs — Open for Community Proofreading!)**
 
 **Project STARLIGHT** is a complete, community-open English fan-translation patch and pure-Python Unreal Engine 4.24 localization toolchain for **THE iDOLM@STER: STARLIT SEASON** (PC / Steam).
 
@@ -39,7 +39,7 @@
 
 ## Installation (Players — Ready-to-Drop Release Zip)
 
-1. Download the latest release zip (`ProjectSTARLIGHT_v1.0.0-beta.zip`) from the **Releases** page.
+1. Download the latest release zip (`ProjectSTARLIGHT_v1.0.1-beta.zip`) from the **Releases** page.
 2. Open your Steam installation folder:
    ```text
    <Steam>\steamapps\common\StarlitSeason\StarlitSeason\Content\Paks\
